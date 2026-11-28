@@ -28,7 +28,7 @@
   "is_fork": false,
   "default_branch": "main",
   "age_days": 1902,
-  "days_since_push": 25,
+  "days_since_push": 26,
   "health_score": 47,
   "health_components": {
     "popularity": 50.2,
@@ -148,7 +148,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-27T13:54:45+00:00",
+  "fetched_at": "2026-11-28T13:01:43+00:00",
   "categories": [
     "parallelism",
     "security",

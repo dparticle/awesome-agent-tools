@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 42,408 |
-| Star velocity | 496.4/day (history basis, 5d span) |
+| Stars | 42,740 |
+| Star velocity | 469.8/day (history basis, 5d span) |
 | Health score | 92/100 |
 | Documentation | 64/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Go |
 | Created | 2026-09-23 |
-| Last push | 2026-11-27 (0 days ago) |
-| Analyzed README | 25,144 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-28 (0 days ago) |
+| Analyzed README | 25,173 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -44,7 +44,7 @@
 
 ### API gateway / proxy
 
-> e AI · Groq · Nous Portal · xAI · OpenRouter · Vercel AI Gateway · GMI Cloud · Together · Fireworks · Fireworks Nexus · SiliconFlow · NVIDIA NIM · ModelScope · Ollama · LM Studio … and any OpenAI- or Anthropic-compatibl…
+> al · xAI · OpenRouter · Vercel AI Gateway · GMI Cloud · Nebius Token Factory · Together · Fireworks · Fireworks Nexus · SiliconFlow · NVIDIA NIM · ModelScope · Ollama · LM Studio … and any OpenAI- or Anthropic-compatibl…
 
 ### MCP support
 
@@ -90,7 +90,7 @@ Score **64/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 92.5 |
+| popularity | 92.6 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 64.0 |

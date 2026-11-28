@@ -25,8 +25,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 331,
-  "days_since_push": 36,
+  "age_days": 332,
+  "days_since_push": 37,
   "health_score": 46,
   "health_components": {
     "popularity": 53.1,
@@ -38,7 +38,7 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 450,
-    "days_span": 331,
+    "days_span": 332,
     "stars_per_day": 1.36,
     "lifetime_stars_per_day": 1.36,
     "basis": "lifetime",
@@ -118,11 +118,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-27T13:54:30+00:00",
+  "fetched_at": "2026-11-28T13:01:35+00:00",
   "categories": [
-    "sessions-memory"
+    "teams-self-hosting"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "teams-self-hosting",
   "lifecycle": {
     "state": "active",
     "note_en": "",

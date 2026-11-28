@@ -6,9 +6,9 @@
   "url": "https://github.com/NanmiCoder/cc-haha",
   "description": "本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git worktrees, diffs, skills marketplace, multi-model, Computer Use, task-aware desktop pets; remote via WeChat, Feishu, DingTalk, Telegram, WhatsApp & H5.",
   "homepage": "https://cchaha.ai",
-  "stars": 15586,
-  "forks": 8612,
-  "open_issues": 217,
+  "stars": 15598,
+  "forks": 8613,
+  "open_issues": 226,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -28,33 +28,33 @@
     "typescript"
   ],
   "created_at": "2026-03-31T17:30:14Z",
-  "updated_at": "2026-11-27T13:35:33Z",
-  "pushed_at": "2026-11-27T10:48:06Z",
+  "updated_at": "2026-11-28T12:29:18Z",
+  "pushed_at": "2026-11-27T17:10:58Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 240,
+  "age_days": 241,
   "days_since_push": 0,
   "health_score": 64,
   "health_components": {
     "popularity": 83.9,
-    "momentum": 12.0,
+    "momentum": 11.0,
     "maintenance": 100.0,
     "documentation": 51.0,
     "accessibility": 79.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 72,
+    "stars_gained": 66,
     "days_span": 5,
-    "stars_per_day": 14.4,
-    "lifetime_stars_per_day": 64.94,
+    "stars_per_day": 13.2,
+    "lifetime_stars_per_day": 64.72,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "NanmiCoder/cc-haha",
-    "readme_chars": 10172,
+    "readme_chars": 10329,
     "capabilities": [
       "auto-failover",
       "remote-control",
@@ -90,7 +90,7 @@
     "capability_hits": {
       "auto-failover": 1,
       "remote-control": 1,
-      "mobile-access": 6,
+      "mobile-access": 7,
       "multi-agent-orchestration": 3,
       "worktree-isolation": 3,
       "billing-metering": 2,
@@ -101,7 +101,7 @@
       "mcp-support": 3,
       "security-isolation": 5,
       "self-hosted": 1,
-      "gui-desktop": 11
+      "gui-desktop": 12
     },
     "friction": {
       "level": "low",
@@ -121,7 +121,8 @@
         "Windows",
         "Linux",
         "iOS",
-        "Android"
+        "Android",
+        "Web"
       ],
       "note_en": "Easy. configure API key configuration; GUI application",
       "note_zh": "较易上手。需配置 API key configuration；GUI application"
@@ -152,7 +153,7 @@
       "signals": [
         "Chinese: directory framing"
       ],
-      "external_link_ratio": 1.868
+      "external_link_ratio": 1.839
     },
     "highlights": [
       "agent-desktop（Vercel Labs）：Windows / Linux Computer Use 参考并直接复用其原生实现。",
@@ -169,7 +170,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-27T13:53:30+00:00",
+  "fetched_at": "2026-11-28T13:00:59+00:00",
   "categories": [
     "failover",
     "mobile",

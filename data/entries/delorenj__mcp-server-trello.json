@@ -18,13 +18,13 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 692,
-  "days_since_push": 7,
-  "health_score": 53,
+  "age_days": 693,
+  "days_since_push": 8,
+  "health_score": 51,
   "health_components": {
     "popularity": 53.0,
     "momentum": 0.0,
-    "maintenance": 100.0,
+    "maintenance": 92.0,
     "documentation": 64.0,
     "accessibility": 66.0
   },
@@ -127,12 +127,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-27T13:54:31+00:00",
+  "fetched_at": "2026-11-28T13:01:35+00:00",
   "categories": [
     "failover",
-    "sessions-memory"
+    "mcp"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "mcp",
   "lifecycle": {
     "state": "active",
     "note_en": "",

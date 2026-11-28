@@ -6,9 +6,9 @@
   "url": "https://github.com/nejib1/Free-LLM",
   "description": "79 free LLM API providers & 460+ free models (limits, no-card options) + Free-LLM Router: all of them behind one OpenAI/Anthropic-compatible endpoint with instant failover. Run Claude Code, Codex, Cursor, Aider on free models. Gemini, Groq, Mistral, DeepSeek, Qwen & more. Synced daily.",
   "homepage": "https://free-llm.com",
-  "stars": 1150,
-  "forks": 152,
-  "open_issues": 6,
+  "stars": 1162,
+  "forks": 154,
+  "open_issues": 0,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,16 +34,16 @@
     "qwen"
   ],
   "created_at": "2026-02-13T14:11:27Z",
-  "updated_at": "2026-11-27T08:35:56Z",
-  "pushed_at": "2026-11-27T03:00:06Z",
+  "updated_at": "2026-11-28T12:52:54Z",
+  "pushed_at": "2026-11-28T12:48:35Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 286,
+  "age_days": 287,
   "days_since_push": 0,
   "health_score": 59,
   "health_components": {
-    "popularity": 61.2,
+    "popularity": 61.3,
     "momentum": 11.0,
     "maintenance": 100.0,
     "documentation": 80.0,
@@ -54,7 +54,7 @@
     "stars_gained": 66,
     "days_span": 5,
     "stars_per_day": 13.2,
-    "lifetime_stars_per_day": 4.02,
+    "lifetime_stars_per_day": 4.05,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -182,10 +182,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-27T13:53:59+00:00",
+  "fetched_at": "2026-11-28T13:01:16+00:00",
   "categories": [
     "billing",
-    "desktop-ui",
+    "mcp",
     "model-routing-2"
   ],
   "primary_category": "billing",

@@ -6,7 +6,7 @@
   "url": "https://github.com/alirezarezvani/claude-code-tresor",
   "description": "A world-class collection of Claude Code utilities: autonomous skills, expert agents, slash commands, and prompts that supercharge your development workflow",
   "homepage": "https://alirezarezvani.com",
-  "stars": 789,
+  "stars": 790,
   "forks": 167,
   "open_issues": 6,
   "language": "Shell",
@@ -21,16 +21,16 @@
     "claude-code"
   ],
   "created_at": "2025-09-16T09:35:02Z",
-  "updated_at": "2026-11-25T20:54:18Z",
+  "updated_at": "2026-11-27T19:52:31Z",
   "pushed_at": "2026-11-10T16:18:02Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 437,
-  "days_since_push": 16,
+  "age_days": 438,
+  "days_since_push": 17,
   "health_score": 50,
   "health_components": {
-    "popularity": 57.9,
+    "popularity": 58.0,
     "momentum": 0.2,
     "maintenance": 92.0,
     "documentation": 75.0,
@@ -41,7 +41,7 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 1.81,
+    "lifetime_stars_per_day": 1.8,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -135,7 +135,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-27T13:54:07+00:00",
+  "fetched_at": "2026-11-28T13:01:22+00:00",
   "categories": [
     "failover"
   ],

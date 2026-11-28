@@ -6,9 +6,9 @@
   "url": "https://github.com/Vincentwei1021/video-shotcraft",
   "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
   "homepage": "https://vincentwei1021.github.io/video-shotcraft/",
-  "stars": 23039,
-  "forks": 2106,
-  "open_issues": 12,
+  "stars": 23220,
+  "forks": 2114,
+  "open_issues": 4,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -28,16 +28,16 @@
     "video-production"
   ],
   "created_at": "2026-07-19T11:44:41Z",
-  "updated_at": "2026-11-27T13:48:27Z",
-  "pushed_at": "2026-11-25T10:01:07Z",
+  "updated_at": "2026-11-28T12:59:36Z",
+  "pushed_at": "2026-11-27T18:23:26Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 131,
-  "days_since_push": 2,
+  "age_days": 132,
+  "days_since_push": 0,
   "health_score": 86,
   "health_components": {
-    "popularity": 87.2,
+    "popularity": 87.3,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 56.0,
@@ -45,16 +45,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 992,
+    "stars_gained": 990,
     "days_span": 5,
-    "stars_per_day": 198.4,
-    "lifetime_stars_per_day": 175.87,
+    "stars_per_day": 198.0,
+    "lifetime_stars_per_day": 175.91,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "Vincentwei1021/video-shotcraft",
-    "readme_chars": 19155,
+    "readme_chars": 19180,
     "capabilities": [
       "cross-agent-support"
     ],
@@ -101,7 +101,7 @@
       "Claude Code",
       "Codex"
     ],
-    "summary_en": "English | 中文 | 繁體中文 | 日本語 | Русский",
+    "summary_en": "English | 中文 | 繁體中文 | 日本語 | Русский | Türkçe",
     "summary_zh": "",
     "install_hint": "npx skills add Vincentwei1021/video-shotcraft",
     "source": "raw:HEAD/README.md",
@@ -109,14 +109,14 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.253
+      "external_link_ratio": 1.251
     },
     "highlights": [
       "2026-08 · JianYing (CapCut CN) export.",
       "2026-09 · Motion Workbench. Keep editing the delivered film in a CapCut-style browser editor.",
       "2026-08 · video-talkcraft, the narration-video"
     ],
-    "summary_zh_native": "English | 中文 | 繁體中文 | 日本語 | Русский",
+    "summary_zh_native": "English | 中文 | 繁體中文 | 日本語 | Русский | Türkçe",
     "highlights_zh": [
       "并发上限：低核机器上 remotion still/render 会报 \"Maximum for --concurrency is 2\"。",
       "CDN 访问不了：remotion.media 访问不了时（国内常见），headless-shell 自动下载会失败。",
@@ -129,11 +129,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-27T13:52:47+00:00",
+  "fetched_at": "2026-11-28T13:00:31+00:00",
   "categories": [
-    "sessions-memory"
+    "teams-self-hosting"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "teams-self-hosting",
   "lifecycle": {
     "state": "active",
     "note_en": "",

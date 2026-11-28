@@ -6,8 +6,8 @@
   "url": "https://github.com/aipoch/open-science",
   "description": "The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP tools and connectors, Python/R execution and traceable artifacts for reproducible research on macOS, Windows and Linux.",
   "homepage": "https://aipoch.com/open-science",
-  "stars": 5583,
-  "forks": 560,
+  "stars": 5591,
+  "forks": 561,
   "open_issues": 42,
   "language": "TypeScript",
   "license": "Apache-2.0",
@@ -34,33 +34,33 @@
     "scientific-research"
   ],
   "created_at": "2026-07-03T02:50:10Z",
-  "updated_at": "2026-11-27T09:46:23Z",
-  "pushed_at": "2026-11-27T10:16:29Z",
+  "updated_at": "2026-11-28T11:06:50Z",
+  "pushed_at": "2026-11-28T11:07:34Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 147,
+  "age_days": 148,
   "days_since_push": 0,
   "health_score": 66,
   "health_components": {
     "popularity": 74.9,
-    "momentum": 4.0,
+    "momentum": 3.7,
     "maintenance": 100.0,
     "documentation": 76.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 24,
+    "stars_gained": 22,
     "days_span": 5,
-    "stars_per_day": 4.8,
-    "lifetime_stars_per_day": 37.98,
+    "stars_per_day": 4.4,
+    "lifetime_stars_per_day": 37.78,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "aipoch/open-science",
-    "readme_chars": 32785,
+    "readme_chars": 33055,
     "capabilities": [
       "billing-metering",
       "session-persistence",
@@ -74,7 +74,7 @@
     "capability_evidence": {
       "billing-metering": "Why does the model connection test fail? A: Check the API Key for missing characters or spaces, verify the Base URL and region, use the provider's exact model ID, and confirm network access and account balance.",
       "session-persistence": ", vLLM) join the provider catalog.",
-      "skills-plugins": "resources, and permissions yourself; cloud jobs may incur charges.",
+      "skills-plugins": ", resources, and permissions yourself; cloud jobs may incur charges.",
       "mcp-support": "this README illustrate the workflow.",
       "security-isolation": "",
       "gui-desktop": "figure or table back to its inputs.",
@@ -148,7 +148,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.732
+      "external_link_ratio": 0.756
     },
     "highlights": [
       "Automation · CLI · Node.js SDK · Connect an MCP client",
@@ -163,13 +163,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-27T13:53:04+00:00",
+  "fetched_at": "2026-11-28T13:00:41+00:00",
   "categories": [
-    "billing-2",
     "desktop-ui",
+    "mcp",
     "sessions-memory"
   ],
-  "primary_category": "billing-2",
+  "primary_category": "mcp",
   "lifecycle": {
     "state": "active",
     "note_en": "",

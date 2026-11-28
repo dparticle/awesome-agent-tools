@@ -12,23 +12,25 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 3,082 |
-| Star velocity | 38.4/day (history basis, 5d span) |
-| Health score | 62/100 |
+| Stars | 3,096 |
+| Star velocity | 26.8/day (history basis, 5d span) |
+| Health score | 60/100 |
 | Documentation | 74/100 |
-| Tier | ✅ Recommended |
+| Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | NOASSERTION |
 | Language | Go |
 | Created | 2026-08-08 |
-| Last push | 2026-11-27 (0 days ago) |
-| Analyzed README | 78,936 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-28 (0 days ago) |
+| Analyzed README | 80,376 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Automatic failover
 
-> a repetition of F, R, and A.** It adds important information the first three fields do not cover and that affects understanding or engineering correctness, for example:
+### Multi-agent orchestration
+
+> cognitionreceipt at that point only means this session has not read the complete index through aocioverview yet—it is not an error.
 
 ### Model / provider routing
 
@@ -92,7 +94,7 @@ Score **74/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 69.8 |
-| momentum | 32.0 |
+| momentum | 22.3 |
 | maintenance | 100.0 |
 | documentation | 74.0 |
 | accessibility | 27.0 |

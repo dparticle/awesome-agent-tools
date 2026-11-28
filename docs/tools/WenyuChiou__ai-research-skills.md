@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 702 |
-| Star velocity | 2.8/day (history basis, 5d span) |
+| Stars | 704 |
+| Star velocity | 2.6/day (history basis, 5d span) |
 | Health score | 56/100 |
 | Documentation | 66/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Python |
 | Created | 2026-04-25 |
-| Last push | 2026-11-27 (0 days ago) |
-| Analyzed README | 31,463 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-28 (0 days ago) |
+| Analyzed README | 32,554 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -36,7 +36,7 @@
 
 ### MCP support
 
-> — research-hub adapts to whichever subset
+> tools are optional** — research-hub
 
 ### GUI / desktop app
 
@@ -48,18 +48,18 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 22/100)
+- **Difficulty:** 🟢 Easy (friction score 28/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `pip install research-hub-pipeline`
+- **Quickest install:** `pip install research-hub-pipeline    # >=1.3.0 for `open` (upgrade with -U if already installed)`
 
 **Signals that make it easy:** pip install, native installer / package
 
 **Signals that add work:** git clone (build from source)
 
-**Configuration required:** server/reverse-proxy setup
+**Configuration required:** database dependency, server/reverse-proxy setup
 
-*Easy. install via pip install, native installer / package; needs git clone (build from source); configure server/reverse-proxy setup*
+*Easy. install via pip install, native installer / package; needs git clone (build from source); configure database dependency, server/reverse-proxy setup*
 
 ## Documentation quality
 
@@ -82,11 +82,11 @@ Score **66/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 56.9 |
-| momentum | 2.3 |
+| popularity | 57.0 |
+| momentum | 2.2 |
 | maintenance | 100.0 |
 | documentation | 66.0 |
-| accessibility | 78.0 |
+| accessibility | 72.0 |
 
 ---
 

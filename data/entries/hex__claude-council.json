@@ -6,7 +6,7 @@
   "url": "https://github.com/hex/claude-council",
   "description": "Claude Code plugin that asks several AI coding agents the same question and shows their answers side by side. Gemini, OpenAI, Grok, Perplexity, Kimi and any model OpenRouter routes to over API; codex, antigravity, grok, kimi and cursor CLIs on subscription auth; ollama locally. Codex specialists take coding tasks on their own branch (experimental).",
   "homepage": "",
-  "stars": 966,
+  "stars": 967,
   "forks": 110,
   "open_issues": 0,
   "language": "Shell",
@@ -31,27 +31,27 @@
     "tmux"
   ],
   "created_at": "2025-12-17T20:05:12Z",
-  "updated_at": "2026-11-26T21:58:53Z",
+  "updated_at": "2026-11-27T23:21:46Z",
   "pushed_at": "2026-11-17T12:40:52Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 344,
-  "days_since_push": 10,
+  "age_days": 345,
+  "days_since_push": 11,
   "health_score": 49,
   "health_components": {
     "popularity": 59.7,
-    "momentum": 2.0,
+    "momentum": 1.5,
     "maintenance": 92.0,
     "documentation": 51.0,
     "accessibility": 47.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 12,
+    "stars_gained": 9,
     "days_span": 5,
-    "stars_per_day": 2.4,
-    "lifetime_stars_per_day": 2.81,
+    "stars_per_day": 1.8,
+    "lifetime_stars_per_day": 2.8,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -156,7 +156,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-27T13:54:03+00:00",
+  "fetched_at": "2026-11-28T13:01:19+00:00",
   "categories": [
     "desktop-ui",
     "model-routing",

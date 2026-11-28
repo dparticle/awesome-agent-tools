@@ -6,9 +6,9 @@
   "url": "https://github.com/makecindy/cindy",
   "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
   "homepage": "https://cindy.app",
-  "stars": 10727,
-  "forks": 1374,
-  "open_issues": 4127,
+  "stars": 10746,
+  "forks": 1382,
+  "open_issues": 4160,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -27,33 +27,33 @@
     "windows"
   ],
   "created_at": "2026-07-22T17:49:34Z",
-  "updated_at": "2026-11-27T13:48:17Z",
-  "pushed_at": "2026-11-27T13:47:12Z",
+  "updated_at": "2026-11-28T12:58:17Z",
+  "pushed_at": "2026-11-28T12:59:41Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 127,
+  "age_days": 128,
   "days_since_push": 0,
-  "health_score": 69,
+  "health_score": 66,
   "health_components": {
     "popularity": 80.6,
-    "momentum": 57.2,
+    "momentum": 44.8,
     "maintenance": 100.0,
     "documentation": 55.0,
     "accessibility": 35.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 343,
+    "stars_gained": 269,
     "days_span": 5,
-    "stars_per_day": 68.6,
-    "lifetime_stars_per_day": 84.46,
+    "stars_per_day": 53.8,
+    "lifetime_stars_per_day": 83.95,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "makecindy/cindy",
-    "readme_chars": 16932,
+    "readme_chars": 17046,
     "capabilities": [
       "multi-account-switching",
       "remote-control",
@@ -145,7 +145,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.295
+      "external_link_ratio": 0.293
     },
     "highlights": [
       "Mobile does not initialize the SDK without injected TapDB configuration"
@@ -164,13 +164,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-27T13:52:55+00:00",
+  "fetched_at": "2026-11-28T13:00:35+00:00",
   "categories": [
-    "analytics",
     "billing",
-    "mobile"
+    "mobile",
+    "voice"
   ],
-  "primary_category": "analytics",
+  "primary_category": "billing",
   "lifecycle": {
     "state": "active",
     "note_en": "",

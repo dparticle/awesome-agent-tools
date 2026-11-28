@@ -18,21 +18,21 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 266,
-  "days_since_push": 41,
+  "age_days": 267,
+  "days_since_push": 42,
   "health_score": 41,
   "health_components": {
     "popularity": 50.2,
-    "momentum": 0.3,
+    "momentum": 0.0,
     "maintenance": 78.0,
     "documentation": 32.0,
     "accessibility": 50.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 0,
     "days_span": 5,
-    "stars_per_day": 0.4,
+    "stars_per_day": 0.0,
     "lifetime_stars_per_day": 1.21,
     "basis": "history",
     "is_fast_riser": false
@@ -117,22 +117,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-27T13:54:43+00:00",
+  "fetched_at": "2026-11-28T13:01:42+00:00",
   "categories": [
     "failover"
   ],
   "primary_category": "failover",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by WenyuChiou/ai-research-skills: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 WenyuChiou/ai-research-skills 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "WenyuChiou/ai-research-skills",
+    "note_en": "Superseded by abubakarsiddik31/claude-skills-collection: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 abubakarsiddik31/claude-skills-collection 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "abubakarsiddik31/claude-skills-collection",
     "challenger": "",
     "supersede": {
       "incumbent": "jtydhr88/comfyui-custom-node-skills",
-      "challenger": "wenyuchiou/ai-research-skills",
+      "challenger": "abubakarsiddik31/claude-skills-collection",
       "incumbent_name": "jtydhr88/comfyui-custom-node-skills",
-      "challenger_name": "WenyuChiou/ai-research-skills",
+      "challenger_name": "abubakarsiddik31/claude-skills-collection",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -143,15 +143,15 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 2.173,
-      "momentum_ratio": 7.0,
-      "setup_delta": -28,
-      "dominance": 0.927,
+      "star_ratio": 3.526,
+      "momentum_ratio": 16.0,
+      "setup_delta": -4,
+      "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "2.17x the stars (702 vs 323)",
-        "7.00x the star velocity (2.8/day vs 0.4/day)",
-        "no harder to set up (22 vs 50 friction)"
+        "3.53x the stars (1,139 vs 323)",
+        "16.00x the star velocity (0.8/day vs 0.0/day)",
+        "no harder to set up (46 vs 50 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -162,16 +162,22 @@
           "skills-plugins"
         ],
         "challenger_capabilities": [
+          "agent-runtime",
+          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
+          "memory-context",
+          "mobile-access",
           "multi-agent-orchestration",
-          "skills-plugins"
+          "notifications",
+          "skills-plugins",
+          "worktree-isolation"
         ],
         "incumbent_health": 41,
-        "challenger_health": 56,
+        "challenger_health": 54,
         "incumbent_setup_score": 50,
-        "challenger_setup_score": 22
+        "challenger_setup_score": 46
       }
     }
   }

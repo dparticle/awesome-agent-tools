@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 6,239 |
-| Star velocity | 68.6/day (lifetime basis, 91d span) |
+| Stars | 6,238 |
+| Star velocity | 67.8/day (lifetime basis, 92d span) |
 | Health score | 76/100 |
 | Documentation | 69/100 |
 | Tier | ✅ Recommended |
@@ -21,10 +21,14 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-08-28 |
-| Last push | 2026-11-27 (0 days ago) |
-| Analyzed README | 41,365 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-28 (0 days ago) |
+| Analyzed README | 42,523 chars from `raw:HEAD/README.md` |
 
 ## What it solves
+
+### Mobile access
+
+> Free Live App (No Sign-Up Required)
 
 ### Model / provider routing
 
@@ -38,6 +42,10 @@
 
 > a single line of code or JSON unless you want to.
 
+### GUI / desktop app
+
+> mpare Tools • Free Cloud Sync • Developer Quickstarts • Docs
+
 ### Cross-agent support
 
 > Mentions Copilot, Cursor
@@ -49,7 +57,7 @@
 - **Non-programmer friendly:** no
 - **Quickest install:** `npm install @jantt/react @jantt/core`
 
-**Signals that make it easy:** npx one-liner, pip install, global npm install
+**Signals that make it easy:** npx one-liner, pip install, global npm install, native installer / package
 
 **Signals that add work:** git clone (build from source), npm install/build
 
@@ -79,7 +87,7 @@ Score **69/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 75.9 |
-| momentum | 57.1 |
+| momentum | 56.5 |
 | maintenance | 100.0 |
 | documentation | 69.0 |
 | accessibility | 87.0 |

@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 734 |
-| Star velocity | 0.8/day (history basis, 5d span) |
+| Star velocity | 0.2/day (history basis, 5d span) |
 | Health score | 50/100 |
 | Documentation | 59/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Python |
 | Created | 2025-12-26 |
-| Last push | 2026-11-26 (1 days ago) |
+| Last push | 2026-11-28 (0 days ago) |
 | Analyzed README | 15,909 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -66,7 +66,7 @@ Score **59/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 57.3 |
-| momentum | 0.7 |
+| momentum | 0.2 |
 | maintenance | 100.0 |
 | documentation | 59.0 |
 | accessibility | 37.0 |

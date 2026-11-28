@@ -39,22 +39,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 291,
-  "days_since_push": 25,
+  "age_days": 292,
+  "days_since_push": 26,
   "health_score": 49,
   "health_components": {
     "popularity": 53.8,
-    "momentum": 0.5,
+    "momentum": 0.3,
     "maintenance": 92.0,
     "documentation": 61.0,
     "accessibility": 49.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
+    "stars_gained": 2,
     "days_span": 5,
-    "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 1.69,
+    "stars_per_day": 0.4,
+    "lifetime_stars_per_day": 1.68,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -135,7 +135,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-27T13:54:26+00:00",
+  "fetched_at": "2026-11-28T13:01:32+00:00",
   "categories": [
     "failover",
     "sessions-memory"
@@ -143,18 +143,18 @@
   "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by hoangsonww/Claude-Code-Agent-Monitor: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 hoangsonww/Claude-Code-Agent-Monitor 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "hoangsonww/Claude-Code-Agent-Monitor",
+    "note_en": "Superseded by hex/claude-council: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 hex/claude-council 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "hex/claude-council",
     "challenger": "",
     "supersede": {
       "incumbent": "josstei/maestro-orchestrate",
-      "challenger": "hoangsonww/claude-code-agent-monitor",
+      "challenger": "hex/claude-council",
       "incumbent_name": "josstei/maestro-orchestrate",
-      "challenger_name": "hoangsonww/Claude-Code-Agent-Monitor",
+      "challenger_name": "hex/claude-council",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "high",
+      "confidence": "medium",
       "coverage": 1.0,
       "covered": [
         "cross-agent-support",
@@ -162,15 +162,15 @@
         "multi-agent-orchestration",
         "session-persistence"
       ],
-      "star_ratio": 2.476,
-      "momentum_ratio": 6.667,
-      "setup_delta": -21,
-      "dominance": 0.956,
+      "star_ratio": 1.965,
+      "momentum_ratio": 4.5,
+      "setup_delta": 2,
+      "dominance": 0.881,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "2.48x the stars (1,218 vs 492)",
-        "6.67x the star velocity (4.0/day vs 0.6/day)",
-        "no harder to set up (30 vs 51 friction)"
+        "1.97x the stars (967 vs 492)",
+        "4.50x the star velocity (1.8/day vs 0.4/day)",
+        "slightly heavier setup (+2 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -185,15 +185,15 @@
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
+          "memory-context",
+          "model-routing",
           "multi-agent-orchestration",
-          "notifications",
-          "session-persistence",
-          "skills-plugins"
+          "session-persistence"
         ],
         "incumbent_health": 49,
-        "challenger_health": 56,
+        "challenger_health": 49,
         "incumbent_setup_score": 51,
-        "challenger_setup_score": 30
+        "challenger_setup_score": 53
       }
     }
   }

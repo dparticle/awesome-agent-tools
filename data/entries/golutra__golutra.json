@@ -8,7 +8,7 @@
   "homepage": "https://www.golutra.com",
   "stars": 3889,
   "forks": 444,
-  "open_issues": 46,
+  "open_issues": 47,
   "language": "Rust",
   "license": "NOASSERTION",
   "topics": [
@@ -39,22 +39,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 285,
-  "days_since_push": 8,
+  "age_days": 286,
+  "days_since_push": 9,
   "health_score": 54,
   "health_components": {
     "popularity": 71.8,
-    "momentum": 2.0,
+    "momentum": 1.7,
     "maintenance": 92.0,
     "documentation": 29.0,
     "accessibility": 86.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 12,
+    "stars_gained": 10,
     "days_span": 5,
-    "stars_per_day": 2.4,
-    "lifetime_stars_per_day": 13.65,
+    "stars_per_day": 2.0,
+    "lifetime_stars_per_day": 13.6,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -160,13 +160,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-27T13:53:40+00:00",
+  "fetched_at": "2026-11-28T13:01:04+00:00",
   "categories": [
+    "desktop-ui",
     "mobile",
-    "parallelism",
     "sessions-memory"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "active",
     "note_en": "",

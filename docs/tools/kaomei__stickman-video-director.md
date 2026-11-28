@@ -12,19 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 8,660 |
-| Star velocity | 248.6/day (history basis, 5d span) |
+| Stars | 8,816 |
+| Star velocity | 243.4/day (history basis, 5d span) |
 | Health score | 88/100 |
 | Documentation | 73/100 |
 | Tier | 🏆 Flagship |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-08-03 |
-| Last push | 2026-11-27 (0 days ago) |
-| Analyzed README | 57,509 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)** — Superseded by milind-soni/OpenMausBot: covers 100% of capabilities (6/6).
+| Last push | 2026-11-28 (0 days ago) |
+| Analyzed README | 59,092 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -79,7 +77,7 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 78.8 |
+| popularity | 78.9 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 73.0 |

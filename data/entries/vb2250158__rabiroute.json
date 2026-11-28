@@ -7,8 +7,8 @@
   "description": "Self-hosted gateway that bridges QQ, WeChat/WeCom and Feishu chat to your existing Codex or agent task — remote control from your phone, schedules and role context. | 自托管 AI 消息网关：把 QQ、微信、飞书接到你已有的 Codex / Agent 任务，支持手机远程、定时任务和角色上下文。",
   "homepage": "https://vb2250158.github.io/RabiRoute/",
   "stars": 494,
-  "forks": 1,
-  "open_issues": 0,
+  "forks": 2,
+  "open_issues": 1,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -35,11 +35,11 @@
   ],
   "created_at": "2026-06-01T09:40:16Z",
   "updated_at": "2026-11-25T12:08:17Z",
-  "pushed_at": "2026-11-27T05:57:51Z",
+  "pushed_at": "2026-11-28T12:26:00Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 179,
+  "age_days": 180,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
@@ -54,13 +54,13 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 2.76,
+    "lifetime_stars_per_day": 2.74,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "vb2250158/RabiRoute",
-    "readme_chars": 13480,
+    "readme_chars": 13478,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -74,7 +74,7 @@
       "remote-control": "",
       "mobile-access": "",
       "mcp-support": "### One directory, not a fixed API",
-      "self-hosted": "esktop automation to Agents",
+      "self-hosted": "desktop automation to Agents",
       "gui-desktop": "ersonal Weixin is an experimental prototype, and Feishu is implemented but still waiting on real-credential acceptance.",
       "notifications": "o continue a desktop agent task from your phone or from a chat app",
       "cross-agent-support": "Mentions Codex, Copilot"
@@ -152,78 +152,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-27T13:54:25+00:00",
+  "fetched_at": "2026-11-28T13:01:32+00:00",
   "categories": [
     "desktop-ui",
     "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by greenfield-inc/Pane: covers 100% of capabilities (7/7).",
-    "note_zh": "已被 greenfield-inc/Pane 取代：covers 100% of capabilities (7/7)。",
-    "superseded_by": "greenfield-inc/Pane",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "vb2250158/rabiroute",
-      "challenger": "greenfield-inc/pane",
-      "incumbent_name": "vb2250158/RabiRoute",
-      "challenger_name": "greenfield-inc/Pane",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "cross-agent-support",
-        "gui-desktop",
-        "mcp-support",
-        "mobile-access",
-        "notifications",
-        "remote-control",
-        "self-hosted"
-      ],
-      "star_ratio": 1.387,
-      "momentum_ratio": 14.0,
-      "setup_delta": 11,
-      "dominance": 0.769,
-      "reasons": [
-        "covers 100% of capabilities (7/7)",
-        "1.39x the stars (685 vs 494)",
-        "14.00x the star velocity (2.8/day vs 0.2/day)",
-        "slightly heavier setup (+11 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "mobile-access",
-          "notifications",
-          "remote-control",
-          "self-hosted"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "parallel-execution",
-          "remote-control",
-          "self-hosted",
-          "session-persistence",
-          "voice-input",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 56,
-        "challenger_health": 56,
-        "incumbent_setup_score": 18,
-        "challenger_setup_score": 29
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

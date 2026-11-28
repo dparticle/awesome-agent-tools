@@ -6,9 +6,9 @@
   "url": "https://github.com/superdesigndev/treg",
   "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
   "homepage": "https://treg.to",
-  "stars": 9695,
-  "forks": 1001,
-  "open_issues": 426,
+  "stars": 9840,
+  "forks": 1024,
+  "open_issues": 430,
   "language": "Python",
   "license": "NOASSERTION",
   "topics": [
@@ -25,8 +25,8 @@
     "secrets"
   ],
   "created_at": "2026-07-15T13:38:07Z",
-  "updated_at": "2026-11-27T13:52:03Z",
-  "pushed_at": "2026-11-27T13:49:20Z",
+  "updated_at": "2026-11-28T12:58:38Z",
+  "pushed_at": "2026-11-28T12:42:35Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
@@ -34,7 +34,7 @@
   "days_since_push": 0,
   "health_score": 87,
   "health_components": {
-    "popularity": 79.7,
+    "popularity": 79.9,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 72.0,
@@ -42,16 +42,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 971,
+    "stars_gained": 1057,
     "days_span": 5,
-    "stars_per_day": 194.2,
-    "lifetime_stars_per_day": 71.81,
+    "stars_per_day": 211.4,
+    "lifetime_stars_per_day": 72.89,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "superdesigndev/treg",
-    "readme_chars": 36195,
+    "readme_chars": 36767,
     "capabilities": [
       "auto-failover",
       "model-routing",
@@ -65,7 +65,7 @@
     "capability_evidence": {
       "auto-failover": "reads credentials has TREGKMSKEYID",
       "model-routing": "# Treg (OpenRouter for Tools)",
-      "billing-metering": "e code to third parties as a competing hosted/managed registry service without written",
+      "billing-metering": "e the code to third parties as a competing hosted/managed registry service without written",
       "skills-plugins": "e treg skill and treg's tools with no token and no configuration.",
       "mcp-support": "team has shared: treg tool ls · check credential health: treg health.",
       "security-isolation": "resolves the tool by host, injects the credential, and relays everything else faithfully",
@@ -140,7 +140,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.332
+      "external_link_ratio": 0.326
     },
     "highlights": [
       "The API — everything the CLI does is plain HTTP; interactive OpenAPI docs live at /docs.",
@@ -156,9 +156,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-27T13:52:57+00:00",
+  "fetched_at": "2026-11-28T13:00:36+00:00",
   "categories": [
-    "failover",
+    "mcp",
     "model-routing-2",
     "teams-self-hosting"
   ],

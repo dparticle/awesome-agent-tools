@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,950 |
+| Stars | 2,959 |
 | Star velocity | 6.0/day (history basis, 5d span) |
 | Health score | 58/100 |
 | Documentation | 69/100 |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Python |
 | Created | 2026-02-09 |
-| Last push | 2026-11-27 (0 days ago) |
+| Last push | 2026-11-27 (1 days ago) |
 | Analyzed README | 30,097 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [TencentCloud/Octop](https://github.com/TencentCloud/Octop)** — Superseded by TencentCloud/Octop: covers 100% of capabilities (7/7).

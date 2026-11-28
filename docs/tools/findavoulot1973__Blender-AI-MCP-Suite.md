@@ -17,14 +17,12 @@
 | Health score | 49/100 |
 | Documentation | 47/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | n/a |
 | Created | 2026-11-12 |
 | Last push | 2026-11-15 (12 days ago) |
 | Analyzed README | 8,638 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain)** — Superseded by huytieu/COG-second-brain: covers 100% of capabilities (4/4).
 
 ## What it solves
 

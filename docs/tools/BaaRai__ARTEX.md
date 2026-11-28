@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 23,005 |
-| Star velocity | 1471.0/day (history basis, 5d span) |
+| Stars | 24,118 |
+| Star velocity | 1395.8/day (history basis, 5d span) |
 | Health score | 83/100 |
 | Documentation | 73/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | AGPL-3.0 |
 | Language | Go |
 | Created | 2026-10-08 |
-| Last push | 2026-11-27 (0 days ago) |
-| Analyzed README | 48,958 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-28 (0 days ago) |
+| Analyzed README | 56,603 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,7 +32,7 @@
 
 ### Multi-agent orchestration
 
-> lncheck and run ./scripts/verify.sh --security (CI runs this on every push and pull request)
+> check and run ./scripts/verify.sh --security (CI runs this on every push and pull request)
 
 ### Model / provider routing
 
@@ -50,7 +50,7 @@
 
 ### MCP support
 
-> tible relays and keyless Ollama;
+> y ARTEX's recording CA SPKI pin rather
 
 ### Security & isolation
 
@@ -58,7 +58,7 @@
 
 ### Self-hostable
 
-> und to the assets and HTTP traffic that prove it.
+> HTTP traffic that prove it.
 
 ### GUI / desktop app
 
@@ -66,7 +66,7 @@
 
 ### Notifications
 
-> optionally the data directory) with
+> abilities privately through GitHub Security Advisories; see
 
 ## Setup reality check
 
@@ -79,7 +79,7 @@
 
 **Signals that add work:** docker compose up, docker run, git clone (build from source), npm install/build, go build
 
-**Configuration required:** environment variables, API key configuration, config.json/yaml/toml, sign-in required, database dependency, database migration, server/reverse-proxy setup
+**Configuration required:** environment variables, API key configuration, config.json/yaml/toml, config file, sign-in required, database dependency, database migration, server/reverse-proxy setup
 
 *Involved setup. install via Homebrew install; needs docker compose up, docker run; configure environment variables, API key configuration; one-click setup*
 
@@ -104,7 +104,7 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 87.2 |
+| popularity | 87.6 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 73.0 |

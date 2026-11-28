@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Rust |
 | Created | 2026-01-14 |
-| Last push | 2026-11-18 (9 days ago) |
+| Last push | 2026-11-18 (10 days ago) |
 | Analyzed README | 11,833 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [yetone/magpie](https://github.com/yetone/magpie)** — Superseded by yetone/magpie: covers 100% of capabilities (4/4).

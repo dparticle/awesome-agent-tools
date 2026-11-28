@@ -7,8 +7,8 @@
   "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
   "homepage": "https://futureagi.com",
   "stars": 2301,
-  "forks": 725,
-  "open_issues": 905,
+  "forks": 728,
+  "open_issues": 932,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,27 +34,27 @@
     "tracing"
   ],
   "created_at": "2026-04-23T14:11:31Z",
-  "updated_at": "2026-11-27T06:46:22Z",
-  "pushed_at": "2026-11-27T13:47:52Z",
+  "updated_at": "2026-11-27T23:34:07Z",
+  "pushed_at": "2026-11-28T12:58:46Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 217,
+  "age_days": 218,
   "days_since_push": 0,
   "health_score": 59,
   "health_components": {
     "popularity": 67.2,
-    "momentum": 2.5,
+    "momentum": 2.2,
     "maintenance": 100.0,
     "documentation": 82.0,
     "accessibility": 55.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 15,
+    "stars_gained": 13,
     "days_span": 5,
-    "stars_per_day": 3.0,
-    "lifetime_stars_per_day": 10.6,
+    "stars_per_day": 2.6,
+    "lifetime_stars_per_day": 10.56,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -152,9 +152,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-27T13:53:46+00:00",
+  "fetched_at": "2026-11-28T13:01:08+00:00",
   "categories": [
-    "desktop-ui",
+    "mcp",
     "sessions-memory",
     "teams-self-hosting"
   ],
@@ -182,14 +182,14 @@
         "memory-context",
         "self-hosted"
       ],
-      "star_ratio": 5.467,
-      "momentum_ratio": 16.4,
+      "star_ratio": 5.482,
+      "momentum_ratio": 14.923,
       "setup_delta": -13,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "5.47x the stars (12,580 vs 2,301)",
-        "16.40x the star velocity (49.2/day vs 3.0/day)",
+        "5.48x the stars (12,613 vs 2,301)",
+        "14.92x the star velocity (38.8/day vs 2.6/day)",
         "no harder to set up (32 vs 45 friction)"
       ],
       "reasons_zh": [],
@@ -220,7 +220,7 @@
           "worktree-isolation"
         ],
         "incumbent_health": 59,
-        "challenger_health": 74,
+        "challenger_health": 72,
         "incumbent_setup_score": 45,
         "challenger_setup_score": 32
       }

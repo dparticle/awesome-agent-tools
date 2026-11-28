@@ -6,7 +6,7 @@
   "url": "https://github.com/Othmane-Khadri/YALC-the-GTM-operating-system",
   "description": "YALC 1.0, the open-source Clay alternative. MIT, CLI-first, self-hosted, runs in Claude Code. Yalc today is an intelligent orchestration layer that runs pre configured GTM agents on your existing tech stack (CRM, sequencer and call recorder) → yalc.ai",
   "homepage": "https://www.yalc.ai",
-  "stars": 331,
+  "stars": 332,
   "forks": 89,
   "open_issues": 10,
   "language": "TypeScript",
@@ -22,26 +22,26 @@
     "typescript"
   ],
   "created_at": "2026-01-04T10:21:22Z",
-  "updated_at": "2026-11-24T11:16:57Z",
+  "updated_at": "2026-11-28T08:09:58Z",
   "pushed_at": "2026-08-20T16:57:19Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 327,
-  "days_since_push": 98,
+  "age_days": 328,
+  "days_since_push": 99,
   "health_score": 41,
   "health_components": {
     "popularity": 50.4,
-    "momentum": 0.2,
+    "momentum": 0.3,
     "maintenance": 55.0,
     "documentation": 73.0,
     "accessibility": 36.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 2,
     "days_span": 5,
-    "stars_per_day": 0.2,
+    "stars_per_day": 0.4,
     "lifetime_stars_per_day": 1.01,
     "basis": "history",
     "is_fast_riser": false
@@ -144,11 +144,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-27T13:54:42+00:00",
+  "fetched_at": "2026-11-28T13:01:42+00:00",
   "categories": [
-    "failover"
+    "failover",
+    "mcp"
   ],
-  "primary_category": "failover",
+  "primary_category": "mcp",
   "lifecycle": {
     "state": "active",
     "note_en": "",

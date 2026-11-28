@@ -2,7 +2,7 @@
 
 # skyelan1999/aide
 
-> 连接本地或 SSH 项目，用自选模型理解资料、编写与修改文件、调用工具、检查结果。文件提案、审批、执行回执和运行轨迹围绕同一个任务保存。
+> aide.
 
 [Repository](https://github.com/skyelan1999/aide) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 326 |
-| Star velocity | 5.0/day (lifetime basis, 65d span) |
+| Stars | 347 |
+| Star velocity | 5.3/day (lifetime basis, 66d span) |
 | Health score | 50/100 |
 | Documentation | 58/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Go |
 | Created | 2026-09-23 |
-| Last push | 2026-11-26 (0 days ago) |
-| Analyzed README | 4,541 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-28 (0 days ago) |
+| Analyzed README | 4,562 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -34,7 +34,7 @@
 
 ### Security & isolation
 
-> /可写控制、Markdown 编辑与历史、可解析文档和图片附件
+> ### AI + IDE：把项目、模型、工具与执行过程放进同一个工作台。
 
 ### Self-hostable
 
@@ -71,8 +71,8 @@ Score **58/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 50.3 |
-| momentum | 4.2 |
+| popularity | 50.8 |
+| momentum | 4.4 |
 | maintenance | 100.0 |
 | documentation | 58.0 |
 | accessibility | 43.0 |

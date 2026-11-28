@@ -6,36 +6,36 @@
   "url": "https://github.com/tamaratran/fast-jev-compaction",
   "description": "Claude Code plugin that replaces the compaction summary with Jev decisions: every tool call and result is scored in one fast request, stale ones are dropped or truncated, everything kept stays verbatim.",
   "homepage": "",
-  "stars": 8032,
-  "forks": 593,
+  "stars": 8033,
+  "forks": 594,
   "open_issues": 123,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
   "created_at": "2026-09-17T05:57:20Z",
-  "updated_at": "2026-11-27T09:09:21Z",
+  "updated_at": "2026-11-28T02:53:35Z",
   "pushed_at": "2026-09-18T04:45:31Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 71,
-  "days_since_push": 70,
+  "age_days": 72,
+  "days_since_push": 71,
   "health_score": 49,
   "health_components": {
     "popularity": 78.1,
-    "momentum": 4.0,
+    "momentum": 3.0,
     "maintenance": 78.0,
     "documentation": 30.0,
     "accessibility": 49.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 24,
+    "stars_gained": 18,
     "days_span": 5,
-    "stars_per_day": 4.8,
-    "lifetime_stars_per_day": 113.13,
+    "stars_per_day": 3.6,
+    "lifetime_stars_per_day": 111.57,
     "basis": "history",
-    "is_fast_riser": true
+    "is_fast_riser": false
   },
   "analysis": {
     "full_name": "tamaratran/fast-jev-compaction",
@@ -105,7 +105,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-27T13:52:59+00:00",
+  "fetched_at": "2026-11-28T13:00:38+00:00",
   "categories": [
     "model-routing",
     "model-routing-2"

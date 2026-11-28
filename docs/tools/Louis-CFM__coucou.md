@@ -12,16 +12,16 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 7,481 |
-| Star velocity | 18.6/day (history basis, 5d span) |
-| Health score | 65/100 |
+| Stars | 7,490 |
+| Star velocity | 16.2/day (history basis, 5d span) |
+| Health score | 64/100 |
 | Documentation | 67/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Swift |
 | Created | 2026-09-27 |
-| Last push | 2026-11-26 (1 days ago) |
+| Last push | 2026-11-28 (0 days ago) |
 | Analyzed README | 59,870 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -100,7 +100,7 @@ Score **67/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 77.5 |
-| momentum | 15.5 |
+| momentum | 13.5 |
 | maintenance | 100.0 |
 | documentation | 67.0 |
 | accessibility | 71.0 |

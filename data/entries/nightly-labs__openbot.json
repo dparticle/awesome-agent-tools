@@ -6,9 +6,9 @@
   "url": "https://github.com/nightly-labs/openbot",
   "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
   "homepage": "https://openbot.run/",
-  "stars": 11576,
-  "forks": 1124,
-  "open_issues": 5312,
+  "stars": 12013,
+  "forks": 1165,
+  "open_issues": 5773,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -22,16 +22,16 @@
     "typescript"
   ],
   "created_at": "2026-08-12T21:32:03Z",
-  "updated_at": "2026-11-27T13:50:59Z",
-  "pushed_at": "2026-11-27T13:50:19Z",
+  "updated_at": "2026-11-28T12:59:39Z",
+  "pushed_at": "2026-11-28T12:59:00Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 106,
+  "age_days": 107,
   "days_since_push": 0,
   "health_score": 85,
   "health_components": {
-    "popularity": 81.3,
+    "popularity": 81.6,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 73.0,
@@ -39,10 +39,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1840,
+    "stars_gained": 2039,
     "days_span": 5,
-    "stars_per_day": 368.0,
-    "lifetime_stars_per_day": 109.21,
+    "stars_per_day": 407.8,
+    "lifetime_stars_per_day": 112.27,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -180,7 +180,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-27T13:52:53+00:00",
+  "fetched_at": "2026-11-28T13:00:34+00:00",
   "categories": [
     "mobile",
     "parallelism",

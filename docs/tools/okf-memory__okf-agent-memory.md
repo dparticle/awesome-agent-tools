@@ -12,19 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 876 |
-| Star velocity | 1.0/day (history basis, 5d span) |
-| Health score | 54/100 |
+| Stars | 878 |
+| Star velocity | 1.2/day (history basis, 5d span) |
+| Health score | 55/100 |
 | Documentation | 70/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Go |
 | Created | 2026-09-05 |
-| Last push | 2026-11-21 (6 days ago) |
+| Last push | 2026-11-21 (7 days ago) |
 | Analyzed README | 21,493 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** — Superseded by kajisho5/ffmpeg-skill: covers 100% of capabilities (5/5).
+> ⚠️ **Superseded by [oceanbase/powercontext](https://github.com/oceanbase/powercontext)** — Superseded by oceanbase/powercontext: covers 100% of capabilities (5/5).
 
 ## What it solves
 
@@ -79,7 +79,7 @@ Score **70/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 58.9 |
-| momentum | 0.8 |
+| momentum | 1.0 |
 | maintenance | 100.0 |
 | documentation | 70.0 |
 | accessibility | 55.0 |

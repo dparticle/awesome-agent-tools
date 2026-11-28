@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "full_name": "anomalyco/hex",
+  "name": "hex",
+  "owner": "anomalyco",
+  "url": "https://github.com/anomalyco/hex",
+  "description": "Local voice dictation for mac, windows and linux",
+  "homepage": "https://anoma.ly/hex",
+  "stars": 8984,
+  "forks": 618,
+  "open_issues": 389,
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "dictation",
+    "linux",
+    "local-first",
+    "macos",
+    "mcp",
+    "meeting-transcription",
+    "offline",
+    "open-source",
+    "parakeet",
+    "rust",
+    "speech-recognition",
+    "speech-to-text",
+    "voice-control",
+    "voice-dictation",
+    "whisper"
+  ],
+  "created_at": "2026-07-17T23:48:56Z",
+  "updated_at": "2026-11-28T12:53:37Z",
+  "pushed_at": "2026-11-28T11:01:19Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "dev",
+  "age_days": 133,
+  "days_since_push": 0,
+  "health_score": 73,
+  "health_components": {
+    "popularity": 79.1,
+    "momentum": 56.3,
+    "maintenance": 100.0,
+    "documentation": 34.0,
+    "accessibility": 100.0
+  },
+  "tier": "recommended",
+  "momentum": {
+    "stars_gained": 8984,
+    "days_span": 133,
+    "stars_per_day": 67.55,
+    "lifetime_stars_per_day": 67.55,
+    "basis": "lifetime",
+    "is_fast_riser": false
+  },
+  "analysis": {
+    "full_name": "anomalyco/hex",
+    "readme_chars": 5864,
+    "capabilities": [
+      "gui-desktop",
+      "voice-input",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "gui-desktop": "macOS (Apple silicon) DMG DMG",
+      "voice-input": "## What it does - hold the shortcut to dictate, or set Shortcut mode to Tap to start and stop with a press - the text lands at the cursor in whatever app you're in - Option-Shift-V pastes the last dictation again (Ctrl-…",
+      "cross-agent-support": "Mentions Cursor, OpenCode"
+    },
+    "capability_hits": {
+      "gui-desktop": 1,
+      "voice-input": 6,
+      "cross-agent-support": 2
+    },
+    "friction": {
+      "level": "turnkey",
+      "score": 0,
+      "out_of_the_box": true,
+      "non_programmer_friendly": false,
+      "easy_signals": [
+        "Homebrew install",
+        "curl | sh installer",
+        "native installer / package"
+      ],
+      "hard_signals": [],
+      "config_signals": [],
+      "friendliness_signals": [],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "note_en": "Turnkey. install via Homebrew install, curl | sh installer",
+      "note_zh": "开箱即用。可通过 Homebrew install、curl | sh installer 安装"
+    },
+    "doc_score": 34,
+    "doc_signals": [
+      "contains code blocks",
+      "has section headings",
+      "documents installation",
+      "has contribution guidance",
+      "mentions licensing",
+      "documents changes"
+    ],
+    "agents": [
+      "OpenCode",
+      "Cursor"
+    ],
+    "summary_en": "Hex is local voice dictation for Mac, Windows and Linux.",
+    "summary_zh": "",
+    "install_hint": "",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 3.411
+    },
+    "highlights": [
+      "History keeps your dictations, searchable, for 7 days by default",
+      "Nemotron 3.5 ASR: writes while you talk, in 27 languages",
+      "Qwen3-ASR 0.6B: Chinese and 29 more, and it reads your vocabulary",
+      "Option-Shift-V pastes the last dictation again (Ctrl-Alt-V on Windows and Linux)"
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "rising",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-11-28T13:00:37+00:00",
+  "categories": [
+    "voice"
+  ],
+  "primary_category": "voice",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

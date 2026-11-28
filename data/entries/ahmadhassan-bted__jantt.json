@@ -6,8 +6,8 @@
   "url": "https://github.com/AhmadHassan-BTed/Jantt",
   "description": "Create interactive Gantt charts with AI : no code required, free forever. Built-in BYOK AI Copilot (10 providers + Ollama), free cloud rooms, working-calendar CPM, 6 views, React/Vue/Svelte/Python/MCP.",
   "homepage": "https://ahmadhassan-bted.github.io/Jantt/",
-  "stars": 6239,
-  "forks": 24,
+  "stars": 6238,
+  "forks": 25,
   "open_issues": 3,
   "language": "TypeScript",
   "license": "MIT",
@@ -34,49 +34,55 @@
     "typescript"
   ],
   "created_at": "2026-08-28T07:32:35Z",
-  "updated_at": "2026-11-26T21:07:29Z",
-  "pushed_at": "2026-11-27T10:58:39Z",
+  "updated_at": "2026-11-28T11:33:29Z",
+  "pushed_at": "2026-11-28T12:19:37Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 91,
+  "age_days": 92,
   "days_since_push": 0,
   "health_score": 76,
   "health_components": {
     "popularity": 75.9,
-    "momentum": 57.1,
+    "momentum": 56.5,
     "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 87.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 6239,
-    "days_span": 91,
-    "stars_per_day": 68.56,
-    "lifetime_stars_per_day": 68.56,
+    "stars_gained": 6238,
+    "days_span": 92,
+    "stars_per_day": 67.8,
+    "lifetime_stars_per_day": 67.8,
     "basis": "lifetime",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "AhmadHassan-BTed/Jantt",
-    "readme_chars": 41365,
+    "readme_chars": 42523,
     "capabilities": [
+      "mobile-access",
       "model-routing",
       "mcp-support",
       "team-collaboration",
+      "gui-desktop",
       "cross-agent-support"
     ],
     "capability_evidence": {
+      "mobile-access": "Free Live App (No Sign-Up Required)",
       "model-routing": "with zero sign-up, or sign in free with GitHub for real-time multi-user cloud rooms, shareable links, and unlimited exports.",
       "mcp-support": "- **Official MCP Server (@jantt/mcp):** Connect Claude Desktop, Cursor, Gemini, or custom AI agents directly to 6 deterministic scheduling tools (janttinspectplan, janttaddtask, janttrescheduletask, janttauditschedul",
       "team-collaboration": "a single line of code or JSON unless you want to.",
+      "gui-desktop": "mpare Tools • Free Cloud Sync • Developer Quickstarts • Docs",
       "cross-agent-support": "Mentions Copilot, Cursor"
     },
     "capability_hits": {
+      "mobile-access": 2,
       "model-routing": 1,
-      "mcp-support": 5,
+      "mcp-support": 6,
       "team-collaboration": 1,
+      "gui-desktop": 1,
       "cross-agent-support": 2
     },
     "friction": {
@@ -87,7 +93,8 @@
       "easy_signals": [
         "npx one-liner",
         "pip install",
-        "global npm install"
+        "global npm install",
+        "native installer / package"
       ],
       "hard_signals": [
         "git clone (build from source)",
@@ -105,6 +112,7 @@
       ],
       "platforms": [
         "Linux",
+        "Android",
         "Web"
       ],
       "note_en": "Turnkey. install via npx one-liner, pip install; needs git clone (build from source), npm install/build; configure OAuth login flow, sign-in required; explicitly no coding required",
@@ -139,7 +147,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.314
+      "external_link_ratio": 0.4
     },
     "highlights": [
       "Executive Analytics Built In: Earned Value Management (EVM: ANSI/EIA-748), DCMA-14 schedule health grading (A-F), PERT 3-point estimates, 5,000-run Monte Carlo risk simulation, and automate…",
@@ -156,11 +164,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-27T13:53:03+00:00",
+  "fetched_at": "2026-11-28T13:00:40+00:00",
   "categories": [
-    "teams-self-hosting"
+    "desktop-ui",
+    "mobile"
   ],
-  "primary_category": "teams-self-hosting",
+  "primary_category": "mobile",
   "lifecycle": {
     "state": "active",
     "note_en": "",

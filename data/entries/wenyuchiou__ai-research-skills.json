@@ -6,7 +6,7 @@
   "url": "https://github.com/WenyuChiou/ai-research-skills",
   "description": "Universal SKILL.md catalog for research workflows: literature review, research design, project memory, manuscript writing, and cross-agent delegation for Claude Code, Codex, Gemini, Cursor, OpenClaw, and generic AI clients.",
   "homepage": "https://github.com/WenyuChiou/ai-research-skills/blob/main/README.md",
-  "stars": 702,
+  "stars": 704,
   "forks": 49,
   "open_issues": 0,
   "language": "Python",
@@ -34,33 +34,33 @@
     "zotero"
   ],
   "created_at": "2026-04-25T17:46:37Z",
-  "updated_at": "2026-11-27T13:41:14Z",
-  "pushed_at": "2026-11-27T07:12:08Z",
+  "updated_at": "2026-11-28T09:08:01Z",
+  "pushed_at": "2026-11-28T09:21:34Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 215,
+  "age_days": 216,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
-    "popularity": 56.9,
-    "momentum": 2.3,
+    "popularity": 57.0,
+    "momentum": 2.2,
     "maintenance": 100.0,
     "documentation": 66.0,
-    "accessibility": 78.0
+    "accessibility": 72.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 14,
+    "stars_gained": 13,
     "days_span": 5,
-    "stars_per_day": 2.8,
-    "lifetime_stars_per_day": 3.27,
+    "stars_per_day": 2.6,
+    "lifetime_stars_per_day": 3.26,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "WenyuChiou/ai-research-skills",
-    "readme_chars": 31463,
+    "readme_chars": 32554,
     "capabilities": [
       "multi-agent-orchestration",
       "skills-plugins",
@@ -71,7 +71,7 @@
     "capability_evidence": {
       "multi-agent-orchestration": "formed handoff — and does, when the schema",
       "skills-plugins": ". The pipeline — what each stage delivers to the next",
-      "mcp-support": "— research-hub adapts to whichever subset",
+      "mcp-support": "tools are optional** — research-hub",
       "gui-desktop": "KILL.md when supported; not release-verified here yet.",
       "cross-agent-support": "Mentions Claude Code, Codex, Cursor, Gemini CLI"
     },
@@ -84,7 +84,7 @@
     },
     "friction": {
       "level": "low",
-      "score": 22,
+      "score": 28,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
@@ -95,6 +95,7 @@
         "git clone (build from source)"
       ],
       "config_signals": [
+        "database dependency",
         "server/reverse-proxy setup"
       ],
       "friendliness_signals": [],
@@ -102,8 +103,8 @@
         "Windows",
         "Linux"
       ],
-      "note_en": "Easy. install via pip install, native installer / package; needs git clone (build from source); configure server/reverse-proxy setup",
-      "note_zh": "较易上手。可通过 pip install、native installer / package 安装；需要 git clone (build from source)；需配置 server/reverse-proxy setup"
+      "note_en": "Easy. install via pip install, native installer / package; needs git clone (build from source); configure database dependency, server/reverse-proxy setup",
+      "note_zh": "较易上手。可通过 pip install、native installer / package 安装；需要 git clone (build from source)；需配置 database dependency、server/reverse-proxy setup"
     },
     "doc_score": 66,
     "doc_signals": [
@@ -128,7 +129,7 @@
     ],
     "summary_en": "Built for graduate students, PhDs, postdocs, research support staff, and agent/harness builders who need inspectable research workflows rather than a black box.",
     "summary_zh": "",
-    "install_hint": "pip install research-hub-pipeline",
+    "install_hint": "pip install research-hub-pipeline    # >=1.3.0 for `open` (upgrade with -U if already installed)",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
@@ -136,13 +137,13 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.095
+      "external_link_ratio": 0.092
     },
     "highlights": [
+      "paper-summarize — default host-native study-type routed full-text paper summaries (7-section empirical contract vs 5-part theoretical/conceptual/formal/historical contract, with determinist…",
       "codex-delegate — Claude → Codex CLI handoff for code-heavy / mechanical work.",
       "antigravity-delegate — Claude → Antigravity CLI handoff for bounded non-honesty-critical mechanical work.",
-      "research-context-compressor — .research/ manifests so future AI sessions skip the rescan.",
-      "research-hub — search, ingest, organise papers across Zotero / Obsidian / NotebookLM."
+      "research-context-compressor — .research/ manifests so future AI sessions skip the rescan."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -153,7 +154,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-27T13:54:10+00:00",
+  "fetched_at": "2026-11-28T13:01:24+00:00",
   "categories": [
     "desktop-ui",
     "failover"

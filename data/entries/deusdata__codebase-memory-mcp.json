@@ -6,9 +6,9 @@
   "url": "https://github.com/DeusData/codebase-memory-mcp",
   "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
   "homepage": "https://deusdata.github.io/codebase-memory-mcp/",
-  "stars": 49243,
-  "forks": 4101,
-  "open_issues": 576,
+  "stars": 49273,
+  "forks": 4098,
+  "open_issues": 570,
   "language": "C",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "windsurf"
   ],
   "created_at": "2026-02-24T22:01:00Z",
-  "updated_at": "2026-11-27T13:26:35Z",
-  "pushed_at": "2026-11-27T06:25:27Z",
+  "updated_at": "2026-11-28T12:58:49Z",
+  "pushed_at": "2026-11-28T10:24:07Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 275,
+  "age_days": 276,
   "days_since_push": 0,
-  "health_score": 72,
+  "health_score": 71,
   "health_components": {
-    "popularity": 93.8,
-    "momentum": 37.3,
+    "popularity": 93.9,
+    "momentum": 34.3,
     "maintenance": 100.0,
     "documentation": 76.0,
     "accessibility": 36.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 224,
+    "stars_gained": 206,
     "days_span": 5,
-    "stars_per_day": 44.8,
-    "lifetime_stars_per_day": 179.07,
+    "stars_per_day": 41.2,
+    "lifetime_stars_per_day": 178.53,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "DeusData/codebase-memory-mcp",
-    "readme_chars": 120639,
+    "readme_chars": 122010,
     "capabilities": [
       "multi-account-switching",
       "auto-failover",
@@ -171,7 +171,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.282
+      "external_link_ratio": 0.279
     },
     "highlights": [
       "Choose a local model. The default Qwen2.5 Coder 0.5B downloads about 567 MB; Qwen3 0.6B, LFM2.5 1.2B and Qwen3.5 2B are larger options. All need WebGPU with shader-f16 support.",
@@ -188,7 +188,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-27T13:53:25+00:00",
+  "fetched_at": "2026-11-28T13:00:55+00:00",
   "categories": [
     "failover",
     "parallelism",
