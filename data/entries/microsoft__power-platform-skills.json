@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/power-platform-skills",
   "description": "A plugin marketplace for GitHub Copilot and other AI agents that provides Power Platform development plugins, including reusable skills, agents, and commands for building and deploying solutions.",
   "homepage": "https://microsoft.github.io/power-platform-skills/",
-  "stars": 1197,
+  "stars": 1200,
   "forks": 243,
-  "open_issues": 198,
+  "open_issues": 199,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -21,26 +21,26 @@
     "power-platform"
   ],
   "created_at": "2026-01-21T18:25:14Z",
-  "updated_at": "2026-11-28T06:52:52Z",
-  "pushed_at": "2026-11-28T06:06:29Z",
+  "updated_at": "2026-11-29T08:18:47Z",
+  "pushed_at": "2026-11-29T10:26:29Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 310,
+  "age_days": 311,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
     "popularity": 61.6,
-    "momentum": 4.2,
+    "momentum": 3.8,
     "maintenance": 100.0,
     "documentation": 42.0,
     "accessibility": 71.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 25,
+    "stars_gained": 23,
     "days_span": 5,
-    "stars_per_day": 5.0,
+    "stars_per_day": 4.6,
     "lifetime_stars_per_day": 3.86,
     "basis": "history",
     "is_fast_riser": true
@@ -142,7 +142,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-28T13:01:15+00:00",
+  "fetched_at": "2026-11-29T13:25:47+00:00",
   "categories": [
     "desktop-ui",
     "failover",

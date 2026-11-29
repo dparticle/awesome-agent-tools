@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,578 |
+| Stars | 1,582 |
 | Star velocity | 8.0/day (history basis, 5d span) |
 | Health score | 55/100 |
 | Documentation | 39/100 |
@@ -21,7 +21,7 @@
 | License | not declared |
 | Language | Python |
 | Created | 2026-03-05 |
-| Last push | 2026-11-24 (3 days ago) |
+| Last push | 2026-11-24 (4 days ago) |
 | Analyzed README | 8,889 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)** — Superseded by iOfficeAI/AionUi: covers 100% of capabilities (5/5).

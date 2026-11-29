@@ -23,8 +23,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "dev",
-  "age_days": 158,
-  "days_since_push": 23,
+  "age_days": 159,
+  "days_since_push": 24,
   "health_score": 49,
   "health_components": {
     "popularity": 52.6,
@@ -38,7 +38,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 2.72,
+    "lifetime_stars_per_day": 2.7,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -149,13 +149,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-28T13:01:38+00:00",
+  "fetched_at": "2026-11-29T13:26:14+00:00",
   "categories": [
     "desktop-ui",
-    "model-routing",
-    "sessions-memory"
+    "sessions-memory",
+    "teams-self-hosting"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "teams-self-hosting",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 450 |
-| Star velocity | 1.4/day (lifetime basis, 332d span) |
+| Star velocity | 1.4/day (lifetime basis, 333d span) |
 | Health score | 46/100 |
 | Documentation | 66/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Python |
 | Created | 2025-12-30 |
-| Last push | 2026-10-22 (37 days ago) |
+| Last push | 2026-10-22 (38 days ago) |
 | Analyzed README | 13,880 chars from `raw:HEAD/README.md` |
 
 ## What it solves

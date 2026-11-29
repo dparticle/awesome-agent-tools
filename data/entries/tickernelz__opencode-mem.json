@@ -6,9 +6,9 @@
   "url": "https://github.com/tickernelz/opencode-mem",
   "description": "OpenCode plugin that gives coding agents persistent memory using local vector database",
   "homepage": "https://opencode-mem.zhafron.my.id",
-  "stars": 1898,
+  "stars": 1901,
   "forks": 197,
-  "open_issues": 9,
+  "open_issues": 10,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -21,26 +21,26 @@
     "vector-database"
   ],
   "created_at": "2026-01-10T08:13:56Z",
-  "updated_at": "2026-11-27T23:01:20Z",
+  "updated_at": "2026-11-29T12:12:54Z",
   "pushed_at": "2026-11-24T11:43:38Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 322,
-  "days_since_push": 4,
+  "age_days": 323,
+  "days_since_push": 5,
   "health_score": 56,
   "health_components": {
     "popularity": 65.6,
-    "momentum": 2.3,
+    "momentum": 2.8,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 40.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 14,
+    "stars_gained": 17,
     "days_span": 5,
-    "stars_per_day": 2.8,
+    "stars_per_day": 3.4,
     "lifetime_stars_per_day": 5.89,
     "basis": "history",
     "is_fast_riser": false
@@ -159,13 +159,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-28T13:01:10+00:00",
+  "fetched_at": "2026-11-29T13:25:40+00:00",
   "categories": [
     "model-routing",
     "model-routing-2",
-    "sessions-memory"
+    "parallelism"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "model-routing-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

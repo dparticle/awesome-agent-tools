@@ -12,19 +12,25 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 8,984 |
-| Star velocity | 67.5/day (lifetime basis, 133d span) |
+| Stars | 9,087 |
+| Star velocity | 67.8/day (lifetime basis, 134d span) |
 | Health score | 73/100 |
 | Documentation | 34/100 |
 | Tier | ✅ Recommended |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Rust |
 | Created | 2026-07-17 |
-| Last push | 2026-11-28 (0 days ago) |
-| Analyzed README | 5,864 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-29 (0 days ago) |
+| Analyzed README | 6,935 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)** — Superseded by milind-soni/OpenMausBot: covers 100% of capabilities (4/4).
 
 ## What it solves
+
+### MCP support
+
+> rew links it for you; otherwise link
 
 ### GUI / desktop app
 
@@ -63,8 +69,8 @@ Score **34/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 79.1 |
-| momentum | 56.3 |
+| popularity | 79.2 |
+| momentum | 56.5 |
 | maintenance | 100.0 |
 | documentation | 34.0 |
 | accessibility | 100.0 |

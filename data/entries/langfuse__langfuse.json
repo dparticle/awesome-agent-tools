@@ -6,9 +6,9 @@
   "url": "https://github.com/langfuse/langfuse",
   "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
   "homepage": "https://langfuse.com",
-  "stars": 37951,
-  "forks": 4335,
-  "open_issues": 1250,
+  "stars": 37970,
+  "forks": 4341,
+  "open_issues": 1256,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -34,27 +34,27 @@
     "self-hosted"
   ],
   "created_at": "2023-05-18T17:47:09Z",
-  "updated_at": "2026-11-28T12:17:20Z",
-  "pushed_at": "2026-11-28T12:59:25Z",
+  "updated_at": "2026-11-29T13:23:44Z",
+  "pushed_at": "2026-11-29T13:10:59Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1289,
+  "age_days": 1290,
   "days_since_push": 0,
-  "health_score": 77,
+  "health_score": 76,
   "health_components": {
     "popularity": 91.6,
-    "momentum": 33.3,
+    "momentum": 29.7,
     "maintenance": 100.0,
     "documentation": 81.0,
     "accessibility": 84.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 200,
+    "stars_gained": 178,
     "days_span": 5,
-    "stars_per_day": 40.0,
-    "lifetime_stars_per_day": 29.44,
+    "stars_per_day": 35.6,
+    "lifetime_stars_per_day": 29.43,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -173,7 +173,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-28T13:00:56+00:00",
+  "fetched_at": "2026-11-29T13:25:24+00:00",
   "categories": [
     "desktop-ui",
     "model-routing",

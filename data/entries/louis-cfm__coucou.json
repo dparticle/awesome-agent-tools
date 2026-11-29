@@ -6,9 +6,9 @@
   "url": "https://github.com/Louis-CFM/coucou",
   "description": "A tiny friend in your Mac's notch and on your iPhone that keeps an eye on your AI coding agents: Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more. Approve from the notch or your Lock Screen.",
   "homepage": "https://louis-cfm.github.io/coucou/",
-  "stars": 7490,
-  "forks": 1236,
-  "open_issues": 476,
+  "stars": 7504,
+  "forks": 1243,
+  "open_issues": 481,
   "language": "Swift",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "windows"
   ],
   "created_at": "2026-09-27T21:54:12Z",
-  "updated_at": "2026-11-28T10:06:19Z",
-  "pushed_at": "2026-11-28T12:56:41Z",
+  "updated_at": "2026-11-29T13:02:43Z",
+  "pushed_at": "2026-11-29T01:49:54Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 61,
+  "age_days": 62,
   "days_since_push": 0,
-  "health_score": 64,
+  "health_score": 65,
   "health_components": {
     "popularity": 77.5,
-    "momentum": 13.5,
+    "momentum": 11.5,
     "maintenance": 100.0,
     "documentation": 67.0,
-    "accessibility": 71.0
+    "accessibility": 80.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 81,
+    "stars_gained": 69,
     "days_span": 5,
-    "stars_per_day": 16.2,
-    "lifetime_stars_per_day": 122.79,
+    "stars_per_day": 13.8,
+    "lifetime_stars_per_day": 121.03,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "Louis-CFM/coucou",
-    "readme_chars": 59870,
+    "readme_chars": 60869,
     "capabilities": [
       "auto-failover",
       "remote-control",
@@ -99,11 +99,12 @@
     },
     "friction": {
       "level": "low",
-      "score": 29,
+      "score": 20,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
         "Homebrew install",
+        "global npm install",
         "native installer / package"
       ],
       "hard_signals": [
@@ -127,8 +128,8 @@
         "Android",
         "Web"
       ],
-      "note_en": "Easy. install via Homebrew install, native installer / package; needs git clone (build from source), npm install/build; configure API key configuration, sign-in required; one-click setup",
-      "note_zh": "较易上手。可通过 Homebrew install、native installer / package 安装；需要 git clone (build from source)、npm install/build；需配置 API key configuration、sign-in required；one-click setup"
+      "note_en": "Easy. install via Homebrew install, global npm install; needs git clone (build from source), npm install/build; configure API key configuration, sign-in required; one-click setup",
+      "note_zh": "较易上手。可通过 Homebrew install、global npm install 安装；需要 git clone (build from source)、npm install/build；需配置 API key configuration、sign-in required；one-click setup"
     },
     "doc_score": 67,
     "doc_signals": [
@@ -160,7 +161,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.887
+      "external_link_ratio": 1.873
     },
     "highlights": [
       "📋 Declare the tools you use — open Settings → Active pills and pick your main workspace tool (VS Code, Cursor, Codex or Antigravity), then toggle up to 4 more: Gemini CLI, Anthropic, Google…",
@@ -177,7 +178,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-28T13:00:39+00:00",
+  "fetched_at": "2026-11-29T13:25:06+00:00",
   "categories": [
     "mobile",
     "model-routing-2",

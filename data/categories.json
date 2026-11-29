@@ -1,7 +1,117 @@
 {
-  "generated_at": "2026-11-28T13:01:51+00:00",
-  "count": 15,
+  "generated_at": "2026-11-29T13:26:28+00:00",
+  "count": 13,
   "categories": [
+    {
+      "id": "sessions-memory",
+      "title": {
+        "en": "Sessions & Memory",
+        "zh": "会话与记忆"
+      },
+      "tagline": {
+        "en": "Memory & context",
+        "zh": "记忆与上下文"
+      },
+      "problem": {
+        "en": "Every new session starts from zero and forgets your project's conventions.",
+        "zh": "每次新会话都从零开始，记不住项目约定。"
+      },
+      "capabilities": [
+        "memory-context",
+        "session-persistence",
+        "mcp-support",
+        "multi-agent-orchestration",
+        "auto-failover",
+        "api-gateway"
+      ],
+      "tools": [
+        "1llu50ry/decompile",
+        "ai-driven-dev/framework",
+        "aipoch/open-science",
+        "aoci-spec/aoci-code",
+        "arekejoker/qwen21-nsfw-pose-skill",
+        "avids2/memorix",
+        "chandra447/pi-hermes-memory",
+        "codecoradev/uteke",
+        "dataojitori/nocturne_memory",
+        "delorenj/mcp-server-trello",
+        "deuz-ai/deuz-sdk",
+        "elara-labs/code-context-engine",
+        "findavoulot1973/blender-ai-mcp-suite",
+        "gentleman-programming/engram",
+        "getsentry/mobilebuildmcp",
+        "gizclaw/flowcraft",
+        "gman1911/claude-cognitive",
+        "grpcer/ownmem",
+        "hex/claude-council",
+        "hoangsonww/claude-code-agent-monitor",
+        "huytieu/cog-second-brain",
+        "ibm/mcp",
+        "itechmeat/open-second-brain",
+        "josstei/maestro-orchestrate",
+        "juliusbrussee/cavemem",
+        "leonxlnx/earshot",
+        "leoyeai/talewell",
+        "lexmount/moli",
+        "lyellr88/marm-memory",
+        "mcpware/cross-code-organizer",
+        "memvid/memvid",
+        "miuuyy/codex-chatgpt-web",
+        "mnemon-dev/mnemon",
+        "nykooi1/vibe-wise",
+        "oceanbase/powercontext",
+        "okf-memory/okf-agent-memory",
+        "oleksiijko/pmb",
+        "oracle/mcp",
+        "othmane-khadri/yalc-the-gtm-operating-system",
+        "qualixar/superlocalmemory",
+        "ruvnet/metaharness",
+        "ryze-ai-adgent/open-seo-mcp-skills",
+        "shengjidaguai-china/goutoujunshi",
+        "tigerless-labs/agent-memory",
+        "topoteretes/cognee",
+        "umutxyp/seo-promt-master",
+        "vapi-network/vapi-network",
+        "vercel-labs/personal-agent-template",
+        "vibeeval/vibecosystem",
+        "vincentwei1021/video-shotcraft",
+        "winstonkoh87/athena-public"
+      ],
+      "also_in": [
+        "affaan-m/ecc",
+        "breferrari/obsidian-mind",
+        "copilotkit/openbot",
+        "davila7/claude-code-templates",
+        "deepagent-ltd/deepagent-code",
+        "deusdata/codebase-memory-mcp",
+        "eliaalberti/cpr-compress-preserve-resume",
+        "felinics/memoh",
+        "francyjglisboa/agent-skills-platform",
+        "future-agi/future-agi",
+        "golutra/golutra",
+        "harnessrouter/harnessrouter",
+        "hkuds/deeptutor",
+        "hoodini/ai-agents-skills",
+        "kajisho5/ffmpeg-skill",
+        "kkkkhazix/agent-autoloop",
+        "labsai/eddi",
+        "licoy/quosparr",
+        "lnyo-cly/ai4j",
+        "matrixorigin/memoria",
+        "memtensor/memmy-agent",
+        "microsoft/tokeneconomizer",
+        "nanmicoder/cc-haha",
+        "othmanadi/planning-with-files",
+        "paperclipai/paperclip",
+        "pedrohcgs/claude-code-my-workflow",
+        "rohitg00/agentmemory",
+        "uwuclxdy/clauth",
+        "wwwzhouhui/skills_collection",
+        "xinatian/mroffice"
+      ],
+      "stability": 0.5,
+      "cohesion": 0.662
+    },
     {
       "id": "teams-self-hosting",
       "title": {
@@ -29,16 +139,15 @@
         "agentops-ai/agentops",
         "akitaonrails/ai-memory",
         "amap-ml/longhorizon-harness",
-        "arekejoker/qwen21-nsfw-pose-skill",
         "baarai/artex",
         "career-ops-hq/career-ops",
         "copilotkit/openbot",
         "cordum-io/cordum",
+        "deepagent-ltd/deepagent-code",
         "fatwang2/search2ai",
         "felinics/memoh",
         "future-agi/future-agi",
         "genspark-ai/genoffice",
-        "gman1911/claude-cognitive",
         "harishkotra/agent-office",
         "hkuds/deeptutor",
         "jsonbored/awesome-claude",
@@ -46,20 +155,21 @@
         "kagisearch/kagimcp",
         "labsai/eddi",
         "langfuse/langfuse",
+        "matrixorigin/memoria",
         "mdiri-ai/soduwork",
+        "mdx-tom/gpt-instruct",
         "memtensor/memmy-agent",
         "mirrowel/llm-api-key-proxy",
         "nexu-io/open-design",
         "nightly-labs/openbot",
-        "nykooi1/vibe-wise",
         "quantumnous/new-api",
         "rohitg00/agentmemory",
         "sandbox-quantum/switch",
         "schmitech/orbit",
         "seanbabalala/siftgate",
+        "skyelan1999/aide",
         "superdesigndev/treg",
         "tencentcloud/octop",
-        "vincentwei1021/video-shotcraft",
         "vstorm-co/agenticos",
         "yc-software/qm",
         "yetone/cumora",
@@ -67,15 +177,16 @@
         "zilliztech/memsearch"
       ],
       "also_in": [
+        "cita-777/metapi",
         "decolua/9router",
         "liguobao/ds-harness-remote",
+        "lyellr88/marm-memory",
         "milind-soni/openmausbot",
         "newsnowlabs/dockside",
-        "skyelan1999/aide",
         "yan-labs/yan-skills"
       ],
-      "stability": 0.714,
-      "cohesion": 0.683
+      "stability": 1.0,
+      "cohesion": 0.68
     },
     {
       "id": "failover",
@@ -135,6 +246,7 @@
       "also_in": [
         "1llu50ry/decompile",
         "ai-driven-dev/framework",
+        "anymorph-ai/claudable",
         "appllama/appllama-skills",
         "arvincreator/project-golem",
         "automagik-si/genie",
@@ -142,6 +254,7 @@
         "breferrari/obsidian-mind",
         "chandra447/pi-hermes-memory",
         "codecoradev/uteke",
+        "cordum-io/cordum",
         "davila7/claude-code-templates",
         "delorenj/mcp-server-trello",
         "deusdata/codebase-memory-mcp",
@@ -161,6 +274,7 @@
         "ibm/mcp",
         "iofficeai/aionui",
         "josstei/maestro-orchestrate",
+        "juliusbrussee/cavemem",
         "kajisho5/ffmpeg-skill",
         "kaomei/stickman-video-director",
         "labsai/eddi",
@@ -169,6 +283,7 @@
         "leoyeai/talewell",
         "lnyo-cly/ai4j",
         "marcusquinn/aidevops",
+        "maximhq/bifrost",
         "mcpware/cross-code-organizer",
         "michaelshimeles/rstack",
         "microsoft/power-platform-skills",
@@ -176,116 +291,35 @@
         "miqdadbadjuber/anti-slop",
         "miuuyy/codex-chatgpt-web",
         "mnemon-dev/mnemon",
-        "nanmicoder/cc-haha",
         "ningbainb/deepseek-harness-desktop",
         "oceanbase/powercontext",
         "okf-memory/okf-agent-memory",
         "othmane-khadri/yalc-the-gtm-operating-system",
         "pedrohcgs/claude-code-my-workflow",
+        "qualixar/superlocalmemory",
         "qybaihe/bla",
         "realzst/harnesskit",
+        "rohitg00/agentmemory",
         "rohitg00/pro-workflow",
         "rsmdt/the-startup",
         "ruvnet/metaharness",
         "ryze-ai-adgent/open-seo-mcp-skills",
         "sethgammon/citadel",
         "styler-ai/projectatlas",
+        "superdesigndev/treg",
+        "tencent/loopforge",
         "thedivergentai/game-dev-agentic-skills",
         "tigicion/dao-code",
+        "trailhq/trail-code",
+        "vaibhav-space/my-ai-coding-workflow",
         "vibeeval/vibecosystem",
         "wenfxl/openai-cpa",
-        "xiaoduoya/codex-with-chatgpt"
+        "wwwzhouhui/skills_collection",
+        "xiaoduoya/codex-with-chatgpt",
+        "yetone/magpie"
       ],
       "stability": 1.0,
       "cohesion": 0.831
-    },
-    {
-      "id": "sessions-memory",
-      "title": {
-        "en": "Sessions & Memory",
-        "zh": "会话与记忆"
-      },
-      "tagline": {
-        "en": "Session persistence",
-        "zh": "会话持久化"
-      },
-      "problem": {
-        "en": "Closing the laptop or losing connection kills a long-running agent session.",
-        "zh": "合上笔记本或断网就会中断长时间运行的会话。"
-      },
-      "capabilities": [
-        "session-persistence",
-        "memory-context",
-        "mcp-support",
-        "multi-agent-orchestration",
-        "agent-runtime",
-        "self-hosted"
-      ],
-      "tools": [
-        "ai-driven-dev/framework",
-        "aoci-spec/aoci-code",
-        "avids2/memorix",
-        "chandra447/pi-hermes-memory",
-        "codecoradev/uteke",
-        "dataojitori/nocturne_memory",
-        "deepagent-ltd/deepagent-code",
-        "elara-labs/code-context-engine",
-        "eliaalberti/cpr-compress-preserve-resume",
-        "gentleman-programming/engram",
-        "golutra/golutra",
-        "grpcer/ownmem",
-        "hex/claude-council",
-        "huytieu/cog-second-brain",
-        "josstei/maestro-orchestrate",
-        "juliusbrussee/cavemem",
-        "leoyeai/talewell",
-        "lyellr88/marm-memory",
-        "memvid/memvid",
-        "mnemon-dev/mnemon",
-        "oceanbase/powercontext",
-        "okf-memory/okf-agent-memory",
-        "shengjidaguai-china/goutoujunshi",
-        "tickernelz/opencode-mem",
-        "topoteretes/cognee",
-        "umutxyp/seo-promt-master",
-        "vercel-labs/personal-agent-template",
-        "vibeeval/vibecosystem",
-        "winstonkoh87/athena-public",
-        "zhnt/loushang"
-      ],
-      "also_in": [
-        "1llu50ry/decompile",
-        "aipoch/open-science",
-        "asheshgoplani/agent-deck",
-        "copilotkit/openbot",
-        "davila7/claude-code-templates",
-        "deusdata/codebase-memory-mcp",
-        "felinics/memoh",
-        "francyjglisboa/agent-skills-platform",
-        "future-agi/future-agi",
-        "gizclaw/flowcraft",
-        "harnessrouter/harnessrouter",
-        "hkuds/deeptutor",
-        "kajisho5/ffmpeg-skill",
-        "kkkkhazix/agent-autoloop",
-        "labsai/eddi",
-        "licoy/quosparr",
-        "lnyo-cly/ai4j",
-        "matrixorigin/memoria",
-        "memtensor/memmy-agent",
-        "microsoft/tokeneconomizer",
-        "nanmicoder/cc-haha",
-        "oleksiijko/pmb",
-        "othmanadi/planning-with-files",
-        "paperclipai/paperclip",
-        "pedrohcgs/claude-code-my-workflow",
-        "rohitg00/agentmemory",
-        "tigerless-labs/agent-memory",
-        "wwwzhouhui/skills_collection",
-        "xinatian/mroffice"
-      ],
-      "stability": 0.5,
-      "cohesion": 0.711
     },
     {
       "id": "parallelism",
@@ -318,11 +352,12 @@
         "garrytan/gstack",
         "generalaction/emdash",
         "gentleman-programming/gentle-shell",
-        "gizclaw/flowcraft",
         "greenfield-inc/pane",
         "h0x91b/dev-3.0",
+        "hkcanan/katmer-code",
         "ibrahim-3d/orchestrator-supaconductor",
         "iofficeai/aionui",
+        "mark3labs/mcp-go",
         "max-sixty/worktrunk",
         "michaelshimeles/rstack",
         "mindmuxai/brain.md",
@@ -334,6 +369,7 @@
         "rsmdt/the-startup",
         "sethgammon/citadel",
         "styler-ai/projectatlas",
+        "tencent/loopforge",
         "thedivergentai/game-dev-agentic-skills",
         "tigicion/dao-code",
         "timwuhaotian/the-pair",
@@ -345,28 +381,27 @@
         "affaan-m/ecc",
         "callstack/agent-device",
         "caveman-ai/caveman-code",
+        "cordum-io/cordum",
         "dataojitori/nocturne_memory",
         "felinics/memoh",
         "getpaseo/paseo",
-        "hkcanan/katmer-code",
         "ivnvxd/mcp-server-odoo",
         "jlcodes99/cockpit-tools",
         "johannesjo/parallel-code",
         "jsonbored/awesome-claude",
-        "mark3labs/mcp-go",
         "nightly-labs/openbot",
         "robzilla1738/harness-terminal",
         "savannahfeder/agentbox",
         "stablyai/orca",
         "superagent-ai/grok-cli",
-        "tencent/loopforge",
+        "tickernelz/opencode-mem",
         "withkynam/vibecode-pro-max-kit",
         "yan-labs/yan-skills",
         "yc-software/qm",
         "yohey-w/multi-agent-shogun"
       ],
       "stability": 1.0,
-      "cohesion": 0.675
+      "cohesion": 0.666
     },
     {
       "id": "mobile",
@@ -386,8 +421,8 @@
         "mobile-access",
         "remote-control",
         "voice-input",
-        "parallel-execution",
         "worktree-isolation",
+        "parallel-execution",
         "notifications"
       ],
       "tools": [
@@ -396,9 +431,10 @@
         "bennykok/omg.dev",
         "callstack/agent-device",
         "caveman-ai/caveman-code",
-        "cloveric/tarobird",
         "eugeniughelbur/obsidian-second-brain",
         "getpaseo/paseo",
+        "golutra/golutra",
+        "google/artemis",
         "jacobaraujo7/remote_pi",
         "johannesjo/parallel-code",
         "kaomei/stickman-video-director",
@@ -419,18 +455,16 @@
         "yohey-w/multi-agent-shogun"
       ],
       "also_in": [
-        "golutra/golutra",
         "greenfield-inc/pane",
         "jsonbored/awesome-claude",
         "leoyeai/agent-master-skills",
         "louis-cfm/coucou",
         "makecindy/cindy",
         "nightly-labs/openbot",
-        "ningbainb/deepseek-harness-desktop",
         "uwuclxdy/clauth"
       ],
       "stability": 1.0,
-      "cohesion": 0.763
+      "cohesion": 0.755
     },
     {
       "id": "billing",
@@ -450,8 +484,8 @@
         "quota-management",
         "multi-account-switching",
         "billing-metering",
-        "api-gateway",
         "usage-analytics",
+        "api-gateway",
         "provider-aggregation"
       ],
       "tools": [
@@ -461,11 +495,11 @@
         "cita-777/metapi",
         "decolua/9router",
         "draculabo/antigravitymanager",
-        "folkbench/folkbench",
         "jlcodes99/cockpit-tools",
         "kkkkhazix/agent-autoloop",
         "lampese/codex-switcher",
         "licoy/quosparr",
+        "loongphy/codex-auth",
         "makecindy/cindy",
         "makson179/bello",
         "nanako0129/syrtis",
@@ -475,104 +509,18 @@
         "shx2005/codex-account-switcher",
         "sv3nbeast/agent-manager-lite",
         "uwuclxdy/clauth",
-        "wwwzhouhui/skills_collection",
         "xiaoduoya/codex-with-chatgpt",
         "yan-labs/yan-skills",
         "yetone/magpie"
       ],
       "also_in": [
         "farion1231/cc-switch",
-        "hoodini/ai-agents-skills",
+        "folkbench/folkbench",
+        "ningbainb/deepseek-harness-desktop",
         "wei-shaw/sub2api"
       ],
       "stability": 1.0,
-      "cohesion": 0.728
-    },
-    {
-      "id": "mcp",
-      "title": {
-        "en": "MCP",
-        "zh": "MCP"
-      },
-      "tagline": {
-        "en": "MCP support",
-        "zh": "MCP 支持"
-      },
-      "problem": {
-        "en": "The agent needs access to external tools and data through a standard protocol.",
-        "zh": "Agent 需要通过标准协议访问外部工具与数据。"
-      },
-      "capabilities": [
-        "mcp-support",
-        "auto-failover",
-        "api-gateway",
-        "notifications",
-        "multi-agent-orchestration",
-        "model-routing"
-      ],
-      "tools": [
-        "1llu50ry/decompile",
-        "aipoch/open-science",
-        "delorenj/mcp-server-trello",
-        "deuz-ai/deuz-sdk",
-        "findavoulot1973/blender-ai-mcp-suite",
-        "getsentry/mobilebuildmcp",
-        "google/artemis",
-        "hkcanan/katmer-code",
-        "hoangsonww/claude-code-agent-monitor",
-        "ibm/mcp",
-        "itechmeat/open-second-brain",
-        "kajisho5/ffmpeg-skill",
-        "leonxlnx/earshot",
-        "lexmount/moli",
-        "mark3labs/mcp-go",
-        "mcpware/cross-code-organizer",
-        "miuuyy/codex-chatgpt-web",
-        "oleksiijko/pmb",
-        "oracle/mcp",
-        "othmane-khadri/yalc-the-gtm-operating-system",
-        "ruvnet/metaharness",
-        "ryze-ai-adgent/open-seo-mcp-skills",
-        "tigerless-labs/agent-memory",
-        "vapi-network/vapi-network"
-      ],
-      "also_in": [
-        "affaan-m/ecc",
-        "amap-ml/longhorizon-harness",
-        "baarai/artex",
-        "breferrari/obsidian-mind",
-        "copilotkit/openbot",
-        "cordum-io/cordum",
-        "data-goblin/power-bi-agentic-development",
-        "elara-labs/code-context-engine",
-        "eugeniughelbur/obsidian-second-brain",
-        "farion1231/cc-switch",
-        "fatwang2/search2ai",
-        "future-agi/future-agi",
-        "ivnvxd/mcp-server-odoo",
-        "juliusbrussee/cavemem",
-        "kkkkhazix/agent-autoloop",
-        "lyellr88/marm-memory",
-        "managedcode/dotnet-skills",
-        "maximhq/bifrost",
-        "mirrowel/llm-api-key-proxy",
-        "mnemon-dev/mnemon",
-        "ndycode/codex-multi-auth",
-        "nejib1/free-llm",
-        "nerverdevs/nervecenter",
-        "pimzino/spec-workflow-mcp",
-        "rohitg00/agentmemory",
-        "schmitech/orbit",
-        "seanbabalala/siftgate",
-        "superdesigndev/treg",
-        "totec448-spec/chat-on-steroids",
-        "trailhq/trail-code",
-        "wwwzhouhui/skills_collection",
-        "xai-org/grok-build",
-        "yetone/magpie"
-      ],
-      "stability": 0.333,
-      "cohesion": 0.765
+      "cohesion": 0.701
     },
     {
       "id": "model-routing",
@@ -593,11 +541,12 @@
         "model-routing",
         "skills-plugins",
         "multi-agent-orchestration",
-        "team-collaboration",
-        "gui-desktop"
+        "gui-desktop",
+        "multi-account-switching"
       ],
       "tools": [
         "anthropics/claude-code",
+        "anymorph-ai/claudable",
         "appautomaton/latex-arxiv-skill",
         "autoloops/greplica",
         "deepseek-ai/dsh-superagent-prototype",
@@ -607,12 +556,13 @@
         "lemomo-ai/lemo-opuscar",
         "lixiaolin94/skills",
         "mco-org/mco",
-        "mdx-tom/gpt-instruct",
         "miqdadbadjuber/anti-slop",
         "nateherkai/scroll-craft",
         "nurettincoban/ai-prd-workflow",
         "openfilm/openfilm",
-        "swival/swival"
+        "qybaihe/bla",
+        "swival/swival",
+        "vaibhav-space/my-ai-coding-workflow"
       ],
       "also_in": [
         "akitaonrails/ai-memory",
@@ -620,8 +570,7 @@
         "archive228/loopkit",
         "avids2/memorix",
         "career-ops-hq/career-ops",
-        "cloveric/tarobird",
-        "deepagent-ltd/deepagent-code",
+        "data-goblin/power-bi-agentic-development",
         "deuz-ai/deuz-sdk",
         "garrytan/gstack",
         "genspark-ai/genoffice",
@@ -634,14 +583,17 @@
         "langfuse/langfuse",
         "leonxlnx/earshot",
         "leoyeai/talewell",
+        "managedcode/dotnet-skills",
         "michaelshimeles/rstack",
         "mindmuxai/brain.md",
+        "mirrowel/llm-api-key-proxy",
         "nexu-io/open-design",
         "numman-ali/n-skills",
         "oil-oil/oil-ui",
         "oracle/mcp",
         "othmanadi/planning-with-files",
         "patch-gg/pixelfx",
+        "qualixar/superlocalmemory",
         "quantumnous/new-api",
         "rohitg00/pro-workflow",
         "ruvnet/metaharness",
@@ -650,19 +602,18 @@
         "tamaratran/fast-jev-compaction",
         "tencent/loopforge",
         "tickernelz/opencode-mem",
+        "tigicion/dao-code",
         "trailhq/trail-code",
         "vstorm-co/agenticos",
         "withkynam/vibecode-pro-max-kit",
         "xiaoduoya/codex-with-chatgpt",
         "xpropel/pi-remote",
         "yc-software/qm",
-        "zai-org/zcode",
         "zenstory-ai/drama-skills",
-        "zilliztech/memsearch",
-        "zju-real/easel"
+        "zilliztech/memsearch"
       ],
-      "stability": 1.0,
-      "cohesion": 0.756
+      "stability": 0.714,
+      "cohesion": 0.747
     },
     {
       "id": "billing-2",
@@ -688,11 +639,11 @@
       ],
       "tools": [
         "cathrynlavery/diagram-design",
+        "folkbench/folkbench",
         "grapeot/context-infrastructure",
         "intuit/quickbooks-online-mcp-server",
         "ivnvxd/mcp-server-odoo",
         "patch-gg/pixelfx",
-        "tencent/loopforge",
         "trailhq/trail-code",
         "trycompai/crm",
         "wei-shaw/sub2api",
@@ -705,10 +656,165 @@
         "marcusquinn/aidevops",
         "mdiri-ai/soduwork",
         "msitarzewski/agency-agents",
+        "newsnowlabs/dockside",
+        "seanbabalala/siftgate",
+        "sv3nbeast/agent-manager-lite",
         "tencentcloud/octop"
       ],
-      "stability": 0.5,
-      "cohesion": 0.789
+      "stability": 1.0,
+      "cohesion": 0.79
+    },
+    {
+      "id": "model-routing-2",
+      "title": {
+        "en": "Model Routing",
+        "zh": "模型路由"
+      },
+      "tagline": {
+        "en": "Automatic failover",
+        "zh": "自动故障转移"
+      },
+      "problem": {
+        "en": "When one account or provider dies, work should continue on the next one instead of stopping.",
+        "zh": "某个账号或供应商不可用时，任务应自动切到下一个而不是中断。"
+      },
+      "capabilities": [
+        "auto-failover",
+        "agent-runtime",
+        "model-routing",
+        "skills-plugins",
+        "gui-desktop",
+        "multi-agent-orchestration"
+      ],
+      "tools": [
+        "alchaincyf/huashu-art-motion",
+        "breferrari/obsidian-mind",
+        "eliaalberti/cpr-compress-preserve-resume",
+        "kenryu42/cc-safety-net",
+        "maximhq/bifrost",
+        "oldcircle/geo-sleuth",
+        "openai/codex",
+        "t3dotgg/tstack",
+        "tamaratran/fast-jev-compaction",
+        "tickernelz/opencode-mem",
+        "xai-org/grok-build"
+      ],
+      "also_in": [
+        "amap-ml/longhorizon-harness",
+        "aoci-spec/aoci-code",
+        "appautomaton/latex-arxiv-skill",
+        "baarai/artex",
+        "data-goblin/power-bi-agentic-development",
+        "draculabo/antigravitymanager",
+        "eugeniughelbur/obsidian-second-brain",
+        "farion1231/cc-switch",
+        "garrytan/gstack",
+        "gentleman-programming/gentle-shell",
+        "gmickel/flow-next",
+        "ivnvxd/mcp-server-odoo",
+        "lemomo-ai/lemo-opuscar",
+        "louis-cfm/coucou",
+        "lyellr88/marm-memory",
+        "managedcode/dotnet-skills",
+        "mirrowel/llm-api-key-proxy",
+        "nejib1/free-llm",
+        "nerverdevs/nervecenter",
+        "oleksiijko/pmb",
+        "routatic/proxy",
+        "seanbabalala/siftgate",
+        "superdesigndev/treg",
+        "swival/swival",
+        "wei-shaw/sub2api",
+        "zilliztech/memsearch"
+      ],
+      "stability": 1.0,
+      "cohesion": 0.879
+    },
+    {
+      "id": "providers-2",
+      "title": {
+        "en": "Providers",
+        "zh": "供应商"
+      },
+      "tagline": {
+        "en": "Multi-provider aggregation",
+        "zh": "多供应商聚合"
+      },
+      "problem": {
+        "en": "Many subscriptions and API keys are scattered; you want one endpoint for all of them.",
+        "zh": "订阅和 API Key 散落各处，希望统一到一个入口。"
+      },
+      "capabilities": [
+        "provider-aggregation",
+        "session-persistence",
+        "auto-failover",
+        "quota-management",
+        "multi-account-switching",
+        "team-collaboration"
+      ],
+      "tools": [
+        "erickochen/purple",
+        "farion1231/cc-switch",
+        "harnessrouter/harnessrouter",
+        "lnyo-cly/ai4j",
+        "ningbainb/deepseek-harness-desktop",
+        "routatic/proxy",
+        "solo-agent/solo",
+        "wwwzhouhui/skills_collection",
+        "zhnt/loushang"
+      ],
+      "also_in": [
+        "chandra447/pi-hermes-memory",
+        "cita-777/metapi",
+        "elara-labs/code-context-engine",
+        "eliaalberti/cpr-compress-preserve-resume"
+      ],
+      "stability": 0.714,
+      "cohesion": 0.751
+    },
+    {
+      "id": "voice",
+      "title": {
+        "en": "Voice",
+        "zh": "语音"
+      },
+      "tagline": {
+        "en": "Voice input",
+        "zh": "语音输入"
+      },
+      "problem": {
+        "en": "Typing long prompts on a phone is painful.",
+        "zh": "在手机上敲长提示词很痛苦。"
+      },
+      "capabilities": [
+        "voice-input",
+        "mobile-access",
+        "billing-metering",
+        "notifications",
+        "security-isolation",
+        "multi-account-switching"
+      ],
+      "tools": [
+        "amosblomqvist/learnharness",
+        "anomalyco/hex",
+        "kajisho5/ffmpeg-skill",
+        "leoyeai/agent-master-skills",
+        "louis-cfm/coucou",
+        "marcusquinn/aidevops",
+        "milind-soni/openmausbot",
+        "msitarzewski/agency-agents",
+        "ndycode/codex-multi-auth"
+      ],
+      "also_in": [
+        "jlcodes99/cockpit-tools",
+        "makecindy/cindy",
+        "stablyai/orca",
+        "superagent-ai/grok-cli",
+        "wangzan101/mika",
+        "yohey-w/multi-agent-shogun"
+      ],
+      "stability": 1.0,
+      "cohesion": 0.817
     },
     {
       "id": "desktop-ui",
@@ -743,12 +849,15 @@
         "zhinkgit/embeddedskills"
       ],
       "also_in": [
+        "1llu50ry/decompile",
         "abubakarsiddik31/claude-skills-collection",
         "ahmadhassan-bted/jantt",
         "aipoch/open-science",
         "akitaonrails/ai-memory",
         "amap-ml/longhorizon-harness",
         "andrewdryga/emisar",
+        "anomalyco/hex",
+        "anymorph-ai/claudable",
         "aoci-spec/aoci-code",
         "archive228/loopkit",
         "asheshgoplani/agent-deck",
@@ -757,17 +866,16 @@
         "bennykok/omg.dev",
         "callstack/agent-device",
         "caveman-ai/caveman-code",
-        "cloveric/tarobird",
         "davepoon/buildwithclaude",
         "deepagent-ltd/deepagent-code",
         "erickochen/purple",
         "francyjglisboa/agent-skills-platform",
+        "future-agi/future-agi",
         "generalaction/emdash",
         "genspark-ai/genoffice",
         "gentleman-programming/engram",
         "getpaseo/paseo",
         "getsentry/mobilebuildmcp",
-        "golutra/golutra",
         "google/elephant-goldfish-model",
         "greenfield-inc/pane",
         "grpcer/ownmem",
@@ -779,6 +887,7 @@
         "itechmeat/open-second-brain",
         "johannesjo/parallel-code",
         "juliusbrussee/cavemem",
+        "justin0504/aegis",
         "kaomei/stickman-video-director",
         "kenryu42/cc-safety-net",
         "langfuse/langfuse",
@@ -788,11 +897,14 @@
         "linxidnju/opentag",
         "maximhq/bifrost",
         "mcpware/cross-code-organizer",
+        "mdiri-ai/soduwork",
         "memtensor/memmy-agent",
         "microsoft/power-platform-skills",
         "microsoft/tokeneconomizer",
         "mindmuxai/brain.md",
         "miqdadbadjuber/anti-slop",
+        "msitarzewski/agency-agents",
+        "nejib1/free-llm",
         "nerverdevs/nervecenter",
         "nexu-io/open-design",
         "numman-ali/n-skills",
@@ -809,11 +921,11 @@
         "robzilla1738/harness-terminal",
         "sandbox-quantum/switch",
         "savannahfeder/agentbox",
+        "schmitech/orbit",
         "styler-ai/projectatlas",
         "sv3nbeast/agent-manager-lite",
         "tencentcloud/octop",
         "thedivergentai/game-dev-agentic-skills",
-        "tigicion/dao-code",
         "totec448-spec/chat-on-steroids",
         "umutxyp/seo-promt-master",
         "vapi-network/vapi-network",
@@ -827,105 +939,7 @@
         "zai-org/zcode"
       ],
       "stability": 1.0,
-      "cohesion": 0.882
-    },
-    {
-      "id": "model-routing-2",
-      "title": {
-        "en": "Model Routing",
-        "zh": "模型路由"
-      },
-      "tagline": {
-        "en": "Automatic failover",
-        "zh": "自动故障转移"
-      },
-      "problem": {
-        "en": "When one account or provider dies, work should continue on the next one instead of stopping.",
-        "zh": "某个账号或供应商不可用时，任务应自动切到下一个而不是中断。"
-      },
-      "capabilities": [
-        "auto-failover",
-        "agent-runtime",
-        "model-routing",
-        "skills-plugins",
-        "gui-desktop",
-        "multi-agent-orchestration"
-      ],
-      "tools": [
-        "alchaincyf/huashu-art-motion",
-        "breferrari/obsidian-mind",
-        "kenryu42/cc-safety-net",
-        "maximhq/bifrost",
-        "oldcircle/geo-sleuth",
-        "t3dotgg/tstack",
-        "tamaratran/fast-jev-compaction",
-        "xai-org/grok-build"
-      ],
-      "also_in": [
-        "aoci-spec/aoci-code",
-        "appautomaton/latex-arxiv-skill",
-        "chandra447/pi-hermes-memory",
-        "data-goblin/power-bi-agentic-development",
-        "draculabo/antigravitymanager",
-        "garrytan/gstack",
-        "gentleman-programming/gentle-shell",
-        "gmickel/flow-next",
-        "lemomo-ai/lemo-opuscar",
-        "louis-cfm/coucou",
-        "lyellr88/marm-memory",
-        "managedcode/dotnet-skills",
-        "mirrowel/llm-api-key-proxy",
-        "nejib1/free-llm",
-        "openai/codex",
-        "routatic/proxy",
-        "seanbabalala/siftgate",
-        "superdesigndev/treg",
-        "swival/swival",
-        "tickernelz/opencode-mem",
-        "zilliztech/memsearch"
-      ],
-      "stability": 1.0,
-      "cohesion": 0.877
-    },
-    {
-      "id": "providers-2",
-      "title": {
-        "en": "Providers",
-        "zh": "供应商"
-      },
-      "tagline": {
-        "en": "Multi-provider aggregation",
-        "zh": "多供应商聚合"
-      },
-      "problem": {
-        "en": "Many subscriptions and API keys are scattered; you want one endpoint for all of them.",
-        "zh": "订阅和 API Key 散落各处，希望统一到一个入口。"
-      },
-      "capabilities": [
-        "provider-aggregation",
-        "session-persistence",
-        "multi-account-switching",
-        "team-collaboration",
-        "model-routing",
-        "auto-failover"
-      ],
-      "tools": [
-        "erickochen/purple",
-        "farion1231/cc-switch",
-        "harnessrouter/harnessrouter",
-        "lnyo-cly/ai4j",
-        "ningbainb/deepseek-harness-desktop",
-        "routatic/proxy",
-        "solo-agent/solo",
-        "zju-real/easel"
-      ],
-      "also_in": [
-        "cita-777/metapi",
-        "sv3nbeast/agent-manager-lite",
-        "uwuclxdy/clauth"
-      ],
-      "stability": 0.714,
-      "cohesion": 0.768
+      "cohesion": 0.884
     },
     {
       "id": "security",
@@ -944,114 +958,33 @@
       "capabilities": [
         "security-isolation",
         "remote-control",
-        "team-collaboration",
         "session-persistence",
-        "worktree-isolation",
-        "mcp-support"
+        "mcp-support",
+        "agent-runtime",
+        "worktree-isolation"
       ],
       "tools": [
         "andrewdryga/emisar",
         "davila7/claude-code-templates",
         "linxidnju/opentag",
-        "matrixorigin/memoria",
         "microsoft/tokeneconomizer",
-        "pimzino/spec-workflow-mcp",
-        "skyelan1999/aide"
+        "pimzino/spec-workflow-mcp"
       ],
       "also_in": [
-        "automazeio/ccpm",
-        "cordum-io/cordum",
-        "justin0504/aegis",
+        "aipoch/open-science",
+        "asheshgoplani/agent-deck",
+        "copilotkit/openbot",
+        "dataojitori/nocturne_memory",
+        "golutra/golutra",
         "leepokai/codync",
         "liguobao/ds-harness-remote",
-        "mdiri-ai/soduwork",
-        "newsnowlabs/dockside",
+        "nanmicoder/cc-haha",
         "paperclipai/paperclip",
-        "schmitech/orbit",
-        "slopus/happy"
+        "slopus/happy",
+        "zai-org/zcode"
       ],
-      "stability": 1.0,
-      "cohesion": 0.794
-    },
-    {
-      "id": "voice",
-      "title": {
-        "en": "Voice",
-        "zh": "语音"
-      },
-      "tagline": {
-        "en": "Voice input",
-        "zh": "语音输入"
-      },
-      "problem": {
-        "en": "Typing long prompts on a phone is painful.",
-        "zh": "在手机上敲长提示词很痛苦。"
-      },
-      "capabilities": [
-        "voice-input",
-        "mobile-access",
-        "billing-metering",
-        "notifications",
-        "security-isolation",
-        "multi-account-switching"
-      ],
-      "tools": [
-        "amosblomqvist/learnharness",
-        "anomalyco/hex",
-        "leoyeai/agent-master-skills",
-        "louis-cfm/coucou",
-        "marcusquinn/aidevops",
-        "milind-soni/openmausbot",
-        "msitarzewski/agency-agents"
-      ],
-      "also_in": [
-        "makecindy/cindy",
-        "stablyai/orca",
-        "superagent-ai/grok-cli",
-        "wangzan101/mika",
-        "yohey-w/multi-agent-shogun"
-      ],
-      "stability": 0.2,
-      "cohesion": 0.817
-    },
-    {
-      "id": "failover-2",
-      "title": {
-        "en": "Failover",
-        "zh": "故障转移"
-      },
-      "tagline": {
-        "en": "Multi-account switching",
-        "zh": "多账号切换"
-      },
-      "problem": {
-        "en": "One subscription's quota runs out; you need to rotate between several accounts without re-logging-in by hand.",
-        "zh": "单个订阅额度会用完，需要在多个账号之间轮换，而不必手动重新登录。"
-      },
-      "capabilities": [
-        "multi-account-switching",
-        "voice-input",
-        "auto-failover",
-        "gui-desktop",
-        "agent-runtime",
-        "api-gateway"
-      ],
-      "tools": [
-        "loongphy/codex-auth",
-        "ndycode/codex-multi-auth",
-        "openai/codex",
-        "qybaihe/bla"
-      ],
-      "also_in": [
-        "cita-777/metapi",
-        "draculabo/antigravitymanager",
-        "jlcodes99/cockpit-tools",
-        "msitarzewski/agency-agents",
-        "shx2005/codex-account-switcher",
-        "wei-shaw/sub2api"
-      ],
-      "stability": 1.0,
-      "cohesion": 0.87
+      "stability": 0.714,
+      "cohesion": 0.843
     }
   ]
 }

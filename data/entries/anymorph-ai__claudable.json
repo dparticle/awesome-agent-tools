@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "full_name": "anymorph-ai/Claudable",
+  "name": "Claudable",
+  "owner": "anymorph-ai",
+  "url": "https://github.com/anymorph-ai/Claudable",
+  "description": "Claudable is an open-source web builder that leverages local CLI agents, such as Claude Code, Codex, Gemini CLI, Qwen Code, and Cursor Agent, to build and deploy products effortlessly.",
+  "homepage": "",
+  "stars": 4053,
+  "forks": 618,
+  "open_issues": 29,
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "agent",
+    "claude",
+    "claude-code",
+    "codex",
+    "codingagent",
+    "free",
+    "gemini",
+    "local",
+    "lovable",
+    "qwen",
+    "web-builder"
+  ],
+  "created_at": "2025-08-20T05:15:16Z",
+  "updated_at": "2026-11-29T04:33:50Z",
+  "pushed_at": "2026-11-29T13:02:59Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 466,
+  "days_since_push": 0,
+  "health_score": 57,
+  "health_components": {
+    "popularity": 72.2,
+    "momentum": 0.0,
+    "maintenance": 100.0,
+    "documentation": 58.0,
+    "accessibility": 62.0
+  },
+  "tier": "notable",
+  "momentum": {
+    "stars_gained": 1,
+    "days_span": 52,
+    "stars_per_day": 0.02,
+    "lifetime_stars_per_day": 8.7,
+    "basis": "history",
+    "is_fast_riser": false
+  },
+  "analysis": {
+    "full_name": "anymorph-ai/Claudable",
+    "readme_chars": 11626,
+    "capabilities": [
+      "multi-agent-orchestration",
+      "api-gateway",
+      "agent-runtime",
+      "mcp-support",
+      "gui-desktop",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "multi-agent-orchestration": "",
+      "api-gateway": "3/month (GLM Coding Lite) to $30/month (GLM Coding Max)",
+      "agent-runtime": "run natively on macOS, Windows, and Linux.",
+      "mcp-support": "lugin requires webpack dev mode.",
+      "gui-desktop": "Settings modal lazy-loading.",
+      "cross-agent-support": "Mentions Claude Code, Codex, Cursor, Qwen Code"
+    },
+    "capability_hits": {
+      "multi-agent-orchestration": 1,
+      "api-gateway": 1,
+      "agent-runtime": 5,
+      "mcp-support": 1,
+      "gui-desktop": 2,
+      "cross-agent-support": 4
+    },
+    "friction": {
+      "level": "moderate",
+      "score": 38,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
+      "easy_signals": [
+        "global npm install"
+      ],
+      "hard_signals": [
+        "git clone (build from source)",
+        "npm install/build"
+      ],
+      "config_signals": [
+        "API key configuration",
+        "database dependency",
+        "database migration"
+      ],
+      "friendliness_signals": [
+        "one-click setup",
+        "GUI application"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "note_en": "Some setup. install via global npm install; needs git clone (build from source), npm install/build; configure API key configuration, database dependency; one-click setup",
+      "note_zh": "需要一些配置。可通过 global npm install 安装；需要 git clone (build from source)、npm install/build；需配置 API key configuration、database dependency；one-click setup"
+    },
+    "doc_score": 58,
+    "doc_signals": [
+      "contains code blocks",
+      "contains screenshots/diagrams",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "has troubleshooting/FAQ",
+      "mentions licensing",
+      "links to dedicated docs",
+      "publishes a roadmap"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Qwen Code"
+    ],
+    "summary_en": "Claudable is an open-source Next.js web app builder that combines local AI coding CLI agents (Claude Code, Codex CLI, Cursor CLI, Qwen Code, Z.AI GLM, and MiniMax) with a fast, Lovable-grade visual app-building workspace.",
+    "summary_zh": "",
+    "install_hint": "npm install -g @anthropic-ai/claude-code",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.946
+    },
+    "highlights": [
+      "Pricing: From $3/month (GLM Coding Lite) to $30/month (GLM Coding Max)",
+      "Sub-3ms Cached CLI Probing: 30s TTL cache with concurrent in-flight deduplication (?refresh=1 to bypass).",
+      "Get Token: GitHub Personal Access Tokens → Generate new token (classic) → select repo scope",
+      "Desktop App (Electron): Build and run natively on macOS, Windows, and Linux."
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-11-29T13:25:33+00:00",
+  "categories": [
+    "desktop-ui",
+    "failover",
+    "model-routing"
+  ],
+  "primary_category": "model-routing",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

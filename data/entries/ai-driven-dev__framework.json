@@ -8,7 +8,7 @@
   "homepage": "https://www.ai-driven-development.org",
   "stars": 588,
   "forks": 67,
-  "open_issues": 95,
+  "open_issues": 96,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -29,26 +29,26 @@
   ],
   "created_at": "2026-02-06T20:59:32Z",
   "updated_at": "2026-11-28T10:35:42Z",
-  "pushed_at": "2026-11-28T05:02:42Z",
+  "pushed_at": "2026-11-29T08:05:34Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 294,
+  "age_days": 295,
   "days_since_push": 0,
   "health_score": 58,
   "health_components": {
     "popularity": 55.4,
-    "momentum": 2.5,
+    "momentum": 1.8,
     "maintenance": 100.0,
     "documentation": 63.0,
     "accessibility": 96.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 15,
+    "stars_gained": 11,
     "days_span": 5,
-    "stars_per_day": 3.0,
-    "lifetime_stars_per_day": 2.0,
+    "stars_per_day": 2.2,
+    "lifetime_stars_per_day": 1.99,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -129,7 +129,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-28T13:01:28+00:00",
+  "fetched_at": "2026-11-29T13:26:02+00:00",
   "categories": [
     "failover",
     "sessions-memory"

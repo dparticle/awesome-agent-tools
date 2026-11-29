@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 1,404 |
-| Star velocity | 0.1/day (history basis, 17d span) |
+| Star velocity | 0.1/day (history basis, 18d span) |
 | Health score | 52/100 |
 | Documentation | 67/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | NOASSERTION |
 | Language | n/a |
 | Created | 2026-03-23 |
-| Last push | 2026-11-17 (11 days ago) |
+| Last push | 2026-11-17 (12 days ago) |
 | Analyzed README | 25,979 chars from `raw:main/README.md` |
 
 > ⚠️ **Superseded by [garrytan/gstack](https://github.com/garrytan/gstack)** — Superseded by garrytan/gstack: covers 100% of capabilities (4/4).

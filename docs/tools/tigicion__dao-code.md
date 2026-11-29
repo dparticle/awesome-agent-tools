@@ -14,15 +14,15 @@
 | --- | --- |
 | Stars | 788 |
 | Star velocity | 0.0/day (history basis, 5d span) |
-| Health score | 49/100 |
+| Health score | 54/100 |
 | Documentation | 67/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-06-08 |
-| Last push | 2026-10-28 (31 days ago) |
-| Analyzed README | 28,436 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-29 (0 days ago) |
+| Analyzed README | 27,989 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -52,19 +52,13 @@
 
 ### Skills & plugins
 
-> llback to a plain-text REPL.
-
 ### Agent runtime
 
 > ricing, engineering byte-stable prefixes and cache-reusing forks so cross-session memory and a continuous self-correction layer add almost no token cost.
 
 ### MCP support
 
-> s · layered allow/ask/deny permissions + auto smart approval + defense-in-depth (secret scanning / SSRF / sandbox / keychain) · Skills (incl.
-
-### Security & isolation
-
-> rity *deny > dangerous commands > bypass > sensitive targets > ask > allow > mode/capability default* (deny is a hard blacklist, blocking even under YOLO; dangerous commands like rm -rf / also always require confirmatio…
+> ions (workspace allowed + catastrophic-command hardline) + defense-in-depth (secret scanning / SSRF / sandbox / keychain) · Skills (incl.
 
 ### GUI / desktop app
 
@@ -80,7 +74,7 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 46/100)
+- **Difficulty:** 🟡 Some setup (friction score 40/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `curl -fsSL https://raw.githubusercontent.com/tigicion/dao-code/master/install.sh | sh`
@@ -89,7 +83,7 @@
 
 **Signals that add work:** git clone (build from source), npm install/build
 
-**Configuration required:** API key configuration, config.json/yaml/toml, database dependency, database migration, server/reverse-proxy setup
+**Configuration required:** API key configuration, config.json/yaml/toml, database dependency, server/reverse-proxy setup
 
 *Some setup. install via npx one-liner, curl | sh installer; needs git clone (build from source), npm install/build; configure API key configuration, config.json/yaml/toml*
 
@@ -115,9 +109,9 @@ Score **67/100**, based on these detected signals:
 | --- | ---: |
 | popularity | 57.9 |
 | momentum | 0.0 |
-| maintenance | 78.0 |
+| maintenance | 100.0 |
 | documentation | 67.0 |
-| accessibility | 54.0 |
+| accessibility | 60.0 |
 
 ---
 

@@ -13,18 +13,22 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 964 |
-| Star velocity | 2.0/day (history basis, 5d span) |
+| Star velocity | 1.6/day (history basis, 5d span) |
 | Health score | 56/100 |
-| Documentation | 44/100 |
+| Documentation | 45/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | BSD-3-Clause |
 | Language | JavaScript |
 | Created | 2026-08-13 |
-| Last push | 2026-11-26 (2 days ago) |
-| Analyzed README | 15,731 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-29 (0 days ago) |
+| Analyzed README | 18,137 chars from `raw:HEAD/README.md` |
 
 ## What it solves
+
+### Quota & usage management
+
+> s x64 / macOS arm64 DMG / macOS ZIP / Linux DEB） · 项目官网 · 使用文档 · 更新日志
 
 ### Automatic failover
 
@@ -58,6 +62,8 @@
 
 > S/Linux 仍为 Preview；三端未签名，macOS 未公证。
 
+### Memory & context
+
 ### Skills & plugins
 
 > eb Surface，并由桌面宿主管理本地 DSH Runtime。
@@ -78,7 +84,7 @@
 
 ### Cross-agent support
 
-> Mentions Claude Code, Codex
+> Mentions Claude Code, Codex, OpenCode
 
 ## Setup reality check
 
@@ -94,7 +100,7 @@
 
 ## Documentation quality
 
-Score **44/100**, based on these detected signals:
+Score **45/100**, based on these detected signals:
 
 - contains screenshots/diagrams
 - has section headings
@@ -110,9 +116,9 @@ Score **44/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 59.7 |
-| momentum | 1.7 |
+| momentum | 1.3 |
 | maintenance | 100.0 |
-| documentation | 44.0 |
+| documentation | 45.0 |
 | accessibility | 100.0 |
 
 ---

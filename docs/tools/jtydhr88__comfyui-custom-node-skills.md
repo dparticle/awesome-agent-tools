@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 323 |
-| Star velocity | 0.0/day (history basis, 5d span) |
+| Stars | 324 |
+| Star velocity | 0.2/day (history basis, 5d span) |
 | Health score | 41/100 |
 | Documentation | 32/100 |
 | Tier | 👀 Watchlist |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Python |
 | Created | 2026-03-05 |
-| Last push | 2026-10-17 (42 days ago) |
+| Last push | 2026-10-17 (43 days ago) |
 | Analyzed README | 6,433 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [abubakarsiddik31/claude-skills-collection](https://github.com/abubakarsiddik31/claude-skills-collection)** — Superseded by abubakarsiddik31/claude-skills-collection: covers 100% of capabilities (4/4).
@@ -67,7 +67,7 @@ Score **32/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 50.2 |
-| momentum | 0.0 |
+| momentum | 0.2 |
 | maintenance | 78.0 |
 | documentation | 32.0 |
 | accessibility | 50.0 |

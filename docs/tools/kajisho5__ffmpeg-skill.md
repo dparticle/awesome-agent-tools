@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 12,130 |
-| Star velocity | 414.2/day (history basis, 5d span) |
+| Stars | 12,484 |
+| Star velocity | 391.8/day (history basis, 5d span) |
 | Health score | 91/100 |
 | Documentation | 73/100 |
 | Tier | 🏆 Flagship |
@@ -21,14 +21,14 @@
 | License | MIT |
 | Language | Python |
 | Created | 2026-09-03 |
-| Last push | 2026-11-28 (0 days ago) |
-| Analyzed README | 140,566 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-29 (0 days ago) |
+| Analyzed README | 144,386 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Automatic failover
 
-> It falls back to the CPU encoder — reported in the result's hw.fallback/hw.notes — only when VideoToolbox itself refuses a job (any other ffmpeg failure is reported as it happened, not retried); every result names th
+> It falls back to the CPU encoder — reported in the result's hw.fallback/hw.notes — when the GPU encoder is not in the build, and when VideoToolbox or NVENC itself refuses a job (a build lists h264nvenc on machines wh
 
 ### Multi-agent orchestration
 
@@ -99,7 +99,7 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 81.7 |
+| popularity | 81.9 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 73.0 |

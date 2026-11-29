@@ -22,32 +22,32 @@
   ],
   "created_at": "2026-06-08T08:10:42Z",
   "updated_at": "2026-11-22T15:29:23Z",
-  "pushed_at": "2026-10-28T07:46:19Z",
+  "pushed_at": "2026-11-29T02:25:53Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 173,
-  "days_since_push": 31,
-  "health_score": 49,
+  "age_days": 174,
+  "days_since_push": 0,
+  "health_score": 54,
   "health_components": {
     "popularity": 57.9,
     "momentum": 0.0,
-    "maintenance": 78.0,
+    "maintenance": 100.0,
     "documentation": 67.0,
-    "accessibility": 54.0
+    "accessibility": 60.0
   },
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 4.55,
+    "lifetime_stars_per_day": 4.53,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "tigicion/dao-code",
-    "readme_chars": 28436,
+    "readme_chars": 27989,
     "capabilities": [
       "multi-account-switching",
       "multi-agent-orchestration",
@@ -59,7 +59,6 @@
       "skills-plugins",
       "agent-runtime",
       "mcp-support",
-      "security-isolation",
       "gui-desktop",
       "notifications",
       "cross-agent-support"
@@ -72,33 +71,31 @@
       "model-routing": "mmon slash commands (full list via /help):",
       "usage-analytics": "",
       "memory-context": "oad: rather than buying experience with an expensive model, it builds on DeepSeek's strong price-performance and ultra-cheap cache pricing, engineering byte-stable prefixes and cache-reusing forks so cross-session memor…",
-      "skills-plugins": "llback to a plain-text REPL.",
+      "skills-plugins": "",
       "agent-runtime": "ricing, engineering byte-stable prefixes and cache-reusing forks so cross-session memory and a continuous self-correction layer add almost no token cost.",
-      "mcp-support": "s · layered allow/ask/deny permissions + auto smart approval + defense-in-depth (secret scanning / SSRF / sandbox / keychain) · Skills (incl.",
-      "security-isolation": "rity *deny > dangerous commands > bypass > sensitive targets > ask > allow > mode/capability default* (deny is a hard blacklist, blocking even under YOLO; dangerous commands like rm -rf / also always require confirmatio…",
+      "mcp-support": "ions (workspace allowed + catastrophic-command hardline) + defense-in-depth (secret scanning / SSRF / sandbox / keychain) · Skills (incl.",
       "gui-desktop": "eleases: macOS dao-darwin-arm64 (Apple silicon) / dao-darwin-x64 (Intel), Linux dao-linux-arm64/dao-linux-x64, Windows dao-windows-x64.exe.",
       "notifications": "- Parallel / background subagents + notification queue: pass tasks[] to run in parallel, or background:true to run in the background (returns immediately, doesn't block the main loop); on completion the result is auto-i…",
       "cross-agent-support": "Mentions Claude Code, Cursor"
     },
     "capability_hits": {
       "multi-account-switching": 1,
-      "multi-agent-orchestration": 9,
+      "multi-agent-orchestration": 8,
       "parallel-execution": 1,
       "worktree-isolation": 2,
       "model-routing": 1,
       "usage-analytics": 1,
-      "memory-context": 4,
+      "memory-context": 3,
       "skills-plugins": 1,
       "agent-runtime": 2,
-      "mcp-support": 7,
-      "security-isolation": 1,
+      "mcp-support": 10,
       "gui-desktop": 2,
       "notifications": 1,
       "cross-agent-support": 2
     },
     "friction": {
       "level": "moderate",
-      "score": 46,
+      "score": 40,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
@@ -114,7 +111,6 @@
         "API key configuration",
         "config.json/yaml/toml",
         "database dependency",
-        "database migration",
         "server/reverse-proxy setup"
       ],
       "friendliness_signals": [],
@@ -154,7 +150,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.352
+      "external_link_ratio": 0.357
     },
     "highlights": [
       "Cost vs Claude Code — pricing the same token trace of these 7 tasks under each vendor's official rates (and crediting Dao Code's high hit rate to Claude too, in its favor), total cost is st…",
@@ -176,10 +172,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-28T13:01:22+00:00",
+  "fetched_at": "2026-11-29T13:25:55+00:00",
   "categories": [
-    "desktop-ui",
     "failover",
+    "model-routing",
     "parallelism"
   ],
   "primary_category": "parallelism",

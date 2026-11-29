@@ -6,9 +6,9 @@
   "url": "https://github.com/oceanbase/powercontext",
   "description": "Agent memory: long-term memory & agent memory handoff. Claude Code & Codex.",
   "homepage": "https://powercontext.oceanbase.io",
-  "stars": 1903,
-  "forks": 688,
-  "open_issues": 166,
+  "stars": 1914,
+  "forks": 689,
+  "open_issues": 165,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -29,33 +29,33 @@
     "self-evolving"
   ],
   "created_at": "2025-11-10T02:46:06Z",
-  "updated_at": "2026-11-28T12:51:25Z",
-  "pushed_at": "2026-11-28T03:26:59Z",
+  "updated_at": "2026-11-29T12:24:40Z",
+  "pushed_at": "2026-11-29T10:14:33Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 383,
+  "age_days": 384,
   "days_since_push": 0,
   "health_score": 59,
   "health_components": {
     "popularity": 65.6,
-    "momentum": 18.2,
+    "momentum": 17.3,
     "maintenance": 100.0,
     "documentation": 65.0,
     "accessibility": 52.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 109,
+    "stars_gained": 104,
     "days_span": 5,
-    "stars_per_day": 21.8,
-    "lifetime_stars_per_day": 4.97,
+    "stars_per_day": 20.8,
+    "lifetime_stars_per_day": 4.98,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "oceanbase/powercontext",
-    "readme_chars": 24348,
+    "readme_chars": 24495,
     "capabilities": [
       "multi-agent-orchestration",
       "memory-context",
@@ -128,7 +128,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.52
+      "external_link_ratio": 1.511
     },
     "highlights": [
       "Same 24 tasks, memory generation included: 32.57% fewer tokens and 15.42% lower estimated model cost, with both groups solving the same 16 tasks.",
@@ -150,7 +150,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-28T13:01:09+00:00",
+  "fetched_at": "2026-11-29T13:25:40+00:00",
   "categories": [
     "desktop-ui",
     "failover",

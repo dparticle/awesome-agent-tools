@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 7,490 |
-| Star velocity | 16.2/day (history basis, 5d span) |
-| Health score | 64/100 |
+| Stars | 7,504 |
+| Star velocity | 13.8/day (history basis, 5d span) |
+| Health score | 65/100 |
 | Documentation | 67/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Swift |
 | Created | 2026-09-27 |
-| Last push | 2026-11-28 (0 days ago) |
-| Analyzed README | 59,870 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-29 (0 days ago) |
+| Analyzed README | 60,869 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -66,18 +66,18 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 29/100)
+- **Difficulty:** 🟢 Easy (friction score 20/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `brew tap louis-cfm/coucou https://github.com/Louis-CFM/coucou`
 
-**Signals that make it easy:** Homebrew install, native installer / package
+**Signals that make it easy:** Homebrew install, global npm install, native installer / package
 
 **Signals that add work:** git clone (build from source), npm install/build
 
 **Configuration required:** API key configuration, sign-in required, database dependency
 
-*Easy. install via Homebrew install, native installer / package; needs git clone (build from source), npm install/build; configure API key configuration, sign-in required; one-click setup*
+*Easy. install via Homebrew install, global npm install; needs git clone (build from source), npm install/build; configure API key configuration, sign-in required; one-click setup*
 
 ## Documentation quality
 
@@ -100,10 +100,10 @@ Score **67/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 77.5 |
-| momentum | 13.5 |
+| momentum | 11.5 |
 | maintenance | 100.0 |
 | documentation | 67.0 |
-| accessibility | 71.0 |
+| accessibility | 80.0 |
 
 ---
 

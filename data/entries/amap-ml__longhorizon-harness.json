@@ -6,8 +6,8 @@
   "url": "https://github.com/AMAP-ML/LongHorizon-Harness",
   "description": "The long-horizon computer-use harness. Run AI agents across desktop apps and the CLI for extended periods while preserving task state and making reliable progress on complex workflows. Features fresh-context execution, durable verified state, independent auditing, recoverable progress, and native Claude Code / Codex / OpenClaw integration.",
   "homepage": "https://lh-harness.pages.dev",
-  "stars": 1896,
-  "forks": 198,
+  "stars": 1900,
+  "forks": 197,
   "open_issues": 23,
   "language": "Python",
   "license": "MIT",
@@ -31,27 +31,27 @@
     "loop-engineering"
   ],
   "created_at": "2026-08-04T04:30:58Z",
-  "updated_at": "2026-11-28T04:46:16Z",
+  "updated_at": "2026-11-29T09:30:36Z",
   "pushed_at": "2026-11-11T09:40:18Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 116,
-  "days_since_push": 17,
+  "age_days": 117,
+  "days_since_push": 18,
   "health_score": 58,
   "health_components": {
     "popularity": 65.6,
-    "momentum": 1.5,
+    "momentum": 2.0,
     "maintenance": 92.0,
     "documentation": 75.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 9,
+    "stars_gained": 12,
     "days_span": 5,
-    "stars_per_day": 1.8,
-    "lifetime_stars_per_day": 16.34,
+    "stars_per_day": 2.4,
+    "lifetime_stars_per_day": 16.24,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -161,10 +161,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-28T13:01:10+00:00",
+  "fetched_at": "2026-11-29T13:25:40+00:00",
   "categories": [
     "desktop-ui",
-    "mcp",
+    "model-routing-2",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",
@@ -193,14 +193,14 @@
         "security-isolation",
         "self-hosted"
       ],
-      "star_ratio": 16.167,
-      "momentum_ratio": 11.778,
+      "star_ratio": 16.142,
+      "momentum_ratio": 9.0,
       "setup_delta": 2,
       "dominance": 0.99,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "16.17x the stars (30,652 vs 1,896)",
-        "11.78x the star velocity (21.2/day vs 1.8/day)",
+        "16.14x the stars (30,669 vs 1,900)",
+        "9.00x the star velocity (21.6/day vs 2.4/day)",
         "slightly heavier setup (+2 friction, within tolerance)"
       ],
       "reasons_zh": [],

@@ -6,33 +6,33 @@
   "url": "https://github.com/kagisearch/kagimcp",
   "description": "The Official Model Context Protocol (MCP) server for Kagi Search & other tools.",
   "homepage": "",
-  "stars": 579,
+  "stars": 581,
   "forks": 53,
   "open_issues": 8,
   "language": "Python",
   "license": "MIT",
   "topics": [],
   "created_at": "2024-12-13T02:41:16Z",
-  "updated_at": "2026-11-27T13:44:06Z",
+  "updated_at": "2026-11-29T01:12:59Z",
   "pushed_at": "2026-11-24T01:20:49Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 715,
-  "days_since_push": 4,
+  "age_days": 716,
+  "days_since_push": 5,
   "health_score": 48,
   "health_components": {
     "popularity": 55.3,
-    "momentum": 0.8,
+    "momentum": 1.0,
     "maintenance": 100.0,
     "documentation": 35.0,
     "accessibility": 54.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 5,
+    "stars_gained": 6,
     "days_span": 5,
-    "stars_per_day": 1.0,
+    "stars_per_day": 1.2,
     "lifetime_stars_per_day": 0.81,
     "basis": "history",
     "is_fast_riser": false
@@ -124,7 +124,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-28T13:01:28+00:00",
+  "fetched_at": "2026-11-29T13:26:02+00:00",
   "categories": [
     "teams-self-hosting"
   ],
@@ -150,14 +150,14 @@
         "model-routing",
         "self-hosted"
       ],
-      "star_ratio": 21.784,
-      "momentum_ratio": 38.8,
+      "star_ratio": 21.747,
+      "momentum_ratio": 31.333,
       "setup_delta": -14,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "21.78x the stars (12,613 vs 579)",
-        "38.80x the star velocity (38.8/day vs 1.0/day)",
+        "21.75x the stars (12,635 vs 581)",
+        "31.33x the star velocity (37.6/day vs 1.2/day)",
         "no harder to set up (32 vs 46 friction)"
       ],
       "reasons_zh": [],
@@ -186,7 +186,7 @@
           "worktree-isolation"
         ],
         "incumbent_health": 48,
-        "challenger_health": 72,
+        "challenger_health": 71,
         "incumbent_setup_score": 46,
         "challenger_setup_score": 32
       }

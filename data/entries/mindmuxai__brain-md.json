@@ -32,22 +32,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 163,
-  "days_since_push": 15,
+  "age_days": 164,
+  "days_since_push": 16,
   "health_score": 55,
   "health_components": {
     "popularity": 57.2,
-    "momentum": 1.0,
+    "momentum": 0.7,
     "maintenance": 92.0,
     "documentation": 53.0,
     "accessibility": 100.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 6,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 1.2,
-    "lifetime_stars_per_day": 4.46,
+    "stars_per_day": 0.8,
+    "lifetime_stars_per_day": 4.43,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -144,7 +144,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-28T13:01:24+00:00",
+  "fetched_at": "2026-11-29T13:25:58+00:00",
   "categories": [
     "desktop-ui",
     "model-routing",

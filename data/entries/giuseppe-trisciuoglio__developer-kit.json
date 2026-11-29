@@ -36,8 +36,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 403,
-  "days_since_push": 79,
+  "age_days": 404,
+  "days_since_push": 80,
   "health_score": 44,
   "health_components": {
     "popularity": 51.4,
@@ -147,7 +147,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-28T13:01:40+00:00",
+  "fetched_at": "2026-11-29T13:26:16+00:00",
   "categories": [
     "failover",
     "model-routing"
@@ -175,14 +175,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 3.062,
-      "momentum_ratio": 16.0,
+      "star_ratio": 3.07,
+      "momentum_ratio": 20.0,
       "setup_delta": -20,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "3.06x the stars (1,139 vs 372)",
-        "16.00x the star velocity (0.8/day vs 0.0/day)",
+        "3.07x the stars (1,142 vs 372)",
+        "20.00x the star velocity (1.0/day vs 0.0/day)",
         "no harder to set up (46 vs 66 friction)"
       ],
       "reasons_zh": [],

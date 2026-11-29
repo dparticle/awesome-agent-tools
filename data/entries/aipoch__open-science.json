@@ -6,9 +6,9 @@
   "url": "https://github.com/aipoch/open-science",
   "description": "The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP tools and connectors, Python/R execution and traceable artifacts for reproducible research on macOS, Windows and Linux.",
   "homepage": "https://aipoch.com/open-science",
-  "stars": 5591,
+  "stars": 5593,
   "forks": 561,
-  "open_issues": 42,
+  "open_issues": 40,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,29 +34,29 @@
     "scientific-research"
   ],
   "created_at": "2026-07-03T02:50:10Z",
-  "updated_at": "2026-11-28T11:06:50Z",
-  "pushed_at": "2026-11-28T11:07:34Z",
+  "updated_at": "2026-11-29T09:30:34Z",
+  "pushed_at": "2026-11-29T12:46:37Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 148,
+  "age_days": 149,
   "days_since_push": 0,
   "health_score": 66,
   "health_components": {
-    "popularity": 74.9,
-    "momentum": 3.7,
+    "popularity": 75.0,
+    "momentum": 3.5,
     "maintenance": 100.0,
     "documentation": 76.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 22,
+    "stars_gained": 21,
     "days_span": 5,
-    "stars_per_day": 4.4,
-    "lifetime_stars_per_day": 37.78,
+    "stars_per_day": 4.2,
+    "lifetime_stars_per_day": 37.54,
     "basis": "history",
-    "is_fast_riser": true
+    "is_fast_riser": false
   },
   "analysis": {
     "full_name": "aipoch/open-science",
@@ -163,13 +163,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-28T13:00:41+00:00",
+  "fetched_at": "2026-11-29T13:25:08+00:00",
   "categories": [
     "desktop-ui",
-    "mcp",
+    "security",
     "sessions-memory"
   ],
-  "primary_category": "mcp",
+  "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "active",
     "note_en": "",

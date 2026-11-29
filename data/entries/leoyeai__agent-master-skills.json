@@ -8,7 +8,7 @@
   "homepage": "https://myclaw.ai",
   "stars": 2229,
   "forks": 339,
-  "open_issues": 41,
+  "open_issues": 42,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -34,8 +34,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 271,
-  "days_since_push": 6,
+  "age_days": 272,
+  "days_since_push": 7,
   "health_score": 50,
   "health_components": {
     "popularity": 67.0,
@@ -49,7 +49,7 @@
     "stars_gained": 7,
     "days_span": 5,
     "stars_per_day": 1.4,
-    "lifetime_stars_per_day": 8.23,
+    "lifetime_stars_per_day": 8.19,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -171,7 +171,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-28T13:01:08+00:00",
+  "fetched_at": "2026-11-29T13:25:39+00:00",
   "categories": [
     "failover",
     "mobile",

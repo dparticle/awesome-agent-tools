@@ -6,9 +6,9 @@
   "url": "https://github.com/trailhq/Trail-Code",
   "description": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.",
   "homepage": "https://trailhq.com/trail-code",
-  "stars": 11535,
-  "forks": 1032,
-  "open_issues": 280,
+  "stars": 11545,
+  "forks": 1033,
+  "open_issues": 282,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -31,27 +31,27 @@
     "tree-sitter"
   ],
   "created_at": "2026-07-03T13:44:21Z",
-  "updated_at": "2026-11-28T12:10:01Z",
-  "pushed_at": "2026-11-28T07:43:42Z",
+  "updated_at": "2026-11-29T08:19:26Z",
+  "pushed_at": "2026-11-29T06:04:08Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 147,
+  "age_days": 148,
   "days_since_push": 0,
   "health_score": 61,
   "health_components": {
     "popularity": 81.2,
-    "momentum": 13.0,
+    "momentum": 13.2,
     "maintenance": 100.0,
     "documentation": 64.0,
     "accessibility": 42.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 78,
+    "stars_gained": 79,
     "days_span": 5,
-    "stars_per_day": 15.6,
-    "lifetime_stars_per_day": 78.47,
+    "stars_per_day": 15.8,
+    "lifetime_stars_per_day": 78.01,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -162,10 +162,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-28T13:00:35+00:00",
+  "fetched_at": "2026-11-29T13:25:01+00:00",
   "categories": [
     "billing-2",
-    "mcp",
+    "failover",
     "model-routing"
   ],
   "primary_category": "billing-2",

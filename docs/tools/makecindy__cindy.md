@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 10,746 |
-| Star velocity | 53.8/day (history basis, 5d span) |
+| Stars | 10,796 |
+| Star velocity | 51.2/day (history basis, 5d span) |
 | Health score | 66/100 |
 | Documentation | 55/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-07-22 |
-| Last push | 2026-11-28 (0 days ago) |
-| Analyzed README | 17,046 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-29 (0 days ago) |
+| Analyzed README | 17,253 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -40,13 +40,15 @@
 
 ### Model / provider routing
 
+> may be able to link the new
+
 ### Billing & metering
 
 > supported subscription you already pay for,
 
 ### Usage analytics
 
-> cords may be able to link the new
+> custom provider names, or endpoint addresses.
 
 ### MCP support
 
@@ -94,8 +96,8 @@ Score **55/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 80.6 |
-| momentum | 44.8 |
+| popularity | 80.7 |
+| momentum | 42.7 |
 | maintenance | 100.0 |
 | documentation | 55.0 |
 | accessibility | 35.0 |

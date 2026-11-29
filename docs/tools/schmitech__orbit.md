@@ -21,7 +21,7 @@
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2025-03-10 |
-| Last push | 2026-11-24 (3 days ago) |
+| Last push | 2026-11-24 (4 days ago) |
 | Analyzed README | 14,379 chars from `raw:HEAD/README.md` |
 
 ## What it solves

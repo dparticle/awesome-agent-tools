@@ -8,7 +8,7 @@
   "homepage": "https://mnemon.dev",
   "stars": 751,
   "forks": 86,
-  "open_issues": 13,
+  "open_issues": 14,
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [
@@ -36,22 +36,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 281,
-  "days_since_push": 4,
-  "health_score": 52,
+  "age_days": 282,
+  "days_since_push": 6,
+  "health_score": 51,
   "health_components": {
     "popularity": 57.5,
-    "momentum": 2.3,
+    "momentum": 1.5,
     "maintenance": 100.0,
     "documentation": 66.0,
     "accessibility": 36.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 14,
+    "stars_gained": 9,
     "days_span": 5,
-    "stars_per_day": 2.8,
-    "lifetime_stars_per_day": 2.67,
+    "stars_per_day": 1.8,
+    "lifetime_stars_per_day": 2.66,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -158,10 +158,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-28T13:01:23+00:00",
+  "fetched_at": "2026-11-29T13:25:57+00:00",
   "categories": [
     "failover",
-    "mcp",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 687 |
-| Star velocity | 2.2/day (history basis, 5d span) |
+| Stars | 692 |
+| Star velocity | 2.8/day (history basis, 5d span) |
 | Health score | 56/100 |
 | Documentation | 65/100 |
 | Tier | 🔹 Notable |
@@ -22,7 +22,7 @@
 | Language | TypeScript |
 | Created | 2026-02-27 |
 | Last push | 2026-11-28 (0 days ago) |
-| Analyzed README | 50,951 chars from `raw:HEAD/README.md` |
+| Analyzed README | 51,390 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -62,7 +62,7 @@
 
 ### Self-hostable
 
-> Codex, Cursor, OpenCode, or Pi across repositories, panes, tabs, worktrees, and review loops.
+> d Antigravity drive Pane through the runpane CLI, without the pane MCP tools or Pane's skills.
 
 ### GUI / desktop app
 
@@ -115,8 +115,8 @@ Score **65/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 56.7 |
-| momentum | 1.8 |
+| popularity | 56.8 |
+| momentum | 2.3 |
 | maintenance | 100.0 |
 | documentation | 65.0 |
 | accessibility | 79.0 |

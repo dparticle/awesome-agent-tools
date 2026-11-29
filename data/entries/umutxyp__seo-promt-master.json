@@ -6,7 +6,7 @@
   "url": "https://github.com/umutxyp/Seo-Promt-Master",
   "description": "Open-source SEO & GEO audit: a zero-dependency CLI (npx), an agent skill for Claude Code, Cursor, Codex, Gemini & Copilot, 47 SEO prompts and a cited Google/Bing/AI-search knowledge base. Checks robots.txt, sitemaps, canonicals, hreflang, structured data, Core Web Vitals and AI crawlers — then fixes them.",
   "homepage": "https://codeshare.me",
-  "stars": 603,
+  "stars": 604,
   "forks": 322,
   "open_issues": 0,
   "language": "JavaScript",
@@ -34,26 +34,26 @@
     "technical-seo"
   ],
   "created_at": "2022-03-18T13:08:50Z",
-  "updated_at": "2026-11-27T16:02:18Z",
+  "updated_at": "2026-11-28T16:24:04Z",
   "pushed_at": "2026-11-21T13:02:37Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1715,
-  "days_since_push": 6,
-  "health_score": 54,
+  "age_days": 1717,
+  "days_since_push": 8,
+  "health_score": 53,
   "health_components": {
     "popularity": 55.6,
-    "momentum": 1.2,
-    "maintenance": 100.0,
+    "momentum": 0.7,
+    "maintenance": 92.0,
     "documentation": 61.0,
     "accessibility": 72.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 7,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 1.4,
+    "stars_per_day": 0.8,
     "lifetime_stars_per_day": 0.35,
     "basis": "history",
     "is_fast_riser": false
@@ -148,7 +148,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-28T13:01:27+00:00",
+  "fetched_at": "2026-11-29T13:26:01+00:00",
   "categories": [
     "desktop-ui",
     "sessions-memory"
@@ -175,14 +175,14 @@
         "gui-desktop",
         "memory-context"
       ],
-      "star_ratio": 2.539,
-      "momentum_ratio": 2.286,
+      "star_ratio": 2.543,
+      "momentum_ratio": 5.25,
       "setup_delta": 3,
-      "dominance": 0.85,
+      "dominance": 0.947,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "2.54x the stars (1,531 vs 603)",
-        "2.29x the star velocity (3.2/day vs 1.4/day)",
+        "2.54x the stars (1,536 vs 604)",
+        "5.25x the star velocity (4.2/day vs 0.8/day)",
         "slightly heavier setup (+3 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -204,7 +204,7 @@
           "skills-plugins",
           "team-collaboration"
         ],
-        "incumbent_health": 54,
+        "incumbent_health": 53,
         "challenger_health": 54,
         "incumbent_setup_score": 28,
         "challenger_setup_score": 31

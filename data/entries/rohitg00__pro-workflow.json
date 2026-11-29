@@ -38,22 +38,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 299,
-  "days_since_push": 60,
+  "age_days": 300,
+  "days_since_push": 61,
   "health_score": 49,
   "health_components": {
     "popularity": 69.5,
-    "momentum": 0.7,
+    "momentum": 0.3,
     "maintenance": 78.0,
     "documentation": 46.0,
     "accessibility": 51.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 4,
+    "stars_gained": 2,
     "days_span": 5,
-    "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 9.94,
+    "stars_per_day": 0.4,
+    "lifetime_stars_per_day": 9.91,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -168,7 +168,8 @@
       "external_link_ratio": 0.557
     },
     "highlights": [
-      "Orchestrate, don't micromanage &mdash; wire patterns together, let agents execute."
+      "Orchestrate, don't micromanage &mdash; wire patterns together, let agents execute.",
+      "Quality gates &mdash; LLM-powered hooks, deterministic git/secret guards, compaction-aware state, cost tracking."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -179,7 +180,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-28T13:01:06+00:00",
+  "fetched_at": "2026-11-29T13:25:36+00:00",
   "categories": [
     "failover",
     "model-routing",

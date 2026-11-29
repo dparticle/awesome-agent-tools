@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,487 |
+| Stars | 5,503 |
 | Star velocity | 10.6/day (history basis, 5d span) |
 | Health score | 64/100 |
 | Documentation | 73/100 |

@@ -6,9 +6,9 @@
   "url": "https://github.com/zilliztech/memsearch",
   "description": "A persistent, unified memory layer for all your AI agents (e.g. Claude Code, Codex, DSH), backed by Markdown and Milvus.",
   "homepage": "https://zilliztech.github.io/memsearch/",
-  "stars": 2959,
+  "stars": 2967,
   "forks": 298,
-  "open_issues": 253,
+  "open_issues": 254,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -34,26 +34,26 @@
     "skills"
   ],
   "created_at": "2026-02-09T02:29:16Z",
-  "updated_at": "2026-11-28T11:24:43Z",
+  "updated_at": "2026-11-29T10:51:11Z",
   "pushed_at": "2026-11-27T03:46:27Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 292,
-  "days_since_push": 1,
+  "age_days": 293,
+  "days_since_push": 2,
   "health_score": 58,
   "health_components": {
     "popularity": 69.4,
-    "momentum": 5.0,
+    "momentum": 5.5,
     "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 51.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 30,
+    "stars_gained": 33,
     "days_span": 5,
-    "stars_per_day": 6.0,
+    "stars_per_day": 6.6,
     "lifetime_stars_per_day": 10.13,
     "basis": "history",
     "is_fast_riser": true
@@ -156,7 +156,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-28T13:01:07+00:00",
+  "fetched_at": "2026-11-29T13:25:36+00:00",
   "categories": [
     "model-routing",
     "model-routing-2",
@@ -187,14 +187,14 @@
         "skills-plugins",
         "team-collaboration"
       ],
-      "star_ratio": 4.263,
-      "momentum_ratio": 6.467,
+      "star_ratio": 4.259,
+      "momentum_ratio": 5.697,
       "setup_delta": -17,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "4.26x the stars (12,613 vs 2,959)",
-        "6.47x the star velocity (38.8/day vs 6.0/day)",
+        "4.26x the stars (12,635 vs 2,967)",
+        "5.70x the star velocity (37.6/day vs 6.6/day)",
         "no harder to set up (32 vs 49 friction)"
       ],
       "reasons_zh": [],
@@ -226,7 +226,7 @@
           "worktree-isolation"
         ],
         "incumbent_health": 58,
-        "challenger_health": 72,
+        "challenger_health": 71,
         "incumbent_setup_score": 49,
         "challenger_setup_score": 32
       }

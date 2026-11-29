@@ -6,20 +6,20 @@
   "url": "https://github.com/basketikun/chatgpt2api",
   "description": "ChatGPT 官网接口纯协议逆向实现，Go 语言编写，高并发、低内存、高性能。指纹级请求还原，支持 GPT-Image-2.6 生图/改图、GIF 动图、文本模型与语音合成/转写，兼容 OpenAI 接口协议，在线批量生图，号池管理，支持导入 CPA、sub2api 号池，可接入 Cherry Studio、New API 等软件",
   "homepage": "https://linux.do",
-  "stars": 7015,
-  "forks": 1772,
+  "stars": 7023,
+  "forks": 1773,
   "open_issues": 2,
   "language": "Go",
   "license": "MIT",
   "topics": [],
   "created_at": "2026-04-19T14:53:01Z",
-  "updated_at": "2026-11-28T06:58:58Z",
+  "updated_at": "2026-11-29T10:01:00Z",
   "pushed_at": "2026-11-22T07:47:06Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 222,
-  "days_since_push": 6,
+  "age_days": 223,
+  "days_since_push": 7,
   "health_score": 54,
   "health_components": {
     "popularity": 76.9,
@@ -33,7 +33,7 @@
     "stars_gained": 33,
     "days_span": 5,
     "stars_per_day": 6.6,
-    "lifetime_stars_per_day": 31.6,
+    "lifetime_stars_per_day": 31.49,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -120,7 +120,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-28T13:01:01+00:00",
+  "fetched_at": "2026-11-29T13:25:29+00:00",
   "categories": [
     "billing"
   ],
@@ -147,13 +147,13 @@
         "self-hosted"
       ],
       "star_ratio": 4.696,
-      "momentum_ratio": 5.03,
+      "momentum_ratio": 5.212,
       "setup_delta": 1,
       "dominance": 0.995,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "4.70x the stars (32,942 vs 7,015)",
-        "5.03x the star velocity (33.2/day vs 6.6/day)",
+        "4.70x the stars (32,982 vs 7,023)",
+        "5.21x the star velocity (34.4/day vs 6.6/day)",
         "slightly heavier setup (+1 friction, within tolerance)"
       ],
       "reasons_zh": [],
