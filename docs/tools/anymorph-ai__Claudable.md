@@ -2,7 +2,7 @@
 
 # anymorph-ai/Claudable
 
-> Claudable is an open-source Next.js web app builder that combines local AI coding CLI agents (Claude Code, Codex CLI, Cursor CLI, Qwen Code, Z.AI GLM, and MiniMax) with a fast, Lovable-grade visual app-building workspace.
+> Claudable is an open-source Next.js web app builder that combines local AI coding CLI agents (Claude Code, Codex CLI, Gemini through the Antigravity CLI, and OpenCode) with a fast, Lovable-grade visual app-building workspace.
 
 [Repository](https://github.com/anymorph-ai/Claudable) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,29 +12,29 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 4,053 |
-| Star velocity | 0.0/day (history basis, 52d span) |
-| Health score | 57/100 |
-| Documentation | 58/100 |
+| Stars | 4,050 |
+| Star velocity | 8.7/day (lifetime basis, 467d span) |
+| Health score | 60/100 |
+| Documentation | 64/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2025-08-20 |
-| Last push | 2026-11-29 (0 days ago) |
-| Analyzed README | 11,626 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-30 (0 days ago) |
+| Analyzed README | 13,564 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-agent orchestration
 
-### API gateway / proxy
+### Model / provider routing
 
-> 3/month (GLM Coding Lite) to $30/month (GLM Coding Max)
+> abase Access Tokens → Generate new token
 
 ### Agent runtime
 
-> run natively on macOS, Windows, and Linux.
+> nd publish to Vercel directly from the workspace.
 
 ### MCP support
 
@@ -46,32 +46,33 @@
 
 ### Cross-agent support
 
-> Mentions Claude Code, Codex, Cursor, Qwen Code
+> Mentions Claude Code, Codex, Cursor, Gemini CLI
 
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 38/100)
+- **Difficulty:** 🟢 Easy (friction score 32/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `npm install -g @anthropic-ai/claude-code`
 
-**Signals that make it easy:** global npm install
+**Signals that make it easy:** npx one-liner, curl | sh installer, global npm install
 
 **Signals that add work:** git clone (build from source), npm install/build
 
-**Configuration required:** API key configuration, database dependency, database migration
+**Configuration required:** environment variables, API key configuration, sign-in required, database dependency, database migration
 
-*Some setup. install via global npm install; needs git clone (build from source), npm install/build; configure API key configuration, database dependency; one-click setup*
+*Easy. install via npx one-liner, curl | sh installer; needs git clone (build from source), npm install/build; configure environment variables, API key configuration; one-click setup*
 
 ## Documentation quality
 
-Score **58/100**, based on these detected signals:
+Score **64/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
 - has section headings
 - has a quick-start section
 - documents installation
+- documents configuration
 - has troubleshooting/FAQ
 - mentions licensing
 - links to dedicated docs
@@ -81,11 +82,11 @@ Score **58/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 72.2 |
-| momentum | 0.0 |
+| popularity | 72.1 |
+| momentum | 7.2 |
 | maintenance | 100.0 |
-| documentation | 58.0 |
-| accessibility | 62.0 |
+| documentation | 64.0 |
+| accessibility | 68.0 |
 
 ---
 

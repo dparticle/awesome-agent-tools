@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "full_name": "shader-effects-inc/shaders",
+  "name": "shaders",
+  "owner": "shader-effects-inc",
+  "url": "https://github.com/shader-effects-inc/shaders",
+  "description": "WebGPU components for React, Vue, Svelte, Solid, JS & Framer",
+  "homepage": "https://shaders.com",
+  "stars": 6080,
+  "forks": 291,
+  "open_issues": 3,
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "cli",
+    "javascript",
+    "mcp",
+    "react",
+    "shaders",
+    "solid",
+    "svelte",
+    "vue",
+    "webgpu-shaders"
+  ],
+  "created_at": "2026-09-29T16:36:26Z",
+  "updated_at": "2026-11-30T11:36:58Z",
+  "pushed_at": "2026-11-30T14:57:04Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 61,
+  "days_since_push": 0,
+  "health_score": 78,
+  "health_components": {
+    "popularity": 75.7,
+    "momentum": 83.1,
+    "maintenance": 100.0,
+    "documentation": 39.0,
+    "accessibility": 87.0
+  },
+  "tier": "flagship",
+  "momentum": {
+    "stars_gained": 6080,
+    "days_span": 61,
+    "stars_per_day": 99.67,
+    "lifetime_stars_per_day": 99.67,
+    "basis": "lifetime",
+    "is_fast_riser": true
+  },
+  "analysis": {
+    "full_name": "shader-effects-inc/shaders",
+    "readme_chars": 8950,
+    "capabilities": [
+      "agent-runtime",
+      "mcp-support",
+      "gui-desktop",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "agent-runtime": "",
+      "mcp-support": "then ship them as components in your web projects",
+      "gui-desktop": "nt writes when it designs a custom component in the app.",
+      "cross-agent-support": "Mentions Claude Code, Codex, Cursor"
+    },
+    "capability_hits": {
+      "agent-runtime": 1,
+      "mcp-support": 3,
+      "gui-desktop": 3,
+      "cross-agent-support": 3
+    },
+    "friction": {
+      "level": "low",
+      "score": 33,
+      "out_of_the_box": true,
+      "non_programmer_friendly": true,
+      "easy_signals": [
+        "npx one-liner"
+      ],
+      "hard_signals": [
+        "pnpm install/build",
+        "npm install/build"
+      ],
+      "config_signals": [
+        "sign-in required"
+      ],
+      "friendliness_signals": [
+        "GUI application"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "note_en": "Easy. install via npx one-liner; needs pnpm install/build, npm install/build; configure sign-in required; GUI application",
+      "note_zh": "较易上手。可通过 npx one-liner 安装；需要 pnpm install/build、npm install/build；需配置 sign-in required；GUI application"
+    },
+    "doc_score": 39,
+    "doc_signals": [
+      "contains code blocks",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "has contribution guidance",
+      "mentions licensing"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Cursor"
+    ],
+    "summary_en": "Design WebGPU effects with your AI agent, then ship them as components in your web projects",
+    "summary_zh": "",
+    "install_hint": "npm install shaders",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 1.564
+    },
+    "highlights": [],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "rising",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-11-30T15:28:06+00:00",
+  "categories": [
+    "desktop-ui"
+  ],
+  "primary_category": "desktop-ui",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

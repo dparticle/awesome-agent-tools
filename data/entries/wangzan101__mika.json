@@ -6,9 +6,9 @@
   "url": "https://github.com/wangzan101/Mika",
   "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
   "homepage": "https://mikaphone.com",
-  "stars": 10238,
-  "forks": 2288,
-  "open_issues": 32,
+  "stars": 10361,
+  "forks": 2315,
+  "open_issues": 55,
   "language": "Kotlin",
   "license": "Apache-2.0",
   "topics": [
@@ -22,50 +22,56 @@
     "mobile-agent"
   ],
   "created_at": "2026-10-29T14:34:07Z",
-  "updated_at": "2026-11-29T13:09:49Z",
-  "pushed_at": "2026-11-29T12:57:47Z",
+  "updated_at": "2026-11-30T15:19:46Z",
+  "pushed_at": "2026-11-30T12:08:53Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 30,
+  "age_days": 32,
   "days_since_push": 0,
-  "health_score": 73,
+  "health_score": 76,
   "health_components": {
-    "popularity": 80.2,
-    "momentum": 65.7,
+    "popularity": 80.3,
+    "momentum": 67.2,
     "maintenance": 100.0,
-    "documentation": 33.0,
+    "documentation": 49.0,
     "accessibility": 80.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 394,
+    "stars_gained": 403,
     "days_span": 5,
-    "stars_per_day": 78.8,
-    "lifetime_stars_per_day": 341.27,
+    "stars_per_day": 80.6,
+    "lifetime_stars_per_day": 323.78,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "wangzan101/Mika",
-    "readme_chars": 14169,
+    "readme_chars": 20854,
     "capabilities": [
+      "remote-control",
       "mobile-access",
       "model-routing",
       "billing-metering",
-      "mcp-support"
+      "mcp-support",
+      "cross-agent-support"
     ],
     "capability_evidence": {
-      "mobile-access": "Several demos use apps popular in China: WeChat is the main messaging app there, and Xiaohongshu (RED) is a lifestyle and social platform.",
+      "remote-control": "7 tomorrow\" (asks you before deleting or texting)",
+      "mobile-access": "China: WeChat is the main messaging app there, Meituan is for food delivery, and Xiaohongshu (RED) and Dianping are for finding places to go.",
       "model-routing": "谱 Coding Plan, 硅基流动, 火山方舟, MiniMax, 阶跃星辰, 腾讯混元, 百度千帆, OpenRouter, OpenDesign Go, OpenCode Go, Anthropic, Gemini, OpenAI, xAI, Mistral, Groq, Cloudflare Workers AI, Ollama, LM Studio and more; for any other provider pick…",
       "billing-metering": "Apps 阿里巴巴, 支付宝, Amazon, Android 设置, 百度, 百家号, 哔哩哔哩, BOSS直聘, ChatGPT, Chrome, 得到, 大众点评, Discord, 抖音, 飞书, GitHub, Gmail, Google Calendar, Google Maps, Instagram, 京东, 即刻, 快手, 领英, 美团, 美团外卖, Netflix, 拼多多, QQ, QQ邮箱, QQ音乐",
-      "mcp-support": "nd computing A Linux sandbox per conversation runs Python, Node and shell on the files you send (arm64)"
+      "mcp-support": "often as templates with blanks; chain several steps and it does them in order.",
+      "cross-agent-support": "Mentions Claude Code, Codex, OpenCode"
     },
     "capability_hits": {
+      "remote-control": 1,
       "mobile-access": 2,
       "model-routing": 1,
       "billing-metering": 1,
-      "mcp-support": 1
+      "mcp-support": 1,
+      "cross-agent-support": 3
     },
     "friction": {
       "level": "low",
@@ -84,25 +90,31 @@
       ],
       "platforms": [
         "Linux",
+        "iOS",
         "Android",
         "Web"
       ],
       "note_en": "Easy. configure API key configuration, sign-in required; explicitly no coding required",
       "note_zh": "较易上手。需配置 API key configuration、sign-in required；explicitly no coding required"
     },
-    "doc_score": 33,
+    "doc_score": 49,
     "doc_signals": [
+      "contains code blocks",
       "has section headings",
       "documents installation",
       "has troubleshooting/FAQ",
       "has contribution guidance",
       "mentions licensing",
-      "has a Chinese translation"
+      "has a Chinese translation",
+      "explains architecture",
+      "long, detailed README"
     ],
     "agents": [
+      "Claude Code",
+      "Codex",
       "OpenCode"
     ],
-    "summary_en": "An AI assistant on your phone: say what you need, and it works your apps and the web until it's done.",
+    "summary_en": "The AI assistant that lives in your phone: say one sentence, and it gets the job done in the background.",
     "summary_zh": "",
     "install_hint": "",
     "source": "raw:HEAD/README.md",
@@ -110,10 +122,13 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.423
+      "external_link_ratio": 0.288
     },
     "highlights": [
-      "API keys and memories are stored encrypted on the phone; conversations and run records stay on the device; update checks only contact GitHub."
+      "Automation: \"Do my daily check-ins in these shopping apps, and every day at 8 from now on\", \"Tell me when this drops by more than $50\"",
+      "Phone data: \"Move tomorrow's meeting to 4 and text everyone invited\", \"What was that verification code just now?\", \"Turn on Do Not Disturb and turn it off at 7 tomorrow\" (asks you before de…",
+      "Extensions: MCP servers (Notion, GitHub and more, with guided setup) and plugins; a Feishu bot (Feishu).",
+      "There is no Mika server: what you say and what's on your screen go only to the model provider you set up; API keys and memories are stored encrypted on the phone, conversations and run reco…"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -124,7 +139,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-29T13:25:02+00:00",
+  "fetched_at": "2026-11-30T15:27:59+00:00",
   "categories": [
     "mobile",
     "voice"

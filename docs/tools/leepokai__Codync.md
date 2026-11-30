@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,519 |
-| Star velocity | 15.0/day (history basis, 5d span) |
-| Health score | 63/100 |
+| Stars | 2,561 |
+| Star velocity | 19.4/day (history basis, 5d span) |
+| Health score | 64/100 |
 | Documentation | 63/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-03-18 |
-| Last push | 2026-11-29 (0 days ago) |
-| Analyzed README | 25,925 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-30 (0 days ago) |
+| Analyzed README | 27,433 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -36,7 +36,17 @@
 
 ### Multi-agent orchestration
 
-> other visible bots and message one; the reply comes back to it as a new turn, and it answers you then.
+> message one; a thread of the recipient usually answers, and the reply comes back to the sender as a new turn, and it answers you then.
+
+### Parallel execution
+
+> ntation detail (resumed with session/load, restarted with *New session*).
+
+### Workspace isolation
+
+### Usage analytics
+
+> it directly on the same network or over Tailscale.
 
 ### Agent runtime
 
@@ -44,7 +54,7 @@
 
 ### MCP support
 
-> in its own session, and can react to each other, up to 3 rounds.
+> thread of its own, and can react to each other, up to 3 rounds.
 
 ### Security & isolation
 
@@ -95,8 +105,8 @@ Score **63/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 68.0 |
-| momentum | 12.5 |
+| popularity | 68.2 |
+| momentum | 16.2 |
 | maintenance | 100.0 |
 | documentation | 63.0 |
 | accessibility | 91.0 |

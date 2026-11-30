@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 25,203 |
-| Star velocity | 1308.4/day (history basis, 5d span) |
+| Stars | 26,530 |
+| Star velocity | 1279.0/day (history basis, 5d span) |
 | Health score | 83/100 |
 | Documentation | 73/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | AGPL-3.0 |
 | Language | Go |
 | Created | 2026-10-08 |
-| Last push | 2026-11-28 (0 days ago) |
-| Analyzed README | 57,175 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-30 (0 days ago) |
+| Analyzed README | 58,351 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -104,7 +104,7 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 88.0 |
+| popularity | 88.5 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 73.0 |

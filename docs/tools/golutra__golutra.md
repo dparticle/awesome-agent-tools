@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 3,891 |
-| Star velocity | 2.6/day (history basis, 5d span) |
+| Stars | 3,890 |
+| Star velocity | 2.0/day (history basis, 5d span) |
 | Health score | 54/100 |
 | Documentation | 29/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | NOASSERTION |
 | Language | Rust |
 | Created | 2026-02-15 |
-| Last push | 2026-11-19 (10 days ago) |
+| Last push | 2026-11-19 (11 days ago) |
 | Analyzed README | 16,297 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -87,7 +87,7 @@ Score **29/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 71.8 |
-| momentum | 2.2 |
+| momentum | 1.7 |
 | maintenance | 92.0 |
 | documentation | 29.0 |
 | accessibility | 86.0 |

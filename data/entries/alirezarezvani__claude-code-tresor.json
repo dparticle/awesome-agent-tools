@@ -26,8 +26,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 439,
-  "days_since_push": 18,
+  "age_days": 440,
+  "days_since_push": 19,
   "health_score": 50,
   "health_components": {
     "popularity": 58.0,
@@ -135,7 +135,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-29T13:25:55+00:00",
+  "fetched_at": "2026-11-30T15:28:58+00:00",
   "categories": [
     "failover"
   ],

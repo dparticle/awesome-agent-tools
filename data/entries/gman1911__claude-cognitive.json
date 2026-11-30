@@ -6,7 +6,7 @@
   "url": "https://github.com/GMaN1911/claude-cognitive",
   "description": "Working memory for Claude Code - persistent context and multi-instance coordination",
   "homepage": "",
-  "stars": 450,
+  "stars": 449,
   "forks": 40,
   "open_issues": 1,
   "language": "Python",
@@ -20,16 +20,16 @@
     "token-optimization"
   ],
   "created_at": "2025-12-30T21:05:15Z",
-  "updated_at": "2026-11-25T20:57:09Z",
+  "updated_at": "2026-11-30T12:47:02Z",
   "pushed_at": "2026-10-22T01:19:58Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 333,
-  "days_since_push": 38,
+  "age_days": 334,
+  "days_since_push": 39,
   "health_score": 46,
   "health_components": {
-    "popularity": 53.1,
+    "popularity": 53.0,
     "momentum": 1.1,
     "maintenance": 78.0,
     "documentation": 66.0,
@@ -37,10 +37,10 @@
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 450,
-    "days_span": 333,
-    "stars_per_day": 1.35,
-    "lifetime_stars_per_day": 1.35,
+    "stars_gained": 449,
+    "days_span": 334,
+    "stars_per_day": 1.34,
+    "lifetime_stars_per_day": 1.34,
     "basis": "lifetime",
     "is_fast_riser": false
   },
@@ -118,11 +118,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-29T13:26:10+00:00",
+  "fetched_at": "2026-11-30T15:29:17+00:00",
   "categories": [
-    "sessions-memory"
+    "failover"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "failover",
   "lifecycle": {
     "state": "active",
     "note_en": "",

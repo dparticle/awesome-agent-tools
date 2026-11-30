@@ -6,9 +6,9 @@
   "url": "https://github.com/ai-driven-dev/framework",
   "description": "Marketplace Framework AI-Driven Dev : Context Engineering, Plugins, Agents, Skills, Hooks, Templates, SDLC",
   "homepage": "https://www.ai-driven-development.org",
-  "stars": 588,
+  "stars": 590,
   "forks": 67,
-  "open_issues": 96,
+  "open_issues": 102,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -28,33 +28,33 @@
     "skills"
   ],
   "created_at": "2026-02-06T20:59:32Z",
-  "updated_at": "2026-11-28T10:35:42Z",
-  "pushed_at": "2026-11-29T08:05:34Z",
+  "updated_at": "2026-11-30T12:04:54Z",
+  "pushed_at": "2026-11-30T12:01:29Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 295,
+  "age_days": 296,
   "days_since_push": 0,
   "health_score": 58,
   "health_components": {
     "popularity": 55.4,
-    "momentum": 1.8,
+    "momentum": 2.2,
     "maintenance": 100.0,
     "documentation": 63.0,
     "accessibility": 96.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 11,
+    "stars_gained": 13,
     "days_span": 5,
-    "stars_per_day": 2.2,
+    "stars_per_day": 2.6,
     "lifetime_stars_per_day": 1.99,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "ai-driven-dev/framework",
-    "readme_chars": 11068,
+    "readme_chars": 11299,
     "capabilities": [
       "multi-agent-orchestration",
       "memory-context",
@@ -117,7 +117,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.175
+      "external_link_ratio": 1.151
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -129,7 +129,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-29T13:26:02+00:00",
+  "fetched_at": "2026-11-30T15:29:04+00:00",
   "categories": [
     "failover",
     "sessions-memory"

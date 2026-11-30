@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,171 |
-| Star velocity | 13.0/day (history basis, 5d span) |
+| Stars | 1,189 |
+| Star velocity | 14.4/day (history basis, 5d span) |
 | Health score | 59/100 |
 | Documentation | 80/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-02-13 |
-| Last push | 2026-11-29 (0 days ago) |
-| Analyzed README | 70,773 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-30 (0 days ago) |
+| Analyzed README | 76,429 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -48,7 +48,11 @@
 
 ### Billing & metering
 
-> , GPT-OSS 20B, DeepSeek V4 Flash, Mistral Large 3
+> , DeepSeek V4 Flash, GPT-OSS 20B, Mistral Large 3
+
+### Skills & plugins
+
+> 🔁 **Never hit a wall**: the Free-LLM Router stacks all your free keys behind one address
 
 ### Agent runtime
 
@@ -63,6 +67,10 @@
 ### GUI / desktop app
 
 > acceleration, OpenAI-compatible endpoint
+
+### Notifications
+
+> CrewAI, Vercel AI SDK, n8n…), an Agent Skill for Claude and other agents, and the whole dataset as JSON
 
 ### Cross-agent support
 
@@ -105,8 +113,8 @@ Score **80/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 61.4 |
-| momentum | 10.8 |
+| popularity | 61.5 |
+| momentum | 12.0 |
 | maintenance | 100.0 |
 | documentation | 80.0 |
 | accessibility | 52.0 |

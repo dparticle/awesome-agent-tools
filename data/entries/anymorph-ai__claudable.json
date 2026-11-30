@@ -6,9 +6,9 @@
   "url": "https://github.com/anymorph-ai/Claudable",
   "description": "Claudable is an open-source web builder that leverages local CLI agents, such as Claude Code, Codex, Gemini CLI, Qwen Code, and Cursor Agent, to build and deploy products effortlessly.",
   "homepage": "",
-  "stars": 4053,
+  "stars": 4050,
   "forks": 618,
-  "open_issues": 29,
+  "open_issues": 26,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -25,36 +25,36 @@
     "web-builder"
   ],
   "created_at": "2025-08-20T05:15:16Z",
-  "updated_at": "2026-11-29T04:33:50Z",
-  "pushed_at": "2026-11-29T13:02:59Z",
+  "updated_at": "2026-11-30T13:39:01Z",
+  "pushed_at": "2026-11-30T06:54:48Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 466,
+  "age_days": 467,
   "days_since_push": 0,
-  "health_score": 57,
+  "health_score": 60,
   "health_components": {
-    "popularity": 72.2,
-    "momentum": 0.0,
+    "popularity": 72.1,
+    "momentum": 7.2,
     "maintenance": 100.0,
-    "documentation": 58.0,
-    "accessibility": 62.0
+    "documentation": 64.0,
+    "accessibility": 68.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
-    "days_span": 52,
-    "stars_per_day": 0.02,
-    "lifetime_stars_per_day": 8.7,
-    "basis": "history",
+    "stars_gained": 4050,
+    "days_span": 467,
+    "stars_per_day": 8.67,
+    "lifetime_stars_per_day": 8.67,
+    "basis": "lifetime",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "anymorph-ai/Claudable",
-    "readme_chars": 11626,
+    "readme_chars": 13564,
     "capabilities": [
       "multi-agent-orchestration",
-      "api-gateway",
+      "model-routing",
       "agent-runtime",
       "mcp-support",
       "gui-desktop",
@@ -62,26 +62,28 @@
     ],
     "capability_evidence": {
       "multi-agent-orchestration": "",
-      "api-gateway": "3/month (GLM Coding Lite) to $30/month (GLM Coding Max)",
-      "agent-runtime": "run natively on macOS, Windows, and Linux.",
+      "model-routing": "abase Access Tokens → Generate new token",
+      "agent-runtime": "nd publish to Vercel directly from the workspace.",
       "mcp-support": "lugin requires webpack dev mode.",
       "gui-desktop": "Settings modal lazy-loading.",
-      "cross-agent-support": "Mentions Claude Code, Codex, Cursor, Qwen Code"
+      "cross-agent-support": "Mentions Claude Code, Codex, Cursor, Gemini CLI"
     },
     "capability_hits": {
       "multi-agent-orchestration": 1,
-      "api-gateway": 1,
+      "model-routing": 1,
       "agent-runtime": 5,
       "mcp-support": 1,
       "gui-desktop": 2,
-      "cross-agent-support": 4
+      "cross-agent-support": 5
     },
     "friction": {
-      "level": "moderate",
-      "score": 38,
+      "level": "low",
+      "score": 32,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
+        "npx one-liner",
+        "curl | sh installer",
         "global npm install"
       ],
       "hard_signals": [
@@ -89,7 +91,9 @@
         "npm install/build"
       ],
       "config_signals": [
+        "environment variables",
         "API key configuration",
+        "sign-in required",
         "database dependency",
         "database migration"
       ],
@@ -103,16 +107,17 @@
         "Linux",
         "Web"
       ],
-      "note_en": "Some setup. install via global npm install; needs git clone (build from source), npm install/build; configure API key configuration, database dependency; one-click setup",
-      "note_zh": "需要一些配置。可通过 global npm install 安装；需要 git clone (build from source)、npm install/build；需配置 API key configuration、database dependency；one-click setup"
+      "note_en": "Easy. install via npx one-liner, curl | sh installer; needs git clone (build from source), npm install/build; configure environment variables, API key configuration; one-click setup",
+      "note_zh": "较易上手。可通过 npx one-liner、curl | sh installer 安装；需要 git clone (build from source)、npm install/build；需配置 environment variables、API key configuration；one-click setup"
     },
-    "doc_score": 58,
+    "doc_score": 64,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
       "has section headings",
       "has a quick-start section",
       "documents installation",
+      "documents configuration",
       "has troubleshooting/FAQ",
       "mentions licensing",
       "links to dedicated docs",
@@ -121,10 +126,11 @@
     "agents": [
       "Claude Code",
       "Codex",
-      "Cursor",
-      "Qwen Code"
+      "Gemini CLI",
+      "OpenCode",
+      "Cursor"
     ],
-    "summary_en": "Claudable is an open-source Next.js web app builder that combines local AI coding CLI agents (Claude Code, Codex CLI, Cursor CLI, Qwen Code, Z.AI GLM, and MiniMax) with a fast, Lovable-grade visual app-building workspace.",
+    "summary_en": "Claudable is an open-source Next.js web app builder that combines local AI coding CLI agents (Claude Code, Codex CLI, Gemini through the Antigravity CLI, and OpenCode) with a fast, Lovable-grade visual app-building workspace.",
     "summary_zh": "",
     "install_hint": "npm install -g @anthropic-ai/claude-code",
     "source": "raw:HEAD/README.md",
@@ -132,13 +138,13 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.946
+      "external_link_ratio": 0.59
     },
     "highlights": [
-      "Pricing: From $3/month (GLM Coding Lite) to $30/month (GLM Coding Max)",
+      "Models: OpenCode default uses the model set in your OpenCode configuration.",
+      "Pricing: Gemini 4 Hydrogen is available on every plan, including free.",
       "Sub-3ms Cached CLI Probing: 30s TTL cache with concurrent in-flight deduplication (?refresh=1 to bypass).",
-      "Get Token: GitHub Personal Access Tokens → Generate new token (classic) → select repo scope",
-      "Desktop App (Electron): Build and run natively on macOS, Windows, and Linux."
+      "Sign in: Click Sign in on the Codex CLI card to sign in with your ChatGPT account."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -149,13 +155,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-29T13:25:33+00:00",
+  "fetched_at": "2026-11-30T15:28:33+00:00",
   "categories": [
     "desktop-ui",
     "failover",
-    "model-routing"
+    "failover-2"
   ],
-  "primary_category": "model-routing",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

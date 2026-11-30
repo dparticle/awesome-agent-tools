@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 969 |
-| Star velocity | 1.8/day (history basis, 5d span) |
-| Health score | 49/100 |
+| Stars | 970 |
+| Star velocity | 1.0/day (history basis, 5d span) |
+| Health score | 51/100 |
 | Documentation | 51/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Shell |
 | Created | 2025-12-17 |
-| Last push | 2026-11-17 (12 days ago) |
-| Analyzed README | 20,334 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-30 (0 days ago) |
+| Analyzed README | 20,407 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -82,8 +82,8 @@ Score **51/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 59.7 |
-| momentum | 1.5 |
-| maintenance | 92.0 |
+| momentum | 0.8 |
+| maintenance | 100.0 |
 | documentation | 51.0 |
 | accessibility | 47.0 |
 

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 9,767 |
-| Star velocity | 103.8/day (history basis, 5d span) |
+| Stars | 9,912 |
+| Star velocity | 107.6/day (history basis, 5d span) |
 | Health score | 83/100 |
 | Documentation | 47/100 |
 | Tier | 🏆 Flagship |
@@ -21,10 +21,14 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-10-04 |
-| Last push | 2026-11-27 (1 days ago) |
-| Analyzed README | 7,883 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-30 (0 days ago) |
+| Analyzed README | 8,117 chars from `raw:HEAD/README.md` |
 
 ## What it solves
+
+### Skills & plugins
+
+> d ffmpeg), then ask for a film:
 
 ### Agent runtime
 
@@ -62,8 +66,8 @@ Score **47/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 79.8 |
-| momentum | 86.5 |
+| popularity | 79.9 |
+| momentum | 89.7 |
 | maintenance | 100.0 |
 | documentation | 47.0 |
 | accessibility | 100.0 |

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 13,401 |
-| Star velocity | 323.2/day (history basis, 5d span) |
+| Stars | 13,837 |
+| Star velocity | 293.4/day (history basis, 5d span) |
 | Health score | 87/100 |
 | Documentation | 51/100 |
 | Tier | 🏆 Flagship |
@@ -21,7 +21,7 @@
 | License | AGPL-3.0 |
 | Language | TypeScript |
 | Created | 2026-10-16 |
-| Last push | 2026-11-29 (0 days ago) |
+| Last push | 2026-11-30 (0 days ago) |
 | Analyzed README | 6,610 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -73,7 +73,7 @@ Score **51/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 82.5 |
+| popularity | 82.8 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 51.0 |

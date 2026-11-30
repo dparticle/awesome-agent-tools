@@ -18,21 +18,21 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 716,
-  "days_since_push": 5,
+  "age_days": 717,
+  "days_since_push": 6,
   "health_score": 48,
   "health_components": {
     "popularity": 55.3,
-    "momentum": 1.0,
+    "momentum": 0.7,
     "maintenance": 100.0,
     "documentation": 35.0,
     "accessibility": 54.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 6,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 1.2,
+    "stars_per_day": 0.8,
     "lifetime_stars_per_day": 0.81,
     "basis": "history",
     "is_fast_riser": false
@@ -124,72 +124,16 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-29T13:26:02+00:00",
+  "fetched_at": "2026-11-30T15:29:05+00:00",
   "categories": [
-    "teams-self-hosting"
+    "mcp"
   ],
-  "primary_category": "teams-self-hosting",
+  "primary_category": "mcp",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by TencentCloud/Octop: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 TencentCloud/Octop 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "TencentCloud/Octop",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "kagisearch/kagimcp",
-      "challenger": "tencentcloud/octop",
-      "incumbent_name": "kagisearch/kagimcp",
-      "challenger_name": "TencentCloud/Octop",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "cross-agent-support",
-        "mcp-support",
-        "model-routing",
-        "self-hosted"
-      ],
-      "star_ratio": 21.747,
-      "momentum_ratio": 31.333,
-      "setup_delta": -14,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (4/4)",
-        "21.75x the stars (12,635 vs 581)",
-        "31.33x the star velocity (37.6/day vs 1.2/day)",
-        "no harder to set up (32 vs 46 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "cross-agent-support",
-          "mcp-support",
-          "model-routing",
-          "self-hosted"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "parallel-execution",
-          "self-hosted",
-          "skills-plugins",
-          "team-collaboration",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 48,
-        "challenger_health": 71,
-        "incumbent_setup_score": 46,
-        "challenger_setup_score": 32
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

@@ -34,8 +34,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 185,
-  "days_since_push": 46,
+  "age_days": 186,
+  "days_since_push": 47,
   "health_score": 49,
   "health_components": {
     "popularity": 49.8,
@@ -47,9 +47,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 7,
+    "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 1.67,
+    "lifetime_stars_per_day": 1.66,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -160,18 +160,79 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-29T13:26:22+00:00",
+  "fetched_at": "2026-11-30T15:29:32+00:00",
   "categories": [
     "desktop-ui",
     "mobile",
-    "parallelism"
+    "security"
   ],
   "primary_category": "mobile",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by leepokai/Codync: covers 100% of capabilities (8/8).",
+    "note_zh": "已被 leepokai/Codync 取代：covers 100% of capabilities (8/8)。",
+    "superseded_by": "leepokai/Codync",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "robzilla1738/harness-terminal",
+      "challenger": "leepokai/codync",
+      "incumbent_name": "robzilla1738/harness-terminal",
+      "challenger_name": "leepokai/Codync",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "notifications",
+        "remote-control",
+        "security-isolation",
+        "worktree-isolation"
+      ],
+      "star_ratio": 8.288,
+      "momentum_ratio": 388.0,
+      "setup_delta": -21,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (8/8)",
+        "8.29x the stars (2,561 vs 309)",
+        "388.00x the star velocity (19.4/day vs 0.0/day)",
+        "no harder to set up (9 vs 30 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "notifications",
+          "remote-control",
+          "security-isolation",
+          "worktree-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "mobile-access",
+          "multi-agent-orchestration",
+          "notifications",
+          "parallel-execution",
+          "remote-control",
+          "security-isolation",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 49,
+        "challenger_health": 64,
+        "incumbent_setup_score": 30,
+        "challenger_setup_score": 9
+      }
+    }
   }
 }

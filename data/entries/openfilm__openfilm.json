@@ -6,9 +6,9 @@
   "url": "https://github.com/openfilm/openfilm",
   "description": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
   "homepage": "https://openfilm.dev",
-  "stars": 9767,
-  "forks": 973,
-  "open_issues": 16,
+  "stars": 9912,
+  "forks": 988,
+  "open_issues": 12,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -22,44 +22,47 @@
     "video-editor"
   ],
   "created_at": "2026-10-04T09:29:07Z",
-  "updated_at": "2026-11-29T13:04:05Z",
-  "pushed_at": "2026-11-27T14:55:28Z",
+  "updated_at": "2026-11-30T15:15:50Z",
+  "pushed_at": "2026-11-30T03:01:08Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 56,
-  "days_since_push": 1,
+  "age_days": 57,
+  "days_since_push": 0,
   "health_score": 83,
   "health_components": {
-    "popularity": 79.8,
-    "momentum": 86.5,
+    "popularity": 79.9,
+    "momentum": 89.7,
     "maintenance": 100.0,
     "documentation": 47.0,
     "accessibility": 100.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 519,
+    "stars_gained": 538,
     "days_span": 5,
-    "stars_per_day": 103.8,
-    "lifetime_stars_per_day": 174.41,
+    "stars_per_day": 107.6,
+    "lifetime_stars_per_day": 173.89,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "openfilm/openfilm",
-    "readme_chars": 7883,
+    "readme_chars": 8117,
     "capabilities": [
+      "skills-plugins",
       "agent-runtime",
       "gui-desktop",
       "cross-agent-support"
     ],
     "capability_evidence": {
+      "skills-plugins": "d ffmpeg), then ask for a film:",
       "agent-runtime": "",
       "gui-desktop": "",
       "cross-agent-support": "Mentions Claude Code, Codex"
     },
     "capability_hits": {
+      "skills-plugins": 1,
       "agent-runtime": 3,
       "gui-desktop": 1,
       "cross-agent-support": 2
@@ -108,7 +111,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.381
+      "external_link_ratio": 0.493
     },
     "highlights": [
       "Canvas: a board for planning, with notes, images, clips and voices side by side."
@@ -127,12 +130,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-29T13:25:03+00:00",
+  "fetched_at": "2026-11-30T15:28:00+00:00",
   "categories": [
     "desktop-ui",
-    "model-routing"
+    "failover"
   ],
-  "primary_category": "model-routing",
+  "primary_category": "failover",
   "lifecycle": {
     "state": "active",
     "note_en": "",

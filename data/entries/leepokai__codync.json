@@ -6,9 +6,9 @@
   "url": "https://github.com/leepokai/Codync",
   "description": "Open source Grok Bot alternative, Bring your own agent and subscription: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ AI agents as bots on your own computer, from iPhone, Mac, Windows, Linux or terminal. Agent-agnostic and free. Also a Muse and Dots alternative. Built in Rust.",
   "homepage": "https://www.codync.dev",
-  "stars": 2519,
-  "forks": 262,
-  "open_issues": 188,
+  "stars": 2561,
+  "forks": 267,
+  "open_issues": 197,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -34,37 +34,40 @@
     "self-hosted"
   ],
   "created_at": "2026-03-18T11:11:05Z",
-  "updated_at": "2026-11-29T12:01:11Z",
-  "pushed_at": "2026-11-29T13:20:45Z",
+  "updated_at": "2026-11-30T15:02:22Z",
+  "pushed_at": "2026-11-30T15:22:38Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 256,
+  "age_days": 257,
   "days_since_push": 0,
-  "health_score": 63,
+  "health_score": 64,
   "health_components": {
-    "popularity": 68.0,
-    "momentum": 12.5,
+    "popularity": 68.2,
+    "momentum": 16.2,
     "maintenance": 100.0,
     "documentation": 63.0,
     "accessibility": 91.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 75,
+    "stars_gained": 97,
     "days_span": 5,
-    "stars_per_day": 15.0,
-    "lifetime_stars_per_day": 9.84,
+    "stars_per_day": 19.4,
+    "lifetime_stars_per_day": 9.96,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "leepokai/Codync",
-    "readme_chars": 25925,
+    "readme_chars": 27433,
     "capabilities": [
       "remote-control",
       "mobile-access",
       "multi-agent-orchestration",
+      "parallel-execution",
+      "worktree-isolation",
+      "usage-analytics",
       "agent-runtime",
       "mcp-support",
       "security-isolation",
@@ -75,9 +78,12 @@
     "capability_evidence": {
       "remote-control": "help, approval cards, per-bot memory, remote screen, voice calls and \"needs you / done\" notifications — the same features, without being tied to one model or one subscription.",
       "mobile-access": "> **Why the iPhone app can be a version behind:** every iPhone release goes through Apple's App Review first, which usually takes a day or more, so the App Store version can trail the Mac, Windows, Linux and host releas…",
-      "multi-agent-orchestration": "other visible bots and message one; the reply comes back to it as a new turn, and it answers you then.",
+      "multi-agent-orchestration": "message one; a thread of the recipient usually answers, and the reply comes back to the sender as a new turn, and it answers you then.",
+      "parallel-execution": "ntation detail (resumed with session/load, restarted with *New session*).",
+      "worktree-isolation": "",
+      "usage-analytics": "it directly on the same network or over Tailscale.",
       "agent-runtime": "Codync turns the coding agents on your computer — Claude Code, Codex, Cursor, Pi, OpenCode, Grok Build, Gemini, Copilot, Hermes Agent and ~40 more — into persistent *bots* you delegate to from your iPhone, Mac, Windows…",
-      "mcp-support": "in its own session, and can react to each other, up to 3 rounds.",
+      "mcp-support": "thread of its own, and can react to each other, up to 3 rounds.",
       "security-isolation": "ut being tied to one model or one subscription.",
       "gui-desktop": "OS, Windows and Linux (static on Linux, runs on any distro) that drives every agent, keeps the transcripts and serves every client.",
       "notifications": "40 more — into persistent *bots* you delegate to from your iPhone, Mac, Windows PC, Linux desktop or any terminal, the way you'd message a colleague.",
@@ -87,10 +93,13 @@
       "remote-control": 2,
       "mobile-access": 3,
       "multi-agent-orchestration": 1,
+      "parallel-execution": 1,
+      "worktree-isolation": 1,
+      "usage-analytics": 2,
       "agent-runtime": 4,
       "mcp-support": 1,
       "security-isolation": 3,
-      "gui-desktop": 8,
+      "gui-desktop": 7,
       "notifications": 4,
       "cross-agent-support": 6
     },
@@ -155,7 +164,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 2.044
+      "external_link_ratio": 1.823
     },
     "highlights": [
       "codync-host (Rust, macOS, Windows and Linux) runs on your computer.",
@@ -172,11 +181,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-29T13:25:38+00:00",
+  "fetched_at": "2026-11-30T15:28:40+00:00",
   "categories": [
     "desktop-ui",
     "mobile",
-    "security"
+    "parallelism"
   ],
   "primary_category": "mobile",
   "lifecycle": {

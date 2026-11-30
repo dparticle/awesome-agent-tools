@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 268,
-  "days_since_push": 43,
+  "age_days": 269,
+  "days_since_push": 44,
   "health_score": 41,
   "health_components": {
     "popularity": 50.2,
@@ -33,7 +33,7 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 1.21,
+    "lifetime_stars_per_day": 1.2,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -117,22 +117,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-29T13:26:19+00:00",
+  "fetched_at": "2026-11-30T15:29:28+00:00",
   "categories": [
     "failover"
   ],
   "primary_category": "failover",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by abubakarsiddik31/claude-skills-collection: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 abubakarsiddik31/claude-skills-collection 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "abubakarsiddik31/claude-skills-collection",
+    "note_en": "Superseded by thedivergentai/Game-Dev-Agentic-Skills: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 thedivergentai/Game-Dev-Agentic-Skills 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "thedivergentai/Game-Dev-Agentic-Skills",
     "challenger": "",
     "supersede": {
       "incumbent": "jtydhr88/comfyui-custom-node-skills",
-      "challenger": "abubakarsiddik31/claude-skills-collection",
+      "challenger": "thedivergentai/game-dev-agentic-skills",
       "incumbent_name": "jtydhr88/comfyui-custom-node-skills",
-      "challenger_name": "abubakarsiddik31/claude-skills-collection",
+      "challenger_name": "thedivergentai/Game-Dev-Agentic-Skills",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -143,15 +143,15 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 3.525,
-      "momentum_ratio": 5.0,
-      "setup_delta": -4,
+      "star_ratio": 3.133,
+      "momentum_ratio": 21.0,
+      "setup_delta": -29,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "3.52x the stars (1,142 vs 324)",
-        "5.00x the star velocity (1.0/day vs 0.2/day)",
-        "no harder to set up (46 vs 50 friction)"
+        "3.13x the stars (1,015 vs 324)",
+        "21.00x the star velocity (4.2/day vs 0.2/day)",
+        "no harder to set up (21 vs 50 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -163,21 +163,18 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
-          "mobile-access",
           "multi-agent-orchestration",
-          "notifications",
-          "skills-plugins",
-          "worktree-isolation"
+          "parallel-execution",
+          "skills-plugins"
         ],
         "incumbent_health": 41,
         "challenger_health": 54,
         "incumbent_setup_score": 50,
-        "challenger_setup_score": 46
+        "challenger_setup_score": 21
       }
     }
   }

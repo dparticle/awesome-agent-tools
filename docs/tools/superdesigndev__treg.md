@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 9,900 |
-| Star velocity | 210.0/day (history basis, 5d span) |
+| Stars | 9,941 |
+| Star velocity | 209.0/day (history basis, 5d span) |
 | Health score | 87/100 |
 | Documentation | 72/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | NOASSERTION |
 | Language | Python |
 | Created | 2026-07-15 |
-| Last push | 2026-11-29 (0 days ago) |
-| Analyzed README | 36,767 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-30 (0 days ago) |
+| Analyzed README | 37,065 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -67,7 +67,7 @@
 
 **Signals that make it easy:** npx one-liner, pip install, curl | sh installer, native installer / package
 
-**Configuration required:** environment variables, API key configuration, OAuth login flow, sign-in required, database dependency, database migration
+**Configuration required:** environment variables, API key configuration, OAuth login flow, sign-in required, database dependency, database migration, server/reverse-proxy setup
 
 *Easy. install via npx one-liner, pip install; configure environment variables, API key configuration; one-click setup*
 

@@ -7,8 +7,8 @@
   "description": "Control your Pi coding agent from your phone. Pair with a one-time QR code and chat with your local agent, even when you're away from your computer.",
   "homepage": "https://cockpit.jacobmoura.work",
   "stars": 512,
-  "forks": 147,
-  "open_issues": 109,
+  "forks": 146,
+  "open_issues": 110,
   "language": "Dart",
   "license": "MIT",
   "topics": [
@@ -26,22 +26,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 191,
-  "days_since_push": 0,
+  "age_days": 192,
+  "days_since_push": 2,
   "health_score": 51,
   "health_components": {
     "popularity": 54.2,
-    "momentum": 1.7,
+    "momentum": 1.5,
     "maintenance": 100.0,
     "documentation": 46.0,
     "accessibility": 64.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 10,
+    "stars_gained": 9,
     "days_span": 5,
-    "stars_per_day": 2.0,
-    "lifetime_stars_per_day": 2.68,
+    "stars_per_day": 1.8,
+    "lifetime_stars_per_day": 2.67,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -119,8 +119,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-29T13:26:06+00:00",
+  "fetched_at": "2026-11-30T15:29:10+00:00",
   "categories": [
+    "failover",
     "mobile"
   ],
   "primary_category": "mobile",
@@ -146,14 +147,14 @@
         "remote-control",
         "self-hosted"
       ],
-      "star_ratio": 51.201,
-      "momentum_ratio": 128.7,
+      "star_ratio": 51.549,
+      "momentum_ratio": 119.444,
       "setup_delta": -12,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "51.20x the stars (26,215 vs 512)",
-        "128.70x the star velocity (257.4/day vs 2.0/day)",
+        "51.55x the stars (26,393 vs 512)",
+        "119.44x the star velocity (215.0/day vs 1.8/day)",
         "no harder to set up (24 vs 36 friction)"
       ],
       "reasons_zh": [],

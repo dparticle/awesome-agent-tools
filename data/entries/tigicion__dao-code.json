@@ -22,80 +22,71 @@
   ],
   "created_at": "2026-06-08T08:10:42Z",
   "updated_at": "2026-11-22T15:29:23Z",
-  "pushed_at": "2026-11-29T02:25:53Z",
+  "pushed_at": "2026-11-30T13:26:46Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 174,
+  "age_days": 175,
   "days_since_push": 0,
-  "health_score": 54,
+  "health_score": 55,
   "health_components": {
     "popularity": 57.9,
     "momentum": 0.0,
     "maintenance": 100.0,
-    "documentation": 67.0,
-    "accessibility": 60.0
+    "documentation": 66.0,
+    "accessibility": 66.0
   },
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 4.53,
+    "lifetime_stars_per_day": 4.5,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "tigicion/dao-code",
-    "readme_chars": 27989,
+    "readme_chars": 25878,
     "capabilities": [
       "multi-account-switching",
       "multi-agent-orchestration",
-      "parallel-execution",
       "worktree-isolation",
-      "model-routing",
       "usage-analytics",
       "memory-context",
       "skills-plugins",
       "agent-runtime",
       "mcp-support",
       "gui-desktop",
-      "notifications",
       "cross-agent-support"
     ],
     "capability_evidence": {
       "multi-account-switching": "",
-      "multi-agent-orchestration": "your .git); todo list survives compaction to prevent goal drift; Definition-of-Done verification (/dod + verifydone); stuck detection with a circuit breaker; parallel / background / worktree-isolated subagents with two-…",
-      "parallel-execution": "- Subagent orchestration: parallel tasks[], async background:true, isolate:true git-worktree isolation, tasksend to append instructions to a running task, foreground timeout auto-converts to background, transcripts spil…",
-      "worktree-isolation": "hat never touches your .git); todo list survives compaction to prevent goal drift; Definition-of-Done verification (/dod + verifydone); stuck detection with a circuit breaker; parallel / background / worktree-isolated s…",
-      "model-routing": "mmon slash commands (full list via /help):",
+      "multi-agent-orchestration": "ry shows the directory and index.",
+      "worktree-isolation": "",
       "usage-analytics": "",
-      "memory-context": "oad: rather than buying experience with an expensive model, it builds on DeepSeek's strong price-performance and ultra-cheap cache pricing, engineering byte-stable prefixes and cache-reusing forks so cross-session memor…",
-      "skills-plugins": "",
-      "agent-runtime": "ricing, engineering byte-stable prefixes and cache-reusing forks so cross-session memory and a continuous self-correction layer add almost no token cost.",
-      "mcp-support": "ions (workspace allowed + catastrophic-command hardline) + defense-in-depth (secret scanning / SSRF / sandbox / keychain) · Skills (incl.",
+      "memory-context": "but takes a different road: rather than buying experience with an expensive model, it builds on DeepSeek's strong price-performance and ultra-cheap cache pricing, engineering byte-stable prefixes so cross-session memory…",
+      "skills-plugins": "> Basics (mirror CC, all shipped): 24 tools · boundary-based permissions (workspace allowed + catastrophic-command hardline) + defense-in-depth (secret scanning / SSRF / sandbox / keychain) · Skills (Claude Code skill f…",
+      "agent-runtime": "on DeepSeek's strong price-performance and ultra-cheap cache pricing, engineering byte-stable prefixes so cross-session memory adds almost no token cost.",
+      "mcp-support": "ools · boundary-based permissions (workspace allowed + catastrophic-command hardline) + defense-in-depth (secret scanning / SSRF / sandbox / keychain) · Skills (Claude Code skill format compatible) · MCP (stdio + HTTP/S…",
       "gui-desktop": "eleases: macOS dao-darwin-arm64 (Apple silicon) / dao-darwin-x64 (Intel), Linux dao-linux-arm64/dao-linux-x64, Windows dao-windows-x64.exe.",
-      "notifications": "- Parallel / background subagents + notification queue: pass tasks[] to run in parallel, or background:true to run in the background (returns immediately, doesn't block the main loop); on completion the result is auto-i…",
       "cross-agent-support": "Mentions Claude Code, Cursor"
     },
     "capability_hits": {
       "multi-account-switching": 1,
-      "multi-agent-orchestration": 8,
-      "parallel-execution": 1,
-      "worktree-isolation": 2,
-      "model-routing": 1,
+      "multi-agent-orchestration": 11,
+      "worktree-isolation": 1,
       "usage-analytics": 1,
       "memory-context": 3,
       "skills-plugins": 1,
       "agent-runtime": 2,
       "mcp-support": 10,
       "gui-desktop": 2,
-      "notifications": 1,
       "cross-agent-support": 2
     },
     "friction": {
-      "level": "moderate",
-      "score": 40,
+      "level": "low",
+      "score": 34,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
@@ -109,7 +100,6 @@
       ],
       "config_signals": [
         "API key configuration",
-        "config.json/yaml/toml",
         "database dependency",
         "server/reverse-proxy setup"
       ],
@@ -121,10 +111,10 @@
         "iOS",
         "Web"
       ],
-      "note_en": "Some setup. install via npx one-liner, curl | sh installer; needs git clone (build from source), npm install/build; configure API key configuration, config.json/yaml/toml",
-      "note_zh": "需要一些配置。可通过 npx one-liner、curl | sh installer 安装；需要 git clone (build from source)、npm install/build；需配置 API key configuration、config.json/yaml/toml"
+      "note_en": "Easy. install via npx one-liner, curl | sh installer; needs git clone (build from source), npm install/build; configure API key configuration, database dependency",
+      "note_zh": "较易上手。可通过 npx one-liner、curl | sh installer 安装；需要 git clone (build from source)、npm install/build；需配置 API key configuration、database dependency"
     },
-    "doc_score": 67,
+    "doc_score": 66,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -150,7 +140,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.357
+      "external_link_ratio": 0.386
     },
     "highlights": [
       "Cost vs Claude Code — pricing the same token trace of these 7 tasks under each vendor's official rates (and crediting Dao Code's high hit rate to Claude too, in its favor), total cost is st…",
@@ -158,7 +148,7 @@
       "redis-rs — a Redis-compatible server in Rust (RESP2, ~80 commands), completed from scratch autonomously in dao --goal long-task mode.",
       "On a SWE-bench-style benchmark drawn from recent real-world open-source bug fixes (dual-track fail2pass + pass2pass judging, with test files hidden from the agent to prevent reward-hacking)…"
     ],
-    "summary_zh_native": "Dao Code(命令 dao)是终端原生的 AI 编码助手:在你的终端里读代码、写代码、跑命令、修 bug,边流式展示推理与工具调用,边在审批门下安全执行,直到任务做完。它面向 DeepSeek V4(1M 上下文),中文优先,灵感来自 Claude Code,但走的是另一条路——不靠贵模型堆体验,而是充分发挥 DeepSeek 的高性价比与极低缓存定价:通过工程化的字节稳定前缀与缓存复用 fork,让跨会话记忆与全程自我纠错几乎不增加 token 开销。",
+    "summary_zh_native": "Dao Code(命令 dao)是终端原生的 AI 编码助手:在你的终端里读代码、写代码、跑命令、修 bug,边流式展示推理与工具调用,边在审批门下安全执行,直到任务做完。它面向 DeepSeek V4(1M 上下文),中文优先,灵感来自 Claude Code,但走的是另一条路——不靠贵模型堆体验,而是充分发挥 DeepSeek 的高性价比与极低缓存定价:通过工程化的字节稳定前缀,让跨会话记忆几乎不增加 token 开销。",
     "highlights_zh": [
       "实测(真实开源 bug-fix,非玩具演示) —— 7 道 SWE-bench 风格任务(valibot / date-fns / es-toolkit / sqlglot / hono),合计 389 万输入 tok,聚合缓存命中 95.8%(单任务 85.4%–97.7%)。",
       "在 Terminal-Bench 2.1(第三方基准,89 道题,经 Harbor 跑,覆盖系统管理、安全、数据科学、科学计算、调试、机器学习等领域)上:deepseek-v4-pro、官方 1× 超时口径下通过 70/89(78.7%)。",
@@ -172,13 +162,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-29T13:25:55+00:00",
+  "fetched_at": "2026-11-30T15:28:58+00:00",
   "categories": [
+    "desktop-ui",
     "failover",
-    "model-routing",
-    "parallelism"
+    "sessions-memory"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "active",
     "note_en": "",

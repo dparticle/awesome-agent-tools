@@ -6,9 +6,9 @@
   "url": "https://github.com/TencentCloud/Octop",
   "description": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
   "homepage": "https://octop.cloud",
-  "stars": 12635,
-  "forks": 1821,
-  "open_issues": 663,
+  "stars": 12675,
+  "forks": 1825,
+  "open_issues": 682,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -21,27 +21,27 @@
     "long-term-memory"
   ],
   "created_at": "2026-07-08T12:54:20Z",
-  "updated_at": "2026-11-29T12:58:11Z",
-  "pushed_at": "2026-11-29T12:46:25Z",
+  "updated_at": "2026-11-30T15:11:45Z",
+  "pushed_at": "2026-11-30T12:22:37Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 144,
+  "age_days": 145,
   "days_since_push": 0,
   "health_score": 71,
   "health_components": {
-    "popularity": 82.0,
-    "momentum": 31.3,
+    "popularity": 82.1,
+    "momentum": 31.2,
     "maintenance": 100.0,
     "documentation": 79.0,
     "accessibility": 68.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 188,
+    "stars_gained": 187,
     "days_span": 5,
-    "stars_per_day": 37.6,
-    "lifetime_stars_per_day": 87.74,
+    "stars_per_day": 37.4,
+    "lifetime_stars_per_day": 87.41,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -192,10 +192,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-29T13:24:59+00:00",
+  "fetched_at": "2026-11-30T15:27:57+00:00",
   "categories": [
     "billing-2",
-    "desktop-ui",
+    "parallelism",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",

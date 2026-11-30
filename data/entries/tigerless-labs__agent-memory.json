@@ -6,9 +6,9 @@
   "url": "https://github.com/tigerless-labs/agent-memory",
   "description": "Long-term memory runtime for AI agents — plain Markdown as the source of truth, local ranked retrieval, and an independent sleep-time Manage layer. Claude Code and Codex share one store. No API key.",
   "homepage": "",
-  "stars": 3969,
-  "forks": 204,
-  "open_issues": 15,
+  "stars": 3970,
+  "forks": 205,
+  "open_issues": 14,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -26,13 +26,13 @@
     "sqlite"
   ],
   "created_at": "2026-09-01T21:52:29Z",
-  "updated_at": "2026-11-29T08:25:52Z",
+  "updated_at": "2026-11-30T12:58:36Z",
   "pushed_at": "2026-11-12T08:13:46Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 88,
-  "days_since_push": 17,
+  "age_days": 89,
+  "days_since_push": 18,
   "health_score": 56,
   "health_components": {
     "popularity": 72.0,
@@ -43,10 +43,10 @@
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 101,
-    "days_span": 44,
-    "stars_per_day": 2.3,
-    "lifetime_stars_per_day": 45.1,
+    "stars_gained": 102,
+    "days_span": 45,
+    "stars_per_day": 2.27,
+    "lifetime_stars_per_day": 44.61,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -140,11 +140,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-29T13:25:33+00:00",
+  "fetched_at": "2026-11-30T15:28:34+00:00",
   "categories": [
+    "mcp",
+    "model-routing-2",
     "sessions-memory"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "mcp",
   "lifecycle": {
     "state": "active",
     "note_en": "",

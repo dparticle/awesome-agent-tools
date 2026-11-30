@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "full_name": "EL4CTEO/fast-anything",
+  "name": "fast-anything",
+  "owner": "EL4CTEO",
+  "url": "https://github.com/EL4CTEO/fast-anything",
+  "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+  "homepage": "https://www.npmjs.com/package/@el4cteo/fast-anything",
+  "stars": 5059,
+  "forks": 379,
+  "open_issues": 1,
+  "language": "Rust",
+  "license": "MIT",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "claude-code-plugin",
+    "codex",
+    "developer-tools",
+    "ffi",
+    "mcp",
+    "mcp-server",
+    "napi-rs",
+    "nodejs",
+    "optimization",
+    "performance",
+    "profiler",
+    "pyo3",
+    "python",
+    "rewrite-it-in-rust",
+    "ruby",
+    "rust",
+    "typescript"
+  ],
+  "created_at": "2026-11-21T14:40:27Z",
+  "updated_at": "2026-11-30T15:23:17Z",
+  "pushed_at": "2026-11-30T13:34:26Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 9,
+  "days_since_push": 0,
+  "health_score": 82,
+  "health_components": {
+    "popularity": 74.1,
+    "momentum": 100.0,
+    "maintenance": 100.0,
+    "documentation": 33.0,
+    "accessibility": 96.0
+  },
+  "tier": "flagship",
+  "momentum": {
+    "stars_gained": 5059,
+    "days_span": 9,
+    "stars_per_day": 562.11,
+    "lifetime_stars_per_day": 562.11,
+    "basis": "lifetime",
+    "is_fast_riser": true
+  },
+  "analysis": {
+    "full_name": "EL4CTEO/fast-anything",
+    "readme_chars": 7087,
+    "capabilities": [
+      "mobile-access",
+      "skills-plugins",
+      "agent-runtime",
+      "mcp-support",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "mobile-access": "int, with no headers or extra tools.",
+      "skills-plugins": "mport gfxinfo, perfetto, simpleperf, json) go in the report in their own section.",
+      "agent-runtime": "Don't rewrite it in Rust.",
+      "mcp-support": "ude Code: /plugin marketplace add EL4CTEO/fast-anything, then /plugin install fast-anything@fast-anything",
+      "cross-agent-support": "Mentions Claude Code, Codex"
+    },
+    "capability_hits": {
+      "mobile-access": 1,
+      "skills-plugins": 2,
+      "agent-runtime": 1,
+      "mcp-support": 3,
+      "cross-agent-support": 2
+    },
+    "friction": {
+      "level": "turnkey",
+      "score": 16,
+      "out_of_the_box": true,
+      "non_programmer_friendly": false,
+      "easy_signals": [
+        "cargo install"
+      ],
+      "hard_signals": [],
+      "config_signals": [],
+      "friendliness_signals": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "Android"
+      ],
+      "note_en": "Turnkey. install via cargo install",
+      "note_zh": "开箱即用。可通过 cargo install 安装"
+    },
+    "doc_score": 33,
+    "doc_signals": [
+      "contains code blocks",
+      "has section headings",
+      "documents installation",
+      "has contribution guidance",
+      "mentions licensing",
+      "reports benchmarks"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex"
+    ],
+    "summary_en": "Most of an app's runtime sits in a few functions.",
+    "summary_zh": "",
+    "install_hint": "npm i -g @el4cteo/fast-anything      # or: cargo install fast-anything",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.141
+    },
+    "highlights": [
+      "Every port is replayed against up to 500 real calls, plus edge cases (NaN, ±infinity, -0.0, empty, non-ASCII, bigger inputs) answered by the original.",
+      "MCP server (any client): claude mcp add fast-anything -- fast-anything mcp",
+      "Codex: codex plugin marketplace add EL4CTEO/fast-anything"
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "rising",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-11-30T15:28:07+00:00",
+  "categories": [
+    "desktop-ui",
+    "failover",
+    "mobile"
+  ],
+  "primary_category": "mobile",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

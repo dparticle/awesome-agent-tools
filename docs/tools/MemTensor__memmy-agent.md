@@ -12,19 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,368 |
-| Star velocity | 26.0/day (history basis, 5d span) |
-| Health score | 61/100 |
+| Stars | 2,372 |
+| Star velocity | 10.2/day (history basis, 5d span) |
+| Health score | 58/100 |
 | Documentation | 61/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-07-16 |
-| Last push | 2026-11-28 (0 days ago) |
+| Last push | 2026-11-30 (0 days ago) |
 | Analyzed README | 10,088 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (7/7).
+> ⚠️ **Superseded by [paperclipai/paperclip](https://github.com/paperclipai/paperclip)** — Superseded by paperclipai/paperclip: covers 100% of capabilities (7/7).
 
 ## What it solves
 
@@ -89,7 +89,7 @@ Score **61/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 67.5 |
-| momentum | 21.7 |
+| momentum | 8.5 |
 | maintenance | 100.0 |
 | documentation | 61.0 |
 | accessibility | 58.0 |

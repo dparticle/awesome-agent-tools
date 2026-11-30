@@ -7,7 +7,7 @@
   "description": "Cross-Code Organizer (formerly Claude Code Organizer): cross-harness config dashboard for Claude Code, Codex CLI, MCP servers, skills, memories, agents, sessions, security scanning, context budget, and backups.",
   "homepage": "https://www.npmjs.com/package/@mcpware/cross-code-organizer",
   "stars": 395,
-  "forks": 34,
+  "forks": 35,
   "open_issues": 8,
   "language": "JavaScript",
   "license": "MIT",
@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 255,
-  "days_since_push": 8,
+  "age_days": 256,
+  "days_since_push": 9,
   "health_score": 53,
   "health_components": {
     "popularity": 51.9,
@@ -52,9 +52,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 8,
+    "days_span": 9,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 1.55,
+    "lifetime_stars_per_day": 1.54,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -163,13 +163,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-29T13:26:15+00:00",
+  "fetched_at": "2026-11-30T15:29:23+00:00",
   "categories": [
     "desktop-ui",
     "failover",
-    "sessions-memory"
+    "mcp"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "mcp",
   "lifecycle": {
     "state": "active",
     "note_en": "",

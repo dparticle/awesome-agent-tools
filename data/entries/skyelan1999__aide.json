@@ -6,9 +6,9 @@
   "url": "https://github.com/skyelan1999/aide",
   "description": "Self-hosted AI workspace for developers and engineers. Bring your own models, work with local or SSH projects, and automate coding and project workflows with AI agents, plugins, skills, and MCP. Keep your files, tools, and reviewable changes in one place.",
   "homepage": "https://skyelan1999.github.io/aide/",
-  "stars": 368,
+  "stars": 389,
   "forks": 3,
-  "open_issues": 16,
+  "open_issues": 21,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -25,27 +25,27 @@
     "workflow-automation"
   ],
   "created_at": "2026-09-23T11:56:05Z",
-  "updated_at": "2026-11-29T13:01:32Z",
-  "pushed_at": "2026-11-29T12:49:07Z",
+  "updated_at": "2026-11-30T13:26:17Z",
+  "pushed_at": "2026-11-30T15:19:26Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 67,
+  "age_days": 68,
   "days_since_push": 0,
   "health_score": 50,
   "health_components": {
-    "popularity": 51.3,
-    "momentum": 4.6,
+    "popularity": 51.8,
+    "momentum": 4.8,
     "maintenance": 100.0,
     "documentation": 58.0,
     "accessibility": 43.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 368,
-    "days_span": 67,
-    "stars_per_day": 5.49,
-    "lifetime_stars_per_day": 5.49,
+    "stars_gained": 389,
+    "days_span": 68,
+    "stars_per_day": 5.72,
+    "lifetime_stars_per_day": 5.72,
     "basis": "lifetime",
     "is_fast_riser": true
   },
@@ -127,75 +127,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-29T13:26:16+00:00",
+  "fetched_at": "2026-11-30T15:29:24+00:00",
   "categories": [
+    "security",
     "teams-self-hosting"
   ],
-  "primary_category": "teams-self-hosting",
+  "primary_category": "security",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "HKUDS/DeepTutor",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "skyelan1999/aide",
-      "challenger": "hkuds/deeptutor",
-      "incumbent_name": "skyelan1999/aide",
-      "challenger_name": "HKUDS/DeepTutor",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "security-isolation",
-        "self-hosted",
-        "skills-plugins",
-        "team-collaboration",
-        "worktree-isolation"
-      ],
-      "star_ratio": 174.394,
-      "momentum_ratio": 71.694,
-      "setup_delta": -9,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "174.39x the stars (64,177 vs 368)",
-        "71.69x the star velocity (393.6/day vs 5.5/day)",
-        "no harder to set up (48 vs 57 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "team-collaboration",
-          "worktree-isolation"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-account-switching",
-          "multi-agent-orchestration",
-          "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
-          "team-collaboration",
-          "usage-analytics",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 50,
-        "challenger_health": 90,
-        "incumbent_setup_score": 57,
-        "challenger_setup_score": 48
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

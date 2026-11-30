@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 492 |
+| Stars | 493 |
 | Star velocity | 0.2/day (history basis, 5d span) |
 | Health score | 49/100 |
 | Documentation | 61/100 |
@@ -21,10 +21,10 @@
 | License | Apache-2.0 |
 | Language | JavaScript |
 | Created | 2026-02-09 |
-| Last push | 2026-11-02 (27 days ago) |
+| Last push | 2026-11-02 (28 days ago) |
 | Analyzed README | 12,297 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor)** — Superseded by hoangsonww/Claude-Code-Agent-Monitor: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [hex/claude-council](https://github.com/hex/claude-council)** — Superseded by hex/claude-council: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -71,7 +71,7 @@ Score **61/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 53.8 |
+| popularity | 53.9 |
 | momentum | 0.2 |
 | maintenance | 92.0 |
 | documentation | 61.0 |

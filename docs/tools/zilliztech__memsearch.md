@@ -2,7 +2,7 @@
 
 # zilliztech/memsearch
 
-> Optional Jev reranking — rerank memory search results with Jev through the TypeSafe API, with no local model download.
+> Antigravity support — automatic memory capture with Hydrogen Low summaries, progressive recall, and optional background maintenance.
 
 [Repository](https://github.com/zilliztech/memsearch) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,967 |
-| Star velocity | 6.6/day (history basis, 5d span) |
-| Health score | 58/100 |
+| Stars | 2,970 |
+| Star velocity | 6.4/day (history basis, 5d span) |
+| Health score | 57/100 |
 | Documentation | 69/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Python |
 | Created | 2026-02-09 |
-| Last push | 2026-11-27 (2 days ago) |
-| Analyzed README | 30,097 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-30 (0 days ago) |
+| Analyzed README | 31,308 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [TencentCloud/Octop](https://github.com/TencentCloud/Octop)** — Superseded by TencentCloud/Octop: covers 100% of capabilities (7/7).
 
@@ -34,11 +34,11 @@
 
 ### Memory & context
 
-> de, Codex, DeepSeek Harness, OpenClaw, OpenCode, and WorkBuddy.
+> tigravity, DeepSeek Harness, OpenClaw, OpenCode, and WorkBuddy.
 
 ### Skills & plugins
 
-> ies flow across Claude Code, Codex, DeepSeek Harness, OpenClaw, OpenCode, and WorkBuddy.
+> ss Claude Code, Codex, Antigravity, DeepSeek Harness, OpenClaw, OpenCode, and WorkBuddy.
 
 ### Agent runtime
 
@@ -56,7 +56,7 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 49/100)
+- **Difficulty:** 🟡 Some setup (friction score 55/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `pipx install memsearch          # via pipx`
@@ -65,7 +65,7 @@
 
 **Signals that add work:** git clone (build from source)
 
-**Configuration required:** API key configuration, config.json/yaml/toml, database dependency, database migration
+**Configuration required:** API key configuration, config.json/yaml/toml, sign-in required, database dependency, database migration
 
 *Some setup. install via pip install; needs git clone (build from source); configure API key configuration, config.json/yaml/toml*
 
@@ -89,11 +89,11 @@ Score **69/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 69.4 |
-| momentum | 5.5 |
+| popularity | 69.5 |
+| momentum | 5.3 |
 | maintenance | 100.0 |
 | documentation | 69.0 |
-| accessibility | 51.0 |
+| accessibility | 45.0 |
 
 ---
 

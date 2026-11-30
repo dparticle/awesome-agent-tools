@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Go |
 | Created | 2026-04-14 |
-| Last push | 2026-11-26 (3 days ago) |
+| Last push | 2026-11-26 (4 days ago) |
 | Analyzed README | 20,365 chars from `raw:HEAD/README.md` |
 
 ## What it solves

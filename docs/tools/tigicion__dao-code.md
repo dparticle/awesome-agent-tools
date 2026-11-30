@@ -14,15 +14,15 @@
 | --- | --- |
 | Stars | 788 |
 | Star velocity | 0.0/day (history basis, 5d span) |
-| Health score | 54/100 |
-| Documentation | 67/100 |
+| Health score | 55/100 |
+| Documentation | 66/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-06-08 |
-| Last push | 2026-11-29 (0 days ago) |
-| Analyzed README | 27,989 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-30 (0 days ago) |
+| Analyzed README | 25,878 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -30,43 +30,31 @@
 
 ### Multi-agent orchestration
 
-> your .git); todo list survives compaction to prevent goal drift; Definition-of-Done verification (/dod + verifydone); stuck detection with a circuit breaker; parallel / background / worktree-isolated subagents with two-…
-
-### Parallel execution
-
-> - Subagent orchestration: parallel tasks[], async background:true, isolate:true git-worktree isolation, tasksend to append instructions to a running task, foreground timeout auto-converts to background, transcripts spil…
+> ry shows the directory and index.
 
 ### Workspace isolation
-
-> hat never touches your .git); todo list survives compaction to prevent goal drift; Definition-of-Done verification (/dod + verifydone); stuck detection with a circuit breaker; parallel / background / worktree-isolated s…
-
-### Model / provider routing
-
-> mmon slash commands (full list via /help):
 
 ### Usage analytics
 
 ### Memory & context
 
-> oad: rather than buying experience with an expensive model, it builds on DeepSeek's strong price-performance and ultra-cheap cache pricing, engineering byte-stable prefixes and cache-reusing forks so cross-session memor…
+> but takes a different road: rather than buying experience with an expensive model, it builds on DeepSeek's strong price-performance and ultra-cheap cache pricing, engineering byte-stable prefixes so cross-session memory…
 
 ### Skills & plugins
 
+> > Basics (mirror CC, all shipped): 24 tools · boundary-based permissions (workspace allowed + catastrophic-command hardline) + defense-in-depth (secret scanning / SSRF / sandbox / keychain) · Skills (Claude Code skill f…
+
 ### Agent runtime
 
-> ricing, engineering byte-stable prefixes and cache-reusing forks so cross-session memory and a continuous self-correction layer add almost no token cost.
+> on DeepSeek's strong price-performance and ultra-cheap cache pricing, engineering byte-stable prefixes so cross-session memory adds almost no token cost.
 
 ### MCP support
 
-> ions (workspace allowed + catastrophic-command hardline) + defense-in-depth (secret scanning / SSRF / sandbox / keychain) · Skills (incl.
+> ools · boundary-based permissions (workspace allowed + catastrophic-command hardline) + defense-in-depth (secret scanning / SSRF / sandbox / keychain) · Skills (Claude Code skill format compatible) · MCP (stdio + HTTP/S…
 
 ### GUI / desktop app
 
 > eleases: macOS dao-darwin-arm64 (Apple silicon) / dao-darwin-x64 (Intel), Linux dao-linux-arm64/dao-linux-x64, Windows dao-windows-x64.exe.
-
-### Notifications
-
-> - Parallel / background subagents + notification queue: pass tasks[] to run in parallel, or background:true to run in the background (returns immediately, doesn't block the main loop); on completion the result is auto-i…
 
 ### Cross-agent support
 
@@ -74,7 +62,7 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 40/100)
+- **Difficulty:** 🟢 Easy (friction score 34/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `curl -fsSL https://raw.githubusercontent.com/tigicion/dao-code/master/install.sh | sh`
@@ -83,13 +71,13 @@
 
 **Signals that add work:** git clone (build from source), npm install/build
 
-**Configuration required:** API key configuration, config.json/yaml/toml, database dependency, server/reverse-proxy setup
+**Configuration required:** API key configuration, database dependency, server/reverse-proxy setup
 
-*Some setup. install via npx one-liner, curl | sh installer; needs git clone (build from source), npm install/build; configure API key configuration, config.json/yaml/toml*
+*Easy. install via npx one-liner, curl | sh installer; needs git clone (build from source), npm install/build; configure API key configuration, database dependency*
 
 ## Documentation quality
 
-Score **67/100**, based on these detected signals:
+Score **66/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -110,8 +98,8 @@ Score **67/100**, based on these detected signals:
 | popularity | 57.9 |
 | momentum | 0.0 |
 | maintenance | 100.0 |
-| documentation | 67.0 |
-| accessibility | 60.0 |
+| documentation | 66.0 |
+| accessibility | 66.0 |
 
 ---
 

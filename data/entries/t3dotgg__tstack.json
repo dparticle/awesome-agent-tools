@@ -6,34 +6,34 @@
   "url": "https://github.com/t3dotgg/tstack",
   "description": "The agent skills I use every day. Works with Claude Code and Codex.",
   "homepage": "",
-  "stars": 4451,
-  "forks": 361,
+  "stars": 4465,
+  "forks": 368,
   "open_issues": 23,
   "language": "Python",
   "license": "MIT",
   "topics": [],
   "created_at": "2026-10-24T05:00:20Z",
-  "updated_at": "2026-11-29T13:13:31Z",
+  "updated_at": "2026-11-30T12:01:45Z",
   "pushed_at": "2026-11-11T11:33:03Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 36,
-  "days_since_push": 18,
-  "health_score": 53,
+  "age_days": 37,
+  "days_since_push": 19,
+  "health_score": 52,
   "health_components": {
     "popularity": 73.0,
-    "momentum": 16.7,
+    "momentum": 15.5,
     "maintenance": 92.0,
     "documentation": 25.0,
     "accessibility": 49.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 100,
+    "stars_gained": 93,
     "days_span": 5,
-    "stars_per_day": 20.0,
-    "lifetime_stars_per_day": 123.64,
+    "stars_per_day": 18.6,
+    "lifetime_stars_per_day": 120.68,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -104,16 +104,68 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-29T13:25:10+00:00",
+  "fetched_at": "2026-11-30T15:28:09+00:00",
   "categories": [
-    "model-routing-2"
+    "failover-2"
   ],
-  "primary_category": "model-routing-2",
+  "primary_category": "failover-2",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by garrytan/gstack: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 garrytan/gstack 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "garrytan/gstack",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "t3dotgg/tstack",
+      "challenger": "garrytan/gstack",
+      "incumbent_name": "t3dotgg/tstack",
+      "challenger_name": "garrytan/gstack",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "auto-failover",
+        "cross-agent-support",
+        "model-routing",
+        "multi-agent-orchestration"
+      ],
+      "star_ratio": 32.047,
+      "momentum_ratio": 5.022,
+      "setup_delta": -12,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "32.05x the stars (143,090 vs 4,465)",
+        "5.02x the star velocity (93.4/day vs 18.6/day)",
+        "no harder to set up (39 vs 51 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "auto-failover",
+          "cross-agent-support",
+          "model-routing",
+          "multi-agent-orchestration"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "auto-failover",
+          "cross-agent-support",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 52,
+        "challenger_health": 86,
+        "incumbent_setup_score": 51,
+        "challenger_setup_score": 39
+      }
+    }
   }
 }

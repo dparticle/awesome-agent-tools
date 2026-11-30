@@ -2,7 +2,7 @@
 
 # wangzan101/Mika
 
-> An AI assistant on your phone: say what you need, and it works your apps and the web until it's done.
+> The AI assistant that lives in your phone: say one sentence, and it gets the job done in the background.
 
 [Repository](https://github.com/wangzan101/Mika) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,23 +12,27 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 10,238 |
-| Star velocity | 78.8/day (history basis, 5d span) |
-| Health score | 73/100 |
-| Documentation | 33/100 |
+| Stars | 10,361 |
+| Star velocity | 80.6/day (history basis, 5d span) |
+| Health score | 76/100 |
+| Documentation | 49/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Kotlin |
 | Created | 2026-10-29 |
-| Last push | 2026-11-29 (0 days ago) |
-| Analyzed README | 14,169 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-30 (0 days ago) |
+| Analyzed README | 20,854 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
+### Remote control
+
+> 7 tomorrow" (asks you before deleting or texting)
+
 ### Mobile access
 
-> Several demos use apps popular in China: WeChat is the main messaging app there, and Xiaohongshu (RED) is a lifestyle and social platform.
+> China: WeChat is the main messaging app there, Meituan is for food delivery, and Xiaohongshu (RED) and Dianping are for finding places to go.
 
 ### Model / provider routing
 
@@ -40,7 +44,11 @@
 
 ### MCP support
 
-> nd computing A Linux sandbox per conversation runs Python, Node and shell on the files you send (arm64)
+> often as templates with blanks; chain several steps and it does them in order.
+
+### Cross-agent support
+
+> Mentions Claude Code, Codex, OpenCode
 
 ## Setup reality check
 
@@ -54,23 +62,26 @@
 
 ## Documentation quality
 
-Score **33/100**, based on these detected signals:
+Score **49/100**, based on these detected signals:
 
+- contains code blocks
 - has section headings
 - documents installation
 - has troubleshooting/FAQ
 - has contribution guidance
 - mentions licensing
 - has a Chinese translation
+- explains architecture
+- long, detailed README
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
-| popularity | 80.2 |
-| momentum | 65.7 |
+| popularity | 80.3 |
+| momentum | 67.2 |
 | maintenance | 100.0 |
-| documentation | 33.0 |
+| documentation | 49.0 |
 | accessibility | 80.0 |
 
 ---

@@ -6,9 +6,9 @@
   "url": "https://github.com/MemTensor/memmy-agent",
   "description": "🍙  A personal AI agent & local memory hub for all AI agents, gives every AI one shared, fully controlled memory and persistent context — all AI remember the same you. Now supports Claude Code, Codex, OpenClaw and Hermes Agent etc.",
   "homepage": "https://memmy.bot",
-  "stars": 2368,
+  "stars": 2372,
   "forks": 231,
-  "open_issues": 47,
+  "open_issues": 48,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,27 +34,27 @@
     "tui"
   ],
   "created_at": "2026-07-16T07:57:45Z",
-  "updated_at": "2026-11-29T06:28:01Z",
-  "pushed_at": "2026-11-28T14:01:22Z",
+  "updated_at": "2026-11-30T13:27:14Z",
+  "pushed_at": "2026-11-30T12:28:15Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 136,
+  "age_days": 137,
   "days_since_push": 0,
-  "health_score": 61,
+  "health_score": 58,
   "health_components": {
     "popularity": 67.5,
-    "momentum": 21.7,
+    "momentum": 8.5,
     "maintenance": 100.0,
     "documentation": 61.0,
     "accessibility": 58.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 130,
+    "stars_gained": 51,
     "days_span": 5,
-    "stars_per_day": 26.0,
-    "lifetime_stars_per_day": 17.41,
+    "stars_per_day": 10.2,
+    "lifetime_stars_per_day": 17.31,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -162,7 +162,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-29T13:25:38+00:00",
+  "fetched_at": "2026-11-30T15:28:40+00:00",
   "categories": [
     "desktop-ui",
     "sessions-memory",
@@ -171,15 +171,15 @@
   "primary_category": "teams-self-hosting",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (7/7).",
-    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (7/7)。",
-    "superseded_by": "HKUDS/DeepTutor",
+    "note_en": "Superseded by paperclipai/paperclip: covers 100% of capabilities (7/7).",
+    "note_zh": "已被 paperclipai/paperclip 取代：covers 100% of capabilities (7/7)。",
+    "superseded_by": "paperclipai/paperclip",
     "challenger": "",
     "supersede": {
       "incumbent": "memtensor/memmy-agent",
-      "challenger": "hkuds/deeptutor",
+      "challenger": "paperclipai/paperclip",
       "incumbent_name": "MemTensor/memmy-agent",
-      "challenger_name": "HKUDS/DeepTutor",
+      "challenger_name": "paperclipai/paperclip",
       "kind": "supersede",
       "source": "auto",
       "confidence": "medium",
@@ -193,15 +193,15 @@
         "model-routing",
         "team-collaboration"
       ],
-      "star_ratio": 27.102,
-      "momentum_ratio": 15.138,
-      "setup_delta": 6,
-      "dominance": 0.97,
+      "star_ratio": 49.915,
+      "momentum_ratio": 28.627,
+      "setup_delta": 3,
+      "dominance": 0.985,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "27.10x the stars (64,177 vs 2,368)",
-        "15.14x the star velocity (393.6/day vs 26.0/day)",
-        "slightly heavier setup (+6 friction, within tolerance)"
+        "49.91x the stars (118,398 vs 2,372)",
+        "28.63x the star velocity (292.0/day vs 10.2/day)",
+        "slightly heavier setup (+3 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -216,14 +216,15 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
+          "mobile-access",
           "model-routing",
-          "multi-account-switching",
           "multi-agent-orchestration",
+          "notifications",
+          "remote-control",
           "security-isolation",
           "self-hosted",
           "session-persistence",
@@ -232,10 +233,10 @@
           "usage-analytics",
           "worktree-isolation"
         ],
-        "incumbent_health": 61,
-        "challenger_health": 90,
+        "incumbent_health": 58,
+        "challenger_health": 89,
         "incumbent_setup_score": 42,
-        "challenger_setup_score": 48
+        "challenger_setup_score": 45
       }
     }
   }

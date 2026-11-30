@@ -6,9 +6,9 @@
   "url": "https://github.com/kajisho5/ffmpeg-skill",
   "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
   "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
-  "stars": 12484,
-  "forks": 1028,
-  "open_issues": 14,
+  "stars": 12922,
+  "forks": 1030,
+  "open_issues": 15,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -34,16 +34,16 @@
     "whisper"
   ],
   "created_at": "2026-09-03T14:33:38Z",
-  "updated_at": "2026-11-29T13:23:03Z",
-  "pushed_at": "2026-11-29T12:40:07Z",
+  "updated_at": "2026-11-30T15:20:20Z",
+  "pushed_at": "2026-11-30T06:42:26Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 86,
+  "age_days": 88,
   "days_since_push": 0,
   "health_score": 91,
   "health_components": {
-    "popularity": 81.9,
+    "popularity": 82.2,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 73.0,
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1959,
+    "stars_gained": 1970,
     "days_span": 5,
-    "stars_per_day": 391.8,
-    "lifetime_stars_per_day": 145.16,
+    "stars_per_day": 394.0,
+    "lifetime_stars_per_day": 146.84,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "kajisho5/ffmpeg-skill",
-    "readme_chars": 144386,
+    "readme_chars": 146022,
     "capabilities": [
       "auto-failover",
       "multi-agent-orchestration",
@@ -155,7 +155,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.166
+      "external_link_ratio": 0.164
     },
     "highlights": [
       "Loudness targets. −14 LUFS / −1 dBTP for YouTube and social platforms (the loudness.py default), -I -16 --tp -1.5 for podcasts, -I -23 for broadcast. A clip measured at −40 LUFS or below is…",
@@ -172,10 +172,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-29T13:25:00+00:00",
+  "fetched_at": "2026-11-30T15:27:56+00:00",
   "categories": [
     "failover",
-    "sessions-memory",
+    "mcp",
     "voice"
   ],
   "primary_category": "voice",

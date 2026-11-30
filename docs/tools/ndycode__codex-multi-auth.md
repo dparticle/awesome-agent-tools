@@ -14,17 +14,15 @@
 | --- | --- |
 | Stars | 572 |
 | Star velocity | 0.6/day (history basis, 5d span) |
-| Health score | 52/100 |
+| Health score | 54/100 |
 | Documentation | 63/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-02-22 |
-| Last push | 2026-11-18 (11 days ago) |
+| Last push | 2026-11-30 (0 days ago) |
 | Analyzed README | 13,221 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)** — Superseded by msitarzewski/agency-agents: covers 100% of capabilities (6/6).
 
 ## What it solves
 
@@ -84,7 +82,7 @@ Score **63/100**, based on these detected signals:
 | --- | ---: |
 | popularity | 55.1 |
 | momentum | 0.5 |
-| maintenance | 92.0 |
+| maintenance | 100.0 |
 | documentation | 63.0 |
 | accessibility | 67.0 |
 

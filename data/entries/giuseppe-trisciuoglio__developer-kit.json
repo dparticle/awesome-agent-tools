@@ -7,8 +7,8 @@
   "description": " Modular plugin marketplace for Claude Code and agentic CLIs, with validated, spec-driven skills, agents, commands, and workflows for Java, TypeScript, Python, PHP, AWS, and AI.",
   "homepage": "",
   "stars": 372,
-  "forks": 42,
-  "open_issues": 17,
+  "forks": 43,
+  "open_issues": 18,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -36,8 +36,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 404,
-  "days_since_push": 80,
+  "age_days": 405,
+  "days_since_push": 81,
   "health_score": 44,
   "health_components": {
     "popularity": 51.4,
@@ -147,10 +147,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-29T13:26:16+00:00",
+  "fetched_at": "2026-11-30T15:29:25+00:00",
   "categories": [
-    "failover",
-    "model-routing"
+    "failover"
   ],
   "primary_category": "failover",
   "lifecycle": {
@@ -175,14 +174,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 3.07,
-      "momentum_ratio": 20.0,
+      "star_ratio": 3.073,
+      "momentum_ratio": 16.0,
       "setup_delta": -20,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "3.07x the stars (1,142 vs 372)",
-        "20.00x the star velocity (1.0/day vs 0.0/day)",
+        "3.07x the stars (1,143 vs 372)",
+        "16.00x the star velocity (0.8/day vs 0.0/day)",
         "no harder to set up (46 vs 66 friction)"
       ],
       "reasons_zh": [],

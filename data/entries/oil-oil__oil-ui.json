@@ -6,8 +6,8 @@
   "url": "https://github.com/oil-oil/oil-ui",
   "description": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。",
   "homepage": "https://ui.oiloil.org",
-  "stars": 4088,
-  "forks": 242,
+  "stars": 4127,
+  "forks": 246,
   "open_issues": 3,
   "language": "Python",
   "license": "MIT",
@@ -27,33 +27,33 @@
     "ux-design"
   ],
   "created_at": "2026-09-30T03:55:35Z",
-  "updated_at": "2026-11-29T13:23:40Z",
-  "pushed_at": "2026-11-25T00:36:01Z",
+  "updated_at": "2026-11-30T14:40:25Z",
+  "pushed_at": "2026-11-30T03:27:15Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 60,
-  "days_since_push": 4,
+  "age_days": 61,
+  "days_since_push": 0,
   "health_score": 65,
   "health_components": {
-    "popularity": 72.2,
-    "momentum": 22.8,
+    "popularity": 72.3,
+    "momentum": 24.0,
     "maintenance": 100.0,
     "documentation": 46.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 137,
+    "stars_gained": 144,
     "days_span": 5,
-    "stars_per_day": 27.4,
-    "lifetime_stars_per_day": 68.13,
+    "stars_per_day": 28.8,
+    "lifetime_stars_per_day": 67.66,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "oil-oil/oil-ui",
-    "readme_chars": 14552,
+    "readme_chars": 14942,
     "capabilities": [
       "skills-plugins",
       "agent-runtime",
@@ -63,7 +63,7 @@
     "capability_evidence": {
       "skills-plugins": "English · 中文 · 日本語 · 한국어 · Deutsch · Español",
       "agent-runtime": "English · 中文 · 日本語 · 한국어 · Deutsch · Español",
-      "gui-desktop": "ling or dragging, such as product teardowns or camera fly-throughs.",
+      "gui-desktop": "Requires Python 3; set OILNOUPDATECHECK=1 to disable.",
       "cross-agent-support": "Mentions Claude Code, Cline, Codex, Copilot"
     },
     "capability_hits": {
@@ -119,7 +119,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 1.718
+      "external_link_ratio": 1.673
     },
     "highlights": [],
     "summary_zh_native": "English · 中文 · 日本語 · 한국어 · Deutsch · Español",
@@ -136,11 +136,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-29T13:25:11+00:00",
+  "fetched_at": "2026-11-30T15:28:10+00:00",
   "categories": [
     "desktop-ui",
-    "failover",
-    "model-routing"
+    "failover"
   ],
   "primary_category": "failover",
   "lifecycle": {

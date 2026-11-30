@@ -13,16 +13,18 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 309 |
-| Star velocity | 0.0/day (history basis, 7d span) |
+| Star velocity | 0.0/day (history basis, 5d span) |
 | Health score | 49/100 |
 | Documentation | 62/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Swift |
 | Created | 2026-05-27 |
-| Last push | 2026-10-14 (46 days ago) |
+| Last push | 2026-10-14 (47 days ago) |
 | Analyzed README | 23,745 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [leepokai/Codync](https://github.com/leepokai/Codync)** — Superseded by leepokai/Codync: covers 100% of capabilities (8/8).
 
 ## What it solves
 

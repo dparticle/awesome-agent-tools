@@ -22,22 +22,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 301,
-  "days_since_push": 73,
+  "age_days": 303,
+  "days_since_push": 75,
   "health_score": 50,
   "health_components": {
     "popularity": 66.7,
-    "momentum": 0.2,
+    "momentum": 0.0,
     "maintenance": 78.0,
     "documentation": 73.0,
     "accessibility": 33.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 0,
     "days_span": 5,
-    "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 7.19,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 7.14,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -149,11 +149,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-29T13:25:39+00:00",
+  "fetched_at": "2026-11-30T15:28:41+00:00",
   "categories": [
-    "parallelism"
+    "parallelism",
+    "teams-self-hosting"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "teams-self-hosting",
   "lifecycle": {
     "state": "active",
     "note_en": "",

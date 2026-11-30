@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 4,088 |
-| Star velocity | 27.4/day (history basis, 5d span) |
+| Stars | 4,127 |
+| Star velocity | 28.8/day (history basis, 5d span) |
 | Health score | 65/100 |
 | Documentation | 46/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Python |
 | Created | 2026-09-30 |
-| Last push | 2026-11-25 (4 days ago) |
-| Analyzed README | 14,552 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-30 (0 days ago) |
+| Analyzed README | 14,942 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -36,7 +36,7 @@
 
 ### GUI / desktop app
 
-> ling or dragging, such as product teardowns or camera fly-throughs.
+> Requires Python 3; set OILNOUPDATECHECK=1 to disable.
 
 ### Cross-agent support
 
@@ -69,8 +69,8 @@ Score **46/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 72.2 |
-| momentum | 22.8 |
+| popularity | 72.3 |
+| momentum | 24.0 |
 | maintenance | 100.0 |
 | documentation | 46.0 |
 | accessibility | 96.0 |

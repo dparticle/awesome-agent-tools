@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 85,454 |
-| Star velocity | 179.2/day (history basis, 5d span) |
+| Stars | 85,688 |
+| Star velocity | 187.0/day (history basis, 5d span) |
 | Health score | 90/100 |
 | Documentation | 74/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-04-04 |
-| Last push | 2026-11-29 (0 days ago) |
-| Analyzed README | 45,789 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-30 (0 days ago) |
+| Analyzed README | 45,894 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -82,7 +82,7 @@ Score **74/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 98.6 |
+| popularity | 98.7 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 74.0 |

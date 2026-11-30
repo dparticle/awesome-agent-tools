@@ -6,9 +6,9 @@
   "url": "https://github.com/oceanbase/powercontext",
   "description": "Agent memory: long-term memory & agent memory handoff. Claude Code & Codex.",
   "homepage": "https://powercontext.oceanbase.io",
-  "stars": 1914,
-  "forks": 689,
-  "open_issues": 165,
+  "stars": 1950,
+  "forks": 690,
+  "open_issues": 173,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -29,27 +29,27 @@
     "self-evolving"
   ],
   "created_at": "2025-11-10T02:46:06Z",
-  "updated_at": "2026-11-29T12:24:40Z",
-  "pushed_at": "2026-11-29T10:14:33Z",
+  "updated_at": "2026-11-30T15:08:20Z",
+  "pushed_at": "2026-11-30T12:23:06Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 384,
+  "age_days": 385,
   "days_since_push": 0,
-  "health_score": 59,
+  "health_score": 60,
   "health_components": {
-    "popularity": 65.6,
-    "momentum": 17.3,
+    "popularity": 65.8,
+    "momentum": 21.8,
     "maintenance": 100.0,
     "documentation": 65.0,
     "accessibility": 52.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 104,
+    "stars_gained": 131,
     "days_span": 5,
-    "stars_per_day": 20.8,
-    "lifetime_stars_per_day": 4.98,
+    "stars_per_day": 26.2,
+    "lifetime_stars_per_day": 5.06,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -150,7 +150,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-29T13:25:40+00:00",
+  "fetched_at": "2026-11-30T15:28:42+00:00",
   "categories": [
     "desktop-ui",
     "failover",

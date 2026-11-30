@@ -13,16 +13,18 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 351 |
-| Star velocity | 1.6/day (history basis, 5d span) |
+| Star velocity | 1.4/day (history basis, 5d span) |
 | Health score | 47/100 |
 | Documentation | 52/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | not declared |
 | Language | HTML |
 | Created | 2026-11-14 |
-| Last push | 2026-11-18 (10 days ago) |
+| Last push | 2026-11-18 (11 days ago) |
 | Analyzed README | 22,084 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [thedivergentai/Game-Dev-Agentic-Skills](https://github.com/thedivergentai/Game-Dev-Agentic-Skills)** — Superseded by thedivergentai/Game-Dev-Agentic-Skills: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -73,7 +75,7 @@ Score **52/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 50.9 |
-| momentum | 1.3 |
+| momentum | 1.2 |
 | maintenance | 92.0 |
 | documentation | 52.0 |
 | accessibility | 50.0 |

@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 37,970 |
+| Stars | 38,014 |
 | Star velocity | 35.6/day (history basis, 5d span) |
 | Health score | 76/100 |
 | Documentation | 81/100 |
@@ -21,8 +21,8 @@
 | License | NOASSERTION |
 | Language | TypeScript |
 | Created | 2023-05-18 |
-| Last push | 2026-11-29 (0 days ago) |
-| Analyzed README | 58,254 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-30 (0 days ago) |
+| Analyzed README | 58,703 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -44,7 +44,7 @@
 
 ### MCP support
 
-> it to add tracing to your application:
+> Sentiment, Outcome, and Issues, so you can see how your agent is used and where it breaks without reading every trace.
 
 ### Self-hostable
 
