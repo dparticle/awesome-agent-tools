@@ -6,9 +6,9 @@
   "url": "https://github.com/Tencent/LoopForge",
   "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
   "homepage": "https://loopforge.cn",
-  "stars": 6290,
-  "forks": 881,
-  "open_issues": 519,
+  "stars": 6001,
+  "forks": 858,
+  "open_issues": 581,
   "language": "Go",
   "license": "NOASSERTION",
   "topics": [
@@ -34,33 +34,33 @@
     "workflow-engine"
   ],
   "created_at": "2026-07-28T03:51:01Z",
-  "updated_at": "2026-11-30T15:25:31Z",
-  "pushed_at": "2026-11-30T14:53:53Z",
+  "updated_at": "2026-12-01T20:08:01Z",
+  "pushed_at": "2026-12-01T22:21:25Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 125,
+  "age_days": 126,
   "days_since_push": 0,
-  "health_score": 67,
+  "health_score": 59,
   "health_components": {
-    "popularity": 76.0,
-    "momentum": 35.3,
+    "popularity": 75.6,
+    "momentum": 3.6,
     "maintenance": 100.0,
     "documentation": 71.0,
     "accessibility": 45.0
   },
-  "tier": "recommended",
+  "tier": "notable",
   "momentum": {
-    "stars_gained": 212,
-    "days_span": 5,
-    "stars_per_day": 42.4,
-    "lifetime_stars_per_day": 50.32,
+    "stars_gained": 30,
+    "days_span": 7,
+    "stars_per_day": 4.29,
+    "lifetime_stars_per_day": 47.63,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "Tencent/LoopForge",
-    "readme_chars": 23162,
+    "readme_chars": 23571,
     "capabilities": [
       "multi-agent-orchestration",
       "worktree-isolation",
@@ -81,7 +81,7 @@
       "usage-analytics": "r a PR, plus per-node artifacts and logs",
       "agent-runtime": "ttps://github.com/user-attachments/assets/8af401d9-1aae-427c-b4bc-455c12d17beb",
       "mcp-support": "retry a failed step, or rerun from any node.",
-      "self-hosted": "LOOPs · Features · Local (Legacy) · FAQ · Docs https://github.com/user-attachments/assets/8af401d9-1aae-427c-b4bc-455c12d17beb 80-second product tour (1080p, with sound).",
+      "self-hosted": "",
       "notifications": "y and Base URL from personal settings, including on a connected execution machine.",
       "cross-agent-support": "Mentions Claude Code, Codex, Cursor, OpenCode"
     },
@@ -93,7 +93,7 @@
       "usage-analytics": 1,
       "agent-runtime": 3,
       "mcp-support": 5,
-      "self-hosted": 1,
+      "self-hosted": 2,
       "notifications": 2,
       "cross-agent-support": 4
     },
@@ -155,7 +155,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.043
+      "external_link_ratio": 0.042
     },
     "highlights": [
       "Hacking on LoopForge itself? bash scripts/dev.sh runs it natively (Go 1.26.11+).",
@@ -167,7 +167,7 @@
       "技术栈和服务器都是你的。 执行器支持 10 种编程 Agent CLI，从 CodeBuddy、Codex、Claude Code 到 OpenCode、Cursor CLI 等；工具接入 GitHub、Skills、MCP；运行环境可选 Docker 沙箱或你自己的机器。",
       "参与 LoopForge 本身的开发？ 用 bash scripts/dev.sh 原生运行（需要 Go 1.26.11+）。",
       "沙箱。 默认 Compose 安装中，LOOP 运行和对话工作区都使用 Docker 沙箱容器，由平台通过宿主机 Docker socket 启动；默认沙箱复用已安装的运行镜像，安装后无需再构建；自定义 Dockerfile 仍单独构建。Docker socket 赋予平台控制宿主机 Docker 的权限，因此只适用于可信团队，不构成不可信多租户隔离边界；详见部署边界。重复执…",
-      "执行器。 首页对话、需求澄清、Bot 回复、通知汇报、运行评测和静态预览均可选择 CLI 与模型。每个 LOOP 角色可以独立选择 CLI，内置模板仍默认使用 CodeBuddy。定时提示词使用任务所选的 CLI。将使用中的流程配置为其他 CLI 后，平台可在未安装 CodeBuddy、未配置其 Key 的环境中运行。部署与升级说明"
+      "执行器。 首页对话、需求澄清、Bot 回复、通知汇报、运行评测和静态预览均可选择 CLI 与模型。每个 LOOP 角色可以独立选择 CLI，内置交付模板跟随负责人的执行器。定时提示词使用任务所选的 CLI。将使用中的流程配置为其他 CLI 后，平台可在未安装 CodeBuddy、未配置其 Key 的环境中运行。部署与升级说明"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -176,10 +176,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:28:05+00:00",
+  "fetched_at": "2026-12-01T22:39:06+00:00",
   "categories": [
-    "mcp",
     "parallelism",
+    "sessions-notifications",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",

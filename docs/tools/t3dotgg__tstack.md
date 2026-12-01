@@ -12,19 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 4,465 |
-| Star velocity | 18.6/day (history basis, 5d span) |
+| Stars | 4,478 |
+| Star velocity | 16.0/day (history basis, 5d span) |
 | Health score | 52/100 |
 | Documentation | 25/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-10-24 |
-| Last push | 2026-11-11 (19 days ago) |
+| Last push | 2026-11-11 (20 days ago) |
 | Analyzed README | 2,272 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [garrytan/gstack](https://github.com/garrytan/gstack)** — Superseded by garrytan/gstack: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -66,7 +64,7 @@ Score **25/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 73.0 |
-| momentum | 15.5 |
+| momentum | 13.3 |
 | maintenance | 92.0 |
 | documentation | 25.0 |
 | accessibility | 49.0 |

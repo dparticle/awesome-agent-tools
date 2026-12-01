@@ -14,50 +14,70 @@
 | --- | --- |
 | Stars | 338 |
 | Star velocity | 0.4/day (history basis, 5d span) |
-| Health score | 51/100 |
-| Documentation | 62/100 |
+| Health score | 55/100 |
+| Documentation | 65/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-10-28 |
-| Last push | 2026-11-30 (0 days ago) |
-| Analyzed README | 8,943 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-30 (1 days ago) |
+| Analyzed README | 16,400 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
-### Parallel execution
+### Remote control
 
-> , including switching models, changing the thinking level, compacting context, and navigating the session tree.
+> their last-used model and thinking level; new sessions use your configured default model.
+
+### Mobile access
+
+> servers), with QR scanning and pi-remote:// deep links.
+
+### Parallel execution
 
 ### Model / provider routing
 
-> h incremental catch-up after a reconnect.
+> pi process on Windows, macOS, or Linux at all times, while your browser, Android app, or iPhone stays synced in real time — letting you read replies, inspect referenced files, answer model questions, switch models, run…
 
 ### Agent runtime
 
+> pect referenced files, answer model questions, switch models, run commands, and launch sessions across multiple machines.
+
+### Security & isolation
+
+> ll referenced files (≤ 512 KB) are pre-uploaded asynchronously to a pure in-memory 5-minute TTL cache on the relay (never written to disk, automatically invalidated after write/edit, and disabled for E2EE rooms).
+
+### Self-hostable
+
+> preview, provider brand badges, and background keep-alive settings to prevent OS throttling.
+
 ### GUI / desktop app
 
-> , token management, troubleshooting), see deploy/README.md.
+> : Pi Hosts on top (Add Device pairing) and Remote Control Devices below (live online Web / Phone / Tablet controller counts and roster), with an Add Control Device QR share panel (one-scan join link, native App deep lin…
+
+### Notifications
+
+> p --local or npm run relay:tunnel.
 
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 40/100)
+- **Difficulty:** 🟢 Turnkey (friction score 12/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `npm install -g @earendil-works/pi-coding-agent`
+- **Quickest install:** `npm install`
 
-**Signals that make it easy:** npx one-liner, global npm install
+**Signals that make it easy:** npx one-liner, global npm install, native installer / package
 
 **Signals that add work:** npm install/build
 
-**Configuration required:** environment variables, sign-in required, server/reverse-proxy setup, process manager
+**Configuration required:** server/reverse-proxy setup, process manager
 
-*Some setup. install via npx one-liner, global npm install; needs npm install/build; configure environment variables, sign-in required*
+*Turnkey. install via npx one-liner, global npm install; needs npm install/build; configure server/reverse-proxy setup, process manager; one-click setup*
 
 ## Documentation quality
 
-Score **62/100**, based on these detected signals:
+Score **65/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -77,8 +97,8 @@ Score **62/100**, based on these detected signals:
 | popularity | 50.6 |
 | momentum | 0.3 |
 | maintenance | 100.0 |
-| documentation | 62.0 |
-| accessibility | 60.0 |
+| documentation | 65.0 |
+| accessibility | 88.0 |
 
 ---
 

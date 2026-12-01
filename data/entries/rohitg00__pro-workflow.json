@@ -6,7 +6,7 @@
   "url": "https://github.com/rohitg00/pro-workflow",
   "description": "Claude Code learns from your corrections: self-correcting memory that compounds over 50+ sessions. Context engineering, parallel worktrees, agent teams, and 17 battle-tested skills.",
   "homepage": "https://rohitg00.github.io/pro-workflow/infographic.html",
-  "stars": 2971,
+  "stars": 2972,
   "forks": 299,
   "open_issues": 34,
   "language": "JavaScript",
@@ -33,13 +33,13 @@
     "worktrees"
   ],
   "created_at": "2026-02-01T19:47:29Z",
-  "updated_at": "2026-11-30T12:48:57Z",
+  "updated_at": "2026-12-01T02:13:36Z",
   "pushed_at": "2026-09-29T10:12:13Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 301,
-  "days_since_push": 62,
+  "age_days": 303,
+  "days_since_push": 63,
   "health_score": 49,
   "health_components": {
     "popularity": 69.5,
@@ -53,7 +53,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 9.87,
+    "lifetime_stars_per_day": 9.81,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -179,11 +179,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:28:38+00:00",
+  "fetched_at": "2026-12-01T22:39:36+00:00",
   "categories": [
     "failover",
-    "parallelism",
-    "security"
+    "mobile",
+    "parallelism"
   ],
   "primary_category": "parallelism",
   "lifecycle": {

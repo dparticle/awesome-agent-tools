@@ -12,19 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,571 |
+| Stars | 5,573 |
 | Star velocity | 1.4/day (history basis, 5d span) |
 | Health score | 55/100 |
 | Documentation | 81/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-02-28 |
-| Last push | 2026-10-17 (43 days ago) |
+| Last push | 2026-10-17 (44 days ago) |
 | Analyzed README | 51,182 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [garrytan/gstack](https://github.com/garrytan/gstack)** — Superseded by garrytan/gstack: covers 100% of capabilities (7/7).
 
 ## What it solves
 

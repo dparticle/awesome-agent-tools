@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,405 |
+| Stars | 1,404 |
 | Star velocity | 0.0/day (history basis, 5d span) |
 | Health score | 52/100 |
 | Documentation | 67/100 |
@@ -21,7 +21,7 @@
 | License | NOASSERTION |
 | Language | n/a |
 | Created | 2026-03-23 |
-| Last push | 2026-11-17 (13 days ago) |
+| Last push | 2026-11-17 (14 days ago) |
 | Analyzed README | 25,979 chars from `raw:main/README.md` |
 
 ## What it solves
@@ -75,7 +75,7 @@ Score **67/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 63.0 |
+| popularity | 62.9 |
 | momentum | 0.0 |
 | maintenance | 92.0 |
 | documentation | 67.0 |

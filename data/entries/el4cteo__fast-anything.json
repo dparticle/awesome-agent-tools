@@ -6,11 +6,11 @@
   "url": "https://github.com/EL4CTEO/fast-anything",
   "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
   "homepage": "https://www.npmjs.com/package/@el4cteo/fast-anything",
-  "stars": 5059,
-  "forks": 379,
-  "open_issues": 1,
+  "stars": 5311,
+  "forks": 401,
+  "open_issues": 2,
   "language": "Rust",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "topics": [
     "agent-skills",
     "ai-agents",
@@ -34,33 +34,33 @@
     "typescript"
   ],
   "created_at": "2026-11-21T14:40:27Z",
-  "updated_at": "2026-11-30T15:23:17Z",
-  "pushed_at": "2026-11-30T13:34:26Z",
+  "updated_at": "2026-12-01T22:27:11Z",
+  "pushed_at": "2026-12-01T20:43:39Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 9,
+  "age_days": 10,
   "days_since_push": 0,
   "health_score": 82,
   "health_components": {
-    "popularity": 74.1,
+    "popularity": 74.5,
     "momentum": 100.0,
     "maintenance": 100.0,
-    "documentation": 33.0,
+    "documentation": 37.0,
     "accessibility": 96.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 5059,
-    "days_span": 9,
-    "stars_per_day": 562.11,
-    "lifetime_stars_per_day": 562.11,
+    "stars_gained": 5311,
+    "days_span": 10,
+    "stars_per_day": 531.1,
+    "lifetime_stars_per_day": 531.1,
     "basis": "lifetime",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "EL4CTEO/fast-anything",
-    "readme_chars": 7087,
+    "readme_chars": 7909,
     "capabilities": [
       "mobile-access",
       "skills-plugins",
@@ -69,7 +69,7 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "mobile-access": "int, with no headers or extra tools.",
+      "mobile-access": "functions that take plain data (numbers, strings, lists, maps, arrays).",
       "skills-plugins": "mport gfxinfo, perfetto, simpleperf, json) go in the report in their own section.",
       "agent-runtime": "Don't rewrite it in Rust.",
       "mcp-support": "ude Code: /plugin marketplace add EL4CTEO/fast-anything, then /plugin install fast-anything@fast-anything",
@@ -101,13 +101,14 @@
       "note_en": "Turnkey. install via cargo install",
       "note_zh": "开箱即用。可通过 cargo install 安装"
     },
-    "doc_score": 33,
+    "doc_score": 37,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
       "documents installation",
       "has contribution guidance",
       "mentions licensing",
+      "publishes a roadmap",
       "reports benchmarks"
     ],
     "agents": [
@@ -122,7 +123,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.141
+      "external_link_ratio": 0.126
     },
     "highlights": [
       "Every port is replayed against up to 500 real calls, plus edge cases (NaN, ±infinity, -0.0, empty, non-ASCII, bigger inputs) answered by the original.",
@@ -138,7 +139,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:28:07+00:00",
+  "fetched_at": "2026-12-01T22:39:07+00:00",
   "categories": [
     "desktop-ui",
     "failover",

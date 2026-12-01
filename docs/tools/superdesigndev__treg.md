@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 9,941 |
-| Star velocity | 209.0/day (history basis, 5d span) |
+| Stars | 10,039 |
+| Star velocity | 133.8/day (history basis, 5d span) |
 | Health score | 87/100 |
 | Documentation | 72/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | NOASSERTION |
 | Language | Python |
 | Created | 2026-07-15 |
-| Last push | 2026-11-30 (0 days ago) |
-| Analyzed README | 37,065 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-01 (0 days ago) |
+| Analyzed README | 37,498 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -36,7 +36,7 @@
 
 ### Billing & metering
 
-> e the code to third parties as a competing hosted/managed registry service without written
+> edistribute the code to third parties as a competing hosted/managed registry service without written
 
 ### Skills & plugins
 
@@ -92,7 +92,7 @@ Score **72/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 79.9 |
+| popularity | 80.0 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 72.0 |

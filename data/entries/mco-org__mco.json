@@ -37,8 +37,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 277,
-  "days_since_push": 23,
+  "age_days": 278,
+  "days_since_push": 25,
   "health_score": 55,
   "health_components": {
     "popularity": 55.0,
@@ -143,11 +143,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:29:06+00:00",
+  "fetched_at": "2026-12-01T22:40:01+00:00",
   "categories": [
-    "failover"
+    "failover",
+    "sessions-notifications"
   ],
-  "primary_category": "failover",
+  "primary_category": "sessions-notifications",
   "lifecycle": {
     "state": "active",
     "note_en": "",

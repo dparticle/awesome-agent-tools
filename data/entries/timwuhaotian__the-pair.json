@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 252,
-  "days_since_push": 4,
+  "age_days": 254,
+  "days_since_push": 5,
   "health_score": 57,
   "health_components": {
     "popularity": 51.8,
@@ -54,7 +54,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 1.55,
+    "lifetime_stars_per_day": 1.54,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -163,8 +163,8 @@
     "highlights_zh": [
       "自带端点 — 导入其他 Agent 的配置（opencode、codex、claude、kimi、pi、omp、gemini、killi）、手动添加密钥，或用 ChatGPT、Command Code、OpenCode Go、Muse Code 订阅登录",
       "卡顿检测 — 120 秒无输出时警告，600 秒后标记为卡住",
-      "统一的会话控制台 — 任务、计划、结果、审查和实时轮次都在同一条可滚动的信息流里，支持搜索和按角色筛选",
-      "Worktree — 每个任务可以在独立的 git worktree 和 the-pair/… 分支上运行，然后直接在检查器里提交和推送"
+      "Worktree — 每个任务可以在独立的 git worktree 和 the-pair/… 分支上运行，然后直接在检查器里提交和推送",
+      "统一的会话控制台 — 任务、计划、结果、审查和实时轮次都在同一条可滚动的信息流里，支持搜索和按角色筛选"
     ],
     "chinese_readme": "README.zh.md"
   },
@@ -173,7 +173,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:29:24+00:00",
+  "fetched_at": "2026-12-01T22:40:14+00:00",
   "categories": [
     "parallelism"
   ],

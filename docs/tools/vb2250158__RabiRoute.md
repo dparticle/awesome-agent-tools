@@ -12,63 +12,40 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 494 |
-| Star velocity | 0.0/day (history basis, 5d span) |
-| Health score | 56/100 |
-| Documentation | 63/100 |
+| Stars | 493 |
+| Star velocity | 0.0/day (history basis, 7d span) |
+| Health score | 52/100 |
+| Documentation | 55/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-06-01 |
-| Last push | 2026-11-30 (0 days ago) |
-| Analyzed README | 13,472 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [greenfield-inc/Pane](https://github.com/greenfield-inc/Pane)** — Superseded by greenfield-inc/Pane: covers 100% of capabilities (7/7).
+| Last push | 2026-12-01 (0 days ago) |
+| Analyzed README | 10,824 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
-### Remote control
-
-### Mobile access
+### Session persistence
 
 ### MCP support
 
-> ### One directory, not a fixed API
+> nages connections, role context and delivery records.
 
 ### Self-hostable
 
-> desktop automation to Agents
-
-### GUI / desktop app
-
-> ersonal Weixin is an experimental prototype, and Feishu is implemented but still waiting on real-credential acceptance.
-
-### Notifications
-
-> o continue a desktop agent task from your phone or from a chat app
-
-### Cross-agent support
-
-> Mentions Codex, Copilot
-
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 18/100)
+- **Difficulty:** 🟢 Easy (friction score 30/100)
 - **Out of the box:** no
-- **Non-programmer friendly:** yes
+- **Non-programmer friendly:** no
 
-**Signals that make it easy:** native installer / package
-
-**Signals that add work:** git clone (build from source)
-
-*Turnkey. install via native installer / package; needs git clone (build from source); GUI application*
+*Easy. No setup signals found in the README.*
 
 ## Documentation quality
 
-Score **63/100**, based on these detected signals:
+Score **55/100**, based on these detected signals:
 
-- contains code blocks
 - contains screenshots/diagrams
 - has section headings
 - documents installation
@@ -78,6 +55,7 @@ Score **63/100**, based on these detected signals:
 - mentions licensing
 - has a Chinese translation
 - documents changes
+- reports benchmarks
 - explains architecture
 
 ## Score breakdown
@@ -87,8 +65,8 @@ Score **63/100**, based on these detected signals:
 | popularity | 53.9 |
 | momentum | 0.0 |
 | maintenance | 100.0 |
-| documentation | 63.0 |
-| accessibility | 90.0 |
+| documentation | 55.0 |
+| accessibility | 70.0 |
 
 ---
 

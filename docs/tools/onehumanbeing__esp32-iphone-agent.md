@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,638 |
-| Star velocity | 60.6/day (history basis, 5d span) |
-| Health score | 74/100 |
-| Documentation | 70/100 |
-| Tier | ✅ Recommended |
+| Stars | 5,759 |
+| Star velocity | 80.8/day (history basis, 5d span) |
+| Health score | 78/100 |
+| Documentation | 71/100 |
+| Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Swift |
 | Created | 2026-10-11 |
-| Last push | 2026-11-30 (0 days ago) |
-| Analyzed README | 28,252 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-01 (0 days ago) |
+| Analyzed README | 30,478 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -40,6 +40,8 @@
 
 ### Self-hostable
 
+> ter, or use Bluetooth mode.
+
 ### Cross-agent support
 
 > Mentions Claude Code, Cline, Cursor
@@ -56,7 +58,7 @@
 
 ## Documentation quality
 
-Score **70/100**, based on these detected signals:
+Score **71/100**, based on these detected signals:
 
 - contains code blocks
 - has a task checklist
@@ -75,10 +77,10 @@ Score **70/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 75.0 |
-| momentum | 50.5 |
+| popularity | 75.2 |
+| momentum | 67.3 |
 | maintenance | 100.0 |
-| documentation | 70.0 |
+| documentation | 71.0 |
 | accessibility | 79.0 |
 
 ---

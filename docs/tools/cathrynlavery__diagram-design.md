@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 75,979 |
-| Star velocity | 666.2/day (history basis, 5d span) |
+| Stars | 77,119 |
+| Star velocity | 714.8/day (history basis, 5d span) |
 | Health score | 91/100 |
 | Documentation | 68/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | HTML |
 | Created | 2026-04-16 |
-| Last push | 2026-11-26 (3 days ago) |
-| Analyzed README | 57,378 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-01 (0 days ago) |
+| Analyzed README | 61,930 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -37,6 +37,10 @@
 ### Skills & plugins
 
 > skills/diagram-design/SKILL.md, and installs the whole skill (references/, assets/, scripts/) into every host root you select, including Cursor's:
+
+### MCP support
+
+> ?motion=static, wait for document.fonts.ready, and confirm the motion root has data-frame="static" before capture.
 
 ### Team collaboration
 
@@ -79,7 +83,7 @@ Score **68/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 97.6 |
+| popularity | 97.7 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 68.0 |

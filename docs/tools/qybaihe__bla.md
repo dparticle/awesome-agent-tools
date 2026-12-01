@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 7,331 |
-| Star velocity | 102.0/day (history basis, 5d span) |
+| Stars | 7,447 |
+| Star velocity | 98.8/day (history basis, 5d span) |
 | Health score | 83/100 |
-| Documentation | 79/100 |
+| Documentation | 81/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-10-25 |
-| Last push | 2026-11-30 (0 days ago) |
-| Analyzed README | 27,345 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-30 (1 days ago) |
+| Analyzed README | 33,970 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -65,7 +65,7 @@
 
 ## Documentation quality
 
-Score **79/100**, based on these detected signals:
+Score **81/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -86,10 +86,10 @@ Score **79/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 77.3 |
-| momentum | 85.0 |
+| popularity | 77.4 |
+| momentum | 82.3 |
 | maintenance | 100.0 |
-| documentation | 79.0 |
+| documentation | 81.0 |
 | accessibility | 68.0 |
 
 ---

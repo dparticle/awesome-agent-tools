@@ -6,7 +6,7 @@
   "url": "https://github.com/schmitech/orbit",
   "description": "Self-hosted AI gateway for private RAG, natural-language data access, and tool-calling agents.",
   "homepage": "https://schmitech.ai",
-  "stars": 366,
+  "stars": 367,
   "forks": 62,
   "open_issues": 0,
   "language": "Python",
@@ -33,25 +33,25 @@
     "vector-database"
   ],
   "created_at": "2025-03-10T02:30:21Z",
-  "updated_at": "2026-11-27T18:14:38Z",
-  "pushed_at": "2026-11-30T00:13:54Z",
+  "updated_at": "2026-12-01T19:41:45Z",
+  "pushed_at": "2026-12-01T14:14:21Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 630,
+  "age_days": 631,
   "days_since_push": 0,
-  "health_score": 47,
+  "health_score": 48,
   "health_components": {
     "popularity": 51.3,
     "momentum": 0.0,
     "maintenance": 100.0,
-    "documentation": 49.0,
-    "accessibility": 42.0
+    "documentation": 50.0,
+    "accessibility": 48.0
   },
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 6,
+    "days_span": 5,
     "stars_per_day": 0.0,
     "lifetime_stars_per_day": 0.58,
     "basis": "history",
@@ -59,11 +59,12 @@
   },
   "analysis": {
     "full_name": "schmitech/orbit",
-    "readme_chars": 14379,
+    "readme_chars": 15093,
     "capabilities": [
       "model-routing",
       "api-gateway",
       "usage-analytics",
+      "memory-context",
       "mcp-support",
       "security-isolation",
       "self-hosted",
@@ -74,9 +75,10 @@
       "model-routing": "cted** Query files, SQL, NoSQL, vector stores, and APIs through YAML-configured adapters, with hybrid retrieval and reranking.",
       "api-gateway": "cted** Query files, SQL, NoSQL, vector stores, and APIs through YAML-configured adapters, with hybrid retrieval and reranking.",
       "usage-analytics": "tomatic skill routing · A2A · Adapter creation",
+      "memory-context": "in language to find answers in your documents and images.",
       "mcp-support": "See who ORBIT is for for organization types, needs, relevant features, and pilot ideas. ORBIT control plane Monitor resources, manage API keys and users, review audit logs, and configure MCP tools—all in one place.",
-      "security-isolation": "h Open WebUI and LiteLLM.",
-      "self-hosted": "nerate images, audio, and video.",
+      "security-isolation": "in the capability matrix.",
+      "self-hosted": "tions in plain language to find answers in your documents and images.",
       "team-collaboration": "",
       "gui-desktop": "Try with Docker With Docker installed and running, use a prebuilt flavor image to try ORBIT without downloading a tarball or cloning the repo."
     },
@@ -84,15 +86,16 @@
       "model-routing": 1,
       "api-gateway": 1,
       "usage-analytics": 1,
+      "memory-context": 2,
       "mcp-support": 5,
       "security-isolation": 1,
-      "self-hosted": 1,
+      "self-hosted": 2,
       "team-collaboration": 1,
       "gui-desktop": 1
     },
     "friction": {
       "level": "moderate",
-      "score": 58,
+      "score": 52,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
@@ -105,8 +108,7 @@
       "config_signals": [
         "API key configuration",
         "config.json/yaml/toml",
-        "sign-in required",
-        "database dependency"
+        "sign-in required"
       ],
       "friendliness_signals": [],
       "platforms": [
@@ -117,7 +119,7 @@
       "note_en": "Some setup. install via global npm install; needs docker run, npm install/build; configure API key configuration, config.json/yaml/toml",
       "note_zh": "需要一些配置。可通过 global npm install 安装；需要 docker run、npm install/build；需配置 API key configuration、config.json/yaml/toml"
     },
-    "doc_score": 49,
+    "doc_score": 50,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
@@ -139,7 +141,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 1.182
+      "external_link_ratio": 1.126
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -151,10 +153,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:29:26+00:00",
+  "fetched_at": "2026-12-01T22:40:15+00:00",
   "categories": [
-    "mcp",
-    "security",
+    "model-routing-2",
+    "sessions-memory",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",

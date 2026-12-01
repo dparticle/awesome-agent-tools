@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 960 |
+| Stars | 963 |
 | Star velocity | 0.6/day (history basis, 5d span) |
 | Health score | 54/100 |
 | Documentation | 40/100 |
@@ -21,7 +21,7 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-04-08 |
-| Last push | 2026-11-30 (0 days ago) |
+| Last push | 2026-11-30 (1 days ago) |
 | Analyzed README | 3,081 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [getpaseo/paseo](https://github.com/getpaseo/paseo)** — Superseded by getpaseo/paseo: covers 100% of capabilities (7/7).
@@ -83,7 +83,7 @@ Score **40/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 59.6 |
+| popularity | 59.7 |
 | momentum | 0.5 |
 | maintenance | 100.0 |
 | documentation | 40.0 |

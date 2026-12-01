@@ -12,17 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 581 |
-| Star velocity | 0.8/day (history basis, 5d span) |
+| Stars | 582 |
+| Star velocity | 1.0/day (history basis, 5d span) |
 | Health score | 48/100 |
 | Documentation | 35/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Python |
 | Created | 2024-12-13 |
-| Last push | 2026-11-24 (6 days ago) |
+| Last push | 2026-11-24 (7 days ago) |
 | Analyzed README | 7,685 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [TencentCloud/Octop](https://github.com/TencentCloud/Octop)** — Superseded by TencentCloud/Octop: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -72,7 +74,7 @@ Score **35/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 55.3 |
-| momentum | 0.7 |
+| momentum | 0.8 |
 | maintenance | 100.0 |
 | documentation | 35.0 |
 | accessibility | 54.0 |

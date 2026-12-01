@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 309 |
-| Star velocity | 0.0/day (history basis, 9d span) |
+| Star velocity | 0.0/day (history basis, 5d span) |
 | Health score | 53/100 |
 | Documentation | 64/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | MDX |
 | Created | 2025-09-15 |
-| Last push | 2026-11-30 (0 days ago) |
-| Analyzed README | 415,042 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-01 (0 days ago) |
+| Analyzed README | 429,360 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -114,7 +114,7 @@
 
 ### Voice input
 
-> pection, schema resources, and GraphQL query execution against a configured endpoint.
+> ion coverage and exercising sandbox decision results.
 
 ### Cross-agent support
 

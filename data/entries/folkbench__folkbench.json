@@ -6,8 +6,8 @@
   "url": "https://github.com/Folkbench/folkbench",
   "description": "AI API 中转站推荐与评测：中转站排行榜、中转站检测、Claude / GPT / Gemini 中转站对比 · AI API relay rankings · Folkbench Switch for Claude Code, Codex & Gemini CLI",
   "homepage": "https://folkbench.com",
-  "stars": 4735,
-  "forks": 28,
+  "stars": 5035,
+  "forks": 29,
   "open_issues": 0,
   "language": "TypeScript",
   "license": "NOASSERTION",
@@ -34,33 +34,33 @@
     "tauri"
   ],
   "created_at": "2026-10-02T09:50:45Z",
-  "updated_at": "2026-11-30T13:55:54Z",
-  "pushed_at": "2026-11-29T20:58:45Z",
+  "updated_at": "2026-12-01T21:47:13Z",
+  "pushed_at": "2026-12-01T03:16:10Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 59,
+  "age_days": 60,
   "days_since_push": 0,
-  "health_score": 70,
+  "health_score": 74,
   "health_components": {
-    "popularity": 73.5,
-    "momentum": 57.0,
+    "popularity": 74.0,
+    "momentum": 73.1,
     "maintenance": 100.0,
     "documentation": 46.0,
     "accessibility": 67.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 753,
-    "days_span": 11,
-    "stars_per_day": 68.45,
-    "lifetime_stars_per_day": 80.25,
+    "stars_gained": 1053,
+    "days_span": 12,
+    "stars_per_day": 87.75,
+    "lifetime_stars_per_day": 83.92,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "Folkbench/folkbench",
-    "readme_chars": 31593,
+    "readme_chars": 31585,
     "capabilities": [
       "quota-management",
       "model-routing",
@@ -140,7 +140,7 @@
         "bullet list of external links",
         "Chinese: directory framing"
       ],
-      "external_link_ratio": 3.545
+      "external_link_ratio": 3.546
     },
     "highlights": [
       "一键切换配置： 选好线路后，用 Folkbench Switch 在 Claude Code、Codex 和 Gemini CLI 之间切换中转站配置。",
@@ -157,7 +157,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:28:08+00:00",
+  "fetched_at": "2026-12-01T22:39:08+00:00",
   "categories": [
     "billing",
     "billing-2",

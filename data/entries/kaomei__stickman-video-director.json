@@ -6,9 +6,9 @@
   "url": "https://github.com/kaomei/stickman-video-director",
   "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
   "homepage": "https://telegram.me/stickmanskill",
-  "stars": 9250,
-  "forks": 1566,
-  "open_issues": 3,
+  "stars": 9481,
+  "forks": 1611,
+  "open_issues": 5,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,16 +34,16 @@
     "youtube-shorts"
   ],
   "created_at": "2026-08-03T07:44:33Z",
-  "updated_at": "2026-11-30T15:20:13Z",
+  "updated_at": "2026-12-01T22:35:04Z",
   "pushed_at": "2026-11-30T10:41:04Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 119,
-  "days_since_push": 0,
+  "age_days": 120,
+  "days_since_push": 1,
   "health_score": 88,
   "health_components": {
-    "popularity": 79.3,
+    "popularity": 79.5,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 73.0,
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1001,
+    "stars_gained": 1050,
     "days_span": 5,
-    "stars_per_day": 200.2,
-    "lifetime_stars_per_day": 77.73,
+    "stars_per_day": 210.0,
+    "lifetime_stars_per_day": 79.01,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -137,8 +137,8 @@
     "highlights": [
       "B sound library — already available: 774 sound effects and transitions, 31 music tracks and 85 short musical stingers, licensed and ready to use",
       "1 landscape 16:9 thumbnail image matching the approved art style",
-      "5 High-CTR Title Variants: Formulated for search intent, curiosity gaps, and broad viewer appeal, backed by 30 built-in YouTube title frameworks.",
-      "1,000+ YouTube script prompts shared by modes A and B"
+      "1,000+ YouTube script prompts shared by modes A and B",
+      "5 High-CTR Title Variants: Formulated for search intent, curiosity gaps, and broad viewer appeal, backed by 30 built-in YouTube title frameworks."
     ],
     "summary_zh_native": "🇺🇸 EN · 🇨🇳 简中 · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇫🇷 FR · 🇧🇷 PT-BR · 🇹🇷 TR · 🇮🇩 ID",
     "highlights_zh": [
@@ -154,7 +154,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:28:00+00:00",
+  "fetched_at": "2026-12-01T22:39:02+00:00",
   "categories": [
     "desktop-ui",
     "mobile"

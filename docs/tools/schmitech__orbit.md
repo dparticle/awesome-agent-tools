@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 366 |
-| Star velocity | 0.0/day (history basis, 6d span) |
-| Health score | 47/100 |
-| Documentation | 49/100 |
+| Stars | 367 |
+| Star velocity | 0.0/day (history basis, 5d span) |
+| Health score | 48/100 |
+| Documentation | 50/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2025-03-10 |
-| Last push | 2026-11-30 (0 days ago) |
-| Analyzed README | 14,379 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-01 (0 days ago) |
+| Analyzed README | 15,093 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -38,17 +38,21 @@
 
 > tomatic skill routing · A2A · Adapter creation
 
+### Memory & context
+
+> in language to find answers in your documents and images.
+
 ### MCP support
 
 > See who ORBIT is for for organization types, needs, relevant features, and pilot ideas. ORBIT control plane Monitor resources, manage API keys and users, review audit logs, and configure MCP tools—all in one place.
 
 ### Security & isolation
 
-> h Open WebUI and LiteLLM.
+> in the capability matrix.
 
 ### Self-hostable
 
-> nerate images, audio, and video.
+> tions in plain language to find answers in your documents and images.
 
 ### Team collaboration
 
@@ -58,7 +62,7 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 58/100)
+- **Difficulty:** 🟡 Some setup (friction score 52/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `docker run -d --name orbit \`
@@ -67,13 +71,13 @@
 
 **Signals that add work:** docker run, npm install/build
 
-**Configuration required:** API key configuration, config.json/yaml/toml, sign-in required, database dependency
+**Configuration required:** API key configuration, config.json/yaml/toml, sign-in required
 
 *Some setup. install via global npm install; needs docker run, npm install/build; configure API key configuration, config.json/yaml/toml*
 
 ## Documentation quality
 
-Score **49/100**, based on these detected signals:
+Score **50/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -91,8 +95,8 @@ Score **49/100**, based on these detected signals:
 | popularity | 51.3 |
 | momentum | 0.0 |
 | maintenance | 100.0 |
-| documentation | 49.0 |
-| accessibility | 42.0 |
+| documentation | 50.0 |
+| accessibility | 48.0 |
 
 ---
 

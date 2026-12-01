@@ -21,10 +21,10 @@
 | License | MIT |
 | Language | Python |
 | Created | 2025-11-23 |
-| Last push | 2026-11-29 (1 days ago) |
-| Analyzed README | 11,256 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-30 (1 days ago) |
+| Analyzed README | 11,264 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [abubakarsiddik31/claude-skills-collection](https://github.com/abubakarsiddik31/claude-skills-collection)** — Superseded by abubakarsiddik31/claude-skills-collection: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor)** — Superseded by hoangsonww/Claude-Code-Agent-Monitor: covers 100% of capabilities (4/4).
 
 ## What it solves
 

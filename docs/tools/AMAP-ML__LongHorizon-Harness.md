@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,900 |
-| Star velocity | 1.8/day (history basis, 5d span) |
-| Health score | 58/100 |
+| Stars | 1,905 |
+| Star velocity | 2.2/day (history basis, 5d span) |
+| Health score | 59/100 |
 | Documentation | 75/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Python |
 | Created | 2026-08-04 |
-| Last push | 2026-11-11 (19 days ago) |
-| Analyzed README | 33,442 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-01 (0 days ago) |
+| Analyzed README | 33,650 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory)** — Superseded by rohitg00/agentmemory: covers 100% of capabilities (8/8).
 
@@ -38,7 +38,7 @@
 
 ### MCP support
 
-> n existing agent; it provides the durable execution loop around one.
+> can work with documents offline and use cloud models when needed.
 
 ### Security & isolation
 
@@ -91,8 +91,8 @@ Score **75/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 65.6 |
-| momentum | 1.5 |
-| maintenance | 92.0 |
+| momentum | 1.8 |
+| maintenance | 100.0 |
 | documentation | 75.0 |
 | accessibility | 70.0 |
 

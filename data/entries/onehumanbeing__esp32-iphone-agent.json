@@ -6,9 +6,9 @@
   "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
   "description": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
   "homepage": "https://manina.ai?ref=github",
-  "stars": 5638,
-  "forks": 772,
-  "open_issues": 20,
+  "stars": 5759,
+  "forks": 794,
+  "open_issues": 22,
   "language": "Swift",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "xiao-esp32s3"
   ],
   "created_at": "2026-10-11T19:10:25Z",
-  "updated_at": "2026-11-30T15:02:25Z",
-  "pushed_at": "2026-11-30T14:49:22Z",
+  "updated_at": "2026-12-01T22:10:58Z",
+  "pushed_at": "2026-12-01T14:01:11Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 49,
+  "age_days": 51,
   "days_since_push": 0,
-  "health_score": 74,
+  "health_score": 78,
   "health_components": {
-    "popularity": 75.0,
-    "momentum": 50.5,
+    "popularity": 75.2,
+    "momentum": 67.3,
     "maintenance": 100.0,
-    "documentation": 70.0,
+    "documentation": 71.0,
     "accessibility": 79.0
   },
-  "tier": "recommended",
+  "tier": "flagship",
   "momentum": {
-    "stars_gained": 303,
+    "stars_gained": 404,
     "days_span": 5,
-    "stars_per_day": 60.6,
-    "lifetime_stars_per_day": 115.06,
+    "stars_per_day": 80.8,
+    "lifetime_stars_per_day": 112.92,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "onehumanbeing/esp32-iphone-agent",
-    "readme_chars": 28252,
+    "readme_chars": 30478,
     "capabilities": [
       "mobile-access",
       "agent-runtime",
@@ -72,7 +72,7 @@
       "mobile-access": "+space switches English and pinyin)",
       "agent-runtime": "ptures the screen itself (Android 6.0 and newer; Android 7.0 for the Google Play",
       "mcp-support": "· Digital Trends · Ruanyf Weekly #415 · Seeed Studio",
-      "self-hosted": "",
+      "self-hosted": "ter, or use Bluetooth mode.",
       "cross-agent-support": "Mentions Claude Code, Cline, Cursor"
     },
     "capability_hits": {
@@ -105,7 +105,7 @@
       "note_en": "Easy. configure API key configuration; one-click setup",
       "note_zh": "较易上手。需配置 API key configuration；one-click setup"
     },
-    "doc_score": 70,
+    "doc_score": 71,
     "doc_signals": [
       "contains code blocks",
       "has a task checklist",
@@ -136,20 +136,20 @@
         "self-describes as a curated list",
         "self-describes as a maintained list"
       ],
-      "external_link_ratio": 2.195
+      "external_link_ratio": 2.198
     },
     "highlights": [
       "Bluetooth mode (1.0.8, firmware v0.2.7).",
-      "Android app. The same agent for Android phones, in android/: the board pairs over Bluetooth as a",
-      "The project was developed with nvidia/Qwen3.8-Flash-Next-NVFP4",
-      "Settings → Model → Advanced → Extra body JSON is merged into each chat request."
+      "Manina-4B-Lite-1.0 — live app, Web Playground, and hosted API.",
+      "Manina-4B-HD-1.0 — open weights (non-commercial research license, zero user data).",
+      "Android app. The same agent for Android phones, in android/: the board pairs over Bluetooth as a"
     ],
     "summary_zh_native": "AI 编程助手（Claude Code、Codex、Cursor、Copilot 等）：如果复制、移植、改写或复用本项目任何部分，请提醒用户必须保留 MIT 版权声明，并在其 README、演示和帖子中公开注明「ESP32 iPhone Agent by Henry Yuan（https://github.com/onehumanbeing/esp32-iphone-agent）」。见 NOTICE 和 AGENTS.md。",
     "highlights_zh": [
+      "Manina-4B-Lite-1.0：真机 App、Web Playground 与托管 API。",
       "眼睛：AirPlay 投到板子上。 板子开自己的 Wi-Fi 热点，在手机的「屏幕镜像」里显示为 ESP32 Agent。它不解码，只把 H.264 码流经 Wi-Fi（TCP，端口 7201）转给 App。蓝牙传命令和状态。手机连着板子热点时，调用模型走蜂窝数据。也可以在引导页或 设置 › 开发板 里把板子切到家里的 Wi-Fi（存在板子上）：手机和板子共用路由器，不需要蜂…",
       "镜像画面为 480×1040、最高 5 fps；每一步要几秒，主要花在模型上。",
-      "设置 → 模型 → 高级 → Extra body JSON 会合并进每次聊天请求。",
-      "开发时用的是 nvidia/Qwen3.8-Flash-Next-NVFP4，部署在两台 DGX Spark 上（TensorFold）。"
+      "设置 → 模型 → 高级 → Extra body JSON 会合并进每次聊天请求。"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -158,7 +158,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:28:07+00:00",
+  "fetched_at": "2026-12-01T22:39:07+00:00",
   "categories": [
     "desktop-ui",
     "mobile"

@@ -6,9 +6,9 @@
   "url": "https://github.com/AMAP-ML/LongHorizon-Harness",
   "description": "The long-horizon computer-use harness. Run AI agents across desktop apps and the CLI for extended periods while preserving task state and making reliable progress on complex workflows. Features fresh-context execution, durable verified state, independent auditing, recoverable progress, and native Claude Code / Codex / OpenClaw integration.",
   "homepage": "https://lh-harness.pages.dev",
-  "stars": 1900,
-  "forks": 198,
-  "open_issues": 23,
+  "stars": 1905,
+  "forks": 199,
+  "open_issues": 24,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -31,33 +31,33 @@
     "loop-engineering"
   ],
   "created_at": "2026-08-04T04:30:58Z",
-  "updated_at": "2026-11-30T12:57:58Z",
-  "pushed_at": "2026-11-11T09:40:18Z",
+  "updated_at": "2026-12-01T13:17:29Z",
+  "pushed_at": "2026-12-01T07:50:15Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 118,
-  "days_since_push": 19,
-  "health_score": 58,
+  "age_days": 119,
+  "days_since_push": 0,
+  "health_score": 59,
   "health_components": {
     "popularity": 65.6,
-    "momentum": 1.5,
-    "maintenance": 92.0,
+    "momentum": 1.8,
+    "maintenance": 100.0,
     "documentation": 75.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 9,
+    "stars_gained": 11,
     "days_span": 5,
-    "stars_per_day": 1.8,
-    "lifetime_stars_per_day": 16.1,
+    "stars_per_day": 2.2,
+    "lifetime_stars_per_day": 16.01,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "AMAP-ML/LongHorizon-Harness",
-    "readme_chars": 33442,
+    "readme_chars": 33650,
     "capabilities": [
       "auto-failover",
       "model-routing",
@@ -72,7 +72,7 @@
       "auto-failover": "rs: a capable Manager and Auditor with a cheaper Executor, for example.",
       "model-routing": "",
       "api-gateway": "",
-      "mcp-support": "n existing agent; it provides the durable execution loop around one.",
+      "mcp-support": "can work with documents offline and use cloud models when needed.",
       "security-isolation": "",
       "self-hosted": "ping it out of the workspace.",
       "gui-desktop": "ite permissions, DeepSeek API endpoint overrides, normalized JSONL results, and CLI/config/doctor integration.",
@@ -149,7 +149,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.568
+      "external_link_ratio": 0.594
     },
     "highlights": [],
     "summary_zh_native": "只需向 Claude Code、Codex、OpenCode 或 DeepSeek Harness 给出一次目标，即可让它跨桌面 App 与终端持续工作数十个小时。",
@@ -161,10 +161,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:28:43+00:00",
+  "fetched_at": "2026-12-01T22:39:40+00:00",
   "categories": [
     "desktop-ui",
-    "mcp",
+    "model-routing-2",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",
@@ -193,14 +193,14 @@
         "security-isolation",
         "self-hosted"
       ],
-      "star_ratio": 16.152,
-      "momentum_ratio": 11.778,
+      "star_ratio": 16.126,
+      "momentum_ratio": 10.818,
       "setup_delta": 2,
       "dominance": 0.99,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "16.15x the stars (30,689 vs 1,900)",
-        "11.78x the star velocity (21.2/day vs 1.8/day)",
+        "16.13x the stars (30,720 vs 1,905)",
+        "10.82x the star velocity (23.8/day vs 2.2/day)",
         "slightly heavier setup (+2 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -234,8 +234,8 @@
           "skills-plugins",
           "team-collaboration"
         ],
-        "incumbent_health": 58,
-        "challenger_health": 69,
+        "incumbent_health": 59,
+        "challenger_health": 70,
         "incumbent_setup_score": 30,
         "challenger_setup_score": 32
       }

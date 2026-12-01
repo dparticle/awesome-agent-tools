@@ -6,9 +6,9 @@
   "url": "https://github.com/rohitg00/agentmemory",
   "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
   "homepage": "https://www.agent-memory.dev/docs",
-  "stars": 30689,
-  "forks": 2738,
-  "open_issues": 398,
+  "stars": 30720,
+  "forks": 2743,
+  "open_issues": 406,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -31,27 +31,27 @@
     "pi"
   ],
   "created_at": "2026-02-25T07:32:52Z",
-  "updated_at": "2026-11-30T15:12:14Z",
+  "updated_at": "2026-12-01T22:23:54Z",
   "pushed_at": "2026-11-30T06:23:29Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 278,
-  "days_since_push": 0,
-  "health_score": 69,
+  "age_days": 279,
+  "days_since_push": 1,
+  "health_score": 70,
   "health_components": {
     "popularity": 89.7,
-    "momentum": 17.7,
+    "momentum": 19.8,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 68.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 106,
+    "stars_gained": 119,
     "days_span": 5,
-    "stars_per_day": 21.2,
-    "lifetime_stars_per_day": 110.39,
+    "stars_per_day": 23.8,
+    "lifetime_stars_per_day": 110.11,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -205,10 +205,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:28:25+00:00",
+  "fetched_at": "2026-12-01T22:39:26+00:00",
   "categories": [
-    "mcp",
     "sessions-memory",
+    "sessions-notifications",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",

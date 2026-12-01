@@ -12,17 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 9,265 |
-| Star velocity | 3.4/day (history basis, 5d span) |
-| Health score | 58/100 |
+| Stars | 9,274 |
+| Star velocity | 4.8/day (history basis, 5d span) |
+| Health score | 59/100 |
 | Documentation | 58/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Go |
 | Created | 2024-11-27 |
-| Last push | 2026-11-30 (0 days ago) |
+| Last push | 2026-12-01 (0 days ago) |
 | Analyzed README | 37,334 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [jlcodes99/cockpit-tools](https://github.com/jlcodes99/cockpit-tools)** — Superseded by jlcodes99/cockpit-tools: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -70,7 +72,7 @@ Score **58/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 79.3 |
-| momentum | 2.8 |
+| momentum | 4.0 |
 | maintenance | 100.0 |
 | documentation | 58.0 |
 | accessibility | 52.0 |

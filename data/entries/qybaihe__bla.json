@@ -6,9 +6,9 @@
   "url": "https://github.com/qybaihe/bla",
   "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
   "homepage": "https://bla.tools",
-  "stars": 7331,
-  "forks": 921,
-  "open_issues": 6,
+  "stars": 7447,
+  "forks": 937,
+  "open_issues": 7,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -33,33 +33,33 @@
     "webassembly"
   ],
   "created_at": "2026-10-25T05:25:45Z",
-  "updated_at": "2026-11-30T14:58:14Z",
-  "pushed_at": "2026-11-30T12:27:06Z",
+  "updated_at": "2026-12-01T22:30:19Z",
+  "pushed_at": "2026-11-30T18:42:22Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 36,
-  "days_since_push": 0,
+  "age_days": 37,
+  "days_since_push": 1,
   "health_score": 83,
   "health_components": {
-    "popularity": 77.3,
-    "momentum": 85.0,
+    "popularity": 77.4,
+    "momentum": 82.3,
     "maintenance": 100.0,
-    "documentation": 79.0,
+    "documentation": 81.0,
     "accessibility": 68.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 510,
+    "stars_gained": 494,
     "days_span": 5,
-    "stars_per_day": 102.0,
-    "lifetime_stars_per_day": 203.64,
+    "stars_per_day": 98.8,
+    "lifetime_stars_per_day": 201.27,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "qybaihe/bla",
-    "readme_chars": 27345,
+    "readme_chars": 33970,
     "capabilities": [
       "multi-account-switching",
       "multi-agent-orchestration",
@@ -79,7 +79,7 @@
     "capability_hits": {
       "multi-account-switching": 1,
       "multi-agent-orchestration": 1,
-      "agent-runtime": 6,
+      "agent-runtime": 7,
       "mcp-support": 8,
       "gui-desktop": 1,
       "cross-agent-support": 6
@@ -114,7 +114,7 @@
       "note_en": "Easy. install via npx one-liner; needs npm install/build, go build; configure config.json/yaml/toml, database dependency; one-click setup",
       "note_zh": "较易上手。可通过 npx one-liner 安装；需要 npm install/build、go build；需配置 config.json/yaml/toml、database dependency；one-click setup"
     },
-    "doc_score": 79,
+    "doc_score": 81,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -147,7 +147,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.768
+      "external_link_ratio": 0.707
     },
     "highlights": [
       "🧠 mu (μ) — Coding agent harness with a tiny judgment kernel (+9.5pp on Terminal-Bench 2.1).",
@@ -163,13 +163,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:28:04+00:00",
+  "fetched_at": "2026-12-01T22:39:05+00:00",
   "categories": [
-    "accounts",
     "desktop-ui",
-    "failover"
+    "failover",
+    "sessions-memory"
   ],
-  "primary_category": "accounts",
+  "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "active",
     "note_en": "",

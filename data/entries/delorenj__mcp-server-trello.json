@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 696,
-  "days_since_push": 0,
+  "age_days": 697,
+  "days_since_push": 1,
   "health_score": 53,
   "health_components": {
     "popularity": 53.0,
@@ -127,11 +127,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:29:19+00:00",
+  "fetched_at": "2026-12-01T22:40:10+00:00",
   "categories": [
-    "mcp"
+    "sessions-memory"
   ],
-  "primary_category": "mcp",
+  "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 6,017 |
-| Star velocity | 33.8/day (history basis, 5d span) |
+| Stars | 6,044 |
+| Star velocity | 31.8/day (history basis, 5d span) |
 | Health score | 70/100 |
 | Documentation | 69/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-10-02 |
-| Last push | 2026-11-27 (3 days ago) |
-| Analyzed README | 15,932 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-01 (0 days ago) |
+| Analyzed README | 16,706 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -74,7 +74,7 @@ Score **69/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 75.6 |
-| momentum | 28.2 |
+| momentum | 26.5 |
 | maintenance | 100.0 |
 | documentation | 69.0 |
 | accessibility | 96.0 |

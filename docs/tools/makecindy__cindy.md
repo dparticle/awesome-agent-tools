@@ -2,7 +2,7 @@
 
 # makecindy/cindy
 
-> Cindy is an open-source AI agent, ready out of the box and yours to shape.
+> Cindy is a free, open-source (Apache-2.0) AI agent for your computers and phone.
 
 [Repository](https://github.com/makecindy/cindy) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,35 +12,35 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 10,831 |
-| Star velocity | 42.6/day (history basis, 5d span) |
+| Stars | 10,885 |
+| Star velocity | 40.4/day (history basis, 5d span) |
 | Health score | 64/100 |
-| Documentation | 55/100 |
+| Documentation | 60/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-07-22 |
-| Last push | 2026-11-30 (0 days ago) |
-| Analyzed README | 17,253 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-01 (0 days ago) |
+| Analyzed README | 16,239 chars from `raw:HEAD/README.md` |
 
 ## What it solves
-
-### Multi-account switching
 
 ### Remote control
 
 ### Mobile access
 
-> offline is not zero-inference setup.
+> ng up offline? See offline buddy setup.
 
 ### Multi-agent orchestration
 
 > utor setup, validation, and submission workflow
 
-### Model / provider routing
+### Workspace isolation
 
-> may be able to link the new
+> use LM Studio), or Cindy's model service.
+
+### Model / provider routing
 
 ### Billing & metering
 
@@ -48,7 +48,11 @@
 
 ### Usage analytics
 
-> custom provider names, or endpoint addresses.
+> iles to the working tree.
+
+### Memory & context
+
+> t, Feishu/Lark, DingTalk, WeCom, Slack, Telegram and Discord.
 
 ### MCP support
 
@@ -61,6 +65,10 @@
 ### GUI / desktop app
 
 > ntains Cindy's open-source desktop and mobile clients and
+
+### Notifications
+
+> erPoint and Excel files, generate images and video, and talk by voice.
 
 ### Cross-agent support
 
@@ -80,13 +88,14 @@
 
 ## Documentation quality
 
-Score **55/100**, based on these detected signals:
+Score **60/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
 - has a quick-start section
 - documents installation
 - documents configuration
+- has troubleshooting/FAQ
 - has contribution guidance
 - mentions licensing
 - has a Chinese translation
@@ -97,9 +106,9 @@ Score **55/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 80.7 |
-| momentum | 35.5 |
+| momentum | 33.7 |
 | maintenance | 100.0 |
-| documentation | 55.0 |
+| documentation | 60.0 |
 | accessibility | 35.0 |
 
 ---

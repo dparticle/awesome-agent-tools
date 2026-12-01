@@ -6,9 +6,9 @@
   "url": "https://github.com/superdesigndev/treg",
   "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
   "homepage": "https://treg.to",
-  "stars": 9941,
-  "forks": 1049,
-  "open_issues": 446,
+  "stars": 10039,
+  "forks": 1059,
+  "open_issues": 456,
   "language": "Python",
   "license": "NOASSERTION",
   "topics": [
@@ -25,16 +25,16 @@
     "secrets"
   ],
   "created_at": "2026-07-15T13:38:07Z",
-  "updated_at": "2026-11-30T15:03:04Z",
-  "pushed_at": "2026-11-30T14:44:52Z",
+  "updated_at": "2026-12-01T22:09:31Z",
+  "pushed_at": "2026-12-01T21:03:53Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 138,
+  "age_days": 139,
   "days_since_push": 0,
   "health_score": 87,
   "health_components": {
-    "popularity": 79.9,
+    "popularity": 80.0,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 72.0,
@@ -42,16 +42,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1045,
+    "stars_gained": 669,
     "days_span": 5,
-    "stars_per_day": 209.0,
-    "lifetime_stars_per_day": 72.04,
+    "stars_per_day": 133.8,
+    "lifetime_stars_per_day": 72.22,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "superdesigndev/treg",
-    "readme_chars": 37065,
+    "readme_chars": 37498,
     "capabilities": [
       "auto-failover",
       "model-routing",
@@ -65,7 +65,7 @@
     "capability_evidence": {
       "auto-failover": "reads credentials has TREGKMSKEYID",
       "model-routing": "# Treg (OpenRouter for Tools)",
-      "billing-metering": "e the code to third parties as a competing hosted/managed registry service without written",
+      "billing-metering": "edistribute the code to third parties as a competing hosted/managed registry service without written",
       "skills-plugins": "e treg skill and treg's tools with no token and no configuration.",
       "mcp-support": "team has shared: treg tool ls · check credential health: treg health.",
       "security-isolation": "resolves the tool by host, injects the credential, and relays everything else faithfully",
@@ -141,7 +141,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.324
+      "external_link_ratio": 0.32
     },
     "highlights": [
       "The API — everything the CLI does is plain HTTP; interactive OpenAPI docs live at /docs.",
@@ -157,10 +157,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:27:59+00:00",
+  "fetched_at": "2026-12-01T22:39:01+00:00",
   "categories": [
     "failover-2",
-    "mcp",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",

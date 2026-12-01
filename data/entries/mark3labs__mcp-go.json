@@ -6,36 +6,36 @@
   "url": "https://github.com/mark3labs/mcp-go",
   "description": "A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.",
   "homepage": "http://mcp-go.dev/",
-  "stars": 9265,
-  "forks": 963,
-  "open_issues": 66,
+  "stars": 9274,
+  "forks": 966,
+  "open_issues": 61,
   "language": "Go",
   "license": "MIT",
   "topics": [],
   "created_at": "2024-11-27T12:38:33Z",
-  "updated_at": "2026-11-30T14:25:26Z",
-  "pushed_at": "2026-11-30T12:48:49Z",
+  "updated_at": "2026-12-01T20:34:51Z",
+  "pushed_at": "2026-12-01T14:15:33Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 733,
+  "age_days": 734,
   "days_since_push": 0,
-  "health_score": 58,
+  "health_score": 59,
   "health_components": {
     "popularity": 79.3,
-    "momentum": 2.8,
+    "momentum": 4.0,
     "maintenance": 100.0,
     "documentation": 58.0,
     "accessibility": 52.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 17,
+    "stars_gained": 24,
     "days_span": 5,
-    "stars_per_day": 3.4,
-    "lifetime_stars_per_day": 12.64,
+    "stars_per_day": 4.8,
+    "lifetime_stars_per_day": 12.63,
     "basis": "history",
-    "is_fast_riser": false
+    "is_fast_riser": true
   },
   "analysis": {
     "full_name": "mark3labs/mcp-go",
@@ -115,16 +115,73 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:28:28+00:00",
+  "fetched_at": "2026-12-01T22:39:28+00:00",
   "categories": [
-    "mcp"
+    "billing"
   ],
-  "primary_category": "mcp",
+  "primary_category": "billing",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by jlcodes99/cockpit-tools: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 jlcodes99/cockpit-tools 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "jlcodes99/cockpit-tools",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "mark3labs/mcp-go",
+      "challenger": "jlcodes99/cockpit-tools",
+      "incumbent_name": "mark3labs/mcp-go",
+      "challenger_name": "jlcodes99/cockpit-tools",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "mcp-support",
+        "notifications",
+        "parallel-execution",
+        "quota-management"
+      ],
+      "star_ratio": 2.246,
+      "momentum_ratio": 12.208,
+      "setup_delta": -16,
+      "dominance": 0.934,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "2.25x the stars (20,830 vs 9,274)",
+        "12.21x the star velocity (58.6/day vs 4.8/day)",
+        "no harder to set up (32 vs 48 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "mcp-support",
+          "notifications",
+          "parallel-execution",
+          "quota-management"
+        ],
+        "challenger_capabilities": [
+          "api-gateway",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "model-routing",
+          "multi-account-switching",
+          "multi-agent-orchestration",
+          "notifications",
+          "parallel-execution",
+          "provider-aggregation",
+          "quota-management",
+          "security-isolation",
+          "voice-input",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 59,
+        "challenger_health": 74,
+        "incumbent_setup_score": 48,
+        "challenger_setup_score": 32
+      }
+    }
   }
 }

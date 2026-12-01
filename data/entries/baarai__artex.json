@@ -4,11 +4,11 @@
   "name": "ARTEX",
   "owner": "BaaRai",
   "url": "https://github.com/BaaRai/ARTEX",
-  "description": "Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+  "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
   "homepage": "",
-  "stars": 26530,
-  "forks": 9630,
-  "open_issues": 62,
+  "stars": 28453,
+  "forks": 10258,
+  "open_issues": 59,
   "language": "Go",
   "license": "AGPL-3.0",
   "topics": [
@@ -34,16 +34,16 @@
     "typescript"
   ],
   "created_at": "2026-10-08T21:14:39Z",
-  "updated_at": "2026-11-30T15:27:02Z",
-  "pushed_at": "2026-11-30T02:56:55Z",
+  "updated_at": "2026-12-01T22:36:12Z",
+  "pushed_at": "2026-12-01T21:40:43Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 52,
+  "age_days": 54,
   "days_since_push": 0,
-  "health_score": 83,
+  "health_score": 84,
   "health_components": {
-    "popularity": 88.5,
+    "popularity": 89.1,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 73.0,
@@ -51,19 +51,20 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 6395,
+    "stars_gained": 6778,
     "days_span": 5,
-    "stars_per_day": 1279.0,
-    "lifetime_stars_per_day": 510.19,
+    "stars_per_day": 1355.6,
+    "lifetime_stars_per_day": 526.91,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "BaaRai/ARTEX",
-    "readme_chars": 58351,
+    "readme_chars": 61529,
     "capabilities": [
       "auto-failover",
       "multi-agent-orchestration",
+      "worktree-isolation",
       "model-routing",
       "api-gateway",
       "billing-metering",
@@ -77,6 +78,7 @@
     "capability_evidence": {
       "auto-failover": "nt providers; each intent",
       "multi-agent-orchestration": "check and run ./scripts/verify.sh --security (CI runs this on every push and pull request)",
+      "worktree-isolation": "",
       "model-routing": "*LLM**: export ANTHROPICAPIKEY=sk-...",
       "api-gateway": "",
       "billing-metering": "rchives for repeatable engagements.",
@@ -90,10 +92,11 @@
     "capability_hits": {
       "auto-failover": 3,
       "multi-agent-orchestration": 2,
+      "worktree-isolation": 1,
       "model-routing": 7,
       "api-gateway": 1,
       "billing-metering": 1,
-      "skills-plugins": 3,
+      "skills-plugins": 4,
       "mcp-support": 6,
       "security-isolation": 1,
       "self-hosted": 4,
@@ -165,7 +168,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.223
+      "external_link_ratio": 0.211
     },
     "highlights": [
       "nginx and ARTEX both on the host (binary, ./start.sh): the peer is 127.0.0.1; start ARTEX",
@@ -182,10 +185,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:27:52+00:00",
+  "fetched_at": "2026-12-01T22:38:54+00:00",
   "categories": [
     "failover-2",
-    "mcp",
+    "model-routing-2",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",

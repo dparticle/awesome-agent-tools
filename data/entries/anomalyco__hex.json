@@ -6,9 +6,9 @@
   "url": "https://github.com/anomalyco/hex",
   "description": "Local voice dictation for mac, windows and linux",
   "homepage": "https://anoma.ly/hex",
-  "stars": 9209,
-  "forks": 640,
-  "open_issues": 433,
+  "stars": 9362,
+  "forks": 662,
+  "open_issues": 452,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -29,33 +29,33 @@
     "whisper"
   ],
   "created_at": "2026-07-17T23:48:56Z",
-  "updated_at": "2026-11-30T15:15:41Z",
-  "pushed_at": "2026-11-30T14:32:09Z",
+  "updated_at": "2026-12-01T21:49:11Z",
+  "pushed_at": "2026-12-01T22:15:35Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "dev",
-  "age_days": 135,
+  "age_days": 136,
   "days_since_push": 0,
   "health_score": 73,
   "health_components": {
-    "popularity": 79.3,
-    "momentum": 56.8,
+    "popularity": 79.4,
+    "momentum": 57.4,
     "maintenance": 100.0,
     "documentation": 34.0,
     "accessibility": 100.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 9209,
-    "days_span": 135,
-    "stars_per_day": 68.21,
-    "lifetime_stars_per_day": 68.21,
+    "stars_gained": 9362,
+    "days_span": 136,
+    "stars_per_day": 68.84,
+    "lifetime_stars_per_day": 68.84,
     "basis": "lifetime",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "anomalyco/hex",
-    "readme_chars": 6935,
+    "readme_chars": 7073,
     "capabilities": [
       "mcp-support",
       "gui-desktop",
@@ -116,13 +116,13 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 3.028
+      "external_link_ratio": 2.969
     },
     "highlights": [
       "History keeps your dictations, searchable, for 7 days by default",
+      "Meetings records a call and writes the transcript on macOS, Windows and Linux (off by default)",
       "Qwen3-ASR 0.6B: Chinese and 29 more, and it reads your vocabulary",
-      "Nemotron 3.5 ASR: writes while you talk, in 27 languages",
-      "Option-Shift-V pastes the last dictation again (Ctrl-Alt-V on Windows and Linux)"
+      "Nemotron 3.5 ASR: writes while you talk, in 27 languages"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -133,7 +133,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:28:00+00:00",
+  "fetched_at": "2026-12-01T22:39:02+00:00",
   "categories": [
     "desktop-ui",
     "voice"
@@ -160,14 +160,14 @@
         "mcp-support",
         "voice-input"
       ],
-      "star_ratio": 18.694,
-      "momentum_ratio": 5.756,
+      "star_ratio": 18.431,
+      "momentum_ratio": 6.435,
       "setup_delta": -49,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "18.69x the stars (172,155 vs 9,209)",
-        "5.76x the star velocity (392.6/day vs 68.2/day)",
+        "18.43x the stars (172,555 vs 9,362)",
+        "6.44x the star velocity (443.0/day vs 68.8/day)",
         "no harder to set up (1 vs 50 friction)"
       ],
       "reasons_zh": [],

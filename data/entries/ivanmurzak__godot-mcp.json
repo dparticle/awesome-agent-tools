@@ -6,9 +6,9 @@
   "url": "https://github.com/IvanMurzak/Godot-MCP",
   "description": "Godot-MCP — Model Context Protocol (MCP) integration for the Godot Engine. AI tools for the Godot Editor in C#, with cloud connection to ai-game.dev. Apache-2.0.",
   "homepage": "https://ai-game.dev",
-  "stars": 394,
-  "forks": 35,
-  "open_issues": 1,
+  "stars": 395,
+  "forks": 37,
+  "open_issues": 3,
   "language": "C#",
   "license": "Apache-2.0",
   "topics": [
@@ -34,12 +34,12 @@
     "openai"
   ],
   "created_at": "2026-06-04T05:09:26Z",
-  "updated_at": "2026-11-29T10:26:04Z",
-  "pushed_at": "2026-11-30T12:58:20Z",
+  "updated_at": "2026-12-01T02:58:48Z",
+  "pushed_at": "2026-12-01T11:45:37Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 179,
+  "age_days": 180,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
@@ -51,16 +51,16 @@
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 394,
-    "days_span": 179,
-    "stars_per_day": 2.2,
-    "lifetime_stars_per_day": 2.2,
+    "stars_gained": 395,
+    "days_span": 180,
+    "stars_per_day": 2.19,
+    "lifetime_stars_per_day": 2.19,
     "basis": "lifetime",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "IvanMurzak/Godot-MCP",
-    "readme_chars": 19666,
+    "readme_chars": 19667,
     "capabilities": [
       "skills-plugins",
       "mcp-support",
@@ -148,11 +148,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:29:23+00:00",
+  "fetched_at": "2026-12-01T22:40:14+00:00",
   "categories": [
-    "mcp"
+    "sessions-memory"
   ],
-  "primary_category": "mcp",
+  "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -28,80 +28,98 @@
     "websocket"
   ],
   "created_at": "2026-10-28T10:46:22Z",
-  "updated_at": "2026-11-27T10:04:32Z",
-  "pushed_at": "2026-11-30T13:11:32Z",
+  "updated_at": "2026-12-01T12:21:40Z",
+  "pushed_at": "2026-11-30T19:36:21Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 33,
-  "days_since_push": 0,
-  "health_score": 51,
+  "age_days": 34,
+  "days_since_push": 1,
+  "health_score": 55,
   "health_components": {
     "popularity": 50.6,
     "momentum": 0.3,
     "maintenance": 100.0,
-    "documentation": 62.0,
-    "accessibility": 60.0
+    "documentation": 65.0,
+    "accessibility": 88.0
   },
   "tier": "notable",
   "momentum": {
     "stars_gained": 2,
     "days_span": 5,
     "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 10.24,
+    "lifetime_stars_per_day": 9.94,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "Xpropel/Pi-Remote",
-    "readme_chars": 8943,
+    "readme_chars": 16400,
     "capabilities": [
+      "remote-control",
+      "mobile-access",
       "parallel-execution",
       "model-routing",
       "agent-runtime",
-      "gui-desktop"
+      "security-isolation",
+      "self-hosted",
+      "gui-desktop",
+      "notifications"
     ],
     "capability_evidence": {
-      "parallel-execution": ", including switching models, changing the thinking level, compacting context, and navigating the session tree.",
-      "model-routing": "h incremental catch-up after a reconnect.",
-      "agent-runtime": "",
-      "gui-desktop": ", token management, troubleshooting), see deploy/README.md."
+      "remote-control": "their last-used model and thinking level; new sessions use your configured default model.",
+      "mobile-access": "servers), with QR scanning and pi-remote:// deep links.",
+      "parallel-execution": "",
+      "model-routing": "pi process on Windows, macOS, or Linux at all times, while your browser, Android app, or iPhone stays synced in real time — letting you read replies, inspect referenced files, answer model questions, switch models, run…",
+      "agent-runtime": "pect referenced files, answer model questions, switch models, run commands, and launch sessions across multiple machines.",
+      "security-isolation": "ll referenced files (≤ 512 KB) are pre-uploaded asynchronously to a pure in-memory 5-minute TTL cache on the relay (never written to disk, automatically invalidated after write/edit, and disabled for E2EE rooms).",
+      "self-hosted": "preview, provider brand badges, and background keep-alive settings to prevent OS throttling.",
+      "gui-desktop": ": Pi Hosts on top (Add Device pairing) and Remote Control Devices below (live online Web / Phone / Tablet controller counts and roster), with an Add Control Device QR share panel (one-scan join link, native App deep lin…",
+      "notifications": "p --local or npm run relay:tunnel."
     },
     "capability_hits": {
+      "remote-control": 3,
+      "mobile-access": 3,
       "parallel-execution": 1,
-      "model-routing": 1,
-      "agent-runtime": 1,
-      "gui-desktop": 1
+      "model-routing": 2,
+      "agent-runtime": 2,
+      "security-isolation": 1,
+      "self-hosted": 2,
+      "gui-desktop": 2,
+      "notifications": 1
     },
     "friction": {
-      "level": "moderate",
-      "score": 40,
+      "level": "turnkey",
+      "score": 12,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
         "npx one-liner",
-        "global npm install"
+        "global npm install",
+        "native installer / package"
       ],
       "hard_signals": [
         "npm install/build"
       ],
       "config_signals": [
-        "environment variables",
-        "sign-in required",
         "server/reverse-proxy setup",
         "process manager"
       ],
-      "friendliness_signals": [],
+      "friendliness_signals": [
+        "one-click setup"
+      ],
       "platforms": [
         "macOS",
         "Windows",
         "Linux",
+        "iOS",
+        "Android",
         "Web"
       ],
-      "note_en": "Some setup. install via npx one-liner, global npm install; needs npm install/build; configure environment variables, sign-in required",
-      "note_zh": "需要一些配置。可通过 npx one-liner、global npm install 安装；需要 npm install/build；需配置 environment variables、sign-in required"
+      "note_en": "Turnkey. install via npx one-liner, global npm install; needs npm install/build; configure server/reverse-proxy setup, process manager; one-click setup",
+      "note_zh": "开箱即用。可通过 npx one-liner、global npm install 安装；需要 npm install/build；需配置 server/reverse-proxy setup、process manager；one-click setup"
     },
-    "doc_score": 62,
+    "doc_score": 65,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -119,26 +137,26 @@
     ],
     "summary_en": "Pi-Remote attaches to a running pi session through pi's official extension API.",
     "summary_zh": "",
-    "install_hint": "npm install -g @earendil-works/pi-coding-agent",
+    "install_hint": "npm install",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.335
+      "external_link_ratio": 0.305
     },
     "highlights": [
-      "The extension channel (7001) binds to 127.0.0.1 by default.",
-      "QR device linking — run attach --link on the machine that runs pi; the terminal and a local window show a QR code and a pairing code.",
-      "Anyone holding the viewer token can send messages to a session, and pi runs with tool permissions.",
-      "Live mirroring — output, tool calls, and status changes in the terminal sync to the browser in real time, with incremental catch-up after a reconnect."
+      "Zero persistent file storage on the relay: small referenced files (≤ 512 KB) are pre-uploaded asynchronously to a pure in-memory 5-minute TTL cache on the relay (never written to disk, auto…",
+      "Remote File Viewer with 5-Minute Ephemeral Cache — Click Markdown links (label, file:///...#L10-L20), inline code paths with line ranges (bridge.ts:160-170), or bare file path mentions in m…",
+      "Live Updates & Fluid Cloud (Android 16 / API 36) — Live status capsule (Working / Thinking / Running / Worked), 3-node task progress cards, live thinking preview, provider brand badges, and…",
+      "Strict path jail & ephemeral-only file relay: get_file is strictly confined to the session's cwd (blocking .."
     ],
-    "summary_zh_native": "Pi-Remote 通过 pi 官方扩展 API 接入正在运行的 pi 会话，不修改 pi 源码，不接管终端。会话始终由本机的 pi 进程持有；浏览器端看到的是同一会话的实时镜像，并可向该会话发送消息与命令，包括切换模型、调整思考级别、压缩上下文、管理会话树等。本机端支持 Windows、macOS 与 Linux，多台设备可同时接入。",
+    "summary_zh_native": "Pi-Remote 通过 pi 官方扩展 API 接入正在运行的本机会话，不修改 pi 源码，也不接管本机终端。会话始终由你电脑（Windows / macOS / Linux）上的 pi 进程持有；你可以随时通过浏览器、Android App 或 iPhone App 实时查看输出、点击浏览模型引用的本地文件、回答模型提问、切换模型、执行命令以及管理多台设备上的会话。",
     "highlights_zh": [
-      "扩展通道（7001）默认仅绑定 127.0.0.1；网页通道（7002）仅提供页面与 WebSocket，不提供文件接口。",
-      "双端界面：桌面与移动两种布局；Cursor 风格界面，浅色 / 深色主题（也可跟随系统）。",
-      "用量可见：Token 与费用用量随会话实时更新，显示在界面状态区。",
-      "扫码链接：在运行 pi 的电脑上执行 attach --link，终端与本地窗口出示二维码和对照码；手机扫码后在确认页核对设备信息与 2 位核对字、经管理员批准即完成链接，设备令牌自动写入本机 .env。"
+      "中转服务器绝不持久化保存用户文件：模型引用文件时，本机扩展自动在后台将小文件（≤ 512 KB）预上传到中转服务器的纯内存 5 分钟临时缓存（不写磁盘、write/edit 修改后立即失效、加密房间跳过预上传）；超过 5 分钟过期后再次点击，立即向本机实时拉取最新版本（支持最大 5 MB）。",
+      "回复引用文件远程查看 + 中转 5 分钟临时内存缓存：模型回复中的 Markdown 链接（label、file:///...#L10-L20）、带行号范围的行内代码（bridge.ts:160-170）及正文裸路径均可直接点击查看，归档 / 未载入会话同样支持：",
+      "交互式终端与排期收件箱：内置交互式 PTY Shell（支持 E2EE 加密终端）、远程 bash、会话树导航 / 分叉 / 克隆 / 压缩、收件箱提醒与定时消息。",
+      "多设备、远程控制端管理与扫码加入：Windows / macOS / Linux 多台电脑可同时接入同一中转；设置 › 设备页分为上下两区——上方管理 Pi 设备方（「添加设备」配对主机），下方实时查看 Pi 远程方（在线 Web / 手机 / 平板控制端统计与列表），点击 「添加控制设备」 即可直接生成可扫码/分享/保存 PNG 的二维码（自动感知部署公网域名、--tunn…"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -147,13 +165,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:29:27+00:00",
+  "fetched_at": "2026-12-01T22:40:16+00:00",
   "categories": [
-    "desktop-ui",
-    "failover-2",
-    "parallelism"
+    "mobile",
+    "teams-self-hosting",
+    "voice"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "mobile",
   "lifecycle": {
     "state": "active",
     "note_en": "",

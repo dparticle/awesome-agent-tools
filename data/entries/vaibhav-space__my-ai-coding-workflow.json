@@ -6,7 +6,7 @@
   "url": "https://github.com/vaibhav-space/my-ai-coding-workflow",
   "description": "Production-grade AI coding instructions, curated skills, and a 3-stage review pipeline (Planning → Critical Review → Diff Audit) built after 4,500+ hours with AI agents. Agent-agnostic.",
   "homepage": "",
-  "stars": 351,
+  "stars": 353,
   "forks": 48,
   "open_issues": 1,
   "language": "HTML",
@@ -19,16 +19,16 @@
     "developer-tools"
   ],
   "created_at": "2026-11-14T13:34:16Z",
-  "updated_at": "2026-11-28T07:40:11Z",
+  "updated_at": "2026-12-01T16:56:17Z",
   "pushed_at": "2026-11-18T18:30:28Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 16,
-  "days_since_push": 11,
+  "age_days": 17,
+  "days_since_push": 13,
   "health_score": 47,
   "health_components": {
-    "popularity": 50.9,
+    "popularity": 51.0,
     "momentum": 1.2,
     "maintenance": 92.0,
     "documentation": 52.0,
@@ -36,10 +36,10 @@
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 7,
-    "days_span": 5,
-    "stars_per_day": 1.4,
-    "lifetime_stars_per_day": 21.94,
+    "stars_gained": 9,
+    "days_span": 6,
+    "stars_per_day": 1.5,
+    "lifetime_stars_per_day": 20.76,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -132,7 +132,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:29:27+00:00",
+  "fetched_at": "2026-12-01T22:40:16+00:00",
   "categories": [
     "failover"
   ],
@@ -158,14 +158,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 2.892,
-      "momentum_ratio": 3.0,
+      "star_ratio": 2.887,
+      "momentum_ratio": 3.2,
       "setup_delta": -29,
-      "dominance": 0.928,
+      "dominance": 0.936,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "2.89x the stars (1,015 vs 351)",
-        "3.00x the star velocity (4.2/day vs 1.4/day)",
+        "2.89x the stars (1,019 vs 353)",
+        "3.20x the star velocity (4.8/day vs 1.5/day)",
         "no harder to set up (21 vs 50 friction)"
       ],
       "reasons_zh": [],

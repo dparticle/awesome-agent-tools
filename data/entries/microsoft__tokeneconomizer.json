@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/TokenEconomizer",
   "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
   "homepage": "",
-  "stars": 8267,
-  "forks": 588,
-  "open_issues": 63,
+  "stars": 8300,
+  "forks": 597,
+  "open_issues": 25,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -33,33 +33,33 @@
     "token-optimization"
   ],
   "created_at": "2026-10-13T04:16:50Z",
-  "updated_at": "2026-11-30T15:26:12Z",
-  "pushed_at": "2026-11-25T22:46:46Z",
+  "updated_at": "2026-12-01T22:05:57Z",
+  "pushed_at": "2026-12-01T06:30:32Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 48,
-  "days_since_push": 4,
+  "age_days": 49,
+  "days_since_push": 0,
   "health_score": 67,
   "health_components": {
-    "popularity": 78.3,
-    "momentum": 27.0,
+    "popularity": 78.4,
+    "momentum": 28.0,
     "maintenance": 100.0,
     "documentation": 61.0,
     "accessibility": 72.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 162,
+    "stars_gained": 168,
     "days_span": 5,
-    "stars_per_day": 32.4,
-    "lifetime_stars_per_day": 172.23,
+    "stars_per_day": 33.6,
+    "lifetime_stars_per_day": 169.39,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "microsoft/TokenEconomizer",
-    "readme_chars": 32763,
+    "readme_chars": 32794,
     "capabilities": [
       "multi-agent-orchestration",
       "session-persistence",
@@ -147,7 +147,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.031
+      "external_link_ratio": 0.03
     },
     "highlights": [
       "Antigravity CLI support is experimental: it was tested against agy 1.5.1 and 1.5.2 on Windows 11,",
@@ -164,13 +164,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:28:01+00:00",
+  "fetched_at": "2026-12-01T22:39:03+00:00",
   "categories": [
     "desktop-ui",
-    "security",
-    "sessions-memory"
+    "sessions-memory",
+    "sessions-notifications"
   ],
-  "primary_category": "security",
+  "primary_category": "sessions-notifications",
   "lifecycle": {
     "state": "active",
     "note_en": "",

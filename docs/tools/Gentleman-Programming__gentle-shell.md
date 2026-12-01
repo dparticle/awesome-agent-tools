@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 3,079 |
-| Star velocity | 22.6/day (history basis, 5d span) |
+| Stars | 3,118 |
+| Star velocity | 23.8/day (history basis, 5d span) |
 | Health score | 64/100 |
 | Documentation | 67/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-05-10 |
-| Last push | 2026-11-30 (0 days ago) |
-| Analyzed README | 67,719 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-01 (0 days ago) |
+| Analyzed README | 71,190 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -36,7 +36,7 @@
 
 ### Multi-agent orchestration
 
-> ### gentle-shell — Your coding agent, in the workspace you lead
+> Understanding that outgrows one inline batch (about 3 calls and 10k tokens) gets one read-only explorer; two or more independent units of behavior, each big enough to outweigh a subagent's start-up and with disjoint edi…
 
 ### Parallel execution
 
@@ -68,7 +68,7 @@
 
 ### GUI / desktop app
 
-> nd the standard C:\Windows root and otherwise falls back to the trusted Linux CLI before any playback.
+> ile the sidebar tracks the files and changes.
 
 ### Notifications
 
@@ -114,8 +114,8 @@ Score **67/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 69.8 |
-| momentum | 18.8 |
+| popularity | 69.9 |
+| momentum | 19.8 |
 | maintenance | 100.0 |
 | documentation | 67.0 |
 | accessibility | 78.0 |

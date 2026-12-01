@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 879 |
+| Stars | 880 |
 | Star velocity | 1.4/day (history basis, 5d span) |
 | Health score | 55/100 |
 | Documentation | 70/100 |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Go |
 | Created | 2026-09-05 |
-| Last push | 2026-11-29 (1 days ago) |
+| Last push | 2026-11-29 (2 days ago) |
 | Analyzed README | 21,493 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [oceanbase/powercontext](https://github.com/oceanbase/powercontext)** — Superseded by oceanbase/powercontext: covers 100% of capabilities (5/5).

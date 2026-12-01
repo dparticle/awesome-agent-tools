@@ -7,8 +7,8 @@
   "description": "AI agent framework for plan-first development workflows with approval-based execution. Multi-language support (TypeScript, Python, Go, Rust) with automatic testing, code review, and validation built for OpenCode",
   "homepage": "",
   "stars": 4994,
-  "forks": 397,
-  "open_issues": 70,
+  "forks": 396,
+  "open_issues": 69,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -23,27 +23,27 @@
     "prompt-engineering"
   ],
   "created_at": "2025-08-14T21:44:01Z",
-  "updated_at": "2026-11-30T13:14:18Z",
+  "updated_at": "2026-12-01T10:45:21Z",
   "pushed_at": "2026-11-24T23:27:35Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 472,
-  "days_since_push": 5,
+  "age_days": 474,
+  "days_since_push": 6,
   "health_score": 64,
   "health_components": {
     "popularity": 74.0,
-    "momentum": 0.8,
+    "momentum": 0.2,
     "maintenance": 100.0,
     "documentation": 72.0,
     "accessibility": 100.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 5,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 1.0,
-    "lifetime_stars_per_day": 10.58,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 10.54,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -130,7 +130,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:28:32+00:00",
+  "fetched_at": "2026-12-01T22:39:31+00:00",
   "categories": [
     "parallelism"
   ],
@@ -156,14 +156,14 @@
         "multi-agent-orchestration",
         "worktree-isolation"
       ],
-      "star_ratio": 5.668,
-      "momentum_ratio": 15.4,
+      "star_ratio": 5.669,
+      "momentum_ratio": 69.0,
       "setup_delta": -23,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "5.67x the stars (28,307 vs 4,994)",
-        "15.40x the star velocity (15.4/day vs 1.0/day)",
+        "5.67x the stars (28,313 vs 4,994)",
+        "69.00x the star velocity (13.8/day vs 0.2/day)",
         "no harder to set up (27 vs 50 friction)"
       ],
       "reasons_zh": [],

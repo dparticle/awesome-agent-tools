@@ -6,9 +6,9 @@
   "url": "https://github.com/oceanbase/powercontext",
   "description": "Agent memory: long-term memory & agent memory handoff. Claude Code & Codex.",
   "homepage": "https://powercontext.oceanbase.io",
-  "stars": 1950,
-  "forks": 690,
-  "open_issues": 173,
+  "stars": 1986,
+  "forks": 691,
+  "open_issues": 203,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -29,33 +29,33 @@
     "self-evolving"
   ],
   "created_at": "2025-11-10T02:46:06Z",
-  "updated_at": "2026-11-30T15:08:20Z",
-  "pushed_at": "2026-11-30T12:23:06Z",
+  "updated_at": "2026-12-01T16:55:27Z",
+  "pushed_at": "2026-12-01T15:16:23Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 385,
+  "age_days": 386,
   "days_since_push": 0,
-  "health_score": 60,
+  "health_score": 61,
   "health_components": {
-    "popularity": 65.8,
-    "momentum": 21.8,
+    "popularity": 66.0,
+    "momentum": 25.8,
     "maintenance": 100.0,
     "documentation": 65.0,
     "accessibility": 52.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 131,
+    "stars_gained": 155,
     "days_span": 5,
-    "stars_per_day": 26.2,
-    "lifetime_stars_per_day": 5.06,
+    "stars_per_day": 31.0,
+    "lifetime_stars_per_day": 5.15,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "oceanbase/powercontext",
-    "readme_chars": 24495,
+    "readme_chars": 24709,
     "capabilities": [
       "multi-agent-orchestration",
       "memory-context",
@@ -128,20 +128,20 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.511
+      "external_link_ratio": 1.538
     },
     "highlights": [
       "Same 24 tasks, memory generation included: 32.57% fewer tokens and 15.42% lower estimated model cost, with both groups solving the same 16 tasks.",
       "2026-11-16 · v1.5.2 — Batched writes and query optimizations: maintainer measurements report about 190% higher write throughput and 171% higher query throughput than v1.5.1.",
-      "2026-11-09 · v1.5.1 — Trace memories to precise source locations, plus an optional monitoring stack for metrics, logs, and traces.",
-      "2026-11-23 · v1.6.0 — Knowledge bases debut: import Markdown and images, search with hybrid retrieval, and manage revisioned chunks in the Dashboard."
+      "2026-12-01 · v1.6.1 — Improve Atomic Memory processing, improve Gateway conversation and integration reliability, and make processing status clearer.",
+      "2026-11-09 · v1.5.1 — Trace memories to precise source locations, plus an optional monitoring stack for metrics, logs, and traces."
     ],
     "summary_zh_native": "让 Agent 少走弯路、少花 Token。",
     "highlights_zh": [
       "同 24 题，计入记忆生成： Token 减少 32.57%，估算模型成本降低 15.42%，两组解出相同的 16 题。",
       "2026-11-16 · v1.5.2 — 批量写入和查询优化：维护者实测写入吞吐提升约 190%、查询吞吐提升约 171%（对比 v1.5.1）；Dashboard 原生展示处理进度、失败诊断和 Token 用量。",
-      "2026-11-03 · v1.5.0 — Source 与 Artifact 插件，可扩展数据接入和自定义制品；用可逆编码减少模型输入中的重复证据。",
-      "2026-11-09 · v1.5.1 — 记忆可追溯到来源中的精确位置；新增可选的监控栈，覆盖指标、日志和链路追踪。"
+      "2026-12-01 · v1.6.1 — 改进 Atomic Memory 处理，完善 Gateway 对话与集成可靠性，并提供更清晰的处理状态。",
+      "2026-11-03 · v1.5.0 — Source 与 Artifact 插件，可扩展数据接入和自定义制品；用可逆编码减少模型输入中的重复证据。"
     ],
     "chinese_readme": "README_CN.md"
   },
@@ -150,7 +150,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:28:42+00:00",
+  "fetched_at": "2026-12-01T22:39:39+00:00",
   "categories": [
     "desktop-ui",
     "failover",

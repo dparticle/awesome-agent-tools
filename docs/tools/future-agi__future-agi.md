@@ -2,7 +2,7 @@
 
 # future-agi/future-agi
 
-> ╔═════════════════════════════════════════════════════════════════════════════╗ ║ MARKETING NOTES FOR IMAGE ASSETS ║ ║ All images below live under .github/assets/.
+> Future AGI turns an agent's traces, evaluations and simulations into improvements to the agent, and is open source and self-hostable.
 
 [Repository](https://github.com/future-agi/future-agi) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,65 +12,84 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,306 |
-| Star velocity | 2.0/day (history basis, 5d span) |
-| Health score | 59/100 |
-| Documentation | 82/100 |
+| Stars | 2,307 |
+| Star velocity | 1.4/day (history basis, 5d span) |
+| Health score | 60/100 |
+| Documentation | 75/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2026-04-23 |
-| Last push | 2026-11-30 (0 days ago) |
-| Analyzed README | 31,240 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-01 (0 days ago) |
+| Analyzed README | 36,808 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [TencentCloud/Octop](https://github.com/TencentCloud/Octop)** — Superseded by TencentCloud/Octop: covers 100% of capabilities (6/6).
+> ⚠️ **Superseded by [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory)** — Superseded by rohitg00/agentmemory: covers 100% of capabilities (11/11).
 
 ## What it solves
 
+### Automatic failover
+
+> us any OpenAI-compatible provider, including models you host yourself.
+
+### Model / provider routing
+
+> random search, and compare every trial with a diff.
+
 ### API gateway / proxy
 
-> Self-host ✅ ✅ ✅ ❌ ✅ LLM tracing (OpenTelemetry) ✅ ✅ ✅ ✅ ⚠️ via OpenLLMetry Evaluation suites ✅ 50+ metrics ✅ ✅ ✅ ⚠️ Limited Agent simulation ✅ ❌ ❌ ❌ ❌ Voice agent eval ✅ ❌ ⚠️ Cookbook ❌ ❌ LLM gateway built in ✅ 100+ pro…
+> random search, and compare every trial with a diff.
 
 ### Billing & metering
 
 ### Memory & context
 
-> - *Customer Support:* Ship support AI that customers actually trust - *Voice Agents:* Test, evaluate, and improve voice AI end-to-end - *Internal Tools:* AI copilots your whole org can rely on - *RAG & Search:* Every an…
+> for every model · Routing and fallbacks · Guardrails · Caching · Keys and budgets · Logs and analytics · Shadow experiments · MCP and A2A
 
 ### Agent runtime
 
-> arch:* Every answer grounded, every citation verified
+> eai/vercel, @traceai/mastra
 
 ### MCP support
 
-> raphs, latency, token cost, live dashboards.
+> allbacks · Guardrails · Caching · Keys and budgets · Logs and analytics · Shadow experiments · MCP and A2A
+
+### Security & isolation
+
+> : use Future AGI from your editor or coding agent, for example to find and fix failing traces without leaving it.
 
 ### Self-hostable
 
-> acing, simulations, guardrails, gateway, optimization.
+> # The infrastructure for self-improving AI agents
+
+### Team collaboration
+
+> drails · Caching · Keys and budgets · Logs and analytics · Shadow experiments · MCP and A2A
+
+### Notifications
+
+> s for each app or team, with spend budgets and rate limits.
 
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 45/100)
+- **Difficulty:** 🟢 Easy (friction score 23/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `pip install fi-instrumentation-otel`
+- **Quickest install:** `pip install -U fi-instrumentation-otel traceai-openai openai`
 
 **Signals that make it easy:** pip install, native installer / package
 
-**Signals that add work:** docker compose up, helm install, git clone (build from source)
+**Signals that add work:** git clone (build from source), npm install/build
 
-**Configuration required:** API key configuration, sign-in required, database dependency
+**Configuration required:** API key configuration, database dependency
 
-*Some setup. install via pip install, native installer / package; needs docker compose up, helm install; configure API key configuration, sign-in required; no-code positioning*
+*Easy. install via pip install, native installer / package; needs git clone (build from source), npm install/build; configure API key configuration, database dependency; no-code positioning*
 
 ## Documentation quality
 
-Score **82/100**, based on these detected signals:
+Score **75/100**, based on these detected signals:
 
 - contains code blocks
-- has a task checklist
 - has section headings
 - has a quick-start section
 - documents installation
@@ -79,10 +98,9 @@ Score **82/100**, based on these detected signals:
 - has contribution guidance
 - mentions licensing
 - links to dedicated docs
+- has a Chinese translation
 - documents changes
 - publishes a roadmap
-- reports benchmarks
-- explains architecture
 - long, detailed README
 
 ## Score breakdown
@@ -90,10 +108,10 @@ Score **82/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 67.3 |
-| momentum | 1.7 |
+| momentum | 1.2 |
 | maintenance | 100.0 |
-| documentation | 82.0 |
-| accessibility | 55.0 |
+| documentation | 75.0 |
+| accessibility | 77.0 |
 
 ---
 

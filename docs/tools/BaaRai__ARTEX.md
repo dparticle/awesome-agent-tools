@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 26,530 |
-| Star velocity | 1279.0/day (history basis, 5d span) |
-| Health score | 83/100 |
+| Stars | 28,453 |
+| Star velocity | 1355.6/day (history basis, 5d span) |
+| Health score | 84/100 |
 | Documentation | 73/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | AGPL-3.0 |
 | Language | Go |
 | Created | 2026-10-08 |
-| Last push | 2026-11-30 (0 days ago) |
-| Analyzed README | 58,351 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-01 (0 days ago) |
+| Analyzed README | 61,529 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -33,6 +33,8 @@
 ### Multi-agent orchestration
 
 > check and run ./scripts/verify.sh --security (CI runs this on every push and pull request)
+
+### Workspace isolation
 
 ### Model / provider routing
 
@@ -104,7 +106,7 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 88.5 |
+| popularity | 89.1 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 73.0 |

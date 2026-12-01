@@ -6,9 +6,9 @@
   "url": "https://github.com/cathrynlavery/diagram-design",
   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
   "homepage": "https://diagramdesign.dev",
-  "stars": 75979,
-  "forks": 5243,
-  "open_issues": 41,
+  "stars": 77119,
+  "forks": 5382,
+  "open_issues": 33,
   "language": "HTML",
   "license": "MIT",
   "topics": [
@@ -22,16 +22,16 @@
     "svg"
   ],
   "created_at": "2026-04-16T18:01:16Z",
-  "updated_at": "2026-11-30T15:25:05Z",
-  "pushed_at": "2026-11-26T19:48:58Z",
+  "updated_at": "2026-12-01T22:24:52Z",
+  "pushed_at": "2026-12-01T21:44:01Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 227,
-  "days_since_push": 3,
+  "age_days": 229,
+  "days_since_push": 0,
   "health_score": 91,
   "health_components": {
-    "popularity": 97.6,
+    "popularity": 97.7,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 68.0,
@@ -39,20 +39,21 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 3331,
+    "stars_gained": 3574,
     "days_span": 5,
-    "stars_per_day": 666.2,
-    "lifetime_stars_per_day": 334.71,
+    "stars_per_day": 714.8,
+    "lifetime_stars_per_day": 336.76,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "cathrynlavery/diagram-design",
-    "readme_chars": 57378,
+    "readme_chars": 61930,
     "capabilities": [
       "parallel-execution",
       "billing-metering",
       "skills-plugins",
+      "mcp-support",
       "team-collaboration",
       "cross-agent-support"
     ],
@@ -60,6 +61,7 @@
       "parallel-execution": "board a brand once, save the result as a named profile, then add a .diagram-design marker containing profile: to each client project.",
       "billing-metering": "t; Treemap covers marimekko; Dependency covers arc diagram.",
       "skills-plugins": "skills/diagram-design/SKILL.md, and installs the whole skill (references/, assets/, scripts/) into every host root you select, including Cursor's:",
+      "mcp-support": "?motion=static, wait for document.fonts.ready, and confirm the motion root has data-frame=\"static\" before capture.",
       "team-collaboration": "",
       "cross-agent-support": "Mentions Amp, Claude Code, Cline, Codex"
     },
@@ -67,6 +69,7 @@
       "parallel-execution": 1,
       "billing-metering": 1,
       "skills-plugins": 4,
+      "mcp-support": 6,
       "team-collaboration": 1,
       "cross-agent-support": 9
     },
@@ -133,9 +136,10 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.314
+      "external_link_ratio": 0.291
     },
     "highlights": [
+      "python3 skills/diagram-design/scripts/verify_geometry.py reports 0 findings.",
       "BestSelf.co: the SELF Journal and other paper tools for getting things done.",
       "\"Give me a sequence of a bearer call with token refresh on 401.\""
     ],
@@ -148,7 +152,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:28:19+00:00",
+  "fetched_at": "2026-12-01T22:39:19+00:00",
   "categories": [
     "billing-2"
   ],

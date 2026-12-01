@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 9,209 |
-| Star velocity | 68.2/day (lifetime basis, 135d span) |
+| Stars | 9,362 |
+| Star velocity | 68.8/day (lifetime basis, 136d span) |
 | Health score | 73/100 |
 | Documentation | 34/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Rust |
 | Created | 2026-07-17 |
-| Last push | 2026-11-30 (0 days ago) |
-| Analyzed README | 6,935 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-01 (0 days ago) |
+| Analyzed README | 7,073 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)** — Superseded by msitarzewski/agency-agents: covers 100% of capabilities (4/4).
 
@@ -69,8 +69,8 @@ Score **34/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 79.3 |
-| momentum | 56.8 |
+| popularity | 79.4 |
+| momentum | 57.4 |
 | maintenance | 100.0 |
 | documentation | 34.0 |
 | accessibility | 100.0 |

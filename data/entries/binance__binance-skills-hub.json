@@ -6,8 +6,8 @@
   "url": "https://github.com/binance/binance-skills-hub",
   "description": "Binance Skills Hub is an open skills marketplace that gives AI agents native access to crypto",
   "homepage": "",
-  "stars": 1236,
-  "forks": 292,
+  "stars": 1234,
+  "forks": 291,
   "open_issues": 41,
   "language": "Python",
   "license": "",
@@ -18,27 +18,27 @@
     "skills"
   ],
   "created_at": "2026-03-03T08:15:46Z",
-  "updated_at": "2026-11-30T08:41:32Z",
+  "updated_at": "2026-12-01T17:33:45Z",
   "pushed_at": "2026-11-12T14:05:39Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 272,
-  "days_since_push": 18,
+  "age_days": 273,
+  "days_since_push": 19,
   "health_score": 48,
   "health_components": {
     "popularity": 61.8,
-    "momentum": 0.5,
+    "momentum": 0.0,
     "maintenance": 92.0,
     "documentation": 34.0,
     "accessibility": 60.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
+    "stars_gained": 0,
     "days_span": 5,
-    "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 4.54,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 4.52,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -108,7 +108,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:28:49+00:00",
+  "fetched_at": "2026-12-01T22:39:46+00:00",
   "categories": [
     "failover"
   ],

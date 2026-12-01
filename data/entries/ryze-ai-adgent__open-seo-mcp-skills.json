@@ -6,8 +6,8 @@
   "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills",
   "description": "Free SEO MCP server + open-source SEO and GEO skills for Claude: keyword research, rank tracking, audits, backlinks, AI visibility on your real GSC/GA4/ads data. claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp",
   "homepage": "https://www.get-ryze.ai/how-to-connect-claude-to-google-meta-ads-mcp",
-  "stars": 10727,
-  "forks": 407,
+  "stars": 10758,
+  "forks": 408,
   "open_issues": 4,
   "language": "Shell",
   "license": "MIT",
@@ -34,27 +34,27 @@
     "seo-mcp-server"
   ],
   "created_at": "2026-08-29T23:37:01Z",
-  "updated_at": "2026-11-30T14:14:30Z",
+  "updated_at": "2026-12-01T20:10:19Z",
   "pushed_at": "2026-10-27T08:57:55Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 92,
-  "days_since_push": 34,
+  "age_days": 93,
+  "days_since_push": 35,
   "health_score": 54,
   "health_components": {
     "popularity": 80.6,
-    "momentum": 10.5,
+    "momentum": 14.2,
     "maintenance": 78.0,
     "documentation": 43.0,
     "accessibility": 50.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 63,
+    "stars_gained": 85,
     "days_span": 5,
-    "stars_per_day": 12.6,
-    "lifetime_stars_per_day": 116.6,
+    "stars_per_day": 17.0,
+    "lifetime_stars_per_day": 115.68,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -133,11 +133,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:27:58+00:00",
+  "fetched_at": "2026-12-01T22:39:00+00:00",
   "categories": [
-    "mcp"
+    "sessions-memory"
   ],
-  "primary_category": "mcp",
+  "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -7,8 +7,8 @@
   "description": "HeyClaude is a curated registry and distribution surface for Claude and AI-workflow assets: agents, MCP servers, skills, commands, hooks, rules, guides, tools, jobs, Raycast feeds, static data exports, and an npm MCP package.",
   "homepage": "https://heyclau.de",
   "stars": 309,
-  "forks": 202,
-  "open_issues": 38,
+  "forks": 205,
+  "open_issues": 40,
   "language": "MDX",
   "license": "MIT",
   "topics": [
@@ -35,11 +35,11 @@
   ],
   "created_at": "2025-09-15T04:40:32Z",
   "updated_at": "2026-11-25T20:54:16Z",
-  "pushed_at": "2026-11-30T14:42:43Z",
+  "pushed_at": "2026-12-01T15:16:22Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 441,
+  "age_days": 442,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
@@ -52,7 +52,7 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 9,
+    "days_span": 5,
     "stars_per_day": 0.0,
     "lifetime_stars_per_day": 0.7,
     "basis": "history",
@@ -60,7 +60,7 @@
   },
   "analysis": {
     "full_name": "JSONbored/awesome-claude",
-    "readme_chars": 415042,
+    "readme_chars": 429360,
     "capabilities": [
       "multi-account-switching",
       "auto-failover",
@@ -110,7 +110,7 @@
       "team-collaboration": "Official Microsoft Azure MCP server that connects Claude and other MCP clients to Azure subscriptions, resource groups, storage, databases, Key Vault, Monitor, App Service, AKS, AI Search, Cosmos DB, RBAC, pricing, and…",
       "gui-desktop": "- *Computer Use GUI Test Agent* - Community reusable agent prompt for end-to-end GUI validation with Claude Code computer use using official documentation: enable the computer-use MCP server, per-app session approval, s",
       "notifications": "s kept across settings scopes.",
-      "voice-input": "pection, schema resources, and GraphQL query execution against a configured endpoint.",
+      "voice-input": "ion coverage and exercising sandbox decision results.",
       "cross-agent-support": "Mentions Aider, Claude Code, Cline, Codex"
     },
     "capability_hits": {
@@ -120,7 +120,7 @@
       "mobile-access": 3,
       "multi-agent-orchestration": 44,
       "parallel-execution": 6,
-      "worktree-isolation": 17,
+      "worktree-isolation": 18,
       "model-routing": 10,
       "provider-aggregation": 1,
       "api-gateway": 6,
@@ -128,11 +128,11 @@
       "usage-analytics": 9,
       "session-persistence": 1,
       "memory-context": 32,
-      "skills-plugins": 94,
-      "agent-runtime": 33,
-      "mcp-support": 1299,
+      "skills-plugins": 95,
+      "agent-runtime": 36,
+      "mcp-support": 1371,
       "security-isolation": 2,
-      "self-hosted": 34,
+      "self-hosted": 35,
       "team-collaboration": 5,
       "gui-desktop": 13,
       "notifications": 17,
@@ -223,7 +223,7 @@
       "signals": [
         "name starts with a list-style word (awesome-claude)"
       ],
-      "external_link_ratio": 3.354
+      "external_link_ratio": 3.361
     },
     "highlights": [
       "Claude Haiku 45 Speed Optimizer Agent - Agents - An agent pattern for routing rapid-iteration work to Claude Haiku 4.5 — more than twice Sonnet's speed at one-third the cost ($1/$5 per mill…",
@@ -240,11 +240,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:29:34+00:00",
+  "fetched_at": "2026-12-01T22:40:21+00:00",
   "categories": [
-    "mobile",
     "parallelism",
-    "teams-self-hosting"
+    "teams-self-hosting",
+    "voice"
   ],
   "primary_category": "teams-self-hosting",
   "lifecycle": {

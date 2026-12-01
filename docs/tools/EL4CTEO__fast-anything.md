@@ -12,23 +12,23 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,059 |
-| Star velocity | 562.1/day (lifetime basis, 9d span) |
+| Stars | 5,311 |
+| Star velocity | 531.1/day (lifetime basis, 10d span) |
 | Health score | 82/100 |
-| Documentation | 33/100 |
+| Documentation | 37/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
-| License | MIT |
+| License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-11-21 |
-| Last push | 2026-11-30 (0 days ago) |
-| Analyzed README | 7,087 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-01 (0 days ago) |
+| Analyzed README | 7,909 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Mobile access
 
-> int, with no headers or extra tools.
+> functions that take plain data (numbers, strings, lists, maps, arrays).
 
 ### Skills & plugins
 
@@ -59,23 +59,24 @@
 
 ## Documentation quality
 
-Score **33/100**, based on these detected signals:
+Score **37/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
 - documents installation
 - has contribution guidance
 - mentions licensing
+- publishes a roadmap
 - reports benchmarks
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
-| popularity | 74.1 |
+| popularity | 74.5 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 33.0 |
+| documentation | 37.0 |
 | accessibility | 96.0 |
 
 ---

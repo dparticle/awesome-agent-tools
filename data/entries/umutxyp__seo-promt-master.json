@@ -6,7 +6,7 @@
   "url": "https://github.com/umutxyp/Seo-Promt-Master",
   "description": "Open-source SEO & GEO audit: a zero-dependency CLI (npx), an agent skill for Claude Code, Cursor, Codex, Gemini & Copilot, 47 SEO prompts and a cited Google/Bing/AI-search knowledge base. Checks robots.txt, sitemaps, canonicals, hreflang, structured data, Core Web Vitals and AI crawlers — then fixes them.",
   "homepage": "https://codeshare.me",
-  "stars": 604,
+  "stars": 605,
   "forks": 322,
   "open_issues": 0,
   "language": "JavaScript",
@@ -34,13 +34,13 @@
     "technical-seo"
   ],
   "created_at": "2022-03-18T13:08:50Z",
-  "updated_at": "2026-11-28T16:24:04Z",
+  "updated_at": "2026-12-01T14:45:46Z",
   "pushed_at": "2026-11-21T13:02:37Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1718,
-  "days_since_push": 9,
+  "age_days": 1719,
+  "days_since_push": 10,
   "health_score": 52,
   "health_components": {
     "popularity": 55.6,
@@ -148,7 +148,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:29:04+00:00",
+  "fetched_at": "2026-12-01T22:40:00+00:00",
   "categories": [
     "desktop-ui",
     "sessions-memory"
@@ -175,14 +175,14 @@
         "gui-desktop",
         "memory-context"
       ],
-      "star_ratio": 2.568,
-      "momentum_ratio": 9.667,
+      "star_ratio": 2.574,
+      "momentum_ratio": 10.667,
       "setup_delta": 3,
       "dominance": 0.95,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "2.57x the stars (1,551 vs 604)",
-        "9.67x the star velocity (5.8/day vs 0.6/day)",
+        "2.57x the stars (1,557 vs 605)",
+        "10.67x the star velocity (6.4/day vs 0.6/day)",
         "slightly heavier setup (+3 friction, within tolerance)"
       ],
       "reasons_zh": [],

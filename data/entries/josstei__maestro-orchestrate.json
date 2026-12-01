@@ -7,7 +7,7 @@
   "description": "Multi-agent orchestration platform for Gemini CLI, Claude Code, Codex, and Qwen Code — 39 specialists, parallel subagents, persistent sessions, and built-in code review, debugging, security, SEO, accessibility, and compliance tools",
   "homepage": "https://josstei.github.io/maestro-orchestrate/",
   "stars": 493,
-  "forks": 38,
+  "forks": 39,
   "open_issues": 6,
   "language": "JavaScript",
   "license": "Apache-2.0",
@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 294,
-  "days_since_push": 28,
+  "age_days": 295,
+  "days_since_push": 29,
   "health_score": 49,
   "health_components": {
     "popularity": 53.9,
@@ -54,7 +54,7 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 1.68,
+    "lifetime_stars_per_day": 1.67,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -135,25 +135,26 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:29:12+00:00",
+  "fetched_at": "2026-12-01T22:40:05+00:00",
   "categories": [
-    "sessions-memory"
+    "sessions-memory",
+    "sessions-notifications"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "sessions-notifications",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by hex/claude-council: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 hex/claude-council 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "hex/claude-council",
+    "note_en": "Superseded by microsoft/TokenEconomizer: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 microsoft/TokenEconomizer 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "microsoft/TokenEconomizer",
     "challenger": "",
     "supersede": {
       "incumbent": "josstei/maestro-orchestrate",
-      "challenger": "hex/claude-council",
+      "challenger": "microsoft/tokeneconomizer",
       "incumbent_name": "josstei/maestro-orchestrate",
-      "challenger_name": "hex/claude-council",
+      "challenger_name": "microsoft/TokenEconomizer",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "medium",
+      "confidence": "high",
       "coverage": 1.0,
       "covered": [
         "cross-agent-support",
@@ -161,15 +162,15 @@
         "multi-agent-orchestration",
         "session-persistence"
       ],
-      "star_ratio": 1.968,
-      "momentum_ratio": 5.0,
-      "setup_delta": 2,
-      "dominance": 0.894,
+      "star_ratio": 16.836,
+      "momentum_ratio": 168.0,
+      "setup_delta": -15,
+      "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "1.97x the stars (970 vs 493)",
-        "5.00x the star velocity (1.0/day vs 0.2/day)",
-        "slightly heavier setup (+2 friction, within tolerance)"
+        "16.84x the stars (8,300 vs 493)",
+        "168.00x the star velocity (33.6/day vs 0.2/day)",
+        "no harder to set up (36 vs 51 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -184,15 +185,15 @@
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
-          "memory-context",
-          "model-routing",
           "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
           "session-persistence"
         ],
         "incumbent_health": 49,
-        "challenger_health": 51,
+        "challenger_health": 67,
         "incumbent_setup_score": 51,
-        "challenger_setup_score": 53
+        "challenger_setup_score": 36
       }
     }
   }

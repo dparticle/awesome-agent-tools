@@ -6,9 +6,9 @@
   "url": "https://github.com/yc-software/qm",
   "description": "Multiplayer agent harness for teams",
   "homepage": "https://labs.ycombinator.com/qm",
-  "stars": 16106,
-  "forks": 2005,
-  "open_issues": 1108,
+  "stars": 16158,
+  "forks": 2013,
+  "open_issues": 1132,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -18,33 +18,33 @@
     "qm"
   ],
   "created_at": "2026-07-29T20:03:08Z",
-  "updated_at": "2026-11-30T15:20:01Z",
-  "pushed_at": "2026-11-30T14:25:34Z",
+  "updated_at": "2026-12-01T20:17:37Z",
+  "pushed_at": "2026-12-01T22:36:47Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 123,
+  "age_days": 125,
   "days_since_push": 0,
-  "health_score": 68,
+  "health_score": 70,
   "health_components": {
-    "popularity": 84.1,
-    "momentum": 53.0,
+    "popularity": 84.2,
+    "momentum": 60.7,
     "maintenance": 100.0,
     "documentation": 54.0,
     "accessibility": 28.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 318,
+    "stars_gained": 364,
     "days_span": 5,
-    "stars_per_day": 63.6,
-    "lifetime_stars_per_day": 130.94,
+    "stars_per_day": 72.8,
+    "lifetime_stars_per_day": 129.26,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "yc-software/qm",
-    "readme_chars": 13750,
+    "readme_chars": 13776,
     "capabilities": [
       "worktree-isolation",
       "model-routing",
@@ -130,7 +130,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.873
+      "external_link_ratio": 0.871
     },
     "highlights": [
       "Shared skills. Skills are scope-owned and shareable by grant, with admin-gated",
@@ -147,10 +147,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:27:54+00:00",
+  "fetched_at": "2026-12-01T22:38:56+00:00",
   "categories": [
     "desktop-ui",
-    "security",
+    "sessions-notifications",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",
@@ -181,14 +181,14 @@
         "team-collaboration",
         "worktree-isolation"
       ],
-      "star_ratio": 7.351,
-      "momentum_ratio": 4.591,
+      "star_ratio": 7.347,
+      "momentum_ratio": 3.986,
       "setup_delta": -27,
-      "dominance": 0.989,
+      "dominance": 0.972,
       "reasons": [
         "covers 100% of capabilities (10/10)",
-        "7.35x the stars (118,398 vs 16,106)",
-        "4.59x the star velocity (292.0/day vs 63.6/day)",
+        "7.35x the stars (118,705 vs 16,158)",
+        "3.99x the star velocity (290.2/day vs 72.8/day)",
         "no harder to set up (45 vs 72 friction)"
       ],
       "reasons_zh": [],
@@ -224,7 +224,7 @@
           "usage-analytics",
           "worktree-isolation"
         ],
-        "incumbent_health": 68,
+        "incumbent_health": 70,
         "challenger_health": 89,
         "incumbent_setup_score": 72,
         "challenger_setup_score": 45

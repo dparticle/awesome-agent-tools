@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 6,290 |
-| Star velocity | 42.4/day (history basis, 5d span) |
-| Health score | 67/100 |
+| Stars | 6,001 |
+| Star velocity | 4.3/day (history basis, 7d span) |
+| Health score | 59/100 |
 | Documentation | 71/100 |
-| Tier | ✅ Recommended |
+| Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | NOASSERTION |
 | Language | Go |
 | Created | 2026-07-28 |
-| Last push | 2026-11-30 (0 days ago) |
-| Analyzed README | 23,162 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-01 (0 days ago) |
+| Analyzed README | 23,571 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -55,8 +55,6 @@
 > retry a failed step, or rerun from any node.
 
 ### Self-hostable
-
-> LOOPs · Features · Local (Legacy) · FAQ · Docs https://github.com/user-attachments/assets/8af401d9-1aae-427c-b4bc-455c12d17beb 80-second product tour (1080p, with sound).
 
 ### Notifications
 
@@ -102,8 +100,8 @@ Score **71/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 76.0 |
-| momentum | 35.3 |
+| popularity | 75.6 |
+| momentum | 3.6 |
 | maintenance | 100.0 |
 | documentation | 71.0 |
 | accessibility | 45.0 |

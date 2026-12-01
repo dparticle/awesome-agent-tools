@@ -6,9 +6,9 @@
   "url": "https://github.com/career-ops-hq/career-ops",
   "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
   "homepage": "https://career-ops.org",
-  "stars": 85688,
-  "forks": 15651,
-  "open_issues": 464,
+  "stars": 85944,
+  "forks": 15693,
+  "open_issues": 468,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "resume"
   ],
   "created_at": "2026-04-04T18:21:18Z",
-  "updated_at": "2026-11-30T15:25:50Z",
-  "pushed_at": "2026-11-30T15:25:03Z",
+  "updated_at": "2026-12-01T22:36:51Z",
+  "pushed_at": "2026-12-01T16:31:36Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 239,
+  "age_days": 241,
   "days_since_push": 0,
   "health_score": 90,
   "health_components": {
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 935,
+    "stars_gained": 971,
     "days_span": 5,
-    "stars_per_day": 187.0,
-    "lifetime_stars_per_day": 358.53,
+    "stars_per_day": 194.2,
+    "lifetime_stars_per_day": 356.61,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -157,16 +157,70 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:28:18+00:00",
+  "fetched_at": "2026-12-01T22:39:18+00:00",
   "categories": [
     "model-routing-2"
   ],
   "primary_category": "model-routing-2",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by nexu-io/open-design: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 nexu-io/open-design 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "nexu-io/open-design",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "career-ops-hq/career-ops",
+      "challenger": "nexu-io/open-design",
+      "incumbent_name": "career-ops-hq/career-ops",
+      "challenger_name": "nexu-io/open-design",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "api-gateway",
+        "cross-agent-support",
+        "gui-desktop",
+        "model-routing",
+        "skills-plugins"
+      ],
+      "star_ratio": 1.287,
+      "momentum_ratio": 1.001,
+      "setup_delta": -14,
+      "dominance": 0.608,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "1.29x the stars (110,591 vs 85,944)",
+        "1.00x the star velocity (194.4/day vs 194.2/day)",
+        "no harder to set up (29 vs 43 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "api-gateway",
+          "cross-agent-support",
+          "gui-desktop",
+          "model-routing",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "mobile-access",
+          "model-routing",
+          "quota-distribution",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins"
+        ],
+        "incumbent_health": 90,
+        "challenger_health": 95,
+        "incumbent_setup_score": 43,
+        "challenger_setup_score": 29
+      }
+    }
   }
 }

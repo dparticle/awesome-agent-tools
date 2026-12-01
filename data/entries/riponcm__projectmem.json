@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "full_name": "riponcm/projectmem",
+  "name": "projectmem",
+  "owner": "riponcm",
+  "url": "https://github.com/riponcm/projectmem",
+  "description": "Open-source persistent memory for AI coding agents. This Coding agents memory will records issues, attempts, fixes and decisions, then warns your agent before it repeats an approach that already failed. Native MCP server for Claude Code, Cursor, Antigravity and Codex. 100% local",
+  "homepage": "https://www.projectmem.dev",
+  "stars": 886,
+  "forks": 54,
+  "open_issues": 1,
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "agent-memory",
+    "agentic-ai",
+    "agenticmemory",
+    "ai-agents",
+    "ai-memory",
+    "ai-tools",
+    "claude-code",
+    "coding-agents-memory",
+    "coding-assistant",
+    "coding-memory",
+    "developer-tools",
+    "graphify",
+    "knowledge-graph",
+    "mcp-server",
+    "mem0-alternative",
+    "memory",
+    "memory-layer",
+    "persistent-memory",
+    "projectmem"
+  ],
+  "created_at": "2026-05-09T20:28:36Z",
+  "updated_at": "2026-12-01T20:49:00Z",
+  "pushed_at": "2026-11-28T08:12:13Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 206,
+  "days_since_push": 3,
+  "health_score": 60,
+  "health_components": {
+    "popularity": 58.9,
+    "momentum": 3.6,
+    "maintenance": 100.0,
+    "documentation": 68.0,
+    "accessibility": 100.0
+  },
+  "tier": "notable",
+  "momentum": {
+    "stars_gained": 886,
+    "days_span": 206,
+    "stars_per_day": 4.3,
+    "lifetime_stars_per_day": 4.3,
+    "basis": "lifetime",
+    "is_fast_riser": false
+  },
+  "analysis": {
+    "full_name": "riponcm/projectmem",
+    "readme_chars": 33289,
+    "capabilities": [
+      "usage-analytics",
+      "memory-context",
+      "agent-runtime",
+      "mcp-support",
+      "gui-desktop",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "usage-analytics": "ooks, or the edit hook for an agent",
+      "memory-context": "es the Memory-as-Governance framing, memory that acts on the",
+      "agent-runtime": "projectmem: memory for AI coding agents",
+      "mcp-support": "it hook that shows a file's lessons before",
+      "gui-desktop": "x also the edit hook that shows a file's lessons before",
+      "cross-agent-support": "Mentions Claude Code, Codex, Cursor"
+    },
+    "capability_hits": {
+      "usage-analytics": 1,
+      "memory-context": 1,
+      "agent-runtime": 5,
+      "mcp-support": 21,
+      "gui-desktop": 1,
+      "cross-agent-support": 3
+    },
+    "friction": {
+      "level": "turnkey",
+      "score": 8,
+      "out_of_the_box": true,
+      "non_programmer_friendly": true,
+      "easy_signals": [
+        "pip install"
+      ],
+      "hard_signals": [],
+      "config_signals": [
+        "config.json/yaml/toml"
+      ],
+      "friendliness_signals": [
+        "one-click setup",
+        "GUI application"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "note_en": "Turnkey. install via pip install; configure config.json/yaml/toml; one-click setup",
+      "note_zh": "开箱即用。可通过 pip install 安装；需配置 config.json/yaml/toml；one-click setup"
+    },
+    "doc_score": 68,
+    "doc_signals": [
+      "contains code blocks",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "documents configuration",
+      "has troubleshooting/FAQ",
+      "has contribution guidance",
+      "mentions licensing",
+      "documents changes",
+      "reports benchmarks",
+      "explains architecture",
+      "long, detailed README"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Cursor"
+    ],
+    "summary_en": "one command connects your AI client, and pjm import brings your history over from agentmemory or mem0.",
+    "summary_zh": "",
+    "install_hint": "pipx install projectmem          # or: pip install projectmem",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.811
+    },
+    "highlights": [
+      "Small at session start: about 3,700 to 7,600 tokens, measured on nine real",
+      "Refresh tokens rotate per user and are never shared (2026-11-28)",
+      "Open source: MIT licence, Python 3.10+, macOS, Linux and Windows.",
+      "One MCP server for every project: 19 tools, set up once per client with"
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-01T22:39:53+00:00",
+  "categories": [
+    "desktop-ui",
+    "sessions-memory"
+  ],
+  "primary_category": "sessions-memory",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

@@ -28,8 +28,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 285,
-  "days_since_push": 63,
+  "age_days": 287,
+  "days_since_push": 65,
   "health_score": 44,
   "health_components": {
     "popularity": 51.7,
@@ -43,7 +43,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 1.35,
+    "lifetime_stars_per_day": 1.34,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -136,7 +136,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:29:25+00:00",
+  "fetched_at": "2026-12-01T22:40:14+00:00",
   "categories": [
     "failover",
     "parallelism"
@@ -164,14 +164,14 @@
         "parallel-execution",
         "worktree-isolation"
       ],
-      "star_ratio": 90.062,
-      "momentum_ratio": 336.0,
+      "star_ratio": 90.133,
+      "momentum_ratio": 368.0,
       "setup_delta": -70,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "90.06x the stars (34,584 vs 384)",
-        "336.00x the star velocity (16.8/day vs 0.0/day)",
+        "90.13x the stars (34,611 vs 384)",
+        "368.00x the star velocity (18.4/day vs 0.0/day)",
         "no harder to set up (2 vs 72 friction)"
       ],
       "reasons_zh": [],

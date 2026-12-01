@@ -6,9 +6,9 @@
   "url": "https://github.com/Gentleman-Programming/gentle-shell",
   "description": "Gentle Shell is a Pi-native workspace for AI-assisted development, bringing parallel coding agents, live tasks, Git diffs, persistent memory, and permission controls into one terminal interface. Powered by Gentle AI and Organic Driven Development (ODD).",
   "homepage": "https://gentle-ai.gentlemanprogramming.com/",
-  "stars": 3079,
-  "forks": 319,
-  "open_issues": 391,
+  "stars": 3118,
+  "forks": 321,
+  "open_issues": 384,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "tdd"
   ],
   "created_at": "2026-05-10T10:11:33Z",
-  "updated_at": "2026-11-30T14:07:21Z",
-  "pushed_at": "2026-11-30T10:11:48Z",
+  "updated_at": "2026-12-01T20:56:42Z",
+  "pushed_at": "2026-12-01T18:40:39Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 204,
+  "age_days": 205,
   "days_since_push": 0,
   "health_score": 64,
   "health_components": {
-    "popularity": 69.8,
-    "momentum": 18.8,
+    "popularity": 69.9,
+    "momentum": 19.8,
     "maintenance": 100.0,
     "documentation": 67.0,
     "accessibility": 78.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 113,
+    "stars_gained": 119,
     "days_span": 5,
-    "stars_per_day": 22.6,
-    "lifetime_stars_per_day": 15.09,
+    "stars_per_day": 23.8,
+    "lifetime_stars_per_day": 15.21,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "Gentleman-Programming/gentle-shell",
-    "readme_chars": 67719,
+    "readme_chars": 71190,
     "capabilities": [
       "auto-failover",
       "remote-control",
@@ -79,7 +79,7 @@
     "capability_evidence": {
       "auto-failover": "n header on top of the conversation column (top), below the input, or split into a title row and a bottom status bar (split; Gentle Shell versions older than this one reject a file that stores it and fall back to the de…",
       "remote-control": "ne reject a file that has it and fall back to the defaults, and a Power user setup saved before it (no Stats) now reads as Neutral, so pick Power user again.",
-      "multi-agent-orchestration": "### gentle-shell — Your coding agent, in the workspace you lead",
+      "multi-agent-orchestration": "Understanding that outgrows one inline batch (about 3 calls and 10k tokens) gets one read-only explorer; two or more independent units of behavior, each big enough to outweigh a subagent's start-up and with disjoint edi…",
       "parallel-execution": "a floor's permissions applies at once; raising them asks for confirmation in that session's terminal.",
       "worktree-isolation": "in every worktree to find out what your agents left behind.",
       "model-routing": "ive transport preference when an acknowledged individual or grouped capture executes.",
@@ -87,14 +87,14 @@
       "skills-plugins": "Native authority architecture Ownership boundaries and review architecture.",
       "agent-runtime": "Website &nbsp;·&nbsp; Quickstart &nbsp;·&nbsp; Docs &nbsp;·&nbsp; Wiki Your terminal can run an agent.",
       "mcp-support": "inspect at most two complete files (inspection limits).",
-      "gui-desktop": "nd the standard C:\\Windows root and otherwise falls back to the trusted Linux CLI before any playback.",
+      "gui-desktop": "ile the sidebar tracks the files and changes.",
       "notifications": "r cancel with any other key; Esc returns without applying a preview.",
       "voice-input": "le:music [mood] opens the gentle-stream player full screen; b returns to Pi with the music playing."
     },
     "capability_hits": {
       "auto-failover": 3,
       "remote-control": 1,
-      "multi-agent-orchestration": 6,
+      "multi-agent-orchestration": 7,
       "parallel-execution": 1,
       "worktree-isolation": 2,
       "model-routing": 1,
@@ -102,7 +102,7 @@
       "skills-plugins": 1,
       "agent-runtime": 3,
       "mcp-support": 2,
-      "gui-desktop": 2,
+      "gui-desktop": 3,
       "notifications": 5,
       "voice-input": 1
     },
@@ -161,7 +161,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.281
+      "external_link_ratio": 0.337
     },
     "highlights": [
       "Usage panel: /gentle:usage ( Alt+U ) shows NaN's per-model token quota, not your credit balance, which NaN API keys cannot read.",
@@ -178,13 +178,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:28:37+00:00",
+  "fetched_at": "2026-12-01T22:39:36+00:00",
   "categories": [
-    "failover",
     "failover-2",
-    "parallelism"
+    "parallelism",
+    "voice"
   ],
-  "primary_category": "failover-2",
+  "primary_category": "voice",
   "lifecycle": {
     "state": "active",
     "note_en": "",

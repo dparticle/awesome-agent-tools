@@ -6,9 +6,9 @@
   "url": "https://github.com/nexu-io/open-design",
   "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
   "homepage": "https://open-design.ai",
-  "stars": 110344,
-  "forks": 12446,
-  "open_issues": 1485,
+  "stars": 110591,
+  "forks": 12467,
+  "open_issues": 1504,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,12 +34,12 @@
     "vibe-coding"
   ],
   "created_at": "2026-04-28T04:25:20Z",
-  "updated_at": "2026-11-30T15:24:53Z",
-  "pushed_at": "2026-11-30T03:46:47Z",
+  "updated_at": "2026-12-01T22:27:47Z",
+  "pushed_at": "2026-12-01T18:15:37Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 216,
+  "age_days": 217,
   "days_since_push": 0,
   "health_score": 95,
   "health_components": {
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 903,
+    "stars_gained": 972,
     "days_span": 5,
-    "stars_per_day": 180.6,
-    "lifetime_stars_per_day": 510.85,
+    "stars_per_day": 194.4,
+    "lifetime_stars_per_day": 509.64,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -185,11 +185,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-11-30T15:28:16+00:00",
+  "fetched_at": "2026-12-01T22:39:15+00:00",
   "categories": [
     "desktop-ui",
-    "mcp",
-    "model-routing-2"
+    "model-routing-2",
+    "sessions"
   ],
   "primary_category": "model-routing-2",
   "lifecycle": {
