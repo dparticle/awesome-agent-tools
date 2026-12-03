@@ -6,9 +6,9 @@
   "url": "https://github.com/yc-software/qm",
   "description": "Multiplayer agent harness for teams",
   "homepage": "https://labs.ycombinator.com/qm",
-  "stars": 16158,
-  "forks": 2013,
-  "open_issues": 1132,
+  "stars": 16188,
+  "forks": 2016,
+  "open_issues": 1138,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -18,33 +18,33 @@
     "qm"
   ],
   "created_at": "2026-07-29T20:03:08Z",
-  "updated_at": "2026-12-01T20:17:37Z",
-  "pushed_at": "2026-12-01T22:36:47Z",
+  "updated_at": "2026-12-03T03:49:23Z",
+  "pushed_at": "2026-12-03T03:44:14Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 125,
+  "age_days": 126,
   "days_since_push": 0,
-  "health_score": 70,
+  "health_score": 71,
   "health_components": {
     "popularity": 84.2,
-    "momentum": 60.7,
+    "momentum": 63.3,
     "maintenance": 100.0,
     "documentation": 54.0,
     "accessibility": 28.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 364,
+    "stars_gained": 380,
     "days_span": 5,
-    "stars_per_day": 72.8,
-    "lifetime_stars_per_day": 129.26,
+    "stars_per_day": 76.0,
+    "lifetime_stars_per_day": 128.48,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "yc-software/qm",
-    "readme_chars": 13776,
+    "readme_chars": 14211,
     "capabilities": [
       "worktree-isolation",
       "model-routing",
@@ -130,7 +130,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.871
+      "external_link_ratio": 0.844
     },
     "highlights": [
       "Shared skills. Skills are scope-owned and shareable by grant, with admin-gated",
@@ -147,88 +147,18 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:38:56+00:00",
+  "fetched_at": "2026-12-03T03:50:14+00:00",
   "categories": [
     "desktop-ui",
-    "sessions-notifications",
+    "failover-2",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by paperclipai/paperclip: covers 100% of capabilities (10/10).",
-    "note_zh": "已被 paperclipai/paperclip 取代：covers 100% of capabilities (10/10)。",
-    "superseded_by": "paperclipai/paperclip",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "yc-software/qm",
-      "challenger": "paperclipai/paperclip",
-      "incumbent_name": "yc-software/qm",
-      "challenger_name": "paperclipai/paperclip",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "gui-desktop",
-        "model-routing",
-        "notifications",
-        "security-isolation",
-        "session-persistence",
-        "skills-plugins",
-        "team-collaboration",
-        "worktree-isolation"
-      ],
-      "star_ratio": 7.347,
-      "momentum_ratio": 3.986,
-      "setup_delta": -27,
-      "dominance": 0.972,
-      "reasons": [
-        "covers 100% of capabilities (10/10)",
-        "7.35x the stars (118,705 vs 16,158)",
-        "3.99x the star velocity (290.2/day vs 72.8/day)",
-        "no harder to set up (45 vs 72 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "model-routing",
-          "notifications",
-          "security-isolation",
-          "session-persistence",
-          "skills-plugins",
-          "team-collaboration",
-          "worktree-isolation"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "remote-control",
-          "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
-          "team-collaboration",
-          "usage-analytics",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 70,
-        "challenger_health": 89,
-        "incumbent_setup_score": 72,
-        "challenger_setup_score": 45
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

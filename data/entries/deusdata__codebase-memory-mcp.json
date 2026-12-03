@@ -6,9 +6,9 @@
   "url": "https://github.com/DeusData/codebase-memory-mcp",
   "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
   "homepage": "https://deusdata.github.io/codebase-memory-mcp/",
-  "stars": 49454,
-  "forks": 4155,
-  "open_issues": 584,
+  "stars": 49532,
+  "forks": 4164,
+  "open_issues": 593,
   "language": "C",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "windsurf"
   ],
   "created_at": "2026-02-24T22:01:00Z",
-  "updated_at": "2026-12-01T22:34:11Z",
-  "pushed_at": "2026-11-29T05:14:35Z",
+  "updated_at": "2026-12-03T03:41:38Z",
+  "pushed_at": "2026-12-03T02:46:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 280,
-  "days_since_push": 2,
+  "age_days": 281,
+  "days_since_push": 0,
   "health_score": 73,
   "health_components": {
     "popularity": 93.9,
-    "momentum": 43.0,
+    "momentum": 43.2,
     "maintenance": 100.0,
     "documentation": 76.0,
     "accessibility": 36.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 258,
+    "stars_gained": 259,
     "days_span": 5,
-    "stars_per_day": 51.6,
-    "lifetime_stars_per_day": 176.62,
+    "stars_per_day": 51.8,
+    "lifetime_stars_per_day": 176.27,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "DeusData/codebase-memory-mcp",
-    "readme_chars": 122010,
+    "readme_chars": 122140,
     "capabilities": [
       "multi-account-switching",
       "auto-failover",
@@ -171,13 +171,13 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.279
+      "external_link_ratio": 0.278
     },
     "highlights": [
       "Choose a local model. The default Qwen2.5 Coder 0.5B downloads about 567 MB; Qwen3 0.6B, LFM2.5 1.2B and Qwen3.5 2B are larger options. All need WebGPU with shader-f16 support.",
       "Format: SQLite database, indexes stripped, VACUUM INTO compacted, then zstd 1.5.7 compressed (8 to 13:1 ratio typical)",
-      "Scout (Tier 1): about 3 to 4 narrow calls for fast positive, provisional discovery; no absence, exhaustive-impact, or dead-code claims.",
-      "SEMANTICALLY_RELATED (vocabulary-mismatch, same-language, score ≥ 0.80)"
+      "grpc-gateway: an rpc's google.api.http binding becomes the HTTP Route it handles, so HTTP clients of the gateway match it",
+      "Scout (Tier 1): about 3 to 4 narrow calls for fast positive, provisional discovery; no absence, exhaustive-impact, or dead-code claims."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -188,13 +188,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:39:24+00:00",
+  "fetched_at": "2026-12-03T03:50:49+00:00",
   "categories": [
     "failover",
     "parallelism",
     "sessions-memory"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

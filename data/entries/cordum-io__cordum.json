@@ -6,7 +6,7 @@
   "url": "https://github.com/cordum-io/cordum",
   "description": "The action firewall for AI agents. Enforce policy and human approval before risky tool calls, shell commands, workflows, and production changes, with auditable evidence.",
   "homepage": "",
-  "stars": 500,
+  "stars": 501,
   "forks": 34,
   "open_issues": 17,
   "language": "Go",
@@ -34,28 +34,28 @@
     "workflow-engine"
   ],
   "created_at": "2026-01-11T16:56:02Z",
-  "updated_at": "2026-11-28T11:39:30Z",
+  "updated_at": "2026-12-01T23:22:46Z",
   "pushed_at": "2026-12-01T16:59:08Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 324,
-  "days_since_push": 0,
+  "age_days": 325,
+  "days_since_push": 1,
   "health_score": 52,
   "health_components": {
     "popularity": 54.0,
-    "momentum": 1.3,
+    "momentum": 0.2,
     "maintenance": 100.0,
     "documentation": 81.0,
     "accessibility": 30.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 500,
-    "days_span": 324,
-    "stars_per_day": 1.54,
+    "stars_gained": 1,
+    "days_span": 5,
+    "stars_per_day": 0.2,
     "lifetime_stars_per_day": 1.54,
-    "basis": "lifetime",
+    "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
@@ -168,9 +168,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:40:05+00:00",
+  "fetched_at": "2026-12-03T03:51:42+00:00",
   "categories": [
-    "parallelism",
+    "billing-2",
     "sessions-notifications",
     "teams-self-hosting"
   ],

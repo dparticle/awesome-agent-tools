@@ -7,8 +7,8 @@
   "description": "Caveman Code: Desktop, CLI (@caveman-ai/code), Web, and Mobile coding agent built on Harness v4.",
   "homepage": "https://caveman.so",
   "stars": 963,
-  "forks": 112,
-  "open_issues": 25,
+  "forks": 114,
+  "open_issues": 26,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [],
@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 237,
-  "days_since_push": 1,
+  "age_days": 238,
+  "days_since_push": 2,
   "health_score": 54,
   "health_components": {
     "popularity": 59.7,
@@ -33,7 +33,7 @@
     "stars_gained": 3,
     "days_span": 5,
     "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 4.06,
+    "lifetime_stars_per_day": 4.05,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -128,7 +128,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:39:51+00:00",
+  "fetched_at": "2026-12-03T03:51:24+00:00",
   "categories": [
     "desktop-ui",
     "mobile",
@@ -159,14 +159,14 @@
         "parallel-execution",
         "worktree-isolation"
       ],
-      "star_ratio": 27.607,
-      "momentum_ratio": 319.0,
+      "star_ratio": 27.838,
+      "momentum_ratio": 243.667,
       "setup_delta": -3,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "27.61x the stars (26,586 vs 963)",
-        "319.00x the star velocity (191.4/day vs 0.6/day)",
+        "27.84x the stars (26,808 vs 963)",
+        "243.67x the star velocity (146.2/day vs 0.6/day)",
         "no harder to set up (24 vs 27 friction)"
       ],
       "reasons_zh": [],

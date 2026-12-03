@@ -8,32 +8,32 @@
   "homepage": "https://dark-factory.techmeat.dev",
   "stars": 637,
   "forks": 88,
-  "open_issues": 3,
+  "open_issues": 2,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
   "created_at": "2026-05-06T07:40:41Z",
   "updated_at": "2026-12-01T21:00:33Z",
-  "pushed_at": "2026-12-01T22:14:53Z",
+  "pushed_at": "2026-12-02T06:36:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 209,
+  "age_days": 210,
   "days_since_push": 0,
   "health_score": 51,
   "health_components": {
     "popularity": 56.1,
-    "momentum": 2.0,
+    "momentum": 1.0,
     "maintenance": 100.0,
     "documentation": 42.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 12,
+    "stars_gained": 6,
     "days_span": 5,
-    "stars_per_day": 2.4,
-    "lifetime_stars_per_day": 3.05,
+    "stars_per_day": 1.2,
+    "lifetime_stars_per_day": 3.03,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -105,12 +105,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:39:59+00:00",
+  "fetched_at": "2026-12-03T03:51:33+00:00",
   "categories": [
-    "desktop-ui",
-    "sessions-memory"
+    "billing-2"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "billing-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

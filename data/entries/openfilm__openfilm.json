@@ -6,9 +6,9 @@
   "url": "https://github.com/openfilm/openfilm",
   "description": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
   "homepage": "https://openfilm.dev",
-  "stars": 10061,
-  "forks": 1000,
-  "open_issues": 16,
+  "stars": 10191,
+  "forks": 1016,
+  "open_issues": 13,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -22,27 +22,27 @@
     "video-editor"
   ],
   "created_at": "2026-10-04T09:29:07Z",
-  "updated_at": "2026-12-01T21:59:27Z",
-  "pushed_at": "2026-12-01T01:05:20Z",
+  "updated_at": "2026-12-03T03:42:08Z",
+  "pushed_at": "2026-12-03T01:26:52Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 58,
+  "age_days": 59,
   "days_since_push": 0,
-  "health_score": 85,
+  "health_score": 83,
   "health_components": {
-    "popularity": 80.1,
-    "momentum": 96.0,
+    "popularity": 80.2,
+    "momentum": 86.2,
     "maintenance": 100.0,
     "documentation": 47.0,
     "accessibility": 100.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 576,
+    "stars_gained": 517,
     "days_span": 5,
-    "stars_per_day": 115.2,
-    "lifetime_stars_per_day": 173.47,
+    "stars_per_day": 103.4,
+    "lifetime_stars_per_day": 172.73,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -130,12 +130,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:39:01+00:00",
+  "fetched_at": "2026-12-03T03:50:21+00:00",
   "categories": [
     "desktop-ui",
-    "failover"
+    "failover-2"
   ],
-  "primary_category": "failover",
+  "primary_category": "failover-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

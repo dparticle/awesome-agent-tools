@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 429 |
-| Star velocity | 0.0/day (history basis, 5d span) |
+| Stars | 428 |
+| Star velocity | 0.0/day (history basis, 11d span) |
 | Health score | 52/100 |
 | Documentation | 69/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | Apache-2.0 |
 | Language | JavaScript |
 | Created | 2026-08-16 |
-| Last push | 2026-10-14 (48 days ago) |
+| Last push | 2026-10-14 (49 days ago) |
 | Analyzed README | 14,672 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain)** — Superseded by huytieu/COG-second-brain: covers 100% of capabilities (4/4).

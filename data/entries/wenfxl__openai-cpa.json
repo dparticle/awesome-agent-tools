@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 253,
-  "days_since_push": 14,
+  "age_days": 254,
+  "days_since_push": 15,
   "health_score": 52,
   "health_components": {
     "popularity": 62.9,
@@ -33,7 +33,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 5.55,
+    "lifetime_stars_per_day": 5.53,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -131,7 +131,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:39:44+00:00",
+  "fetched_at": "2026-12-03T03:51:16+00:00",
   "categories": [
     "failover",
     "sessions-notifications"

@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 258,
-  "days_since_push": 10,
+  "age_days": 259,
+  "days_since_push": 11,
   "health_score": 53,
   "health_components": {
     "popularity": 51.9,
@@ -163,13 +163,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:40:13+00:00",
+  "fetched_at": "2026-12-03T03:51:54+00:00",
   "categories": [
+    "billing-2",
     "desktop-ui",
-    "failover",
-    "sessions-memory"
+    "failover"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "billing-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

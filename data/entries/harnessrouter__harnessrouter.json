@@ -6,9 +6,9 @@
   "url": "https://github.com/HarnessRouter/harnessrouter",
   "description": "HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Run Codex, Claude Code, Hermes, PI, DSH, and more through one API, with sessions, streaming, files, cancellation, and failure handling. Implements the Unified Harness Protocol (UHP), an open standard. Your keys, your infrastructure.",
   "homepage": "https://harnessrouter.ai/",
-  "stars": 4622,
-  "forks": 512,
-  "open_issues": 25,
+  "stars": 4634,
+  "forks": 516,
+  "open_issues": 27,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,27 +34,27 @@
     "unified-interface"
   ],
   "created_at": "2026-08-09T20:19:14Z",
-  "updated_at": "2026-12-01T20:00:23Z",
-  "pushed_at": "2026-12-01T22:04:58Z",
+  "updated_at": "2026-12-03T03:44:55Z",
+  "pushed_at": "2026-12-03T01:08:06Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 114,
+  "age_days": 115,
   "days_since_push": 0,
-  "health_score": 59,
+  "health_score": 58,
   "health_components": {
     "popularity": 73.3,
-    "momentum": 13.8,
+    "momentum": 8.0,
     "maintenance": 100.0,
     "documentation": 64.0,
     "accessibility": 43.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 83,
+    "stars_gained": 48,
     "days_span": 5,
-    "stars_per_day": 16.6,
-    "lifetime_stars_per_day": 40.54,
+    "stars_per_day": 9.6,
+    "lifetime_stars_per_day": 40.3,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -155,11 +155,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:39:09+00:00",
+  "fetched_at": "2026-12-03T03:50:30+00:00",
   "categories": [
+    "failover",
     "providers-2",
-    "sessions",
-    "sessions-memory"
+    "sessions"
   ],
   "primary_category": "providers-2",
   "lifecycle": {

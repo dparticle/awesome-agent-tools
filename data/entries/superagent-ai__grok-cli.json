@@ -6,7 +6,7 @@
   "url": "https://github.com/superagent-ai/grok-cli",
   "description": "An open-source coding agent for the Grok API",
   "homepage": "",
-  "stars": 3521,
+  "stars": 3527,
   "forks": 428,
   "open_issues": 36,
   "language": "TypeScript",
@@ -21,26 +21,26 @@
     "xai"
   ],
   "created_at": "2025-07-14T07:57:39Z",
-  "updated_at": "2026-12-01T09:17:36Z",
+  "updated_at": "2026-12-02T18:19:09Z",
   "pushed_at": "2026-07-06T14:05:33Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 505,
-  "days_since_push": 148,
+  "age_days": 506,
+  "days_since_push": 149,
   "health_score": 51,
   "health_components": {
     "popularity": 70.9,
-    "momentum": 0.5,
+    "momentum": 1.2,
     "maintenance": 55.0,
     "documentation": 57.0,
     "accessibility": 90.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
+    "stars_gained": 7,
     "days_span": 5,
-    "stars_per_day": 0.6,
+    "stars_per_day": 1.4,
     "lifetime_stars_per_day": 6.97,
     "basis": "history",
     "is_fast_riser": false
@@ -144,11 +144,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:39:34+00:00",
+  "fetched_at": "2026-12-03T03:51:04+00:00",
   "categories": [
     "mobile",
-    "sessions-notifications",
-    "voice"
+    "parallelism",
+    "sessions-notifications"
   ],
   "primary_category": "mobile",
   "lifecycle": {

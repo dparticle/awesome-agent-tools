@@ -6,9 +6,9 @@
   "url": "https://github.com/nexu-io/opengame",
   "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
   "homepage": "",
-  "stars": 4515,
-  "forks": 694,
-  "open_issues": 104,
+  "stars": 4991,
+  "forks": 759,
+  "open_issues": 106,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,16 +34,16 @@
     "wechat-minigame"
   ],
   "created_at": "2026-11-25T10:35:45Z",
-  "updated_at": "2026-12-01T22:21:33Z",
-  "pushed_at": "2026-12-01T20:03:19Z",
+  "updated_at": "2026-12-03T03:49:17Z",
+  "pushed_at": "2026-12-03T03:48:46Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 6,
+  "age_days": 7,
   "days_since_push": 0,
   "health_score": 84,
   "health_components": {
-    "popularity": 73.1,
+    "popularity": 74.0,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 64.0,
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 4515,
-    "days_span": 6,
-    "stars_per_day": 752.5,
-    "lifetime_stars_per_day": 752.5,
+    "stars_gained": 4991,
+    "days_span": 7,
+    "stars_per_day": 713.0,
+    "lifetime_stars_per_day": 713.0,
     "basis": "lifetime",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "nexu-io/opengame",
-    "readme_chars": 48567,
+    "readme_chars": 48659,
     "capabilities": [
       "model-routing",
       "billing-metering",
@@ -141,17 +141,17 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.391
+      "external_link_ratio": 0.39
     },
     "highlights": [
+      "Automated Gameplay Trailer (openmotion_game_trailer) — Records three real 5-second headless gameplay clips at 1280×720 (or 720×1280 for portrait games), composes an editable ~19-second titl…",
       "Headless Chromium Playtesting (openmotion_game_playtest) — Drives real keyboard/mouse/touch controls across 1–4 clients, checking 3C responsiveness, 390×844 mobile layout integrity, media U…",
       "🎮 One-Click Remix & Re-style Any Game.",
-      "Automated Gameplay Trailer (openmotion_game_trailer) — Records three real 5-second headless gameplay clips at 1280×720, composes an editable ~19-second title + highlights + Play Now trailer…",
-      "Static & 50-Tick Logic Validation (openmotion_game_validate) — Verifies index.html, allowed asset/CDN policies, required deterministic exports, and runs a 50-tick smoke test (< 5 ms per tic…"
+      "Game-Only Cover Capture (openmotion_game_capture_cover) — Captures a clean 1280×720 (or 720×1280 for portrait games) PNG directly from the game canvas in isolated headless Chrome."
     ],
     "summary_zh_native": "English · 简体中文 · 日本語",
     "highlights_zh": [
-      "自动实机预告片 (openmotion_game_trailer) —— 自动录制 3 段 5 秒 1280×720 实机片段，合成约 19 秒带封面与「立即游玩」尾板的可编辑视频工程并渲染为 MP4，直接用于社媒宣发。",
+      "自动实机预告片 (openmotion_game_trailer) —— 自动录制 3 段 5 秒 1280×720（竖屏游戏 720×1280）实机片段，合成约 19 秒带封面与「立即游玩」尾板的可编辑视频工程并渲染为 MP4，直接用于社媒宣发。",
       "💰 做出你的第一款 10 万美金游戏：制作 → 验证 → 上架变现。",
       "一键 Re-style 风格化：保留已经验证过的物理手感与胜负循环，自由替换世界观、角色、美术风格与配乐——DeepSeek 等低成本模型也能稳定改出高质量成品；Claude Fable 5.2、Opus、Codex、Gemini 等顶级模型更可直接从零创作复杂 3D 游戏。",
       "无头 Chrome 真操作试玩 (openmotion_game_playtest) —— 启动 1–4 个独立浏览器客户端执行真实键鼠/触屏脚本，核验 3C 操控手感、390×844 移动端适配、生成素材加载状态，以及控制台/网络零报错。"
@@ -163,13 +163,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:39:09+00:00",
+  "fetched_at": "2026-12-03T03:50:30+00:00",
   "categories": [
-    "billing-2",
+    "billing-3",
     "desktop-ui",
     "failover-2"
   ],
-  "primary_category": "billing-2",
+  "primary_category": "billing-3",
   "lifecycle": {
     "state": "active",
     "note_en": "",

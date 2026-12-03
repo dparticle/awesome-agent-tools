@@ -6,9 +6,9 @@
   "url": "https://github.com/maximhq/bifrost",
   "description": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS.",
   "homepage": "https://www.getmaxim.ai/bifrost",
-  "stars": 10146,
-  "forks": 1684,
-  "open_issues": 1700,
+  "stars": 10172,
+  "forks": 1693,
+  "open_issues": 1719,
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [
@@ -34,27 +34,27 @@
     "semantic-cache"
   ],
   "created_at": "2025-03-19T07:21:26Z",
-  "updated_at": "2026-12-01T20:52:35Z",
-  "pushed_at": "2026-12-01T22:15:32Z",
+  "updated_at": "2026-12-03T03:47:57Z",
+  "pushed_at": "2026-12-03T01:47:37Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "dev",
-  "age_days": 622,
+  "age_days": 623,
   "days_since_push": 0,
-  "health_score": 64,
+  "health_score": 63,
   "health_components": {
     "popularity": 80.1,
-    "momentum": 16.8,
+    "momentum": 14.2,
     "maintenance": 100.0,
     "documentation": 70.0,
     "accessibility": 51.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 101,
+    "stars_gained": 85,
     "days_span": 5,
-    "stars_per_day": 20.2,
-    "lifetime_stars_per_day": 16.31,
+    "stars_per_day": 17.0,
+    "lifetime_stars_per_day": 16.33,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -156,18 +156,78 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:39:28+00:00",
+  "fetched_at": "2026-12-03T03:50:55+00:00",
   "categories": [
-    "desktop-ui",
-    "failover-2",
+    "billing-2",
+    "failover-3",
     "model-routing-2"
   ],
   "primary_category": "model-routing-2",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by farion1231/cc-switch: covers 100% of capabilities (7/7).",
+    "note_zh": "已被 farion1231/cc-switch 取代：covers 100% of capabilities (7/7)。",
+    "superseded_by": "farion1231/cc-switch",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "maximhq/bifrost",
+      "challenger": "farion1231/cc-switch",
+      "incumbent_name": "maximhq/bifrost",
+      "challenger_name": "farion1231/cc-switch",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "api-gateway",
+        "auto-failover",
+        "gui-desktop",
+        "mcp-support",
+        "model-routing",
+        "skills-plugins",
+        "usage-analytics"
+      ],
+      "star_ratio": 15.613,
+      "momentum_ratio": 12.435,
+      "setup_delta": -26,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (7/7)",
+        "15.61x the stars (158,813 vs 10,172)",
+        "12.44x the star velocity (211.4/day vs 17.0/day)",
+        "no harder to set up (23 vs 49 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "api-gateway",
+          "auto-failover",
+          "gui-desktop",
+          "mcp-support",
+          "model-routing",
+          "skills-plugins",
+          "usage-analytics"
+        ],
+        "challenger_capabilities": [
+          "api-gateway",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "model-routing",
+          "multi-account-switching",
+          "parallel-execution",
+          "provider-aggregation",
+          "session-persistence",
+          "skills-plugins",
+          "usage-analytics"
+        ],
+        "incumbent_health": 63,
+        "challenger_health": 94,
+        "incumbent_setup_score": 49,
+        "challenger_setup_score": 23
+      }
+    }
   }
 }

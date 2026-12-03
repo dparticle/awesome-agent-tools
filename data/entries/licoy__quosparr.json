@@ -34,33 +34,33 @@
     "windows"
   ],
   "created_at": "2026-06-29T00:39:56Z",
-  "updated_at": "2026-12-01T13:39:39Z",
-  "pushed_at": "2026-11-30T07:49:59Z",
+  "updated_at": "2026-12-02T13:35:17Z",
+  "pushed_at": "2026-12-02T09:28:32Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 155,
-  "days_since_push": 1,
-  "health_score": 52,
+  "age_days": 157,
+  "days_since_push": 0,
+  "health_score": 51,
   "health_components": {
     "popularity": 50.7,
-    "momentum": 0.8,
+    "momentum": 0.0,
     "maintenance": 100.0,
     "documentation": 57.0,
     "accessibility": 68.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 5,
+    "stars_gained": 0,
     "days_span": 5,
-    "stars_per_day": 1.0,
-    "lifetime_stars_per_day": 2.2,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 2.17,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "Licoy/Quosparr",
-    "readme_chars": 29452,
+    "readme_chars": 29237,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -82,19 +82,19 @@
       "memory-context": "control, build output and system files, lets you pick the skills and the target CLIs (or the shared ~/.agents/skills folder), and never overwrites a folder of the same name.",
       "skills-plugins": "- Skills page for each provider's global skills: where each one comes from, whether the CLI loads it, and which other CLIs share it; search, read SKILL.md, open its folder, turn it on or off in the CLI's own config (b",
       "mcp-support": "ows Codex, Claude, Gemini (Google Antigravity), and Grok subscription quota, reset credits, API-equivalent cost, and local sessions, with separate account management for each provider.",
-      "gui-desktop": "- Quota of the Google Antigravity clients (the new desktop App and the agy CLI): remaining share and reset time of the 5-hour and weekly windows for Gemini models and for Claude models, and of the weekly Argon window, p…",
+      "gui-desktop": "irst account when the library is empty and there is no login yet).",
       "cross-agent-support": "Mentions Claude Code, Codex, Gemini CLI"
     },
     "capability_hits": {
       "multi-account-switching": 1,
-      "quota-management": 2,
+      "quota-management": 3,
       "model-routing": 5,
       "billing-metering": 2,
       "usage-analytics": 1,
       "memory-context": 1,
       "skills-plugins": 2,
       "mcp-support": 10,
-      "gui-desktop": 4,
+      "gui-desktop": 3,
       "cross-agent-support": 3
     },
     "friction": {
@@ -156,7 +156,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.204
+      "external_link_ratio": 0.205
     },
     "highlights": [
       "Local token usage, API-equivalent cost (anthropic-builtin-2026-10-14), recent sessions, and output speed from Claude Code session logs.",
@@ -173,11 +173,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:40:16+00:00",
+  "fetched_at": "2026-12-03T03:51:57+00:00",
   "categories": [
     "billing",
     "desktop-ui",
-    "sessions-memory"
+    "failover"
   ],
   "primary_category": "billing",
   "lifecycle": {

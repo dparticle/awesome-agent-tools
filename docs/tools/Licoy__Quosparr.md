@@ -13,16 +13,16 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 341 |
-| Star velocity | 1.0/day (history basis, 5d span) |
-| Health score | 52/100 |
+| Star velocity | 0.0/day (history basis, 5d span) |
+| Health score | 51/100 |
 | Documentation | 57/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | AGPL-3.0 |
 | Language | Go |
 | Created | 2026-06-29 |
-| Last push | 2026-11-30 (1 days ago) |
-| Analyzed README | 29,452 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-02 (0 days ago) |
+| Analyzed README | 29,237 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -60,7 +60,7 @@
 
 ### GUI / desktop app
 
-> - Quota of the Google Antigravity clients (the new desktop App and the agy CLI): remaining share and reset time of the 5-hour and weekly windows for Gemini models and for Claude models, and of the weekly Argon window, p…
+> irst account when the library is empty and there is no login yet).
 
 ### Cross-agent support
 
@@ -101,7 +101,7 @@ Score **57/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 50.7 |
-| momentum | 0.8 |
+| momentum | 0.0 |
 | maintenance | 100.0 |
 | documentation | 57.0 |
 | accessibility | 68.0 |

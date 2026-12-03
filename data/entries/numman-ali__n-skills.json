@@ -6,34 +6,34 @@
   "url": "https://github.com/numman-ali/n-skills",
   "description": "Curated plugin marketplace for AI agents - works with Claude Code, Codex, and openskills",
   "homepage": "",
-  "stars": 1051,
+  "stars": 1052,
   "forks": 108,
-  "open_issues": 47,
+  "open_issues": 46,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [],
   "created_at": "2026-01-02T13:14:28Z",
-  "updated_at": "2026-11-30T12:47:08Z",
+  "updated_at": "2026-12-02T18:15:37Z",
   "pushed_at": "2026-09-12T00:25:34Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 333,
-  "days_since_push": 80,
+  "age_days": 334,
+  "days_since_push": 82,
   "health_score": 52,
   "health_components": {
     "popularity": 60.4,
-    "momentum": 0.0,
+    "momentum": 0.2,
     "maintenance": 78.0,
     "documentation": 47.0,
     "accessibility": 96.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 3.16,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 3.15,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -110,8 +110,8 @@
     },
     "highlights": [
       "Abandoned or unmaintained projects",
-      "Clean, well-documented code",
-      "Genuine utility for developers"
+      "Genuine utility for developers",
+      "Clean, well-documented code"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -122,10 +122,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:39:49+00:00",
+  "fetched_at": "2026-12-03T03:51:22+00:00",
   "categories": [
-    "desktop-ui",
-    "failover"
+    "failover",
+    "failover-2"
   ],
   "primary_category": "failover",
   "lifecycle": {

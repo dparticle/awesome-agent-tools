@@ -6,8 +6,8 @@
   "url": "https://github.com/nateherkai/scroll-craft",
   "description": "An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin.",
   "homepage": "https://github.com/nateherkai/scroll-craft",
-  "stars": 5630,
-  "forks": 791,
+  "stars": 5682,
+  "forks": 797,
   "open_issues": 33,
   "language": "JavaScript",
   "license": "MIT",
@@ -29,27 +29,27 @@
     "web-design"
   ],
   "created_at": "2026-08-22T15:25:08Z",
-  "updated_at": "2026-12-01T21:18:51Z",
+  "updated_at": "2026-12-03T03:36:54Z",
   "pushed_at": "2026-09-30T13:31:42Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 101,
-  "days_since_push": 62,
+  "age_days": 102,
+  "days_since_push": 63,
   "health_score": 58,
   "health_components": {
-    "popularity": 75.0,
-    "momentum": 22.7,
+    "popularity": 75.1,
+    "momentum": 22.3,
     "maintenance": 78.0,
     "documentation": 47.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 136,
+    "stars_gained": 134,
     "days_span": 5,
-    "stars_per_day": 27.2,
-    "lifetime_stars_per_day": 55.74,
+    "stars_per_day": 26.8,
+    "lifetime_stars_per_day": 55.71,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -128,11 +128,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:39:07+00:00",
+  "fetched_at": "2026-12-03T03:50:29+00:00",
   "categories": [
-    "failover"
+    "failover-2"
   ],
-  "primary_category": "failover",
+  "primary_category": "failover-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

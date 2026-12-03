@@ -6,9 +6,9 @@
   "url": "https://github.com/CopilotKit/OpenBot",
   "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
   "homepage": "https://open.bot",
-  "stars": 14368,
-  "forks": 1821,
-  "open_issues": 254,
+  "stars": 14551,
+  "forks": 1844,
+  "open_issues": 283,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -21,16 +21,16 @@
     "mcp"
   ],
   "created_at": "2026-08-17T00:44:59Z",
-  "updated_at": "2026-12-01T22:36:07Z",
-  "pushed_at": "2026-12-01T22:37:12Z",
+  "updated_at": "2026-12-03T03:42:08Z",
+  "pushed_at": "2026-12-03T03:47:09Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 106,
+  "age_days": 108,
   "days_since_push": 0,
   "health_score": 84,
   "health_components": {
-    "popularity": 83.1,
+    "popularity": 83.3,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 78.0,
@@ -38,16 +38,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 782,
+    "stars_gained": 693,
     "days_span": 5,
-    "stars_per_day": 156.4,
-    "lifetime_stars_per_day": 135.55,
+    "stars_per_day": 138.6,
+    "lifetime_stars_per_day": 134.73,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "CopilotKit/OpenBot",
-    "readme_chars": 56739,
+    "readme_chars": 56793,
     "capabilities": [
       "auto-failover",
       "model-routing",
@@ -60,7 +60,7 @@
       "notifications"
     ],
     "capability_evidence": {
-      "auto-failover": "ater) get responses and the rest get chat.",
+      "auto-failover": "",
       "model-routing": "",
       "api-gateway": "",
       "session-persistence": "",
@@ -146,7 +146,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.705
+      "external_link_ratio": 0.704
     },
     "highlights": [
       "Loopback by default: computers bind to 127.0.0.1 and require a per-container token, so nothing reaches a logged-in browser by knowing its port.",
@@ -163,9 +163,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:38:57+00:00",
+  "fetched_at": "2026-12-03T03:50:15+00:00",
   "categories": [
-    "model-routing-2",
+    "billing-2",
     "sessions",
     "teams-self-hosting"
   ],
@@ -196,14 +196,14 @@
         "self-hosted",
         "session-persistence"
       ],
-      "star_ratio": 21.889,
-      "momentum_ratio": 4.399,
+      "star_ratio": 21.675,
+      "momentum_ratio": 4.68,
       "setup_delta": -7,
-      "dominance": 0.984,
+      "dominance": 0.992,
       "reasons": [
         "covers 100% of capabilities (9/9)",
-        "21.89x the stars (314,497 vs 14,368)",
-        "4.40x the star velocity (688.0/day vs 156.4/day)",
+        "21.68x the stars (315,394 vs 14,551)",
+        "4.68x the star velocity (648.6/day vs 138.6/day)",
         "no harder to set up (57 vs 64 friction)"
       ],
       "reasons_zh": [],

@@ -7,7 +7,7 @@
   "description": "The QuickBooks MCP Server lets AI assistants access QuickBooks data via a standard interface. It uses the Model Context Protocol to expose QBO features as callable tools, enabling developers to build AI apps that fetch real-time QBO data through MCP.",
   "homepage": "",
   "stars": 463,
-  "forks": 269,
+  "forks": 270,
   "open_issues": 47,
   "language": "TypeScript",
   "license": "Apache-2.0",
@@ -18,21 +18,21 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 421,
-  "days_since_push": 77,
+  "age_days": 422,
+  "days_since_push": 78,
   "health_score": 43,
   "health_components": {
     "popularity": 53.3,
-    "momentum": 0.3,
+    "momentum": 0.2,
     "maintenance": 78.0,
     "documentation": 63.0,
     "accessibility": 22.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.4,
+    "stars_per_day": 0.2,
     "lifetime_stars_per_day": 1.1,
     "basis": "history",
     "is_fast_riser": false
@@ -116,11 +116,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:40:08+00:00",
+  "fetched_at": "2026-12-03T03:51:47+00:00",
   "categories": [
-    "billing-2"
+    "billing-3"
   ],
-  "primary_category": "billing-2",
+  "primary_category": "billing-3",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -6,7 +6,7 @@
   "url": "https://github.com/Othmane-Khadri/YALC-the-GTM-operating-system",
   "description": "YALC 1.0, the open-source Clay alternative. MIT, CLI-first, self-hosted, runs in Claude Code. Yalc today is an intelligent orchestration layer that runs pre configured GTM agents on your existing tech stack (CRM, sequencer and call recorder) → yalc.ai",
   "homepage": "https://www.yalc.ai",
-  "stars": 333,
+  "stars": 334,
   "forks": 90,
   "open_issues": 10,
   "language": "TypeScript",
@@ -22,16 +22,16 @@
     "typescript"
   ],
   "created_at": "2026-01-04T10:21:22Z",
-  "updated_at": "2026-12-01T05:58:02Z",
+  "updated_at": "2026-12-02T09:19:25Z",
   "pushed_at": "2026-08-20T16:57:19Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 331,
-  "days_since_push": 103,
+  "age_days": 332,
+  "days_since_push": 104,
   "health_score": 41,
   "health_components": {
-    "popularity": 50.4,
+    "popularity": 50.5,
     "momentum": 0.3,
     "maintenance": 55.0,
     "documentation": 73.0,
@@ -131,8 +131,8 @@
     },
     "highlights": [
       "Rate limiting — DB-backed token bucket on all external sends",
-      "Background agents — launchd-integrated for automated campaign tracking",
       "Swappable email providers — Instantly built in, plus drop-in MCP templates for Brevo, Mailgun, and SendGrid (provider:add --mcp then email:send --provider )",
+      "Background agents — launchd-integrated for automated campaign tracking",
       "Statistical significance — chi-squared testing to pick variant winners"
     ],
     "summary_zh_native": "",
@@ -144,7 +144,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:40:17+00:00",
+  "fetched_at": "2026-12-03T03:51:58+00:00",
   "categories": [
     "failover",
     "sessions-notifications"

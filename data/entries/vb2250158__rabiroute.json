@@ -6,40 +6,36 @@
   "url": "https://github.com/vb2250158/RabiRoute",
   "description": "Self-hosted gateway that bridges QQ, WeChat/WeCom and Feishu chat to your existing Codex or agent task — remote control from your phone, schedules and role context. | 自托管 AI 消息网关：把 QQ、微信、飞书接到你已有的 Codex / Agent 任务，支持手机远程、定时任务和角色上下文。",
   "homepage": "https://vb2250158.github.io/RabiRoute/",
-  "stars": 493,
+  "stars": 494,
   "forks": 2,
   "open_issues": 1,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
     "agent-orchestration",
-    "agent-tools",
     "ai-agents",
-    "ai-gateway",
+    "chatops",
     "codex",
     "deepseek-harness",
-    "event-driven",
     "feishu",
-    "gateway",
     "mcp",
     "message-routing",
     "napcat",
     "onebot",
-    "plugin-system",
     "qq-bot",
-    "remote-control",
+    "remote-desktop",
     "self-hosted",
-    "typescript",
     "wechat",
-    "wecom"
+    "wecom",
+    "workflow-automation"
   ],
   "created_at": "2026-06-01T09:40:16Z",
-  "updated_at": "2026-12-01T03:45:54Z",
-  "pushed_at": "2026-12-01T16:27:25Z",
+  "updated_at": "2026-12-02T14:57:47Z",
+  "pushed_at": "2026-12-03T03:33:18Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 183,
+  "age_days": 184,
   "days_since_push": 0,
   "health_score": 52,
   "health_components": {
@@ -52,15 +48,15 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 7,
+    "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 2.69,
+    "lifetime_stars_per_day": 2.68,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "vb2250158/RabiRoute",
-    "readme_chars": 10824,
+    "readme_chars": 11011,
     "capabilities": [
       "session-persistence",
       "mcp-support",
@@ -129,10 +125,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:40:05+00:00",
+  "fetched_at": "2026-12-03T03:51:43+00:00",
   "categories": [
-    "sessions",
-    "sessions-memory"
+    "sessions"
   ],
   "primary_category": "sessions",
   "lifecycle": {

@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 16,676 |
-| Star velocity | 45.6/day (history basis, 5d span) |
-| Health score | 71/100 |
+| Stars | 16,723 |
+| Star velocity | 36.2/day (history basis, 5d span) |
+| Health score | 69/100 |
 | Documentation | 71/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Rust |
 | Created | 2026-05-21 |
-| Last push | 2026-12-01 (0 days ago) |
-| Analyzed README | 48,451 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-03 (0 days ago) |
+| Analyzed README | 49,552 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,11 +32,7 @@
 
 ### Model / provider routing
 
-> vLLM, with optional rotating
-
 ### API gateway / proxy
-
-> vLLM, with optional rotating
 
 ### Memory & context
 
@@ -104,8 +100,8 @@ Score **71/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 84.4 |
-| momentum | 38.0 |
+| popularity | 84.5 |
+| momentum | 30.2 |
 | maintenance | 100.0 |
 | documentation | 71.0 |
 | accessibility | 54.0 |

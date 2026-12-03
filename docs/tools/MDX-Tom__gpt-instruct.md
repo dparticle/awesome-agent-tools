@@ -12,23 +12,25 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 12,063 |
-| Star velocity | 36.4/day (history basis, 5d span) |
-| Health score | 65/100 |
+| Stars | 12,113 |
+| Star velocity | 35.8/day (history basis, 5d span) |
+| Health score | 67/100 |
 | Documentation | 60/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-07-11 |
-| Last push | 2026-11-22 (9 days ago) |
-| Analyzed README | 14,365 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-02 (1 days ago) |
+| Analyzed README | 14,626 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Model / provider routing
 
 > pt-6.1-sol-v1-rc2；被替换的 Astra v1 与 6.1 rc1 已归档到 historical-versions/。
+
+### API gateway / proxy
 
 ## Setup reality check
 
@@ -64,9 +66,9 @@ Score **60/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 81.6 |
-| momentum | 30.3 |
-| maintenance | 92.0 |
+| popularity | 81.7 |
+| momentum | 29.8 |
+| maintenance | 100.0 |
 | documentation | 60.0 |
 | accessibility | 60.0 |
 

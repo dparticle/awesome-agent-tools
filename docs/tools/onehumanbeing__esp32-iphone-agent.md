@@ -12,39 +12,37 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,759 |
-| Star velocity | 80.8/day (history basis, 5d span) |
-| Health score | 78/100 |
-| Documentation | 71/100 |
-| Tier | 🏆 Flagship |
+| Stars | 5,833 |
+| Star velocity | 77.2/day (history basis, 5d span) |
+| Health score | 76/100 |
+| Documentation | 65/100 |
+| Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Swift |
 | Created | 2026-10-11 |
-| Last push | 2026-12-01 (0 days ago) |
-| Analyzed README | 30,478 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-02 (0 days ago) |
+| Analyzed README | 22,709 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Mobile access
 
-> +space switches English and pinyin)
+> d · docs/note4-bluetooth.md.
+
+### Model / provider routing
+
+> y, and DRM video over AirPlay; keep the phone unlocked in portrait (iPad supports both orientations full-screen); Chinese input types pinyin via Ctrl+Space (no emoji).
 
 ### Agent runtime
 
-> ptures the screen itself (Android 6.0 and newer; Android 7.0 for the Google Play
-
 ### MCP support
 
-> · Digital Trends · Ruanyf Weekly #415 · Seeed Studio
-
-### Self-hostable
-
-> ter, or use Bluetooth mode.
+> the iOS app from source (generated via XcodeGen from ios/project.yml; works with a free Apple ID, manual Wi-Fi password fallback without paid Hotspot Configuration):
 
 ### Cross-agent support
 
-> Mentions Claude Code, Cline, Cursor
+> Mentions Claude Code, Cline, Codex, Cursor
 
 ## Setup reality check
 
@@ -58,10 +56,9 @@
 
 ## Documentation quality
 
-Score **71/100**, based on these detected signals:
+Score **65/100**, based on these detected signals:
 
 - contains code blocks
-- has a task checklist
 - has section headings
 - has a quick-start section
 - documents installation
@@ -71,16 +68,17 @@ Score **71/100**, based on these detected signals:
 - mentions licensing
 - documents changes
 - publishes a roadmap
+- explains architecture
 - long, detailed README
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
-| popularity | 75.2 |
-| momentum | 67.3 |
+| popularity | 75.3 |
+| momentum | 64.3 |
 | maintenance | 100.0 |
-| documentation | 71.0 |
+| documentation | 65.0 |
 | accessibility | 79.0 |
 
 ---

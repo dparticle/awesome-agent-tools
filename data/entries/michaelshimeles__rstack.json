@@ -6,8 +6,8 @@
   "url": "https://github.com/michaelshimeles/rstack",
   "description": "Agent skills and an AGENTS.md workflow template — isolate in worktrees, build to a service layer, prove with evidence, ship with before/after proof and Greptile review loops. For Claude Code, Cursor, and Codex.",
   "homepage": "",
-  "stars": 1593,
-  "forks": 263,
+  "stars": 1594,
+  "forks": 264,
   "open_issues": 6,
   "language": "Python",
   "license": "",
@@ -22,27 +22,27 @@
     "greptile"
   ],
   "created_at": "2026-03-05T17:40:23Z",
-  "updated_at": "2026-12-01T19:10:17Z",
+  "updated_at": "2026-12-02T20:49:21Z",
   "pushed_at": "2026-11-24T17:24:11Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 271,
-  "days_since_push": 7,
-  "health_score": 54,
+  "age_days": 272,
+  "days_since_push": 8,
+  "health_score": 52,
   "health_components": {
     "popularity": 64.0,
-    "momentum": 3.3,
-    "maintenance": 100.0,
+    "momentum": 2.7,
+    "maintenance": 92.0,
     "documentation": 39.0,
     "accessibility": 75.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 20,
+    "stars_gained": 16,
     "days_span": 5,
-    "stars_per_day": 4.0,
-    "lifetime_stars_per_day": 5.88,
+    "stars_per_day": 3.2,
+    "lifetime_stars_per_day": 5.86,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -128,9 +128,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:39:41+00:00",
+  "fetched_at": "2026-12-03T03:51:13+00:00",
   "categories": [
     "failover",
+    "failover-2",
     "parallelism"
   ],
   "primary_category": "parallelism",
@@ -157,13 +158,13 @@
         "worktree-isolation"
       ],
       "star_ratio": 21.727,
-      "momentum_ratio": 4.6,
+      "momentum_ratio": 4.5,
       "setup_delta": -23,
-      "dominance": 0.99,
+      "dominance": 0.987,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "21.73x the stars (34,611 vs 1,593)",
-        "4.60x the star velocity (18.4/day vs 4.0/day)",
+        "21.73x the stars (34,633 vs 1,594)",
+        "4.50x the star velocity (14.4/day vs 3.2/day)",
         "no harder to set up (2 vs 25 friction)"
       ],
       "reasons_zh": [],
@@ -189,7 +190,7 @@
           "team-collaboration",
           "worktree-isolation"
         ],
-        "incumbent_health": 54,
+        "incumbent_health": 52,
         "challenger_health": 69,
         "incumbent_setup_score": 25,
         "challenger_setup_score": 2

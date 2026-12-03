@@ -13,27 +13,27 @@
   "license": "MIT",
   "topics": [],
   "created_at": "2026-02-27T16:37:27Z",
-  "updated_at": "2026-12-01T15:17:04Z",
+  "updated_at": "2026-12-02T10:32:31Z",
   "pushed_at": "2026-11-15T19:03:10Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 277,
-  "days_since_push": 16,
+  "age_days": 278,
+  "days_since_push": 17,
   "health_score": 51,
   "health_components": {
     "popularity": 70.5,
-    "momentum": 1.0,
+    "momentum": 0.2,
     "maintenance": 92.0,
     "documentation": 66.0,
     "accessibility": 19.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 6,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 1.2,
-    "lifetime_stars_per_day": 12.05,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 12.01,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -146,9 +146,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:39:35+00:00",
+  "fetched_at": "2026-12-03T03:51:04+00:00",
   "categories": [
     "billing",
+    "billing-2",
     "providers-2"
   ],
   "primary_category": "billing",

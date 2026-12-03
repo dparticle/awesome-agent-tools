@@ -6,7 +6,7 @@
   "url": "https://github.com/darrenhinde/OpenAgentsControl",
   "description": "AI agent framework for plan-first development workflows with approval-based execution. Multi-language support (TypeScript, Python, Go, Rust) with automatic testing, code review, and validation built for OpenCode",
   "homepage": "",
-  "stars": 4994,
+  "stars": 4993,
   "forks": 396,
   "open_issues": 69,
   "language": "TypeScript",
@@ -23,18 +23,18 @@
     "prompt-engineering"
   ],
   "created_at": "2025-08-14T21:44:01Z",
-  "updated_at": "2026-12-01T10:45:21Z",
+  "updated_at": "2026-12-03T02:51:39Z",
   "pushed_at": "2026-11-24T23:27:35Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 474,
-  "days_since_push": 6,
-  "health_score": 64,
+  "age_days": 475,
+  "days_since_push": 8,
+  "health_score": 63,
   "health_components": {
     "popularity": 74.0,
     "momentum": 0.2,
-    "maintenance": 100.0,
+    "maintenance": 92.0,
     "documentation": 72.0,
     "accessibility": 100.0
   },
@@ -43,7 +43,7 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 10.54,
+    "lifetime_stars_per_day": 10.51,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -130,7 +130,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:39:31+00:00",
+  "fetched_at": "2026-12-03T03:50:59+00:00",
   "categories": [
     "parallelism"
   ],
@@ -156,14 +156,14 @@
         "multi-agent-orchestration",
         "worktree-isolation"
       ],
-      "star_ratio": 5.669,
-      "momentum_ratio": 69.0,
+      "star_ratio": 5.676,
+      "momentum_ratio": 72.0,
       "setup_delta": -23,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "5.67x the stars (28,313 vs 4,994)",
-        "69.00x the star velocity (13.8/day vs 0.2/day)",
+        "5.68x the stars (28,341 vs 4,993)",
+        "72.00x the star velocity (14.4/day vs 0.2/day)",
         "no harder to set up (27 vs 50 friction)"
       ],
       "reasons_zh": [],
@@ -186,7 +186,7 @@
           "skills-plugins",
           "worktree-isolation"
         ],
-        "incumbent_health": 64,
+        "incumbent_health": 63,
         "challenger_health": 68,
         "incumbent_setup_score": 50,
         "challenger_setup_score": 27

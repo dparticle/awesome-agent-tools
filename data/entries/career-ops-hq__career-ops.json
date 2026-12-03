@@ -6,9 +6,9 @@
   "url": "https://github.com/career-ops-hq/career-ops",
   "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
   "homepage": "https://career-ops.org",
-  "stars": 85944,
-  "forks": 15693,
-  "open_issues": 468,
+  "stars": 86212,
+  "forks": 15737,
+  "open_issues": 506,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "resume"
   ],
   "created_at": "2026-04-04T18:21:18Z",
-  "updated_at": "2026-12-01T22:36:51Z",
-  "pushed_at": "2026-12-01T16:31:36Z",
+  "updated_at": "2026-12-03T03:46:41Z",
+  "pushed_at": "2026-12-03T01:34:44Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 241,
+  "age_days": 242,
   "days_since_push": 0,
   "health_score": 90,
   "health_components": {
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 971,
+    "stars_gained": 899,
     "days_span": 5,
-    "stars_per_day": 194.2,
-    "lifetime_stars_per_day": 356.61,
+    "stars_per_day": 179.8,
+    "lifetime_stars_per_day": 356.25,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -157,25 +157,26 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:39:18+00:00",
+  "fetched_at": "2026-12-03T03:50:41+00:00",
   "categories": [
+    "failover-2",
     "model-routing-2"
   ],
   "primary_category": "model-routing-2",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by nexu-io/open-design: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 nexu-io/open-design 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "nexu-io/open-design",
+    "note_en": "Superseded by farion1231/cc-switch: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 farion1231/cc-switch 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "farion1231/cc-switch",
     "challenger": "",
     "supersede": {
       "incumbent": "career-ops-hq/career-ops",
-      "challenger": "nexu-io/open-design",
+      "challenger": "farion1231/cc-switch",
       "incumbent_name": "career-ops-hq/career-ops",
-      "challenger_name": "nexu-io/open-design",
+      "challenger_name": "farion1231/cc-switch",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "medium",
+      "confidence": "high",
       "coverage": 1.0,
       "covered": [
         "api-gateway",
@@ -184,15 +185,15 @@
         "model-routing",
         "skills-plugins"
       ],
-      "star_ratio": 1.287,
-      "momentum_ratio": 1.001,
-      "setup_delta": -14,
-      "dominance": 0.608,
+      "star_ratio": 1.842,
+      "momentum_ratio": 1.176,
+      "setup_delta": -20,
+      "dominance": 0.709,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "1.29x the stars (110,591 vs 85,944)",
-        "1.00x the star velocity (194.4/day vs 194.2/day)",
-        "no harder to set up (29 vs 43 friction)"
+        "1.84x the stars (158,813 vs 86,212)",
+        "1.18x the star velocity (211.4/day vs 179.8/day)",
+        "no harder to set up (23 vs 43 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -204,22 +205,24 @@
           "skills-plugins"
         ],
         "challenger_capabilities": [
-          "agent-runtime",
           "api-gateway",
+          "auto-failover",
+          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
-          "mobile-access",
           "model-routing",
-          "quota-distribution",
-          "self-hosted",
+          "multi-account-switching",
+          "parallel-execution",
+          "provider-aggregation",
           "session-persistence",
-          "skills-plugins"
+          "skills-plugins",
+          "usage-analytics"
         ],
         "incumbent_health": 90,
-        "challenger_health": 95,
+        "challenger_health": 94,
         "incumbent_setup_score": 43,
-        "challenger_setup_score": 29
+        "challenger_setup_score": 23
       }
     }
   }

@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 271,
-  "days_since_push": 45,
+  "age_days": 272,
+  "days_since_push": 47,
   "health_score": 41,
   "health_components": {
     "popularity": 50.2,
@@ -33,7 +33,7 @@
     "stars_gained": 2,
     "days_span": 5,
     "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 1.2,
+    "lifetime_stars_per_day": 1.19,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -117,22 +117,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:40:17+00:00",
+  "fetched_at": "2026-12-03T03:51:58+00:00",
   "categories": [
     "failover"
   ],
   "primary_category": "failover",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by thedivergentai/Game-Dev-Agentic-Skills: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 thedivergentai/Game-Dev-Agentic-Skills 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "thedivergentai/Game-Dev-Agentic-Skills",
+    "note_en": "Superseded by WenyuChiou/ai-research-skills: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 WenyuChiou/ai-research-skills 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "WenyuChiou/ai-research-skills",
     "challenger": "",
     "supersede": {
       "incumbent": "jtydhr88/comfyui-custom-node-skills",
-      "challenger": "thedivergentai/game-dev-agentic-skills",
+      "challenger": "wenyuchiou/ai-research-skills",
       "incumbent_name": "jtydhr88/comfyui-custom-node-skills",
-      "challenger_name": "thedivergentai/Game-Dev-Agentic-Skills",
+      "challenger_name": "WenyuChiou/ai-research-skills",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -143,15 +143,15 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 3.135,
-      "momentum_ratio": 12.0,
-      "setup_delta": -29,
-      "dominance": 1.0,
+      "star_ratio": 2.2,
+      "momentum_ratio": 5.5,
+      "setup_delta": -22,
+      "dominance": 0.929,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "3.14x the stars (1,019 vs 325)",
-        "12.00x the star velocity (4.8/day vs 0.4/day)",
-        "no harder to set up (21 vs 50 friction)"
+        "2.20x the stars (715 vs 325)",
+        "5.50x the star velocity (2.2/day vs 0.4/day)",
+        "no harder to set up (28 vs 50 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -162,19 +162,16 @@
           "skills-plugins"
         ],
         "challenger_capabilities": [
-          "agent-runtime",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
-          "memory-context",
           "multi-agent-orchestration",
-          "parallel-execution",
           "skills-plugins"
         ],
         "incumbent_health": 41,
-        "challenger_health": 54,
+        "challenger_health": 55,
         "incumbent_setup_score": 50,
-        "challenger_setup_score": 21
+        "challenger_setup_score": 28
       }
     }
   }

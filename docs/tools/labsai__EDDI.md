@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | Java |
 | Created | 2016-10-13 |
-| Last push | 2026-12-01 (0 days ago) |
-| Analyzed README | 31,497 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-03 (0 days ago) |
+| Analyzed README | 32,056 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 

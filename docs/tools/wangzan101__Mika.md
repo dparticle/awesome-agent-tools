@@ -12,23 +12,23 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 10,573 |
-| Star velocity | 103.6/day (history basis, 5d span) |
-| Health score | 81/100 |
+| Stars | 10,662 |
+| Star velocity | 98.2/day (history basis, 5d span) |
+| Health score | 80/100 |
 | Documentation | 49/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Kotlin |
 | Created | 2026-10-29 |
-| Last push | 2026-12-01 (0 days ago) |
-| Analyzed README | 20,854 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-02 (0 days ago) |
+| Analyzed README | 21,281 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Remote control
 
-> 7 tomorrow" (asks you before deleting or texting)
+> a water-intake tracker", "How much water did I drink this week?" (little tools Mika builds in chat, each with its own data and screen; scheduled tasks and reminders can write into them)
 
 ### Mobile access
 
@@ -78,8 +78,8 @@ Score **49/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 80.5 |
-| momentum | 86.3 |
+| popularity | 80.6 |
+| momentum | 81.8 |
 | maintenance | 100.0 |
 | documentation | 49.0 |
 | accessibility | 80.0 |

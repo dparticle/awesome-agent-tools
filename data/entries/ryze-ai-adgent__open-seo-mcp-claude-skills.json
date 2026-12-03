@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "full_name": "Ryze-AI-Adgent/open-seo-mcp-skills",
-  "name": "open-seo-mcp-skills",
+  "full_name": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+  "name": "open-seo-mcp-claude-skills",
   "owner": "Ryze-AI-Adgent",
-  "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills",
-  "description": "Free SEO MCP server + open-source SEO and GEO skills for Claude: keyword research, rank tracking, audits, backlinks, AI visibility on your real GSC/GA4/ads data. claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp",
+  "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+  "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
   "homepage": "https://www.get-ryze.ai/how-to-connect-claude-to-google-meta-ads-mcp",
-  "stars": 10758,
+  "stars": 10817,
   "forks": 408,
   "open_issues": 4,
   "language": "Shell",
@@ -34,49 +34,52 @@
     "seo-mcp-server"
   ],
   "created_at": "2026-08-29T23:37:01Z",
-  "updated_at": "2026-12-01T20:10:19Z",
-  "pushed_at": "2026-10-27T08:57:55Z",
+  "updated_at": "2026-12-03T03:46:37Z",
+  "pushed_at": "2026-12-03T00:16:30Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 93,
-  "days_since_push": 35,
-  "health_score": 54,
+  "age_days": 95,
+  "days_since_push": 0,
+  "health_score": 78,
   "health_components": {
-    "popularity": 80.6,
-    "momentum": 14.2,
-    "maintenance": 78.0,
-    "documentation": 43.0,
+    "popularity": 80.7,
+    "momentum": 94.9,
+    "maintenance": 100.0,
+    "documentation": 42.0,
     "accessibility": 50.0
   },
-  "tier": "notable",
+  "tier": "flagship",
   "momentum": {
-    "stars_gained": 85,
-    "days_span": 5,
-    "stars_per_day": 17.0,
-    "lifetime_stars_per_day": 115.68,
-    "basis": "history",
+    "stars_gained": 10817,
+    "days_span": 95,
+    "stars_per_day": 113.86,
+    "lifetime_stars_per_day": 113.86,
+    "basis": "lifetime",
     "is_fast_riser": true
   },
   "analysis": {
-    "full_name": "Ryze-AI-Adgent/open-seo-mcp-skills",
-    "readme_chars": 6627,
+    "full_name": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+    "readme_chars": 10163,
     "capabilities": [
       "model-routing",
       "skills-plugins",
       "mcp-support",
+      "security-isolation",
       "cross-agent-support"
     ],
     "capability_evidence": {
       "model-routing": "",
-      "skills-plugins": "# Open SEO MCP Skills: a free SEO MCP server + GEO skills for Claude",
-      "mcp-support": "# Open SEO MCP Skills: a free SEO MCP server + GEO skills for Claude",
+      "skills-plugins": "Ryze AI - Open SEO MCP Skills: MIT-licensed SEO and GEO skills for Claude with hosted MCP",
+      "mcp-support": "Ryze AI - Open SEO MCP Skills: MIT-licensed SEO and GEO skills for Claude with hosted MCP",
+      "security-isolation": "",
       "cross-agent-support": "Mentions Claude Code, Cursor"
     },
     "capability_hits": {
       "model-routing": 1,
       "skills-plugins": 3,
       "mcp-support": 17,
+      "security-isolation": 1,
       "cross-agent-support": 2
     },
     "friction": {
@@ -100,28 +103,30 @@
       "note_en": "Some setup. needs git clone (build from source); configure sign-in required; one-click setup",
       "note_zh": "需要一些配置。需要 git clone (build from source)；需配置 sign-in required；one-click setup"
     },
-    "doc_score": 43,
+    "doc_score": 42,
     "doc_signals": [
       "contains code blocks",
-      "contains screenshots/diagrams",
       "has section headings",
       "has a quick-start section",
       "documents installation",
+      "has troubleshooting/FAQ",
       "mentions licensing"
     ],
     "agents": [
       "Claude Code",
       "Cursor"
     ],
-    "summary_en": "Skip the setup: use the hosted Ryze MCP (Google sign-in, Search Console and GA4 connected in one step, approval-gated changes).",
+    "summary_en": "These SEO skills work with matching Search Console exports without Ryze.",
     "summary_zh": "",
     "install_hint": "",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
-      "score": 0,
-      "signals": [],
-      "external_link_ratio": 0.754
+      "score": 1,
+      "signals": [
+        "bullet list of external links"
+      ],
+      "external_link_ratio": 2.263
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -133,11 +138,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:39:00+00:00",
+  "fetched_at": "2026-12-03T03:50:20+00:00",
   "categories": [
-    "sessions-memory"
+    "billing-2",
+    "failover",
+    "failover-2"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "billing-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

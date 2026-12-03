@@ -27,17 +27,17 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1906,
-  "days_since_push": 30,
-  "health_score": 47,
+  "age_days": 1907,
+  "days_since_push": 31,
+  "health_score": 44,
   "health_components": {
     "popularity": 50.2,
     "momentum": 0.2,
-    "maintenance": 92.0,
+    "maintenance": 78.0,
     "documentation": 62.0,
     "accessibility": 35.0
   },
-  "tier": "notable",
+  "tier": "watchlist",
   "momentum": {
     "stars_gained": 1,
     "days_span": 5,
@@ -148,10 +148,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:40:18+00:00",
+  "fetched_at": "2026-12-03T03:52:01+00:00",
   "categories": [
-    "mobile",
     "parallelism",
+    "sessions",
     "teams-self-hosting"
   ],
   "primary_category": "parallelism",

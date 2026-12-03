@@ -1,10 +1,10 @@
 <!-- GENERATED FILE — do not edit by hand. Run `python scripts/agentindex.py build` (or wait for the daily workflow). -->
 
-# Ryze-AI-Adgent/open-seo-mcp-skills
+# Ryze-AI-Adgent/open-seo-mcp-claude-skills
 
-> Skip the setup: use the hosted Ryze MCP (Google sign-in, Search Console and GA4 connected in one step, approval-gated changes).
+> These SEO skills work with matching Search Console exports without Ryze.
 
-[Repository](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) · [Back to index](../../README.md) · Category: **None**
+[Repository](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) · [Back to index](../../README.md) · Category: **None**
 
 ---
 
@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 10,758 |
-| Star velocity | 17.0/day (history basis, 5d span) |
-| Health score | 54/100 |
-| Documentation | 43/100 |
-| Tier | 🔹 Notable |
+| Stars | 10,817 |
+| Star velocity | 113.9/day (lifetime basis, 95d span) |
+| Health score | 78/100 |
+| Documentation | 42/100 |
+| Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Shell |
 | Created | 2026-08-29 |
-| Last push | 2026-10-27 (35 days ago) |
-| Analyzed README | 6,627 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-03 (0 days ago) |
+| Analyzed README | 10,163 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -30,11 +30,13 @@
 
 ### Skills & plugins
 
-> # Open SEO MCP Skills: a free SEO MCP server + GEO skills for Claude
+> Ryze AI - Open SEO MCP Skills: MIT-licensed SEO and GEO skills for Claude with hosted MCP
 
 ### MCP support
 
-> # Open SEO MCP Skills: a free SEO MCP server + GEO skills for Claude
+> Ryze AI - Open SEO MCP Skills: MIT-licensed SEO and GEO skills for Claude with hosted MCP
+
+### Security & isolation
 
 ### Cross-agent support
 
@@ -54,23 +56,23 @@
 
 ## Documentation quality
 
-Score **43/100**, based on these detected signals:
+Score **42/100**, based on these detected signals:
 
 - contains code blocks
-- contains screenshots/diagrams
 - has section headings
 - has a quick-start section
 - documents installation
+- has troubleshooting/FAQ
 - mentions licensing
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
-| popularity | 80.6 |
-| momentum | 14.2 |
-| maintenance | 78.0 |
-| documentation | 43.0 |
+| popularity | 80.7 |
+| momentum | 94.9 |
+| maintenance | 100.0 |
+| documentation | 42.0 |
 | accessibility | 50.0 |
 
 ---

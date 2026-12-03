@@ -6,8 +6,8 @@
   "url": "https://github.com/emilkowalski/skills",
   "description": "Skills for Designers and Engineers.",
   "homepage": "https://aiforui.dev/skills",
-  "stars": 61884,
-  "forks": 3712,
+  "stars": 62232,
+  "forks": 3732,
   "open_issues": 4,
   "language": "Markdown",
   "license": "MIT",
@@ -20,16 +20,16 @@
     "design-engineering"
   ],
   "created_at": "2026-03-16T13:52:31Z",
-  "updated_at": "2026-12-01T22:34:45Z",
-  "pushed_at": "2026-11-29T17:58:00Z",
+  "updated_at": "2026-12-03T03:47:03Z",
+  "pushed_at": "2026-12-02T15:34:18Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 260,
-  "days_since_push": 2,
+  "age_days": 261,
+  "days_since_push": 0,
   "health_score": 87,
   "health_components": {
-    "popularity": 95.8,
+    "popularity": 95.9,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 32.0,
@@ -37,16 +37,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 61884,
-    "days_span": 260,
-    "stars_per_day": 238.02,
-    "lifetime_stars_per_day": 238.02,
+    "stars_gained": 62232,
+    "days_span": 261,
+    "stars_per_day": 238.44,
+    "lifetime_stars_per_day": 238.44,
     "basis": "lifetime",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "emilkowalski/skills",
-    "readme_chars": 6108,
+    "readme_chars": 6391,
     "capabilities": [
       "skills-plugins"
     ],
@@ -94,7 +94,7 @@
       "is_list": false,
       "score": 1,
       "signals": [],
-      "external_link_ratio": 4.093
+      "external_link_ratio": 4.068
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -106,7 +106,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:39:21+00:00",
+  "fetched_at": "2026-12-03T03:50:46+00:00",
   "categories": [
     "failover"
   ],

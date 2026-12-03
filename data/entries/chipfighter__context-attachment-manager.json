@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "full_name": "chipfighter/context-attachment-manager",
+  "name": "context-attachment-manager",
+  "owner": "chipfighter",
+  "url": "https://github.com/chipfighter/context-attachment-manager",
+  "description": "Keep long, image-heavy AI agent chats fast (Codex, Claude Code, WorkBuddy, Gemini CLI, DeepSeek Harness, Hermes Agent & more): earlier images become ID placeholders the model fetches back on demand, even after compaction. Local, cache-friendly, MIT.",
+  "homepage": "",
+  "stars": 842,
+  "forks": 84,
+  "open_issues": 0,
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "ai-agents",
+    "claude",
+    "claude-code",
+    "claude-code-plugin",
+    "codex",
+    "codex-cli",
+    "codex-plugin",
+    "coding-agent",
+    "computer-use",
+    "context-engineering",
+    "context-management",
+    "context-window",
+    "developer-tools",
+    "image-generation",
+    "mcp",
+    "multimodal",
+    "openai-codex",
+    "prompt-caching",
+    "token-optimization",
+    "vlm"
+  ],
+  "created_at": "2026-09-24T05:00:09Z",
+  "updated_at": "2026-12-02T23:43:03Z",
+  "pushed_at": "2026-12-02T23:46:51Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 69,
+  "days_since_push": 0,
+  "health_score": 53,
+  "health_components": {
+    "popularity": 58.5,
+    "momentum": 2.1,
+    "maintenance": 100.0,
+    "documentation": 47.0,
+    "accessibility": 70.0
+  },
+  "tier": "notable",
+  "momentum": {
+    "stars_gained": 30,
+    "days_span": 12,
+    "stars_per_day": 2.5,
+    "lifetime_stars_per_day": 12.2,
+    "basis": "history",
+    "is_fast_riser": false
+  },
+  "analysis": {
+    "full_name": "chipfighter/context-attachment-manager",
+    "readme_chars": 14301,
+    "capabilities": [
+      "agent-runtime",
+      "mcp-support",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "agent-runtime": "heir code and docs, and have not been tested live yet.",
+      "mcp-support": "",
+      "cross-agent-support": "Mentions Claude Code, Cline, Codex, Gemini CLI"
+    },
+    "capability_hits": {
+      "agent-runtime": 1,
+      "mcp-support": 1,
+      "cross-agent-support": 8
+    },
+    "friction": {
+      "level": "low",
+      "score": 30,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
+      "easy_signals": [],
+      "hard_signals": [],
+      "config_signals": [],
+      "friendliness_signals": [],
+      "platforms": [
+        "Linux",
+        "Web"
+      ],
+      "note_en": "Easy. No setup signals found in the README.",
+      "note_zh": "较易上手。README 中没有找到安装/配置说明。"
+    },
+    "doc_score": 47,
+    "doc_signals": [
+      "contains code blocks",
+      "has section headings",
+      "documents installation",
+      "has troubleshooting/FAQ",
+      "has contribution guidance",
+      "mentions licensing",
+      "has a Chinese translation",
+      "documents changes"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Gemini CLI",
+      "OpenCode",
+      "Cline / Roo",
+      "Qwen Code",
+      "Goose"
+    ],
+    "summary_en": "1.",
+    "summary_zh": "",
+    "install_hint": "",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.979
+    },
+    "highlights": [
+      "Claude Code (Sonnet 5.5): in a 16-turn short-film task whose images exist only in the conversation, we compacted the chat and then asked about the images.",
+      "Codex: a chat with nine keyframes grew to 42.4 MB and could not be sent after a restart or a compaction; with the plugin the same requests were 0.12 MB."
+    ],
+    "summary_zh_native": "1.",
+    "highlights_zh": [
+      "Claude Code（Sonnet 5.5）：一段 16 轮的短片任务，图只在对话里，压缩之后再问这些图：装插件 20 题全对，不装插件对 8 题；最大一次请求是 41,859 个 token，不装是 110,671 个，花费差不多。",
+      "Codex：一段有九张关键帧的对话涨到 42.4 MB，重启或压缩之后发不出去；装上插件，同样的请求是 0.12 MB。",
+      "凭印象找图：搜“雨夜”或“脸最好”，按记得的画面和你说过的评价找回来。",
+      "占位符只写一次：图片在它出现的下一轮换成占位符，之后每次请求里都是同样的文字。"
+    ],
+    "chinese_readme": "README_CN.md"
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-03T03:51:27+00:00",
+  "categories": [
+    "failover-2"
+  ],
+  "primary_category": "failover-2",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

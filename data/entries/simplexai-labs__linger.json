@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "full_name": "simplexai-labs/linger",
+  "name": "linger",
+  "owner": "simplexai-labs",
+  "url": "https://github.com/simplexai-labs/linger",
+  "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
+  "homepage": "https://heylinger.com",
+  "stars": 5897,
+  "forks": 529,
+  "open_issues": 170,
+  "language": "TypeScript",
+  "license": "NOASSERTION",
+  "topics": [
+    "agent-teams",
+    "ai-agent",
+    "desktop-app",
+    "local-ai",
+    "local-llm",
+    "mcp",
+    "memory",
+    "open-source",
+    "personal-agent",
+    "polystrata",
+    "proactive-agent",
+    "proactive-ai",
+    "self-hosted",
+    "voice-assistant"
+  ],
+  "created_at": "2026-11-10T03:50:38Z",
+  "updated_at": "2026-12-03T03:49:14Z",
+  "pushed_at": "2026-12-03T03:38:03Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 22,
+  "days_since_push": 0,
+  "health_score": 84,
+  "health_components": {
+    "popularity": 75.4,
+    "momentum": 100.0,
+    "maintenance": 100.0,
+    "documentation": 62.0,
+    "accessibility": 75.0
+  },
+  "tier": "flagship",
+  "momentum": {
+    "stars_gained": 5897,
+    "days_span": 22,
+    "stars_per_day": 268.05,
+    "lifetime_stars_per_day": 268.05,
+    "basis": "lifetime",
+    "is_fast_riser": true
+  },
+  "analysis": {
+    "full_name": "simplexai-labs/linger",
+    "readme_chars": 26078,
+    "capabilities": [
+      "multi-agent-orchestration",
+      "model-routing",
+      "memory-context",
+      "self-hosted",
+      "gui-desktop",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "multi-agent-orchestration": "",
+      "model-routing": "stalls and verifies a local model after your",
+      "memory-context": "",
+      "self-hosted": "",
+      "gui-desktop": "oes, on local models or on the plan you already pay for.",
+      "cross-agent-support": "Mentions Claude Code, Codex"
+    },
+    "capability_hits": {
+      "multi-agent-orchestration": 2,
+      "model-routing": 1,
+      "memory-context": 1,
+      "self-hosted": 1,
+      "gui-desktop": 5,
+      "cross-agent-support": 2
+    },
+    "friction": {
+      "level": "low",
+      "score": 33,
+      "out_of_the_box": false,
+      "non_programmer_friendly": true,
+      "easy_signals": [
+        "native installer / package"
+      ],
+      "hard_signals": [
+        "docker compose up",
+        "git clone (build from source)"
+      ],
+      "config_signals": [
+        "sign-in required"
+      ],
+      "friendliness_signals": [
+        "GUI application"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "note_en": "Easy. install via native installer / package; needs docker compose up, git clone (build from source); configure sign-in required; GUI application",
+      "note_zh": "较易上手。可通过 native installer / package 安装；需要 docker compose up、git clone (build from source)；需配置 sign-in required；GUI application"
+    },
+    "doc_score": 62,
+    "doc_signals": [
+      "contains code blocks",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "has troubleshooting/FAQ",
+      "has contribution guidance",
+      "mentions licensing",
+      "links to dedicated docs",
+      "reports benchmarks",
+      "explains architecture",
+      "long, detailed README"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex"
+    ],
+    "summary_en": "A Claude-class brain, running locally.",
+    "summary_zh": "",
+    "install_hint": "docker compose up --build --detach --wait",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 1,
+      "signals": [
+        "bullet list of external links"
+      ],
+      "external_link_ratio": 0.92
+    },
+    "highlights": [
+      "🚀 2026-11: Added PolyStrata v0.2.20-poly.6 with Inkling 2 Mini support — up to 53 tok/s on an 8 GB laptop GPU, 68 tok/s on a 12 GB RTX 3060, and 196 tok/s on an RTX 5090.",
+      "Desktop and browser: Your apps, your Chrome, already signed in.",
+      "Bring your own runtime: Claude Code, Codex or Pi, on your GPU or your subscription.",
+      "A Claude-class brain, running locally."
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "rising",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-03T03:50:28+00:00",
+  "categories": [
+    "desktop-ui"
+  ],
+  "primary_category": "desktop-ui",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

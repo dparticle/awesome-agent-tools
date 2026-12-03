@@ -6,9 +6,9 @@
   "url": "https://github.com/chandra447/pi-hermes-memory",
   "description": "Hermes-style persistent memory and learning loop for Pi coding agent",
   "homepage": "",
-  "stars": 543,
-  "forks": 143,
-  "open_issues": 42,
+  "stars": 544,
+  "forks": 144,
+  "open_issues": 45,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -19,27 +19,27 @@
     "pi"
   ],
   "created_at": "2026-04-23T12:03:56Z",
-  "updated_at": "2026-11-30T14:51:07Z",
+  "updated_at": "2026-12-02T18:17:21Z",
   "pushed_at": "2026-11-28T23:42:10Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 222,
-  "days_since_push": 2,
+  "age_days": 223,
+  "days_since_push": 4,
   "health_score": 49,
   "health_components": {
     "popularity": 54.7,
-    "momentum": 0.7,
+    "momentum": 0.8,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 16.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 4,
+    "stars_gained": 5,
     "days_span": 5,
-    "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 2.45,
+    "stars_per_day": 1.0,
+    "lifetime_stars_per_day": 2.44,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -141,13 +141,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:40:02+00:00",
+  "fetched_at": "2026-12-03T03:51:37+00:00",
   "categories": [
-    "sessions",
+    "failover",
     "sessions-memory",
     "sessions-notifications"
   ],
-  "primary_category": "sessions",
+  "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -2,7 +2,7 @@
 
 # qybaihe/bla
 
-> English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Türkçe · Русский · Tiếng Việt · ไทย · Deutsch · Español · Français · Українська · Polski · Português (Brasil) · العربية · فارسی · Bahasa Indonesia · Italiano · Ελληνικά · മലയാളം · Roman Urdu · Română
+> BLA is an open-source Node.js CLI and MCP server for developers who ship proprietary logic in client-side artifacts.
 
 [Repository](https://github.com/qybaihe/bla) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 7,447 |
-| Star velocity | 98.8/day (history basis, 5d span) |
-| Health score | 83/100 |
+| Stars | 7,510 |
+| Star velocity | 81.6/day (history basis, 5d span) |
+| Health score | 79/100 |
 | Documentation | 81/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-10-25 |
-| Last push | 2026-11-30 (1 days ago) |
-| Analyzed README | 33,970 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-02 (0 days ago) |
+| Analyzed README | 34,191 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -30,38 +30,34 @@
 
 ### Multi-agent orchestration
 
-> ur coding agent (**Claude Code, Cursor, Codex, Windsurf, Gemini CLI, GitHub Copilot CLI, VS Code, OpenCode, Antigravity**):
+### Skills & plugins
 
 ### Agent runtime
 
-> al property and release artifacts.
+> What did a real shell-capable coding agent actually spend? An independent experiment on BLA v3.6.0 (3 runs per target, Stage 1 only) measured **1.86×–3.58×** baseline-adjusted median input tokens on the four targets tha…
 
 ### MCP support
 
-> aliano · Ελληνικά · മലയാളം · Roman Urdu · Română
+> in client-side artifacts.
 
 ### GUI / desktop app
 
-> lyzer's default limits (primitive-candidates, alias-selections, ASAR 16 MiB header, WASM Wabt representation, SQLite virtual column eval, Model 32-level nesting, PCAP tshark field pass (fixed 8 MiB), Electron 32 fuse se…
-
-### Cross-agent support
-
-> Mentions Claude Code, Codex, Copilot, Cursor
+> et Breakers) Targets analyzer limits such as primitive-candidates, alias-selections, the ASAR header budget, WASM interface representation, SQLite column evaluation, model nesting, PCAP output, and Electron fuse sentine…
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 32/100)
+- **Difficulty:** 🟢 Easy (friction score 35/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `npx bla-agents harden .            # writes a partial mirror to .bla-hardened/ — nothing ships yet`
+- **Quickest install:** `npx -y bla-agents@3.7.0 harden . --dry-run`
 
 **Signals that make it easy:** npx one-liner
 
-**Signals that add work:** npm install/build, go build
+**Signals that add work:** git clone (build from source), npm install/build, go build
 
-**Configuration required:** config.json/yaml/toml, database dependency
+**Configuration required:** database dependency
 
-*Easy. install via npx one-liner; needs npm install/build, go build; configure config.json/yaml/toml, database dependency; one-click setup*
+*Easy. install via npx one-liner; needs git clone (build from source), npm install/build; configure database dependency; one-click setup*
 
 ## Documentation quality
 
@@ -86,11 +82,11 @@ Score **81/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 77.4 |
-| momentum | 82.3 |
+| popularity | 77.5 |
+| momentum | 68.0 |
 | maintenance | 100.0 |
 | documentation | 81.0 |
-| accessibility | 68.0 |
+| accessibility | 65.0 |
 
 ---
 

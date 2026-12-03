@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 353 |
-| Star velocity | 0.0/day (history basis, 5d span) |
+| Stars | 352 |
+| Star velocity | 0.0/day (history basis, 20d span) |
 | Health score | 55/100 |
 | Documentation | 55/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2025-08-01 |
-| Last push | 2026-11-30 (1 days ago) |
+| Last push | 2026-11-30 (2 days ago) |
 | Analyzed README | 17,488 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)** — Superseded by iOfficeAI/AionUi: covers 100% of capabilities (7/7).
@@ -83,7 +83,7 @@ Score **55/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 51.0 |
+| popularity | 50.9 |
 | momentum | 0.0 |
 | maintenance | 100.0 |
 | documentation | 55.0 |

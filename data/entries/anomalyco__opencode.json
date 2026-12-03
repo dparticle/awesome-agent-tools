@@ -6,19 +6,19 @@
   "url": "https://github.com/anomalyco/opencode",
   "description": "The open source coding agent.",
   "homepage": "https://opencode.ai",
-  "stars": 230468,
-  "forks": 31452,
-  "open_issues": 4147,
+  "stars": 230707,
+  "forks": 31507,
+  "open_issues": 4187,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
   "created_at": "2025-04-30T20:08:00Z",
-  "updated_at": "2026-12-01T22:34:48Z",
-  "pushed_at": "2026-12-01T22:35:22Z",
+  "updated_at": "2026-12-03T03:47:06Z",
+  "pushed_at": "2026-12-03T02:52:01Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "dev",
-  "age_days": 580,
+  "age_days": 581,
   "days_since_push": 0,
   "health_score": 90,
   "health_components": {
@@ -30,10 +30,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1143,
+    "stars_gained": 991,
     "days_span": 5,
-    "stars_per_day": 228.6,
-    "lifetime_stars_per_day": 397.36,
+    "stars_per_day": 198.2,
+    "lifetime_stars_per_day": 397.09,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -110,10 +110,9 @@
     "seed_reason": "Open-source terminal agent with broad provider support.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-01T22:38:51+00:00",
+  "fetched_at": "2026-12-03T03:50:07+00:00",
   "categories": [
-    "desktop-ui",
-    "failover"
+    "desktop-ui"
   ],
   "primary_category": "desktop-ui",
   "lifecycle": {

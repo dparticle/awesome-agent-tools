@@ -12,19 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 16,158 |
-| Star velocity | 72.8/day (history basis, 5d span) |
-| Health score | 70/100 |
+| Stars | 16,188 |
+| Star velocity | 76.0/day (history basis, 5d span) |
+| Health score | 71/100 |
 | Documentation | 54/100 |
 | Tier | ✅ Recommended |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-07-29 |
-| Last push | 2026-12-01 (0 days ago) |
-| Analyzed README | 13,776 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [paperclipai/paperclip](https://github.com/paperclipai/paperclip)** — Superseded by paperclipai/paperclip: covers 100% of capabilities (10/10).
+| Last push | 2026-12-03 (0 days ago) |
+| Analyzed README | 14,211 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -96,7 +94,7 @@ Score **54/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 84.2 |
-| momentum | 60.7 |
+| momentum | 63.3 |
 | maintenance | 100.0 |
 | documentation | 54.0 |
 | accessibility | 28.0 |

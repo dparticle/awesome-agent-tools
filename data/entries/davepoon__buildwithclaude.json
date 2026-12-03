@@ -6,9 +6,9 @@
   "url": "https://github.com/davepoon/buildwithclaude",
   "description": "A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to extend Claude Code, Claude Desktop, Agent SDK and OpenClaw",
   "homepage": "https://www.buildwithclaude.com",
-  "stars": 3816,
-  "forks": 809,
-  "open_issues": 38,
+  "stars": 3823,
+  "forks": 810,
+  "open_issues": 45,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -26,27 +26,27 @@
     "subagents"
   ],
   "created_at": "2025-07-25T02:26:45Z",
-  "updated_at": "2026-12-01T21:14:59Z",
+  "updated_at": "2026-12-03T03:30:45Z",
   "pushed_at": "2026-12-01T00:08:22Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 494,
-  "days_since_push": 0,
+  "age_days": 496,
+  "days_since_push": 2,
   "health_score": 57,
   "health_components": {
     "popularity": 71.6,
-    "momentum": 2.5,
+    "momentum": 2.3,
     "maintenance": 100.0,
     "documentation": 63.0,
     "accessibility": 50.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 15,
+    "stars_gained": 14,
     "days_span": 5,
-    "stars_per_day": 3.0,
-    "lifetime_stars_per_day": 7.72,
+    "stars_per_day": 2.8,
+    "lifetime_stars_per_day": 7.71,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -136,9 +136,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:39:34+00:00",
+  "fetched_at": "2026-12-03T03:51:03+00:00",
   "categories": [
-    "desktop-ui",
+    "billing-2",
     "failover",
     "sessions-notifications"
   ],

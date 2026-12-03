@@ -6,9 +6,9 @@
   "url": "https://github.com/fatwang2/search2ai",
   "description": "Self-hosted search gateway for AI agents. Unified search, news and page extraction with provider fallback. REST API, MCP server and TypeScript library.",
   "homepage": "https://s1.dev/open-source/search2ai",
-  "stars": 1289,
-  "forks": 201,
-  "open_issues": 15,
+  "stars": 1291,
+  "forks": 202,
+  "open_issues": 16,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -28,26 +28,26 @@
     "web-search"
   ],
   "created_at": "2023-12-18T02:02:46Z",
-  "updated_at": "2026-11-30T09:16:22Z",
+  "updated_at": "2026-12-03T02:33:03Z",
   "pushed_at": "2026-11-17T07:41:13Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1079,
-  "days_since_push": 14,
-  "health_score": 51,
+  "age_days": 1081,
+  "days_since_push": 15,
+  "health_score": 52,
   "health_components": {
     "popularity": 62.2,
-    "momentum": 0.3,
+    "momentum": 0.7,
     "maintenance": 92.0,
     "documentation": 72.0,
     "accessibility": 34.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 0.4,
+    "stars_per_day": 0.8,
     "lifetime_stars_per_day": 1.19,
     "basis": "history",
     "is_fast_riser": false
@@ -149,8 +149,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:39:46+00:00",
+  "fetched_at": "2026-12-03T03:51:18+00:00",
   "categories": [
+    "billing-2",
     "model-routing-2",
     "teams-self-hosting"
   ],
@@ -177,14 +178,14 @@
         "parallel-execution",
         "self-hosted"
       ],
-      "star_ratio": 9.855,
-      "momentum_ratio": 90.5,
+      "star_ratio": 9.875,
+      "momentum_ratio": 34.0,
       "setup_delta": -34,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "9.85x the stars (12,703 vs 1,289)",
-        "90.50x the star velocity (36.2/day vs 0.4/day)",
+        "9.88x the stars (12,749 vs 1,291)",
+        "34.00x the star velocity (27.2/day vs 0.8/day)",
         "no harder to set up (32 vs 66 friction)"
       ],
       "reasons_zh": [],
@@ -213,8 +214,8 @@
           "team-collaboration",
           "worktree-isolation"
         ],
-        "incumbent_health": 51,
-        "challenger_health": 71,
+        "incumbent_health": 52,
+        "challenger_health": 69,
         "incumbent_setup_score": 66,
         "challenger_setup_score": 32
       }

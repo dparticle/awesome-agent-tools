@@ -6,7 +6,7 @@
   "url": "https://github.com/grpcer/ownmem",
   "description": "Open-source, Git-native memory for AI coding agents — deterministic local recall for Claude Code, Codex, Cursor, Gemini CLI, and compatible tools.",
   "homepage": "https://www.npmjs.com/package/ownmem",
-  "stars": 429,
+  "stars": 428,
   "forks": 10,
   "open_issues": 0,
   "language": "JavaScript",
@@ -34,13 +34,13 @@
     "project-memory"
   ],
   "created_at": "2026-08-16T12:45:36Z",
-  "updated_at": "2026-11-23T13:53:27Z",
+  "updated_at": "2026-12-02T05:25:58Z",
   "pushed_at": "2026-10-14T05:34:01Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 107,
-  "days_since_push": 48,
+  "age_days": 108,
+  "days_since_push": 49,
   "health_score": 52,
   "health_components": {
     "popularity": 52.6,
@@ -52,9 +52,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 5,
+    "days_span": 11,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 4.01,
+    "lifetime_stars_per_day": 3.96,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -144,7 +144,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:40:11+00:00",
+  "fetched_at": "2026-12-03T03:51:52+00:00",
   "categories": [
     "desktop-ui",
     "sessions-memory"
@@ -171,14 +171,14 @@
         "mcp-support",
         "memory-context"
       ],
-      "star_ratio": 3.629,
-      "momentum_ratio": 128.0,
+      "star_ratio": 3.636,
+      "momentum_ratio": 100.0,
       "setup_delta": 6,
       "dominance": 0.97,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "3.63x the stars (1,557 vs 429)",
-        "128.00x the star velocity (6.4/day vs 0.0/day)",
+        "3.64x the stars (1,556 vs 428)",
+        "100.00x the star velocity (5.0/day vs 0.0/day)",
         "slightly heavier setup (+6 friction, within tolerance)"
       ],
       "reasons_zh": [],

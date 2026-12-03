@@ -6,8 +6,8 @@
   "url": "https://github.com/ningbainb/deepseek-harness-desktop",
   "description": "Open-source Windows desktop client and GUI for DeepSeek Harness — zero-setup installer with Codex, plugins, skills, SSH, mobile remote access, and 11 skins.",
   "homepage": "https://ningbainb.github.io/deepseek-harness-desktop/",
-  "stars": 968,
-  "forks": 31,
+  "stars": 976,
+  "forks": 32,
   "open_issues": 15,
   "language": "JavaScript",
   "license": "BSD-3-Clause",
@@ -33,33 +33,33 @@
     "windows-desktop"
   ],
   "created_at": "2026-08-13T19:50:01Z",
-  "updated_at": "2026-12-01T08:43:35Z",
-  "pushed_at": "2026-11-29T06:36:17Z",
+  "updated_at": "2026-12-03T02:07:31Z",
+  "pushed_at": "2026-12-02T20:01:10Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 110,
-  "days_since_push": 2,
+  "age_days": 111,
+  "days_since_push": 0,
   "health_score": 56,
   "health_components": {
-    "popularity": 59.7,
-    "momentum": 1.2,
+    "popularity": 59.8,
+    "momentum": 2.0,
     "maintenance": 100.0,
     "documentation": 45.0,
     "accessibility": 100.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 7,
+    "stars_gained": 12,
     "days_span": 5,
-    "stars_per_day": 1.4,
-    "lifetime_stars_per_day": 8.8,
+    "stars_per_day": 2.4,
+    "lifetime_stars_per_day": 8.79,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "ningbainb/deepseek-harness-desktop",
-    "readme_chars": 18137,
+    "readme_chars": 18418,
     "capabilities": [
       "quota-management",
       "auto-failover",
@@ -80,7 +80,7 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "quota-management": "s x64 / macOS arm64 DMG / macOS ZIP / Linux DEB） · 项目官网 · 使用文档 · 更新日志",
+      "quota-management": "",
       "auto-failover": "",
       "remote-control": "### 任务看板与自动化 内置任务看板，可以管理： 待规划 → 待办 → 进行中 → 已完成 / 已失败 任务可以交给真实 DSH Agent Session 执行，并记录 Task Run 与 Evidence，方便查看结果和继续处理。",
       "mobile-access": "",
@@ -104,7 +104,7 @@
       "remote-control": 2,
       "mobile-access": 1,
       "multi-agent-orchestration": 3,
-      "worktree-isolation": 3,
+      "worktree-isolation": 2,
       "model-routing": 3,
       "provider-aggregation": 3,
       "billing-metering": 1,
@@ -168,7 +168,7 @@
       "signals": [
         "Chinese: directory framing"
       ],
-      "external_link_ratio": 1.434
+      "external_link_ratio": 1.412
     },
     "highlights": [
       "Windows core 28/28、packaged-full 44/44，无豁免；真实 Setup 新装、4.3.0/5.0.0/5.0.1 分别升级、同版覆盖、重启、卸载与旧 provider/会话数据保全通过。",
@@ -185,9 +185,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:39:51+00:00",
+  "fetched_at": "2026-12-03T03:51:24+00:00",
   "categories": [
-    "billing",
+    "failover",
     "mobile",
     "providers-2"
   ],

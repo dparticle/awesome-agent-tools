@@ -6,9 +6,9 @@
   "url": "https://github.com/vstorm-co/agenticos",
   "description": "Open-source, self-hosted AI agent platform for your company's AI teammates. Build, run and govern agents on your own servers and models: shared chat, RAG, skills, a real browser, 4,700+ MCP servers, budgets, approvals and an audit trail. An alternative to ChatGPT Enterprise and Grok Bot. Apache-2.0, built on Pydantic AI.",
   "homepage": "https://vstorm-co.github.io/vstormos-landing/",
-  "stars": 951,
-  "forks": 204,
-  "open_issues": 108,
+  "stars": 963,
+  "forks": 205,
+  "open_issues": 101,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,27 +34,27 @@
     "self-hosted"
   ],
   "created_at": "2026-07-31T09:53:01Z",
-  "updated_at": "2026-12-01T20:24:35Z",
-  "pushed_at": "2026-12-01T19:46:04Z",
+  "updated_at": "2026-12-03T02:15:34Z",
+  "pushed_at": "2026-12-03T01:11:07Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 123,
+  "age_days": 124,
   "days_since_push": 0,
-  "health_score": 62,
+  "health_score": 61,
   "health_components": {
-    "popularity": 59.6,
-    "momentum": 10.8,
+    "popularity": 59.7,
+    "momentum": 7.5,
     "maintenance": 100.0,
     "documentation": 68.0,
     "accessibility": 96.0
   },
-  "tier": "recommended",
+  "tier": "notable",
   "momentum": {
-    "stars_gained": 65,
+    "stars_gained": 45,
     "days_span": 5,
-    "stars_per_day": 13.0,
-    "lifetime_stars_per_day": 7.73,
+    "stars_per_day": 9.0,
+    "lifetime_stars_per_day": 7.77,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -186,10 +186,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:39:51+00:00",
+  "fetched_at": "2026-12-03T03:51:24+00:00",
   "categories": [
+    "billing-2",
     "desktop-ui",
-    "failover",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",

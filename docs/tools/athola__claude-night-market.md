@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Python |
 | Created | 2025-11-23 |
-| Last push | 2026-11-30 (1 days ago) |
+| Last push | 2026-12-03 (0 days ago) |
 | Analyzed README | 11,264 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor)** — Superseded by hoangsonww/Claude-Code-Agent-Monitor: covers 100% of capabilities (4/4).

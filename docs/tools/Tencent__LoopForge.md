@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 6,001 |
-| Star velocity | 4.3/day (history basis, 7d span) |
-| Health score | 59/100 |
+| Stars | 6,194 |
+| Star velocity | 14.8/day (history basis, 5d span) |
+| Health score | 61/100 |
 | Documentation | 71/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | NOASSERTION |
 | Language | Go |
 | Created | 2026-07-28 |
-| Last push | 2026-12-01 (0 days ago) |
-| Analyzed README | 23,571 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-03 (0 days ago) |
+| Analyzed README | 23,741 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -100,8 +100,8 @@ Score **71/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 75.6 |
-| momentum | 3.6 |
+| popularity | 75.8 |
+| momentum | 12.3 |
 | maintenance | 100.0 |
 | documentation | 71.0 |
 | accessibility | 45.0 |

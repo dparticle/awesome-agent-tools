@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 154,
-  "days_since_push": 140,
+  "age_days": 155,
+  "days_since_push": 141,
   "health_score": 46,
   "health_components": {
     "popularity": 57.6,
@@ -33,7 +33,7 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 4.93,
+    "lifetime_stars_per_day": 4.9,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -115,8 +115,8 @@
     },
     "highlights": [
       "A wrapper CLI. No daemon, no server, no runtime state. run.sh is 8 lines.",
-      "planner-spec-expand — 1–4 sentence brief → full ambitious spec with design language and ordered feature list → starting a fresh project or major feature",
       "feature-list-json — enumerate every feature as strict JSON, passes:false, editable-passes-only → multi-session builds",
+      "planner-spec-expand — 1–4 sentence brief → full ambitious spec with design language and ordered feature list → starting a fresh project or major feature",
       "flaky-hunter — reproduce, isolate, quarantine → intermittent CI reds"
     ],
     "summary_zh_native": "",
@@ -128,23 +128,23 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:39:55+00:00",
+  "fetched_at": "2026-12-03T03:51:29+00:00",
   "categories": [
-    "desktop-ui",
-    "failover"
+    "failover",
+    "failover-2"
   ],
   "primary_category": "failover",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by thedivergentai/Game-Dev-Agentic-Skills: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 thedivergentai/Game-Dev-Agentic-Skills 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "thedivergentai/Game-Dev-Agentic-Skills",
+    "note_en": "Superseded by numman-ali/n-skills: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 numman-ali/n-skills 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "numman-ali/n-skills",
     "challenger": "",
     "supersede": {
       "incumbent": "archive228/loopkit",
-      "challenger": "thedivergentai/game-dev-agentic-skills",
+      "challenger": "numman-ali/n-skills",
       "incumbent_name": "Archive228/loopkit",
-      "challenger_name": "thedivergentai/Game-Dev-Agentic-Skills",
+      "challenger_name": "numman-ali/n-skills",
       "kind": "supersede",
       "source": "auto",
       "confidence": "medium",
@@ -156,15 +156,15 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 1.343,
-      "momentum_ratio": 24.0,
-      "setup_delta": 2,
-      "dominance": 0.807,
+      "star_ratio": 1.386,
+      "momentum_ratio": 1.0,
+      "setup_delta": -3,
+      "dominance": 0.624,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "1.34x the stars (1,019 vs 759)",
-        "24.00x the star velocity (4.8/day vs 0.2/day)",
-        "slightly heavier setup (+2 friction, within tolerance)"
+        "1.39x the stars (1,052 vs 759)",
+        "1.00x the star velocity (0.2/day vs 0.2/day)",
+        "no harder to set up (16 vs 19 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -178,17 +178,14 @@
         "challenger_capabilities": [
           "agent-runtime",
           "cross-agent-support",
-          "gui-desktop",
           "mcp-support",
-          "memory-context",
           "multi-agent-orchestration",
-          "parallel-execution",
           "skills-plugins"
         ],
         "incumbent_health": 46,
-        "challenger_health": 54,
+        "challenger_health": 52,
         "incumbent_setup_score": 19,
-        "challenger_setup_score": 21
+        "challenger_setup_score": 16
       }
     }
   }

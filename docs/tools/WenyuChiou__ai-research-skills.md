@@ -12,19 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 710 |
-| Star velocity | 2.8/day (history basis, 5d span) |
-| Health score | 56/100 |
-| Documentation | 66/100 |
+| Stars | 715 |
+| Star velocity | 2.2/day (history basis, 5d span) |
+| Health score | 55/100 |
+| Documentation | 63/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-04-25 |
-| Last push | 2026-11-30 (1 days ago) |
-| Analyzed README | 32,554 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [thedivergentai/Game-Dev-Agentic-Skills](https://github.com/thedivergentai/Game-Dev-Agentic-Skills)** — Superseded by thedivergentai/Game-Dev-Agentic-Skills: covers 100% of capabilities (5/5).
+| Last push | 2026-12-03 (0 days ago) |
+| Analyzed README | 31,322 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -38,7 +36,7 @@
 
 ### MCP support
 
-> tools are optional** — research-hub
+> peline), optional Zotero status, Obsidian cluster notes, and NotebookLM brief verification.
 
 ### GUI / desktop app
 
@@ -53,7 +51,7 @@
 - **Difficulty:** 🟢 Easy (friction score 28/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `pip install research-hub-pipeline    # >=1.3.0 for `open` (upgrade with -U if already installed)`
+- **Quickest install:** `pip install research-hub-pipeline    # v1.7.0 (upgrade with -U if installed)`
 
 **Signals that make it easy:** pip install, native installer / package
 
@@ -65,7 +63,7 @@
 
 ## Documentation quality
 
-Score **66/100**, based on these detected signals:
+Score **63/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -76,7 +74,6 @@ Score **66/100**, based on these detected signals:
 - mentions licensing
 - documents changes
 - publishes a roadmap
-- reports benchmarks
 - explains architecture
 - long, detailed README
 
@@ -84,10 +81,10 @@ Score **66/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 57.0 |
-| momentum | 2.3 |
+| popularity | 57.1 |
+| momentum | 1.8 |
 | maintenance | 100.0 |
-| documentation | 66.0 |
+| documentation | 63.0 |
 | accessibility | 72.0 |
 
 ---

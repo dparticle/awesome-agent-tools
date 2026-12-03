@@ -2,7 +2,7 @@
 
 # LnYo-Cly/ai4j
 
-> 面向 JDK 8+ 的 Java AI Agentic 开发套件：统一接入主流大模型服务，内置从工具调用、RAG、MCP、Skill、沙箱到 Agent 编排与长时任务治理的完整能力，支撑快速构建专属的 Agent 与 Harness 应用。
+> 面向 JDK 8+ 的 Java AI 开发框架，与开箱即用的跨平台桌面 / 终端 Agent 工作台
 
 [Repository](https://github.com/LnYo-Cly/ai4j) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,95 +12,65 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 443 |
-| Star velocity | 0.0/day (history basis, 5d span) |
-| Health score | 54/100 |
-| Documentation | 56/100 |
+| Stars | 444 |
+| Star velocity | 0.2/day (history basis, 5d span) |
+| Health score | 52/100 |
+| Documentation | 35/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Java |
 | Created | 2024-08-17 |
-| Last push | 2026-12-01 (0 days ago) |
-| Analyzed README | 10,270 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-03 (0 days ago) |
+| Analyzed README | 5,065 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
-### Multi-agent orchestration
-
-> eepSeek、智谱、豆包、Ollama 等由同一工厂提供服务；Chat / Responses / Messages 三套协议完整支持，Function Calling、SSE 流式原生具备；Embedding、Rerank、图像/音频/视频/音乐生成、实时对话等十类服务接口按需取用；切换平台仅需修改 PlatformType，多组 API Key 可并存并按名称路由。
-
-### Workspace isolation
-
-> nMemory）、混合检索、重排、引用标注，整条链路在 SDK 内实现，无需外挂检索框架。
-
-### Multi-provider aggregation
-
-> - 统一接入 12+ 模型平台：OpenAI、Anthropic、DeepSeek、智谱、豆包、Ollama 等由同一工厂提供服务；Chat / Responses / Messages 三套协议完整支持，Function Calling、SSE 流式原生具备；Embedding、Rerank、图像/音频/视频/音乐生成、实时对话等十类服务接口按需取用；切换平台仅需修改 PlatformType，多组 API
-
-### Session persistence
-
-> 真实密钥即可回归 Agent 行为）、TypeSafe System One（Jev）决策模型接入（choice/score/noul 并行求值，置信度门控路由与 Noul 护栏）、FlowGram 可视化工作流集成等——完整能力清单见能力地图。
-
 ### Memory & context
-
-> 整的 Agent 编排能力：ReAct、CodeAct、Deep Research 三种执行模式，StateGraph 图编排支持条件分支与循环，subagent 委派与多智能体团队协作——从简单问答到多步研究型 Agent 均有现成实现。
 
 ### Skills & plugins
 
 ### Agent runtime
 
-> / Coze / n8n 已有的 AgentFlow 编排，附带联网搜索增强。
+> 多插件清单与开发指南见 LnYo-Cly/ai4j-plugins 及 插件文档。
 
 ### MCP support
 
-> 可选 Tika 解析 PDF/Word/Excel，或 MinerU 云端解析扫描件/公式/复杂版面为 Markdown）、切块、八大向量库适配（Pinecone / Qdrant / pgvector / Milvus / Redis / Elasticsearch / Chroma / InMemory）、混合检索、重排、引用标注，整条链路在 SDK 内实现，无需外挂检索框架。
+### GUI / desktop app
 
-### Security & isolation
-
-> ）、混合检索、重排、引用标注，整条链路在 SDK 内实现，无需外挂检索框架。
-
-### Team collaboration
-
-> lling、SSE 流式原生具备；Embedding、Rerank、图像/音频/视频/音乐生成、实时对话等十类服务接口按需取用；切换平台仅需修改 PlatformType，多组 API Key 可并存并按名称路由。
+> 前往 GitHub Releases 下载对应系统安装包即可启动（内置精简运行时，支持系统托盘、内置 Harness 任务治理与插件中心）：
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 12/100)
-- **Out of the box:** no
-- **Non-programmer friendly:** no
-- **Quickest install:** `curl -fsSL https://lnyo-cly.github.io/ai4j/install.sh | sh    # Linux / macOS / Git Bash`
+- **Difficulty:** 🟢 Turnkey (friction score 0/100)
+- **Out of the box:** yes
+- **Non-programmer friendly:** yes
+- **Quickest install:** `npm i -g @lnyocly/ai4j`
 
-**Signals that make it easy:** curl | sh installer, PowerShell irm | iex installer
+**Signals that make it easy:** curl | sh installer, PowerShell irm | iex installer, native installer / package
 
-**Configuration required:** API key configuration, database dependency
-
-*Turnkey. install via curl | sh installer, PowerShell irm | iex installer; configure API key configuration, database dependency; Chinese: beginner/one-click framing*
+*Turnkey. install via curl | sh installer, PowerShell irm | iex installer; GUI application*
 
 ## Documentation quality
 
-Score **56/100**, based on these detected signals:
+Score **35/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
-- has a quick-start section
 - documents installation
 - documents configuration
-- has troubleshooting/FAQ
 - has contribution guidance
 - mentions licensing
-- has a table of contents
-- explains architecture
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
 | popularity | 52.9 |
-| momentum | 0.0 |
+| momentum | 0.2 |
 | maintenance | 100.0 |
-| documentation | 56.0 |
-| accessibility | 88.0 |
+| documentation | 35.0 |
+| accessibility | 100.0 |
 
 ---
 

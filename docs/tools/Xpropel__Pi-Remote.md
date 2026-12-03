@@ -13,32 +13,34 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 338 |
-| Star velocity | 0.4/day (history basis, 5d span) |
-| Health score | 55/100 |
-| Documentation | 65/100 |
+| Star velocity | 0.0/day (history basis, 5d span) |
+| Health score | 56/100 |
+| Documentation | 69/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-10-28 |
-| Last push | 2026-11-30 (1 days ago) |
-| Analyzed README | 16,400 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-02 (0 days ago) |
+| Analyzed README | 18,035 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Remote control
 
-> their last-used model and thinking level; new sessions use your configured default model.
+> ngside the responsive Web UI — bringing live task status right to your phone's Dynamic Island, Lock Screen, and status bar.
 
 ### Mobile access
 
-> servers), with QR scanning and pi-remote:// deep links.
+> and submit Pull Requests to help optimize and improve it together!
 
 ### Parallel execution
 
+> al › Voice Input, paired with universal 16kHz PCM WAV push-to-talk across Web, iOS, and Android.
+
 ### Model / provider routing
 
-> pi process on Windows, macOS, or Linux at all times, while your browser, Android app, or iPhone stays synced in real time — letting you read replies, inspect referenced files, answer model questions, switch models, run…
+> load) with 0600 masked key storage and pure in-memory audio forwarding.
 
 ### Agent runtime
 
@@ -60,6 +62,10 @@
 
 > p --local or npm run relay:tunnel.
 
+### Voice input
+
+> ive task status right to your phone's Dynamic Island, Lock Screen, and status bar.
+
 ## Setup reality check
 
 - **Difficulty:** 🟢 Turnkey (friction score 12/100)
@@ -77,7 +83,7 @@
 
 ## Documentation quality
 
-Score **65/100**, based on these detected signals:
+Score **69/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -89,15 +95,16 @@ Score **65/100**, based on these detected signals:
 - has contribution guidance
 - mentions licensing
 - has a Chinese translation
+- explains architecture
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
 | popularity | 50.6 |
-| momentum | 0.3 |
+| momentum | 0.0 |
 | maintenance | 100.0 |
-| documentation | 65.0 |
+| documentation | 69.0 |
 | accessibility | 88.0 |
 
 ---

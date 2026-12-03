@@ -33,22 +33,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 157,
-  "days_since_push": 144,
+  "age_days": 158,
+  "days_since_push": 145,
   "health_score": 41,
   "health_components": {
     "popularity": 54.0,
-    "momentum": 0.2,
+    "momentum": 0.0,
     "maintenance": 55.0,
     "documentation": 53.0,
     "accessibility": 55.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 0,
     "days_span": 5,
-    "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 3.2,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 3.18,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -134,23 +134,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:40:05+00:00",
+  "fetched_at": "2026-12-03T03:51:42+00:00",
   "categories": [
-    "desktop-ui",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by paperclipai/paperclip: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 paperclipai/paperclip 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "paperclipai/paperclip",
+    "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "rohitg00/agentmemory",
     "challenger": "",
     "supersede": {
       "incumbent": "linxidnju/opentag",
-      "challenger": "paperclipai/paperclip",
+      "challenger": "rohitg00/agentmemory",
       "incumbent_name": "linxidnju/OpenTag",
-      "challenger_name": "paperclipai/paperclip",
+      "challenger_name": "rohitg00/agentmemory",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -161,15 +160,15 @@
         "mcp-support",
         "security-isolation"
       ],
-      "star_ratio": 236.464,
-      "momentum_ratio": 1451.0,
-      "setup_delta": 0,
+      "star_ratio": 61.247,
+      "momentum_ratio": 376.0,
+      "setup_delta": -13,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "236.46x the stars (118,705 vs 502)",
-        "1451.00x the star velocity (290.2/day vs 0.2/day)",
-        "no harder to set up (45 vs 45 friction)"
+        "61.25x the stars (30,746 vs 502)",
+        "376.00x the star velocity (18.8/day vs 0.0/day)",
+        "no harder to set up (32 vs 45 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -181,27 +180,27 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
-          "mobile-access",
           "model-routing",
           "multi-agent-orchestration",
           "notifications",
-          "remote-control",
+          "quota-management",
           "security-isolation",
           "self-hosted",
           "session-persistence",
           "skills-plugins",
-          "team-collaboration",
-          "usage-analytics",
-          "worktree-isolation"
+          "team-collaboration"
         ],
         "incumbent_health": 41,
-        "challenger_health": 89,
+        "challenger_health": 69,
         "incumbent_setup_score": 45,
-        "challenger_setup_score": 45
+        "challenger_setup_score": 32
       }
     }
   }

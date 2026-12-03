@@ -6,8 +6,8 @@
   "url": "https://github.com/iOfficeAI/AionUi",
   "description": "Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star if you like it!",
   "homepage": "https://www.aionui.com",
-  "stars": 34611,
-  "forks": 3622,
+  "stars": 34633,
+  "forks": 3629,
   "open_issues": 910,
   "language": "TypeScript",
   "license": "Apache-2.0",
@@ -34,27 +34,27 @@
     "webui"
   ],
   "created_at": "2025-08-07T10:29:51Z",
-  "updated_at": "2026-12-01T19:32:45Z",
+  "updated_at": "2026-12-03T03:39:16Z",
   "pushed_at": "2026-11-05T05:31:20Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 481,
-  "days_since_push": 26,
+  "age_days": 482,
+  "days_since_push": 27,
   "health_score": 69,
   "health_components": {
     "popularity": 90.8,
-    "momentum": 15.3,
+    "momentum": 12.0,
     "maintenance": 92.0,
     "documentation": 63.0,
     "accessibility": 98.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 92,
+    "stars_gained": 72,
     "days_span": 5,
-    "stars_per_day": 18.4,
-    "lifetime_stars_per_day": 71.96,
+    "stars_per_day": 14.4,
+    "lifetime_stars_per_day": 71.85,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -183,9 +183,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:39:25+00:00",
+  "fetched_at": "2026-12-03T03:50:50+00:00",
   "categories": [
-    "desktop-ui",
+    "billing-2",
     "failover",
     "parallelism"
   ],

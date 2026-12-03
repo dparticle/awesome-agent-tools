@@ -6,9 +6,9 @@
   "url": "https://github.com/kaomei/stickman-video-director",
   "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
   "homepage": "https://telegram.me/stickmanskill",
-  "stars": 9481,
-  "forks": 1611,
-  "open_issues": 5,
+  "stars": 9640,
+  "forks": 1631,
+  "open_issues": 6,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,16 +34,16 @@
     "youtube-shorts"
   ],
   "created_at": "2026-08-03T07:44:33Z",
-  "updated_at": "2026-12-01T22:35:04Z",
-  "pushed_at": "2026-11-30T10:41:04Z",
+  "updated_at": "2026-12-03T03:45:14Z",
+  "pushed_at": "2026-12-03T03:05:48Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 120,
-  "days_since_push": 1,
+  "age_days": 121,
+  "days_since_push": 0,
   "health_score": 88,
   "health_components": {
-    "popularity": 79.5,
+    "popularity": 79.7,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 73.0,
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1050,
+    "stars_gained": 824,
     "days_span": 5,
-    "stars_per_day": 210.0,
-    "lifetime_stars_per_day": 79.01,
+    "stars_per_day": 164.8,
+    "lifetime_stars_per_day": 79.67,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "kaomei/stickman-video-director",
-    "readme_chars": 59212,
+    "readme_chars": 61654,
     "capabilities": [
       "mobile-access",
       "multi-agent-orchestration",
@@ -132,7 +132,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.287
+      "external_link_ratio": 0.308
     },
     "highlights": [
       "B sound library — already available: 774 sound effects and transitions, 31 music tracks and 85 short musical stingers, licensed and ready to use",
@@ -154,17 +154,80 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-01T22:39:02+00:00",
+  "fetched_at": "2026-12-03T03:50:22+00:00",
   "categories": [
-    "desktop-ui",
+    "failover",
     "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (6/6).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (6/6)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "kaomei/stickman-video-director",
+      "challenger": "cheaper-inference/omniroute",
+      "incumbent_name": "kaomei/stickman-video-director",
+      "challenger_name": "cheaper-inference/OmniRoute",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "mobile-access",
+        "multi-agent-orchestration",
+        "self-hosted"
+      ],
+      "star_ratio": 9.531,
+      "momentum_ratio": 1.909,
+      "setup_delta": 9,
+      "dominance": 0.835,
+      "reasons": [
+        "covers 100% of capabilities (6/6)",
+        "9.53x the stars (91,880 vs 9,640)",
+        "1.91x the star velocity (314.7/day vs 164.8/day)",
+        "slightly heavier setup (+9 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "mobile-access",
+          "multi-agent-orchestration",
+          "self-hosted"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 88,
+        "challenger_health": 93,
+        "incumbent_setup_score": 23,
+        "challenger_setup_score": 32
+      }
+    }
   }
 }
