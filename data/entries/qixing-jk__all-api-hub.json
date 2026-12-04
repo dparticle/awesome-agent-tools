@@ -8,7 +8,7 @@
   "homepage": "https://all-api-hub.qixing1217.top/",
   "stars": 5102,
   "forks": 352,
-  "open_issues": 73,
+  "open_issues": 71,
   "language": "TypeScript",
   "license": "AGPL-3.0",
   "topics": [
@@ -30,27 +30,27 @@
     "voapi"
   ],
   "created_at": "2025-09-08T15:51:38Z",
-  "updated_at": "2026-12-02T22:33:56Z",
-  "pushed_at": "2026-12-02T23:36:30Z",
+  "updated_at": "2026-12-04T04:04:55Z",
+  "pushed_at": "2026-12-04T04:52:55Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 450,
+  "age_days": 451,
   "days_since_push": 0,
   "health_score": 60,
   "health_components": {
     "popularity": 74.2,
-    "momentum": 2.3,
+    "momentum": 1.8,
     "maintenance": 100.0,
     "documentation": 68.0,
     "accessibility": 67.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 14,
+    "stars_gained": 11,
     "days_span": 5,
-    "stars_per_day": 2.8,
-    "lifetime_stars_per_day": 11.34,
+    "stars_per_day": 2.2,
+    "lifetime_stars_per_day": 11.31,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -161,9 +161,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:50:59+00:00",
+  "fetched_at": "2026-12-04T05:14:53+00:00",
   "categories": [
-    "billing"
+    "billing",
+    "billing-3"
   ],
   "primary_category": "billing",
   "lifecycle": {

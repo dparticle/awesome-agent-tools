@@ -17,12 +17,14 @@
 | Health score | 52/100 |
 | Documentation | 67/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | NOASSERTION |
 | Language | n/a |
 | Created | 2026-03-23 |
-| Last push | 2026-11-17 (15 days ago) |
+| Last push | 2026-11-17 (16 days ago) |
 | Analyzed README | 25,979 chars from `raw:main/README.md` |
+
+> ⚠️ **Superseded by [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** — Superseded by kajisho5/ffmpeg-skill: covers 100% of capabilities (4/4).
 
 ## What it solves
 

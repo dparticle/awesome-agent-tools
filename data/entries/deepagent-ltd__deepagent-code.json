@@ -23,8 +23,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "dev",
-  "age_days": 162,
-  "days_since_push": 27,
+  "age_days": 163,
+  "days_since_push": 28,
   "health_score": 49,
   "health_components": {
     "popularity": 52.6,
@@ -38,7 +38,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 2.65,
+    "lifetime_stars_per_day": 2.63,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -149,10 +149,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:51:52+00:00",
+  "fetched_at": "2026-12-04T05:15:32+00:00",
   "categories": [
     "desktop-ui",
-    "sessions-notifications",
+    "failover",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",

@@ -6,40 +6,40 @@
   "url": "https://github.com/cita-777/metapi",
   "description": "把你在各处注册的 New API / One API / OneHub / DoneHub / Veloera / AnyRouter / Sub2API 等站点， 汇聚成 一个 API Key、一个入口，自动发现模型、智能路由、成本最优",
   "homepage": "http://metapi.cita777.me/",
-  "stars": 3338,
+  "stars": 3336,
   "forks": 534,
-  "open_issues": 112,
+  "open_issues": 83,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
   "created_at": "2026-02-27T16:37:27Z",
-  "updated_at": "2026-12-02T10:32:31Z",
-  "pushed_at": "2026-11-15T19:03:10Z",
+  "updated_at": "2026-12-03T18:06:04Z",
+  "pushed_at": "2026-12-04T04:50:58Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 278,
-  "days_since_push": 17,
-  "health_score": 51,
+  "age_days": 279,
+  "days_since_push": 0,
+  "health_score": 53,
   "health_components": {
     "popularity": 70.5,
-    "momentum": 0.2,
-    "maintenance": 92.0,
+    "momentum": 0.0,
+    "maintenance": 100.0,
     "documentation": 66.0,
     "accessibility": 19.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
-    "days_span": 5,
-    "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 12.01,
+    "stars_gained": 0,
+    "days_span": 7,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 11.96,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "cita-777/metapi",
-    "readme_chars": 15860,
+    "readme_chars": 16718,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -48,18 +48,20 @@
       "api-gateway",
       "billing-metering",
       "usage-analytics",
+      "session-persistence",
       "self-hosted",
       "notifications",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "multi-account-switching": "",
+      "multi-account-switching": "heaper Inference** cheaperinference 官方 OpenAI 兼容网关",
       "quota-management": "代理入口 + 可选多下游 Key 策略**，模型自动聚合到 /v1/*",
       "auto-failover": "E 流式传输支持，自动格式转换（OpenAI ⇄ Claude）",
       "provider-aggregation": "",
       "api-gateway": "中转站的中转站 — 将分散的 AI 中转站聚合为一个统一网关",
       "billing-metering": "/ Embeddings / Images / Models，以及标准 /v1/files 文件接口",
       "usage-analytics": "",
+      "session-persistence": "",
       "self-hosted": "",
       "notifications": "",
       "cross-agent-support": "Mentions Claude Code, Codex, Cursor, Gemini CLI"
@@ -70,8 +72,9 @@
       "auto-failover": 1,
       "provider-aggregation": 1,
       "api-gateway": 2,
-      "billing-metering": 11,
+      "billing-metering": 13,
       "usage-analytics": 2,
+      "session-persistence": 1,
       "self-hosted": 1,
       "notifications": 5,
       "cross-agent-support": 4
@@ -129,13 +132,13 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 2.144
+      "external_link_ratio": 2.094
     },
     "highlights": [
+      "Sub2API 支持 GET-only 签到预设检测，也可手动选择预设。",
       "多通道概率分摊，基于成本（40%）、余额（30%）、使用率（30%）加权分配",
       "单 Docker 容器，默认本地数据目录部署，支持外接 MySQL / PostgreSQL 运行时数据库",
-      "多站点多账号：每个站点可添加多个账号，每个账号可持有多个 API Token",
-      "完整的 SSE 流式传输支持，自动格式转换（OpenAI ⇄ Claude）"
+      "多站点多账号：每个站点可添加多个账号，每个账号可持有多个 API Token"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -146,10 +149,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:51:04+00:00",
+  "fetched_at": "2026-12-04T05:14:56+00:00",
   "categories": [
     "billing",
-    "billing-2",
+    "billing-3",
     "providers-2"
   ],
   "primary_category": "billing",

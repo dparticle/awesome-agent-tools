@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "full_name": "duriantaco/skylos",
+  "name": "skylos",
+  "owner": "duriantaco",
+  "url": "https://github.com/duriantaco/skylos",
+  "description": "Free, open-source (Apache-2.0) CLI and PR gate that checks what AI coding agents changed before merge: deleted or skipped tests, packages that don't exist, security bugs, secrets, vulnerable dependencies, quality regressions and dead code. Runs locally, no account. Depth varies by language and check: see the docs.",
+  "homepage": "https://skylos.dev/",
+  "stars": 961,
+  "forks": 77,
+  "open_issues": 1,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "ai-agent-security",
+    "ai-generated-code",
+    "claude-code",
+    "claude-code-hooks",
+    "code-security",
+    "coding-agents",
+    "dead-code",
+    "devsecops",
+    "mcp-security",
+    "python",
+    "quality-gate",
+    "reward-hacking",
+    "sast",
+    "secret-scanning",
+    "security-scanner",
+    "slopsquatting",
+    "static-analysis",
+    "supply-chain-security",
+    "taint-analysis",
+    "typescript"
+  ],
+  "created_at": "2025-04-28T14:41:35Z",
+  "updated_at": "2026-12-03T16:14:08Z",
+  "pushed_at": "2026-12-03T02:00:27Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 584,
+  "days_since_push": 1,
+  "health_score": 56,
+  "health_components": {
+    "popularity": 59.7,
+    "momentum": 1.4,
+    "maintenance": 100.0,
+    "documentation": 83.0,
+    "accessibility": 51.0
+  },
+  "tier": "notable",
+  "momentum": {
+    "stars_gained": 961,
+    "days_span": 584,
+    "stars_per_day": 1.65,
+    "lifetime_stars_per_day": 1.65,
+    "basis": "lifetime",
+    "is_fast_riser": false
+  },
+  "analysis": {
+    "full_name": "duriantaco/skylos",
+    "readme_chars": 26059,
+    "capabilities": [
+      "billing-metering",
+      "agent-runtime",
+      "mcp-support",
+      "security-isolation",
+      "self-hosted",
+      "gui-desktop",
+      "notifications",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "billing-metering": "Enables verified CI uploads on every PR and push with no secret token to copy.",
+      "agent-runtime": "Skylos Cloud · Docs & Guides · Website · VS Code · Discord",
+      "mcp-support": "cks \"done\" while issues introduced by the agent are still open.",
+      "security-isolation": "briefs, automatic fix PRs, or weekly cleanup PRs.",
+      "self-hosted": "ongside them, adding coding-agent guardrails, framework-aware dead code, and one unified gate across security, secrets, dependencies, and quality.",
+      "gui-desktop": "s init, skylos baseline, skylos whitelist, skylos rules, skylos cache, skylos badge, skylos sonar import, skylos feedback All commands",
+      "notifications": "th skylos verify-verdict.",
+      "cross-agent-support": "Mentions Claude Code, Codex, Cursor"
+    },
+    "capability_hits": {
+      "billing-metering": 1,
+      "agent-runtime": 4,
+      "mcp-support": 2,
+      "security-isolation": 1,
+      "self-hosted": 1,
+      "gui-desktop": 1,
+      "notifications": 1,
+      "cross-agent-support": 3
+    },
+    "friction": {
+      "level": "moderate",
+      "score": 49,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
+      "easy_signals": [
+        "pip install"
+      ],
+      "hard_signals": [
+        "docker run"
+      ],
+      "config_signals": [
+        "sign-in required",
+        "database dependency",
+        "database migration",
+        "process manager"
+      ],
+      "friendliness_signals": [],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "note_en": "Some setup. install via pip install; needs docker run; configure sign-in required, database dependency",
+      "note_zh": "需要一些配置。可通过 pip install 安装；需要 docker run；需配置 sign-in required、database dependency"
+    },
+    "doc_score": 83,
+    "doc_signals": [
+      "contains code blocks",
+      "contains screenshots/diagrams",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "documents configuration",
+      "has troubleshooting/FAQ",
+      "has contribution guidance",
+      "mentions licensing",
+      "links to dedicated docs",
+      "has a Chinese translation",
+      "publishes a roadmap",
+      "reports benchmarks",
+      "explains architecture",
+      "long, detailed README"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Cursor"
+    ],
+    "summary_en": "English | Deutsch | 简体中文",
+    "summary_zh": "",
+    "install_hint": "pip install skylos",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.998
+    },
+    "highlights": [
+      "Go uses the bundled skylos-go engine (included in Linux, macOS 12+, and Windows wheels; elsewhere skylos doctor prints the build command).",
+      "CLI Output Modes — formats, TUI, and exit codes",
+      "Silence one line with a reason: query = buildquery(userid) # skylos: ignore[SKY-D211] user_id is an int from the router",
+      "Other CI commands: skylos cicd gate, skylos cicd review (inline PR comments), skylos cicd annotate, and skylos cicd postgres-check."
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-04T05:15:12+00:00",
+  "categories": [
+    "billing-2",
+    "billing-3",
+    "teams-self-hosting"
+  ],
+  "primary_category": "billing-3",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

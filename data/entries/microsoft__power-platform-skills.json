@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/power-platform-skills",
   "description": "A plugin marketplace for GitHub Copilot and other AI agents that provides Power Platform development plugins, including reusable skills, agents, and commands for building and deploying solutions.",
   "homepage": "https://microsoft.github.io/power-platform-skills/",
-  "stars": 1206,
-  "forks": 243,
-  "open_issues": 202,
+  "stars": 1210,
+  "forks": 245,
+  "open_issues": 203,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -21,26 +21,26 @@
     "power-platform"
   ],
   "created_at": "2026-01-21T18:25:14Z",
-  "updated_at": "2026-12-02T13:48:26Z",
-  "pushed_at": "2026-12-03T02:15:38Z",
+  "updated_at": "2026-12-03T20:59:17Z",
+  "pushed_at": "2026-12-04T04:19:35Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 315,
+  "age_days": 316,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
-    "popularity": 61.6,
-    "momentum": 1.5,
+    "popularity": 61.7,
+    "momentum": 1.7,
     "maintenance": 100.0,
     "documentation": 42.0,
     "accessibility": 71.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 9,
+    "stars_gained": 10,
     "days_span": 5,
-    "stars_per_day": 1.8,
+    "stars_per_day": 2.0,
     "lifetime_stars_per_day": 3.83,
     "basis": "history",
     "is_fast_riser": false
@@ -142,9 +142,8 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:51:19+00:00",
+  "fetched_at": "2026-12-04T05:15:08+00:00",
   "categories": [
-    "failover",
     "mobile"
   ],
   "primary_category": "mobile",
@@ -172,14 +171,14 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 76.186,
-      "momentum_ratio": 174.811,
+      "star_ratio": 76.114,
+      "momentum_ratio": 157.165,
       "setup_delta": 3,
       "dominance": 0.985,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "76.19x the stars (91,880 vs 1,206)",
-        "174.81x the star velocity (314.7/day vs 1.8/day)",
+        "76.11x the stars (92,098 vs 1,210)",
+        "157.16x the star velocity (314.3/day vs 2.0/day)",
         "slightly heavier setup (+3 friction, within tolerance)"
       ],
       "reasons_zh": [],

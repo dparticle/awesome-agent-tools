@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,833 |
-| Star velocity | 77.2/day (history basis, 5d span) |
-| Health score | 76/100 |
+| Stars | 5,856 |
+| Star velocity | 66.2/day (history basis, 5d span) |
+| Health score | 77/100 |
 | Documentation | 65/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Swift |
 | Created | 2026-10-11 |
-| Last push | 2026-12-02 (0 days ago) |
-| Analyzed README | 22,709 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-04 (0 days ago) |
+| Analyzed README | 24,330 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -46,13 +46,16 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 29/100)
-- **Out of the box:** no
+- **Difficulty:** 🟢 Turnkey (friction score 15/100)
+- **Out of the box:** yes
 - **Non-programmer friendly:** yes
+- **Quickest install:** `npx @midscene/ios-esp32   # start Midscene Connect at http://127.0.0.1:5820`
+
+**Signals that make it easy:** npx one-liner
 
 **Configuration required:** API key configuration
 
-*Easy. configure API key configuration; one-click setup*
+*Turnkey. install via npx one-liner; configure API key configuration; one-click setup*
 
 ## Documentation quality
 
@@ -75,11 +78,11 @@ Score **65/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 75.3 |
-| momentum | 64.3 |
+| popularity | 75.4 |
+| momentum | 55.2 |
 | maintenance | 100.0 |
 | documentation | 65.0 |
-| accessibility | 79.0 |
+| accessibility | 100.0 |
 
 ---
 

@@ -6,9 +6,9 @@
   "url": "https://github.com/leepokai/Codync",
   "description": "Open source Grok Bot alternative, Bring your own agent and subscription: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ AI agents as bots on your own computer, from iPhone, Mac, Windows, Linux or terminal. Agent-agnostic and free. Also a Muse and Dots alternative. Built in Rust.",
   "homepage": "https://www.codync.dev",
-  "stars": 2589,
-  "forks": 275,
-  "open_issues": 201,
+  "stars": 2606,
+  "forks": 280,
+  "open_issues": 195,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -34,33 +34,33 @@
     "self-hosted"
   ],
   "created_at": "2026-03-18T11:11:05Z",
-  "updated_at": "2026-12-03T03:35:54Z",
-  "pushed_at": "2026-12-03T00:28:54Z",
+  "updated_at": "2026-12-04T05:10:09Z",
+  "pushed_at": "2026-12-04T05:07:21Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 259,
+  "age_days": 260,
   "days_since_push": 0,
   "health_score": 64,
   "health_components": {
     "popularity": 68.3,
-    "momentum": 14.8,
+    "momentum": 14.5,
     "maintenance": 100.0,
-    "documentation": 63.0,
+    "documentation": 64.0,
     "accessibility": 91.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 89,
+    "stars_gained": 87,
     "days_span": 5,
-    "stars_per_day": 17.8,
-    "lifetime_stars_per_day": 10.0,
+    "stars_per_day": 17.4,
+    "lifetime_stars_per_day": 10.02,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "leepokai/Codync",
-    "readme_chars": 27433,
+    "readme_chars": 27555,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -134,7 +134,7 @@
       "note_en": "Turnkey. install via uvx one-liner, Homebrew install; configure sign-in required, database dependency; GUI application",
       "note_zh": "开箱即用。可通过 uvx one-liner、Homebrew install 安装；需配置 sign-in required、database dependency；GUI application"
     },
-    "doc_score": 63,
+    "doc_score": 64,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -164,7 +164,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.823
+      "external_link_ratio": 1.815
     },
     "highlights": [
       "codync-host (Rust, macOS, Windows and Linux) runs on your computer.",
@@ -181,11 +181,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:51:08+00:00",
+  "fetched_at": "2026-12-04T05:14:59+00:00",
   "categories": [
+    "desktop-ui",
     "mobile",
-    "parallelism",
-    "sessions-notifications"
+    "parallelism"
   ],
   "primary_category": "mobile",
   "lifecycle": {

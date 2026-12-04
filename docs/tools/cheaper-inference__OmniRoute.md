@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 91,880 |
-| Star velocity | 314.7/day (lifetime basis, 292d span) |
+| Stars | 92,098 |
+| Star velocity | 314.3/day (lifetime basis, 293d span) |
 | Health score | 93/100 |
 | Documentation | 84/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-02-13 |
-| Last push | 2026-12-03 (0 days ago) |
-| Analyzed README | 224,336 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-04 (0 days ago) |
+| Analyzed README | 224,396 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 

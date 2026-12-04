@@ -6,9 +6,9 @@
   "url": "https://github.com/kaomei/stickman-video-director",
   "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
   "homepage": "https://telegram.me/stickmanskill",
-  "stars": 9640,
-  "forks": 1631,
-  "open_issues": 6,
+  "stars": 9806,
+  "forks": 1647,
+  "open_issues": 8,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,16 +34,16 @@
     "youtube-shorts"
   ],
   "created_at": "2026-08-03T07:44:33Z",
-  "updated_at": "2026-12-03T03:45:14Z",
-  "pushed_at": "2026-12-03T03:05:48Z",
+  "updated_at": "2026-12-04T04:57:52Z",
+  "pushed_at": "2026-12-04T04:39:52Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 121,
+  "age_days": 122,
   "days_since_push": 0,
   "health_score": 88,
   "health_components": {
-    "popularity": 79.7,
+    "popularity": 79.8,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 73.0,
@@ -51,19 +51,20 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 824,
+    "stars_gained": 799,
     "days_span": 5,
-    "stars_per_day": 164.8,
-    "lifetime_stars_per_day": 79.67,
+    "stars_per_day": 159.8,
+    "lifetime_stars_per_day": 80.38,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "kaomei/stickman-video-director",
-    "readme_chars": 61654,
+    "readme_chars": 62640,
     "capabilities": [
       "mobile-access",
       "multi-agent-orchestration",
+      "billing-metering",
       "mcp-support",
       "self-hosted",
       "gui-desktop",
@@ -72,6 +73,7 @@
     "capability_evidence": {
       "mobile-access": "n language—it writes prompts, breaks your idea into shots, and generates videos in batches, keeping the same character or product consistent across shots.",
       "multi-agent-orchestration": "al animations are in preparation.",
+      "billing-metering": "hinese AI models—generate animated and stick-figure clips with Seedance (from $0.028/s at 480p) or MiniMax H3, plus DeepSeek, GLM, Kimi, and Qwen.",
       "mcp-support": "erates videos in batches, keeping the same character or product consistent across shots.",
       "self-hosted": "with reusable assets; precise timeline pacing, layout control, and easy local fine-tuning.",
       "gui-desktop": "",
@@ -80,6 +82,7 @@
     "capability_hits": {
       "mobile-access": 1,
       "multi-agent-orchestration": 1,
+      "billing-metering": 1,
       "mcp-support": 1,
       "self-hosted": 1,
       "gui-desktop": 1,
@@ -132,7 +135,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.308
+      "external_link_ratio": 0.303
     },
     "highlights": [
       "B sound library — already available: 774 sound effects and transitions, 31 music tracks and 85 short musical stingers, licensed and ready to use",
@@ -154,80 +157,16 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:50:22+00:00",
+  "fetched_at": "2026-12-04T05:14:25+00:00",
   "categories": [
-    "failover",
-    "mobile"
+    "billing-3"
   ],
-  "primary_category": "mobile",
+  "primary_category": "billing-3",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (6/6).",
-    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (6/6)。",
-    "superseded_by": "cheaper-inference/OmniRoute",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "kaomei/stickman-video-director",
-      "challenger": "cheaper-inference/omniroute",
-      "incumbent_name": "kaomei/stickman-video-director",
-      "challenger_name": "cheaper-inference/OmniRoute",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "cross-agent-support",
-        "gui-desktop",
-        "mcp-support",
-        "mobile-access",
-        "multi-agent-orchestration",
-        "self-hosted"
-      ],
-      "star_ratio": 9.531,
-      "momentum_ratio": 1.909,
-      "setup_delta": 9,
-      "dominance": 0.835,
-      "reasons": [
-        "covers 100% of capabilities (6/6)",
-        "9.53x the stars (91,880 vs 9,640)",
-        "1.91x the star velocity (314.7/day vs 164.8/day)",
-        "slightly heavier setup (+9 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "mobile-access",
-          "multi-agent-orchestration",
-          "self-hosted"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "quota-management",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "usage-analytics",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 88,
-        "challenger_health": 93,
-        "incumbent_setup_score": 23,
-        "challenger_setup_score": 32
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

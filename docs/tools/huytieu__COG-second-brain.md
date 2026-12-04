@@ -2,7 +2,7 @@
 
 # huytieu/COG-second-brain
 
-> Cognition + Obsidian + Git — A self-evolving second brain powered by AI agents, markdown files, and version control.
+> Cognition + Obsidian + Git - A self-evolving second brain powered by AI agents, markdown files, and version control.
 
 [Repository](https://github.com/huytieu/COG-second-brain) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,23 +12,23 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,556 |
-| Star velocity | 5.0/day (history basis, 5d span) |
-| Health score | 54/100 |
-| Documentation | 70/100 |
+| Stars | 1,559 |
+| Star velocity | 4.6/day (history basis, 5d span) |
+| Health score | 57/100 |
+| Documentation | 73/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2025-10-15 |
-| Last push | 2026-10-23 (41 days ago) |
-| Analyzed README | 21,966 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-03 (0 days ago) |
+| Analyzed README | 27,982 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-agent orchestration
 
-> deep dive — comprehensive analysis for board prep, retros, and strategic planning
+> deep dive - comprehensive analysis for board prep, retros, and strategic planning
 
 ### Model / provider routing
 
@@ -46,13 +46,15 @@
 
 ### MCP support
 
-> ger, Engineering Lead, Engineer, Designer, Founder, Marketer — or create your own from the template.
+> ger, Engineering Lead, Engineer, Designer, Founder, Marketer - or create your own from the template.
 
 ### Team collaboration
 
-> iene, post-condition checks, verifier pass, content factory~~ (shipped in v3.7)
+> ntenance, context bill, safety hooks, skill quality policy~~ (shipped in v3.18)
 
 ### GUI / desktop app
+
+> n skills, configurable vault location~~ (shipped in v3.8 to v3.17)
 
 ### Cross-agent support
 
@@ -60,7 +62,7 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 31/100)
+- **Difficulty:** 🟡 Some setup (friction score 43/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `npx skills add huytieu/COG-second-brain`
@@ -69,13 +71,13 @@
 
 **Signals that add work:** git clone (build from source)
 
-**Configuration required:** server/reverse-proxy setup
+**Configuration required:** config.json/yaml/toml, database dependency, server/reverse-proxy setup
 
-*Easy. install via npx one-liner; needs git clone (build from source); configure server/reverse-proxy setup*
+*Some setup. install via npx one-liner; needs git clone (build from source); configure config.json/yaml/toml, database dependency*
 
 ## Documentation quality
 
-Score **70/100**, based on these detected signals:
+Score **73/100**, based on these detected signals:
 
 - contains code blocks
 - has a task checklist
@@ -95,11 +97,11 @@ Score **70/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 63.8 |
-| momentum | 4.2 |
-| maintenance | 78.0 |
-| documentation | 70.0 |
-| accessibility | 69.0 |
+| popularity | 63.9 |
+| momentum | 3.8 |
+| maintenance | 100.0 |
+| documentation | 73.0 |
+| accessibility | 57.0 |
 
 ---
 

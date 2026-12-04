@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,983 |
-| Star velocity | 4.8/day (history basis, 5d span) |
+| Stars | 2,993 |
+| Star velocity | 5.2/day (history basis, 5d span) |
 | Health score | 57/100 |
 | Documentation | 69/100 |
 | Tier | 🔹 Notable |
@@ -21,10 +21,10 @@
 | License | MIT |
 | Language | Python |
 | Created | 2026-02-09 |
-| Last push | 2026-11-30 (2 days ago) |
+| Last push | 2026-12-03 (0 days ago) |
 | Analyzed README | 31,308 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [TencentCloud/Octop](https://github.com/TencentCloud/Octop)** — Superseded by TencentCloud/Octop: covers 100% of capabilities (7/7).
+> ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (7/7).
 
 ## What it solves
 
@@ -90,7 +90,7 @@ Score **69/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 69.5 |
-| momentum | 4.0 |
+| momentum | 4.3 |
 | maintenance | 100.0 |
 | documentation | 69.0 |
 | accessibility | 45.0 |

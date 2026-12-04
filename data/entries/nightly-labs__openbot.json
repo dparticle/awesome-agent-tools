@@ -6,9 +6,9 @@
   "url": "https://github.com/nightly-labs/openbot",
   "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
   "homepage": "https://openbot.run/",
-  "stars": 13793,
-  "forks": 1311,
-  "open_issues": 7708,
+  "stars": 14089,
+  "forks": 1364,
+  "open_issues": 7964,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -22,16 +22,16 @@
     "typescript"
   ],
   "created_at": "2026-08-12T21:32:03Z",
-  "updated_at": "2026-12-03T03:39:34Z",
-  "pushed_at": "2026-12-03T03:48:59Z",
+  "updated_at": "2026-12-04T05:07:49Z",
+  "pushed_at": "2026-12-04T05:13:32Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 112,
+  "age_days": 113,
   "days_since_push": 0,
   "health_score": 85,
   "health_components": {
-    "popularity": 82.8,
+    "popularity": 83.0,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 73.0,
@@ -39,16 +39,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1780,
+    "stars_gained": 1665,
     "days_span": 5,
-    "stars_per_day": 356.0,
-    "lifetime_stars_per_day": 123.15,
+    "stars_per_day": 333.0,
+    "lifetime_stars_per_day": 124.68,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "nightly-labs/openbot",
-    "readme_chars": 71345,
+    "readme_chars": 71174,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -163,7 +163,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.266
+      "external_link_ratio": 0.267
     },
     "highlights": [
       "~/.kimi (or $KIMISHAREDIR) — login and session history managed exclusively by the Kimi Code CLI.",
@@ -180,11 +180,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:50:16+00:00",
+  "fetched_at": "2026-12-04T05:14:20+00:00",
   "categories": [
     "billing-2",
-    "sessions",
-    "teams-self-hosting"
+    "billing-3",
+    "sessions"
   ],
   "primary_category": "sessions",
   "lifecycle": {

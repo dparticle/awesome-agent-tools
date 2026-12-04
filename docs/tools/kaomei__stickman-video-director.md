@@ -12,19 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 9,640 |
-| Star velocity | 164.8/day (history basis, 5d span) |
+| Stars | 9,806 |
+| Star velocity | 159.8/day (history basis, 5d span) |
 | Health score | 88/100 |
 | Documentation | 73/100 |
 | Tier | 🏆 Flagship |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-08-03 |
-| Last push | 2026-12-03 (0 days ago) |
-| Analyzed README | 61,654 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** — Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (6/6).
+| Last push | 2026-12-04 (0 days ago) |
+| Analyzed README | 62,640 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -35,6 +33,10 @@
 ### Multi-agent orchestration
 
 > al animations are in preparation.
+
+### Billing & metering
+
+> hinese AI models—generate animated and stick-figure clips with Seedance (from $0.028/s at 480p) or MiniMax H3, plus DeepSeek, GLM, Kimi, and Qwen.
 
 ### MCP support
 
@@ -79,7 +81,7 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 79.7 |
+| popularity | 79.8 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 73.0 |

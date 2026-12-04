@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 65,227 |
-| Star velocity | 257.4/day (history basis, 5d span) |
+| Stars | 65,472 |
+| Star velocity | 259.0/day (history basis, 5d span) |
 | Health score | 90/100 |
 | Documentation | 81/100 |
 | Tier | 🏆 Flagship |
@@ -21,14 +21,18 @@
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2025-12-28 |
-| Last push | 2026-12-02 (0 days ago) |
-| Analyzed README | 92,647 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-04 (0 days ago) |
+| Analyzed README | 95,968 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-account switching
 
 > v1.5.8 — Memory: a real heap ceiling for the dev server, source installs serve a production build, bounded LLM client and index caches, and a keep-alive fix for stray 500s.
+
+### Automatic failover
+
+> the Contributing Guide for the roles, requirements and how to apply.
 
 ### Multi-agent orchestration
 

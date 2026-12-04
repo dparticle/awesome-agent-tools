@@ -5,10 +5,10 @@
   "owner": "schmitech",
   "url": "https://github.com/schmitech/orbit",
   "description": "Self-hosted AI gateway for private RAG, natural-language data access, and tool-calling agents.",
-  "homepage": "https://schmitech.ai",
-  "stars": 368,
+  "homepage": "https://github.com/schmitech/orbit",
+  "stars": 370,
   "forks": 64,
-  "open_issues": 1,
+  "open_issues": 0,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -33,26 +33,26 @@
     "vector-database"
   ],
   "created_at": "2025-03-10T02:30:21Z",
-  "updated_at": "2026-12-02T09:24:30Z",
-  "pushed_at": "2026-12-01T14:14:21Z",
+  "updated_at": "2026-12-04T02:34:35Z",
+  "pushed_at": "2026-12-03T17:55:14Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 633,
-  "days_since_push": 1,
+  "age_days": 634,
+  "days_since_push": 0,
   "health_score": 48,
   "health_components": {
-    "popularity": 51.3,
-    "momentum": 0.3,
+    "popularity": 51.4,
+    "momentum": 0.7,
     "maintenance": 100.0,
     "documentation": 50.0,
     "accessibility": 48.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 0.4,
+    "stars_per_day": 0.8,
     "lifetime_stars_per_day": 0.58,
     "basis": "history",
     "is_fast_riser": false
@@ -153,7 +153,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:51:55+00:00",
+  "fetched_at": "2026-12-04T05:15:35+00:00",
   "categories": [
     "billing-2",
     "model-routing-2",

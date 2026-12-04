@@ -6,9 +6,9 @@
   "url": "https://github.com/milind-soni/OpenMausBot",
   "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
   "homepage": "https://www.mausbot.com/",
-  "stars": 30105,
-  "forks": 4292,
-  "open_issues": 1386,
+  "stars": 30371,
+  "forks": 4337,
+  "open_issues": 1353,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -25,12 +25,12 @@
     "typescript"
   ],
   "created_at": "2026-08-11T18:58:55Z",
-  "updated_at": "2026-12-03T03:45:20Z",
-  "pushed_at": "2026-12-03T02:50:55Z",
+  "updated_at": "2026-12-04T05:06:43Z",
+  "pushed_at": "2026-12-04T05:10:26Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 113,
+  "age_days": 114,
   "days_since_push": 0,
   "health_score": 88,
   "health_components": {
@@ -42,16 +42,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1415,
+    "stars_gained": 1412,
     "days_span": 5,
-    "stars_per_day": 283.0,
-    "lifetime_stars_per_day": 266.42,
+    "stars_per_day": 282.4,
+    "lifetime_stars_per_day": 266.41,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "milind-soni/OpenMausBot",
-    "readme_chars": 35211,
+    "readme_chars": 35456,
     "capabilities": [
       "mobile-access",
       "multi-agent-orchestration",
@@ -164,11 +164,11 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.562
+      "external_link_ratio": 1.523
     },
     "highlights": [
       "Local first. One small harness server on 127.0.0.1 owns every agent process. Transcripts, keys, and",
-      "Bring your own agents. Bots run on the claude, codex, and grok CLIs installed on your own machine",
+      "Bring your own agents. Bots run on the claude and codex CLIs installed on your own machine, or on",
       "Agents with hands. Each bot can use a cloud Linux desktop, an isolated Local VM, or—where the platform"
     ],
     "summary_zh_native": "",
@@ -180,7 +180,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:50:10+00:00",
+  "fetched_at": "2026-12-04T05:14:17+00:00",
   "categories": [
     "billing-2",
     "failover",

@@ -6,9 +6,9 @@
   "url": "https://github.com/qybaihe/bla",
   "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
   "homepage": "https://bla.tools",
-  "stars": 7510,
-  "forks": 942,
-  "open_issues": 14,
+  "stars": 7734,
+  "forks": 957,
+  "open_issues": 17,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -33,27 +33,27 @@
     "webassembly"
   ],
   "created_at": "2026-10-25T05:25:45Z",
-  "updated_at": "2026-12-03T02:42:58Z",
+  "updated_at": "2026-12-04T05:12:10Z",
   "pushed_at": "2026-12-02T05:10:01Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 38,
-  "days_since_push": 0,
-  "health_score": 79,
+  "age_days": 39,
+  "days_since_push": 2,
+  "health_score": 83,
   "health_components": {
-    "popularity": 77.5,
-    "momentum": 68.0,
+    "popularity": 77.8,
+    "momentum": 85.2,
     "maintenance": 100.0,
     "documentation": 81.0,
     "accessibility": 65.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 408,
+    "stars_gained": 511,
     "days_span": 5,
-    "stars_per_day": 81.6,
-    "lifetime_stars_per_day": 197.63,
+    "stars_per_day": 102.2,
+    "lifetime_stars_per_day": 198.31,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -156,7 +156,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:50:26+00:00",
+  "fetched_at": "2026-12-04T05:14:27+00:00",
   "categories": [
     "desktop-ui",
     "failover",

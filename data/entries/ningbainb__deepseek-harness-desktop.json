@@ -6,7 +6,7 @@
   "url": "https://github.com/ningbainb/deepseek-harness-desktop",
   "description": "Open-source Windows desktop client and GUI for DeepSeek Harness — zero-setup installer with Codex, plugins, skills, SSH, mobile remote access, and 11 skins.",
   "homepage": "https://ningbainb.github.io/deepseek-harness-desktop/",
-  "stars": 976,
+  "stars": 977,
   "forks": 32,
   "open_issues": 15,
   "language": "JavaScript",
@@ -33,33 +33,33 @@
     "windows-desktop"
   ],
   "created_at": "2026-08-13T19:50:01Z",
-  "updated_at": "2026-12-03T02:07:31Z",
-  "pushed_at": "2026-12-02T20:01:10Z",
+  "updated_at": "2026-12-03T16:42:00Z",
+  "pushed_at": "2026-12-03T21:26:57Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 111,
+  "age_days": 112,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
     "popularity": 59.8,
-    "momentum": 2.0,
+    "momentum": 2.2,
     "maintenance": 100.0,
     "documentation": 45.0,
     "accessibility": 100.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 12,
+    "stars_gained": 13,
     "days_span": 5,
-    "stars_per_day": 2.4,
-    "lifetime_stars_per_day": 8.79,
+    "stars_per_day": 2.6,
+    "lifetime_stars_per_day": 8.72,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "ningbainb/deepseek-harness-desktop",
-    "readme_chars": 18418,
+    "readme_chars": 18757,
     "capabilities": [
       "quota-management",
       "auto-failover",
@@ -91,9 +91,9 @@
       "billing-metering": "L、域名、窗口名称、截图、Prompt、工具参数、路径或凭据，详见 隐私政策。",
       "usage-analytics": "S/Linux 仍为 Preview；三端未签名，macOS 未公证。",
       "memory-context": "",
-      "skills-plugins": "eb Surface，并由桌面宿主管理本地 DSH Runtime。",
+      "skills-plugins": "s Desktop 是基于官方 DSH 的社区开源桌面工作台，用于对话、项目、插件和任务自动化。",
       "mcp-support": "与 Linux x64 为 Preview；三端全部通过后才会进入同一个 GitHub Release。",
-      "security-isolation": "deepseek-flash，定期更新目录；缺少授权或密钥失效时引导浏览器登录，不自动充值、付费或重发消息。",
+      "security-isolation": "下载最新版 (GitHub) · 国内加速 6.1.0（Windows x64 / macOS arm64 DMG / macOS ZIP / Linux DEB） · 项目官网 · 使用文档 · 更新日志",
       "gui-desktop": "DeepSeek Harness Desktop 5.0.0 Windows bai 模型接入 详细边界见 桌面架构与能力、升级与回滚指南 和 5.0.0 发布说明。",
       "notifications": "",
       "cross-agent-support": "Mentions Claude Code, Codex, OpenCode"
@@ -110,9 +110,9 @@
       "billing-metering": 1,
       "usage-analytics": 4,
       "memory-context": 1,
-      "skills-plugins": 2,
+      "skills-plugins": 3,
       "mcp-support": 3,
-      "security-isolation": 2,
+      "security-isolation": 3,
       "gui-desktop": 5,
       "notifications": 2,
       "cross-agent-support": 3
@@ -168,7 +168,7 @@
       "signals": [
         "Chinese: directory framing"
       ],
-      "external_link_ratio": 1.412
+      "external_link_ratio": 1.493
     },
     "highlights": [
       "Windows core 28/28、packaged-full 44/44，无豁免；真实 Setup 新装、4.3.0/5.0.0/5.0.1 分别升级、同版覆盖、重启、卸载与旧 provider/会话数据保全通过。",
@@ -185,7 +185,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:51:24+00:00",
+  "fetched_at": "2026-12-04T05:15:11+00:00",
   "categories": [
     "failover",
     "mobile",

@@ -6,8 +6,8 @@
   "url": "https://github.com/alchaincyf/huashu-art-motion",
   "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
   "homepage": "https://www.huasheng.ai/skills/huashu-art-motion/",
-  "stars": 8147,
-  "forks": 789,
+  "stars": 8202,
+  "forks": 795,
   "open_issues": 2,
   "language": "JavaScript",
   "license": "MIT",
@@ -26,27 +26,27 @@
     "video"
   ],
   "created_at": "2026-10-06T04:49:37Z",
-  "updated_at": "2026-12-03T03:32:06Z",
+  "updated_at": "2026-12-04T04:35:28Z",
   "pushed_at": "2026-11-28T07:11:19Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 57,
-  "days_since_push": 4,
+  "age_days": 59,
+  "days_since_push": 5,
   "health_score": 75,
   "health_components": {
-    "popularity": 78.2,
-    "momentum": 50.2,
+    "popularity": 78.3,
+    "momentum": 49.2,
     "maintenance": 100.0,
     "documentation": 58.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 301,
+    "stars_gained": 295,
     "days_span": 5,
-    "stars_per_day": 60.2,
-    "lifetime_stars_per_day": 142.93,
+    "stars_per_day": 59.0,
+    "lifetime_stars_per_day": 139.02,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -126,7 +126,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:50:24+00:00",
+  "fetched_at": "2026-12-04T05:14:26+00:00",
   "categories": [
     "failover-2",
     "failover-3"

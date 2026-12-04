@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 325 |
-| Star velocity | 0.4/day (history basis, 5d span) |
+| Star velocity | 0.2/day (history basis, 5d span) |
 | Health score | 41/100 |
 | Documentation | 32/100 |
 | Tier | 👀 Watchlist |
@@ -21,10 +21,10 @@
 | License | MIT |
 | Language | Python |
 | Created | 2026-03-05 |
-| Last push | 2026-10-17 (47 days ago) |
+| Last push | 2026-10-17 (48 days ago) |
 | Analyzed README | 6,433 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [WenyuChiou/ai-research-skills](https://github.com/WenyuChiou/ai-research-skills)** — Superseded by WenyuChiou/ai-research-skills: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [thedivergentai/Game-Dev-Agentic-Skills](https://github.com/thedivergentai/Game-Dev-Agentic-Skills)** — Superseded by thedivergentai/Game-Dev-Agentic-Skills: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -67,7 +67,7 @@ Score **32/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 50.2 |
-| momentum | 0.3 |
+| momentum | 0.2 |
 | maintenance | 78.0 |
 | documentation | 32.0 |
 | accessibility | 50.0 |

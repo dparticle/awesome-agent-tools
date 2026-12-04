@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 14,551 |
-| Star velocity | 138.6/day (history basis, 5d span) |
+| Stars | 14,640 |
+| Star velocity | 134.8/day (history basis, 5d span) |
 | Health score | 84/100 |
 | Documentation | 78/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-08-17 |
-| Last push | 2026-12-03 (0 days ago) |
-| Analyzed README | 56,793 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-04 (0 days ago) |
+| Analyzed README | 57,015 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (9/9).
 
@@ -38,7 +38,7 @@
 
 ### MCP support
 
-> ere is no path that acts without the record existing first.
+> il closed**: rules are Cedar policies, checked against OpenBot's schema when they are saved, and can inspect tool.name, intent, bot.id, actor.id, page.url, page.host, element.*, key, command, file.*, mcp.* and initiator…
 
 ### Security & isolation
 

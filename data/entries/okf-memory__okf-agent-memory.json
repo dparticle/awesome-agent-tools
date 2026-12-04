@@ -6,7 +6,7 @@
   "url": "https://github.com/okf-memory/okf-agent-memory",
   "description": "Git-native persistent memory for AI coding agents. Implements Google OKF v0.3 with sub-300µs in-memory BM25 search, embedded MCP server, and progressive disclosure. Slashes token bloat by 80% with zero external databases or dependencies. Built in pure Go.",
   "homepage": "https://okf-memory.dev",
-  "stars": 880,
+  "stars": 882,
   "forks": 70,
   "open_issues": 2,
   "language": "Go",
@@ -32,27 +32,27 @@
     "persistent-memory"
   ],
   "created_at": "2026-09-05T21:26:04Z",
-  "updated_at": "2026-12-01T09:57:13Z",
+  "updated_at": "2026-12-03T18:13:43Z",
   "pushed_at": "2026-11-29T09:09:08Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "develop",
-  "age_days": 88,
-  "days_since_push": 3,
+  "age_days": 89,
+  "days_since_push": 4,
   "health_score": 54,
   "health_components": {
     "popularity": 58.9,
-    "momentum": 0.3,
+    "momentum": 0.5,
     "maintenance": 100.0,
     "documentation": 70.0,
     "accessibility": 55.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 10.0,
+    "stars_per_day": 0.6,
+    "lifetime_stars_per_day": 9.91,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -146,10 +146,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:51:27+00:00",
+  "fetched_at": "2026-12-04T05:15:14+00:00",
   "categories": [
     "desktop-ui",
-    "failover",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
@@ -176,14 +175,14 @@
         "multi-agent-orchestration"
       ],
       "star_ratio": 1.768,
-      "momentum_ratio": 12.5,
-      "setup_delta": -14,
+      "momentum_ratio": 7.667,
+      "setup_delta": -2,
       "dominance": 0.88,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "1.77x the stars (1,556 vs 880)",
-        "12.50x the star velocity (5.0/day vs 0.4/day)",
-        "no harder to set up (31 vs 45 friction)"
+        "1.77x the stars (1,559 vs 882)",
+        "7.67x the star velocity (4.6/day vs 0.6/day)",
+        "no harder to set up (43 vs 45 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -206,9 +205,9 @@
           "team-collaboration"
         ],
         "incumbent_health": 54,
-        "challenger_health": 54,
+        "challenger_health": 57,
         "incumbent_setup_score": 45,
-        "challenger_setup_score": 31
+        "challenger_setup_score": 43
       }
     }
   }

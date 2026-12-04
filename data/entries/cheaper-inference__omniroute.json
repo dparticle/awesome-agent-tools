@@ -6,9 +6,9 @@
   "url": "https://github.com/cheaper-inference/OmniRoute",
   "description": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 375 providers and 1,400+ models, with smart routing, quota-aware fallback, caching and token compression. Works with Claude Code, Codex, Cursor, Cline and Copilot. Created by Diego Souza.",
   "homepage": "https://omniroute.online",
-  "stars": 91880,
-  "forks": 14409,
-  "open_issues": 1103,
+  "stars": 92098,
+  "forks": 14460,
+  "open_issues": 1098,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "token-saver"
   ],
   "created_at": "2026-02-13T12:38:31Z",
-  "updated_at": "2026-12-03T03:47:26Z",
-  "pushed_at": "2026-12-03T03:45:23Z",
+  "updated_at": "2026-12-04T05:02:08Z",
+  "pushed_at": "2026-12-04T05:07:45Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "release/v3.8.55",
-  "age_days": 292,
+  "age_days": 293,
   "days_since_push": 0,
   "health_score": 93,
   "health_components": {
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 91880,
-    "days_span": 292,
-    "stars_per_day": 314.66,
-    "lifetime_stars_per_day": 314.66,
+    "stars_gained": 92098,
+    "days_span": 293,
+    "stars_per_day": 314.33,
+    "lifetime_stars_per_day": 314.33,
     "basis": "lifetime",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "cheaper-inference/OmniRoute",
-    "readme_chars": 224336,
+    "readme_chars": 224396,
     "capabilities": [
       "quota-management",
       "auto-failover",
@@ -221,7 +221,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:50:40+00:00",
+  "fetched_at": "2026-12-04T05:14:40+00:00",
   "categories": [
     "billing-2",
     "desktop-ui",

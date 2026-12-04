@@ -12,21 +12,23 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 3,338 |
-| Star velocity | 0.2/day (history basis, 5d span) |
-| Health score | 51/100 |
+| Stars | 3,336 |
+| Star velocity | 0.0/day (history basis, 7d span) |
+| Health score | 53/100 |
 | Documentation | 66/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-02-27 |
-| Last push | 2026-11-15 (17 days ago) |
-| Analyzed README | 15,860 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-04 (0 days ago) |
+| Analyzed README | 16,718 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-account switching
+
+> heaper Inference** cheaperinference 官方 OpenAI 兼容网关
 
 ### Quota & usage management
 
@@ -47,6 +49,8 @@
 > / Embeddings / Images / Models，以及标准 /v1/files 文件接口
 
 ### Usage analytics
+
+### Session persistence
 
 ### Self-hostable
 
@@ -90,8 +94,8 @@ Score **66/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 70.5 |
-| momentum | 0.2 |
-| maintenance | 92.0 |
+| momentum | 0.0 |
+| maintenance | 100.0 |
 | documentation | 66.0 |
 | accessibility | 19.0 |
 

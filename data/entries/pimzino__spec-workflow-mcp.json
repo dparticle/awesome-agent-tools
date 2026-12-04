@@ -13,27 +13,27 @@
   "license": "GPL-3.0",
   "topics": [],
   "created_at": "2025-08-07T13:18:06Z",
-  "updated_at": "2026-11-29T12:46:44Z",
+  "updated_at": "2026-12-03T09:18:41Z",
   "pushed_at": "2026-07-03T19:19:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 482,
-  "days_since_push": 152,
+  "age_days": 483,
+  "days_since_push": 153,
   "health_score": 45,
   "health_components": {
     "popularity": 72.7,
-    "momentum": 0.1,
+    "momentum": 0.0,
     "maintenance": 55.0,
     "documentation": 58.0,
     "accessibility": 36.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
-    "days_span": 8,
-    "stars_per_day": 0.12,
-    "lifetime_stars_per_day": 8.93,
+    "stars_gained": 0,
+    "days_span": 5,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 8.91,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -142,7 +142,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:51:01+00:00",
+  "fetched_at": "2026-12-04T05:14:54+00:00",
   "categories": [
     "billing-2"
   ],

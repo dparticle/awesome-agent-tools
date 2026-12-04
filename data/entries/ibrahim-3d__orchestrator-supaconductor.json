@@ -28,8 +28,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 288,
-  "days_since_push": 66,
+  "age_days": 289,
+  "days_since_push": 67,
   "health_score": 44,
   "health_components": {
     "popularity": 51.7,
@@ -136,7 +136,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:51:55+00:00",
+  "fetched_at": "2026-12-04T05:15:35+00:00",
   "categories": [
     "parallelism"
   ],
@@ -163,14 +163,14 @@
         "parallel-execution",
         "worktree-isolation"
       ],
-      "star_ratio": 90.19,
-      "momentum_ratio": 288.0,
+      "star_ratio": 90.24,
+      "momentum_ratio": 320.0,
       "setup_delta": -70,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "90.19x the stars (34,633 vs 384)",
-        "288.00x the star velocity (14.4/day vs 0.0/day)",
+        "90.24x the stars (34,652 vs 384)",
+        "320.00x the star velocity (16.0/day vs 0.0/day)",
         "no harder to set up (2 vs 72 friction)"
       ],
       "reasons_zh": [],

@@ -7,7 +7,7 @@
   "description": "Open-source SEO & GEO audit: a zero-dependency CLI (npx), an agent skill for Claude Code, Cursor, Codex, Gemini & Copilot, 47 SEO prompts and a cited Google/Bing/AI-search knowledge base. Checks robots.txt, sitemaps, canonicals, hreflang, structured data, Core Web Vitals and AI crawlers — then fixes them.",
   "homepage": "https://codeshare.me",
   "stars": 605,
-  "forks": 322,
+  "forks": 323,
   "open_issues": 0,
   "language": "JavaScript",
   "license": "MIT",
@@ -39,21 +39,21 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1720,
-  "days_since_push": 11,
+  "age_days": 1721,
+  "days_since_push": 12,
   "health_score": 52,
   "health_components": {
     "popularity": 55.6,
-    "momentum": 0.3,
+    "momentum": 0.2,
     "maintenance": 92.0,
     "documentation": 61.0,
     "accessibility": 72.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.4,
+    "stars_per_day": 0.2,
     "lifetime_stars_per_day": 0.35,
     "basis": "history",
     "is_fast_riser": false
@@ -148,67 +148,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:51:34+00:00",
+  "fetched_at": "2026-12-04T05:15:20+00:00",
   "categories": [
     "desktop-ui",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by huytieu/COG-second-brain: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 huytieu/COG-second-brain 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "huytieu/COG-second-brain",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "umutxyp/seo-promt-master",
-      "challenger": "huytieu/cog-second-brain",
-      "incumbent_name": "umutxyp/Seo-Promt-Master",
-      "challenger_name": "huytieu/COG-second-brain",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "gui-desktop",
-        "memory-context"
-      ],
-      "star_ratio": 2.572,
-      "momentum_ratio": 12.5,
-      "setup_delta": 3,
-      "dominance": 0.95,
-      "reasons": [
-        "covers 100% of capabilities (4/4)",
-        "2.57x the stars (1,556 vs 605)",
-        "12.50x the star velocity (5.0/day vs 0.4/day)",
-        "slightly heavier setup (+3 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "memory-context"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-agent-orchestration",
-          "skills-plugins",
-          "team-collaboration"
-        ],
-        "incumbent_health": 52,
-        "challenger_health": 54,
-        "incumbent_setup_score": 28,
-        "challenger_setup_score": 31
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

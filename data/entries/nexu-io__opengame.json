@@ -6,9 +6,9 @@
   "url": "https://github.com/nexu-io/opengame",
   "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
   "homepage": "",
-  "stars": 4991,
-  "forks": 759,
-  "open_issues": 106,
+  "stars": 5275,
+  "forks": 801,
+  "open_issues": 113,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,16 +34,16 @@
     "wechat-minigame"
   ],
   "created_at": "2026-11-25T10:35:45Z",
-  "updated_at": "2026-12-03T03:49:17Z",
-  "pushed_at": "2026-12-03T03:48:46Z",
+  "updated_at": "2026-12-04T05:12:51Z",
+  "pushed_at": "2026-12-04T05:05:27Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 7,
+  "age_days": 8,
   "days_since_push": 0,
   "health_score": 84,
   "health_components": {
-    "popularity": 74.0,
+    "popularity": 74.4,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 64.0,
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 4991,
-    "days_span": 7,
-    "stars_per_day": 713.0,
-    "lifetime_stars_per_day": 713.0,
+    "stars_gained": 5275,
+    "days_span": 8,
+    "stars_per_day": 659.38,
+    "lifetime_stars_per_day": 659.38,
     "basis": "lifetime",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "nexu-io/opengame",
-    "readme_chars": 48659,
+    "readme_chars": 48456,
     "capabilities": [
       "model-routing",
       "billing-metering",
@@ -70,7 +70,7 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "model-routing": "- 🔓 **Full-Stack Open Source (BYOA + BYOK).** Code, art, video, music, voice, SFX, and Three.js 3D are all open source — plug in your favorite local agent and own API keys, or connect OpenDesign Go (Black Friday lowest-…",
+      "model-routing": "gshu, Telegram, and itch.io) or export 9:16 Playable Ads for 9 ad networks (AppLovin, Google Ads, Unity, Meta, TikTok / Pangle, Mintegral, Moloco, Liftoff & MRAID).",
       "billing-metering": "scrapers to deliver three final parcels in 90 seconds.",
       "agent-runtime": "",
       "mcp-support": "The First Super Game Agent — Ship Your First $100K Game",
@@ -141,7 +141,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.39
+      "external_link_ratio": 0.392
     },
     "highlights": [
       "Automated Gameplay Trailer (openmotion_game_trailer) — Records three real 5-second headless gameplay clips at 1280×720 (or 720×1280 for portrait games), composes an editable ~19-second titl…",
@@ -163,7 +163,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:50:30+00:00",
+  "fetched_at": "2026-12-04T05:14:31+00:00",
   "categories": [
     "billing-3",
     "desktop-ui",

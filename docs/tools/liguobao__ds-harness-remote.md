@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 4,153 |
-| Star velocity | 46.0/day (history basis, 5d span) |
+| Stars | 4,189 |
+| Star velocity | 42.0/day (history basis, 5d span) |
 | Health score | 69/100 |
 | Documentation | 66/100 |
 | Tier | ✅ Recommended |
@@ -22,7 +22,7 @@
 | Language | TypeScript |
 | Created | 2026-08-14 |
 | Last push | 2026-12-03 (0 days ago) |
-| Analyzed README | 22,115 chars from `raw:HEAD/README.md` |
+| Analyzed README | 22,447 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -60,7 +60,7 @@
 
 ### GUI / desktop app
 
-> ote sidebar Supported Control other devices or act as a Host—the choice is yours!
+> ive addons inside the host process; Linux musl uses werift.
 
 ### Cross-agent support
 
@@ -68,7 +68,7 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 28/100)
+- **Difficulty:** 🟢 Easy (friction score 21/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 
@@ -76,7 +76,7 @@
 
 **Configuration required:** sign-in required, process manager
 
-*Easy. install via native installer / package; configure sign-in required, process manager*
+*Easy. install via native installer / package; configure sign-in required, process manager; GUI application*
 
 ## Documentation quality
 
@@ -100,10 +100,10 @@ Score **66/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 72.4 |
-| momentum | 38.3 |
+| momentum | 35.0 |
 | maintenance | 100.0 |
 | documentation | 66.0 |
-| accessibility | 72.0 |
+| accessibility | 79.0 |
 
 ---
 

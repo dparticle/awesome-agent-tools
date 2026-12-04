@@ -6,9 +6,9 @@
   "url": "https://github.com/CopilotKit/OpenBot",
   "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
   "homepage": "https://open.bot",
-  "stars": 14551,
-  "forks": 1844,
-  "open_issues": 283,
+  "stars": 14640,
+  "forks": 1857,
+  "open_issues": 285,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -21,12 +21,12 @@
     "mcp"
   ],
   "created_at": "2026-08-17T00:44:59Z",
-  "updated_at": "2026-12-03T03:42:08Z",
-  "pushed_at": "2026-12-03T03:47:09Z",
+  "updated_at": "2026-12-04T05:03:41Z",
+  "pushed_at": "2026-12-04T04:50:34Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 108,
+  "age_days": 109,
   "days_since_push": 0,
   "health_score": 84,
   "health_components": {
@@ -38,16 +38,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 693,
+    "stars_gained": 674,
     "days_span": 5,
-    "stars_per_day": 138.6,
-    "lifetime_stars_per_day": 134.73,
+    "stars_per_day": 134.8,
+    "lifetime_stars_per_day": 134.31,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "CopilotKit/OpenBot",
-    "readme_chars": 56793,
+    "readme_chars": 57015,
     "capabilities": [
       "auto-failover",
       "model-routing",
@@ -64,7 +64,7 @@
       "model-routing": "",
       "api-gateway": "",
       "session-persistence": "",
-      "mcp-support": "ere is no path that acts without the record existing first.",
+      "mcp-support": "il closed**: rules are Cedar policies, checked against OpenBot's schema when they are saved, and can inspect tool.name, intent, bot.id, actor.id, page.url, page.host, element.*, key, command, file.*, mcp.* and initiator…",
       "security-isolation": "e who gets in: /admin/people lists everybody who has signed in, promotes and demotes them, and removes access, which ends the session they are using and stops the next sign-in.",
       "self-hosted": "",
       "gui-desktop": "",
@@ -146,7 +146,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.704
+      "external_link_ratio": 0.719
     },
     "highlights": [
       "Loopback by default: computers bind to 127.0.0.1 and require a per-container token, so nothing reaches a logged-in browser by knowing its port.",
@@ -163,7 +163,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:50:15+00:00",
+  "fetched_at": "2026-12-04T05:14:20+00:00",
   "categories": [
     "billing-2",
     "sessions",
@@ -196,14 +196,14 @@
         "self-hosted",
         "session-persistence"
       ],
-      "star_ratio": 21.675,
-      "momentum_ratio": 4.68,
+      "star_ratio": 21.59,
+      "momentum_ratio": 4.935,
       "setup_delta": -7,
-      "dominance": 0.992,
+      "dominance": 0.998,
       "reasons": [
         "covers 100% of capabilities (9/9)",
-        "21.68x the stars (315,394 vs 14,551)",
-        "4.68x the star velocity (648.6/day vs 138.6/day)",
+        "21.59x the stars (316,076 vs 14,640)",
+        "4.93x the star velocity (665.2/day vs 134.8/day)",
         "no harder to set up (57 vs 64 friction)"
       ],
       "reasons_zh": [],

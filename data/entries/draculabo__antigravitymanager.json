@@ -6,8 +6,8 @@
   "url": "https://github.com/Draculabo/AntigravityManager",
   "description": "Antigravity Manager is a desktop application for managing the Google accounts used by Antigravity clients (including Classic, Antigravity IDE and agy CLI). View model quota in real time, switch client accounts seamlessly, and connect AI coding tools like Claude Code, Codex and OpenCode through a high-performance local API gateway.",
   "homepage": "",
-  "stars": 2634,
-  "forks": 309,
+  "stars": 2641,
+  "forks": 310,
   "open_issues": 14,
   "language": "TypeScript",
   "license": "NOASSERTION",
@@ -24,12 +24,12 @@
     "gemini-pro"
   ],
   "created_at": "2025-11-29T15:50:32Z",
-  "updated_at": "2026-12-03T00:10:13Z",
-  "pushed_at": "2026-12-02T09:57:25Z",
+  "updated_at": "2026-12-04T03:26:24Z",
+  "pushed_at": "2026-12-04T00:48:47Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 368,
+  "age_days": 369,
   "days_since_push": 0,
   "health_score": 55,
   "health_components": {
@@ -158,7 +158,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:51:08+00:00",
+  "fetched_at": "2026-12-04T05:14:59+00:00",
   "categories": [
     "billing",
     "failover-3",
@@ -189,14 +189,14 @@
         "notifications",
         "quota-management"
       ],
-      "star_ratio": 7.935,
-      "momentum_ratio": 10.217,
+      "star_ratio": 7.936,
+      "momentum_ratio": 10.913,
       "setup_delta": -25,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "7.94x the stars (20,901 vs 2,634)",
-        "10.22x the star velocity (47.0/day vs 4.6/day)",
+        "7.94x the stars (20,958 vs 2,641)",
+        "10.91x the star velocity (50.2/day vs 4.6/day)",
         "no harder to set up (32 vs 57 friction)"
       ],
       "reasons_zh": [],
@@ -229,7 +229,7 @@
           "worktree-isolation"
         ],
         "incumbent_health": 55,
-        "challenger_health": 72,
+        "challenger_health": 73,
         "incumbent_setup_score": 57,
         "challenger_setup_score": 32
       }

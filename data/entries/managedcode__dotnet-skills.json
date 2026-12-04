@@ -6,7 +6,7 @@
   "url": "https://github.com/managedcode/dotnet-skills",
   "description": "One of the largest .NET-focused skill collections for AI coding assistants, with a catalog, CLI, and orchestration agents for Codex, Claude Code, GitHub Copilot, Gemini, and Junie.",
   "homepage": "https://skills.managed-code.com",
-  "stars": 528,
+  "stars": 530,
   "forks": 41,
   "open_issues": 4,
   "language": "C#",
@@ -21,26 +21,26 @@
     "skills"
   ],
   "created_at": "2026-03-15T10:43:01Z",
-  "updated_at": "2026-12-02T00:49:32Z",
-  "pushed_at": "2026-12-03T03:18:50Z",
+  "updated_at": "2026-12-03T18:35:41Z",
+  "pushed_at": "2026-12-04T04:55:31Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 262,
+  "age_days": 263,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
     "popularity": 54.5,
-    "momentum": 0.7,
+    "momentum": 0.5,
     "maintenance": 100.0,
     "documentation": 64.0,
     "accessibility": 90.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 4,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 0.8,
+    "stars_per_day": 0.6,
     "lifetime_stars_per_day": 2.02,
     "basis": "history",
     "is_fast_riser": false
@@ -133,7 +133,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:51:38+00:00",
+  "fetched_at": "2026-12-04T05:15:23+00:00",
   "categories": [
     "failover",
     "failover-2",
@@ -163,14 +163,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 2.125,
-      "momentum_ratio": 1.75,
+      "star_ratio": 2.117,
+      "momentum_ratio": 1.667,
       "setup_delta": 12,
-      "dominance": 0.731,
+      "dominance": 0.724,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "2.12x the stars (1,122 vs 528)",
-        "1.75x the star velocity (1.4/day vs 0.8/day)",
+        "2.12x the stars (1,122 vs 530)",
+        "1.67x the star velocity (1.0/day vs 0.6/day)",
         "slightly heavier setup (+12 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -192,7 +192,7 @@
           "skills-plugins"
         ],
         "incumbent_health": 56,
-        "challenger_health": 57,
+        "challenger_health": 56,
         "incumbent_setup_score": 22,
         "challenger_setup_score": 34
       }

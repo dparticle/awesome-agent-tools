@@ -6,9 +6,9 @@
   "url": "https://github.com/skyelan1999/aide",
   "description": "aide, AI+IDE. Self-hosted AI workspace for developers and engineers. Bring your own models, work with local or SSH projects, and automate coding and project workflows with AI agents, plugins, skills, and MCP. Keep your files, tools, and reviewable changes in one place.",
   "homepage": "https://skyelan1999.github.io/aide/",
-  "stars": 409,
+  "stars": 426,
   "forks": 3,
-  "open_issues": 29,
+  "open_issues": 7,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -25,27 +25,27 @@
     "workflow-automation"
   ],
   "created_at": "2026-09-23T11:56:05Z",
-  "updated_at": "2026-12-03T03:14:28Z",
-  "pushed_at": "2026-12-03T02:46:47Z",
+  "updated_at": "2026-12-04T02:57:56Z",
+  "pushed_at": "2026-12-03T15:46:36Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 70,
+  "age_days": 71,
   "days_since_push": 0,
-  "health_score": 52,
+  "health_score": 51,
   "health_components": {
-    "popularity": 52.2,
-    "momentum": 10.3,
+    "popularity": 52.6,
+    "momentum": 9.7,
     "maintenance": 100.0,
     "documentation": 58.0,
     "accessibility": 43.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 62,
+    "stars_gained": 58,
     "days_span": 5,
-    "stars_per_day": 12.4,
-    "lifetime_stars_per_day": 5.84,
+    "stars_per_day": 11.6,
+    "lifetime_stars_per_day": 6.0,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -127,7 +127,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:51:53+00:00",
+  "fetched_at": "2026-12-04T05:15:33+00:00",
   "categories": [
     "teams-self-hosting"
   ],
@@ -154,14 +154,14 @@
         "team-collaboration",
         "worktree-isolation"
       ],
-      "star_ratio": 159.479,
-      "momentum_ratio": 20.758,
+      "star_ratio": 153.69,
+      "momentum_ratio": 22.328,
       "setup_delta": -9,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "159.48x the stars (65,227 vs 409)",
-        "20.76x the star velocity (257.4/day vs 12.4/day)",
+        "153.69x the stars (65,472 vs 426)",
+        "22.33x the star velocity (259.0/day vs 11.6/day)",
         "no harder to set up (48 vs 57 friction)"
       ],
       "reasons_zh": [],
@@ -175,6 +175,7 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "auto-failover",
           "billing-metering",
           "cross-agent-support",
           "gui-desktop",
@@ -191,7 +192,7 @@
           "usage-analytics",
           "worktree-isolation"
         ],
-        "incumbent_health": 52,
+        "incumbent_health": 51,
         "challenger_health": 90,
         "incumbent_setup_score": 57,
         "challenger_setup_score": 48

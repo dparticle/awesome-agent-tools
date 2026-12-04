@@ -8,7 +8,7 @@
   "homepage": "https://www.yalc.ai",
   "stars": 334,
   "forks": 90,
-  "open_issues": 10,
+  "open_issues": 11,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -27,8 +27,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 332,
-  "days_since_push": 104,
+  "age_days": 333,
+  "days_since_push": 105,
   "health_score": 41,
   "health_components": {
     "popularity": 50.5,
@@ -42,7 +42,7 @@
     "stars_gained": 2,
     "days_span": 5,
     "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 1.01,
+    "lifetime_stars_per_day": 1.0,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -144,12 +144,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:51:58+00:00",
+  "fetched_at": "2026-12-04T05:15:37+00:00",
   "categories": [
-    "failover",
-    "sessions-notifications"
+    "failover"
   ],
-  "primary_category": "sessions-notifications",
+  "primary_category": "failover",
   "lifecycle": {
     "state": "active",
     "note_en": "",

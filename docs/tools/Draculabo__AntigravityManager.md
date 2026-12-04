@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,634 |
+| Stars | 2,641 |
 | Star velocity | 4.6/day (history basis, 5d span) |
 | Health score | 55/100 |
 | Documentation | 61/100 |
@@ -21,7 +21,7 @@
 | License | NOASSERTION |
 | Language | TypeScript |
 | Created | 2025-11-29 |
-| Last push | 2026-12-02 (0 days ago) |
+| Last push | 2026-12-04 (0 days ago) |
 | Analyzed README | 20,123 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [jlcodes99/cockpit-tools](https://github.com/jlcodes99/cockpit-tools)** — Superseded by jlcodes99/cockpit-tools: covers 100% of capabilities (7/7).

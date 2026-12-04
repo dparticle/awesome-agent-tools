@@ -6,19 +6,19 @@
   "url": "https://github.com/msitarzewski/agency-agents",
   "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
   "homepage": "",
-  "stars": 172818,
-  "forks": 28213,
-  "open_issues": 298,
+  "stars": 173005,
+  "forks": 28288,
+  "open_issues": 297,
   "language": "Shell",
   "license": "MIT",
   "topics": [],
   "created_at": "2025-10-13T12:12:29Z",
-  "updated_at": "2026-12-03T03:44:08Z",
-  "pushed_at": "2026-12-03T03:14:06Z",
+  "updated_at": "2026-12-04T05:11:44Z",
+  "pushed_at": "2026-12-03T17:06:38Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 415,
+  "age_days": 416,
   "days_since_push": 0,
   "health_score": 98,
   "health_components": {
@@ -30,10 +30,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 2041,
+    "stars_gained": 1601,
     "days_span": 5,
-    "stars_per_day": 408.2,
-    "lifetime_stars_per_day": 416.43,
+    "stars_per_day": 320.2,
+    "lifetime_stars_per_day": 415.88,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -167,8 +167,8 @@
     },
     "highlights": [
       "👔 Senior Project Manager - Scope and task planning",
-      "📝 10,000+ lines of personality, process, and code examples",
       "🧪 Experiment Tracker - A/B test planning",
+      "📝 10,000+ lines of personality, process, and code examples",
       "🔍 Reality Checker - Production readiness"
     ],
     "summary_zh_native": "",
@@ -180,10 +180,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:50:35+00:00",
+  "fetched_at": "2026-12-04T05:14:36+00:00",
   "categories": [
-    "billing-2",
     "billing-3",
+    "desktop-ui",
     "mobile"
   ],
   "primary_category": "mobile",

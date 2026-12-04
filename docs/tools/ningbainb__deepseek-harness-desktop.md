@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 976 |
-| Star velocity | 2.4/day (history basis, 5d span) |
+| Stars | 977 |
+| Star velocity | 2.6/day (history basis, 5d span) |
 | Health score | 56/100 |
 | Documentation | 45/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | BSD-3-Clause |
 | Language | JavaScript |
 | Created | 2026-08-13 |
-| Last push | 2026-12-02 (0 days ago) |
-| Analyzed README | 18,418 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-03 (0 days ago) |
+| Analyzed README | 18,757 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -64,7 +64,7 @@
 
 ### Skills & plugins
 
-> eb Surface，并由桌面宿主管理本地 DSH Runtime。
+> s Desktop 是基于官方 DSH 的社区开源桌面工作台，用于对话、项目、插件和任务自动化。
 
 ### MCP support
 
@@ -72,7 +72,7 @@
 
 ### Security & isolation
 
-> deepseek-flash，定期更新目录；缺少授权或密钥失效时引导浏览器登录，不自动充值、付费或重发消息。
+> 下载最新版 (GitHub) · 国内加速 6.1.0（Windows x64 / macOS arm64 DMG / macOS ZIP / Linux DEB） · 项目官网 · 使用文档 · 更新日志
 
 ### GUI / desktop app
 
@@ -114,7 +114,7 @@ Score **45/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 59.8 |
-| momentum | 2.0 |
+| momentum | 2.2 |
 | maintenance | 100.0 |
 | documentation | 45.0 |
 | accessibility | 100.0 |

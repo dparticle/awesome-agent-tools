@@ -21,7 +21,7 @@
 | License | NOASSERTION |
 | Language | Go |
 | Created | 2026-01-11 |
-| Last push | 2026-12-01 (1 days ago) |
+| Last push | 2026-12-03 (0 days ago) |
 | Analyzed README | 37,299 chars from `raw:HEAD/README.md` |
 
 ## What it solves

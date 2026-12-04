@@ -6,9 +6,9 @@
   "url": "https://github.com/HKUDS/DeepTutor",
   "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
   "homepage": "http://arxiv.org/abs/2604.26962",
-  "stars": 65227,
-  "forks": 7855,
-  "open_issues": 444,
+  "stars": 65472,
+  "forks": 7876,
+  "open_issues": 399,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -23,12 +23,12 @@
     "rag"
   ],
   "created_at": "2025-12-28T15:35:54Z",
-  "updated_at": "2026-12-03T03:40:51Z",
-  "pushed_at": "2026-12-02T16:23:43Z",
+  "updated_at": "2026-12-04T04:49:52Z",
+  "pushed_at": "2026-12-04T02:37:18Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 339,
+  "age_days": 340,
   "days_since_push": 0,
   "health_score": 90,
   "health_components": {
@@ -40,18 +40,19 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1287,
+    "stars_gained": 1295,
     "days_span": 5,
-    "stars_per_day": 257.4,
-    "lifetime_stars_per_day": 192.41,
+    "stars_per_day": 259.0,
+    "lifetime_stars_per_day": 192.56,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "HKUDS/DeepTutor",
-    "readme_chars": 92647,
+    "readme_chars": 95968,
     "capabilities": [
       "multi-account-switching",
+      "auto-failover",
       "multi-agent-orchestration",
       "worktree-isolation",
       "model-routing",
@@ -70,6 +71,7 @@
     ],
     "capability_evidence": {
       "multi-account-switching": "v1.5.8 — Memory: a real heap ceiling for the dev server, source installs serve a production build, bounded LLM client and index caches, and a keep-alive fix for stray 500s.",
+      "auto-failover": "the Contributing Guide for the roles, requirements and how to apply.",
       "multi-agent-orchestration": "ld versioned libraries with LlamaIndex, PageIndex, GraphRAG, or LightRAG, connect external knowledge sources, and learn beside documents, video, and audio with source-linked citations.",
       "worktree-isolation": "icy, adds an adaptive profile, and supports revocable device credentials with expiry and daily limits; authorized guardians can view reports, approve materials, and reset credentials.",
       "model-routing": "Docker CORS recovery, DISABLESSLVERIFY across SDK providers, safer code-block citations, and optional Matrix E2EE add-on.",
@@ -88,6 +90,7 @@
     },
     "capability_hits": {
       "multi-account-switching": 1,
+      "auto-failover": 1,
       "multi-agent-orchestration": 4,
       "worktree-isolation": 1,
       "model-routing": 3,
@@ -171,7 +174,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.479
+      "external_link_ratio": 1.438
     },
     "highlights": [
       "2026-10-28 🚀 DeepTutor v1.7.0 is here!",
@@ -188,10 +191,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:50:46+00:00",
+  "fetched_at": "2026-12-04T05:14:43+00:00",
   "categories": [
     "desktop-ui",
-    "failover",
+    "sessions-memory",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",

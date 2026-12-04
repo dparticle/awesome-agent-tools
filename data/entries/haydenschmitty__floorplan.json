@@ -6,9 +6,9 @@
   "url": "https://github.com/haydenschmitty/floorplan",
   "description": "See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.",
   "homepage": "https://haydenschmitty.github.io/floorplan-demo/",
-  "stars": 7513,
-  "forks": 692,
-  "open_issues": 105,
+  "stars": 7553,
+  "forks": 697,
+  "open_issues": 109,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -26,16 +26,16 @@
     "vibe-coding"
   ],
   "created_at": "2026-10-27T12:03:01Z",
-  "updated_at": "2026-12-03T02:38:07Z",
+  "updated_at": "2026-12-04T04:55:53Z",
   "pushed_at": "2026-11-16T16:57:59Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 36,
-  "days_since_push": 16,
+  "age_days": 37,
+  "days_since_push": 17,
   "health_score": 83,
   "health_components": {
-    "popularity": 77.5,
+    "popularity": 77.6,
     "momentum": 100.0,
     "maintenance": 92.0,
     "documentation": 64.0,
@@ -43,10 +43,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 7513,
-    "days_span": 36,
-    "stars_per_day": 208.69,
-    "lifetime_stars_per_day": 208.69,
+    "stars_gained": 7553,
+    "days_span": 37,
+    "stars_per_day": 204.14,
+    "lifetime_stars_per_day": 204.14,
     "basis": "lifetime",
     "is_fast_riser": true
   },
@@ -139,7 +139,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:50:25+00:00",
+  "fetched_at": "2026-12-04T05:14:28+00:00",
   "categories": [
     "desktop-ui"
   ],

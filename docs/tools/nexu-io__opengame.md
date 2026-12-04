@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 4,991 |
-| Star velocity | 713.0/day (lifetime basis, 7d span) |
+| Stars | 5,275 |
+| Star velocity | 659.4/day (lifetime basis, 8d span) |
 | Health score | 84/100 |
 | Documentation | 64/100 |
 | Tier | 🏆 Flagship |
@@ -21,14 +21,14 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-11-25 |
-| Last push | 2026-12-03 (0 days ago) |
-| Analyzed README | 48,659 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-04 (0 days ago) |
+| Analyzed README | 48,456 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Model / provider routing
 
-> - 🔓 **Full-Stack Open Source (BYOA + BYOK).** Code, art, video, music, voice, SFX, and Three.js 3D are all open source — plug in your favorite local agent and own API keys, or connect OpenDesign Go (Black Friday lowest-…
+> gshu, Telegram, and itch.io) or export 9:16 Playable Ads for 9 ad networks (AppLovin, Google Ads, Unity, Meta, TikTok / Pangle, Mintegral, Moloco, Liftoff & MRAID).
 
 ### Billing & metering
 
@@ -81,7 +81,7 @@ Score **64/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 74.0 |
+| popularity | 74.4 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 64.0 |

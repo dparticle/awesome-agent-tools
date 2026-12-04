@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 827 |
-| Star velocity | 2.4/day (history basis, 5d span) |
+| Stars | 830 |
+| Star velocity | 3.0/day (history basis, 5d span) |
 | Health score | 54/100 |
 | Documentation | 49/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Python |
 | Created | 2026-04-10 |
-| Last push | 2026-12-01 (1 days ago) |
-| Analyzed README | 7,586 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-03 (0 days ago) |
+| Analyzed README | 7,853 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -38,7 +38,7 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 18/100)
+- **Difficulty:** 🟢 Easy (friction score 24/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `npx skills add https://github.com/zhinkgit/embeddedskills -g -y`
@@ -47,7 +47,9 @@
 
 **Signals that add work:** git clone (build from source), cmake build
 
-*Turnkey. install via npx one-liner, native installer / package; needs git clone (build from source), cmake build; Chinese: beginner/one-click framing*
+**Configuration required:** config.json/yaml/toml
+
+*Easy. install via npx one-liner, native installer / package; needs git clone (build from source), cmake build; configure config.json/yaml/toml; Chinese: beginner/one-click framing*
 
 ## Documentation quality
 
@@ -67,10 +69,10 @@ Score **49/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 58.4 |
-| momentum | 2.0 |
+| momentum | 2.5 |
 | maintenance | 100.0 |
 | documentation | 49.0 |
-| accessibility | 82.0 |
+| accessibility | 76.0 |
 
 ---
 

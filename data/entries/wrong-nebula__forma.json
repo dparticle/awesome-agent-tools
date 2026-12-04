@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "full_name": "wrong-nebula/forma",
+  "name": "forma",
+  "owner": "wrong-nebula",
+  "url": "https://github.com/wrong-nebula/forma",
+  "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+  "homepage": "",
+  "stars": 5726,
+  "forks": 461,
+  "open_issues": 45,
+  "language": "Rust",
+  "license": "GPL-3.0",
+  "topics": [
+    "3d",
+    "3mf",
+    "ai-agents",
+    "cad",
+    "gltf",
+    "mcp",
+    "rust",
+    "step"
+  ],
+  "created_at": "2026-12-02T18:09:07Z",
+  "updated_at": "2026-12-04T05:13:32Z",
+  "pushed_at": "2026-12-04T05:06:18Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 1,
+  "days_since_push": 0,
+  "health_score": 78,
+  "health_components": {
+    "popularity": 75.2,
+    "momentum": 100.0,
+    "maintenance": 100.0,
+    "documentation": 60.0,
+    "accessibility": 25.0
+  },
+  "tier": "flagship",
+  "momentum": {
+    "stars_gained": 5726,
+    "days_span": 1,
+    "stars_per_day": 5726.0,
+    "lifetime_stars_per_day": 5726.0,
+    "basis": "lifetime",
+    "is_fast_riser": true
+  },
+  "analysis": {
+    "full_name": "wrong-nebula/forma",
+    "readme_chars": 18604,
+    "capabilities": [
+      "mcp-support"
+    ],
+    "capability_evidence": {
+      "mcp-support": "ional placement ( on(base), align(axis, min center max, val)), BVH-accelerated 3D clearance(a, b), 2D section(part, z) loop/area queries, Euler genus (g) diagnostics, and forma lint / --critique / MCP inspect({ lint: tr…"
+    },
+    "capability_hits": {
+      "mcp-support": 8
+    },
+    "friction": {
+      "level": "high",
+      "score": 75,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
+      "easy_signals": [],
+      "hard_signals": [
+        "git clone (build from source)",
+        "npm install/build",
+        "cargo build"
+      ],
+      "config_signals": [
+        "API token/secret"
+      ],
+      "friendliness_signals": [],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "note_en": "Involved setup. needs git clone (build from source), npm install/build; configure API token/secret",
+      "note_zh": "配置较重。需要 git clone (build from source)、npm install/build；需配置 API token/secret"
+    },
+    "doc_score": 60,
+    "doc_signals": [
+      "contains code blocks",
+      "contains screenshots/diagrams",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "has contribution guidance",
+      "mentions licensing",
+      "publishes a roadmap",
+      "reports benchmarks",
+      "explains architecture"
+    ],
+    "agents": [],
+    "summary_en": "A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.",
+    "summary_zh": "",
+    "install_hint": "npx -y forma-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.108
+    },
+    "highlights": [
+      "Optional Headless Server (forma-server): Separate opt-in HTTP/1.1 worker crate (cargo build --release -p forma-server, compact static binary, < 5 MB scratch Dockerfile) with zero impact on…",
+      "Constrained-decoding grammar: grammar/forma_pipe.gbnf (forma spec --gbnf)"
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "rising",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-04T05:14:30+00:00",
+  "categories": [
+    "billing-2"
+  ],
+  "primary_category": "billing-2",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

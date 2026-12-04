@@ -6,7 +6,7 @@
   "url": "https://github.com/gmickel/flow-next",
   "description": "Faster than your agent alone. And better. A workflow plugin that takes a bug, idea or ticket to a verified pull request: specs, cross-model review by risk, live QA, receipts in your repo. Claude Code · Codex · Cursor · Droid · Grok Build · OpenCode · Muse Code.",
   "homepage": "https://flow-next.dev",
-  "stars": 736,
+  "stars": 737,
   "forks": 64,
   "open_issues": 9,
   "language": "Python",
@@ -34,27 +34,27 @@
     "workflow"
   ],
   "created_at": "2025-12-26T22:27:07Z",
-  "updated_at": "2026-12-02T08:25:46Z",
+  "updated_at": "2026-12-03T13:27:44Z",
   "pushed_at": "2026-12-01T16:48:39Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 341,
-  "days_since_push": 1,
+  "age_days": 342,
+  "days_since_push": 2,
   "health_score": 50,
   "health_components": {
     "popularity": 57.3,
-    "momentum": 0.3,
+    "momentum": 0.5,
     "maintenance": 100.0,
     "documentation": 59.0,
     "accessibility": 37.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 2.16,
+    "stars_per_day": 0.6,
+    "lifetime_stars_per_day": 2.15,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -141,7 +141,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:51:30+00:00",
+  "fetched_at": "2026-12-04T05:15:17+00:00",
   "categories": [
     "failover-2",
     "failover-3"

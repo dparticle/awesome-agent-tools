@@ -6,9 +6,9 @@
   "url": "https://github.com/slopus/happy",
   "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
   "homepage": "https://happy.engineering/",
-  "stars": 24956,
-  "forks": 2159,
-  "open_issues": 1116,
+  "stars": 24968,
+  "forks": 2164,
+  "open_issues": 1118,
   "language": "Swift",
   "license": "MIT",
   "topics": [
@@ -23,27 +23,27 @@
     "hacktoberfest"
   ],
   "created_at": "2025-07-18T05:53:18Z",
-  "updated_at": "2026-12-03T02:56:55Z",
-  "pushed_at": "2026-12-02T10:24:52Z",
+  "updated_at": "2026-12-04T02:49:36Z",
+  "pushed_at": "2026-12-04T05:13:11Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 502,
+  "age_days": 503,
   "days_since_push": 0,
   "health_score": 64,
   "health_components": {
     "popularity": 87.9,
-    "momentum": 12.7,
+    "momentum": 12.2,
     "maintenance": 100.0,
     "documentation": 29.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 76,
+    "stars_gained": 73,
     "days_span": 5,
-    "stars_per_day": 15.2,
-    "lifetime_stars_per_day": 49.71,
+    "stars_per_day": 14.6,
+    "lifetime_stars_per_day": 49.64,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -130,8 +130,8 @@
     },
     "highlights": [
       "End-to-end encrypted mobile app.",
-      "Natively multiplayer. Invite a colleague or a friend into the session.",
       "Reuse your subscriptions. Sign in with the Claude, Codex, and Grok",
+      "Natively multiplayer. Invite a colleague or a friend into the session.",
       "happy-android: native Kotlin/Jetpack Compose Android app"
     ],
     "summary_zh_native": "",
@@ -143,10 +143,10 @@
     "seed_reason": "Drive Claude Code / Codex from a phone with end-to-end encryption.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-03T03:50:03+00:00",
+  "fetched_at": "2026-12-04T05:14:12+00:00",
   "categories": [
-    "mobile",
-    "sessions-notifications"
+    "failover",
+    "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {

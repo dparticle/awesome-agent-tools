@@ -7,8 +7,8 @@
   "description": "Self-hosted search gateway for AI agents. Unified search, news and page extraction with provider fallback. REST API, MCP server and TypeScript library.",
   "homepage": "https://s1.dev/open-source/search2ai",
   "stars": 1291,
-  "forks": 202,
-  "open_issues": 16,
+  "forks": 203,
+  "open_issues": 15,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -29,18 +29,18 @@
   ],
   "created_at": "2023-12-18T02:02:46Z",
   "updated_at": "2026-12-03T02:33:03Z",
-  "pushed_at": "2026-11-17T07:41:13Z",
+  "pushed_at": "2026-12-04T02:45:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1081,
-  "days_since_push": 15,
-  "health_score": 52,
+  "age_days": 1082,
+  "days_since_push": 0,
+  "health_score": 53,
   "health_components": {
     "popularity": 62.2,
     "momentum": 0.7,
-    "maintenance": 92.0,
-    "documentation": 72.0,
+    "maintenance": 100.0,
+    "documentation": 73.0,
     "accessibility": 34.0
   },
   "tier": "notable",
@@ -54,7 +54,7 @@
   },
   "analysis": {
     "full_name": "fatwang2/search2ai",
-    "readme_chars": 27287,
+    "readme_chars": 27502,
     "capabilities": [
       "parallel-execution",
       "model-routing",
@@ -106,7 +106,7 @@
       "note_en": "Involved setup. install via npx one-liner; needs docker run, git clone (build from source); configure environment variables, API key configuration; one-click setup",
       "note_zh": "配置较重。可通过 npx one-liner 安装；需要 docker run、git clone (build from source)；需配置 environment variables、API key configuration；one-click setup"
     },
-    "doc_score": 72,
+    "doc_score": 73,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -132,7 +132,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.257
+      "external_link_ratio": 0.291
     },
     "highlights": [
       "Google returns at most 10 results per query; the current Brave, Tavily, Outcrawl and Sofya adapters cap results at 20, the cloro adapter at 20 (two pages), or 10 (one page) when a time filt…",
@@ -149,76 +149,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-03T03:51:18+00:00",
+  "fetched_at": "2026-12-04T05:15:07+00:00",
   "categories": [
     "billing-2",
-    "model-routing-2",
-    "teams-self-hosting"
+    "model-routing-2"
   ],
-  "primary_category": "teams-self-hosting",
+  "primary_category": "billing-2",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by TencentCloud/Octop: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 TencentCloud/Octop 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "TencentCloud/Octop",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "fatwang2/search2ai",
-      "challenger": "tencentcloud/octop",
-      "incumbent_name": "fatwang2/search2ai",
-      "challenger_name": "TencentCloud/Octop",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "api-gateway",
-        "mcp-support",
-        "model-routing",
-        "parallel-execution",
-        "self-hosted"
-      ],
-      "star_ratio": 9.875,
-      "momentum_ratio": 34.0,
-      "setup_delta": -34,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "9.88x the stars (12,749 vs 1,291)",
-        "34.00x the star velocity (27.2/day vs 0.8/day)",
-        "no harder to set up (32 vs 66 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "api-gateway",
-          "mcp-support",
-          "model-routing",
-          "parallel-execution",
-          "self-hosted"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "parallel-execution",
-          "self-hosted",
-          "skills-plugins",
-          "team-collaboration",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 52,
-        "challenger_health": 69,
-        "incumbent_setup_score": 66,
-        "challenger_setup_score": 32
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }
