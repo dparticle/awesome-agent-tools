@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 8,202 |
-| Star velocity | 59.0/day (history basis, 5d span) |
-| Health score | 75/100 |
-| Documentation | 58/100 |
+| Stars | 8,280 |
+| Star velocity | 57.0/day (history basis, 5d span) |
+| Health score | 74/100 |
+| Documentation | 59/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-10-06 |
-| Last push | 2026-11-28 (5 days ago) |
-| Analyzed README | 12,189 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-05 (0 days ago) |
+| Analyzed README | 12,522 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -51,7 +51,7 @@
 
 ## Documentation quality
 
-Score **58/100**, based on these detected signals:
+Score **59/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -68,10 +68,10 @@ Score **58/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 78.3 |
-| momentum | 49.2 |
+| popularity | 78.4 |
+| momentum | 47.5 |
 | maintenance | 100.0 |
-| documentation | 58.0 |
+| documentation | 59.0 |
 | accessibility | 96.0 |
 
 ---

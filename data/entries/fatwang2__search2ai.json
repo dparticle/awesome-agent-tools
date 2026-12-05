@@ -7,7 +7,7 @@
   "description": "Self-hosted search gateway for AI agents. Unified search, news and page extraction with provider fallback. REST API, MCP server and TypeScript library.",
   "homepage": "https://s1.dev/open-source/search2ai",
   "stars": 1291,
-  "forks": 203,
+  "forks": 202,
   "open_issues": 15,
   "language": "TypeScript",
   "license": "MIT",
@@ -33,21 +33,21 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1082,
-  "days_since_push": 0,
+  "age_days": 1083,
+  "days_since_push": 1,
   "health_score": 53,
   "health_components": {
     "popularity": 62.2,
-    "momentum": 0.7,
+    "momentum": 0.3,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 34.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 4,
+    "stars_gained": 2,
     "days_span": 5,
-    "stars_per_day": 0.8,
+    "stars_per_day": 0.4,
     "lifetime_stars_per_day": 1.19,
     "basis": "history",
     "is_fast_riser": false
@@ -149,17 +149,76 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:15:07+00:00",
+  "fetched_at": "2026-12-05T13:21:50+00:00",
   "categories": [
-    "billing-2",
-    "model-routing-2"
+    "model-routing-2",
+    "teams-self-hosting"
   ],
-  "primary_category": "billing-2",
+  "primary_category": "teams-self-hosting",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "affaan-m/ECC",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "fatwang2/search2ai",
+      "challenger": "affaan-m/ecc",
+      "incumbent_name": "fatwang2/search2ai",
+      "challenger_name": "affaan-m/ECC",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "api-gateway",
+        "mcp-support",
+        "model-routing",
+        "parallel-execution",
+        "self-hosted"
+      ],
+      "star_ratio": 245.414,
+      "momentum_ratio": 1712.5,
+      "setup_delta": -9,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "245.41x the stars (316,829 vs 1,291)",
+        "1712.50x the star velocity (685.0/day vs 0.4/day)",
+        "no harder to set up (57 vs 66 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "api-gateway",
+          "mcp-support",
+          "model-routing",
+          "parallel-execution",
+          "self-hosted"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "parallel-execution",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 53,
+        "challenger_health": 89,
+        "incumbent_setup_score": 66,
+        "challenger_setup_score": 57
+      }
+    }
   }
 }

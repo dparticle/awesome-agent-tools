@@ -6,8 +6,8 @@
   "url": "https://github.com/withkynam/vibecode-pro-max-kit",
   "description": "Your AI forgets. This remembers. Spec-driven coding harness for vibecoders, product owners, CEOs and real builders — self-improving context memory, 15 agents, 33 skills working with /goal, agent-team, & workflow on autopilot loops with 0 need for human gate. Kills context rot, ships features, not spaghetti. Claude Code & Codex. Any stack",
   "homepage": "",
-  "stars": 1178,
-  "forks": 237,
+  "stars": 1180,
+  "forks": 238,
   "open_issues": 24,
   "language": "JavaScript",
   "license": "MIT",
@@ -34,27 +34,27 @@
     "vibecoding"
   ],
   "created_at": "2026-05-27T05:46:25Z",
-  "updated_at": "2026-12-03T22:51:49Z",
+  "updated_at": "2026-12-05T09:03:26Z",
   "pushed_at": "2026-06-21T08:31:44Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 190,
-  "days_since_push": 165,
+  "age_days": 192,
+  "days_since_push": 167,
   "health_score": 48,
   "health_components": {
     "popularity": 61.4,
-    "momentum": 0.7,
+    "momentum": 0.8,
     "maintenance": 55.0,
     "documentation": 60.0,
     "accessibility": 81.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 4,
+    "stars_gained": 5,
     "days_span": 5,
-    "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 6.2,
+    "stars_per_day": 1.0,
+    "lifetime_stars_per_day": 6.15,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -177,13 +177,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:15:08+00:00",
+  "fetched_at": "2026-12-05T13:21:52+00:00",
   "categories": [
     "billing-3",
-    "failover-2",
+    "isolation",
     "parallelism"
   ],
-  "primary_category": "billing-3",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

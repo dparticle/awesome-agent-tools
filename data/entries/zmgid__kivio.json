@@ -6,9 +6,9 @@
   "url": "https://github.com/ZMGID/kivio",
   "description": "Open-source desktop workspace for the coding CLIs you already use (Claude Code, Codex, OpenCode, and more), plus a Rust agent, translation, and screen Q&A.",
   "homepage": "https://kivio-desktop.xyz",
-  "stars": 589,
+  "stars": 601,
   "forks": 44,
-  "open_issues": 11,
+  "open_issues": 12,
   "language": "Rust",
   "license": "GPL-3.0",
   "topics": [
@@ -27,16 +27,16 @@
     "windows"
   ],
   "created_at": "2025-12-17T03:04:18Z",
-  "updated_at": "2026-12-03T09:56:39Z",
-  "pushed_at": "2026-12-03T08:53:11Z",
+  "updated_at": "2026-12-05T10:36:42Z",
+  "pushed_at": "2026-12-05T10:06:23Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 352,
+  "age_days": 353,
   "days_since_push": 0,
   "health_score": 60,
   "health_components": {
-    "popularity": 55.4,
+    "popularity": 55.6,
     "momentum": 1.4,
     "maintenance": 100.0,
     "documentation": 75.0,
@@ -44,10 +44,10 @@
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 589,
-    "days_span": 352,
-    "stars_per_day": 1.67,
-    "lifetime_stars_per_day": 1.67,
+    "stars_gained": 601,
+    "days_span": 353,
+    "stars_per_day": 1.7,
+    "lifetime_stars_per_day": 1.7,
     "basis": "lifetime",
     "is_fast_riser": false
   },
@@ -163,13 +163,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:15:20+00:00",
+  "fetched_at": "2026-12-05T13:22:04+00:00",
   "categories": [
     "desktop-ui",
-    "failover",
-    "parallelism"
+    "failover-2",
+    "isolation"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "isolation",
   "lifecycle": {
     "state": "active",
     "note_en": "",

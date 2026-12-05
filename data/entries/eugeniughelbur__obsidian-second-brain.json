@@ -6,9 +6,9 @@
   "url": "https://github.com/eugeniughelbur/obsidian-second-brain",
   "description": "Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 48 commands: semantic search, self-rewriting notes, key-less research, scheduled agents.",
   "homepage": "https://theaioperator.io",
-  "stars": 5557,
-  "forks": 675,
-  "open_issues": 8,
+  "stars": 5570,
+  "forks": 678,
+  "open_issues": 7,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "second-brain"
   ],
   "created_at": "2026-03-24T11:58:12Z",
-  "updated_at": "2026-12-04T04:54:51Z",
-  "pushed_at": "2026-12-01T15:58:15Z",
+  "updated_at": "2026-12-05T12:52:40Z",
+  "pushed_at": "2026-12-05T13:03:48Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 254,
-  "days_since_push": 2,
+  "age_days": 256,
+  "days_since_push": 0,
   "health_score": 64,
   "health_components": {
     "popularity": 74.9,
-    "momentum": 9.0,
+    "momentum": 10.0,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 76.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 54,
+    "stars_gained": 60,
     "days_span": 5,
-    "stars_per_day": 10.8,
-    "lifetime_stars_per_day": 21.88,
+    "stars_per_day": 12.0,
+    "lifetime_stars_per_day": 21.76,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "eugeniughelbur/obsidian-second-brain",
-    "readme_chars": 87865,
+    "readme_chars": 88834,
     "capabilities": [
       "auto-failover",
       "remote-control",
@@ -104,7 +104,7 @@
       "memory-context": 2,
       "skills-plugins": 6,
       "agent-runtime": 2,
-      "mcp-support": 9,
+      "mcp-support": 10,
       "security-isolation": 1,
       "notifications": 3,
       "cross-agent-support": 6
@@ -173,7 +173,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.364
+      "external_link_ratio": 0.371
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -185,10 +185,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:14:52+00:00",
+  "fetched_at": "2026-12-05T13:21:36+00:00",
   "categories": [
-    "billing-2",
-    "failover",
+    "failover-2",
+    "mcp",
     "model-routing-2"
   ],
   "primary_category": "model-routing-2",

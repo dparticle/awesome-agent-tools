@@ -2,7 +2,7 @@
 
 # qybaihe/bla
 
-> BLA is an open-source Node.js CLI and MCP server for developers who ship proprietary logic in client-side artifacts.
+> English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Türkçe · Русский · Tiếng Việt · ไทย · Deutsch · Español · Français · Українська · Polski · Português (Brasil) · العربية · فارسی · Bahasa Indonesia · Italiano · Ελληνικά · മലയാളം · Roman Urdu · Română
 
 [Repository](https://github.com/qybaihe/bla) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 7,734 |
-| Star velocity | 102.2/day (history basis, 5d span) |
-| Health score | 83/100 |
+| Stars | 8,293 |
+| Star velocity | 192.4/day (history basis, 5d span) |
+| Health score | 87/100 |
 | Documentation | 81/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-10-25 |
-| Last push | 2026-12-02 (2 days ago) |
-| Analyzed README | 34,191 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-05 (0 days ago) |
+| Analyzed README | 37,436 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -30,26 +30,26 @@
 
 ### Multi-agent orchestration
 
-### Skills & plugins
+> Your host agent orchestrates BLA's MCP tools (blaweaveplan → source-level logic weaving & string encryption → blaverifyweave → blaharden → blaverify) and uses nextSteps to finish the loop: it asks before promoting harde…
 
 ### Agent runtime
 
-> What did a real shell-capable coding agent actually spend? An independent experiment on BLA v3.6.0 (3 runs per target, Stage 1 only) measured **1.86×–3.58×** baseline-adjusted median input tokens on the four targets tha…
+> s, integrity coverage, and nextSteps, then run your project's own tests against the promoted build before releasing.
 
 ### MCP support
 
-> in client-side artifacts.
+> The open-source Counter-REA Blue Defense MCP & CLI that protects your own software releases against AI reverse-engineering agents (morluto/rea, autonomous decompilers, and LLM recon pipelines) — benchmarked across 16 sh…
 
 ### GUI / desktop app
 
-> et Breakers) Targets analyzer limits such as primitive-candidates, alias-selections, the ASAR header budget, WASM interface representation, SQLite column evaluation, model nesting, PCAP output, and Electron fuse sentine…
+> Breakers)** Targets analyzer limits such as primitive-candidates, alias-selections, the ASAR header budget, WASM interface representation, SQLite column evaluation, model nesting, PCAP output, and Electron fuse sentinel…
 
 ## Setup reality check
 
 - **Difficulty:** 🟢 Easy (friction score 35/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `npx -y bla-agents@3.7.0 harden . --dry-run`
+- **Quickest install:** `npx -y bla-agents@3.8.0 harden . --dry-run`
 
 **Signals that make it easy:** npx one-liner
 
@@ -82,8 +82,8 @@ Score **81/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 77.8 |
-| momentum | 85.2 |
+| popularity | 78.4 |
+| momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 81.0 |
 | accessibility | 65.0 |

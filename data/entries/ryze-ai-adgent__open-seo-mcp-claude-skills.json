@@ -6,8 +6,8 @@
   "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
   "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
   "homepage": "https://www.get-ryze.ai/how-to-connect-claude-to-google-meta-ads-mcp",
-  "stars": 11112,
-  "forks": 411,
+  "stars": 11401,
+  "forks": 414,
   "open_issues": 4,
   "language": "Shell",
   "license": "MIT",
@@ -34,27 +34,27 @@
     "seo-mcp-server"
   ],
   "created_at": "2026-08-29T23:37:01Z",
-  "updated_at": "2026-12-04T05:12:21Z",
+  "updated_at": "2026-12-05T13:20:04Z",
   "pushed_at": "2026-12-03T00:16:30Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 96,
-  "days_since_push": 1,
+  "age_days": 97,
+  "days_since_push": 2,
   "health_score": 79,
   "health_components": {
-    "popularity": 80.9,
-    "momentum": 96.5,
+    "popularity": 81.1,
+    "momentum": 97.9,
     "maintenance": 100.0,
     "documentation": 42.0,
     "accessibility": 50.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 11112,
-    "days_span": 96,
-    "stars_per_day": 115.75,
-    "lifetime_stars_per_day": 115.75,
+    "stars_gained": 11401,
+    "days_span": 97,
+    "stars_per_day": 117.54,
+    "lifetime_stars_per_day": 117.54,
     "basis": "lifetime",
     "is_fast_riser": true
   },
@@ -138,12 +138,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:14:23+00:00",
+  "fetched_at": "2026-12-05T13:21:08+00:00",
   "categories": [
-    "billing-2",
-    "failover-2"
+    "mcp"
   ],
-  "primary_category": "billing-2",
+  "primary_category": "mcp",
   "lifecycle": {
     "state": "active",
     "note_en": "",

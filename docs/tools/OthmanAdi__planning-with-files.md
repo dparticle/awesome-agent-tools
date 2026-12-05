@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 28,354 |
-| Star velocity | 14.6/day (history basis, 5d span) |
+| Stars | 28,369 |
+| Star velocity | 12.4/day (history basis, 5d span) |
 | Health score | 68/100 |
 | Documentation | 73/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Shell |
 | Created | 2026-01-03 |
-| Last push | 2026-12-03 (0 days ago) |
-| Analyzed README | 116,496 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-04 (0 days ago) |
+| Analyzed README | 116,635 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -39,6 +39,8 @@
 > ** One orchestrator owns taskplan.md and the shared summaries; every worker appends to its own ledger or assigned file.
 
 ### API gateway / proxy
+
+> nt to GPT, Claude, and Gemini.
 
 ### Session persistence
 
@@ -98,7 +100,7 @@ Score **73/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 89.1 |
-| momentum | 12.2 |
+| momentum | 10.3 |
 | maintenance | 100.0 |
 | documentation | 73.0 |
 | accessibility | 73.0 |

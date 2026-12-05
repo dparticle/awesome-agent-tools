@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 14,089 |
-| Star velocity | 333.0/day (history basis, 5d span) |
+| Stars | 14,455 |
+| Star velocity | 320.2/day (history basis, 5d span) |
 | Health score | 85/100 |
 | Documentation | 73/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | NOASSERTION |
 | Language | TypeScript |
 | Created | 2026-08-12 |
-| Last push | 2026-12-04 (0 days ago) |
-| Analyzed README | 71,174 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-05 (0 days ago) |
+| Analyzed README | 72,611 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -68,7 +68,7 @@
 
 ### GUI / desktop app
 
-> sts the new source, then publishes and pins verified artifacts through its existing release flow.
+> k, and installed plugins may connect to their own services.
 
 ### Notifications
 
@@ -115,7 +115,7 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 83.0 |
+| popularity | 83.2 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 73.0 |

@@ -24,8 +24,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 19,
-  "days_since_push": 15,
+  "age_days": 20,
+  "days_since_push": 16,
   "health_score": 47,
   "health_components": {
     "popularity": 51.0,
@@ -39,7 +39,7 @@
     "stars_gained": 4,
     "days_span": 5,
     "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 18.68,
+    "lifetime_stars_per_day": 17.75,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -132,9 +132,8 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:15:36+00:00",
+  "fetched_at": "2026-12-05T13:22:19+00:00",
   "categories": [
-    "failover",
     "failover-2"
   ],
   "primary_category": "failover-2",
@@ -160,13 +159,13 @@
         "skills-plugins"
       ],
       "star_ratio": 10.682,
-      "momentum_ratio": 2.25,
+      "momentum_ratio": 1.75,
       "setup_delta": -25,
-      "dominance": 0.901,
+      "dominance": 0.87,
       "reasons": [
         "covers 100% of capabilities (4/4)",
         "10.68x the stars (3,792 vs 355)",
-        "2.25x the star velocity (1.8/day vs 0.8/day)",
+        "1.75x the star velocity (1.4/day vs 0.8/day)",
         "no harder to set up (25 vs 50 friction)"
       ],
       "reasons_zh": [],

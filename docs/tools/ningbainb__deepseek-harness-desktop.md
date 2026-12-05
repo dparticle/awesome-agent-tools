@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 977 |
+| Stars | 980 |
 | Star velocity | 2.6/day (history basis, 5d span) |
 | Health score | 56/100 |
 | Documentation | 45/100 |
@@ -21,8 +21,8 @@
 | License | BSD-3-Clause |
 | Language | JavaScript |
 | Created | 2026-08-13 |
-| Last push | 2026-12-03 (0 days ago) |
-| Analyzed README | 18,757 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-05 (0 days ago) |
+| Analyzed README | 19,828 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -64,7 +64,7 @@
 
 ### Skills & plugins
 
-> s Desktop 是基于官方 DSH 的社区开源桌面工作台，用于对话、项目、插件和任务自动化。
+> 发行说明 · 正式安装包 · 三端验收 ## 6.2.0 正式版 本次调整隐私默认行为，减少日常对话被误拦截的情况，并修复自动更新、模型设置、插件安装和恢复。
 
 ### MCP support
 
@@ -72,7 +72,7 @@
 
 ### Security & isolation
 
-> 下载最新版 (GitHub) · 国内加速 6.1.0（Windows x64 / macOS arm64 DMG / macOS ZIP / Linux DEB） · 项目官网 · 使用文档 · 更新日志
+> 常对话被误拦截的情况，并修复自动更新、模型设置、插件安装和恢复。
 
 ### GUI / desktop app
 

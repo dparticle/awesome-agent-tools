@@ -6,9 +6,9 @@
   "url": "https://github.com/AhmadHassan-BTed/Jantt",
   "description": "Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, dependencies, and budgets offline or in free cloud rooms, import/export MS Project and P6, or embed in React, Vue, Svelte, Python, and MCP.",
   "homepage": "https://ahmadhassan-bted.github.io/Jantt/",
-  "stars": 6236,
-  "forks": 28,
-  "open_issues": 2,
+  "stars": 6238,
+  "forks": 29,
+  "open_issues": 4,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,29 +34,29 @@
     "typescript"
   ],
   "created_at": "2026-08-28T07:32:35Z",
-  "updated_at": "2026-12-04T03:31:52Z",
+  "updated_at": "2026-12-04T20:17:04Z",
   "pushed_at": "2026-12-03T14:41:27Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 97,
-  "days_since_push": 0,
-  "health_score": 76,
+  "age_days": 99,
+  "days_since_push": 1,
+  "health_score": 63,
   "health_components": {
     "popularity": 75.9,
-    "momentum": 53.6,
+    "momentum": 0.0,
     "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 87.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 6236,
-    "days_span": 97,
-    "stars_per_day": 64.29,
-    "lifetime_stars_per_day": 64.29,
-    "basis": "lifetime",
-    "is_fast_riser": true
+    "stars_gained": 0,
+    "days_span": 7,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 63.01,
+    "basis": "history",
+    "is_fast_riser": false
   },
   "analysis": {
     "full_name": "AhmadHassan-BTed/Jantt",
@@ -164,8 +164,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:14:29+00:00",
+  "fetched_at": "2026-12-05T13:21:14+00:00",
   "categories": [
+    "desktop-ui",
     "mobile"
   ],
   "primary_category": "mobile",

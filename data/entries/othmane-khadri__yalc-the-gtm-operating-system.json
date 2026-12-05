@@ -7,7 +7,7 @@
   "description": "YALC 1.0, the open-source Clay alternative. MIT, CLI-first, self-hosted, runs in Claude Code. Yalc today is an intelligent orchestration layer that runs pre configured GTM agents on your existing tech stack (CRM, sequencer and call recorder) → yalc.ai",
   "homepage": "https://www.yalc.ai",
   "stars": 334,
-  "forks": 90,
+  "forks": 91,
   "open_issues": 11,
   "language": "TypeScript",
   "license": "MIT",
@@ -27,8 +27,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 333,
-  "days_since_push": 105,
+  "age_days": 335,
+  "days_since_push": 106,
   "health_score": 41,
   "health_components": {
     "popularity": 50.5,
@@ -144,11 +144,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:15:37+00:00",
+  "fetched_at": "2026-12-05T13:22:20+00:00",
   "categories": [
-    "failover"
+    "failover-2",
+    "mcp"
   ],
-  "primary_category": "failover",
+  "primary_category": "mcp",
   "lifecycle": {
     "state": "active",
     "note_en": "",

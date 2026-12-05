@@ -2,7 +2,7 @@
 
 # cita-777/metapi
 
-> 中转站的中转站 — 将分散的 AI 中转站聚合为一个统一网关
+> A relay for relays — aggregate scattered AI relay stations into one unified gateway
 
 [Repository](https://github.com/cita-777/metapi) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,49 +12,55 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 3,336 |
+| Stars | 3,337 |
 | Star velocity | 0.0/day (history basis, 7d span) |
-| Health score | 53/100 |
-| Documentation | 66/100 |
+| Health score | 55/100 |
+| Documentation | 73/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-02-27 |
-| Last push | 2026-12-04 (0 days ago) |
-| Analyzed README | 16,718 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-05 (0 days ago) |
+| Analyzed README | 28,476 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-account switching
 
-> heaper Inference** cheaperinference 官方 OpenAI 兼容网关
+> ace — Cross-site model coverage, pricing comparison, measured metrics
 
 ### Quota & usage management
 
-> 代理入口 + 可选多下游 Key 策略**，模型自动聚合到 /v1/*
+> o URL** metapi-t9od.onrender.com
 
 ### Automatic failover
 
-> E 流式传输支持，自动格式转换（OpenAI ⇄ Claude）
+> hatGPT, Gemini, Kimi, GLM, DeepSeek, and more.
 
-### Multi-provider aggregation
+### Model / provider routing
+
+> ultipliers (SiteWeightMultipliers, control per-project upstream preference ratios)
 
 ### API gateway / proxy
 
-> 中转站的中转站 — 将分散的 AI 中转站聚合为一个统一网关
+> --- ## Architecture Overview Downstream Clients (Cursor · Claude Code · Codex · Open WebUI · Cherry Studio, etc.) &emsp;↓ &ensp;Authorization: Bearer **Metapi Gateway** &emsp;• Unified /v1 proxy for core OpenAI / Claude…
 
 ### Billing & metering
 
-> / Embeddings / Images / Models，以及标准 /v1/files 文件接口
+> t-based selection, and failover with Cursor, Claude Code, Codex, Open WebUI, and other tools.
 
 ### Usage analytics
 
-### Session persistence
+### Security & isolation
+
+> ite, multi-account**: Each site supports multiple accounts, each account can hold multiple API tokens
 
 ### Self-hostable
 
 ### Notifications
+
+> sage Logs — Proxy request logs and cost breakdown
 
 ### Cross-agent support
 
@@ -62,20 +68,22 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🔴 Involved (friction score 81/100)
+- **Difficulty:** 🔴 Involved (friction score 73/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `docker compose up -d`
 
+**Signals that make it easy:** native installer / package
+
 **Signals that add work:** docker compose up, docker run, npm install/build
 
-**Configuration required:** API key configuration, OAuth login flow, API token/secret, database dependency
+**Configuration required:** environment variables, API key configuration, OAuth login flow, sign-in required, API token/secret, database dependency, database migration, server/reverse-proxy setup
 
-*Involved setup. needs docker compose up, docker run; configure API key configuration, OAuth login flow*
+*Involved setup. install via native installer / package; needs docker compose up, docker run; configure environment variables, API key configuration*
 
 ## Documentation quality
 
-Score **66/100**, based on these detected signals:
+Score **73/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -86,8 +94,9 @@ Score **66/100**, based on these detected signals:
 - has troubleshooting/FAQ
 - has contribution guidance
 - mentions licensing
-- has a table of contents
+- has a Chinese translation
 - explains architecture
+- long, detailed README
 
 ## Score breakdown
 
@@ -96,8 +105,8 @@ Score **66/100**, based on these detected signals:
 | popularity | 70.5 |
 | momentum | 0.0 |
 | maintenance | 100.0 |
-| documentation | 66.0 |
-| accessibility | 19.0 |
+| documentation | 73.0 |
+| accessibility | 27.0 |
 
 ---
 

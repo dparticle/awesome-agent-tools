@@ -6,9 +6,9 @@
   "url": "https://github.com/BaaRai/ARTEX",
   "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
   "homepage": "",
-  "stars": 31472,
-  "forks": 11238,
-  "open_issues": 103,
+  "stars": 32576,
+  "forks": 11650,
+  "open_issues": 116,
   "language": "Go",
   "license": "AGPL-3.0",
   "topics": [
@@ -34,16 +34,16 @@
     "typescript"
   ],
   "created_at": "2026-10-08T21:14:39Z",
-  "updated_at": "2026-12-04T05:13:44Z",
-  "pushed_at": "2026-12-04T00:51:14Z",
+  "updated_at": "2026-12-05T13:19:11Z",
+  "pushed_at": "2026-12-05T01:06:57Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 56,
+  "age_days": 57,
   "days_since_push": 0,
   "health_score": 84,
   "health_components": {
-    "popularity": 90.0,
+    "popularity": 90.3,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 73.0,
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 6269,
+    "stars_gained": 6046,
     "days_span": 5,
-    "stars_per_day": 1253.8,
-    "lifetime_stars_per_day": 562.0,
+    "stars_per_day": 1209.2,
+    "lifetime_stars_per_day": 571.51,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "BaaRai/ARTEX",
-    "readme_chars": 62299,
+    "readme_chars": 62944,
     "capabilities": [
       "auto-failover",
       "multi-agent-orchestration",
@@ -97,7 +97,7 @@
       "api-gateway": 1,
       "billing-metering": 1,
       "skills-plugins": 4,
-      "mcp-support": 6,
+      "mcp-support": 7,
       "security-isolation": 1,
       "self-hosted": 4,
       "gui-desktop": 1,
@@ -168,7 +168,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.225
+      "external_link_ratio": 0.222
     },
     "highlights": [
       "nginx and ARTEX both on the host (binary, ./start.sh): the peer is 127.0.0.1; start ARTEX",
@@ -185,10 +185,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:14:16+00:00",
+  "fetched_at": "2026-12-05T13:21:02+00:00",
   "categories": [
-    "billing-2",
-    "failover",
+    "billing-3",
+    "model-routing-2",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",

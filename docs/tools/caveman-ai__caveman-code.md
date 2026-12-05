@@ -2,7 +2,7 @@
 
 # caveman-ai/caveman-code
 
-> Desktop, CLI, Web, and Mobile coding agent built on Caveman Agents (@caveman-ai/harness).
+> Give Claude and Codex the same repo and let them try different fixes in separate Git worktrees.
 
 [Repository](https://github.com/caveman-ai/caveman-code) · [Back to index](../../README.md) · Category: **None**
 
@@ -14,66 +14,56 @@
 | --- | --- |
 | Stars | 964 |
 | Star velocity | 0.8/day (history basis, 5d span) |
-| Health score | 54/100 |
-| Documentation | 40/100 |
+| Health score | 47/100 |
+| Documentation | 33/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-04-08 |
-| Last push | 2026-11-30 (4 days ago) |
-| Analyzed README | 3,081 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [getpaseo/paseo](https://github.com/getpaseo/paseo)** — Superseded by getpaseo/paseo: covers 100% of capabilities (7/7).
+| Last push | 2026-12-05 (0 days ago) |
+| Analyzed README | 5,881 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
-### Mobile access
-
-> apps/cli/ @caveman-ai/code (caveman-code CLI) sharing the exact same local runtime, workspaces, auth, and session journal as Desktop.
-
-### Parallel execution
-
-> # Caveman Code (caveman-ai/caveman-code)
-
 ### Workspace isolation
 
-### Agent runtime
+### Session persistence
 
-> # Caveman Code (caveman-ai/caveman-code)
+> already changed something outside the repo.
 
 ### MCP support
 
-> in sync so you can start a task in the terminal and inspect diffs or approvals in Desktop without switching tools.
+> ve the phone before it can open chats on that Mac.
+
+### Security & isolation
 
 ### GUI / desktop app
 
-> proval rules, MCP servers, and session journals stay in sync so you can start a task in the terminal and inspect diffs or approvals in Desktop without switching tools.
+> t on every push and an automation that takes an issue through to a draft PR.
 
 ### Cross-agent support
 
-> Mentions Claude Code, Codex, Cursor, OpenCode
+> Mentions Codex, Cursor, OpenCode
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 27/100)
-- **Out of the box:** yes
-- **Non-programmer friendly:** yes
-- **Quickest install:** `npm install -g @caveman-ai/code`
+- **Difficulty:** 🔴 Involved (friction score 59/100)
+- **Out of the box:** no
+- **Non-programmer friendly:** no
 
-**Signals that make it easy:** global npm install
+**Signals that add work:** git clone (build from source), pnpm install/build
 
-**Signals that add work:** pnpm install/build, npm install/build
+**Configuration required:** sign-in required
 
-*Easy. install via global npm install; needs pnpm install/build, npm install/build; GUI application*
+*Involved setup. needs git clone (build from source), pnpm install/build; configure sign-in required; GUI application*
 
 ## Documentation quality
 
-Score **40/100**, based on these detected signals:
+Score **33/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
-- has a quick-start section
 - documents installation
 - has contribution guidance
 - mentions licensing
@@ -86,8 +76,8 @@ Score **40/100**, based on these detected signals:
 | popularity | 59.7 |
 | momentum | 0.7 |
 | maintenance | 100.0 |
-| documentation | 40.0 |
-| accessibility | 93.0 |
+| documentation | 33.0 |
+| accessibility | 41.0 |
 
 ---
 

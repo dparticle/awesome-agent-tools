@@ -12,19 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 717 |
-| Star velocity | 2.0/day (history basis, 5d span) |
+| Stars | 722 |
+| Star velocity | 2.8/day (history basis, 5d span) |
 | Health score | 55/100 |
 | Documentation | 63/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-04-25 |
-| Last push | 2026-12-03 (0 days ago) |
-| Analyzed README | 31,447 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [thedivergentai/Game-Dev-Agentic-Skills](https://github.com/thedivergentai/Game-Dev-Agentic-Skills)** — Superseded by thedivergentai/Game-Dev-Agentic-Skills: covers 100% of capabilities (5/5).
+| Last push | 2026-12-05 (0 days ago) |
+| Analyzed README | 31,423 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -53,7 +51,7 @@
 - **Difficulty:** 🟢 Easy (friction score 28/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `pip install research-hub-pipeline    # v1.7.0 (upgrade with -U if installed)`
+- **Quickest install:** `pip install research-hub-pipeline    # v1.8.0 (upgrade with -U if installed)`
 
 **Signals that make it easy:** pip install, native installer / package
 
@@ -83,8 +81,8 @@ Score **63/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 57.1 |
-| momentum | 1.7 |
+| popularity | 57.2 |
+| momentum | 2.3 |
 | maintenance | 100.0 |
 | documentation | 63.0 |
 | accessibility | 72.0 |

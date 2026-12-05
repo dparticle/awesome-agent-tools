@@ -6,9 +6,9 @@
   "url": "https://github.com/schmitech/orbit",
   "description": "Self-hosted AI gateway for private RAG, natural-language data access, and tool-calling agents.",
   "homepage": "https://github.com/schmitech/orbit",
-  "stars": 370,
-  "forks": 64,
-  "open_issues": 0,
+  "stars": 372,
+  "forks": 66,
+  "open_issues": 2,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -33,33 +33,33 @@
     "vector-database"
   ],
   "created_at": "2025-03-10T02:30:21Z",
-  "updated_at": "2026-12-04T02:34:35Z",
-  "pushed_at": "2026-12-03T17:55:14Z",
+  "updated_at": "2026-12-05T07:40:57Z",
+  "pushed_at": "2026-12-04T22:06:10Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 634,
+  "age_days": 635,
   "days_since_push": 0,
   "health_score": 48,
   "health_components": {
     "popularity": 51.4,
-    "momentum": 0.7,
+    "momentum": 1.0,
     "maintenance": 100.0,
     "documentation": 50.0,
     "accessibility": 48.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 4,
+    "stars_gained": 6,
     "days_span": 5,
-    "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 0.58,
+    "stars_per_day": 1.2,
+    "lifetime_stars_per_day": 0.59,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "schmitech/orbit",
-    "readme_chars": 15093,
+    "readme_chars": 15759,
     "capabilities": [
       "model-routing",
       "api-gateway",
@@ -72,7 +72,7 @@
       "gui-desktop"
     ],
     "capability_evidence": {
-      "model-routing": "cted** Query files, SQL, NoSQL, vector stores, and APIs through YAML-configured adapters, with hybrid retrieval and reranking.",
+      "model-routing": "th many models at once, pull data from multiple sources at once, then correlate, mix, extract insights, and generate artifacts.",
       "api-gateway": "cted** Query files, SQL, NoSQL, vector stores, and APIs through YAML-configured adapters, with hybrid retrieval and reranking.",
       "usage-analytics": "tomatic skill routing · A2A · Adapter creation",
       "memory-context": "in language to find answers in your documents and images.",
@@ -141,7 +141,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 1.126
+      "external_link_ratio": 1.079
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -153,9 +153,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:15:35+00:00",
+  "fetched_at": "2026-12-05T13:22:18+00:00",
   "categories": [
-    "billing-2",
+    "desktop-ui",
     "model-routing-2",
     "teams-self-hosting"
   ],

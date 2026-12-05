@@ -39,21 +39,21 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "MARM-main",
-  "age_days": 541,
-  "days_since_push": 1,
+  "age_days": 543,
+  "days_since_push": 2,
   "health_score": 54,
   "health_components": {
     "popularity": 52.8,
-    "momentum": 0.2,
+    "momentum": 0.0,
     "maintenance": 100.0,
     "documentation": 82.0,
     "accessibility": 52.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 0,
     "days_span": 5,
-    "stars_per_day": 0.2,
+    "stars_per_day": 0.0,
     "lifetime_stars_per_day": 0.81,
     "basis": "history",
     "is_fast_riser": false
@@ -196,10 +196,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:15:32+00:00",
+  "fetched_at": "2026-12-05T13:22:15+00:00",
   "categories": [
-    "billing-2",
     "failover-3",
+    "mcp",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",

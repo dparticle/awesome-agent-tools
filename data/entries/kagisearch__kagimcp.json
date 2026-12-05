@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 721,
-  "days_since_push": 10,
+  "age_days": 722,
+  "days_since_push": 11,
   "health_score": 46,
   "health_components": {
     "popularity": 55.3,
@@ -124,16 +124,66 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:15:21+00:00",
+  "fetched_at": "2026-12-05T13:22:05+00:00",
   "categories": [
-    "billing-2"
+    "teams-self-hosting"
   ],
-  "primary_category": "billing-2",
+  "primary_category": "teams-self-hosting",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by langfuse/langfuse: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 langfuse/langfuse 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "langfuse/langfuse",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "kagisearch/kagimcp",
+      "challenger": "langfuse/langfuse",
+      "incumbent_name": "kagisearch/kagimcp",
+      "challenger_name": "langfuse/langfuse",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "cross-agent-support",
+        "mcp-support",
+        "model-routing",
+        "self-hosted"
+      ],
+      "star_ratio": 65.696,
+      "momentum_ratio": 221.0,
+      "setup_delta": -22,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "65.70x the stars (38,235 vs 582)",
+        "221.00x the star velocity (44.2/day vs 0.2/day)",
+        "no harder to set up (24 vs 46 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "cross-agent-support",
+          "mcp-support",
+          "model-routing",
+          "self-hosted"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "model-routing",
+          "multi-agent-orchestration",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics"
+        ],
+        "incumbent_health": 46,
+        "challenger_health": 78,
+        "incumbent_setup_score": 46,
+        "challenger_setup_score": 24
+      }
+    }
   }
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/nightly-labs/openbot",
   "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
   "homepage": "https://openbot.run/",
-  "stars": 14089,
-  "forks": 1364,
-  "open_issues": 7964,
+  "stars": 14455,
+  "forks": 1398,
+  "open_issues": 8365,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -22,16 +22,16 @@
     "typescript"
   ],
   "created_at": "2026-08-12T21:32:03Z",
-  "updated_at": "2026-12-04T05:07:49Z",
-  "pushed_at": "2026-12-04T05:13:32Z",
+  "updated_at": "2026-12-05T13:17:17Z",
+  "pushed_at": "2026-12-05T13:19:32Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 113,
+  "age_days": 114,
   "days_since_push": 0,
   "health_score": 85,
   "health_components": {
-    "popularity": 83.0,
+    "popularity": 83.2,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 73.0,
@@ -39,16 +39,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1665,
+    "stars_gained": 1601,
     "days_span": 5,
-    "stars_per_day": 333.0,
-    "lifetime_stars_per_day": 124.68,
+    "stars_per_day": 320.2,
+    "lifetime_stars_per_day": 126.8,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "nightly-labs/openbot",
-    "readme_chars": 71174,
+    "readme_chars": 72611,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -77,7 +77,7 @@
       "mcp-support": "carries the Vite server and the source maps as well.",
       "self-hosted": "t on a VPS or home server (Ubuntu 24.04 or",
       "team-collaboration": "uses it until a download exists.",
-      "gui-desktop": "sts the new source, then publishes and pins verified artifacts through its existing release flow.",
+      "gui-desktop": "k, and installed plugins may connect to their own services.",
       "notifications": "access window.openbot or managed local attachments.",
       "cross-agent-support": "Mentions Claude Code, Cline, Codex, Copilot"
     },
@@ -93,7 +93,7 @@
       "mcp-support": 1,
       "self-hosted": 2,
       "team-collaboration": 7,
-      "gui-desktop": 12,
+      "gui-desktop": 14,
       "notifications": 3,
       "cross-agent-support": 6
     },
@@ -163,7 +163,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.267
+      "external_link_ratio": 0.262
     },
     "highlights": [
       "~/.kimi (or $KIMISHAREDIR) — login and session history managed exclusively by the Kimi Code CLI.",
@@ -180,13 +180,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:14:20+00:00",
+  "fetched_at": "2026-12-05T13:21:06+00:00",
   "categories": [
-    "billing-2",
     "billing-3",
-    "sessions"
+    "mobile",
+    "teams-self-hosting"
   ],
-  "primary_category": "sessions",
+  "primary_category": "teams-self-hosting",
   "lifecycle": {
     "state": "active",
     "note_en": "",

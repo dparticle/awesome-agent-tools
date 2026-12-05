@@ -12,53 +12,51 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,225 |
-| Star velocity | 10.8/day (history basis, 5d span) |
-| Health score | 58/100 |
+| Stars | 1,237 |
+| Star velocity | 9.6/day (history basis, 5d span) |
+| Health score | 60/100 |
 | Documentation | 80/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-02-13 |
-| Last push | 2026-12-04 (0 days ago) |
-| Analyzed README | 78,348 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-05 (0 days ago) |
+| Analyzed README | 79,776 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-account switching
 
-> request: sealion@aisingapore.org) Qwen SEA-LION v4.5 27B Instruct, Llama SEA-LION v3.5 70B Reasoning, SEA-Guard (safety), SEA-LION Embedding 600M
+> on request: sealion@aisingapore.org) Qwen SEA-LION v4.5 27B Instruct, Llama SEA-LION v3.5 70B Reasoning, SEA-Guard (safety), SEA-LION Embedding 600M
 
 ### Quota & usage management
 
-> ks them: your app or coding agent talks to **one** OpenAI- and Anthropic-compatible address on your computer, and every request goes to a free model that is up right now.
+> stacks them: your app or coding agent talks to one OpenAI- and Anthropic-compatible address on your computer, and every request goes to a free model that is up right now.
 
 ### Automatic failover
 
-> ider** = change baseurl, the key and the model ID.
+> ovider = change baseurl, the key and the model ID.
 
 ### Model / provider routing
 
-> nd**: which providers give free access, to which models, with what limits
+> der that serves the same model, or using the Free-LLM Router keeps things running.
 
 ### API gateway / proxy
 
-> their own provider, no account, no telemetry, zero dependencies
+> nt to their own provider, no account, no telemetry, zero dependencies
 
 ### Billing & metering
 
-> , DeepSeek V4 Flash, GPT-OSS 20B, Mistral Large 3
+> lash, DeepSeek V4 Flash, GPT-OSS 20B, Mistral Large 3
 
 ### Skills & plugins
-
-> 🔁 **Never hit a wall**: the Free-LLM Router stacks all your free keys behind one address
 
 ### Agent runtime
 
 ### MCP support
 
-> ut an account (shown on free-llm.com/router) it works with no API key at all.
+> ithout an account (shown on free-llm.com/router) it works with no API key at all.
 
 ### Self-hostable
 
@@ -70,7 +68,7 @@
 
 ### Notifications
 
-> CrewAI, Vercel AI SDK, n8n…), an Agent Skill for Claude and other agents, and the whole dataset as JSON
+> in, CrewAI, Vercel AI SDK, n8n…), an Agent Skill for Claude and other agents, and the whole dataset as JSON
 
 ### Cross-agent support
 
@@ -78,18 +76,18 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 48/100)
+- **Difficulty:** 🟢 Easy (friction score 30/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `npm install -g github:nejib1/Free-LLM   # installs the `free-llm` command`
+- **Quickest install:** `curl -fsSL https://free-llm.com/install.sh | sh    # macOS / Linux`
 
-**Signals that make it easy:** global npm install
+**Signals that make it easy:** curl | sh installer, PowerShell irm | iex installer, global npm install
 
 **Signals that add work:** npm install/build
 
 **Configuration required:** environment variables, API key configuration, config.json/yaml/toml, sign-in required, database dependency, server/reverse-proxy setup
 
-*Some setup. install via global npm install; needs npm install/build; configure environment variables, API key configuration; GUI application*
+*Easy. install via curl | sh installer, PowerShell irm | iex installer; needs npm install/build; configure environment variables, API key configuration; GUI application*
 
 ## Documentation quality
 
@@ -114,10 +112,10 @@ Score **80/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 61.8 |
-| momentum | 9.0 |
+| momentum | 8.0 |
 | maintenance | 100.0 |
 | documentation | 80.0 |
-| accessibility | 52.0 |
+| accessibility | 70.0 |
 
 ---
 

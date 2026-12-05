@@ -7,8 +7,8 @@
   "description": " Modular plugin marketplace for Claude Code and agentic CLIs, with validated, spec-driven skills, agents, commands, and workflows for Java, TypeScript, Python, PHP, AWS, and AI.",
   "homepage": "",
   "stars": 374,
-  "forks": 43,
-  "open_issues": 18,
+  "forks": 42,
+  "open_issues": 17,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -36,8 +36,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 408,
-  "days_since_push": 84,
+  "age_days": 410,
+  "days_since_push": 86,
   "health_score": 44,
   "health_components": {
     "popularity": 51.5,
@@ -51,7 +51,7 @@
     "stars_gained": 2,
     "days_span": 5,
     "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 0.92,
+    "lifetime_stars_per_day": 0.91,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -147,72 +147,18 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:15:35+00:00",
+  "fetched_at": "2026-12-05T13:22:18+00:00",
   "categories": [
-    "desktop-ui",
-    "failover",
-    "failover-2"
+    "failover-2",
+    "isolation",
+    "sessions-memory"
   ],
-  "primary_category": "failover",
+  "primary_category": "failover-2",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by kajisho5/ffmpeg-skill: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 kajisho5/ffmpeg-skill 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "kajisho5/ffmpeg-skill",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "giuseppe-trisciuoglio/developer-kit",
-      "challenger": "kajisho5/ffmpeg-skill",
-      "incumbent_name": "giuseppe-trisciuoglio/developer-kit",
-      "challenger_name": "kajisho5/ffmpeg-skill",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "memory-context",
-        "multi-agent-orchestration",
-        "skills-plugins"
-      ],
-      "star_ratio": 37.615,
-      "momentum_ratio": 792.0,
-      "setup_delta": -16,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "37.61x the stars (14,068 vs 374)",
-        "792.00x the star velocity (316.8/day vs 0.4/day)",
-        "no harder to set up (50 vs 66 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "memory-context",
-          "multi-agent-orchestration",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "cross-agent-support",
-          "mcp-support",
-          "memory-context",
-          "multi-agent-orchestration",
-          "notifications",
-          "security-isolation",
-          "skills-plugins",
-          "voice-input"
-        ],
-        "incumbent_health": 44,
-        "challenger_health": 91,
-        "incumbent_setup_score": 66,
-        "challenger_setup_score": 50
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

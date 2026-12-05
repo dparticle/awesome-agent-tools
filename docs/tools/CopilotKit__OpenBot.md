@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 14,640 |
-| Star velocity | 134.8/day (history basis, 5d span) |
+| Stars | 14,727 |
+| Star velocity | 131.0/day (history basis, 5d span) |
 | Health score | 84/100 |
 | Documentation | 78/100 |
 | Tier | 🏆 Flagship |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-08-17 |
-| Last push | 2026-12-04 (0 days ago) |
+| Last push | 2026-12-05 (0 days ago) |
 | Analyzed README | 57,015 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (9/9).
@@ -87,7 +87,7 @@ Score **78/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 83.3 |
+| popularity | 83.4 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 78.0 |

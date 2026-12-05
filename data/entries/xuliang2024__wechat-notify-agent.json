@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "full_name": "xuliang2024/wechat-notify-agent",
+  "name": "wechat-notify-agent",
+  "owner": "xuliang2024",
+  "url": "https://github.com/xuliang2024/wechat-notify-agent",
+  "description": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+  "homepage": "https://botcall.me",
+  "stars": 499,
+  "forks": 62,
+  "open_issues": 0,
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "ai-agent",
+    "claude-code",
+    "codex",
+    "cursor",
+    "docker",
+    "notifications",
+    "push-notification",
+    "pushplus",
+    "python",
+    "self-hosted",
+    "serverchan",
+    "webhook",
+    "wechat",
+    "wechat-notify",
+    "wechat-push",
+    "wechat-work",
+    "wecom",
+    "wecom-push",
+    "wecomchan",
+    "weixin"
+  ],
+  "created_at": "2026-11-30T09:07:21Z",
+  "updated_at": "2026-12-05T13:08:34Z",
+  "pushed_at": "2026-12-01T11:52:53Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 5,
+  "days_since_push": 4,
+  "health_score": 71,
+  "health_components": {
+    "popularity": 54.0,
+    "momentum": 83.2,
+    "maintenance": 100.0,
+    "documentation": 57.0,
+    "accessibility": 55.0
+  },
+  "tier": "recommended",
+  "momentum": {
+    "stars_gained": 499,
+    "days_span": 5,
+    "stars_per_day": 99.8,
+    "lifetime_stars_per_day": 99.8,
+    "basis": "lifetime",
+    "is_fast_riser": true
+  },
+  "analysis": {
+    "full_name": "xuliang2024/wechat-notify-agent",
+    "readme_chars": 13073,
+    "capabilities": [
+      "quota-management",
+      "model-routing",
+      "api-gateway",
+      "session-persistence",
+      "self-hosted",
+      "notifications",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "quota-management": "CD 部署回执与服务器监控告警：GitHub Actions / GitLab CI 发布通知、VPS / 服务状态告警、工单催办与业务 Webhook 统一转发到个人微信或企业微信群。",
+      "model-routing": "hex 主密钥，用于 AES-256-GCM 加密企业微信 Secret",
+      "api-gateway": "# WeCom Notify (wechat-notify-agent)",
+      "session-persistence": "### 方式一：控制台一键复制给 Agent（最省事）",
+      "self-hosted": "# WeCom Notify (wechat-notify-agent)",
+      "notifications": "# WeCom Notify (wechat-notify-agent)",
+      "cross-agent-support": "Mentions Claude Code, Codex, Cursor"
+    },
+    "capability_hits": {
+      "quota-management": 3,
+      "model-routing": 1,
+      "api-gateway": 4,
+      "session-persistence": 1,
+      "self-hosted": 9,
+      "notifications": 10,
+      "cross-agent-support": 3
+    },
+    "friction": {
+      "level": "moderate",
+      "score": 45,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
+      "easy_signals": [
+        "pip install"
+      ],
+      "hard_signals": [
+        "docker compose up",
+        "git clone (build from source)"
+      ],
+      "config_signals": [
+        "API key configuration",
+        "database dependency",
+        "server/reverse-proxy setup"
+      ],
+      "friendliness_signals": [
+        "Chinese: beginner/one-click framing"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "note_en": "Some setup. install via pip install; needs docker compose up, git clone (build from source); configure API key configuration, database dependency; Chinese: beginner/one-click framing",
+      "note_zh": "需要一些配置。可通过 pip install 安装；需要 docker compose up、git clone (build from source)；需配置 API key configuration、database dependency；Chinese: beginner/one-click framing"
+    },
+    "doc_score": 57,
+    "doc_signals": [
+      "contains code blocks",
+      "contains screenshots/diagrams",
+      "has section headings",
+      "documents installation",
+      "documents configuration",
+      "has troubleshooting/FAQ",
+      "has contribution guidance",
+      "mentions licensing",
+      "has a table of contents",
+      "explains architecture"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Cursor"
+    ],
+    "summary_en": "免费开源的企业微信推送与个人微信通知网关（Server酱 / PushPlus 自托管替代）—— 一条 HTTP 请求，让 AI Agent 与自动化脚本的消息推送直达个人微信",
+    "summary_zh": "",
+    "install_hint": "docker compose up -d",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.612
+    },
+    "highlights": [
+      "使用 Caddy / Nginx 配置 HTTPS 反向代理到 127.0.0.1:8000。",
+      "双通道支持：支持企业微信自建应用（按 userid 或 @all 直达个人微信）与企业微信群机器人 Webhook（严格校验 qyapi.weixin.qq.com 域名防 SSRF）。",
+      "极简架构，零多余组件：仅依赖 Python + PostgreSQL（使用 SKIP LOCKED 队列与租约回收，不需要 Redis 或独立 MQ）；首页与控制台均为零构建单文件 HTML。",
+      "之后任何能发 HTTP 请求的工具（Claude Code、Cursor、Codex、OpenClaw、Python 脚本、GitHub Actions、定时任务、监控告警与业务 Webhook），一条 curl 就能把结果免费、可靠地弹窗到个人微信；"
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-05T13:22:10+00:00",
+  "categories": [
+    "billing",
+    "billing-3",
+    "model-routing-2"
+  ],
+  "primary_category": "billing",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

@@ -17,12 +17,14 @@
 | Health score | 46/100 |
 | Documentation | 35/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Python |
 | Created | 2024-12-13 |
-| Last push | 2026-11-24 (10 days ago) |
+| Last push | 2026-11-24 (11 days ago) |
 | Analyzed README | 7,685 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [langfuse/langfuse](https://github.com/langfuse/langfuse)** — Superseded by langfuse/langfuse: covers 100% of capabilities (4/4).
 
 ## What it solves
 

@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 1,920 |
-| Star velocity | 3.8/day (history basis, 5d span) |
+| Star velocity | 3.2/day (history basis, 5d span) |
 | Health score | 56/100 |
 | Documentation | 74/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-01-10 |
-| Last push | 2026-11-29 (4 days ago) |
-| Analyzed README | 75,875 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-04 (0 days ago) |
+| Analyzed README | 76,302 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -48,7 +48,7 @@
 
 ### Memory & context
 
-> the API after authenticating.
+> authored user turn so recall stays
 
 ### Skills & plugins
 
@@ -106,7 +106,7 @@ Score **74/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 65.7 |
-| momentum | 3.2 |
+| momentum | 2.7 |
 | maintenance | 100.0 |
 | documentation | 74.0 |
 | accessibility | 40.0 |

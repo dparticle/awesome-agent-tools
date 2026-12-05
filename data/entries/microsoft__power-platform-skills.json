@@ -6,7 +6,7 @@
   "url": "https://github.com/microsoft/power-platform-skills",
   "description": "A plugin marketplace for GitHub Copilot and other AI agents that provides Power Platform development plugins, including reusable skills, agents, and commands for building and deploying solutions.",
   "homepage": "https://microsoft.github.io/power-platform-skills/",
-  "stars": 1210,
+  "stars": 1211,
   "forks": 245,
   "open_issues": 203,
   "language": "JavaScript",
@@ -21,12 +21,12 @@
     "power-platform"
   ],
   "created_at": "2026-01-21T18:25:14Z",
-  "updated_at": "2026-12-03T20:59:17Z",
-  "pushed_at": "2026-12-04T04:19:35Z",
+  "updated_at": "2026-12-04T13:29:17Z",
+  "pushed_at": "2026-12-05T12:56:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 316,
+  "age_days": 317,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
@@ -41,7 +41,7 @@
     "stars_gained": 10,
     "days_span": 5,
     "stars_per_day": 2.0,
-    "lifetime_stars_per_day": 3.83,
+    "lifetime_stars_per_day": 3.82,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -142,7 +142,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:15:08+00:00",
+  "fetched_at": "2026-12-05T13:21:51+00:00",
   "categories": [
     "mobile"
   ],
@@ -171,14 +171,14 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 76.114,
-      "momentum_ratio": 157.165,
+      "star_ratio": 76.244,
+      "momentum_ratio": 156.495,
       "setup_delta": 3,
       "dominance": 0.985,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "76.11x the stars (92,098 vs 1,210)",
-        "157.16x the star velocity (314.3/day vs 2.0/day)",
+        "76.24x the stars (92,332 vs 1,211)",
+        "156.50x the star velocity (313.0/day vs 2.0/day)",
         "slightly heavier setup (+3 friction, within tolerance)"
       ],
       "reasons_zh": [],

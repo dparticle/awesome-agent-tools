@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/TokenEconomizer",
   "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
   "homepage": "",
-  "stars": 8349,
-  "forks": 603,
-  "open_issues": 37,
+  "stars": 8386,
+  "forks": 606,
+  "open_issues": 41,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -33,16 +33,16 @@
     "token-optimization"
   ],
   "created_at": "2026-10-13T04:16:50Z",
-  "updated_at": "2026-12-04T04:02:44Z",
+  "updated_at": "2026-12-05T12:52:51Z",
   "pushed_at": "2026-12-01T06:30:32Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 52,
-  "days_since_push": 2,
+  "age_days": 53,
+  "days_since_push": 4,
   "health_score": 65,
   "health_components": {
-    "popularity": 78.4,
+    "popularity": 78.5,
     "momentum": 19.8,
     "maintenance": 100.0,
     "documentation": 61.0,
@@ -53,7 +53,7 @@
     "stars_gained": 119,
     "days_span": 5,
     "stars_per_day": 23.8,
-    "lifetime_stars_per_day": 160.56,
+    "lifetime_stars_per_day": 158.23,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -164,13 +164,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:14:26+00:00",
+  "fetched_at": "2026-12-05T13:21:11+00:00",
   "categories": [
-    "billing-2",
     "desktop-ui",
-    "sessions"
+    "mcp",
+    "sessions-memory"
   ],
-  "primary_category": "sessions",
+  "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "active",
     "note_en": "",

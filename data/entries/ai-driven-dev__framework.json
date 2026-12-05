@@ -6,9 +6,9 @@
   "url": "https://github.com/ai-driven-dev/framework",
   "description": "Marketplace Framework AI-Driven Dev : Context Engineering, Plugins, Agents, Skills, Hooks, Templates, SDLC",
   "homepage": "https://www.ai-driven-development.org",
-  "stars": 597,
+  "stars": 600,
   "forks": 67,
-  "open_issues": 122,
+  "open_issues": 114,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -28,26 +28,26 @@
     "skills"
   ],
   "created_at": "2026-02-06T20:59:32Z",
-  "updated_at": "2026-12-03T12:09:14Z",
-  "pushed_at": "2026-12-04T04:54:44Z",
+  "updated_at": "2026-12-04T17:49:49Z",
+  "pushed_at": "2026-12-05T11:35:13Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 300,
+  "age_days": 301,
   "days_since_push": 0,
   "health_score": 58,
   "health_components": {
-    "popularity": 55.5,
-    "momentum": 1.5,
+    "popularity": 55.6,
+    "momentum": 1.7,
     "maintenance": 100.0,
     "documentation": 63.0,
     "accessibility": 96.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 9,
+    "stars_gained": 10,
     "days_span": 5,
-    "stars_per_day": 1.8,
+    "stars_per_day": 2.0,
     "lifetime_stars_per_day": 1.99,
     "basis": "history",
     "is_fast_riser": false
@@ -129,9 +129,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:15:20+00:00",
+  "fetched_at": "2026-12-05T13:22:04+00:00",
   "categories": [
-    "failover",
+    "failover-2",
+    "isolation",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",

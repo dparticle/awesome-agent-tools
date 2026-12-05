@@ -6,9 +6,9 @@
   "url": "https://github.com/google/elephant-goldfish-model",
   "description": "Open-source plugin for designing and reviewing software with agents",
   "homepage": "https://egm.dev",
-  "stars": 24767,
-  "forks": 1831,
-  "open_issues": 142,
+  "stars": 25156,
+  "forks": 1863,
+  "open_issues": 134,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -30,33 +30,33 @@
     "spec-driven-development"
   ],
   "created_at": "2026-09-13T16:31:06Z",
-  "updated_at": "2026-12-04T04:45:13Z",
-  "pushed_at": "2026-12-04T04:50:51Z",
+  "updated_at": "2026-12-05T13:08:03Z",
+  "pushed_at": "2026-12-05T06:15:56Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 81,
+  "age_days": 82,
   "days_since_push": 0,
   "health_score": 86,
   "health_components": {
-    "popularity": 87.9,
+    "popularity": 88.0,
     "momentum": 100.0,
     "maintenance": 100.0,
-    "documentation": 42.0,
+    "documentation": 43.0,
     "accessibility": 85.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 917,
+    "stars_gained": 1000,
     "days_span": 5,
-    "stars_per_day": 183.4,
-    "lifetime_stars_per_day": 305.77,
+    "stars_per_day": 200.0,
+    "lifetime_stars_per_day": 306.78,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "google/elephant-goldfish-model",
-    "readme_chars": 9926,
+    "readme_chars": 11044,
     "capabilities": [
       "multi-agent-orchestration",
       "agent-runtime",
@@ -65,14 +65,14 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "multi-agent-orchestration": "xed command (#220), but 1.4.8 does not (#196), so keep the prefix.",
+      "multi-agent-orchestration": "he commands below use the /egm: prefix for Antigravity (agy CLI) and Claude Code.",
       "agent-runtime": "d standards with /egm-review-loop.",
       "gui-desktop": "",
-      "notifications": "",
+      "notifications": "ifference, you decide whether to update the document or the code.",
       "cross-agent-support": "Mentions Claude Code, Codex"
     },
     "capability_hits": {
-      "multi-agent-orchestration": 2,
+      "multi-agent-orchestration": 3,
       "agent-runtime": 3,
       "gui-desktop": 1,
       "notifications": 1,
@@ -93,7 +93,7 @@
       "note_en": "Easy. GUI application",
       "note_zh": "较易上手。GUI application"
     },
-    "doc_score": 42,
+    "doc_score": 43,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
@@ -117,7 +117,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.705
+      "external_link_ratio": 0.634
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -129,13 +129,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:14:18+00:00",
+  "fetched_at": "2026-12-05T13:21:04+00:00",
   "categories": [
     "desktop-ui",
-    "failover",
-    "failover-2"
+    "failover-2",
+    "mcp"
   ],
-  "primary_category": "failover-2",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

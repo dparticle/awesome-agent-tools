@@ -6,8 +6,8 @@
   "url": "https://github.com/alchaincyf/huashu-art-motion",
   "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
   "homepage": "https://www.huasheng.ai/skills/huashu-art-motion/",
-  "stars": 8202,
-  "forks": 795,
+  "stars": 8280,
+  "forks": 803,
   "open_issues": 2,
   "language": "JavaScript",
   "license": "MIT",
@@ -26,33 +26,33 @@
     "video"
   ],
   "created_at": "2026-10-06T04:49:37Z",
-  "updated_at": "2026-12-04T04:35:28Z",
-  "pushed_at": "2026-11-28T07:11:19Z",
+  "updated_at": "2026-12-05T13:18:16Z",
+  "pushed_at": "2026-12-05T08:56:18Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 59,
-  "days_since_push": 5,
-  "health_score": 75,
+  "age_days": 60,
+  "days_since_push": 0,
+  "health_score": 74,
   "health_components": {
-    "popularity": 78.3,
-    "momentum": 49.2,
+    "popularity": 78.4,
+    "momentum": 47.5,
     "maintenance": 100.0,
-    "documentation": 58.0,
+    "documentation": 59.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 295,
+    "stars_gained": 285,
     "days_span": 5,
-    "stars_per_day": 59.0,
-    "lifetime_stars_per_day": 139.02,
+    "stars_per_day": 57.0,
+    "lifetime_stars_per_day": 138.0,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "alchaincyf/huashu-art-motion",
-    "readme_chars": 12189,
+    "readme_chars": 12522,
     "capabilities": [
       "auto-failover",
       "skills-plugins",
@@ -83,7 +83,7 @@
       "note_en": "Turnkey. install via npx one-liner",
       "note_zh": "开箱即用。可通过 npx one-liner 安装"
     },
-    "doc_score": 58,
+    "doc_score": 59,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -109,7 +109,7 @@
       "signals": [
         "Chinese: directory framing"
       ],
-      "external_link_ratio": 2.133
+      "external_link_ratio": 2.236
     },
     "highlights": [
       "兼容性与验证范围：三家安装重装通过；Codex在线回归通过，Claude Code/Kimi在线回归受测试账户条件阻塞，待补验。",
@@ -126,7 +126,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:14:26+00:00",
+  "fetched_at": "2026-12-05T13:21:12+00:00",
   "categories": [
     "failover-2",
     "failover-3"

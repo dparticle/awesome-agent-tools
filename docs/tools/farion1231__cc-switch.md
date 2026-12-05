@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 159,068 |
-| Star velocity | 226.6/day (history basis, 5d span) |
+| Stars | 159,283 |
+| Star velocity | 216.4/day (history basis, 5d span) |
 | Health score | 94/100 |
 | Documentation | 78/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Rust |
 | Created | 2025-08-04 |
-| Last push | 2026-12-04 (0 days ago) |
-| Analyzed README | 38,524 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-05 (0 days ago) |
+| Analyzed README | 38,965 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -57,6 +57,10 @@
 ### Session persistence
 
 > er at the top → "New project" to save the current configuration; later, pick it from the switcher to switch the whole setup at once
+
+### Memory & context
+
+> t unset keeps the default behavior.
 
 ### Skills & plugins
 

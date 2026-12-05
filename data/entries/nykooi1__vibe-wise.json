@@ -6,7 +6,7 @@
   "url": "https://github.com/nykooi1/vibe-wise",
   "description": "A Claude Code / Codex plugin that helps you learn how to build while AI writes the code.",
   "homepage": "",
-  "stars": 4493,
+  "stars": 4499,
   "forks": 178,
   "open_issues": 24,
   "language": "Python",
@@ -16,13 +16,13 @@
     "codex-plugin"
   ],
   "created_at": "2026-09-29T01:29:57Z",
-  "updated_at": "2026-12-03T18:49:46Z",
+  "updated_at": "2026-12-05T13:16:36Z",
   "pushed_at": "2026-10-09T09:37:21Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 66,
-  "days_since_push": 55,
+  "age_days": 67,
+  "days_since_push": 57,
   "health_score": 52,
   "health_components": {
     "popularity": 73.1,
@@ -36,7 +36,7 @@
     "stars_gained": 30,
     "days_span": 5,
     "stars_per_day": 6.0,
-    "lifetime_stars_per_day": 68.08,
+    "lifetime_stars_per_day": 67.15,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -106,11 +106,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:14:32+00:00",
+  "fetched_at": "2026-12-05T13:21:17+00:00",
   "categories": [
-    "mobile"
+    "failover-2"
   ],
-  "primary_category": "mobile",
+  "primary_category": "failover-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

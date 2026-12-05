@@ -7,13 +7,13 @@
   "description": "Keep long, image-heavy AI agent chats fast (Codex, Claude Code, WorkBuddy, Gemini CLI, DeepSeek Harness, Hermes Agent & more): earlier images become ID placeholders the model fetches back on demand, even after compaction. Local, cache-friendly, MIT.",
   "homepage": "",
   "stars": 842,
-  "forks": 84,
+  "forks": 85,
   "open_issues": 0,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
     "ai-agents",
-    "claude",
+    "browser-use",
     "claude-code",
     "claude-code-plugin",
     "codex",
@@ -24,54 +24,57 @@
     "context-engineering",
     "context-management",
     "context-window",
-    "developer-tools",
-    "image-generation",
+    "gemini-cli",
+    "hermes-agent",
     "mcp",
+    "mcp-server",
     "multimodal",
-    "openai-codex",
     "prompt-caching",
     "token-optimization",
     "vlm"
   ],
   "created_at": "2026-09-24T05:00:09Z",
-  "updated_at": "2026-12-03T16:53:52Z",
-  "pushed_at": "2026-12-02T23:46:51Z",
+  "updated_at": "2026-12-04T08:19:19Z",
+  "pushed_at": "2026-12-04T13:24:56Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 71,
-  "days_since_push": 1,
+  "age_days": 72,
+  "days_since_push": 0,
   "health_score": 53,
   "health_components": {
     "popularity": 58.5,
-    "momentum": 1.9,
+    "momentum": 1.8,
     "maintenance": 100.0,
-    "documentation": 47.0,
+    "documentation": 48.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
     "stars_gained": 30,
-    "days_span": 13,
-    "stars_per_day": 2.31,
-    "lifetime_stars_per_day": 11.86,
+    "days_span": 14,
+    "stars_per_day": 2.14,
+    "lifetime_stars_per_day": 11.69,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "chipfighter/context-attachment-manager",
-    "readme_chars": 14301,
+    "readme_chars": 15112,
     "capabilities": [
+      "parallel-execution",
       "agent-runtime",
       "mcp-support",
       "cross-agent-support"
     ],
     "capability_evidence": {
+      "parallel-execution": "penCode, pi, Qwen Code, Cline, Kilo Code, goose and Cherry Studio also have adapters that we have not tested live yet).",
       "agent-runtime": "heir code and docs, and have not been tested live yet.",
-      "mcp-support": "",
+      "mcp-support": "nd Hermes Agent are tested live (OpenCode, pi, Qwen Code, Cline, Kilo Code, goose and Cherry Studio also have adapters that we have not tested live yet).",
       "cross-agent-support": "Mentions Claude Code, Cline, Codex, Gemini CLI"
     },
     "capability_hits": {
+      "parallel-execution": 1,
       "agent-runtime": 1,
       "mcp-support": 1,
       "cross-agent-support": 8
@@ -92,7 +95,7 @@
       "note_en": "Easy. No setup signals found in the README.",
       "note_zh": "较易上手。README 中没有找到安装/配置说明。"
     },
-    "doc_score": 47,
+    "doc_score": 48,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
@@ -120,7 +123,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.979
+      "external_link_ratio": 0.926
     },
     "highlights": [
       "Claude Code (Sonnet 5.5): in a 16-turn short-film task whose images exist only in the conversation, we compacted the chat and then asked about the images.",
@@ -140,16 +143,70 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:15:14+00:00",
+  "fetched_at": "2026-12-05T13:21:58+00:00",
   "categories": [
-    "failover-2"
+    "mcp",
+    "parallelism"
   ],
-  "primary_category": "failover-2",
+  "primary_category": "parallelism",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by iOfficeAI/AionUi: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 iOfficeAI/AionUi 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "iOfficeAI/AionUi",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "chipfighter/context-attachment-manager",
+      "challenger": "iofficeai/aionui",
+      "incumbent_name": "chipfighter/context-attachment-manager",
+      "challenger_name": "iOfficeAI/AionUi",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "mcp-support",
+        "parallel-execution"
+      ],
+      "star_ratio": 41.17,
+      "momentum_ratio": 7.57,
+      "setup_delta": -28,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "41.17x the stars (34,665 vs 842)",
+        "7.57x the star velocity (16.2/day vs 2.1/day)",
+        "no harder to set up (2 vs 30 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "parallel-execution"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "multi-agent-orchestration",
+          "notifications",
+          "parallel-execution",
+          "remote-control",
+          "skills-plugins",
+          "team-collaboration",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 53,
+        "challenger_health": 69,
+        "incumbent_setup_score": 30,
+        "challenger_setup_score": 2
+      }
+    }
   }
 }

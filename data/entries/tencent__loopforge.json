@@ -6,9 +6,9 @@
   "url": "https://github.com/Tencent/LoopForge",
   "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
   "homepage": "https://loopforge.cn",
-  "stars": 6282,
-  "forks": 881,
-  "open_issues": 627,
+  "stars": 6362,
+  "forks": 897,
+  "open_issues": 640,
   "language": "Go",
   "license": "NOASSERTION",
   "topics": [
@@ -34,27 +34,27 @@
     "workflow-engine"
   ],
   "created_at": "2026-07-28T03:51:01Z",
-  "updated_at": "2026-12-04T05:02:56Z",
-  "pushed_at": "2026-12-04T05:05:38Z",
+  "updated_at": "2026-12-05T13:13:54Z",
+  "pushed_at": "2026-12-05T13:19:50Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 129,
+  "age_days": 130,
   "days_since_push": 0,
-  "health_score": 63,
+  "health_score": 61,
   "health_components": {
-    "popularity": 76.0,
-    "momentum": 19.8,
+    "popularity": 76.1,
+    "momentum": 12.0,
     "maintenance": 100.0,
     "documentation": 71.0,
     "accessibility": 45.0
   },
-  "tier": "recommended",
+  "tier": "notable",
   "momentum": {
-    "stars_gained": 119,
+    "stars_gained": 72,
     "days_span": 5,
-    "stars_per_day": 23.8,
-    "lifetime_stars_per_day": 48.7,
+    "stars_per_day": 14.4,
+    "lifetime_stars_per_day": 48.94,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -176,11 +176,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:14:29+00:00",
+  "fetched_at": "2026-12-05T13:21:14+00:00",
   "categories": [
-    "billing-2",
     "billing-3",
-    "parallelism"
+    "isolation",
+    "mcp"
   ],
   "primary_category": "billing-3",
   "lifecycle": {

@@ -6,8 +6,8 @@
   "url": "https://github.com/google/artemis",
   "description": "ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code.  It also achieves 99%+ success rate on AndroidWorld Benchmark.",
   "homepage": "",
-  "stars": 18389,
-  "forks": 2056,
+  "stars": 18423,
+  "forks": 2067,
   "open_issues": 196,
   "language": "Python",
   "license": "Apache-2.0",
@@ -19,27 +19,27 @@
     "testing"
   ],
   "created_at": "2026-08-13T17:59:37Z",
-  "updated_at": "2026-12-04T03:22:03Z",
+  "updated_at": "2026-12-05T12:15:45Z",
   "pushed_at": "2026-10-01T21:37:15Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 112,
-  "days_since_push": 63,
+  "age_days": 113,
+  "days_since_push": 64,
   "health_score": 61,
   "health_components": {
     "popularity": 85.3,
-    "momentum": 20.5,
+    "momentum": 22.8,
     "maintenance": 78.0,
     "documentation": 68.0,
     "accessibility": 44.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 123,
+    "stars_gained": 137,
     "days_span": 5,
-    "stars_per_day": 24.6,
-    "lifetime_stars_per_day": 164.19,
+    "stars_per_day": 27.4,
+    "lifetime_stars_per_day": 163.04,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -148,12 +148,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:14:19+00:00",
+  "fetched_at": "2026-12-05T13:21:05+00:00",
   "categories": [
-    "billing-2",
-    "failover"
+    "mcp"
   ],
-  "primary_category": "billing-2",
+  "primary_category": "mcp",
   "lifecycle": {
     "state": "active",
     "note_en": "",

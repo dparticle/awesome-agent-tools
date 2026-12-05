@@ -6,9 +6,9 @@
   "url": "https://github.com/anomalyco/hex",
   "description": "Local voice dictation for mac, windows and linux",
   "homepage": "https://anoma.ly/hex",
-  "stars": 9564,
-  "forks": 676,
-  "open_issues": 507,
+  "stars": 9675,
+  "forks": 694,
+  "open_issues": 524,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -29,27 +29,27 @@
     "whisper"
   ],
   "created_at": "2026-07-17T23:48:56Z",
-  "updated_at": "2026-12-04T03:31:50Z",
-  "pushed_at": "2026-12-04T05:05:47Z",
+  "updated_at": "2026-12-05T11:33:24Z",
+  "pushed_at": "2026-12-05T13:06:36Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "dev",
-  "age_days": 139,
+  "age_days": 140,
   "days_since_push": 0,
-  "health_score": 79,
+  "health_score": 78,
   "health_components": {
-    "popularity": 79.6,
-    "momentum": 79.5,
+    "popularity": 79.7,
+    "momentum": 77.7,
     "maintenance": 100.0,
     "documentation": 34.0,
     "accessibility": 100.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 477,
+    "stars_gained": 466,
     "days_span": 5,
-    "stars_per_day": 95.4,
-    "lifetime_stars_per_day": 68.81,
+    "stars_per_day": 93.2,
+    "lifetime_stars_per_day": 69.11,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -133,22 +133,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:14:25+00:00",
+  "fetched_at": "2026-12-05T13:21:10+00:00",
   "categories": [
     "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by msitarzewski/agency-agents: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 msitarzewski/agency-agents 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "msitarzewski/agency-agents",
+    "note_en": "Superseded by milind-soni/OpenMausBot: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 milind-soni/OpenMausBot 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "milind-soni/OpenMausBot",
     "challenger": "",
     "supersede": {
       "incumbent": "anomalyco/hex",
-      "challenger": "msitarzewski/agency-agents",
+      "challenger": "milind-soni/openmausbot",
       "incumbent_name": "anomalyco/hex",
-      "challenger_name": "msitarzewski/agency-agents",
+      "challenger_name": "milind-soni/OpenMausBot",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -159,15 +159,15 @@
         "mcp-support",
         "voice-input"
       ],
-      "star_ratio": 18.089,
-      "momentum_ratio": 3.356,
-      "setup_delta": -49,
-      "dominance": 0.95,
+      "star_ratio": 3.179,
+      "momentum_ratio": 3.174,
+      "setup_delta": -16,
+      "dominance": 0.944,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "18.09x the stars (173,005 vs 9,564)",
-        "3.36x the star velocity (320.2/day vs 95.4/day)",
-        "no harder to set up (1 vs 50 friction)"
+        "3.18x the stars (30,755 vs 9,675)",
+        "3.17x the star velocity (295.8/day vs 93.2/day)",
+        "no harder to set up (34 vs 50 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -178,27 +178,23 @@
           "voice-input"
         ],
         "challenger_capabilities": [
-          "agent-runtime",
           "api-gateway",
-          "auto-failover",
-          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
-          "memory-context",
           "mobile-access",
-          "multi-account-switching",
+          "model-routing",
           "multi-agent-orchestration",
           "notifications",
-          "parallel-execution",
           "security-isolation",
-          "team-collaboration",
+          "self-hosted",
+          "skills-plugins",
           "voice-input"
         ],
-        "incumbent_health": 79,
-        "challenger_health": 98,
+        "incumbent_health": 78,
+        "challenger_health": 88,
         "incumbent_setup_score": 50,
-        "challenger_setup_score": 1
+        "challenger_setup_score": 34
       }
     }
   }

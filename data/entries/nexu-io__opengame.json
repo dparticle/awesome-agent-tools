@@ -6,9 +6,9 @@
   "url": "https://github.com/nexu-io/opengame",
   "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
   "homepage": "",
-  "stars": 5275,
-  "forks": 801,
-  "open_issues": 113,
+  "stars": 5597,
+  "forks": 860,
+  "open_issues": 120,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,16 +34,16 @@
     "wechat-minigame"
   ],
   "created_at": "2026-11-25T10:35:45Z",
-  "updated_at": "2026-12-04T05:12:51Z",
-  "pushed_at": "2026-12-04T05:05:27Z",
+  "updated_at": "2026-12-05T13:19:12Z",
+  "pushed_at": "2026-12-05T12:32:26Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 8,
+  "age_days": 10,
   "days_since_push": 0,
   "health_score": 84,
   "health_components": {
-    "popularity": 74.4,
+    "popularity": 75.0,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 64.0,
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 5275,
-    "days_span": 8,
-    "stars_per_day": 659.38,
-    "lifetime_stars_per_day": 659.38,
+    "stars_gained": 5597,
+    "days_span": 10,
+    "stars_per_day": 559.7,
+    "lifetime_stars_per_day": 559.7,
     "basis": "lifetime",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "nexu-io/opengame",
-    "readme_chars": 48456,
+    "readme_chars": 48552,
     "capabilities": [
       "model-routing",
       "billing-metering",
@@ -81,7 +81,7 @@
       "model-routing": 3,
       "billing-metering": 1,
       "agent-runtime": 1,
-      "mcp-support": 15,
+      "mcp-support": 16,
       "gui-desktop": 1,
       "cross-agent-support": 5
     },
@@ -141,7 +141,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.392
+      "external_link_ratio": 0.391
     },
     "highlights": [
       "Automated Gameplay Trailer (openmotion_game_trailer) — Records three real 5-second headless gameplay clips at 1280×720 (or 720×1280 for portrait games), composes an editable ~19-second titl…",
@@ -163,11 +163,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:14:31+00:00",
+  "fetched_at": "2026-12-05T13:21:16+00:00",
   "categories": [
     "billing-3",
     "desktop-ui",
-    "failover-2"
+    "mcp"
   ],
   "primary_category": "billing-3",
   "lifecycle": {

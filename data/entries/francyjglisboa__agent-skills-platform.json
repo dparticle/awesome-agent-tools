@@ -29,8 +29,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 411,
-  "days_since_push": 79,
+  "age_days": 412,
+  "days_since_push": 80,
   "health_score": 51,
   "health_components": {
     "popularity": 67.7,
@@ -44,7 +44,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 5.88,
+    "lifetime_stars_per_day": 5.87,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -131,12 +131,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:14:59+00:00",
+  "fetched_at": "2026-12-05T13:21:42+00:00",
   "categories": [
-    "desktop-ui",
-    "failover"
+    "failover-2",
+    "isolation",
+    "sessions-memory"
   ],
-  "primary_category": "failover",
+  "primary_category": "failover-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -12,23 +12,29 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 917 |
-| Star velocity | 10.4/day (history basis, 5d span) |
-| Health score | 53/100 |
-| Documentation | 43/100 |
+| Stars | 897 |
+| Star velocity | 5.2/day (history basis, 5d span) |
+| Health score | 52/100 |
+| Documentation | 44/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Go |
 | Created | 2026-08-11 |
-| Last push | 2026-12-04 (0 days ago) |
-| Analyzed README | 7,425 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-05 (0 days ago) |
+| Analyzed README | 8,208 chars from `raw:HEAD/README.md` |
 
 ## What it solves
+
+### Model / provider routing
 
 ### GUI / desktop app
 
 > e where real agents are waiting,
+
+### Cross-agent support
+
+> Mentions Claude Code, OpenCode
 
 ## Setup reality check
 
@@ -47,7 +53,7 @@
 
 ## Documentation quality
 
-Score **43/100**, based on these detected signals:
+Score **44/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -61,10 +67,10 @@ Score **43/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 59.2 |
-| momentum | 8.7 |
+| popularity | 59.1 |
+| momentum | 4.3 |
 | maintenance | 100.0 |
-| documentation | 43.0 |
+| documentation | 44.0 |
 | accessibility | 63.0 |
 
 ---

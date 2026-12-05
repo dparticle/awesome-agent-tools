@@ -12,23 +12,23 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 24,767 |
-| Star velocity | 183.4/day (history basis, 5d span) |
+| Stars | 25,156 |
+| Star velocity | 200.0/day (history basis, 5d span) |
 | Health score | 86/100 |
-| Documentation | 42/100 |
+| Documentation | 43/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2026-09-13 |
-| Last push | 2026-12-04 (0 days ago) |
-| Analyzed README | 9,926 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-05 (0 days ago) |
+| Analyzed README | 11,044 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-agent orchestration
 
-> xed command (#220), but 1.4.8 does not (#196), so keep the prefix.
+> he commands below use the /egm: prefix for Antigravity (agy CLI) and Claude Code.
 
 ### Agent runtime
 
@@ -37,6 +37,8 @@
 ### GUI / desktop app
 
 ### Notifications
+
+> ifference, you decide whether to update the document or the code.
 
 ### Cross-agent support
 
@@ -52,7 +54,7 @@
 
 ## Documentation quality
 
-Score **42/100**, based on these detected signals:
+Score **43/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -66,10 +68,10 @@ Score **42/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 87.9 |
+| popularity | 88.0 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 42.0 |
+| documentation | 43.0 |
 | accessibility | 85.0 |
 
 ---

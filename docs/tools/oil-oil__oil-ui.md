@@ -12,31 +12,33 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 4,250 |
-| Star velocity | 32.4/day (history basis, 5d span) |
+| Stars | 4,283 |
+| Star velocity | 31.2/day (history basis, 5d span) |
 | Health score | 66/100 |
-| Documentation | 46/100 |
+| Documentation | 51/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-09-30 |
-| Last push | 2026-12-03 (0 days ago) |
-| Analyzed README | 14,942 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-05 (0 days ago) |
+| Analyzed README | 17,769 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Skills & plugins
 
-> English · 中文 · 日本語 · 한국어 · Deutsch · Español
+> Full-lifecycle UI/UX design skill for AI coding agents—covering 0→1 interface design, on-demand 3-direction comparison, screenshot recreation, isolated real-browser review, existing-codebase renovation, and DESIGN.md go…
 
 ### Agent runtime
 
-> English · 中文 · 日本語 · 한국어 · Deutsch · Español
+> Full-lifecycle UI/UX design skill for AI coding agents—covering 0→1 interface design, on-demand 3-direction comparison, screenshot recreation, isolated real-browser review, existing-codebase renovation, and DESIGN.md go…
+
+### Self-hostable
 
 ### GUI / desktop app
 
-> Requires Python 3; set OILNOUPDATECHECK=1 to disable.
+> Windows); set OILNOUPDATECHECK=1 to disable.
 
 ### Cross-agent support
 
@@ -47,7 +49,7 @@
 - **Difficulty:** 🟢 Turnkey (friction score 16/100)
 - **Out of the box:** yes
 - **Non-programmer friendly:** no
-- **Quickest install:** `npx skills add oil-oil/oil-ui`
+- **Quickest install:** `npx skills add oil-oil/oil-ui --skill oil-ui`
 
 **Signals that make it easy:** npx one-liner
 
@@ -55,13 +57,13 @@
 
 ## Documentation quality
 
-Score **46/100**, based on these detected signals:
+Score **51/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
 - has section headings
+- has a quick-start section
 - documents installation
-- documents configuration
 - mentions licensing
 - reports benchmarks
 
@@ -70,9 +72,9 @@ Score **46/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 72.6 |
-| momentum | 27.0 |
+| momentum | 26.0 |
 | maintenance | 100.0 |
-| documentation | 46.0 |
+| documentation | 51.0 |
 | accessibility | 96.0 |
 
 ---

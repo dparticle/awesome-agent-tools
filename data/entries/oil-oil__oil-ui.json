@@ -6,7 +6,7 @@
   "url": "https://github.com/oil-oil/oil-ui",
   "description": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。",
   "homepage": "https://ui.oiloil.org",
-  "stars": 4250,
+  "stars": 4283,
   "forks": 253,
   "open_issues": 2,
   "language": "Python",
@@ -27,48 +27,51 @@
     "ux-design"
   ],
   "created_at": "2026-09-30T03:55:35Z",
-  "updated_at": "2026-12-04T03:43:16Z",
-  "pushed_at": "2026-12-03T08:59:15Z",
+  "updated_at": "2026-12-05T12:33:54Z",
+  "pushed_at": "2026-12-05T09:25:54Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 65,
+  "age_days": 66,
   "days_since_push": 0,
   "health_score": 66,
   "health_components": {
     "popularity": 72.6,
-    "momentum": 27.0,
+    "momentum": 26.0,
     "maintenance": 100.0,
-    "documentation": 46.0,
+    "documentation": 51.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 162,
+    "stars_gained": 156,
     "days_span": 5,
-    "stars_per_day": 32.4,
-    "lifetime_stars_per_day": 65.38,
+    "stars_per_day": 31.2,
+    "lifetime_stars_per_day": 64.89,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "oil-oil/oil-ui",
-    "readme_chars": 14942,
+    "readme_chars": 17769,
     "capabilities": [
       "skills-plugins",
       "agent-runtime",
+      "self-hosted",
       "gui-desktop",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "skills-plugins": "English · 中文 · 日本語 · 한국어 · Deutsch · Español",
-      "agent-runtime": "English · 中文 · 日本語 · 한국어 · Deutsch · Español",
-      "gui-desktop": "Requires Python 3; set OILNOUPDATECHECK=1 to disable.",
+      "skills-plugins": "Full-lifecycle UI/UX design skill for AI coding agents—covering 0→1 interface design, on-demand 3-direction comparison, screenshot recreation, isolated real-browser review, existing-codebase renovation, and DESIGN.md go…",
+      "agent-runtime": "Full-lifecycle UI/UX design skill for AI coding agents—covering 0→1 interface design, on-demand 3-direction comparison, screenshot recreation, isolated real-browser review, existing-codebase renovation, and DESIGN.md go…",
+      "self-hosted": "",
+      "gui-desktop": "Windows); set OILNOUPDATECHECK=1 to disable.",
       "cross-agent-support": "Mentions Claude Code, Cline, Codex, Copilot"
     },
     "capability_hits": {
       "skills-plugins": 2,
       "agent-runtime": 1,
+      "self-hosted": 1,
       "gui-desktop": 1,
       "cross-agent-support": 7
     },
@@ -91,13 +94,13 @@
       "note_en": "Turnkey. install via npx one-liner",
       "note_zh": "开箱即用。可通过 npx one-liner 安装"
     },
-    "doc_score": 46,
+    "doc_score": 51,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
       "has section headings",
+      "has a quick-start section",
       "documents installation",
-      "documents configuration",
       "mentions licensing",
       "reports benchmarks"
     ],
@@ -111,23 +114,24 @@
     ],
     "summary_en": "English · 中文 · 日本語 · 한국어 · Deutsch · Español",
     "summary_zh": "",
-    "install_hint": "npx skills add oil-oil/oil-ui",
+    "install_hint": "npx skills add oil-oil/oil-ui --skill oil-ui",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
-      "score": 1,
-      "signals": [
-        "bullet list of external links"
-      ],
-      "external_link_ratio": 1.673
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 1.632
     },
-    "highlights": [],
+    "highlights": [
+      "3-direction comparison (reproduces the hero above):",
+      "Finish with a subtraction pass."
+    ],
     "summary_zh_native": "English · 中文 · 日本語 · 한국어 · Deutsch · Español",
     "highlights_zh": [
+      "兼容宿主：Claude Code、Cursor、Codex、Windsurf、Cline、Antigravity、OpenCode、GitHub Copilot、Roo Code、DeepSeek Harness（dsh-oil-ui）、Kimi Code、Trae 及任意支持 SKILL.md 的 Agent。",
       "4 款 UI 设计 Skill 实测对比（15 次独立生成 + 在线 Demo）：同模型同题测试 Oil UI、frontend-design、UI UX Pro Max、Impeccable 与无 Skill 对照，公开 15 次匿名视觉评分、功能验收细节与真机演示。",
-      "Agent 与场景实战：Claude Code 指南 · OpenAI Codex 指南 · 官网与落地页实战 · 后台与桌面工作台实战 · 交互式方法与实样展厅",
-      "留一处让人记住的地方。 不把整页塞满装饰，只把一两处关键时刻做到位，比如点按反馈、付款完成、AI 运行状态或 404 页面，其余保持安静。",
-      "每个方向都从具体的东西出发。 可以是一种材质和它所在的环境、一个场景，也可以借用另一个领域的表现方式，不从“简约”“大气”这类空泛形容词出发。"
+      "运行依赖：核心为宿主中立的 Markdown 流程。",
+      "Agent 与场景实战：Claude Code 指南 · OpenAI Codex 指南 · 官网与落地页实战 · 后台与桌面工作台实战 · 交互式方法展厅"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -136,13 +140,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:14:32+00:00",
+  "fetched_at": "2026-12-05T13:21:18+00:00",
   "categories": [
     "desktop-ui",
-    "failover",
     "failover-2"
   ],
-  "primary_category": "failover",
+  "primary_category": "failover-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

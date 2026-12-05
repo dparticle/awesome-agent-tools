@@ -6,9 +6,9 @@
   "url": "https://github.com/qybaihe/bla",
   "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
   "homepage": "https://bla.tools",
-  "stars": 7734,
-  "forks": 957,
-  "open_issues": 17,
+  "stars": 8293,
+  "forks": 991,
+  "open_issues": 48,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -33,55 +33,52 @@
     "webassembly"
   ],
   "created_at": "2026-10-25T05:25:45Z",
-  "updated_at": "2026-12-04T05:12:10Z",
-  "pushed_at": "2026-12-02T05:10:01Z",
+  "updated_at": "2026-12-05T13:15:49Z",
+  "pushed_at": "2026-12-05T11:03:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 39,
-  "days_since_push": 2,
-  "health_score": 83,
+  "age_days": 41,
+  "days_since_push": 0,
+  "health_score": 87,
   "health_components": {
-    "popularity": 77.8,
-    "momentum": 85.2,
+    "popularity": 78.4,
+    "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 81.0,
     "accessibility": 65.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 511,
+    "stars_gained": 962,
     "days_span": 5,
-    "stars_per_day": 102.2,
-    "lifetime_stars_per_day": 198.31,
+    "stars_per_day": 192.4,
+    "lifetime_stars_per_day": 202.27,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "qybaihe/bla",
-    "readme_chars": 34191,
+    "readme_chars": 37436,
     "capabilities": [
       "multi-account-switching",
       "multi-agent-orchestration",
-      "skills-plugins",
       "agent-runtime",
       "mcp-support",
       "gui-desktop"
     ],
     "capability_evidence": {
       "multi-account-switching": "",
-      "multi-agent-orchestration": "",
-      "skills-plugins": "",
-      "agent-runtime": "What did a real shell-capable coding agent actually spend? An independent experiment on BLA v3.6.0 (3 runs per target, Stage 1 only) measured **1.86×–3.58×** baseline-adjusted median input tokens on the four targets tha…",
-      "mcp-support": "in client-side artifacts.",
-      "gui-desktop": "et Breakers) Targets analyzer limits such as primitive-candidates, alias-selections, the ASAR header budget, WASM interface representation, SQLite column evaluation, model nesting, PCAP output, and Electron fuse sentine…"
+      "multi-agent-orchestration": "Your host agent orchestrates BLA's MCP tools (blaweaveplan → source-level logic weaving & string encryption → blaverifyweave → blaharden → blaverify) and uses nextSteps to finish the loop: it asks before promoting harde…",
+      "agent-runtime": "s, integrity coverage, and nextSteps, then run your project's own tests against the promoted build before releasing.",
+      "mcp-support": "The open-source Counter-REA Blue Defense MCP & CLI that protects your own software releases against AI reverse-engineering agents (morluto/rea, autonomous decompilers, and LLM recon pipelines) — benchmarked across 16 sh…",
+      "gui-desktop": "Breakers)** Targets analyzer limits such as primitive-candidates, alias-selections, the ASAR header budget, WASM interface representation, SQLite column evaluation, model nesting, PCAP output, and Electron fuse sentinel…"
     },
     "capability_hits": {
       "multi-account-switching": 1,
       "multi-agent-orchestration": 1,
-      "skills-plugins": 1,
-      "agent-runtime": 5,
-      "mcp-support": 6,
+      "agent-runtime": 7,
+      "mcp-support": 8,
       "gui-desktop": 1
     },
     "friction": {
@@ -132,15 +129,15 @@
       "long, detailed README"
     ],
     "agents": [],
-    "summary_en": "BLA is an open-source Node.js CLI and MCP server for developers who ship proprietary logic in client-side artifacts.",
+    "summary_en": "English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Türkçe · Русский · Tiếng Việt · ไทย · Deutsch · Español · Français · Українська · Polski · Português (Brasil) · العربية · فارسی · Bahasa Indonesia · Italiano · Ελληνικά · മലയാളം · Roman Urdu · Română",
     "summary_zh": "",
-    "install_hint": "npx -y bla-agents@3.7.0 harden . --dry-run",
+    "install_hint": "npx -y bla-agents@3.8.0 harden . --dry-run",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.468
+      "external_link_ratio": 0.668
     },
     "highlights": [
       "🧠 mu (μ) — Coding agent harness with a tiny judgment kernel (+9.5pp on Terminal-Bench 2.1).",
@@ -156,13 +153,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:14:27+00:00",
+  "fetched_at": "2026-12-05T13:21:12+00:00",
   "categories": [
     "desktop-ui",
-    "failover",
-    "failover-2"
+    "failover-2",
+    "mcp"
   ],
-  "primary_category": "failover-2",
+  "primary_category": "mcp",
   "lifecycle": {
     "state": "active",
     "note_en": "",

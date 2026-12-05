@@ -8,7 +8,7 @@
   "homepage": "https://eddi.technology",
   "stars": 393,
   "forks": 132,
-  "open_issues": 119,
+  "open_issues": 117,
   "language": "Java",
   "license": "Apache-2.0",
   "topics": [
@@ -33,11 +33,11 @@
   ],
   "created_at": "2016-10-13T13:29:22Z",
   "updated_at": "2026-12-03T08:36:51Z",
-  "pushed_at": "2026-12-04T05:07:45Z",
+  "pushed_at": "2026-12-05T13:16:50Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 3703,
+  "age_days": 3704,
   "days_since_push": 0,
   "health_score": 52,
   "health_components": {
@@ -177,9 +177,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:15:34+00:00",
+  "fetched_at": "2026-12-05T13:22:17+00:00",
   "categories": [
-    "sessions",
+    "model-routing-2",
     "sessions-memory",
     "teams-self-hosting"
   ],

@@ -12,17 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 4,703 |
-| Star velocity | 94.1/day (lifetime basis, 50d span) |
-| Health score | 73/100 |
+| Stars | 4,864 |
+| Star velocity | 95.4/day (lifetime basis, 51d span) |
+| Health score | 74/100 |
 | Documentation | 30/100 |
 | Tier | ✅ Recommended |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Python |
 | Created | 2026-10-14 |
-| Last push | 2026-12-03 (0 days ago) |
-| Analyzed README | 6,014 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-04 (0 days ago) |
+| Analyzed README | 6,011 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** — Superseded by EL4CTEO/fast-anything: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -69,8 +71,8 @@ Score **30/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 73.4 |
-| momentum | 78.4 |
+| popularity | 73.7 |
+| momentum | 79.5 |
 | maintenance | 100.0 |
 | documentation | 30.0 |
 | accessibility | 75.0 |

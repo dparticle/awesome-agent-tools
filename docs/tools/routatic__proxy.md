@@ -21,7 +21,7 @@
 | License | AGPL-3.0 |
 | Language | Go |
 | Created | 2026-04-17 |
-| Last push | 2026-11-27 (6 days ago) |
+| Last push | 2026-12-04 (0 days ago) |
 | Analyzed README | 9,593 chars from `raw:HEAD/README.md` |
 
 ## What it solves

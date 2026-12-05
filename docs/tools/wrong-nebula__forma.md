@@ -12,23 +12,31 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,726 |
-| Star velocity | 5726.0/day (lifetime basis, 1d span) |
-| Health score | 78/100 |
+| Stars | 8,733 |
+| Star velocity | 4366.5/day (lifetime basis, 2d span) |
+| Health score | 79/100 |
 | Documentation | 60/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | GPL-3.0 |
 | Language | Rust |
 | Created | 2026-12-02 |
-| Last push | 2026-12-04 (0 days ago) |
-| Analyzed README | 18,604 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-05 (0 days ago) |
+| Analyzed README | 19,278 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
+### Agent runtime
+
+> se -p forma-server, compact static binary,
+
 ### MCP support
 
-> ional placement ( on(base), align(axis, min center max, val)), BVH-accelerated 3D clearance(a, b), 2D section(part, z) loop/area queries, Euler genus (g) diagnostics, and forma lint / --critique / MCP inspect({ lint: tr…
+> t, z) loop/area queries, deterministic features(part) geometric fact extraction (planes, bores/bosses, symmetry, min/p01/med wall thickness — cached lazily per part and available via forma inspect or MCP inspect(part=..…
+
+### Cross-agent support
+
+> Mentions Claude Code, Codex, Cursor
 
 ## Setup reality check
 
@@ -62,7 +70,7 @@ Score **60/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 75.2 |
+| popularity | 78.8 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 60.0 |

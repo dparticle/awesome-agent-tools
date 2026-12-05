@@ -7,7 +7,7 @@
   "description": "Samurai-inspired multi-agent system for Claude Code. Orchestrate parallel AI tasks via tmux with shogun → karo → ashigaru hierarchy.",
   "homepage": "",
   "stars": 1417,
-  "forks": 292,
+  "forks": 291,
   "open_issues": 7,
   "language": "Shell",
   "license": "MIT",
@@ -29,23 +29,23 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 312,
-  "days_since_push": 119,
-  "health_score": 48,
+  "age_days": 314,
+  "days_since_push": 121,
+  "health_score": 47,
   "health_components": {
     "popularity": 63.0,
-    "momentum": 3.8,
+    "momentum": 0.0,
     "maintenance": 55.0,
     "documentation": 72.0,
     "accessibility": 54.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1417,
-    "days_span": 312,
-    "stars_per_day": 4.54,
-    "lifetime_stars_per_day": 4.54,
-    "basis": "lifetime",
+    "stars_gained": 0,
+    "days_span": 5,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 4.51,
+    "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
@@ -192,11 +192,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:15:03+00:00",
+  "fetched_at": "2026-12-05T13:21:47+00:00",
   "categories": [
-    "mobile",
-    "parallelism",
-    "sessions"
+    "billing-3",
+    "mcp",
+    "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {

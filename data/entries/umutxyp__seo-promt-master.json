@@ -7,7 +7,7 @@
   "description": "Open-source SEO & GEO audit: a zero-dependency CLI (npx), an agent skill for Claude Code, Cursor, Codex, Gemini & Copilot, 47 SEO prompts and a cited Google/Bing/AI-search knowledge base. Checks robots.txt, sitemaps, canonicals, hreflang, structured data, Core Web Vitals and AI crawlers — then fixes them.",
   "homepage": "https://codeshare.me",
   "stars": 605,
-  "forks": 323,
+  "forks": 322,
   "open_issues": 0,
   "language": "JavaScript",
   "license": "MIT",
@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1721,
-  "days_since_push": 12,
+  "age_days": 1723,
+  "days_since_push": 14,
   "health_score": 52,
   "health_components": {
     "popularity": 55.6,
@@ -148,7 +148,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:15:20+00:00",
+  "fetched_at": "2026-12-05T13:22:04+00:00",
   "categories": [
     "desktop-ui",
     "sessions-memory"

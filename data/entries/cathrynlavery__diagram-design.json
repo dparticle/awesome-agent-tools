@@ -6,9 +6,9 @@
   "url": "https://github.com/cathrynlavery/diagram-design",
   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
   "homepage": "https://diagramdesign.dev",
-  "stars": 78702,
-  "forks": 5483,
-  "open_issues": 39,
+  "stars": 79398,
+  "forks": 5564,
+  "open_issues": 43,
   "language": "HTML",
   "license": "MIT",
   "topics": [
@@ -22,16 +22,16 @@
     "svg"
   ],
   "created_at": "2026-04-16T18:01:16Z",
-  "updated_at": "2026-12-04T05:05:38Z",
+  "updated_at": "2026-12-05T13:18:39Z",
   "pushed_at": "2026-12-01T23:45:54Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 231,
-  "days_since_push": 2,
+  "age_days": 232,
+  "days_since_push": 3,
   "health_score": 91,
   "health_components": {
-    "popularity": 97.9,
+    "popularity": 98.0,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 68.0,
@@ -39,10 +39,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 3478,
+    "stars_gained": 3419,
     "days_span": 5,
-    "stars_per_day": 695.6,
-    "lifetime_stars_per_day": 340.7,
+    "stars_per_day": 683.8,
+    "lifetime_stars_per_day": 342.23,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -152,11 +152,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:14:42+00:00",
+  "fetched_at": "2026-12-05T13:21:26+00:00",
   "categories": [
-    "billing-3"
+    "parallelism"
   ],
-  "primary_category": "billing-3",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

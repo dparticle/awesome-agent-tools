@@ -4,11 +4,11 @@
   "name": "Free-LLM",
   "owner": "nejib1",
   "url": "https://github.com/nejib1/Free-LLM",
-  "description": "77 free LLM API providers & 460+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill.",
+  "description": "77 free LLM API providers & 450+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill.",
   "homepage": "https://free-llm.com",
-  "stars": 1225,
-  "forks": 166,
-  "open_issues": 2,
+  "stars": 1237,
+  "forks": 167,
+  "open_issues": 0,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "qwen"
   ],
   "created_at": "2026-02-13T14:11:27Z",
-  "updated_at": "2026-12-04T03:00:04Z",
-  "pushed_at": "2026-12-04T03:00:08Z",
+  "updated_at": "2026-12-05T07:17:49Z",
+  "pushed_at": "2026-12-05T03:00:07Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 293,
+  "age_days": 294,
   "days_since_push": 0,
-  "health_score": 58,
+  "health_score": 60,
   "health_components": {
     "popularity": 61.8,
-    "momentum": 9.0,
+    "momentum": 8.0,
     "maintenance": 100.0,
     "documentation": 80.0,
-    "accessibility": 52.0
+    "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 54,
+    "stars_gained": 48,
     "days_span": 5,
-    "stars_per_day": 10.8,
-    "lifetime_stars_per_day": 4.18,
+    "stars_per_day": 9.6,
+    "lifetime_stars_per_day": 4.21,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "nejib1/Free-LLM",
-    "readme_chars": 78348,
+    "readme_chars": 79776,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -77,18 +77,18 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "multi-account-switching": "request: sealion@aisingapore.org) Qwen SEA-LION v4.5 27B Instruct, Llama SEA-LION v3.5 70B Reasoning, SEA-Guard (safety), SEA-LION Embedding 600M",
-      "quota-management": "ks them: your app or coding agent talks to **one** OpenAI- and Anthropic-compatible address on your computer, and every request goes to a free model that is up right now.",
-      "auto-failover": "ider** = change baseurl, the key and the model ID.",
-      "model-routing": "nd**: which providers give free access, to which models, with what limits",
-      "api-gateway": "their own provider, no account, no telemetry, zero dependencies",
-      "billing-metering": ", DeepSeek V4 Flash, GPT-OSS 20B, Mistral Large 3",
-      "skills-plugins": "🔁 **Never hit a wall**: the Free-LLM Router stacks all your free keys behind one address",
+      "multi-account-switching": "on request: sealion@aisingapore.org) Qwen SEA-LION v4.5 27B Instruct, Llama SEA-LION v3.5 70B Reasoning, SEA-Guard (safety), SEA-LION Embedding 600M",
+      "quota-management": "stacks them: your app or coding agent talks to one OpenAI- and Anthropic-compatible address on your computer, and every request goes to a free model that is up right now.",
+      "auto-failover": "ovider = change baseurl, the key and the model ID.",
+      "model-routing": "der that serves the same model, or using the Free-LLM Router keeps things running.",
+      "api-gateway": "nt to their own provider, no account, no telemetry, zero dependencies",
+      "billing-metering": "lash, DeepSeek V4 Flash, GPT-OSS 20B, Mistral Large 3",
+      "skills-plugins": "",
       "agent-runtime": "",
-      "mcp-support": "ut an account (shown on free-llm.com/router) it works with no API key at all.",
+      "mcp-support": "ithout an account (shown on free-llm.com/router) it works with no API key at all.",
       "self-hosted": "Free-LLM — Every Free LLM API in One Place",
       "gui-desktop": "acceleration, OpenAI-compatible endpoint",
-      "notifications": "CrewAI, Vercel AI SDK, n8n…), an Agent Skill for Claude and other agents, and the whole dataset as JSON",
+      "notifications": "in, CrewAI, Vercel AI SDK, n8n…), an Agent Skill for Claude and other agents, and the whole dataset as JSON",
       "cross-agent-support": "Mentions Claude Code, Codex, Cursor, OpenCode"
     },
     "capability_hits": {
@@ -107,11 +107,13 @@
       "cross-agent-support": 4
     },
     "friction": {
-      "level": "moderate",
-      "score": 48,
+      "level": "low",
+      "score": 30,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
+        "curl | sh installer",
+        "PowerShell irm | iex installer",
         "global npm install"
       ],
       "hard_signals": [
@@ -132,8 +134,8 @@
         "Linux",
         "Web"
       ],
-      "note_en": "Some setup. install via global npm install; needs npm install/build; configure environment variables, API key configuration; GUI application",
-      "note_zh": "需要一些配置。可通过 global npm install 安装；需要 npm install/build；需配置 environment variables、API key configuration；GUI application"
+      "note_en": "Easy. install via curl | sh installer, PowerShell irm | iex installer; needs npm install/build; configure environment variables, API key configuration; GUI application",
+      "note_zh": "较易上手。可通过 curl | sh installer、PowerShell irm | iex installer 安装；需要 npm install/build；需配置 environment variables、API key configuration；GUI application"
     },
     "doc_score": 80,
     "doc_signals": [
@@ -160,26 +162,26 @@
     ],
     "summary_en": "🌐 English · 简体中文 · 繁體中文 · 日本語 · 한국어",
     "summary_zh": "",
-    "install_hint": "npm install -g github:nejib1/Free-LLM   # installs the `free-llm` command",
+    "install_hint": "curl -fsSL https://free-llm.com/install.sh | sh    # macOS / Linux",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 1,
       "signals": [],
-      "external_link_ratio": 4.761
+      "external_link_ratio": 4.701
     },
     "highlights": [
+      "2026-12-04 ➖ Cloudflare Workers AI — no longer free: Llama 3.2 3B Instruct, Qwen3 30B A3B, Llama 3.1 8B Instruct (fp8) +3 more",
       "2026-12-02 ➖ Hanzo AI — no longer free: Kimi K3.1 Pro",
       "2026-12-02 ➖ Novita AI — no longer free: Kimi K3",
-      "2026-11-29 🆕 Volcengine Ark (ByteDance Doubao) — new free provider",
-      "2026-12-03 🆕 UncensoredLabs — new free provider"
+      "2026-11-29 🆕 Volcengine Ark (ByteDance Doubao) — new free provider"
     ],
     "summary_zh_native": "🌐 English · 简体中文 · 繁體中文 · 日本語 · 한국어",
     "highlights_zh": [
-      "一个地址，所有免费密钥：支持 OpenAI、Anthropic Messages、Codex Responses、Ollama 和 MCP 接口",
       "⚡ 直接上手：Base URL、每个提供商的可运行代码，以及 Claude Code、Codex、Cursor、OpenCode 的配置",
-      "试用无需任何注册：无需账号、无需信用卡；只要还有提供商支持免账号访问（见 free-llm.com/router），完全不需要 API 密钥也能用。",
-      "🤖 接入你的技术栈：15 个框架的入门示例（LangChain、CrewAI、Vercel AI SDK、n8n…）、给 Claude 等智能体用的 Agent Skill，以及完整数据集 JSON（国内可用镜像见下文）"
+      "🤖 接入你的技术栈：15 个框架的入门示例（LangChain、CrewAI、Vercel AI SDK、n8n…）、给 Claude 等智能体用的 Agent Skill，以及完整数据集 JSON（国内可用镜像见下文）",
+      "🧩 JSON 目录 · ⚡ Router · ➕ 提交提供商 · 🏆 名人堂",
+      "🧩 直接拿来用：10 个免费 AI 应用，每个只有一个短文件（PDF 问答、联网研究助手、Telegram 机器人、代码审查、YouTube 摘要、语音笔记…）"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -188,10 +190,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:15:08+00:00",
+  "fetched_at": "2026-12-05T13:21:50+00:00",
   "categories": [
     "billing",
-    "billing-2",
+    "billing-3",
     "failover-3"
   ],
   "primary_category": "billing",

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 30,371 |
-| Star velocity | 282.4/day (history basis, 5d span) |
+| Stars | 30,755 |
+| Star velocity | 295.8/day (history basis, 5d span) |
 | Health score | 88/100 |
 | Documentation | 71/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-08-11 |
-| Last push | 2026-12-04 (0 days ago) |
-| Analyzed README | 35,456 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-05 (0 days ago) |
+| Analyzed README | 35,983 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -41,10 +41,6 @@
 ### API gateway / proxy
 
 > via docs/custom-mcp-servers.md.
-
-### Usage analytics
-
-> d model-call implications, see Feature switches.
 
 ### Skills & plugins
 
@@ -72,7 +68,7 @@
 
 ### Cross-agent support
 
-> Mentions Cline, Codex, Cursor, OpenCode
+> Mentions Cline, Codex, Cursor, Gemini CLI
 
 ## Setup reality check
 
@@ -109,7 +105,7 @@ Score **71/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 89.6 |
+| popularity | 89.8 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 71.0 |

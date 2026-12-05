@@ -6,7 +6,7 @@
   "url": "https://github.com/Mirrowel/LLM-API-Key-Proxy",
   "description": "Universal LLM Gateway: One API, every LLM. OpenAI/Anthropic-compatible endpoints with multi-provider translation and intelligent load-balancing.",
   "homepage": "",
-  "stars": 566,
+  "stars": 567,
   "forks": 107,
   "open_issues": 18,
   "language": "Python",
@@ -19,26 +19,26 @@
     "llm"
   ],
   "created_at": "2025-06-10T17:07:26Z",
-  "updated_at": "2026-12-03T22:51:37Z",
+  "updated_at": "2026-12-04T20:18:54Z",
   "pushed_at": "2026-12-02T00:00:01Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 541,
-  "days_since_push": 2,
+  "age_days": 542,
+  "days_since_push": 3,
   "health_score": 51,
   "health_components": {
     "popularity": 55.1,
-    "momentum": 0.2,
+    "momentum": 0.3,
     "maintenance": 100.0,
     "documentation": 70.0,
     "accessibility": 34.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 2,
     "days_span": 5,
-    "stars_per_day": 0.2,
+    "stars_per_day": 0.4,
     "lifetime_stars_per_day": 1.05,
     "basis": "history",
     "is_fast_riser": false
@@ -167,7 +167,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:15:21+00:00",
+  "fetched_at": "2026-12-05T13:22:05+00:00",
   "categories": [
     "failover-3",
     "model-routing-2",

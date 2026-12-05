@@ -13,24 +13,32 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 842 |
-| Star velocity | 2.3/day (history basis, 13d span) |
+| Star velocity | 2.1/day (history basis, 14d span) |
 | Health score | 53/100 |
-| Documentation | 47/100 |
+| Documentation | 48/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-09-24 |
-| Last push | 2026-12-02 (1 days ago) |
-| Analyzed README | 14,301 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-04 (0 days ago) |
+| Analyzed README | 15,112 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)** — Superseded by iOfficeAI/AionUi: covers 100% of capabilities (4/4).
 
 ## What it solves
+
+### Parallel execution
+
+> penCode, pi, Qwen Code, Cline, Kilo Code, goose and Cherry Studio also have adapters that we have not tested live yet).
 
 ### Agent runtime
 
 > heir code and docs, and have not been tested live yet.
 
 ### MCP support
+
+> nd Hermes Agent are tested live (OpenCode, pi, Qwen Code, Cline, Kilo Code, goose and Cherry Studio also have adapters that we have not tested live yet).
 
 ### Cross-agent support
 
@@ -46,7 +54,7 @@
 
 ## Documentation quality
 
-Score **47/100**, based on these detected signals:
+Score **48/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -62,9 +70,9 @@ Score **47/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 58.5 |
-| momentum | 1.9 |
+| momentum | 1.8 |
 | maintenance | 100.0 |
-| documentation | 47.0 |
+| documentation | 48.0 |
 | accessibility | 70.0 |
 
 ---

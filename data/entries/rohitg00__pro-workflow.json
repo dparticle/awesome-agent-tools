@@ -33,27 +33,27 @@
     "worktrees"
   ],
   "created_at": "2026-02-01T19:47:29Z",
-  "updated_at": "2026-12-04T02:02:59Z",
+  "updated_at": "2026-12-05T11:49:23Z",
   "pushed_at": "2026-09-29T10:12:13Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 305,
-  "days_since_push": 65,
+  "age_days": 306,
+  "days_since_push": 67,
   "health_score": 49,
   "health_components": {
     "popularity": 69.5,
-    "momentum": 0.5,
+    "momentum": 0.7,
     "maintenance": 78.0,
     "documentation": 46.0,
     "accessibility": 51.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 9.75,
+    "stars_per_day": 0.8,
+    "lifetime_stars_per_day": 9.72,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -168,8 +168,8 @@
       "external_link_ratio": 0.557
     },
     "highlights": [
-      "Quality gates &mdash; LLM-powered hooks, deterministic git/secret guards, compaction-aware state, cost tracking.",
       "playwright &mdash; browser automation (most token-efficient)",
+      "Quality gates &mdash; LLM-powered hooks, deterministic git/secret guards, compaction-aware state, cost tracking.",
       "Orchestrate, don't micromanage &mdash; wire patterns together, let agents execute."
     ],
     "summary_zh_native": "",
@@ -181,10 +181,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:14:58+00:00",
+  "fetched_at": "2026-12-05T13:21:41+00:00",
   "categories": [
-    "failover",
-    "failover-2",
+    "isolation",
+    "mcp",
     "parallelism"
   ],
   "primary_category": "parallelism",

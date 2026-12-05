@@ -6,9 +6,9 @@
   "url": "https://github.com/mdiri-ai/SoduWork",
   "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
   "homepage": "https://www.soduwork.ai",
-  "stars": 9831,
-  "forks": 962,
-  "open_issues": 117,
+  "stars": 10072,
+  "forks": 996,
+  "open_issues": 111,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,16 +34,16 @@
     "team-collaboration"
   ],
   "created_at": "2026-10-29T02:43:14Z",
-  "updated_at": "2026-12-04T05:06:01Z",
-  "pushed_at": "2026-12-04T04:21:25Z",
+  "updated_at": "2026-12-05T13:16:35Z",
+  "pushed_at": "2026-12-05T12:27:08Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 36,
+  "age_days": 37,
   "days_since_push": 0,
   "health_score": 87,
   "health_components": {
-    "popularity": 79.9,
+    "popularity": 80.1,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 85.0,
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 747,
+    "stars_gained": 798,
     "days_span": 5,
-    "stars_per_day": 149.4,
-    "lifetime_stars_per_day": 273.08,
+    "stars_per_day": 159.6,
+    "lifetime_stars_per_day": 272.22,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -178,9 +178,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:14:25+00:00",
+  "fetched_at": "2026-12-05T13:21:10+00:00",
   "categories": [
-    "billing-3",
+    "failover-2",
     "parallelism",
     "teams-self-hosting"
   ],

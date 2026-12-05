@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 10,973 |
-| Star velocity | 35.4/day (history basis, 5d span) |
-| Health score | 64/100 |
+| Stars | 11,003 |
+| Star velocity | 34.4/day (history basis, 5d span) |
+| Health score | 63/100 |
 | Documentation | 60/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-07-22 |
-| Last push | 2026-12-04 (0 days ago) |
-| Analyzed README | 16,239 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-05 (0 days ago) |
+| Analyzed README | 15,990 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -33,8 +33,6 @@
 > ng up offline? See offline buddy setup.
 
 ### Multi-agent orchestration
-
-> utor setup, validation, and submission workflow
 
 ### Workspace isolation
 
@@ -48,7 +46,7 @@
 
 ### Usage analytics
 
-> iles to the working tree.
+> with daily model choices and token totals).
 
 ### Memory & context
 
@@ -106,7 +104,7 @@ Score **60/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 80.8 |
-| momentum | 29.5 |
+| momentum | 28.7 |
 | maintenance | 100.0 |
 | documentation | 60.0 |
 | accessibility | 35.0 |

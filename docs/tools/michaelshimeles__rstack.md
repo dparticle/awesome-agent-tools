@@ -2,7 +2,7 @@
 
 # michaelshimeles/rstack
 
-> rstack is @michaelshimeles's agent development stack: seven agent skills and an AGENTS.md workflow that tells a coding agent how to take a change from a clean branch to a reviewed pull request.
+> rstack is @michaelshimeles's agent development stack: seven agent skills, the external stageshow skill, and an AGENTS.md workflow that tells a coding agent how to take a change from a clean branch to a reviewed pull request.
 
 [Repository](https://github.com/michaelshimeles/rstack) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,19 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,597 |
-| Star velocity | 3.0/day (history basis, 5d span) |
-| Health score | 52/100 |
+| Stars | 1,601 |
+| Star velocity | 2.4/day (history basis, 5d span) |
+| Health score | 54/100 |
 | Documentation | 39/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | not declared |
 | Language | Python |
 | Created | 2026-03-05 |
-| Last push | 2026-11-24 (9 days ago) |
-| Analyzed README | 8,889 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)** — Superseded by iOfficeAI/AionUi: covers 100% of capabilities (5/5).
+| Last push | 2026-12-04 (0 days ago) |
+| Analyzed README | 9,648 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -73,8 +71,8 @@ Score **39/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 64.1 |
-| momentum | 2.5 |
-| maintenance | 92.0 |
+| momentum | 2.0 |
+| maintenance | 100.0 |
 | documentation | 39.0 |
 | accessibility | 75.0 |
 

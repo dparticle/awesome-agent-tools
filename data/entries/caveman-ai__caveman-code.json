@@ -4,121 +4,117 @@
   "name": "caveman-code",
   "owner": "caveman-ai",
   "url": "https://github.com/caveman-ai/caveman-code",
-  "description": "Caveman Code: Desktop, CLI (@caveman-ai/code), Web, and Mobile coding agent built on Harness v4.",
+  "description": "Caveman Code: Desktop, CLI (@caveman-ai/code), Web, and Mobile coding agent built on Harness.",
   "homepage": "https://caveman.so",
   "stars": 964,
   "forks": 114,
-  "open_issues": 26,
+  "open_issues": 25,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [],
   "created_at": "2026-04-08T13:20:38Z",
-  "updated_at": "2026-12-03T20:29:57Z",
-  "pushed_at": "2026-11-30T04:52:10Z",
+  "updated_at": "2026-12-05T04:28:26Z",
+  "pushed_at": "2026-12-05T04:52:05Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 239,
-  "days_since_push": 4,
-  "health_score": 54,
+  "age_days": 241,
+  "days_since_push": 0,
+  "health_score": 47,
   "health_components": {
     "popularity": 59.7,
     "momentum": 0.7,
     "maintenance": 100.0,
-    "documentation": 40.0,
-    "accessibility": 93.0
+    "documentation": 33.0,
+    "accessibility": 41.0
   },
   "tier": "notable",
   "momentum": {
     "stars_gained": 4,
     "days_span": 5,
     "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 4.03,
+    "lifetime_stars_per_day": 4.0,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "caveman-ai/caveman-code",
-    "readme_chars": 3081,
+    "readme_chars": 5881,
     "capabilities": [
-      "mobile-access",
-      "parallel-execution",
       "worktree-isolation",
-      "agent-runtime",
+      "session-persistence",
       "mcp-support",
+      "security-isolation",
       "gui-desktop",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "mobile-access": "apps/cli/ @caveman-ai/code (caveman-code CLI) sharing the exact same local runtime, workspaces, auth, and session journal as Desktop.",
-      "parallel-execution": "# Caveman Code (caveman-ai/caveman-code)",
       "worktree-isolation": "",
-      "agent-runtime": "# Caveman Code (caveman-ai/caveman-code)",
-      "mcp-support": "in sync so you can start a task in the terminal and inspect diffs or approvals in Desktop without switching tools.",
-      "gui-desktop": "proval rules, MCP servers, and session journals stay in sync so you can start a task in the terminal and inspect diffs or approvals in Desktop without switching tools.",
-      "cross-agent-support": "Mentions Claude Code, Codex, Cursor, OpenCode"
+      "session-persistence": "already changed something outside the repo.",
+      "mcp-support": "ve the phone before it can open chats on that Mac.",
+      "security-isolation": "",
+      "gui-desktop": "t on every push and an automation that takes an issue through to a draft PR.",
+      "cross-agent-support": "Mentions Codex, Cursor, OpenCode"
     },
     "capability_hits": {
-      "mobile-access": 1,
-      "parallel-execution": 1,
-      "worktree-isolation": 1,
-      "agent-runtime": 1,
+      "worktree-isolation": 3,
+      "session-persistence": 1,
       "mcp-support": 2,
-      "gui-desktop": 1,
-      "cross-agent-support": 4
+      "security-isolation": 1,
+      "gui-desktop": 2,
+      "cross-agent-support": 3
     },
     "friction": {
-      "level": "low",
-      "score": 27,
-      "out_of_the_box": true,
-      "non_programmer_friendly": true,
-      "easy_signals": [
-        "global npm install"
-      ],
+      "level": "high",
+      "score": 59,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
+      "easy_signals": [],
       "hard_signals": [
-        "pnpm install/build",
-        "npm install/build"
+        "git clone (build from source)",
+        "pnpm install/build"
       ],
-      "config_signals": [],
+      "config_signals": [
+        "sign-in required"
+      ],
       "friendliness_signals": [
         "GUI application"
       ],
       "platforms": [
         "macOS",
         "Windows",
-        "Linux",
         "Web"
       ],
-      "note_en": "Easy. install via global npm install; needs pnpm install/build, npm install/build; GUI application",
-      "note_zh": "较易上手。可通过 global npm install 安装；需要 pnpm install/build、npm install/build；GUI application"
+      "note_en": "Involved setup. needs git clone (build from source), pnpm install/build; configure sign-in required; GUI application",
+      "note_zh": "配置较重。需要 git clone (build from source)、pnpm install/build；需配置 sign-in required；GUI application"
     },
-    "doc_score": 40,
+    "doc_score": 33,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
-      "has a quick-start section",
       "documents installation",
       "has contribution guidance",
       "mentions licensing",
       "explains architecture"
     ],
     "agents": [
-      "Claude Code",
       "Codex",
       "OpenCode",
       "Cursor"
     ],
-    "summary_en": "Desktop, CLI, Web, and Mobile coding agent built on Caveman Agents (@caveman-ai/harness).",
+    "summary_en": "Give Claude and Codex the same repo and let them try different fixes in separate Git worktrees.",
     "summary_zh": "",
-    "install_hint": "npm install -g @caveman-ai/code",
+    "install_hint": "",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.623
+      "external_link_ratio": 2.381
     },
-    "highlights": [],
+    "highlights": [
+      "Start a chat in a worktree. Start another chat in a different worktree to try a second approach without touching the first chat's working files."
+    ],
     "summary_zh_native": "",
     "highlights_zh": [],
     "chinese_readme": ""
@@ -128,77 +124,16 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-04T05:15:12+00:00",
+  "fetched_at": "2026-12-05T13:21:56+00:00",
   "categories": [
-    "desktop-ui",
-    "mobile",
-    "parallelism"
+    "isolation"
   ],
-  "primary_category": "mobile",
+  "primary_category": "isolation",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by getpaseo/paseo: covers 100% of capabilities (7/7).",
-    "note_zh": "已被 getpaseo/paseo 取代：covers 100% of capabilities (7/7)。",
-    "superseded_by": "getpaseo/paseo",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "caveman-ai/caveman-code",
-      "challenger": "getpaseo/paseo",
-      "incumbent_name": "caveman-ai/caveman-code",
-      "challenger_name": "getpaseo/paseo",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "gui-desktop",
-        "mcp-support",
-        "mobile-access",
-        "parallel-execution",
-        "worktree-isolation"
-      ],
-      "star_ratio": 28.016,
-      "momentum_ratio": 198.0,
-      "setup_delta": -3,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (7/7)",
-        "28.02x the stars (27,007 vs 964)",
-        "198.00x the star velocity (158.4/day vs 0.8/day)",
-        "no harder to set up (24 vs 27 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "mobile-access",
-          "parallel-execution",
-          "worktree-isolation"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "mobile-access",
-          "multi-agent-orchestration",
-          "parallel-execution",
-          "remote-control",
-          "security-isolation",
-          "self-hosted",
-          "voice-input",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 54,
-        "challenger_health": 87,
-        "incumbent_setup_score": 27,
-        "challenger_setup_score": 24
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

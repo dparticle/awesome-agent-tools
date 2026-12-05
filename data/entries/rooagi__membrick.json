@@ -1,0 +1,207 @@
+{
+  "schema": 1,
+  "full_name": "RooAGI/Membrick",
+  "name": "Membrick",
+  "owner": "RooAGI",
+  "url": "https://github.com/RooAGI/Membrick",
+  "description": "Persistent memory layer for AI coding agents — current-state retrieval that knows what is still true. Claude Code, Codex, Gemini CLI.",
+  "homepage": "https://rooagi.github.io/Membrick/",
+  "stars": 362,
+  "forks": 9,
+  "open_issues": 0,
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "topics": [
+    "agent-memory",
+    "agents",
+    "agy",
+    "agy-cli",
+    "ai-agent",
+    "ai-memory",
+    "claude",
+    "claude-code",
+    "codex",
+    "codex-cli",
+    "codex-plugin",
+    "gemini",
+    "gemini-ai",
+    "gemini-cli",
+    "llm-memory",
+    "long-term-memory",
+    "mcp",
+    "mcp-server",
+    "persistent-memory",
+    "rust"
+  ],
+  "created_at": "2026-04-05T18:48:23Z",
+  "updated_at": "2026-12-05T12:14:09Z",
+  "pushed_at": "2026-11-26T00:10:21Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 243,
+  "days_since_push": 9,
+  "health_score": 49,
+  "health_components": {
+    "popularity": 51.2,
+    "momentum": 1.2,
+    "maintenance": 92.0,
+    "documentation": 55.0,
+    "accessibility": 63.0
+  },
+  "tier": "notable",
+  "momentum": {
+    "stars_gained": 362,
+    "days_span": 243,
+    "stars_per_day": 1.49,
+    "lifetime_stars_per_day": 1.49,
+    "basis": "lifetime",
+    "is_fast_riser": false
+  },
+  "analysis": {
+    "full_name": "RooAGI/Membrick",
+    "readme_chars": 8054,
+    "capabilities": [
+      "memory-context",
+      "agent-runtime",
+      "mcp-support",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "memory-context": "nd inspectable: a dashboard shows what is in memory",
+      "agent-runtime": "",
+      "mcp-support": "terminology drift, and orphan pages",
+      "cross-agent-support": "Mentions Claude Code, Codex, Gemini CLI"
+    },
+    "capability_hits": {
+      "memory-context": 2,
+      "agent-runtime": 1,
+      "mcp-support": 5,
+      "cross-agent-support": 3
+    },
+    "friction": {
+      "level": "moderate",
+      "score": 37,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
+      "easy_signals": [
+        "cargo install"
+      ],
+      "hard_signals": [
+        "docker compose up"
+      ],
+      "config_signals": [
+        "database dependency",
+        "server/reverse-proxy setup"
+      ],
+      "friendliness_signals": [],
+      "platforms": [
+        "Linux"
+      ],
+      "note_en": "Some setup. install via cargo install; needs docker compose up; configure database dependency, server/reverse-proxy setup",
+      "note_zh": "需要一些配置。可通过 cargo install 安装；需要 docker compose up；需配置 database dependency、server/reverse-proxy setup"
+    },
+    "doc_score": 55,
+    "doc_signals": [
+      "contains code blocks",
+      "contains screenshots/diagrams",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "documents configuration",
+      "mentions licensing",
+      "reports benchmarks",
+      "explains architecture"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Gemini CLI"
+    ],
+    "summary_en": "MCP Registry name: mcp-name: io.github.RooAGI/membrick",
+    "summary_zh": "",
+    "install_hint": "cargo install --git https://github.com/RooAGI/Membrick",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 1,
+      "signals": [
+        "bullet list of external links"
+      ],
+      "external_link_ratio": 0.745
+    },
+    "highlights": [
+      "Ranks current evidence ahead of superseded guidance, with sources",
+      "MCP Registry name: mcp-name: io.github.RooAGI/membrick",
+      "Answers \"is this still true?\" instead of just \"is this similar?\"",
+      "Stays local and inspectable: a dashboard shows what is in memory"
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-05T13:22:19+00:00",
+  "categories": [
+    "mcp",
+    "sessions-memory"
+  ],
+  "primary_category": "sessions-memory",
+  "lifecycle": {
+    "state": "superseded",
+    "note_en": "Superseded by Gentleman-Programming/engram: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 Gentleman-Programming/engram 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "Gentleman-Programming/engram",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "rooagi/membrick",
+      "challenger": "gentleman-programming/engram",
+      "incumbent_name": "RooAGI/Membrick",
+      "challenger_name": "Gentleman-Programming/engram",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "mcp-support",
+        "memory-context"
+      ],
+      "star_ratio": 23.243,
+      "momentum_ratio": 7.248,
+      "setup_delta": -3,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "23.24x the stars (8,414 vs 362)",
+        "7.25x the star velocity (10.8/day vs 1.5/day)",
+        "no harder to set up (34 vs 37 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "memory-context"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "memory-context",
+          "session-persistence"
+        ],
+        "incumbent_health": 49,
+        "challenger_health": 61,
+        "incumbent_setup_score": 37,
+        "challenger_setup_score": 34
+      }
+    }
+  }
+}
