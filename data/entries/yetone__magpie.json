@@ -6,9 +6,9 @@
   "url": "https://github.com/yetone/magpie",
   "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
   "homepage": "https://usemagpie.ai",
-  "stars": 45899,
-  "forks": 4234,
-  "open_issues": 6113,
+  "stars": 46126,
+  "forks": 4266,
+  "open_issues": 6225,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -29,16 +29,16 @@
     "windows"
   ],
   "created_at": "2026-09-23T16:22:35Z",
-  "updated_at": "2026-12-05T13:20:43Z",
-  "pushed_at": "2026-12-05T13:04:48Z",
+  "updated_at": "2026-12-06T13:28:06Z",
+  "pushed_at": "2026-12-06T13:15:41Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 72,
+  "age_days": 73,
   "days_since_push": 0,
   "health_score": 92,
   "health_components": {
-    "popularity": 93.2,
+    "popularity": 93.3,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 64.0,
@@ -46,16 +46,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 2277,
+    "stars_gained": 1784,
     "days_span": 5,
-    "stars_per_day": 455.4,
-    "lifetime_stars_per_day": 637.49,
+    "stars_per_day": 356.8,
+    "lifetime_stars_per_day": 631.86,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "yetone/magpie",
-    "readme_chars": 26044,
+    "readme_chars": 26078,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -148,7 +148,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.382
+      "external_link_ratio": 1.38
     },
     "highlights": [
       "WSL: on Windows, agents inside WSL distros are wired too, and their sessions counted.",
@@ -168,10 +168,10 @@
     "seed_reason": "One place for every agent's model; pools accounts and reroutes models.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-05T13:21:00+00:00",
+  "fetched_at": "2026-12-06T13:30:23+00:00",
   "categories": [
     "billing",
-    "desktop-ui",
+    "mcp",
     "model-routing-2"
   ],
   "primary_category": "billing",

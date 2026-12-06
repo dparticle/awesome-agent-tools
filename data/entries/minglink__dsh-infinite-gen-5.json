@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "full_name": "Minglink/dsh-infinite-gen-5",
+  "name": "dsh-infinite-gen-5",
+  "owner": "Minglink",
+  "url": "https://github.com/Minglink/dsh-infinite-gen-5",
+  "description": "无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code, Antigravity & Codex (Ghidra + x64dbg + Unicorn + Built-in xdec + Auto-Unpacker)",
+  "homepage": "https://deepseek.stream/plugins/dsh-infinite-gen-5",
+  "stars": 4861,
+  "forks": 702,
+  "open_issues": 35,
+  "language": "JavaScript",
+  "license": "NOASSERTION",
+  "topics": [
+    "ai-agent",
+    "antigravity",
+    "binary-analysis",
+    "claude-code",
+    "codex",
+    "decompiler",
+    "deepseek",
+    "deepseek-harness",
+    "deobfuscation",
+    "ghidra",
+    "mcp",
+    "mcp-server",
+    "reverse-engineering",
+    "security-tools",
+    "unicorn",
+    "x64dbg"
+  ],
+  "created_at": "2026-08-15T15:47:15Z",
+  "updated_at": "2026-12-06T13:22:57Z",
+  "pushed_at": "2026-12-06T10:36:07Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "master",
+  "age_days": 112,
+  "days_since_push": 0,
+  "health_score": 72,
+  "health_components": {
+    "popularity": 73.7,
+    "momentum": 36.2,
+    "maintenance": 100.0,
+    "documentation": 67.0,
+    "accessibility": 100.0
+  },
+  "tier": "recommended",
+  "momentum": {
+    "stars_gained": 4861,
+    "days_span": 112,
+    "stars_per_day": 43.4,
+    "lifetime_stars_per_day": 43.4,
+    "basis": "lifetime",
+    "is_fast_riser": true
+  },
+  "analysis": {
+    "full_name": "Minglink/dsh-infinite-gen-5",
+    "readme_chars": 32475,
+    "capabilities": [
+      "quota-management",
+      "mobile-access",
+      "multi-agent-orchestration",
+      "worktree-isolation",
+      "api-gateway",
+      "quota-distribution",
+      "session-persistence",
+      "mcp-support",
+      "security-isolation",
+      "gui-desktop",
+      "notifications",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "quota-management": "Electron UI/IPC 或多进程链可直接用 ig5appobserve 采集真实进程血缘与输出。",
+      "mobile-access": "",
+      "multi-agent-orchestration": "ude Code / OpenAI Codex / DSH）",
+      "worktree-isolation": "",
+      "api-gateway": "/汇编联动（Split ASM）、ImHex 风格多进制字节检视器、节段熵光谱条（Entropy Ribbon）与 Unpack Studio 交互面板",
+      "quota-distribution": "SHA-256 哈希清单，让 AI 驱动的逆向操作在授权范围内可审计、可控、可回溯——这是 IG5 与\"裸工具包\"类插件的核心差异。",
+      "session-persistence": "",
+      "mcp-support": "无限五代（Infinite Gen 5 / IG5，仓库 dsh-infinite-gen-5） 是一套面向 DeepSeek Harness（DSH）、Claude Code、Google Antigravity（反重力）、OpenAI Codex CLI 及任意标准 MCP 客户端的全栈开源逆向工程插件与专业可视化工作台：44 个分析工具、8+1 个工作流技能、10 标签 Pro RE IDE 工作台，把 Ghidra（静态）+…",
+      "security-isolation": "自包含 — v1.4.0 压缩包仅约 413 MB（较 v1.3.0 瘦身超 60%），依然完整内置 Ghidra/JDK/Python 与 x64dbg/bridge 及许可清单；解压后双击 install.bat（或执行 & .\\plugin\\install.ps1）即可自动完成校验、注册与宿主重启，全程不需要商业 IDA。",
+      "gui-desktop": "向边看界面”的 Pro RE IDE 体验 — 5 阶段 AI 实时进度中心、毫秒级执行轨迹终端、双栏 C 伪代码 + 彩色 x64 汇编 / SVG CFG 控制流图、ImHex 检视与 Antigravity Frost 冰晶毛玻璃主题。",
+      "notifications": "",
+      "cross-agent-support": "Mentions Claude Code, Cline, Codex, Cursor"
+    },
+    "capability_hits": {
+      "quota-management": 6,
+      "mobile-access": 1,
+      "multi-agent-orchestration": 10,
+      "worktree-isolation": 1,
+      "api-gateway": 1,
+      "quota-distribution": 2,
+      "session-persistence": 1,
+      "mcp-support": 15,
+      "security-isolation": 20,
+      "gui-desktop": 8,
+      "notifications": 1,
+      "cross-agent-support": 4
+    },
+    "friction": {
+      "level": "turnkey",
+      "score": 8,
+      "out_of_the_box": true,
+      "non_programmer_friendly": true,
+      "easy_signals": [
+        "native installer / package"
+      ],
+      "hard_signals": [],
+      "config_signals": [
+        "config.json/yaml/toml"
+      ],
+      "friendliness_signals": [
+        "GUI application",
+        "Chinese: beginner/one-click framing"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "iOS",
+        "Android"
+      ],
+      "note_en": "Turnkey. install via native installer / package; configure config.json/yaml/toml; GUI application",
+      "note_zh": "开箱即用。可通过 native installer / package 安装；需配置 config.json/yaml/toml；GUI application"
+    },
+    "doc_score": 67,
+    "doc_signals": [
+      "contains code blocks",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "documents configuration",
+      "has troubleshooting/FAQ",
+      "has contribution guidance",
+      "mentions licensing",
+      "has a table of contents",
+      "reports benchmarks",
+      "explains architecture",
+      "long, detailed README"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Cline / Roo"
+    ],
+    "summary_en": "一核四端 · 全自动 AI 开源逆向工程工作台",
+    "summary_zh": "",
+    "install_hint": "",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 1,
+      "signals": [
+        "Chinese: directory framing"
+      ],
+      "external_link_ratio": 0.277
+    },
+    "highlights": [
+      "DeepSeek Harness 版本兼容 — 声明范围为 @deepseek-ai/dsh >=0.2.0-rc.1 <0.3.0-0，已实测 v0.2.2-rc.5 与 0.2.1-alpha.1。",
+      "全链路性能加速 — /ig5-data 引入基于会话修订（dbRevision）的 192 项 LRU 内存读缓存；工作台 /ig5-jobs 轮询实现签名去重与后台自适应降频；runtime_pack.ps1 引入 C# Parallel.ForEach 多核并行 SHA-256 校验，4,718 文件校验提速约 8–10 倍",
+      "多 Agent 宿主生态与去混淆增强 — 一核四端原生适配 DeepSeek Harness / Antigravity / Claude Code / Codex；同步合入上下文敏感 CFF 特化器、Z3 SMT 双级 MBA 规则网关、.ig5trace 轨迹自动提升器与移动端 Unidbg/AVD 双层虚拟机，CI 门禁 144/144 全量通过。",
+      "跨格式/跨层深度审计 — 原生覆盖 Windows PE、Linux ELF、macOS/iOS Mach-O、Android APK/DEX/JNI、Electron ASAR、PyInstaller（PEP-552 .pyc）、.NET BSJB/CIL 与 HTTP/HTTPS TLS 流量解密还原。"
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "rising",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-06T13:30:43+00:00",
+  "categories": [
+    "isolation",
+    "model-routing-2",
+    "security-remote-control"
+  ],
+  "primary_category": "model-routing-2",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

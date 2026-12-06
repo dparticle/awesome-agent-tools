@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "MARM-main",
-  "age_days": 543,
-  "days_since_push": 2,
+  "age_days": 544,
+  "days_since_push": 3,
   "health_score": 54,
   "health_components": {
     "popularity": 52.8,
@@ -196,9 +196,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:22:15+00:00",
+  "fetched_at": "2026-12-06T13:31:52+00:00",
   "categories": [
-    "failover-3",
+    "failover",
     "mcp",
     "sessions-memory"
   ],

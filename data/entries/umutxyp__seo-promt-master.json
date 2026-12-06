@@ -6,7 +6,7 @@
   "url": "https://github.com/umutxyp/Seo-Promt-Master",
   "description": "Open-source SEO & GEO audit: a zero-dependency CLI (npx), an agent skill for Claude Code, Cursor, Codex, Gemini & Copilot, 47 SEO prompts and a cited Google/Bing/AI-search knowledge base. Checks robots.txt, sitemaps, canonicals, hreflang, structured data, Core Web Vitals and AI crawlers — then fixes them.",
   "homepage": "https://codeshare.me",
-  "stars": 605,
+  "stars": 606,
   "forks": 322,
   "open_issues": 0,
   "language": "JavaScript",
@@ -34,13 +34,13 @@
     "technical-seo"
   ],
   "created_at": "2022-03-18T13:08:50Z",
-  "updated_at": "2026-12-01T14:45:46Z",
+  "updated_at": "2026-12-05T21:56:31Z",
   "pushed_at": "2026-11-21T13:02:37Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1723,
-  "days_since_push": 14,
+  "age_days": 1724,
+  "days_since_push": 15,
   "health_score": 52,
   "health_components": {
     "popularity": 55.6,
@@ -148,7 +148,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:22:04+00:00",
+  "fetched_at": "2026-12-06T13:31:39+00:00",
   "categories": [
     "desktop-ui",
     "sessions-memory"

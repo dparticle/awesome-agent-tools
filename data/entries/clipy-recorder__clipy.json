@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "full_name": "clipy-recorder/clipy",
+  "name": "clipy",
+  "owner": "clipy-recorder",
+  "url": "https://github.com/clipy-recorder/clipy",
+  "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+  "homepage": "https://clipy.online",
+  "stars": 2015,
+  "forks": 4294,
+  "open_issues": 190,
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "topics": [
+    "agent-readable",
+    "ai-agents",
+    "ai-screen-recorder",
+    "arec",
+    "claude-code",
+    "claude-code-plugin",
+    "codex",
+    "cursor",
+    "local-first",
+    "macos",
+    "mcp-server",
+    "privacy",
+    "rust",
+    "screen-recorder",
+    "screen-recording",
+    "tauri",
+    "transcription",
+    "typescript",
+    "video-to-markdown",
+    "windows"
+  ],
+  "created_at": "2026-11-22T16:08:49Z",
+  "updated_at": "2026-12-06T09:09:31Z",
+  "pushed_at": "2026-12-06T13:00:01Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 13,
+  "days_since_push": 0,
+  "health_score": 82,
+  "health_components": {
+    "popularity": 66.1,
+    "momentum": 100.0,
+    "maintenance": 100.0,
+    "documentation": 59.0,
+    "accessibility": 86.0
+  },
+  "tier": "flagship",
+  "momentum": {
+    "stars_gained": 2015,
+    "days_span": 13,
+    "stars_per_day": 155.0,
+    "lifetime_stars_per_day": 155.0,
+    "basis": "lifetime",
+    "is_fast_riser": true
+  },
+  "analysis": {
+    "full_name": "clipy-recorder/clipy",
+    "readme_chars": 23673,
+    "capabilities": [
+      "mobile-access",
+      "model-routing",
+      "api-gateway",
+      "self-hosted",
+      "gui-desktop",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "mobile-access": "",
+      "model-routing": "",
+      "api-gateway": "he Gemini CLI extension with the same /watch command, generated from the Claude watch skill.",
+      "self-hosted": "",
+      "gui-desktop": ". Claude gets what you said,",
+      "cross-agent-support": "Mentions Claude Code, Codex, Cursor, Gemini CLI"
+    },
+    "capability_hits": {
+      "mobile-access": 1,
+      "model-routing": 1,
+      "api-gateway": 1,
+      "self-hosted": 1,
+      "gui-desktop": 10,
+      "cross-agent-support": 4
+    },
+    "friction": {
+      "level": "turnkey",
+      "score": 14,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
+      "easy_signals": [
+        "npx one-liner",
+        "native installer / package"
+      ],
+      "hard_signals": [
+        "pnpm install/build"
+      ],
+      "config_signals": [
+        "config file",
+        "server/reverse-proxy setup"
+      ],
+      "friendliness_signals": [
+        "one-click setup",
+        "GUI application"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "iOS",
+        "Android",
+        "Web"
+      ],
+      "note_en": "Turnkey. install via npx one-liner, native installer / package; needs pnpm install/build; configure config file, server/reverse-proxy setup; one-click setup",
+      "note_zh": "开箱即用。可通过 npx one-liner、native installer / package 安装；需要 pnpm install/build；需配置 config file、server/reverse-proxy setup；one-click setup"
+    },
+    "doc_score": 59,
+    "doc_signals": [
+      "contains code blocks",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "documents configuration",
+      "has troubleshooting/FAQ",
+      "has contribution guidance",
+      "mentions licensing",
+      "documents changes",
+      "long, detailed README"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Gemini CLI",
+      "Cursor"
+    ],
+    "summary_en": "The open-source, AI-native screen recorder.",
+    "summary_zh": "",
+    "install_hint": "npm i -g @clipy/cli",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 1,
+      "signals": [
+        "bullet list of external links"
+      ],
+      "external_link_ratio": 1.31
+    },
+    "highlights": [
+      "Everywhere you record. macOS, Windows, Linux (the desktop app on X11,",
+      "Share in seconds. Clipy uploads while you record, so the link is ready"
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-06T13:31:15+00:00",
+  "categories": [
+    "desktop-ui",
+    "model-routing-2"
+  ],
+  "primary_category": "desktop-ui",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

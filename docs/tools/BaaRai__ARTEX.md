@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 32,576 |
-| Star velocity | 1209.2/day (history basis, 5d span) |
+| Stars | 33,145 |
+| Star velocity | 938.4/day (history basis, 5d span) |
 | Health score | 84/100 |
 | Documentation | 73/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | AGPL-3.0 |
 | Language | Go |
 | Created | 2026-10-08 |
-| Last push | 2026-12-05 (0 days ago) |
-| Analyzed README | 62,944 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-06 (0 days ago) |
+| Analyzed README | 64,396 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -75,7 +75,7 @@
 - **Difficulty:** 🔴 Involved (friction score 75/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `docker compose up -d --build    # builds from this checkout, starts PostgreSQL`
+- **Quickest install:** `docker compose up -d            # starts PostgreSQL, the panel and the runner`
 
 **Signals that make it easy:** Homebrew install
 
@@ -106,7 +106,7 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 90.3 |
+| popularity | 90.4 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 73.0 |

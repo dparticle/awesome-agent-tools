@@ -6,9 +6,9 @@
   "url": "https://github.com/rohitg00/agentmemory",
   "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
   "homepage": "https://www.agent-memory.dev/docs",
-  "stars": 30772,
-  "forks": 2754,
-  "open_issues": 413,
+  "stars": 30783,
+  "forks": 2755,
+  "open_issues": 408,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -31,33 +31,33 @@
     "pi"
   ],
   "created_at": "2026-02-25T07:32:52Z",
-  "updated_at": "2026-12-05T10:21:00Z",
-  "pushed_at": "2026-12-03T05:23:22Z",
+  "updated_at": "2026-12-06T11:28:25Z",
+  "pushed_at": "2026-12-06T13:27:47Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 283,
-  "days_since_push": 2,
-  "health_score": 68,
+  "age_days": 284,
+  "days_since_push": 0,
+  "health_score": 67,
   "health_components": {
     "popularity": 89.8,
-    "momentum": 13.8,
+    "momentum": 10.5,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 68.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 83,
+    "stars_gained": 63,
     "days_span": 5,
-    "stars_per_day": 16.6,
-    "lifetime_stars_per_day": 108.73,
+    "stars_per_day": 12.6,
+    "lifetime_stars_per_day": 108.39,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "rohitg00/agentmemory",
-    "readme_chars": 99499,
+    "readme_chars": 101910,
     "capabilities": [
       "quota-management",
       "auto-failover",
@@ -81,7 +81,7 @@
       "quota-management": "",
       "auto-failover": "y, paste the block inside { \"mcpServers\": { ...",
       "multi-agent-orchestration": "er's current pricing before enabling it.",
-      "model-routing": "inference is on-device afterward.",
+      "model-routing": "",
       "api-gateway": "UTOCOMPRESS=true; it can make a request for each captured observation, so check your provider's current pricing before enabling it.",
       "billing-metering": "",
       "session-persistence": "s and lessons searchable from the agent you are using now.",
@@ -107,9 +107,9 @@
       "memory-context": 3,
       "skills-plugins": 5,
       "agent-runtime": 1,
-      "mcp-support": 76,
+      "mcp-support": 79,
       "security-isolation": 1,
-      "self-hosted": 4,
+      "self-hosted": 3,
       "team-collaboration": 1,
       "gui-desktop": 2,
       "notifications": 1,
@@ -134,7 +134,6 @@
         "API key configuration",
         "config file",
         "config.json/yaml/toml",
-        "sign-in required",
         "database dependency",
         "database migration"
       ],
@@ -188,13 +187,13 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.181
+      "external_link_ratio": 0.167
     },
     "highlights": [
       "Compression accepts real code: shell and generic syntax such as 2>&1 and Vec no longer fails to parse.",
       "It uses the bearer secret and the Origin check of the REST API.",
-      "Orca plugin and native Windows connect: a memory panel for Orca, and agentmemory connect on Windows.",
-      "Auth uses JWT middleware in src/middleware/auth.ts"
+      "The path accepts POST and returns 405 for GET and DELETE.",
+      "Orca plugin and native Windows connect: a memory panel for Orca, and agentmemory connect on Windows."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -205,7 +204,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:21:31+00:00",
+  "fetched_at": "2026-12-06T13:31:01+00:00",
   "categories": [
     "mcp",
     "sessions-memory",

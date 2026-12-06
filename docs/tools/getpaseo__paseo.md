@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 27,162 |
-| Star velocity | 153.8/day (history basis, 5d span) |
+| Stars | 27,247 |
+| Star velocity | 132.2/day (history basis, 5d span) |
 | Health score | 87/100 |
 | Documentation | 51/100 |
 | Tier | 🏆 Flagship |
@@ -21,7 +21,7 @@
 | License | NOASSERTION |
 | Language | TypeScript |
 | Created | 2025-10-13 |
-| Last push | 2026-12-05 (0 days ago) |
+| Last push | 2026-12-06 (0 days ago) |
 | Analyzed README | 9,318 chars from `raw:HEAD/README.md` |
 
 ## What it solves

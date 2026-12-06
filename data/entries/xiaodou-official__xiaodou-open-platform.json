@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "full_name": "xiaodou-official/xiaodou-open-platform",
+  "name": "xiaodou-open-platform",
+  "owner": "xiaodou-official",
+  "url": "https://github.com/xiaodou-official/xiaodou-open-platform",
+  "description": "个人支付接口：小豆支付开放平台——个人支付接口无需营业执照，身份证+银行卡即可接入支付宝、微信支付接口；兼容易支付协议插件零代码迁移，支持聚合收款与分账，已兼容 Sub2API、New API（源码级核对）。RSA2 签名、webhook 验签、持牌机构清算、次日中午前到账。China individual payment API: Alipay + WeChat Pay.",
+  "homepage": "https://xdfair.cn/",
+  "stars": 830,
+  "forks": 10,
+  "open_issues": 1,
+  "language": "",
+  "license": "NOASSERTION",
+  "topics": [
+    "aggregate-payment",
+    "ai-agent",
+    "alipay",
+    "card-key",
+    "claude-skill",
+    "epay",
+    "epay-protocol",
+    "faka",
+    "llm-tools",
+    "new-api",
+    "openapi",
+    "payment",
+    "payment-api",
+    "payment-gateway",
+    "payment-integration",
+    "rsa2",
+    "sub2api",
+    "virtual-goods",
+    "webhook",
+    "wechat-pay"
+  ],
+  "created_at": "2026-09-27T12:05:21Z",
+  "updated_at": "2026-12-06T09:02:44Z",
+  "pushed_at": "2026-12-02T13:39:34Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 70,
+  "days_since_push": 3,
+  "health_score": 58,
+  "health_components": {
+    "popularity": 58.4,
+    "momentum": 15.2,
+    "maintenance": 100.0,
+    "documentation": 59.0,
+    "accessibility": 70.0
+  },
+  "tier": "notable",
+  "momentum": {
+    "stars_gained": 491,
+    "days_span": 27,
+    "stars_per_day": 18.19,
+    "lifetime_stars_per_day": 11.86,
+    "basis": "history",
+    "is_fast_riser": true
+  },
+  "analysis": {
+    "full_name": "xiaodou-official/xiaodou-open-platform",
+    "readme_chars": 19422,
+    "capabilities": [
+      "quota-management",
+      "worktree-isolation",
+      "provider-aggregation",
+      "api-gateway",
+      "billing-metering",
+      "agent-runtime",
+      "security-isolation",
+      "notifications",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "quota-management": "功：收银页打开了、跳回来了、买家点了「完成」，都不算；只有查单的结果、或者验过签的通知才算。",
+      "worktree-isolation": "en/v1/settlement/accounts 查到账账号与收款分配（只读：有哪些到账账号、当前按什么规则分；收款方式的设置在商家后台）",
+      "provider-aggregation": "系统，想要一条H5、JSAPI收款通道：建单、拿收款码、收终态通知、退款、对账。",
+      "api-gateway": "# 小豆支付开放平台 · 个人支付接口与虚拟发卡 / 数字商品接入资料（支付宝 + 微信聚合收款 · 持牌机构清算）",
+      "billing-metering": "# 小豆支付开放平台 · 个人支付接口与虚拟发卡 / 数字商品接入资料（支付宝 + 微信聚合收款 · 持牌机构清算）",
+      "agent-runtime": "案 0 开户费、保证金 50 起（支付宝 ¥50、微信 ¥168；开通后 48 小时内 0 保证金即可售卖）；A 方案（新渠道直收） 收取一次性服务开通费 ¥475（支付宝）/ ¥950（微信）（原价 ¥500 / ¥1,000），其费率与适用范围以商户门户开通页签署页回显为准。",
+      "security-isolation": "",
+      "notifications": "议的多种接口（submit.php 表单收单 / mapi.php 程序化收单 / api.php 查询），见易支付协议兼容接入。",
+      "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Cursor"
+    },
+    "capability_hits": {
+      "quota-management": 1,
+      "worktree-isolation": 4,
+      "provider-aggregation": 1,
+      "api-gateway": 5,
+      "billing-metering": 37,
+      "agent-runtime": 2,
+      "security-isolation": 2,
+      "notifications": 10,
+      "cross-agent-support": 4
+    },
+    "friction": {
+      "level": "low",
+      "score": 30,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
+      "easy_signals": [],
+      "hard_signals": [],
+      "config_signals": [],
+      "friendliness_signals": [],
+      "platforms": [],
+      "note_en": "Easy. No setup signals found in the README.",
+      "note_zh": "较易上手。README 中没有找到安装/配置说明。"
+    },
+    "doc_score": 59,
+    "doc_signals": [
+      "contains code blocks",
+      "contains screenshots/diagrams",
+      "has section headings",
+      "has a quick-start section",
+      "documents configuration",
+      "has troubleshooting/FAQ",
+      "mentions licensing",
+      "has a table of contents",
+      "documents changes"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Copilot"
+    ],
+    "summary_en": "直接找：接口一览 ｜ 五分钟上手 ｜ 易支付协议兼容接入 ｜ 到账账号与收款分配 ｜ 微信支付开通与拉起 ｜ 文档目录 ｜ 常见问题",
+    "summary_zh": "",
+    "install_hint": "",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 1,
+      "signals": [
+        "Chinese: directory framing"
+      ],
+      "external_link_ratio": 0.309
+    },
+    "highlights": [
+      "费率公开：平台服务费 1.5%～2.8%（商家实收 98.5%～97.2%；存量商户按其冻结费率），手续费 0.01 元起。",
+      "一次性收费只有 A 方案开通费：入驻与接入免费（不收搭建费、入驻费、通道费）；B 方案 0 开户费、按规则缴保证金；A 方案一次性服务开通费 ¥475/¥950（原价 ¥500/¥1,000）。",
+      "钱先进哪个账户、按什么规则分，由你的「收款分配」说了算：可以绑定多个到账账号，单账号全额、按顺序轮流或比例分账（2–4 个参与账号，配置面每项 0 < shareBps < 10000、合计 10000bps）；一单一结、随单冻结，退款按原订单冻结的分配快照发起回退（实际到账路径以支付服务方原交易与分账合同为准）。",
+      "费率：1.5%～2.8%，写在上面了（入账对账口径以每单 feeProjection 为准；存量商户按其冻结费率）。"
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-06T13:31:32+00:00",
+  "categories": [
+    "billing",
+    "billing-3"
+  ],
+  "primary_category": "billing-3",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

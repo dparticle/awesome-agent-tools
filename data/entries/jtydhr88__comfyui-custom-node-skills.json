@@ -18,22 +18,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 274,
-  "days_since_push": 49,
+  "age_days": 275,
+  "days_since_push": 50,
   "health_score": 41,
   "health_components": {
     "popularity": 50.2,
-    "momentum": 0.2,
+    "momentum": 0.0,
     "maintenance": 78.0,
     "documentation": 32.0,
     "accessibility": 50.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 0,
     "days_span": 5,
-    "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 1.19,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 1.18,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -117,22 +117,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:22:21+00:00",
+  "fetched_at": "2026-12-06T13:31:59+00:00",
   "categories": [
     "failover-2"
   ],
   "primary_category": "failover-2",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by WenyuChiou/ai-research-skills: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 WenyuChiou/ai-research-skills 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "WenyuChiou/ai-research-skills",
+    "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "sickn33/agentic-awesome-skills",
     "challenger": "",
     "supersede": {
       "incumbent": "jtydhr88/comfyui-custom-node-skills",
-      "challenger": "wenyuchiou/ai-research-skills",
+      "challenger": "sickn33/agentic-awesome-skills",
       "incumbent_name": "jtydhr88/comfyui-custom-node-skills",
-      "challenger_name": "WenyuChiou/ai-research-skills",
+      "challenger_name": "sickn33/agentic-awesome-skills",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -143,15 +143,15 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 2.222,
-      "momentum_ratio": 14.0,
-      "setup_delta": -22,
-      "dominance": 0.932,
+      "star_ratio": 156.677,
+      "momentum_ratio": 1096.0,
+      "setup_delta": -27,
+      "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "2.22x the stars (722 vs 325)",
-        "14.00x the star velocity (2.8/day vs 0.2/day)",
-        "no harder to set up (28 vs 50 friction)"
+        "156.68x the stars (50,920 vs 325)",
+        "1096.00x the star velocity (54.8/day vs 0.0/day)",
+        "no harder to set up (23 vs 50 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -162,16 +162,26 @@
           "skills-plugins"
         ],
         "challenger_capabilities": [
+          "agent-runtime",
+          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
           "multi-agent-orchestration",
-          "skills-plugins"
+          "notifications",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics"
         ],
         "incumbent_health": 41,
-        "challenger_health": 55,
+        "challenger_health": 80,
         "incumbent_setup_score": 50,
-        "challenger_setup_score": 28
+        "challenger_setup_score": 23
       }
     }
   }

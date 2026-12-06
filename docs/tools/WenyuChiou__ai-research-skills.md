@@ -12,17 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 722 |
-| Star velocity | 2.8/day (history basis, 5d span) |
+| Stars | 727 |
+| Star velocity | 3.4/day (history basis, 5d span) |
 | Health score | 55/100 |
 | Documentation | 63/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Python |
 | Created | 2026-04-25 |
-| Last push | 2026-12-05 (0 days ago) |
-| Analyzed README | 31,423 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-06 (0 days ago) |
+| Analyzed README | 31,491 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).
 
 ## What it solves
 
@@ -36,7 +38,7 @@
 
 ### MCP support
 
-> peline), optional Zotero status, Obsidian cluster notes, and NotebookLM brief verification.
+> e workflow instead of prompt-only skills? Install pip install -U research-hub-pipeline (v1.9.0 — includes One-Shot Topic Bootstrap, verified local Writing adapter auto-discovery, cross-host install --mcp, Smart Visual S…
 
 ### GUI / desktop app
 
@@ -51,7 +53,7 @@
 - **Difficulty:** 🟢 Easy (friction score 28/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `pip install research-hub-pipeline    # v1.8.0 (upgrade with -U if installed)`
+- **Quickest install:** `pip install research-hub-pipeline    # v1.9.0 (upgrade with -U if installed)`
 
 **Signals that make it easy:** pip install, native installer / package
 
@@ -82,7 +84,7 @@ Score **63/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 57.2 |
-| momentum | 2.3 |
+| momentum | 2.8 |
 | maintenance | 100.0 |
 | documentation | 63.0 |
 | accessibility | 72.0 |

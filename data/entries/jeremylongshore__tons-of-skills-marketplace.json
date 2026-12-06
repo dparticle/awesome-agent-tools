@@ -6,9 +6,9 @@
   "url": "https://github.com/jeremylongshore/tons-of-skills-marketplace",
   "description": "Model-agnostic agent-skills platform with a harness-free canonical layer, verified adapters, and the ccpi package manager. Explore at tonsofskills.com.",
   "homepage": "https://tonsofskills.com",
-  "stars": 2973,
+  "stars": 2975,
   "forks": 446,
-  "open_issues": 28,
+  "open_issues": 27,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -30,33 +30,33 @@
     "skills"
   ],
   "created_at": "2025-10-10T01:01:00Z",
-  "updated_at": "2026-12-05T04:53:38Z",
-  "pushed_at": "2026-12-05T12:53:26Z",
+  "updated_at": "2026-12-06T07:45:19Z",
+  "pushed_at": "2026-12-06T12:34:50Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 421,
+  "age_days": 422,
   "days_since_push": 0,
   "health_score": 55,
   "health_components": {
     "popularity": 69.5,
-    "momentum": 2.7,
+    "momentum": 2.2,
     "maintenance": 100.0,
     "documentation": 41.0,
     "accessibility": 71.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 16,
+    "stars_gained": 13,
     "days_span": 5,
-    "stars_per_day": 3.2,
-    "lifetime_stars_per_day": 7.06,
+    "stars_per_day": 2.6,
+    "lifetime_stars_per_day": 7.05,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "jeremylongshore/tons-of-skills-marketplace",
-    "readme_chars": 13595,
+    "readme_chars": 13839,
     "capabilities": [
       "multi-agent-orchestration",
       "skills-plugins",
@@ -69,7 +69,7 @@
     },
     "capability_hits": {
       "multi-agent-orchestration": 1,
-      "skills-plugins": 1,
+      "skills-plugins": 2,
       "mcp-support": 1
     },
     "friction": {
@@ -111,7 +111,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 3.457
+      "external_link_ratio": 3.396
     },
     "highlights": [
       "By job to be done — tonsofskills.com/cowork, curated bundles as one-click downloads."
@@ -125,7 +125,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:21:41+00:00",
+  "fetched_at": "2026-12-06T13:31:12+00:00",
   "categories": [
     "failover-2"
   ],

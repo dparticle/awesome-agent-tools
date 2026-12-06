@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-04-23 |
-| Last push | 2026-11-28 (6 days ago) |
+| Last push | 2026-11-28 (7 days ago) |
 | Analyzed README | 45,335 chars from `raw:HEAD/README.md` |
 
 ## What it solves

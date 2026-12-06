@@ -8,7 +8,7 @@
   "homepage": "https://runpane.com/",
   "stars": 710,
   "forks": 244,
-  "open_issues": 267,
+  "open_issues": 237,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -35,32 +35,32 @@
   ],
   "created_at": "2026-02-27T01:34:13Z",
   "updated_at": "2026-12-05T11:49:08Z",
-  "pushed_at": "2026-12-05T06:40:55Z",
+  "pushed_at": "2026-12-06T12:37:43Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 281,
+  "age_days": 282,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
     "popularity": 57.0,
-    "momentum": 1.5,
+    "momentum": 1.0,
     "maintenance": 100.0,
     "documentation": 65.0,
     "accessibility": 79.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 9,
+    "stars_gained": 6,
     "days_span": 5,
-    "stars_per_day": 1.8,
-    "lifetime_stars_per_day": 2.53,
+    "stars_per_day": 1.2,
+    "lifetime_stars_per_day": 2.52,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "greenfield-inc/Pane",
-    "readme_chars": 51899,
+    "readme_chars": 52287,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -179,7 +179,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.617
+      "external_link_ratio": 0.612
     },
     "highlights": [
       "Developers on any OS: Mac, Windows, and Linux are all first-class citizens, with no \"Mac-first with a Windows waitlist\"",
@@ -196,11 +196,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:22:01+00:00",
+  "fetched_at": "2026-12-06T13:31:36+00:00",
   "categories": [
-    "desktop-ui",
-    "mcp",
-    "mobile"
+    "isolation",
+    "mobile",
+    "parallelism"
   ],
   "primary_category": "mobile",
   "lifecycle": {

@@ -24,8 +24,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 226,
-  "days_since_push": 6,
+  "age_days": 227,
+  "days_since_push": 7,
   "health_score": 49,
   "health_components": {
     "popularity": 54.7,
@@ -39,7 +39,7 @@
     "stars_gained": 3,
     "days_span": 5,
     "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 2.42,
+    "lifetime_stars_per_day": 2.41,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -141,10 +141,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:22:07+00:00",
+  "fetched_at": "2026-12-06T13:31:42+00:00",
   "categories": [
-    "failover-3",
-    "isolation",
+    "failover",
+    "mcp",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,570 |
-| Star velocity | 12.0/day (history basis, 5d span) |
+| Stars | 5,581 |
+| Star velocity | 9.8/day (history basis, 5d span) |
 | Health score | 64/100 |
 | Documentation | 73/100 |
 | Tier | ✅ Recommended |
@@ -22,7 +22,7 @@
 | Language | Python |
 | Created | 2026-03-24 |
 | Last push | 2026-12-05 (0 days ago) |
-| Analyzed README | 88,834 chars from `raw:HEAD/README.md` |
+| Analyzed README | 88,840 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -44,11 +44,11 @@
 
 ### Model / provider routing
 
-> f how you installed, and the plugin's MCP server already runs under uv run --no-project --with 'mcp " --build.
+> you installed, and the plugin's MCP server already runs under uv run --no-project --with 'mcp>=2.3, " --build.
 
 ### API gateway / proxy
 
-> f how you installed, and the plugin's MCP server already runs under uv run --no-project --with 'mcp " --build.
+> you installed, and the plugin's MCP server already runs under uv run --no-project --with 'mcp>=2.3, " --build.
 
 ### Quota sharing / splitting
 
@@ -118,7 +118,7 @@ Score **73/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 74.9 |
-| momentum | 10.0 |
+| momentum | 8.2 |
 | maintenance | 100.0 |
 | documentation | 73.0 |
 | accessibility | 76.0 |

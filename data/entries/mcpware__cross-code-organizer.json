@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 261,
-  "days_since_push": 14,
+  "age_days": 262,
+  "days_since_push": 15,
   "health_score": 53,
   "health_components": {
     "popularity": 51.9,
@@ -163,10 +163,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:22:17+00:00",
+  "fetched_at": "2026-12-06T13:31:54+00:00",
   "categories": [
-    "desktop-ui",
-    "failover-2",
+    "failover-3",
     "mcp"
   ],
   "primary_category": "mcp",

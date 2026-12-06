@@ -17,53 +17,55 @@ Capabilities claimed by more than 60% of tools are excluded from clustering: the
 
 | Category | Tools | Also in | Cohesion | Defining capabilities |
 | --- | ---: | ---: | ---: | --- |
-| **Failover** | 45 | 49 | 0.72 | Skills & plugins, Agent runtime, Multi-agent orchestration, GUI / desktop app |
-| **Teams & Self-hosting** | 35 | 12 | 0.68 | Team collaboration, Self-hostable, Security & isolation, API gateway / proxy |
-| **Mobile** | 32 | 3 | 0.69 | Voice input, Mobile access, Remote control, Workspace isolation |
-| **Sessions & Memory** | 29 | 26 | 0.72 | Session persistence, Memory & context, Multi-agent orchestration, Automatic failover |
-| **Billing** | 25 | 2 | 0.71 | Quota & usage management, Multi-account switching, Billing & metering, API gateway / proxy |
-| **MCP** | 25 | 63 | 0.73 | MCP support, Notifications, Agent runtime, Multi-agent orchestration |
-| **Isolation** | 17 | 40 | 0.81 | Workspace isolation, Memory & context, Multi-agent orchestration, Usage analytics |
-| **Parallelism** | 17 | 14 | 0.74 | Parallel execution, Team collaboration, Workspace isolation, Multi-agent orchestration |
-| **Desktop UI** | 16 | 56 | 0.79 | GUI / desktop app, Model / provider routing, Agent runtime, Memory & context |
-| **Billing** | 12 | 24 | 0.79 | Billing & metering, Model / provider routing, Notifications, Self-hostable |
-| **Model Routing** | 9 | 20 | 0.74 | Quota sharing / splitting, API gateway / proxy, Model / provider routing, Automatic failover |
-| **Failover** | 8 | 21 | 0.88 | Automatic failover, Agent runtime, Model / provider routing, Skills & plugins |
-| **Providers** | 5 | 3 | 0.84 | Multi-provider aggregation, Multi-account switching, Team collaboration, Session persistence |
+| **Mobile** | 36 | 3 | 0.69 | Voice input, Mobile access, Remote control, Workspace isolation |
+| **Teams & Self-hosting** | 31 | 12 | 0.72 | Team collaboration, Self-hostable, Security & isolation, API gateway / proxy |
+| **Failover** | 30 | 33 | 0.83 | Skills & plugins, Multi-agent orchestration, Notifications, MCP support |
+| **Sessions & Memory** | 28 | 26 | 0.73 | Session persistence, Memory & context, Multi-agent orchestration, MCP support |
+| **Billing** | 24 | 4 | 0.71 | Quota & usage management, Multi-account switching, Billing & metering, API gateway / proxy |
+| **MCP** | 23 | 31 | 0.75 | MCP support, Automatic failover, API gateway / proxy, Multi-agent orchestration |
+| **Failover** | 19 | 43 | 0.76 | Agent runtime, Skills & plugins, Model / provider routing, Multi-agent orchestration |
+| **Desktop UI** | 16 | 39 | 0.79 | GUI / desktop app, Model / provider routing, Memory & context, Agent runtime |
+| **Parallelism** | 16 | 12 | 0.74 | Parallel execution, Team collaboration, Workspace isolation, Multi-agent orchestration |
+| **Isolation** | 15 | 41 | 0.81 | Workspace isolation, Memory & context, Multi-agent orchestration, Usage analytics |
+| **Billing** | 14 | 18 | 0.77 | Billing & metering, Quota & usage management, Notifications, API gateway / proxy |
+| **Model Routing** | 9 | 16 | 0.72 | Quota sharing / splitting, API gateway / proxy, Model / provider routing, Automatic failover |
+| **Failover** | 8 | 23 | 0.88 | Automatic failover, Agent runtime, Model / provider routing, Skills & plugins |
+| **Providers** | 5 | 2 | 0.84 | Multi-provider aggregation, Multi-account switching, Team collaboration, Session persistence |
+| **Security & Remote Control** | 4 | 14 | 0.84 | Security & isolation, Remote control, Session persistence, MCP support |
 
 *Cohesion* is the mean cosine similarity of a category's members to its centroid: higher means a tighter, more coherent group.
 
 ## Multi-category membership
 
-193 of 275 tools belong to more than one category. A tool is cross-listed when it shares at least two of another category's defining capabilities, capped at three categories so the signal stays meaningful. It is described in full only under its primary category — the one whose centroid it is closest to.
+188 of 278 tools belong to more than one category. A tool is cross-listed when it shares at least two of another category's defining capabilities, capped at three categories so the signal stays meaningful. It is described in full only under its primary category — the one whose centroid it is closest to.
 
 ## Capabilities
 
 | Capability | Problem it addresses | Patterns | Tools |
 | --- | --- | ---: | ---: |
 | **Multi-account switching** / 多账号切换 | One subscription's quota runs out; you need to rotate between several accounts without re-logging-in by hand. | 24 | 30 |
-| **Quota & usage management** / 额度与用量管理 | You cannot see how much quota is left, so you get blocked mid-task. | 16 | 30 |
+| **Quota & usage management** / 额度与用量管理 | You cannot see how much quota is left, so you get blocked mid-task. | 16 | 32 |
 | **Automatic failover** / 自动故障转移 | When one account or provider dies, work should continue on the next one instead of stopping. | 13 | 57 |
 | **Remote control** / 远程控制 | Your agent runs on a desktop, but you want to drive it from somewhere else. | 11 | 36 |
-| **Mobile access** / 手机端访问 | You are away from the desk and want to keep the agent working from a phone. | 14 | 44 |
-| **Multi-agent orchestration** / 多智能体编排 | One agent is not enough; several must be planned, dispatched and supervised together. | 16 | 120 |
+| **Mobile access** / 手机端访问 | You are away from the desk and want to keep the agent working from a phone. | 14 | 46 |
+| **Multi-agent orchestration** / 多智能体编排 | One agent is not enough; several must be planned, dispatched and supervised together. | 16 | 121 |
 | **Parallel execution** / 并行执行 | Tasks run one at a time and you wait; parallelism cuts wall-clock time. | 10 | 40 |
-| **Workspace isolation** / 工作区隔离 | Parallel agents overwrite each other's files unless each gets its own checkout. | 12 | 68 |
-| **Model / provider routing** / 模型与供应商路由 | You want one agent to run on a different model or provider than its default. | 13 | 102 |
-| **Multi-provider aggregation** / 多供应商聚合 | Many subscriptions and API keys are scattered; you want one endpoint for all of them. | 11 | 8 |
-| **API gateway / proxy** / API 网关与中转 | Client tools speak one protocol but the upstream speaks another, or you must hide keys. | 14 | 52 |
-| **Quota sharing / splitting** / 配额共享与分发 | A subscription's capacity is larger than one person needs; share it safely with others. | 14 | 3 |
-| **Billing & metering** / 计费与计量 | When several people share capacity, usage must be measured and charged accurately. | 17 | 46 |
-| **Usage analytics** / 用量分析 | You want to know where tokens and money actually went. | 11 | 41 |
-| **Session persistence** / 会话持久化 | Closing the laptop or losing connection kills a long-running agent session. | 12 | 42 |
-| **Memory & context** / 记忆与上下文 | Every new session starts from zero and forgets your project's conventions. | 12 | 85 |
-| **Skills & plugins** / 技能与插件 | The base agent lacks your workflows; you need to extend it. | 11 | 129 |
-| **Agent runtime** / Agent 运行时 | This IS the agent — the thing you run and talk to — rather than an add-on bolted onto somebody else's agent. | 12 | 129 |
-| **MCP support** / MCP 支持 | The agent needs access to external tools and data through a standard protocol. | 3 | 163 |
-| **Security & isolation** / 安全与隔离 | Agents run arbitrary code and hold credentials; blast radius must be contained. | 16 | 63 |
-| **Self-hostable** / 可自托管 | You do not want your code or keys flowing through someone else's server. | 14 | 71 |
+| **Workspace isolation** / 工作区隔离 | Parallel agents overwrite each other's files unless each gets its own checkout. | 12 | 70 |
+| **Model / provider routing** / 模型与供应商路由 | You want one agent to run on a different model or provider than its default. | 13 | 103 |
+| **Multi-provider aggregation** / 多供应商聚合 | Many subscriptions and API keys are scattered; you want one endpoint for all of them. | 11 | 9 |
+| **API gateway / proxy** / API 网关与中转 | Client tools speak one protocol but the upstream speaks another, or you must hide keys. | 14 | 54 |
+| **Quota sharing / splitting** / 配额共享与分发 | A subscription's capacity is larger than one person needs; share it safely with others. | 14 | 4 |
+| **Billing & metering** / 计费与计量 | When several people share capacity, usage must be measured and charged accurately. | 17 | 49 |
+| **Usage analytics** / 用量分析 | You want to know where tokens and money actually went. | 11 | 42 |
+| **Session persistence** / 会话持久化 | Closing the laptop or losing connection kills a long-running agent session. | 12 | 44 |
+| **Memory & context** / 记忆与上下文 | Every new session starts from zero and forgets your project's conventions. | 12 | 87 |
+| **Skills & plugins** / 技能与插件 | The base agent lacks your workflows; you need to extend it. | 11 | 131 |
+| **Agent runtime** / Agent 运行时 | This IS the agent — the thing you run and talk to — rather than an add-on bolted onto somebody else's agent. | 12 | 131 |
+| **MCP support** / MCP 支持 | The agent needs access to external tools and data through a standard protocol. | 3 | 164 |
+| **Security & isolation** / 安全与隔离 | Agents run arbitrary code and hold credentials; blast radius must be contained. | 16 | 66 |
+| **Self-hostable** / 可自托管 | You do not want your code or keys flowing through someone else's server. | 14 | 72 |
 | **Team collaboration** / 团队协作 | Several people must share one agent setup, with roles and boundaries. | 13 | 34 |
-| **GUI / desktop app** / 图形界面与桌面端 | Terminal-only tools shut out people who do not live in a shell. | 12 | 132 |
-| **Notifications** / 通知提醒 | A long task finishes or blocks, and nobody notices. | 13 | 74 |
-| **Voice input** / 语音输入 | Typing long prompts on a phone is painful. | 6 | 17 |
-| **Cross-agent support** / 跨 Agent 支持 | You use more than one agent and refuse to keep separate setups for each. | 22 | 204 |
+| **GUI / desktop app** / 图形界面与桌面端 | Terminal-only tools shut out people who do not live in a shell. | 12 | 133 |
+| **Notifications** / 通知提醒 | A long task finishes or blocks, and nobody notices. | 13 | 76 |
+| **Voice input** / 语音输入 | Typing long prompts on a phone is painful. | 6 | 18 |
+| **Cross-agent support** / 跨 Agent 支持 | You use more than one agent and refuse to keep separate setups for each. | 22 | 206 |

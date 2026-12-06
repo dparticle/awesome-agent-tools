@@ -6,9 +6,9 @@
   "url": "https://github.com/KKKKhazix/agent-autoloop",
   "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
   "homepage": "",
-  "stars": 7142,
-  "forks": 1311,
-  "open_issues": 2,
+  "stars": 7166,
+  "forks": 1314,
+  "open_issues": 1,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -25,27 +25,27 @@
     "workflow"
   ],
   "created_at": "2026-11-03T08:02:11Z",
-  "updated_at": "2026-12-05T12:41:06Z",
-  "pushed_at": "2026-12-05T01:21:31Z",
+  "updated_at": "2026-12-06T12:45:23Z",
+  "pushed_at": "2026-12-06T01:11:15Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 32,
+  "age_days": 33,
   "days_since_push": 0,
-  "health_score": 69,
+  "health_score": 67,
   "health_components": {
     "popularity": 77.1,
-    "momentum": 39.7,
+    "momentum": 30.7,
     "maintenance": 100.0,
     "documentation": 59.0,
     "accessibility": 72.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 238,
+    "stars_gained": 184,
     "days_span": 5,
-    "stars_per_day": 47.6,
-    "lifetime_stars_per_day": 223.19,
+    "stars_per_day": 36.8,
+    "lifetime_stars_per_day": 217.15,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -149,9 +149,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:21:13+00:00",
+  "fetched_at": "2026-12-06T13:30:40+00:00",
   "categories": [
     "billing",
+    "billing-3",
     "mcp"
   ],
   "primary_category": "billing",

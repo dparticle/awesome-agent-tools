@@ -6,9 +6,9 @@
   "url": "https://github.com/stablyai/orca",
   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
   "homepage": "https://orca.dev",
-  "stars": 157524,
-  "forks": 10142,
-  "open_issues": 11018,
+  "stars": 159440,
+  "forks": 10288,
+  "open_issues": 11174,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "yc-backed"
   ],
   "created_at": "2026-03-17T03:28:57Z",
-  "updated_at": "2026-12-05T13:19:52Z",
-  "pushed_at": "2026-12-05T13:20:45Z",
+  "updated_at": "2026-12-06T13:30:09Z",
+  "pushed_at": "2026-12-06T13:29:26Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 263,
+  "age_days": 264,
   "days_since_push": 0,
   "health_score": 92,
   "health_components": {
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 10682,
+    "stars_gained": 10099,
     "days_span": 5,
-    "stars_per_day": 2136.4,
-    "lifetime_stars_per_day": 598.95,
+    "stars_per_day": 2019.8,
+    "lifetime_stars_per_day": 603.94,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "stablyai/orca",
-    "readme_chars": 21707,
+    "readme_chars": 21825,
     "capabilities": [
       "multi-account-switching",
       "remote-control",
@@ -161,7 +161,7 @@
       "signals": [
         "list-maintenance framing"
       ],
-      "external_link_ratio": 2.119
+      "external_link_ratio": 2.108
     },
     "highlights": [
       "Bot Schedules & Triggers: run a bot every weekday at 9, or when a pull request opens, a check fails, or a webhook fires.",
@@ -178,7 +178,7 @@
     "seed_reason": "Run a fleet of parallel agents, each on your own subscription.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-05T13:20:59+00:00",
+  "fetched_at": "2026-12-06T13:30:23+00:00",
   "categories": [
     "isolation",
     "mobile",

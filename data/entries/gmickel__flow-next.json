@@ -35,12 +35,12 @@
   ],
   "created_at": "2025-12-26T22:27:07Z",
   "updated_at": "2026-12-03T13:27:44Z",
-  "pushed_at": "2026-12-01T16:48:39Z",
+  "pushed_at": "2026-12-05T14:43:57Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 343,
-  "days_since_push": 3,
+  "age_days": 344,
+  "days_since_push": 0,
   "health_score": 50,
   "health_components": {
     "popularity": 57.3,
@@ -54,7 +54,7 @@
     "stars_gained": 2,
     "days_span": 5,
     "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 2.15,
+    "lifetime_stars_per_day": 2.14,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -141,13 +141,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:22:00+00:00",
+  "fetched_at": "2026-12-06T13:31:35+00:00",
   "categories": [
-    "desktop-ui",
-    "failover-3",
-    "model-routing-2"
+    "failover",
+    "failover-3"
   ],
-  "primary_category": "model-routing-2",
+  "primary_category": "failover-3",
   "lifecycle": {
     "state": "active",
     "note_en": "",

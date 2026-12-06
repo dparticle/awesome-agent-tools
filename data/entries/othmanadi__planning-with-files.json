@@ -6,7 +6,7 @@
   "url": "https://github.com/OthmanAdi/planning-with-files",
   "description": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx skills. Codex, Cursor, OpenCode, 60+ agents.",
   "homepage": "https://planningwithfiles.tech/",
-  "stars": 28369,
+  "stars": 28385,
   "forks": 2346,
   "open_issues": 13,
   "language": "Shell",
@@ -34,33 +34,33 @@
     "session-recovery"
   ],
   "created_at": "2026-01-03T07:37:28Z",
-  "updated_at": "2026-12-05T13:12:26Z",
-  "pushed_at": "2026-12-04T17:56:51Z",
+  "updated_at": "2026-12-06T13:15:15Z",
+  "pushed_at": "2026-12-05T15:34:56Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 336,
+  "age_days": 337,
   "days_since_push": 0,
   "health_score": 68,
   "health_components": {
     "popularity": 89.1,
-    "momentum": 10.3,
+    "momentum": 12.0,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 73.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 62,
+    "stars_gained": 72,
     "days_span": 5,
-    "stars_per_day": 12.4,
-    "lifetime_stars_per_day": 84.43,
+    "stars_per_day": 14.4,
+    "lifetime_stars_per_day": 84.23,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "OthmanAdi/planning-with-files",
-    "readme_chars": 116635,
+    "readme_chars": 116176,
     "capabilities": [
       "multi-agent-orchestration",
       "parallel-execution",
@@ -159,7 +159,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.36
+      "external_link_ratio": 0.362
     },
     "highlights": [
       "SHA-256 plan attestation (/plan-attest): locks task_plan.md; a tampered plan body is refused at injection.",
@@ -176,7 +176,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:21:32+00:00",
+  "fetched_at": "2026-12-06T13:31:02+00:00",
   "categories": [
     "isolation",
     "parallelism",

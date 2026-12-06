@@ -6,9 +6,9 @@
   "url": "https://github.com/maximhq/bifrost",
   "description": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS.",
   "homepage": "https://www.getmaxim.ai/bifrost",
-  "stars": 10216,
-  "forks": 1709,
-  "open_issues": 1732,
+  "stars": 10231,
+  "forks": 1716,
+  "open_issues": 1698,
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [
@@ -34,33 +34,33 @@
     "semantic-cache"
   ],
   "created_at": "2025-03-19T07:21:26Z",
-  "updated_at": "2026-12-05T10:00:11Z",
-  "pushed_at": "2026-12-05T11:14:56Z",
+  "updated_at": "2026-12-06T12:47:52Z",
+  "pushed_at": "2026-12-06T12:55:48Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "dev",
-  "age_days": 626,
+  "age_days": 627,
   "days_since_push": 0,
   "health_score": 63,
   "health_components": {
     "popularity": 80.2,
-    "momentum": 15.5,
+    "momentum": 14.2,
     "maintenance": 100.0,
-    "documentation": 70.0,
-    "accessibility": 51.0
+    "documentation": 72.0,
+    "accessibility": 43.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 93,
+    "stars_gained": 85,
     "days_span": 5,
-    "stars_per_day": 18.6,
+    "stars_per_day": 17.0,
     "lifetime_stars_per_day": 16.32,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "maximhq/bifrost",
-    "readme_chars": 13421,
+    "readme_chars": 19359,
     "capabilities": [
       "auto-failover",
       "model-routing",
@@ -77,7 +77,7 @@
       "usage-analytics": "pport - Support for text, images, audio, and streaming, all behind a common interface.",
       "skills-plugins": "Caching - Intelligent response caching based on semantic similarity to reduce costs and latency",
       "mcp-support": "s failover between providers and models with zero downtime",
-      "gui-desktop": "semantic caching, and enterprise-grade features."
+      "gui-desktop": "e Kubernetes paths; it does not restrict the Azure Container Instances endpoint) limits who can connect but encrypts nothing, so it adds to TLS rather than replacing it."
     },
     "capability_hits": {
       "auto-failover": 2,
@@ -90,30 +90,34 @@
     },
     "friction": {
       "level": "moderate",
-      "score": 49,
+      "score": 57,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
         "npx one-liner"
       ],
       "hard_signals": [
-        "docker run"
+        "docker run",
+        "git clone (build from source)"
       ],
       "config_signals": [
         "environment variables",
         "API key configuration",
         "OAuth login flow",
-        "sign-in required"
+        "sign-in required",
+        "database dependency"
       ],
-      "friendliness_signals": [],
+      "friendliness_signals": [
+        "one-click setup"
+      ],
       "platforms": [
         "Linux",
         "Web"
       ],
-      "note_en": "Some setup. install via npx one-liner; needs docker run; configure environment variables, API key configuration",
-      "note_zh": "需要一些配置。可通过 npx one-liner 安装；需要 docker run；需配置 environment variables、API key configuration"
+      "note_en": "Some setup. install via npx one-liner; needs docker run, git clone (build from source); configure environment variables, API key configuration; one-click setup",
+      "note_zh": "需要一些配置。可通过 npx one-liner 安装；需要 docker run、git clone (build from source)；需配置 environment variables、API key configuration；one-click setup"
     },
-    "doc_score": 70,
+    "doc_score": 72,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -139,7 +143,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 3.949
+      "external_link_ratio": 3.203
     },
     "highlights": [
       "User Provisioning (OIDC) - OAuth 2.0 / OIDC login with background directory sync for teams, roles, and business units",
@@ -156,10 +160,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:21:33+00:00",
+  "fetched_at": "2026-12-06T13:31:03+00:00",
   "categories": [
-    "desktop-ui",
-    "failover-3",
+    "failover",
+    "mcp",
     "model-routing-2"
   ],
   "primary_category": "model-routing-2",
@@ -187,15 +191,15 @@
         "skills-plugins",
         "usage-analytics"
       ],
-      "star_ratio": 15.592,
-      "momentum_ratio": 11.634,
-      "setup_delta": -26,
+      "star_ratio": 15.584,
+      "momentum_ratio": 10.965,
+      "setup_delta": -34,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "15.59x the stars (159,283 vs 10,216)",
-        "11.63x the star velocity (216.4/day vs 18.6/day)",
-        "no harder to set up (23 vs 49 friction)"
+        "15.58x the stars (159,444 vs 10,231)",
+        "10.96x the star velocity (186.4/day vs 17.0/day)",
+        "no harder to set up (23 vs 57 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -226,7 +230,7 @@
         ],
         "incumbent_health": 63,
         "challenger_health": 94,
-        "incumbent_setup_score": 49,
+        "incumbent_setup_score": 57,
         "challenger_setup_score": 23
       }
     }

@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 30,772 |
-| Star velocity | 16.6/day (history basis, 5d span) |
-| Health score | 68/100 |
+| Stars | 30,783 |
+| Star velocity | 12.6/day (history basis, 5d span) |
+| Health score | 67/100 |
 | Documentation | 73/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-02-25 |
-| Last push | 2026-12-03 (2 days ago) |
-| Analyzed README | 99,499 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-06 (0 days ago) |
+| Analyzed README | 101,910 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -37,8 +37,6 @@
 > er's current pricing before enabling it.
 
 ### Model / provider routing
-
-> inference is on-device afterward.
 
 ### API gateway / proxy
 
@@ -101,7 +99,7 @@
 
 **Signals that add work:** git clone (build from source), npm install/build
 
-**Configuration required:** environment variables, API key configuration, config file, config.json/yaml/toml, sign-in required, database dependency, database migration
+**Configuration required:** environment variables, API key configuration, config file, config.json/yaml/toml, database dependency, database migration
 
 *Easy. install via npx one-liner, global npm install; needs git clone (build from source), npm install/build; configure environment variables, API key configuration; no code needed*
 
@@ -128,7 +126,7 @@ Score **73/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 89.8 |
-| momentum | 13.8 |
+| momentum | 10.5 |
 | maintenance | 100.0 |
 | documentation | 73.0 |
 | accessibility | 68.0 |

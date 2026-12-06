@@ -30,8 +30,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 283,
-  "days_since_push": 1,
+  "age_days": 284,
+  "days_since_push": 2,
   "health_score": 53,
   "health_components": {
     "popularity": 51.3,
@@ -111,13 +111,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:22:18+00:00",
+  "fetched_at": "2026-12-06T13:31:56+00:00",
   "categories": [
-    "desktop-ui",
-    "failover-3",
-    "model-routing-2"
+    "failover",
+    "failover-3"
   ],
-  "primary_category": "model-routing-2",
+  "primary_category": "failover-3",
   "lifecycle": {
     "state": "active",
     "note_en": "",

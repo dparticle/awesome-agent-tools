@@ -6,9 +6,9 @@
   "url": "https://github.com/slopus/happy",
   "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
   "homepage": "https://happy.engineering/",
-  "stars": 24980,
-  "forks": 2166,
-  "open_issues": 1119,
+  "stars": 24991,
+  "forks": 2168,
+  "open_issues": 1138,
   "language": "Swift",
   "license": "MIT",
   "topics": [
@@ -23,27 +23,27 @@
     "hacktoberfest"
   ],
   "created_at": "2025-07-18T05:53:18Z",
-  "updated_at": "2026-12-05T11:49:19Z",
-  "pushed_at": "2026-12-05T05:05:54Z",
+  "updated_at": "2026-12-06T12:55:51Z",
+  "pushed_at": "2026-12-06T13:30:05Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 505,
+  "age_days": 506,
   "days_since_push": 0,
-  "health_score": 64,
+  "health_score": 63,
   "health_components": {
     "popularity": 88.0,
-    "momentum": 11.5,
+    "momentum": 9.8,
     "maintenance": 100.0,
     "documentation": 29.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 69,
+    "stars_gained": 59,
     "days_span": 5,
-    "stars_per_day": 13.8,
-    "lifetime_stars_per_day": 49.47,
+    "stars_per_day": 11.8,
+    "lifetime_stars_per_day": 49.39,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -143,9 +143,11 @@
     "seed_reason": "Drive Claude Code / Codex from a phone with end-to-end encryption.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-05T13:20:58+00:00",
+  "fetched_at": "2026-12-06T13:30:22+00:00",
   "categories": [
-    "mobile"
+    "failover-2",
+    "mobile",
+    "security-remote-control"
   ],
   "primary_category": "mobile",
   "lifecycle": {

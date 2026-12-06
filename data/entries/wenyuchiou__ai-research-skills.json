@@ -6,7 +6,7 @@
   "url": "https://github.com/WenyuChiou/ai-research-skills",
   "description": "Universal SKILL.md catalog for research workflows: literature review, research design, project memory, manuscript writing, and cross-agent delegation for Claude Code, Codex, Gemini, Cursor, OpenClaw, and generic AI clients.",
   "homepage": "https://github.com/WenyuChiou/ai-research-skills/blob/main/README.md",
-  "stars": 722,
+  "stars": 727,
   "forks": 52,
   "open_issues": 1,
   "language": "Python",
@@ -34,33 +34,33 @@
     "zotero"
   ],
   "created_at": "2026-04-25T17:46:37Z",
-  "updated_at": "2026-12-05T10:12:03Z",
-  "pushed_at": "2026-12-05T04:40:52Z",
+  "updated_at": "2026-12-06T12:51:56Z",
+  "pushed_at": "2026-12-06T06:50:58Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 223,
+  "age_days": 224,
   "days_since_push": 0,
   "health_score": 55,
   "health_components": {
     "popularity": 57.2,
-    "momentum": 2.3,
+    "momentum": 2.8,
     "maintenance": 100.0,
     "documentation": 63.0,
     "accessibility": 72.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 14,
+    "stars_gained": 17,
     "days_span": 5,
-    "stars_per_day": 2.8,
-    "lifetime_stars_per_day": 3.24,
+    "stars_per_day": 3.4,
+    "lifetime_stars_per_day": 3.25,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "WenyuChiou/ai-research-skills",
-    "readme_chars": 31423,
+    "readme_chars": 31491,
     "capabilities": [
       "multi-agent-orchestration",
       "skills-plugins",
@@ -71,14 +71,14 @@
     "capability_evidence": {
       "multi-agent-orchestration": "formed handoff — and does, when the schema",
       "skills-plugins": ". The pipeline — what each stage delivers to the next",
-      "mcp-support": "peline), optional Zotero status, Obsidian cluster notes, and NotebookLM brief verification.",
+      "mcp-support": "e workflow instead of prompt-only skills? Install pip install -U research-hub-pipeline (v1.9.0 — includes One-Shot Topic Bootstrap, verified local Writing adapter auto-discovery, cross-host install --mcp, Smart Visual S…",
       "gui-desktop": "KILL.md when supported; not release-verified here yet.",
       "cross-agent-support": "Mentions Claude Code, Codex, Cursor, Gemini CLI"
     },
     "capability_hits": {
       "multi-agent-orchestration": 5,
       "skills-plugins": 3,
-      "mcp-support": 1,
+      "mcp-support": 2,
       "gui-desktop": 1,
       "cross-agent-support": 4
     },
@@ -128,7 +128,7 @@
     ],
     "summary_en": "Built for graduate students, PhDs, postdocs, research support staff, and agent/harness builders who need inspectable research workflows rather than a black box.",
     "summary_zh": "",
-    "install_hint": "pip install research-hub-pipeline    # v1.8.0 (upgrade with -U if installed)",
+    "install_hint": "pip install research-hub-pipeline    # v1.9.0 (upgrade with -U if installed)",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
@@ -153,16 +153,74 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:22:01+00:00",
+  "fetched_at": "2026-12-06T13:31:36+00:00",
   "categories": [
     "failover-2"
   ],
   "primary_category": "failover-2",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "sickn33/agentic-awesome-skills",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "wenyuchiou/ai-research-skills",
+      "challenger": "sickn33/agentic-awesome-skills",
+      "incumbent_name": "WenyuChiou/ai-research-skills",
+      "challenger_name": "sickn33/agentic-awesome-skills",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "multi-agent-orchestration",
+        "skills-plugins"
+      ],
+      "star_ratio": 70.041,
+      "momentum_ratio": 16.118,
+      "setup_delta": -5,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "70.04x the stars (50,920 vs 727)",
+        "16.12x the star velocity (54.8/day vs 3.4/day)",
+        "no harder to set up (23 vs 28 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "multi-agent-orchestration",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics"
+        ],
+        "incumbent_health": 55,
+        "challenger_health": 80,
+        "incumbent_setup_score": 28,
+        "challenger_setup_score": 23
+      }
+    }
   }
 }

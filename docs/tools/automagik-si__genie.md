@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 352 |
-| Star velocity | 0.0/day (history basis, 22d span) |
+| Star velocity | 0.0/day (history basis, 23d span) |
 | Health score | 55/100 |
 | Documentation | 55/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2025-08-01 |
-| Last push | 2026-11-30 (4 days ago) |
+| Last push | 2026-11-30 (5 days ago) |
 | Analyzed README | 17,488 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [ZMGID/kivio](https://github.com/ZMGID/kivio)** — Superseded by ZMGID/kivio: covers 100% of capabilities (7/7).

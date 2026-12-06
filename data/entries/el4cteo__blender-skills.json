@@ -6,8 +6,8 @@
   "url": "https://github.com/EL4CTEO/blender-skills",
   "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
   "homepage": "",
-  "stars": 4864,
-  "forks": 470,
+  "stars": 4999,
+  "forks": 483,
   "open_issues": 0,
   "language": "Python",
   "license": "MIT",
@@ -32,27 +32,27 @@
     "unreal-engine"
   ],
   "created_at": "2026-10-14T19:08:14Z",
-  "updated_at": "2026-12-05T13:11:16Z",
+  "updated_at": "2026-12-06T13:28:17Z",
   "pushed_at": "2026-12-04T22:36:07Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 51,
-  "days_since_push": 0,
+  "age_days": 52,
+  "days_since_push": 1,
   "health_score": 74,
   "health_components": {
-    "popularity": 73.7,
-    "momentum": 79.5,
+    "popularity": 74.0,
+    "momentum": 80.1,
     "maintenance": 100.0,
     "documentation": 30.0,
     "accessibility": 75.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 4864,
-    "days_span": 51,
-    "stars_per_day": 95.37,
-    "lifetime_stars_per_day": 95.37,
+    "stars_gained": 4999,
+    "days_span": 52,
+    "stars_per_day": 96.13,
+    "lifetime_stars_per_day": 96.13,
     "basis": "lifetime",
     "is_fast_riser": true
   },
@@ -132,63 +132,16 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:21:17+00:00",
+  "fetched_at": "2026-12-06T13:30:43+00:00",
   "categories": [
-    "failover-2",
-    "mcp"
+    "failover-3"
   ],
-  "primary_category": "failover-2",
+  "primary_category": "failover-3",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by EL4CTEO/fast-anything: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 EL4CTEO/fast-anything 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "EL4CTEO/fast-anything",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "el4cteo/blender-skills",
-      "challenger": "el4cteo/fast-anything",
-      "incumbent_name": "EL4CTEO/blender-skills",
-      "challenger_name": "EL4CTEO/fast-anything",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "mcp-support",
-        "skills-plugins"
-      ],
-      "star_ratio": 1.35,
-      "momentum_ratio": 3.165,
-      "setup_delta": -9,
-      "dominance": 0.762,
-      "reasons": [
-        "covers 100% of capabilities (4/4)",
-        "1.35x the stars (6,568 vs 4,864)",
-        "3.16x the star velocity (301.8/day vs 95.4/day)",
-        "no harder to set up (16 vs 25 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "mcp-support",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "mcp-support",
-          "mobile-access",
-          "skills-plugins"
-        ],
-        "incumbent_health": 74,
-        "challenger_health": 83,
-        "incumbent_setup_score": 25,
-        "challenger_setup_score": 16
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

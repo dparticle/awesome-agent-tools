@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 428 |
-| Star velocity | 0.0/day (history basis, 13d span) |
+| Star velocity | 0.0/day (history basis, 14d span) |
 | Health score | 56/100 |
 | Documentation | 69/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | Apache-2.0 |
 | Language | JavaScript |
 | Created | 2026-08-16 |
-| Last push | 2026-12-05 (0 days ago) |
+| Last push | 2026-12-05 (1 days ago) |
 | Analyzed README | 14,672 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram)** — Superseded by Gentleman-Programming/engram: covers 100% of capabilities (4/4).

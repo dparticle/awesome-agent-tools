@@ -6,7 +6,7 @@
   "url": "https://github.com/riponcm/projectmem",
   "description": "Open-source persistent memory for AI coding agents. This Coding agents memory will records issues, attempts, fixes and decisions, then warns your agent before it repeats an approach that already failed. Native MCP server for Claude Code, Cursor, Antigravity and Codex. 100% local",
   "homepage": "https://www.projectmem.dev",
-  "stars": 886,
+  "stars": 887,
   "forks": 54,
   "open_issues": 1,
   "language": "Python",
@@ -33,28 +33,28 @@
     "projectmem"
   ],
   "created_at": "2026-05-09T20:28:36Z",
-  "updated_at": "2026-12-01T20:49:00Z",
+  "updated_at": "2026-12-05T19:13:34Z",
   "pushed_at": "2026-11-28T08:12:13Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 209,
-  "days_since_push": 7,
-  "health_score": 60,
+  "age_days": 210,
+  "days_since_push": 8,
+  "health_score": 58,
   "health_components": {
-    "popularity": 58.9,
-    "momentum": 3.5,
-    "maintenance": 100.0,
+    "popularity": 59.0,
+    "momentum": 0.2,
+    "maintenance": 92.0,
     "documentation": 68.0,
     "accessibility": 100.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 886,
-    "days_span": 209,
-    "stars_per_day": 4.24,
-    "lifetime_stars_per_day": 4.24,
-    "basis": "lifetime",
+    "stars_gained": 1,
+    "days_span": 5,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 4.22,
+    "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
@@ -153,7 +153,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:21:57+00:00",
+  "fetched_at": "2026-12-06T13:31:31+00:00",
   "categories": [
     "desktop-ui",
     "mcp"

@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 400 |
-| Star velocity | 1.2/day (history basis, 5d span) |
-| Health score | 52/100 |
-| Documentation | 63/100 |
+| Stars | 402 |
+| Star velocity | 1.4/day (history basis, 5d span) |
+| Health score | 53/100 |
+| Documentation | 65/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | C# |
 | Created | 2026-06-04 |
-| Last push | 2026-12-04 (0 days ago) |
-| Analyzed README | 19,667 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-05 (0 days ago) |
+| Analyzed README | 22,505 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -57,7 +57,7 @@
 
 ## Documentation quality
 
-Score **63/100**, based on these detected signals:
+Score **65/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -69,15 +69,16 @@ Score **63/100**, based on these detected signals:
 - mentions licensing
 - documents changes
 - explains architecture
+- long, detailed README
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
-| popularity | 52.0 |
-| momentum | 1.0 |
+| popularity | 52.1 |
+| momentum | 1.2 |
 | maintenance | 100.0 |
-| documentation | 63.0 |
+| documentation | 65.0 |
 | accessibility | 63.0 |
 
 ---

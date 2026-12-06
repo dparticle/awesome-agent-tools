@@ -4,11 +4,11 @@
   "name": "OmniRoute",
   "owner": "cheaper-inference",
   "url": "https://github.com/cheaper-inference/OmniRoute",
-  "description": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 375 providers and 1,400+ models, with smart routing, quota-aware fallback, caching and token compression. Works with Claude Code, Codex, Cursor, Cline and Copilot. Created by Diego Souza.",
+  "description": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 412 providers and 1,430+ models, with smart routing, quota-aware fallback, caching and token compression. Works with Claude Code, Codex, Cursor, Cline and Copilot. Created by Diego Souza.",
   "homepage": "https://omniroute.online",
-  "stars": 92332,
-  "forks": 14524,
-  "open_issues": 1084,
+  "stars": 92522,
+  "forks": 14576,
+  "open_issues": 1141,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "token-saver"
   ],
   "created_at": "2026-02-13T12:38:31Z",
-  "updated_at": "2026-12-05T13:16:49Z",
-  "pushed_at": "2026-12-05T13:09:25Z",
+  "updated_at": "2026-12-06T13:26:54Z",
+  "pushed_at": "2026-12-06T13:23:25Z",
   "archived": false,
   "is_fork": false,
-  "default_branch": "release/v3.8.55",
-  "age_days": 295,
+  "default_branch": "release/v3.8.56",
+  "age_days": 296,
   "days_since_push": 0,
   "health_score": 93,
   "health_components": {
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 92332,
-    "days_span": 295,
-    "stars_per_day": 312.99,
-    "lifetime_stars_per_day": 312.99,
+    "stars_gained": 92522,
+    "days_span": 296,
+    "stars_per_day": 312.57,
+    "lifetime_stars_per_day": 312.57,
     "basis": "lifetime",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "cheaper-inference/OmniRoute",
-    "readme_chars": 224456,
+    "readme_chars": 224518,
     "capabilities": [
       "quota-management",
       "auto-failover",
@@ -221,7 +221,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:21:24+00:00",
+  "fetched_at": "2026-12-06T13:30:53+00:00",
   "categories": [
     "billing-3",
     "mcp",

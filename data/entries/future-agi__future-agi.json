@@ -6,9 +6,9 @@
   "url": "https://github.com/future-agi/future-agi",
   "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
   "homepage": "https://futureagi.com",
-  "stars": 2314,
-  "forks": 735,
-  "open_issues": 1468,
+  "stars": 2315,
+  "forks": 738,
+  "open_issues": 1707,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,12 +34,12 @@
     "tracing"
   ],
   "created_at": "2026-04-23T14:11:31Z",
-  "updated_at": "2026-12-05T12:47:12Z",
-  "pushed_at": "2026-12-05T13:17:54Z",
+  "updated_at": "2026-12-05T14:19:02Z",
+  "pushed_at": "2026-12-06T13:23:34Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 225,
+  "age_days": 226,
   "days_since_push": 0,
   "health_score": 60,
   "health_components": {
@@ -54,7 +54,7 @@
     "stars_gained": 8,
     "days_span": 5,
     "stars_per_day": 1.6,
-    "lifetime_stars_per_day": 10.28,
+    "lifetime_stars_per_day": 10.24,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -170,9 +170,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:21:42+00:00",
+  "fetched_at": "2026-12-06T13:31:14+00:00",
   "categories": [
-    "billing-3",
+    "failover",
     "mcp",
     "teams-self-hosting"
   ],
@@ -205,14 +205,14 @@
         "self-hosted",
         "team-collaboration"
       ],
-      "star_ratio": 13.298,
-      "momentum_ratio": 10.375,
+      "star_ratio": 13.297,
+      "momentum_ratio": 7.875,
       "setup_delta": 9,
       "dominance": 0.955,
       "reasons": [
         "covers 100% of capabilities (11/11)",
-        "13.30x the stars (30,772 vs 2,314)",
-        "10.38x the star velocity (16.6/day vs 1.6/day)",
+        "13.30x the stars (30,783 vs 2,315)",
+        "7.87x the star velocity (12.6/day vs 1.6/day)",
         "slightly heavier setup (+9 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -250,7 +250,7 @@
           "team-collaboration"
         ],
         "incumbent_health": 60,
-        "challenger_health": 68,
+        "challenger_health": 67,
         "incumbent_setup_score": 23,
         "challenger_setup_score": 32
       }

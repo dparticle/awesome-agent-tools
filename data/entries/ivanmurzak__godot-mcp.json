@@ -6,9 +6,9 @@
   "url": "https://github.com/IvanMurzak/Godot-MCP",
   "description": "Godot-MCP — Model Context Protocol (MCP) integration for the Godot Engine. AI tools for the Godot Editor in C#, with cloud connection to ai-game.dev. Apache-2.0.",
   "homepage": "https://ai-game.dev",
-  "stars": 400,
+  "stars": 402,
   "forks": 38,
-  "open_issues": 3,
+  "open_issues": 2,
   "language": "C#",
   "license": "Apache-2.0",
   "topics": [
@@ -34,33 +34,33 @@
     "openai"
   ],
   "created_at": "2026-06-04T05:09:26Z",
-  "updated_at": "2026-12-05T05:25:12Z",
-  "pushed_at": "2026-12-04T20:00:25Z",
+  "updated_at": "2026-12-06T04:54:55Z",
+  "pushed_at": "2026-12-05T18:12:17Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 184,
+  "age_days": 185,
   "days_since_push": 0,
-  "health_score": 52,
+  "health_score": 53,
   "health_components": {
-    "popularity": 52.0,
-    "momentum": 1.0,
+    "popularity": 52.1,
+    "momentum": 1.2,
     "maintenance": 100.0,
-    "documentation": 63.0,
+    "documentation": 65.0,
     "accessibility": 63.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 6,
+    "stars_gained": 7,
     "days_span": 5,
-    "stars_per_day": 1.2,
+    "stars_per_day": 1.4,
     "lifetime_stars_per_day": 2.17,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "IvanMurzak/Godot-MCP",
-    "readme_chars": 19667,
+    "readme_chars": 22505,
     "capabilities": [
       "skills-plugins",
       "mcp-support",
@@ -75,7 +75,7 @@
     },
     "capability_hits": {
       "skills-plugins": 1,
-      "mcp-support": 19,
+      "mcp-support": 20,
       "self-hosted": 1,
       "cross-agent-support": 7
     },
@@ -104,7 +104,7 @@
       "note_en": "Some setup. install via global npm install; needs npm install/build; configure config.json/yaml/toml, sign-in required",
       "note_zh": "需要一些配置。可通过 global npm install 安装；需要 npm install/build；需配置 config.json/yaml/toml、sign-in required"
     },
-    "doc_score": 63,
+    "doc_score": 65,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -115,7 +115,8 @@
       "has contribution guidance",
       "mentions licensing",
       "documents changes",
-      "explains architecture"
+      "explains architecture",
+      "long, detailed README"
     ],
     "agents": [
       "Claude Code",
@@ -133,10 +134,11 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.525
+      "external_link_ratio": 1.333
     },
     "highlights": [
       "Release gate: a release is cut only after the .NET tests, the CLI tests and the Godot 4.3–4.7 editor tests pass.",
+      "With the .NET CLI, no Node.js. Run it in the folder that holds your project's .csproj:",
       "Change history: every GitHub release lists its merged changes; godot-cli also keeps a changelog."
     ],
     "summary_zh_native": "",
@@ -148,7 +150,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:22:17+00:00",
+  "fetched_at": "2026-12-06T13:31:54+00:00",
   "categories": [
     "mcp"
   ],

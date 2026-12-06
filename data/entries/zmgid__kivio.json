@@ -6,9 +6,9 @@
   "url": "https://github.com/ZMGID/kivio",
   "description": "Open-source desktop workspace for the coding CLIs you already use (Claude Code, Codex, OpenCode, and more), plus a Rust agent, translation, and screen Q&A.",
   "homepage": "https://kivio-desktop.xyz",
-  "stars": 601,
+  "stars": 606,
   "forks": 44,
-  "open_issues": 12,
+  "open_issues": 13,
   "language": "Rust",
   "license": "GPL-3.0",
   "topics": [
@@ -27,13 +27,13 @@
     "windows"
   ],
   "created_at": "2025-12-17T03:04:18Z",
-  "updated_at": "2026-12-05T10:36:42Z",
+  "updated_at": "2026-12-06T09:04:07Z",
   "pushed_at": "2026-12-05T10:06:23Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 353,
-  "days_since_push": 0,
+  "age_days": 354,
+  "days_since_push": 1,
   "health_score": 60,
   "health_components": {
     "popularity": 55.6,
@@ -44,10 +44,10 @@
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 601,
-    "days_span": 353,
-    "stars_per_day": 1.7,
-    "lifetime_stars_per_day": 1.7,
+    "stars_gained": 606,
+    "days_span": 354,
+    "stars_per_day": 1.71,
+    "lifetime_stars_per_day": 1.71,
     "basis": "lifetime",
     "is_fast_riser": false
   },
@@ -163,11 +163,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:22:04+00:00",
+  "fetched_at": "2026-12-06T13:31:39+00:00",
   "categories": [
     "desktop-ui",
-    "failover-2",
-    "isolation"
+    "isolation",
+    "sessions-memory"
   ],
   "primary_category": "isolation",
   "lifecycle": {

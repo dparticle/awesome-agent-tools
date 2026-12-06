@@ -33,8 +33,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 161,
-  "days_since_push": 148,
+  "age_days": 162,
+  "days_since_push": 149,
   "health_score": 41,
   "health_components": {
     "popularity": 54.0,
@@ -48,7 +48,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 3.12,
+    "lifetime_stars_per_day": 3.1,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -134,23 +134,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:22:09+00:00",
+  "fetched_at": "2026-12-06T13:31:45+00:00",
   "categories": [
-    "mcp",
-    "teams-self-hosting"
+    "security-remote-control"
   ],
-  "primary_category": "teams-self-hosting",
+  "primary_category": "security-remote-control",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "rohitg00/agentmemory",
+    "note_en": "Superseded by microsoft/TokenEconomizer: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 microsoft/TokenEconomizer 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "microsoft/TokenEconomizer",
     "challenger": "",
     "supersede": {
       "incumbent": "linxidnju/opentag",
-      "challenger": "rohitg00/agentmemory",
+      "challenger": "microsoft/tokeneconomizer",
       "incumbent_name": "linxidnju/OpenTag",
-      "challenger_name": "rohitg00/agentmemory",
+      "challenger_name": "microsoft/TokenEconomizer",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -161,15 +160,15 @@
         "mcp-support",
         "security-isolation"
       ],
-      "star_ratio": 61.299,
-      "momentum_ratio": 332.0,
-      "setup_delta": -13,
+      "star_ratio": 16.771,
+      "momentum_ratio": 476.0,
+      "setup_delta": -9,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "61.30x the stars (30,772 vs 502)",
-        "332.00x the star velocity (16.6/day vs 0.0/day)",
-        "no harder to set up (32 vs 45 friction)"
+        "16.77x the stars (8,419 vs 502)",
+        "476.00x the star velocity (23.8/day vs 0.0/day)",
+        "no harder to set up (36 vs 45 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -181,27 +180,18 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
-          "memory-context",
-          "model-routing",
           "multi-agent-orchestration",
           "notifications",
-          "quota-management",
           "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
-          "team-collaboration"
+          "session-persistence"
         ],
         "incumbent_health": 41,
-        "challenger_health": 68,
+        "challenger_health": 65,
         "incumbent_setup_score": 45,
-        "challenger_setup_score": 32
+        "challenger_setup_score": 36
       }
     }
   }

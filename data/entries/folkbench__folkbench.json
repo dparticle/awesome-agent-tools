@@ -6,8 +6,8 @@
   "url": "https://github.com/Folkbench/folkbench",
   "description": "Folkbench（https://folkbench.com）AI API 中转站评测与排行榜：可用率、稳定性、延迟与成本对比，以及 Folkbench Switch（Claude Code / Codex / Gemini CLI）。",
   "homepage": "https://folkbench.com",
-  "stars": 6205,
-  "forks": 30,
+  "stars": 6460,
+  "forks": 31,
   "open_issues": 0,
   "language": "TypeScript",
   "license": "NOASSERTION",
@@ -34,16 +34,16 @@
     "tauri"
   ],
   "created_at": "2026-10-02T09:50:45Z",
-  "updated_at": "2026-12-05T13:17:20Z",
-  "pushed_at": "2026-12-04T21:15:12Z",
+  "updated_at": "2026-12-06T13:29:13Z",
+  "pushed_at": "2026-12-05T20:57:38Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 64,
+  "age_days": 65,
   "days_since_push": 0,
   "health_score": 81,
   "health_components": {
-    "popularity": 75.9,
+    "popularity": 76.2,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 46.0,
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1470,
+    "stars_gained": 1425,
     "days_span": 5,
-    "stars_per_day": 294.0,
-    "lifetime_stars_per_day": 96.95,
+    "stars_per_day": 285.0,
+    "lifetime_stars_per_day": 99.38,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "Folkbench/folkbench",
-    "readme_chars": 31250,
+    "readme_chars": 31247,
     "capabilities": [
       "quota-management",
       "model-routing",
@@ -157,7 +157,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:21:15+00:00",
+  "fetched_at": "2026-12-06T13:30:40+00:00",
   "categories": [
     "billing",
     "billing-3",

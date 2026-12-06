@@ -7,8 +7,8 @@
   "description": "Keep long, image-heavy AI agent chats fast (Codex, Claude Code, WorkBuddy, Gemini CLI, DeepSeek Harness, Hermes Agent & more): earlier images become ID placeholders the model fetches back on demand, even after compaction. Local, cache-friendly, MIT.",
   "homepage": "",
   "stars": 842,
-  "forks": 85,
-  "open_issues": 0,
+  "forks": 86,
+  "open_issues": 2,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -39,12 +39,12 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 72,
-  "days_since_push": 0,
+  "age_days": 73,
+  "days_since_push": 2,
   "health_score": 53,
   "health_components": {
     "popularity": 58.5,
-    "momentum": 1.8,
+    "momentum": 1.7,
     "maintenance": 100.0,
     "documentation": 48.0,
     "accessibility": 70.0
@@ -52,9 +52,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 30,
-    "days_span": 14,
-    "stars_per_day": 2.14,
-    "lifetime_stars_per_day": 11.69,
+    "days_span": 15,
+    "stars_per_day": 2.0,
+    "lifetime_stars_per_day": 11.53,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -143,9 +143,8 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:21:58+00:00",
+  "fetched_at": "2026-12-06T13:31:31+00:00",
   "categories": [
-    "mcp",
     "parallelism"
   ],
   "primary_category": "parallelism",
@@ -170,14 +169,14 @@
         "mcp-support",
         "parallel-execution"
       ],
-      "star_ratio": 41.17,
-      "momentum_ratio": 7.57,
+      "star_ratio": 41.179,
+      "momentum_ratio": 6.2,
       "setup_delta": -28,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "41.17x the stars (34,665 vs 842)",
-        "7.57x the star velocity (16.2/day vs 2.1/day)",
+        "41.18x the stars (34,673 vs 842)",
+        "6.20x the star velocity (12.4/day vs 2.0/day)",
         "no harder to set up (2 vs 30 friction)"
       ],
       "reasons_zh": [],
@@ -203,7 +202,7 @@
           "worktree-isolation"
         ],
         "incumbent_health": 53,
-        "challenger_health": 69,
+        "challenger_health": 65,
         "incumbent_setup_score": 30,
         "challenger_setup_score": 2
       }

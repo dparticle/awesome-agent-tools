@@ -6,9 +6,9 @@
   "url": "https://github.com/Licoy/Quosparr",
   "description": "🐦 Native menu bar & tray app for macOS, Windows and Linux: track Codex, Claude, Gemini (Antigravity) and Grok quotas, resets, API-equivalent cost and local sessions, with multi-account and API relay switching | 原生 macOS、Windows、Linux 菜单栏与托盘应用，统一查看 Codex、Claude、Gemini（Antigravity）、Grok 额度、重置动态、API 等价成本与本机会话，支持多账号与中转 API 切换",
   "homepage": "https://quosparr.com",
-  "stars": 346,
+  "stars": 345,
   "forks": 28,
-  "open_issues": 1,
+  "open_issues": 2,
   "language": "Go",
   "license": "AGPL-3.0",
   "topics": [
@@ -34,27 +34,27 @@
     "windows"
   ],
   "created_at": "2026-06-29T00:39:56Z",
-  "updated_at": "2026-12-04T09:09:52Z",
+  "updated_at": "2026-12-05T14:49:03Z",
   "pushed_at": "2026-12-05T04:54:22Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 159,
-  "days_since_push": 0,
+  "age_days": 160,
+  "days_since_push": 1,
   "health_score": 52,
   "health_components": {
     "popularity": 50.8,
-    "momentum": 0.3,
+    "momentum": 0.7,
     "maintenance": 100.0,
     "documentation": 57.0,
     "accessibility": 68.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 2.18,
+    "stars_per_day": 0.8,
+    "lifetime_stars_per_day": 2.16,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -173,7 +173,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:22:20+00:00",
+  "fetched_at": "2026-12-06T13:31:57+00:00",
   "categories": [
     "billing",
     "billing-3",

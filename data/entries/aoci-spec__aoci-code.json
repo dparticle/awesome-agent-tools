@@ -6,7 +6,7 @@
   "url": "https://github.com/aoci-spec/aoci-code",
   "description": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.",
   "homepage": "www.aoci.ai",
-  "stars": 3218,
+  "stars": 3228,
   "forks": 287,
   "open_issues": 35,
   "language": "Go",
@@ -34,27 +34,27 @@
     "repo-map"
   ],
   "created_at": "2026-08-08T11:33:08Z",
-  "updated_at": "2026-12-05T12:15:52Z",
+  "updated_at": "2026-12-06T11:10:23Z",
   "pushed_at": "2026-12-05T12:52:27Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 119,
-  "days_since_push": 0,
-  "health_score": 58,
+  "age_days": 120,
+  "days_since_push": 1,
+  "health_score": 57,
   "health_components": {
     "popularity": 70.2,
-    "momentum": 12.8,
+    "momentum": 11.2,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 27.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 77,
+    "stars_gained": 67,
     "days_span": 5,
-    "stars_per_day": 15.4,
-    "lifetime_stars_per_day": 27.04,
+    "stars_per_day": 13.4,
+    "lifetime_stars_per_day": 26.9,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -175,10 +175,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:21:40+00:00",
+  "fetched_at": "2026-12-06T13:31:11+00:00",
   "categories": [
     "desktop-ui",
-    "failover-3",
+    "failover",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",

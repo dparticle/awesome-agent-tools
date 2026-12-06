@@ -6,7 +6,7 @@
   "url": "https://github.com/ivnvxd/mcp-server-odoo",
   "description": "Model Context Protocol (MCP) server that enables AI assistants to securely interact with Odoo ERP systems through standardized resources and tools for data retrieval and manipulation.",
   "homepage": "",
-  "stars": 423,
+  "stars": 424,
   "forks": 192,
   "open_issues": 14,
   "language": "Python",
@@ -23,26 +23,26 @@
     "odoo-mcp"
   ],
   "created_at": "2025-03-22T20:45:03Z",
-  "updated_at": "2026-11-29T19:05:03Z",
-  "pushed_at": "2026-11-29T08:23:25Z",
+  "updated_at": "2026-12-05T15:54:55Z",
+  "pushed_at": "2026-12-06T08:22:02Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 622,
-  "days_since_push": 6,
-  "health_score": 50,
+  "age_days": 623,
+  "days_since_push": 0,
+  "health_score": 51,
   "health_components": {
     "popularity": 52.5,
-    "momentum": 0.0,
+    "momentum": 0.2,
     "maintenance": 100.0,
     "documentation": 58.0,
     "accessibility": 54.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.0,
+    "stars_per_day": 0.2,
     "lifetime_stars_per_day": 0.68,
     "basis": "history",
     "is_fast_riser": false
@@ -155,10 +155,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:22:16+00:00",
+  "fetched_at": "2026-12-06T13:31:53+00:00",
   "categories": [
     "billing-3",
-    "failover-3",
+    "failover",
     "mcp"
   ],
   "primary_category": "billing-3",

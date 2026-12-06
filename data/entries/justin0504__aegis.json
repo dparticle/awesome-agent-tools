@@ -29,8 +29,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 276,
-  "days_since_push": 35,
+  "age_days": 277,
+  "days_since_push": 36,
   "health_score": 47,
   "health_components": {
     "popularity": 54.4,
@@ -42,9 +42,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 3,
-    "days_span": 56,
+    "days_span": 57,
     "stars_per_day": 0.05,
-    "lifetime_stars_per_day": 1.89,
+    "lifetime_stars_per_day": 1.88,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -161,10 +161,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-05T13:22:08+00:00",
+  "fetched_at": "2026-12-06T13:31:43+00:00",
   "categories": [
     "billing-3",
-    "mcp",
+    "desktop-ui",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",
