@@ -6,9 +6,9 @@
   "url": "https://github.com/rasonyang/ai-native-callcenter",
   "description": "Open-source, self-hosted API-first AI call center: AI talks, code controls the call. AI agents answer every call; humans take over without dropping it. Runs on FreeSWITCH with your SIP trunk and realtime model (OpenAI, Gemini Live, Grok, Qwen, Doubao, or any compatible gateway). ",
   "homepage": "",
-  "stars": 911,
-  "forks": 195,
-  "open_issues": 113,
+  "stars": 929,
+  "forks": 200,
+  "open_issues": 107,
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [
@@ -34,46 +34,49 @@
     "webrtc"
   ],
   "created_at": "2026-08-11T23:48:21Z",
-  "updated_at": "2026-12-06T11:45:55Z",
-  "pushed_at": "2026-12-06T11:32:25Z",
+  "updated_at": "2026-12-07T13:28:51Z",
+  "pushed_at": "2026-12-07T13:06:30Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 116,
+  "age_days": 117,
   "days_since_push": 0,
   "health_score": 52,
   "health_components": {
-    "popularity": 59.2,
-    "momentum": 3.3,
+    "popularity": 59.4,
+    "momentum": 5.3,
     "maintenance": 100.0,
     "documentation": 44.0,
     "accessibility": 63.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 20,
-    "days_span": 5,
-    "stars_per_day": 4.0,
-    "lifetime_stars_per_day": 7.85,
+    "stars_gained": 38,
+    "days_span": 6,
+    "stars_per_day": 6.33,
+    "lifetime_stars_per_day": 7.94,
     "basis": "history",
-    "is_fast_riser": false
+    "is_fast_riser": true
   },
   "analysis": {
     "full_name": "rasonyang/ai-native-callcenter",
-    "readme_chars": 8208,
+    "readme_chars": 8613,
     "capabilities": [
       "model-routing",
+      "agent-runtime",
       "gui-desktop",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "model-routing": "",
-      "gui-desktop": "e where real agents are waiting,",
+      "model-routing": "n a phase is left to the model.",
+      "agent-runtime": "teway that speaks the OpenAI Realtime protocol.",
+      "gui-desktop": "",
       "cross-agent-support": "Mentions Claude Code, OpenCode"
     },
     "capability_hits": {
       "model-routing": 1,
-      "gui-desktop": 1,
+      "agent-runtime": 1,
+      "gui-desktop": 3,
       "cross-agent-support": 2
     },
     "friction": {
@@ -116,7 +119,7 @@
       "Claude Code",
       "OpenCode"
     ],
-    "summary_en": "An open-source call center where the AI is the default answer, not an add-on.",
+    "summary_en": "An open-source call center where a voice model answers inbound calls, transfers them to human agents when needed, and runs outbound campaigns.",
     "summary_zh": "",
     "install_hint": "curl -fsSL https://github.com/rasonyang/ai-native-callcenter/releases/latest/download/install.sh | sudo sh",
     "source": "raw:HEAD/README.md",
@@ -124,17 +127,17 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.365
+      "external_link_ratio": 0.232
     },
     "highlights": [
-      "The domain model is Genesys-lineage."
+      "openai, grok, qwen and gateway are profiles of one Realtime client,"
     ],
-    "summary_zh_native": "开源呼叫中心：AI 是默认接听者，而不是附加功能。",
+    "summary_zh_native": "AI Native Call Center 是一个开源呼叫中心，来电先由 AI 接听，需要时再转人工，也支持 AI 批量外呼。",
     "highlights_zh": [
-      "对接其他产品是一个部署在流程后端地址之后的独立服务，不进入本仓库：",
-      "新增语音厂商加的是一个 profile，而不是一个新客户端：",
-      "新增页面遵循 web/CLAUDE.md 里的设计系统——那是硬性约束，",
-      "每通在线通话都是一个 actor——单一 goroutine 作为唯一写入者，快照通过信箱获取。"
+      "接入新的语音厂商：openai、grok、qwen 和 gateway 共用一个 Realtime 客户端，区别只在 profile，所以协议兼容 OpenAI Realtime 的新厂商加一个 profile 就行。",
+      "编写对话流程：流程是 JSON 文件，加载时会校验。",
+      "在 internal/telephony 里，每通在线电话是一个 actor。",
+      "对接业务系统：另写一个服务，让流程通过后端地址调用它，对接代码不放进本仓库。"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -143,9 +146,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:30+00:00",
+  "fetched_at": "2026-12-07T15:22:07+00:00",
   "categories": [
-    "desktop-ui"
+    "desktop-ui",
+    "failover"
   ],
   "primary_category": "desktop-ui",
   "lifecycle": {

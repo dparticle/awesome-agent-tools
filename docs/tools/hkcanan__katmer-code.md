@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 480 |
-| Star velocity | 0.0/day (history basis, 5d span) |
+| Star velocity | 0.0/day (history basis, 6d span) |
 | Health score | 46/100 |
 | Documentation | 56/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-03-22 |
-| Last push | 2026-09-15 (82 days ago) |
+| Last push | 2026-09-15 (83 days ago) |
 | Analyzed README | 18,239 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [rohitg00/pro-workflow](https://github.com/rohitg00/pro-workflow)** — Superseded by rohitg00/pro-workflow: covers 100% of capabilities (6/6).

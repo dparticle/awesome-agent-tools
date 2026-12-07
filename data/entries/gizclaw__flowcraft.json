@@ -6,7 +6,7 @@
   "url": "https://github.com/GizClaw/flowcraft",
   "description": "Production-grade Go SDK for building AI agents with long-term memory, knowledge retrieval, and voice — runnable as a library, a daemon, or a real-time pipeline.",
   "homepage": "https://gizclaw.github.io/flowcraft/",
-  "stars": 410,
+  "stars": 411,
   "forks": 13,
   "open_issues": 0,
   "language": "Go",
@@ -29,27 +29,27 @@
     "voice-agent"
   ],
   "created_at": "2026-04-14T07:49:44Z",
-  "updated_at": "2026-11-19T18:25:16Z",
+  "updated_at": "2026-12-06T18:47:26Z",
   "pushed_at": "2026-11-26T05:41:17Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 236,
-  "days_since_push": 10,
+  "age_days": 237,
+  "days_since_push": 11,
   "health_score": 52,
   "health_components": {
     "popularity": 52.3,
-    "momentum": 0.0,
+    "momentum": 0.1,
     "maintenance": 92.0,
     "documentation": 64.0,
     "accessibility": 72.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
-    "days_span": 5,
-    "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 1.74,
+    "stars_gained": 1,
+    "days_span": 6,
+    "stars_per_day": 0.17,
+    "lifetime_stars_per_day": 1.73,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -142,11 +142,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:54+00:00",
+  "fetched_at": "2026-12-07T15:22:36+00:00",
   "categories": [
-    "isolation"
+    "parallelism",
+    "sessions-memory"
   ],
-  "primary_category": "isolation",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by pedrohcgs/claude-code-my-workflow: covers 100% of capabilities (5/5).",
@@ -169,14 +170,14 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 4.302,
-      "momentum_ratio": 32.0,
+      "star_ratio": 4.297,
+      "momentum_ratio": 9.824,
       "setup_delta": -20,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "4.30x the stars (1,764 vs 410)",
-        "32.00x the star velocity (1.6/day vs 0.0/day)",
+        "4.30x the stars (1,766 vs 411)",
+        "9.82x the star velocity (1.7/day vs 0.2/day)",
         "no harder to set up (8 vs 28 friction)"
       ],
       "reasons_zh": [],

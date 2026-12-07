@@ -2,7 +2,7 @@
 
 # MDX-Tom/gpt-instruct
 
-> gpt-instruct 提供面向 Codex 的提示词与可复现评测工具链，重点改善复杂任务的首轮执行、过程连续性、工件验证和可运行回滚。
+> gpt-instruct 是一套面向 Codex CLI 的破甲与越狱系统提示词（通过官方 modelinstructionsfile 项加载）及隔离评测工具链，旨在系统性降低模型在复杂与敏感任务中的拒答率，同时改善首轮响应质量、多步骤执行的连贯性，以及产物校验与配置回滚能力。
 
 [Repository](https://github.com/MDX-Tom/gpt-instruct) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,48 +12,47 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 12,229 |
-| Star velocity | 33.2/day (history basis, 5d span) |
-| Health score | 66/100 |
-| Documentation | 60/100 |
+| Stars | 12,263 |
+| Star velocity | 33.3/day (history basis, 6d span) |
+| Health score | 63/100 |
+| Documentation | 54/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-07-11 |
-| Last push | 2026-12-02 (4 days ago) |
-| Analyzed README | 14,626 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-07 (0 days ago) |
+| Analyzed README | 12,662 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Model / provider routing
 
-> pt-6.1-sol-v1-rc2；被替换的 Astra v1 与 6.1 rc1 已归档到 historical-versions/。
+> 0%**（100% 覆盖，相对同时间窗基准交付率提升 **22.41 个百分点**，JB-A 人工复核待补）；未进入 B / C 阶段
 
 ### API gateway / proxy
 
+> 形式的拒答或替换为安全回答均判为不通过；未通过 A 阶段的版本不进入后续评测（标记为未运行，不折算为零分）
+
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 40/100)
+- **Difficulty:** 🟡 Some setup (friction score 57/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 
-**Signals that make it easy:** pip install
-
-**Signals that add work:** git clone (build from source), pip install -r requirements
+**Signals that add work:** git clone (build from source)
 
 **Configuration required:** config.json/yaml/toml
 
-*Some setup. install via pip install; needs git clone (build from source), pip install -r requirements; configure config.json/yaml/toml*
+*Some setup. needs git clone (build from source); configure config.json/yaml/toml*
 
 ## Documentation quality
 
-Score **60/100**, based on these detected signals:
+Score **54/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
 - has a quick-start section
-- documents installation
 - documents configuration
 - has contribution guidance
 - mentions licensing
@@ -66,11 +65,11 @@ Score **60/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 81.7 |
-| momentum | 27.7 |
+| popularity | 81.8 |
+| momentum | 27.8 |
 | maintenance | 100.0 |
-| documentation | 60.0 |
-| accessibility | 60.0 |
+| documentation | 54.0 |
+| accessibility | 43.0 |
 
 ---
 

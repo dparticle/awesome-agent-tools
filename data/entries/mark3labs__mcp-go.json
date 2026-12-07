@@ -6,40 +6,40 @@
   "url": "https://github.com/mark3labs/mcp-go",
   "description": "A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.",
   "homepage": "http://mcp-go.dev/",
-  "stars": 9284,
-  "forks": 973,
-  "open_issues": 72,
+  "stars": 9285,
+  "forks": 976,
+  "open_issues": 66,
   "language": "Go",
   "license": "MIT",
   "topics": [],
   "created_at": "2024-11-27T12:38:33Z",
-  "updated_at": "2026-12-05T14:44:47Z",
-  "pushed_at": "2026-12-03T11:13:59Z",
+  "updated_at": "2026-12-07T11:36:11Z",
+  "pushed_at": "2026-12-07T13:54:50Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 739,
-  "days_since_push": 3,
+  "age_days": 740,
+  "days_since_push": 0,
   "health_score": 58,
   "health_components": {
     "popularity": 79.4,
-    "momentum": 1.7,
+    "momentum": 1.5,
     "maintenance": 100.0,
     "documentation": 58.0,
     "accessibility": 52.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 10,
-    "days_span": 5,
-    "stars_per_day": 2.0,
-    "lifetime_stars_per_day": 12.56,
+    "stars_gained": 11,
+    "days_span": 6,
+    "stars_per_day": 1.83,
+    "lifetime_stars_per_day": 12.55,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "mark3labs/mcp-go",
-    "readme_chars": 37334,
+    "readme_chars": 37790,
     "capabilities": [
       "quota-management",
       "parallel-execution",
@@ -100,7 +100,7 @@
         "link-directory table of contents",
         "invites project submissions"
       ],
-      "external_link_ratio": 0.402
+      "external_link_ratio": 0.397
     },
     "highlights": [
       "Complete*: MCP Go aims to provide a full implementation of the core MCP specification",
@@ -115,9 +115,8 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:04+00:00",
+  "fetched_at": "2026-12-07T15:21:34+00:00",
   "categories": [
-    "billing-3",
     "parallelism"
   ],
   "primary_category": "parallelism",

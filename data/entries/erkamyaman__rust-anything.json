@@ -6,9 +6,9 @@
   "url": "https://github.com/erkamyaman/rust-anything",
   "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
   "homepage": "https://rustanything.ai",
-  "stars": 14559,
-  "forks": 1237,
-  "open_issues": 210,
+  "stars": 14860,
+  "forks": 1261,
+  "open_issues": 8,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "typescript"
   ],
   "created_at": "2026-11-16T12:10:36Z",
-  "updated_at": "2026-12-06T13:26:18Z",
-  "pushed_at": "2026-12-06T13:20:23Z",
+  "updated_at": "2026-12-07T15:16:39Z",
+  "pushed_at": "2026-12-07T15:14:42Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 20,
+  "age_days": 21,
   "days_since_push": 0,
   "health_score": 83,
   "health_components": {
-    "popularity": 83.3,
+    "popularity": 83.4,
     "momentum": 100.0,
     "maintenance": 100.0,
-    "documentation": 42.0,
+    "documentation": 43.0,
     "accessibility": 75.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 4685,
-    "days_span": 10,
-    "stars_per_day": 468.5,
-    "lifetime_stars_per_day": 727.95,
+    "stars_gained": 4986,
+    "days_span": 11,
+    "stars_per_day": 453.27,
+    "lifetime_stars_per_day": 707.62,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "erkamyaman/rust-anything",
-    "readme_chars": 17296,
+    "readme_chars": 17947,
     "capabilities": [
       "agent-runtime",
       "mcp-support",
@@ -69,7 +69,7 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "agent-runtime": "K GitHub stars · 1.1K forks · 86 contributors (read 2026-12-04) · #1 Rust repository of the day and the week on Trendshift · live on Product Hunt today",
+      "agent-runtime": "",
       "mcp-support": "The MCP server offers obligations, obligationscheck and obligationsfallbacks; the first two only read, the third writes only when given write or inputs, and none of them waives, attests or binds a case to an",
       "gui-desktop": "",
       "notifications": "app wire moves units over one at a time, app replay must stay at 100% while the fallback rate drops to zero, and app lift leaves a pure Rust app.",
@@ -112,7 +112,7 @@
       "note_en": "Easy. install via npx one-liner, Homebrew install; needs npm install/build; configure environment variables, database dependency",
       "note_zh": "较易上手。可通过 npx one-liner、Homebrew install 安装；需要 npm install/build；需配置 environment variables、database dependency"
     },
-    "doc_score": 42,
+    "doc_score": 43,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
@@ -129,7 +129,7 @@
       "OpenCode",
       "Cursor"
     ],
-    "summary_en": "13.8K GitHub stars · 1.1K forks · 86 contributors (read 2026-12-04) · #1 Rust repository of the day and the week on Trendshift · live on Product Hunt today",
+    "summary_en": "14.6K GitHub stars · 1.2K forks · 108 contributors · #1 Rust repository of the day and the week on Trendshift",
     "summary_zh": "",
     "install_hint": "cargo install rust-anything   # or: npm install -g rust-anything",
     "source": "raw:HEAD/README.md",
@@ -137,7 +137,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.52
+      "external_link_ratio": 0.39
     },
     "highlights": [
       "Checked on real code. Prettier: 17,224 of 17,224 recorded runs byte-identical. ESLint: 10,585 of 10,585. ffmpeg's libavutil: 226,447 of 226,447 recorded calls. See Results.",
@@ -153,11 +153,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:30:32+00:00",
+  "fetched_at": "2026-12-07T15:20:54+00:00",
   "categories": [
-    "failover-3"
+    "desktop-ui",
+    "sessions-memory"
   ],
-  "primary_category": "failover-3",
+  "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "active",
     "note_en": "",

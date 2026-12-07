@@ -6,7 +6,7 @@
   "url": "https://github.com/okf-memory/okf-agent-memory",
   "description": "Git-native persistent memory for AI coding agents. Implements Google OKF v0.3 with sub-300µs in-memory BM25 search, embedded MCP server, and progressive disclosure. Slashes token bloat by 80% with zero external databases or dependencies. Built in pure Go.",
   "homepage": "https://okf-memory.dev",
-  "stars": 884,
+  "stars": 886,
   "forks": 71,
   "open_issues": 2,
   "language": "Go",
@@ -32,27 +32,27 @@
     "persistent-memory"
   ],
   "created_at": "2026-09-05T21:26:04Z",
-  "updated_at": "2026-12-05T17:00:22Z",
+  "updated_at": "2026-12-06T19:31:21Z",
   "pushed_at": "2026-11-29T09:09:08Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "develop",
-  "age_days": 91,
-  "days_since_push": 7,
-  "health_score": 54,
+  "age_days": 92,
+  "days_since_push": 8,
+  "health_score": 53,
   "health_components": {
     "popularity": 58.9,
-    "momentum": 0.7,
-    "maintenance": 100.0,
+    "momentum": 0.8,
+    "maintenance": 92.0,
     "documentation": 70.0,
     "accessibility": 55.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 4,
-    "days_span": 5,
-    "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 9.71,
+    "stars_gained": 6,
+    "days_span": 6,
+    "stars_per_day": 1.0,
+    "lifetime_stars_per_day": 9.63,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -146,26 +146,27 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:31+00:00",
+  "fetched_at": "2026-12-07T15:22:09+00:00",
   "categories": [
-    "isolation",
+    "desktop-ui",
+    "failover-2",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by huytieu/COG-second-brain: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 huytieu/COG-second-brain 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "huytieu/COG-second-brain",
+    "note_en": "Superseded by kajisho5/ffmpeg-skill: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 kajisho5/ffmpeg-skill 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "kajisho5/ffmpeg-skill",
     "challenger": "",
     "supersede": {
       "incumbent": "okf-memory/okf-agent-memory",
-      "challenger": "huytieu/cog-second-brain",
+      "challenger": "kajisho5/ffmpeg-skill",
       "incumbent_name": "okf-memory/okf-agent-memory",
-      "challenger_name": "huytieu/COG-second-brain",
+      "challenger_name": "kajisho5/ffmpeg-skill",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "high",
+      "confidence": "medium",
       "coverage": 1.0,
       "covered": [
         "agent-runtime",
@@ -174,15 +175,15 @@
         "memory-context",
         "multi-agent-orchestration"
       ],
-      "star_ratio": 1.767,
-      "momentum_ratio": 1.25,
-      "setup_delta": -2,
-      "dominance": 0.707,
+      "star_ratio": 16.849,
+      "momentum_ratio": 261.67,
+      "setup_delta": 5,
+      "dominance": 0.975,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "1.77x the stars (1,562 vs 884)",
-        "1.25x the star velocity (1.0/day vs 0.8/day)",
-        "no harder to set up (43 vs 45 friction)"
+        "16.85x the stars (14,928 vs 886)",
+        "261.67x the star velocity (261.7/day vs 1.0/day)",
+        "slightly heavier setup (+5 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -195,19 +196,21 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "api-gateway",
+          "auto-failover",
           "cross-agent-support",
-          "gui-desktop",
           "mcp-support",
           "memory-context",
-          "model-routing",
           "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
           "skills-plugins",
-          "team-collaboration"
+          "voice-input"
         ],
-        "incumbent_health": 54,
-        "challenger_health": 57,
+        "incumbent_health": 53,
+        "challenger_health": 92,
         "incumbent_setup_score": 45,
-        "challenger_setup_score": 43
+        "challenger_setup_score": 50
       }
     }
   }

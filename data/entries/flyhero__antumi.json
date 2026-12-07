@@ -6,9 +6,9 @@
   "url": "https://github.com/flyhero/antumi",
   "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
   "homepage": "",
-  "stars": 958,
-  "forks": 136,
-  "open_issues": 38,
+  "stars": 1030,
+  "forks": 147,
+  "open_issues": 49,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -27,33 +27,33 @@
     "multi-agent"
   ],
   "created_at": "2026-09-25T08:18:28Z",
-  "updated_at": "2026-12-06T12:53:32Z",
-  "pushed_at": "2026-12-06T13:23:26Z",
+  "updated_at": "2026-12-07T14:44:07Z",
+  "pushed_at": "2026-12-07T14:58:34Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 72,
+  "age_days": 73,
   "days_since_push": 0,
   "health_score": 78,
   "health_components": {
-    "popularity": 59.6,
-    "momentum": 100.0,
+    "popularity": 60.3,
+    "momentum": 99.0,
     "maintenance": 100.0,
     "documentation": 60.0,
     "accessibility": 66.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 641,
-    "days_span": 5,
-    "stars_per_day": 128.2,
-    "lifetime_stars_per_day": 13.31,
+    "stars_gained": 713,
+    "days_span": 6,
+    "stars_per_day": 118.83,
+    "lifetime_stars_per_day": 14.11,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "flyhero/antumi",
-    "readme_chars": 16313,
+    "readme_chars": 16707,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -149,7 +149,7 @@
       "signals": [
         "Chinese: directory framing"
       ],
-      "external_link_ratio": 1.165
+      "external_link_ratio": 1.137
     },
     "highlights": [
       "都在你的电脑上。 任务、会话和设置存在 ~/.antumi/。后端只监听 127.0.0.1，连它要带本机的 token；打开手机连接后，才另开一个给已配对手机用的端口。",
@@ -166,11 +166,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:29+00:00",
+  "fetched_at": "2026-12-07T15:22:03+00:00",
   "categories": [
     "billing",
     "billing-3",
-    "isolation"
+    "sessions-memory"
   ],
   "primary_category": "billing",
   "lifecycle": {

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,123 |
-| Star velocity | 0.8/day (history basis, 5d span) |
+| Stars | 1,124 |
+| Star velocity | 0.8/day (history basis, 6d span) |
 | Health score | 56/100 |
 | Documentation | 75/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | GPL-3.0 |
 | Language | C# |
 | Created | 2026-01-15 |
-| Last push | 2026-11-25 (10 days ago) |
+| Last push | 2026-11-25 (12 days ago) |
 | Analyzed README | 30,108 chars from `raw:HEAD/README.md` |
 
 ## What it solves

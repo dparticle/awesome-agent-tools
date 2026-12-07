@@ -1,10 +1,10 @@
 <!-- GENERATED FILE — do not edit by hand. Run `python scripts/agentindex.py build` (or wait for the daily workflow). -->
 
-# wrong-nebula/forma
+# wrong-nebula/sculta
 
 > A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.
 
-[Repository](https://github.com/wrong-nebula/forma) · [Back to index](../../README.md) · Category: **None**
+[Repository](https://github.com/wrong-nebula/sculta) · [Back to index](../../README.md) · Category: **None**
 
 ---
 
@@ -12,27 +12,27 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 10,719 |
-| Star velocity | 3573.0/day (lifetime basis, 3d span) |
-| Health score | 79/100 |
+| Stars | 12,342 |
+| Star velocity | 3085.5/day (lifetime basis, 4d span) |
+| Health score | 80/100 |
 | Documentation | 61/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | GPL-3.0 |
 | Language | Rust |
 | Created | 2026-12-02 |
-| Last push | 2026-12-05 (0 days ago) |
-| Analyzed README | 20,185 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-07 (0 days ago) |
+| Analyzed README | 20,645 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Agent runtime
 
-> se -p forma-server, compact static binary,
+> -p sculta-server, compact static binary,
 
 ### MCP support
 
-> t, z) loop/area queries, deterministic features(part) geometric fact extraction (planes, bores/bosses, symmetry, min/p01/med wall thickness — cached lazily per part and available via forma inspect or MCP inspect(part=..…
+> , z) loop/area queries, deterministic features(part) geometric fact extraction (planes, bores/bosses, symmetry, min/p01/med wall thickness — cached lazily per part and available via sculta inspect or MCP inspect(part=..…
 
 ### Cross-agent support
 
@@ -43,7 +43,7 @@
 - **Difficulty:** 🔴 Involved (friction score 75/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `npx -y forma-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'`
+- **Quickest install:** `npx -y sculta-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'`
 
 **Signals that add work:** git clone (build from source), npm install/build, cargo build
 
@@ -71,7 +71,7 @@ Score **61/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 80.6 |
+| popularity | 81.8 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 61.0 |

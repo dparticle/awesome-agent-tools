@@ -6,8 +6,8 @@
   "url": "https://github.com/LeoYeAI/agent-master-skills",
   "description": "🧠 Curated collection of 2700+ best agent skills — AI, coding, marketing, design, finance and more. Harness-agnostic: works with Claude Code, Codex, Cursor, Gemini CLI, OpenClaw, Hermes and any Agent Skills runtime. Refreshed daily by MyClaw.ai — Powered by MyClaw.ai",
   "homepage": "https://myclaw.ai",
-  "stars": 2242,
-  "forks": 341,
+  "stars": 2249,
+  "forks": 342,
   "open_issues": 44,
   "language": "Python",
   "license": "MIT",
@@ -29,27 +29,27 @@
     "skills"
   ],
   "created_at": "2026-03-02T02:02:25Z",
-  "updated_at": "2026-12-06T12:59:19Z",
+  "updated_at": "2026-12-07T15:06:54Z",
   "pushed_at": "2026-12-04T02:01:06Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 279,
-  "days_since_push": 2,
+  "age_days": 280,
+  "days_since_push": 3,
   "health_score": 51,
   "health_components": {
     "popularity": 67.0,
-    "momentum": 1.5,
+    "momentum": 2.2,
     "maintenance": 100.0,
     "documentation": 52.0,
     "accessibility": 26.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 9,
-    "days_span": 5,
-    "stars_per_day": 1.8,
-    "lifetime_stars_per_day": 8.04,
+    "stars_gained": 16,
+    "days_span": 6,
+    "stars_per_day": 2.67,
+    "lifetime_stars_per_day": 8.03,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -171,11 +171,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:14+00:00",
+  "fetched_at": "2026-12-07T15:21:47+00:00",
   "categories": [
-    "desktop-ui",
-    "isolation",
-    "mobile"
+    "billing-3",
+    "mobile",
+    "parallelism"
   ],
   "primary_category": "mobile",
   "lifecycle": {

@@ -6,9 +6,9 @@
   "url": "https://github.com/openai/codex-security",
   "description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
   "homepage": "https://developers.openai.com/codex/security",
-  "stars": 14591,
-  "forks": 1170,
-  "open_issues": 260,
+  "stars": 14605,
+  "forks": 1171,
+  "open_issues": 293,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -29,12 +29,12 @@
     "vulnerability-scanning"
   ],
   "created_at": "2026-07-13T22:00:13Z",
-  "updated_at": "2026-12-06T13:25:43Z",
-  "pushed_at": "2026-12-06T13:17:02Z",
+  "updated_at": "2026-12-07T14:58:43Z",
+  "pushed_at": "2026-12-07T15:19:05Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 145,
+  "age_days": 146,
   "days_since_push": 0,
   "health_score": 60,
   "health_components": {
@@ -46,10 +46,10 @@
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 71,
-    "days_span": 5,
-    "stars_per_day": 14.2,
-    "lifetime_stars_per_day": 100.63,
+    "stars_gained": 85,
+    "days_span": 6,
+    "stars_per_day": 14.17,
+    "lifetime_stars_per_day": 100.03,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -130,11 +130,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:30:32+00:00",
+  "fetched_at": "2026-12-07T15:20:55+00:00",
   "categories": [
-    "isolation"
+    "parallelism"
   ],
-  "primary_category": "isolation",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

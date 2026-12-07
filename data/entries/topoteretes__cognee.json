@@ -6,9 +6,9 @@
   "url": "https://github.com/topoteretes/cognee",
   "description": "Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free",
   "homepage": "https://www.cognee.ai",
-  "stars": 33862,
-  "forks": 3605,
-  "open_issues": 1168,
+  "stars": 33879,
+  "forks": 3603,
+  "open_issues": 1166,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -33,26 +33,26 @@
     "vector-database"
   ],
   "created_at": "2023-08-16T16:16:33Z",
-  "updated_at": "2026-12-06T13:00:53Z",
-  "pushed_at": "2026-12-04T20:26:58Z",
+  "updated_at": "2026-12-07T13:49:41Z",
+  "pushed_at": "2026-12-07T14:43:16Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1207,
-  "days_since_push": 1,
+  "age_days": 1208,
+  "days_since_push": 0,
   "health_score": 66,
   "health_components": {
     "popularity": 90.6,
-    "momentum": 12.3,
+    "momentum": 12.6,
     "maintenance": 100.0,
     "documentation": 67.0,
     "accessibility": 60.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 74,
-    "days_span": 5,
-    "stars_per_day": 14.8,
+    "stars_gained": 91,
+    "days_span": 6,
+    "stars_per_day": 15.17,
     "lifetime_stars_per_day": 28.05,
     "basis": "history",
     "is_fast_riser": true
@@ -150,9 +150,8 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:00+00:00",
+  "fetched_at": "2026-12-07T15:21:29+00:00",
   "categories": [
-    "desktop-ui",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",

@@ -6,7 +6,7 @@
   "url": "https://github.com/rsmdt/the-startup",
   "description": "The Agentic Startup - A collection of Claude Code commands, skills, and agents.",
   "homepage": "https://www.r16t.com/agentic-startup",
-  "stars": 589,
+  "stars": 590,
   "forks": 71,
   "open_issues": 0,
   "language": "TypeScript",
@@ -18,26 +18,26 @@
     "claude-plugin"
   ],
   "created_at": "2025-08-12T10:54:59Z",
-  "updated_at": "2026-12-04T09:16:29Z",
+  "updated_at": "2026-12-07T14:30:10Z",
   "pushed_at": "2026-10-26T22:43:25Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 481,
-  "days_since_push": 40,
+  "age_days": 482,
+  "days_since_push": 41,
   "health_score": 48,
   "health_components": {
     "popularity": 55.4,
-    "momentum": 0.2,
+    "momentum": 0.3,
     "maintenance": 78.0,
     "documentation": 51.0,
     "accessibility": 75.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
-    "days_span": 5,
-    "stars_per_day": 0.2,
+    "stars_gained": 2,
+    "days_span": 6,
+    "stars_per_day": 0.33,
     "lifetime_stars_per_day": 1.22,
     "basis": "history",
     "is_fast_riser": false
@@ -124,27 +124,26 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:40+00:00",
+  "fetched_at": "2026-12-07T15:22:18+00:00",
   "categories": [
     "failover-2",
-    "parallelism",
-    "sessions-memory"
+    "parallelism"
   ],
   "primary_category": "parallelism",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by OthmanAdi/planning-with-files: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 OthmanAdi/planning-with-files 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "OthmanAdi/planning-with-files",
+    "note_en": "Superseded by pedrohcgs/claude-code-my-workflow: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 pedrohcgs/claude-code-my-workflow 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "pedrohcgs/claude-code-my-workflow",
     "challenger": "",
     "supersede": {
       "incumbent": "rsmdt/the-startup",
-      "challenger": "othmanadi/planning-with-files",
+      "challenger": "pedrohcgs/claude-code-my-workflow",
       "incumbent_name": "rsmdt/the-startup",
-      "challenger_name": "OthmanAdi/planning-with-files",
+      "challenger_name": "pedrohcgs/claude-code-my-workflow",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "medium",
+      "confidence": "high",
       "coverage": 1.0,
       "covered": [
         "memory-context",
@@ -152,15 +151,15 @@
         "parallel-execution",
         "skills-plugins"
       ],
-      "star_ratio": 48.192,
-      "momentum_ratio": 72.0,
-      "setup_delta": 2,
-      "dominance": 0.99,
+      "star_ratio": 2.993,
+      "momentum_ratio": 5.061,
+      "setup_delta": -17,
+      "dominance": 0.999,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "48.19x the stars (28,385 vs 589)",
-        "72.00x the star velocity (14.4/day vs 0.2/day)",
-        "slightly heavier setup (+2 friction, within tolerance)"
+        "2.99x the stars (1,766 vs 590)",
+        "5.06x the star velocity (1.7/day vs 0.3/day)",
+        "no harder to set up (8 vs 25 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -171,21 +170,21 @@
           "skills-plugins"
         ],
         "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
           "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
           "memory-context",
+          "model-routing",
           "multi-agent-orchestration",
           "parallel-execution",
           "security-isolation",
-          "session-persistence",
           "skills-plugins",
           "worktree-isolation"
         ],
         "incumbent_health": 48,
-        "challenger_health": 68,
+        "challenger_health": 60,
         "incumbent_setup_score": 25,
-        "challenger_setup_score": 27
+        "challenger_setup_score": 8
       }
     }
   }

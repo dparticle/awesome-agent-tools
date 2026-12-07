@@ -7,19 +7,19 @@
   "description": "Persistent, searchable engineering memory for AI coding agents. Saves ~50% tokens and ~30% time while planning",
   "homepage": "https://autoloops.ai/greplica",
   "stars": 443,
-  "forks": 73,
-  "open_issues": 50,
+  "forks": 72,
+  "open_issues": 47,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
   "created_at": "2026-05-21T17:34:38Z",
-  "updated_at": "2026-11-28T19:27:44Z",
+  "updated_at": "2026-12-06T18:46:52Z",
   "pushed_at": "2026-07-30T06:54:42Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 198,
-  "days_since_push": 129,
+  "age_days": 199,
+  "days_since_push": 130,
   "health_score": 41,
   "health_components": {
     "popularity": 52.9,
@@ -31,9 +31,9 @@
   "tier": "watchlist",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 5,
+    "days_span": 6,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 2.24,
+    "lifetime_stars_per_day": 2.23,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -124,16 +124,75 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:51+00:00",
+  "fetched_at": "2026-12-07T15:22:33+00:00",
   "categories": [
-    "failover-3"
+    "desktop-ui",
+    "failover-2"
   ],
-  "primary_category": "failover-3",
+  "primary_category": "failover-2",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "sickn33/agentic-awesome-skills",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "autoloops/greplica",
+      "challenger": "sickn33/agentic-awesome-skills",
+      "incumbent_name": "Autoloops/greplica",
+      "challenger_name": "sickn33/agentic-awesome-skills",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "memory-context",
+        "self-hosted",
+        "skills-plugins"
+      ],
+      "star_ratio": 115.095,
+      "momentum_ratio": 1118.2,
+      "setup_delta": -14,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "115.09x the stars (50,987 vs 443)",
+        "1118.20x the star velocity (55.9/day vs 0.0/day)",
+        "no harder to set up (23 vs 37 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "memory-context",
+          "self-hosted",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics"
+        ],
+        "incumbent_health": 41,
+        "challenger_health": 80,
+        "incumbent_setup_score": 37,
+        "challenger_setup_score": 23
+      }
+    }
   }
 }

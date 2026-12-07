@@ -6,9 +6,9 @@
   "url": "https://github.com/grpcer/ownmem",
   "description": "Open-source, Git-native memory for AI coding agents — deterministic local recall for Claude Code, Codex, Cursor, Gemini CLI, and compatible tools.",
   "homepage": "https://www.npmjs.com/package/ownmem",
-  "stars": 428,
+  "stars": 430,
   "forks": 11,
-  "open_issues": 0,
+  "open_issues": 1,
   "language": "JavaScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,27 +34,27 @@
     "project-memory"
   ],
   "created_at": "2026-08-16T12:45:36Z",
-  "updated_at": "2026-12-02T05:25:58Z",
-  "pushed_at": "2026-12-05T13:20:14Z",
+  "updated_at": "2026-12-06T18:47:07Z",
+  "pushed_at": "2026-12-06T15:31:53Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 112,
-  "days_since_push": 1,
+  "age_days": 113,
+  "days_since_push": 0,
   "health_score": 56,
   "health_components": {
-    "popularity": 52.6,
-    "momentum": 0.0,
+    "popularity": 52.7,
+    "momentum": 0.1,
     "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 87.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
-    "days_span": 14,
-    "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 3.82,
+    "stars_gained": 1,
+    "days_span": 6,
+    "stars_per_day": 0.17,
+    "lifetime_stars_per_day": 3.81,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -144,8 +144,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:53+00:00",
+  "fetched_at": "2026-12-07T15:22:34+00:00",
   "categories": [
+    "desktop-ui",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
@@ -170,14 +171,14 @@
         "mcp-support",
         "memory-context"
       ],
-      "star_ratio": 19.678,
-      "momentum_ratio": 180.0,
+      "star_ratio": 19.616,
+      "momentum_ratio": 56.882,
       "setup_delta": 9,
       "dominance": 0.955,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "19.68x the stars (8,422 vs 428)",
-        "180.00x the star velocity (9.0/day vs 0.0/day)",
+        "19.62x the stars (8,435 vs 430)",
+        "56.88x the star velocity (9.7/day vs 0.2/day)",
         "slightly heavier setup (+9 friction, within tolerance)"
       ],
       "reasons_zh": [],

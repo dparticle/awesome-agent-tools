@@ -2,7 +2,7 @@
 
 # MemTensor/memmy-agent
 
-> DeepSeek Harness, OpenClaw, Hermes, Claude Code, Codex, Cursor, WorkBuddy, OpenCode, Pi...they all work!
+> Current release branch: v1.2.801.
 
 [Repository](https://github.com/MemTensor/memmy-agent) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,25 +12,23 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,381 |
-| Star velocity | 0.6/day (history basis, 5d span) |
+| Stars | 2,383 |
+| Star velocity | 0.8/day (history basis, 6d span) |
 | Health score | 56/100 |
-| Documentation | 61/100 |
+| Documentation | 65/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-07-16 |
-| Last push | 2026-12-04 (2 days ago) |
-| Analyzed README | 10,088 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-07 (0 days ago) |
+| Analyzed README | 10,163 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory)** — Superseded by rohitg00/agentmemory: covers 100% of capabilities (7/7).
 
 ## What it solves
 
 ### Model / provider routing
-
-> complete Memory + Agent Runtime.
 
 ### Memory & context
 
@@ -71,7 +69,7 @@
 
 ## Documentation quality
 
-Score **61/100**, based on these detected signals:
+Score **65/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -81,6 +79,7 @@ Score **61/100**, based on these detected signals:
 - documents configuration
 - has contribution guidance
 - has a Chinese translation
+- documents changes
 - publishes a roadmap
 - explains architecture
 
@@ -89,9 +88,9 @@ Score **61/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 67.5 |
-| momentum | 0.5 |
+| momentum | 0.7 |
 | maintenance | 100.0 |
-| documentation | 61.0 |
+| documentation | 65.0 |
 | accessibility | 58.0 |
 
 ---

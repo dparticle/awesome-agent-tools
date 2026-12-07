@@ -12,23 +12,23 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 6,758 |
-| Star velocity | 289.4/day (history basis, 5d span) |
+| Stars | 6,921 |
+| Star velocity | 268.3/day (history basis, 6d span) |
 | Health score | 83/100 |
-| Documentation | 37/100 |
+| Documentation | 38/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-11-21 |
-| Last push | 2026-12-05 (0 days ago) |
-| Analyzed README | 9,243 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-07 (0 days ago) |
+| Analyzed README | 10,588 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Mobile access
 
-> functions that take plain data (numbers, strings, lists, maps, arrays).
+> ommand links explicit Rust device code into a CUDA kernel wrapper, and cuda-trace records GPU activity with Nsight Systems.
 
 ### Skills & plugins
 
@@ -42,24 +42,30 @@
 
 > ude Code: /plugin marketplace add EL4CTEO/fast-anything, then /plugin install fast-anything@fast-anything
 
+### GUI / desktop app
+
+> guages aren't coming: docs/LANGUAGES.md.
+
 ### Cross-agent support
 
 > Mentions Claude Code, Codex
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 16/100)
+- **Difficulty:** 🟢 Turnkey (friction score 15/100)
 - **Out of the box:** yes
 - **Non-programmer friendly:** no
 - **Quickest install:** `npm i -g @el4cteo/fast-anything      # or: cargo install fast-anything`
 
 **Signals that make it easy:** cargo install
 
-*Turnkey. install via cargo install*
+**Configuration required:** database dependency
+
+*Turnkey. install via cargo install; configure database dependency; GUI application*
 
 ## Documentation quality
 
-Score **37/100**, based on these detected signals:
+Score **38/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -73,11 +79,11 @@ Score **37/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 76.6 |
+| popularity | 76.8 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 37.0 |
-| accessibility | 96.0 |
+| documentation | 38.0 |
+| accessibility | 97.0 |
 
 ---
 

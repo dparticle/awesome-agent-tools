@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 723,
-  "days_since_push": 12,
+  "age_days": 724,
+  "days_since_push": 13,
   "health_score": 46,
   "health_components": {
     "popularity": 55.3,
@@ -31,7 +31,7 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 5,
+    "days_span": 6,
     "stars_per_day": 0.0,
     "lifetime_stars_per_day": 0.8,
     "basis": "history",
@@ -124,16 +124,66 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:40+00:00",
+  "fetched_at": "2026-12-07T15:22:19+00:00",
   "categories": [
-    "mcp"
+    "teams-self-hosting"
   ],
-  "primary_category": "mcp",
+  "primary_category": "teams-self-hosting",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by langfuse/langfuse: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 langfuse/langfuse 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "langfuse/langfuse",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "kagisearch/kagimcp",
+      "challenger": "langfuse/langfuse",
+      "incumbent_name": "kagisearch/kagimcp",
+      "challenger_name": "langfuse/langfuse",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "cross-agent-support",
+        "mcp-support",
+        "model-routing",
+        "self-hosted"
+      ],
+      "star_ratio": 65.838,
+      "momentum_ratio": 813.4,
+      "setup_delta": -22,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "65.84x the stars (38,318 vs 582)",
+        "813.40x the star velocity (40.7/day vs 0.0/day)",
+        "no harder to set up (24 vs 46 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "cross-agent-support",
+          "mcp-support",
+          "model-routing",
+          "self-hosted"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "model-routing",
+          "multi-agent-orchestration",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics"
+        ],
+        "incumbent_health": 46,
+        "challenger_health": 77,
+        "incumbent_setup_score": 46,
+        "challenger_setup_score": 24
+      }
+    }
   }
 }

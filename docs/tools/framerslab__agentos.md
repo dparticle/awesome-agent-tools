@@ -2,7 +2,7 @@
 
 # framerslab/agentos
 
-> Agents that remember, forge their own tools, and survive long-running sessions.
+> AgentOS is an open-source TypeScript AI agent framework for building agents that remember, adapt, work in multi-agent teams, and write their own tools.
 
 [Repository](https://github.com/framerslab/agentos) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,43 +12,41 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 693 |
-| Star velocity | 1.7/day (lifetime basis, 404d span) |
+| Stars | 695 |
+| Star velocity | 1.7/day (lifetime basis, 405d span) |
 | Health score | 50/100 |
-| Documentation | 71/100 |
+| Documentation | 72/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2025-10-28 |
-| Last push | 2026-12-06 (0 days ago) |
-| Analyzed README | 28,516 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-07 (0 days ago) |
+| Analyzed README | 38,530 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-agent orchestration
 
-> # AgentOS · TypeScript AI Agent Framework
+> ty vector that shapes the prompt and scales memory encoding.
 
 ### Model / provider routing
 
-> ation authoring APIs over one graph runtime.
+> lacks a capability the call needs is skipped.
 
 ### Billing & metering
 
-> d fail over to the next when one is revoked, unpaid or throttled (Key rotation).
-
 ### Session persistence
 
-> restores; what stays your duty.
+> missions, plus personality-driven routing.
 
 ### Memory & context
 
-> multi-agent teams built from agent() members, with HITL approval gates, run limits, structured output, provenance and, on the hierarchical strategy, specialists spawned at runtime.
+> ebate, review-loop, hierarchical, graph and panel teams, with human approval gates and specialists a manager spawns at runtime.
 
 ### Skills & plugins
 
-> ieval-induced forgetting, reconsolidation and source-confidence decay.
+> alists a manager spawns at runtime.
 
 ### Agent runtime
 
@@ -73,7 +71,7 @@
 
 ## Documentation quality
 
-Score **71/100**, based on these detected signals:
+Score **72/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -95,7 +93,7 @@ Score **71/100**, based on these detected signals:
 | popularity | 56.8 |
 | momentum | 1.4 |
 | maintenance | 100.0 |
-| documentation | 71.0 |
+| documentation | 72.0 |
 | accessibility | 19.0 |
 
 ---

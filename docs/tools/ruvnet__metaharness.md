@@ -12,17 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 771 |
-| Star velocity | 0.8/day (history basis, 5d span) |
+| Stars | 772 |
+| Star velocity | 0.8/day (history basis, 6d span) |
 | Health score | 52/100 |
 | Documentation | 69/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-06-13 |
-| Last push | 2026-12-06 (0 days ago) |
+| Last push | 2026-12-07 (0 days ago) |
 | Analyzed README | 34,096 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain)** — Superseded by huytieu/COG-second-brain: covers 100% of capabilities (6/6).
 
 ## What it solves
 
@@ -86,7 +88,7 @@ Score **69/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 57.7 |
+| popularity | 57.8 |
 | momentum | 0.7 |
 | maintenance | 100.0 |
 | documentation | 69.0 |

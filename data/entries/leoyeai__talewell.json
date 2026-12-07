@@ -26,8 +26,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 253,
-  "days_since_push": 65,
+  "age_days": 254,
+  "days_since_push": 66,
   "health_score": 47,
   "health_components": {
     "popularity": 54.8,
@@ -39,9 +39,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 58,
+    "days_span": 59,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 2.16,
+    "lifetime_stars_per_day": 2.15,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -131,17 +131,71 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:41+00:00",
+  "fetched_at": "2026-12-07T15:22:21+00:00",
   "categories": [
-    "failover-3",
+    "desktop-ui",
+    "failover-2",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by tigicion/dao-code: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 tigicion/dao-code 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "tigicion/dao-code",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "leoyeai/talewell",
+      "challenger": "tigicion/dao-code",
+      "incumbent_name": "LeoYeAI/talewell",
+      "challenger_name": "tigicion/dao-code",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "mcp-support",
+        "memory-context",
+        "skills-plugins"
+      ],
+      "star_ratio": 1.442,
+      "momentum_ratio": 3.4,
+      "setup_delta": 11,
+      "dominance": 0.73,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "1.44x the stars (789 vs 547)",
+        "3.40x the star velocity (0.2/day vs 0.0/day)",
+        "slightly heavier setup (+11 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "memory-context",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "multi-account-switching",
+          "multi-agent-orchestration",
+          "skills-plugins",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 47,
+        "challenger_health": 55,
+        "incumbent_setup_score": 23,
+        "challenger_setup_score": 34
+      }
+    }
   }
 }

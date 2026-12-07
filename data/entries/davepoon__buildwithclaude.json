@@ -6,9 +6,9 @@
   "url": "https://github.com/davepoon/buildwithclaude",
   "description": "A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to extend Claude Code, Claude Desktop, Agent SDK and OpenClaw",
   "homepage": "https://www.buildwithclaude.com",
-  "stars": 3835,
+  "stars": 3842,
   "forks": 830,
-  "open_issues": 33,
+  "open_issues": 25,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -26,29 +26,29 @@
     "subagents"
   ],
   "created_at": "2025-07-25T02:26:45Z",
-  "updated_at": "2026-12-06T13:26:11Z",
-  "pushed_at": "2026-12-05T13:52:07Z",
+  "updated_at": "2026-12-07T12:27:25Z",
+  "pushed_at": "2026-12-07T11:51:00Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 499,
+  "age_days": 500,
   "days_since_push": 0,
   "health_score": 57,
   "health_components": {
     "popularity": 71.7,
-    "momentum": 3.2,
+    "momentum": 3.6,
     "maintenance": 100.0,
     "documentation": 63.0,
     "accessibility": 50.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 19,
-    "days_span": 5,
-    "stars_per_day": 3.8,
-    "lifetime_stars_per_day": 7.69,
+    "stars_gained": 26,
+    "days_span": 6,
+    "stars_per_day": 4.33,
+    "lifetime_stars_per_day": 7.68,
     "basis": "history",
-    "is_fast_riser": false
+    "is_fast_riser": true
   },
   "analysis": {
     "full_name": "davepoon/buildwithclaude",
@@ -136,7 +136,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:09+00:00",
+  "fetched_at": "2026-12-07T15:21:41+00:00",
   "categories": [
     "failover-2"
   ],
@@ -163,14 +163,14 @@
         "notifications",
         "skills-plugins"
       ],
-      "star_ratio": 13.278,
-      "momentum_ratio": 14.421,
+      "star_ratio": 13.271,
+      "momentum_ratio": 12.912,
       "setup_delta": -27,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "13.28x the stars (50,920 vs 3,835)",
-        "14.42x the star velocity (54.8/day vs 3.8/day)",
+        "13.27x the stars (50,987 vs 3,842)",
+        "12.91x the star velocity (55.9/day vs 4.3/day)",
         "no harder to set up (23 vs 50 friction)"
       ],
       "reasons_zh": [],

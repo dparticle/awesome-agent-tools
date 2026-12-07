@@ -6,9 +6,9 @@
   "url": "https://github.com/career-ops-hq/career-ops",
   "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
   "homepage": "https://career-ops.org",
-  "stars": 86691,
-  "forks": 15837,
-  "open_issues": 596,
+  "stars": 87103,
+  "forks": 15900,
+  "open_issues": 616,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "resume"
   ],
   "created_at": "2026-04-04T18:21:18Z",
-  "updated_at": "2026-12-06T13:25:36Z",
-  "pushed_at": "2026-12-06T13:22:26Z",
+  "updated_at": "2026-12-07T15:14:40Z",
+  "pushed_at": "2026-12-07T15:17:43Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 245,
+  "age_days": 246,
   "days_since_push": 0,
   "health_score": 90,
   "health_components": {
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 747,
-    "days_span": 5,
-    "stars_per_day": 149.4,
-    "lifetime_stars_per_day": 353.84,
+    "stars_gained": 1159,
+    "days_span": 6,
+    "stars_per_day": 193.17,
+    "lifetime_stars_per_day": 354.08,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -157,10 +157,8 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:30:53+00:00",
+  "fetched_at": "2026-12-07T15:21:20+00:00",
   "categories": [
-    "desktop-ui",
-    "failover-3",
     "model-routing-2"
   ],
   "primary_category": "model-routing-2",
@@ -186,14 +184,14 @@
         "model-routing",
         "skills-plugins"
       ],
-      "star_ratio": 1.839,
-      "momentum_ratio": 1.248,
+      "star_ratio": 1.833,
+      "momentum_ratio": 1.008,
       "setup_delta": -20,
-      "dominance": 0.716,
+      "dominance": 0.689,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "1.84x the stars (159,444 vs 86,691)",
-        "1.25x the star velocity (186.4/day vs 149.4/day)",
+        "1.83x the stars (159,680 vs 87,103)",
+        "1.01x the star velocity (194.7/day vs 193.2/day)",
         "no harder to set up (23 vs 43 friction)"
       ],
       "reasons_zh": [],

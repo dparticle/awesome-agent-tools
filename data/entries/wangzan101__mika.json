@@ -6,9 +6,9 @@
   "url": "https://github.com/wangzan101/Mika",
   "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
   "homepage": "https://mikaphone.com",
-  "stars": 10860,
-  "forks": 2390,
-  "open_issues": 76,
+  "stars": 10947,
+  "forks": 2421,
+  "open_issues": 29,
   "language": "Kotlin",
   "license": "Apache-2.0",
   "topics": [
@@ -22,33 +22,33 @@
     "mobile-agent"
   ],
   "created_at": "2026-10-29T14:34:07Z",
-  "updated_at": "2026-12-06T13:27:40Z",
-  "pushed_at": "2026-12-05T12:24:43Z",
+  "updated_at": "2026-12-07T14:32:43Z",
+  "pushed_at": "2026-12-07T15:04:22Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 37,
-  "days_since_push": 1,
-  "health_score": 72,
+  "age_days": 39,
+  "days_since_push": 0,
+  "health_score": 73,
   "health_components": {
-    "popularity": 80.7,
-    "momentum": 47.8,
+    "popularity": 80.8,
+    "momentum": 51.9,
     "maintenance": 100.0,
     "documentation": 49.0,
     "accessibility": 80.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 287,
-    "days_span": 5,
-    "stars_per_day": 57.4,
-    "lifetime_stars_per_day": 293.51,
+    "stars_gained": 374,
+    "days_span": 6,
+    "stars_per_day": 62.33,
+    "lifetime_stars_per_day": 280.69,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "wangzan101/Mika",
-    "readme_chars": 21281,
+    "readme_chars": 21486,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -122,7 +122,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.282
+      "external_link_ratio": 0.279
     },
     "highlights": [
       "Automation: \"Do my daily check-ins in these shopping apps, and every day at 8 from now on\", \"Tell me when this drops by more than $50\"",
@@ -139,8 +139,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:30:34+00:00",
+  "fetched_at": "2026-12-07T15:20:58+00:00",
   "categories": [
+    "billing-3",
     "mobile"
   ],
   "primary_category": "mobile",

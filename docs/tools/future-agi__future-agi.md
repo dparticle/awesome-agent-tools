@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,315 |
-| Star velocity | 1.6/day (history basis, 5d span) |
+| Stars | 2,319 |
+| Star velocity | 2.0/day (history basis, 6d span) |
 | Health score | 60/100 |
 | Documentation | 75/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2026-04-23 |
-| Last push | 2026-12-06 (0 days ago) |
+| Last push | 2026-12-07 (0 days ago) |
 | Analyzed README | 36,808 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory)** — Superseded by rohitg00/agentmemory: covers 100% of capabilities (11/11).
@@ -108,7 +108,7 @@ Score **75/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 67.3 |
-| momentum | 1.3 |
+| momentum | 1.7 |
 | maintenance | 100.0 |
 | documentation | 75.0 |
 | accessibility | 77.0 |

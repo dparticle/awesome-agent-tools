@@ -34,16 +34,16 @@
   ],
   "created_at": "2025-12-18T19:47:38Z",
   "updated_at": "2026-12-06T05:31:54Z",
-  "pushed_at": "2026-12-05T21:40:00Z",
+  "pushed_at": "2026-12-07T13:39:35Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 352,
+  "age_days": 353,
   "days_since_push": 0,
   "health_score": 55,
   "health_components": {
     "popularity": 56.4,
-    "momentum": 0.5,
+    "momentum": 0.4,
     "maintenance": 100.0,
     "documentation": 75.0,
     "accessibility": 63.0
@@ -51,8 +51,8 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 3,
-    "days_span": 5,
-    "stars_per_day": 0.6,
+    "days_span": 6,
+    "stars_per_day": 0.5,
     "lifetime_stars_per_day": 1.87,
     "basis": "history",
     "is_fast_riser": false
@@ -143,7 +143,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:37+00:00",
+  "fetched_at": "2026-12-07T15:22:16+00:00",
   "categories": [
     "sessions-memory"
   ],

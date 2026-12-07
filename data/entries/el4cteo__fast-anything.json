@@ -5,10 +5,10 @@
   "owner": "EL4CTEO",
   "url": "https://github.com/EL4CTEO/fast-anything",
   "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
-  "homepage": "https://www.npmjs.com/package/@el4cteo/fast-anything",
-  "stars": 6758,
-  "forks": 530,
-  "open_issues": 4,
+  "homepage": "https://fastanything.com",
+  "stars": 6921,
+  "forks": 546,
+  "open_issues": 1,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -34,45 +34,47 @@
     "typescript"
   ],
   "created_at": "2026-11-21T14:40:27Z",
-  "updated_at": "2026-12-06T13:24:46Z",
-  "pushed_at": "2026-12-05T14:09:36Z",
+  "updated_at": "2026-12-07T15:18:07Z",
+  "pushed_at": "2026-12-07T15:00:17Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 14,
+  "age_days": 16,
   "days_since_push": 0,
   "health_score": 83,
   "health_components": {
-    "popularity": 76.6,
+    "popularity": 76.8,
     "momentum": 100.0,
     "maintenance": 100.0,
-    "documentation": 37.0,
-    "accessibility": 96.0
+    "documentation": 38.0,
+    "accessibility": 97.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1447,
-    "days_span": 5,
-    "stars_per_day": 289.4,
-    "lifetime_stars_per_day": 482.71,
+    "stars_gained": 1610,
+    "days_span": 6,
+    "stars_per_day": 268.33,
+    "lifetime_stars_per_day": 432.56,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "EL4CTEO/fast-anything",
-    "readme_chars": 9243,
+    "readme_chars": 10588,
     "capabilities": [
       "mobile-access",
       "skills-plugins",
       "agent-runtime",
       "mcp-support",
+      "gui-desktop",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "mobile-access": "functions that take plain data (numbers, strings, lists, maps, arrays).",
+      "mobile-access": "ommand links explicit Rust device code into a CUDA kernel wrapper, and cuda-trace records GPU activity with Nsight Systems.",
       "skills-plugins": "mport gfxinfo, perfetto, simpleperf, json) go in the report in their own section.",
       "agent-runtime": "Don't rewrite it in Rust.",
       "mcp-support": "ude Code: /plugin marketplace add EL4CTEO/fast-anything, then /plugin install fast-anything@fast-anything",
+      "gui-desktop": "guages aren't coming: docs/LANGUAGES.md.",
       "cross-agent-support": "Mentions Claude Code, Codex"
     },
     "capability_hits": {
@@ -80,28 +82,34 @@
       "skills-plugins": 2,
       "agent-runtime": 1,
       "mcp-support": 3,
+      "gui-desktop": 1,
       "cross-agent-support": 2
     },
     "friction": {
       "level": "turnkey",
-      "score": 16,
+      "score": 15,
       "out_of_the_box": true,
       "non_programmer_friendly": false,
       "easy_signals": [
         "cargo install"
       ],
       "hard_signals": [],
-      "config_signals": [],
-      "friendliness_signals": [],
+      "config_signals": [
+        "database dependency"
+      ],
+      "friendliness_signals": [
+        "GUI application"
+      ],
       "platforms": [
+        "macOS",
         "Windows",
         "Linux",
         "Android"
       ],
-      "note_en": "Turnkey. install via cargo install",
-      "note_zh": "开箱即用。可通过 cargo install 安装"
+      "note_en": "Turnkey. install via cargo install; configure database dependency; GUI application",
+      "note_zh": "开箱即用。可通过 cargo install 安装；需配置 database dependency；GUI application"
     },
-    "doc_score": 37,
+    "doc_score": 38,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
@@ -123,7 +131,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.108
+      "external_link_ratio": 0.094
     },
     "highlights": [
       "Every port is replayed against up to 500 real calls, plus edge cases (NaN, ±infinity, -0.0, empty, non-ASCII, bigger inputs) answered by the original.",
@@ -139,9 +147,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:30:40+00:00",
+  "fetched_at": "2026-12-07T15:21:05+00:00",
   "categories": [
-    "failover-3",
+    "desktop-ui",
+    "failover-2",
     "mobile"
   ],
   "primary_category": "mobile",

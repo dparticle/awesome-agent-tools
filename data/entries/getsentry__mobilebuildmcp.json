@@ -6,9 +6,9 @@
   "url": "https://github.com/getsentry/MobileBuildMCP",
   "description": "A Model Context Protocol (MCP) server and CLI that provides tools for agent use when working on iOS and macOS projects.",
   "homepage": "",
-  "stars": 6630,
+  "stars": 6631,
   "forks": 331,
-  "open_issues": 21,
+  "open_issues": 22,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -21,27 +21,27 @@
     "xcodebuild"
   ],
   "created_at": "2025-03-09T17:31:18Z",
-  "updated_at": "2026-12-06T08:59:55Z",
-  "pushed_at": "2026-12-01T05:13:22Z",
+  "updated_at": "2026-12-07T02:15:17Z",
+  "pushed_at": "2026-12-07T06:32:06Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 636,
-  "days_since_push": 5,
+  "age_days": 637,
+  "days_since_push": 0,
   "health_score": 62,
   "health_components": {
     "popularity": 76.4,
-    "momentum": 2.3,
+    "momentum": 2.1,
     "maintenance": 100.0,
     "documentation": 48.0,
     "accessibility": 100.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 14,
-    "days_span": 5,
-    "stars_per_day": 2.8,
-    "lifetime_stars_per_day": 10.42,
+    "stars_gained": 15,
+    "days_span": 6,
+    "stars_per_day": 2.5,
+    "lifetime_stars_per_day": 10.41,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -126,11 +126,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:05+00:00",
+  "fetched_at": "2026-12-07T15:21:36+00:00",
   "categories": [
-    "mcp"
+    "sessions-memory"
   ],
-  "primary_category": "mcp",
+  "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "active",
     "note_en": "",

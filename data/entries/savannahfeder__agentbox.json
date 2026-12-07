@@ -6,7 +6,7 @@
   "url": "https://github.com/savannahfeder/agentbox",
   "description": "A desktop GUI for running dozens of Claude Code and Codex agents in parallel, each in its own git worktree. Answer them like email, or use the board view. Free, open source, on the plan you already pay for.",
   "homepage": "https://agentbox.ac",
-  "stars": 484,
+  "stars": 486,
   "forks": 50,
   "open_issues": 18,
   "language": "TypeScript",
@@ -34,27 +34,27 @@
     "worktree-manager"
   ],
   "created_at": "2026-09-28T02:35:07Z",
-  "updated_at": "2026-12-05T13:17:58Z",
-  "pushed_at": "2026-12-05T01:10:23Z",
+  "updated_at": "2026-12-07T06:32:44Z",
+  "pushed_at": "2026-12-07T15:11:04Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 69,
-  "days_since_push": 1,
+  "age_days": 70,
+  "days_since_push": 0,
   "health_score": 50,
   "health_components": {
     "popularity": 53.7,
-    "momentum": 0.7,
+    "momentum": 0.8,
     "maintenance": 100.0,
     "documentation": 38.0,
     "accessibility": 73.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 4,
-    "days_span": 5,
-    "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 7.01,
+    "stars_gained": 6,
+    "days_span": 6,
+    "stars_per_day": 1.0,
+    "lifetime_stars_per_day": 6.94,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -158,8 +158,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:47+00:00",
+  "fetched_at": "2026-12-07T15:22:27+00:00",
   "categories": [
+    "desktop-ui",
     "mobile",
     "parallelism"
   ],
@@ -189,14 +190,14 @@
         "remote-control",
         "worktree-isolation"
       ],
-      "star_ratio": 56.295,
-      "momentum_ratio": 165.25,
+      "star_ratio": 56.358,
+      "momentum_ratio": 134.0,
       "setup_delta": -3,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "56.30x the stars (27,247 vs 484)",
-        "165.25x the star velocity (132.2/day vs 0.8/day)",
+        "56.36x the stars (27,390 vs 486)",
+        "134.00x the star velocity (134.0/day vs 1.0/day)",
         "no harder to set up (24 vs 27 friction)"
       ],
       "reasons_zh": [],

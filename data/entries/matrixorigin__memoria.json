@@ -8,7 +8,7 @@
   "homepage": "https://thememoria.ai/",
   "stars": 631,
   "forks": 80,
-  "open_issues": 54,
+  "open_issues": 36,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -20,27 +20,27 @@
     "storage"
   ],
   "created_at": "2026-03-09T23:44:24Z",
-  "updated_at": "2026-11-22T10:57:59Z",
-  "pushed_at": "2026-11-26T03:35:41Z",
+  "updated_at": "2026-12-06T18:39:39Z",
+  "pushed_at": "2026-12-07T09:53:03Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 271,
-  "days_since_push": 10,
-  "health_score": 49,
+  "age_days": 272,
+  "days_since_push": 0,
+  "health_score": 51,
   "health_components": {
     "popularity": 56.0,
     "momentum": 0.0,
-    "maintenance": 92.0,
+    "maintenance": 100.0,
     "documentation": 68.0,
     "accessibility": 37.0
   },
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 5,
+    "days_span": 6,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 2.33,
+    "lifetime_stars_per_day": 2.32,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -139,9 +139,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:38+00:00",
+  "fetched_at": "2026-12-07T15:22:17+00:00",
   "categories": [
-    "isolation",
+    "sessions-memory",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",
@@ -168,14 +168,14 @@
         "self-hosted",
         "worktree-isolation"
       ],
-      "star_ratio": 503.021,
-      "momentum_ratio": 11636.0,
+      "star_ratio": 504.044,
+      "momentum_ratio": 11850.0,
       "setup_delta": -6,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "503.02x the stars (317,406 vs 631)",
-        "11636.00x the star velocity (581.8/day vs 0.0/day)",
+        "504.04x the stars (318,052 vs 631)",
+        "11850.00x the star velocity (592.5/day vs 0.0/day)",
         "no harder to set up (57 vs 63 friction)"
       ],
       "reasons_zh": [],
@@ -206,7 +206,7 @@
           "skills-plugins",
           "worktree-isolation"
         ],
-        "incumbent_health": 49,
+        "incumbent_health": 51,
         "challenger_health": 89,
         "incumbent_setup_score": 63,
         "challenger_setup_score": 57

@@ -2,7 +2,7 @@
 
 # rasonyang/ai-native-callcenter
 
-> An open-source call center where the AI is the default answer, not an add-on.
+> An open-source call center where a voice model answers inbound calls, transfers them to human agents when needed, and runs outbound campaigns.
 
 [Repository](https://github.com/rasonyang/ai-native-callcenter) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 911 |
-| Star velocity | 4.0/day (history basis, 5d span) |
+| Stars | 929 |
+| Star velocity | 6.3/day (history basis, 6d span) |
 | Health score | 52/100 |
 | Documentation | 44/100 |
 | Tier | 🔹 Notable |
@@ -21,16 +21,20 @@
 | License | Apache-2.0 |
 | Language | Go |
 | Created | 2026-08-11 |
-| Last push | 2026-12-06 (0 days ago) |
-| Analyzed README | 8,208 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-07 (0 days ago) |
+| Analyzed README | 8,613 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Model / provider routing
 
-### GUI / desktop app
+> n a phase is left to the model.
 
-> e where real agents are waiting,
+### Agent runtime
+
+> teway that speaks the OpenAI Realtime protocol.
+
+### GUI / desktop app
 
 ### Cross-agent support
 
@@ -67,8 +71,8 @@ Score **44/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 59.2 |
-| momentum | 3.3 |
+| popularity | 59.4 |
+| momentum | 5.3 |
 | maintenance | 100.0 |
 | documentation | 44.0 |
 | accessibility | 63.0 |

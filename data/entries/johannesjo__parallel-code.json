@@ -6,9 +6,9 @@
   "url": "https://github.com/johannesjo/parallel-code",
   "description": "Run Claude Code, Codex, Copilot and other agent CLIs in parallel worktrees, then check what each one did before you merge.",
   "homepage": "https://parallelcode.app",
-  "stars": 1118,
+  "stars": 1119,
   "forks": 154,
-  "open_issues": 57,
+  "open_issues": 58,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -24,12 +24,12 @@
     "terminal"
   ],
   "created_at": "2026-02-18T09:53:27Z",
-  "updated_at": "2026-12-05T21:19:28Z",
-  "pushed_at": "2026-12-06T09:39:36Z",
+  "updated_at": "2026-12-07T14:17:51Z",
+  "pushed_at": "2026-12-07T12:39:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 291,
+  "age_days": 292,
   "days_since_push": 0,
   "health_score": 55,
   "health_components": {
@@ -41,10 +41,10 @@
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 5,
-    "days_span": 5,
+    "stars_gained": 6,
+    "days_span": 6,
     "stars_per_day": 1.0,
-    "lifetime_stars_per_day": 3.84,
+    "lifetime_stars_per_day": 3.83,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -149,8 +149,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:25+00:00",
+  "fetched_at": "2026-12-07T15:22:01+00:00",
   "categories": [
+    "desktop-ui",
     "mobile"
   ],
   "primary_category": "mobile",
@@ -178,14 +179,14 @@
         "remote-control",
         "worktree-isolation"
       ],
-      "star_ratio": 2.356,
-      "momentum_ratio": 11.2,
+      "star_ratio": 2.365,
+      "momentum_ratio": 11.33,
       "setup_delta": -24,
-      "dominance": 0.945,
+      "dominance": 0.946,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "2.36x the stars (2,634 vs 1,118)",
-        "11.20x the star velocity (11.2/day vs 1.0/day)",
+        "2.36x the stars (2,646 vs 1,119)",
+        "11.33x the star velocity (11.3/day vs 1.0/day)",
         "no harder to set up (9 vs 33 friction)"
       ],
       "reasons_zh": [],

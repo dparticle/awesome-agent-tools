@@ -4,11 +4,11 @@
   "name": "OmniRoute",
   "owner": "cheaper-inference",
   "url": "https://github.com/cheaper-inference/OmniRoute",
-  "description": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 412 providers and 1,430+ models, with smart routing, quota-aware fallback, caching and token compression. Works with Claude Code, Codex, Cursor, Cline and Copilot. Created by Diego Souza.",
+  "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
   "homepage": "https://omniroute.online",
-  "stars": 92522,
-  "forks": 14576,
-  "open_issues": 1141,
+  "stars": 92750,
+  "forks": 14635,
+  "open_issues": 1153,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "token-saver"
   ],
   "created_at": "2026-02-13T12:38:31Z",
-  "updated_at": "2026-12-06T13:26:54Z",
-  "pushed_at": "2026-12-06T13:23:25Z",
+  "updated_at": "2026-12-07T15:12:49Z",
+  "pushed_at": "2026-12-07T15:09:28Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "release/v3.8.56",
-  "age_days": 296,
+  "age_days": 297,
   "days_since_push": 0,
   "health_score": 93,
   "health_components": {
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 92522,
-    "days_span": 296,
-    "stars_per_day": 312.57,
-    "lifetime_stars_per_day": 312.57,
+    "stars_gained": 92750,
+    "days_span": 297,
+    "stars_per_day": 312.29,
+    "lifetime_stars_per_day": 312.29,
     "basis": "lifetime",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "cheaper-inference/OmniRoute",
-    "readme_chars": 224518,
+    "readme_chars": 227192,
     "capabilities": [
       "quota-management",
       "auto-failover",
@@ -88,7 +88,7 @@
       "multi-agent-orchestration": "overy filters, per-key model pinning, the Nadir router and the LLMLingua compression sidecar.",
       "worktree-isolation": "th The smallest reliable development loop for a PR docs/ops/CONTRIBUTIONGOLDENPATH.md",
       "model-routing": "ns also need a signed-in Copilot plan.",
-      "api-gateway": "ps with an invite code get $50 more (checked 2026-11-28; free server, expect higher latency — best for testing, not production).",
+      "api-gateway": "# OmniRoute — The Free AI Gateway",
       "billing-metering": "ded and reported docs/guides/COSTTRACKING.md",
       "usage-analytics": "lures are classified before retry decisions docs/OMNIROUTEPROVIDERFAILOVER.md",
       "memory-context": "r declarative bash-output compaction.",
@@ -108,7 +108,7 @@
       "multi-agent-orchestration": 1,
       "worktree-isolation": 1,
       "model-routing": 3,
-      "api-gateway": 2,
+      "api-gateway": 3,
       "billing-metering": 1,
       "usage-analytics": 1,
       "memory-context": 2,
@@ -193,7 +193,7 @@
       "Crush",
       "Droid"
     ],
-    "summary_en": "Created by Diego Souza",
+    "summary_en": "~11.8B\\* free tokens a month.",
     "summary_zh": "",
     "install_hint": "curl http://localhost:20128/v1/chat/completions \\",
     "source": "raw:HEAD/README.md",
@@ -204,7 +204,7 @@
         "self-describes as a curated list",
         "self-describes as a maintained list"
       ],
-      "external_link_ratio": 0.419
+      "external_link_ratio": 0.44
     },
     "highlights": [
       "MCP over HTTP starts disabled. Turn it on with omniroute mcp enable --transport streamable-http or from the dashboard's Endpoints page. One HTTP transport is active at a time: streamable-ht…",
@@ -221,13 +221,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:30:53+00:00",
+  "fetched_at": "2026-12-07T15:21:20+00:00",
   "categories": [
     "billing-3",
-    "mcp",
-    "mobile"
+    "desktop-ui",
+    "model-routing-2"
   ],
-  "primary_category": "mobile",
+  "primary_category": "model-routing-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -12,23 +12,23 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,914 |
-| Star velocity | 31.0/day (history basis, 5d span) |
+| Stars | 5,949 |
+| Star velocity | 31.7/day (history basis, 6d span) |
 | Health score | 70/100 |
-| Documentation | 65/100 |
+| Documentation | 66/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Swift |
 | Created | 2026-10-11 |
-| Last push | 2026-12-06 (0 days ago) |
-| Analyzed README | 24,330 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-07 (0 days ago) |
+| Analyzed README | 25,642 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Mobile access
 
-> d · docs/note4-bluetooth.md.
+> **Run a task:** type a goal (*"Open Settings and go to Wi-Fi"*) and tap **Start** (also triggerable via Siri, Shortcuts, widgets, or Control Center).
 
 ### Model / provider routing
 
@@ -59,7 +59,7 @@
 
 ## Documentation quality
 
-Score **65/100**, based on these detected signals:
+Score **66/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -78,10 +78,10 @@ Score **65/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 75.4 |
-| momentum | 25.8 |
+| popularity | 75.5 |
+| momentum | 26.4 |
 | maintenance | 100.0 |
-| documentation | 65.0 |
+| documentation | 66.0 |
 | accessibility | 100.0 |
 
 ---

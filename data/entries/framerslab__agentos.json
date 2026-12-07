@@ -6,9 +6,9 @@
   "url": "https://github.com/framerslab/agentos",
   "description": "Open-source TypeScript AI agent framework. Agents with long-term cognitive memory, multi-agent orchestration, runtime tool forging, RAG, guardrails and voice, across 14 LLM providers through one API.",
   "homepage": "https://docs.agentos.sh",
-  "stars": 693,
+  "stars": 695,
   "forks": 102,
-  "open_issues": 12,
+  "open_issues": 16,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,25 +34,25 @@
     "voice-ai"
   ],
   "created_at": "2025-10-28T04:35:14Z",
-  "updated_at": "2026-12-05T18:00:06Z",
-  "pushed_at": "2026-12-06T13:22:05Z",
+  "updated_at": "2026-12-07T04:26:17Z",
+  "pushed_at": "2026-12-07T11:12:09Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 404,
+  "age_days": 405,
   "days_since_push": 0,
   "health_score": 50,
   "health_components": {
     "popularity": 56.8,
     "momentum": 1.4,
     "maintenance": 100.0,
-    "documentation": 71.0,
+    "documentation": 72.0,
     "accessibility": 19.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 693,
-    "days_span": 404,
+    "stars_gained": 695,
+    "days_span": 405,
     "stars_per_day": 1.72,
     "lifetime_stars_per_day": 1.72,
     "basis": "lifetime",
@@ -60,7 +60,7 @@
   },
   "analysis": {
     "full_name": "framerslab/agentos",
-    "readme_chars": 28516,
+    "readme_chars": 38530,
     "capabilities": [
       "multi-agent-orchestration",
       "model-routing",
@@ -72,20 +72,20 @@
       "voice-input"
     ],
     "capability_evidence": {
-      "multi-agent-orchestration": "# AgentOS · TypeScript AI Agent Framework",
-      "model-routing": "ation authoring APIs over one graph runtime.",
-      "billing-metering": "d fail over to the next when one is revoked, unpaid or throttled (Key rotation).",
-      "session-persistence": "restores; what stays your duty.",
-      "memory-context": "multi-agent teams built from agent() members, with HITL approval gates, run limits, structured output, provenance and, on the hierarchical strategy, specialists spawned at runtime.",
-      "skills-plugins": "ieval-induced forgetting, reconsolidation and source-confidence decay.",
+      "multi-agent-orchestration": "ty vector that shapes the prompt and scales memory encoding.",
+      "model-routing": "lacks a capability the call needs is skipped.",
+      "billing-metering": "",
+      "session-persistence": "missions, plus personality-driven routing.",
+      "memory-context": "ebate, review-loop, hierarchical, graph and panel teams, with human approval gates and specialists a manager spawns at runtime.",
+      "skills-plugins": "alists a manager spawns at runtime.",
       "agent-runtime": "ovider Provider interface, acceptance checklist, sponsorship and disclosure",
       "voice-input": "ugh partner startup programs, sponsorship, or a provider integration."
     },
     "capability_hits": {
-      "multi-agent-orchestration": 4,
-      "model-routing": 1,
+      "multi-agent-orchestration": 3,
+      "model-routing": 2,
       "billing-metering": 1,
-      "session-persistence": 2,
+      "session-persistence": 4,
       "memory-context": 2,
       "skills-plugins": 1,
       "agent-runtime": 1,
@@ -114,7 +114,7 @@
       "note_en": "Involved setup. needs git clone (build from source), pnpm install/build; configure API key configuration, database dependency",
       "note_zh": "配置较重。需要 git clone (build from source)、pnpm install/build；需配置 API key configuration、database dependency"
     },
-    "doc_score": 71,
+    "doc_score": 72,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -132,7 +132,7 @@
     "agents": [
       "Gemini CLI"
     ],
-    "summary_en": "Agents that remember, forge their own tools, and survive long-running sessions.",
+    "summary_en": "AgentOS is an open-source TypeScript AI agent framework for building agents that remember, adapt, work in multi-agent teams, and write their own tools.",
     "summary_zh": "",
     "install_hint": "npm install @framers/agentos",
     "source": "raw:HEAD/README.md",
@@ -140,13 +140,12 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 2.49
+      "external_link_ratio": 2.44
     },
     "highlights": [
-      "Top open-source memory benchmarks: 85.6% on LongMemEval-S at $0.0090/correct (gpt-4o and gpt-5-mini readers, routed per question type), and 70.2% on LongMemEval-M, the only open-source libr…",
-      "Optional HEXACO personality, 7 orchestration strategies, guardrails, and voice across 13 LLM providers; 100+ extensions and 88 skills ship as separate packages with registries that load the…",
-      "workflow() / AgentGraph / mission(): three orchestration authoring APIs over one graph runtime.",
-      "Persistent cognitive memory with Ebbinghaus decay and 8 neuroscience-backed mechanisms, among them retrieval-induced forgetting, reconsolidation and source-confidence decay."
+      "Everything around the model. Optional HEXACO personality, guardrails, RAG, voice and telephony, 37 channel packs in the extension catalog; 100+ extensions and 88 skills ship as separate pac…",
+      "Memory that lasts. Persistent cognitive memory with Ebbinghaus decay and 8 neuroscience-backed mechanisms, among them retrieval-induced forgetting, reconsolidation and source-confidence dec…",
+      "Teams of agents. agency() runs sequential, parallel, debate, review-loop, hierarchical, graph and panel teams, with human approval gates and specialists a manager spawns at runtime."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -157,10 +156,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:36+00:00",
+  "fetched_at": "2026-12-07T15:22:14+00:00",
   "categories": [
+    "billing-3",
     "failover-2",
-    "failover-3",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",

@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,251 |
-| Star velocity | 10.0/day (history basis, 5d span) |
-| Health score | 61/100 |
+| Stars | 1,256 |
+| Star velocity | 9.2/day (history basis, 6d span) |
+| Health score | 60/100 |
 | Documentation | 80/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-02-13 |
-| Last push | 2026-12-06 (0 days ago) |
-| Analyzed README | 80,574 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-07 (0 days ago) |
+| Analyzed README | 81,577 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -48,7 +48,7 @@
 
 ### Billing & metering
 
-> lash, DeepSeek V4 Flash, GPT-OSS 20B, Mistral Large 3
+> .2, Qwen3 4B, Llama 3.2 1B Instruct, Rocinante XL 16B
 
 ### Skills & plugins
 
@@ -111,8 +111,8 @@ Score **80/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 61.9 |
-| momentum | 8.3 |
+| popularity | 62.0 |
+| momentum | 7.6 |
 | maintenance | 100.0 |
 | documentation | 80.0 |
 | accessibility | 70.0 |

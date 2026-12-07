@@ -6,7 +6,7 @@
   "url": "https://github.com/AgentOps-AI/agentops",
   "description": "Python SDK for AI agent monitoring, LLM cost tracking, benchmarking, and more. Integrates with most LLMs and agent frameworks including CrewAI, Agno, OpenAI Agents SDK, Langchain, Autogen, AG2, and CamelAI",
   "homepage": "https://agentops.ai",
-  "stars": 5990,
+  "stars": 5994,
   "forks": 667,
   "open_issues": 209,
   "language": "Python",
@@ -31,26 +31,26 @@
     "openai-agents"
   ],
   "created_at": "2023-08-15T23:26:23Z",
-  "updated_at": "2026-12-05T17:17:53Z",
+  "updated_at": "2026-12-07T12:08:44Z",
   "pushed_at": "2026-06-25T08:25:03Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1208,
-  "days_since_push": 164,
+  "age_days": 1209,
+  "days_since_push": 165,
   "health_score": 51,
   "health_components": {
-    "popularity": 75.5,
-    "momentum": 1.5,
+    "popularity": 75.6,
+    "momentum": 1.8,
     "maintenance": 55.0,
     "documentation": 53.0,
     "accessibility": 81.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 9,
-    "days_span": 5,
-    "stars_per_day": 1.8,
+    "stars_gained": 13,
+    "days_span": 6,
+    "stars_per_day": 2.17,
     "lifetime_stars_per_day": 4.96,
     "basis": "history",
     "is_fast_riser": false
@@ -129,7 +129,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:05+00:00",
+  "fetched_at": "2026-12-07T15:21:36+00:00",
   "categories": [
     "teams-self-hosting"
   ],

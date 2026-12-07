@@ -6,8 +6,8 @@
   "url": "https://github.com/umutxyp/Seo-Promt-Master",
   "description": "Open-source SEO & GEO audit: a zero-dependency CLI (npx), an agent skill for Claude Code, Cursor, Codex, Gemini & Copilot, 47 SEO prompts and a cited Google/Bing/AI-search knowledge base. Checks robots.txt, sitemaps, canonicals, hreflang, structured data, Core Web Vitals and AI crawlers — then fixes them.",
   "homepage": "https://codeshare.me",
-  "stars": 606,
-  "forks": 322,
+  "stars": 610,
+  "forks": 323,
   "open_issues": 0,
   "language": "JavaScript",
   "license": "MIT",
@@ -34,26 +34,26 @@
     "technical-seo"
   ],
   "created_at": "2022-03-18T13:08:50Z",
-  "updated_at": "2026-12-05T21:56:31Z",
+  "updated_at": "2026-12-07T09:57:42Z",
   "pushed_at": "2026-11-21T13:02:37Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1724,
-  "days_since_push": 15,
-  "health_score": 52,
+  "age_days": 1725,
+  "days_since_push": 16,
+  "health_score": 53,
   "health_components": {
-    "popularity": 55.6,
-    "momentum": 0.2,
+    "popularity": 55.7,
+    "momentum": 0.7,
     "maintenance": 92.0,
     "documentation": 61.0,
     "accessibility": 72.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
-    "days_span": 5,
-    "stars_per_day": 0.2,
+    "stars_gained": 5,
+    "days_span": 6,
+    "stars_per_day": 0.83,
     "lifetime_stars_per_day": 0.35,
     "basis": "history",
     "is_fast_riser": false
@@ -148,7 +148,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:39+00:00",
+  "fetched_at": "2026-12-07T15:22:17+00:00",
   "categories": [
     "desktop-ui",
     "sessions-memory"

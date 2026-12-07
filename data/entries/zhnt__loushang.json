@@ -35,16 +35,16 @@
   ],
   "created_at": "2026-05-29T17:25:11Z",
   "updated_at": "2026-12-06T02:26:47Z",
-  "pushed_at": "2026-12-06T13:20:15Z",
+  "pushed_at": "2026-12-07T15:14:43Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 190,
+  "age_days": 191,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
     "popularity": 66.5,
-    "momentum": 0.2,
+    "momentum": 0.1,
     "maintenance": 100.0,
     "documentation": 47.0,
     "accessibility": 54.0
@@ -52,9 +52,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 1,
-    "days_span": 5,
-    "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 11.1,
+    "days_span": 6,
+    "stars_per_day": 0.17,
+    "lifetime_stars_per_day": 11.04,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -122,7 +122,9 @@
       "signals": [],
       "external_link_ratio": 0.0
     },
-    "highlights": [],
+    "highlights": [
+      "loushang code: a coding-focused CLI and terminal workbench."
+    ],
     "summary_zh_native": "Loushang 是一个把复杂工作变成可运行流程的智能工作系统。",
     "highlights_zh": [
       "会话：可恢复、可分叉、可导出、可检查的 coding 对话与执行记录。",
@@ -137,11 +139,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:15+00:00",
+  "fetched_at": "2026-12-07T15:21:48+00:00",
   "categories": [
-    "sessions-memory"
+    "model-routing-2"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "model-routing-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

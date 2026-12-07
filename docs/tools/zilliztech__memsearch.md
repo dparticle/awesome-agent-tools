@@ -2,7 +2,7 @@
 
 # zilliztech/memsearch
 
-> Antigravity support — automatic memory capture with Hydrogen Low summaries, progressive recall, and optional background maintenance.
+> Antigravity and Pi support — automatic memory capture, progressive recall, and optional background maintenance.
 
 [Repository](https://github.com/zilliztech/memsearch) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 3,006 |
-| Star velocity | 6.2/day (history basis, 5d span) |
+| Stars | 3,013 |
+| Star velocity | 6.3/day (history basis, 6d span) |
 | Health score | 57/100 |
 | Documentation | 69/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Python |
 | Created | 2026-02-09 |
-| Last push | 2026-12-03 (3 days ago) |
-| Analyzed README | 31,308 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-07 (0 days ago) |
+| Analyzed README | 32,187 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (7/7).
 
@@ -30,15 +30,15 @@
 
 ### Model / provider routing
 
-> nd they are **off by default**.
+> sed, and they are off by default.
 
 ### Memory & context
 
-> tigravity, DeepSeek Harness, OpenClaw, OpenCode, and WorkBuddy.
+> avity, DeepSeek Harness, OpenClaw, OpenCode, Pi, and WorkBuddy.
 
 ### Skills & plugins
 
-> ss Claude Code, Codex, Antigravity, DeepSeek Harness, OpenClaw, OpenCode, and WorkBuddy.
+> laude Code, Codex, Antigravity, DeepSeek Harness, OpenClaw, OpenCode, Pi, and WorkBuddy.
 
 ### Agent runtime
 
@@ -90,7 +90,7 @@ Score **69/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 69.6 |
-| momentum | 5.2 |
+| momentum | 5.3 |
 | maintenance | 100.0 |
 | documentation | 69.0 |
 | accessibility | 45.0 |

@@ -2,7 +2,7 @@
 
 # cheaper-inference/OmniRoute
 
-> Created by Diego Souza
+> ~11.8B\* free tokens a month.
 
 [Repository](https://github.com/cheaper-inference/OmniRoute) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 92,522 |
-| Star velocity | 312.6/day (lifetime basis, 296d span) |
+| Stars | 92,750 |
+| Star velocity | 312.3/day (lifetime basis, 297d span) |
 | Health score | 93/100 |
 | Documentation | 84/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-02-13 |
-| Last push | 2026-12-06 (0 days ago) |
-| Analyzed README | 224,518 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-07 (0 days ago) |
+| Analyzed README | 227,192 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -52,7 +52,7 @@
 
 ### API gateway / proxy
 
-> ps with an invite code get $50 more (checked 2026-11-28; free server, expect higher latency — best for testing, not production).
+> # OmniRoute — The Free AI Gateway
 
 ### Billing & metering
 

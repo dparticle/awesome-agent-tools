@@ -12,17 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 18,441 |
-| Star velocity | 23.6/day (history basis, 5d span) |
-| Health score | 60/100 |
+| Stars | 18,486 |
+| Star velocity | 27.2/day (history basis, 6d span) |
+| Health score | 61/100 |
 | Documentation | 68/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2026-08-13 |
-| Last push | 2026-10-01 (65 days ago) |
+| Last push | 2026-10-01 (66 days ago) |
 | Analyzed README | 17,747 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)** — Superseded by msitarzewski/agency-agents: covers 100% of capabilities (6/6).
 
 ## What it solves
 
@@ -80,7 +82,7 @@ Score **68/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 85.3 |
-| momentum | 19.7 |
+| momentum | 22.6 |
 | maintenance | 78.0 |
 | documentation | 68.0 |
 | accessibility | 44.0 |

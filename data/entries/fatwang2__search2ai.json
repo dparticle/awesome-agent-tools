@@ -6,9 +6,9 @@
   "url": "https://github.com/fatwang2/search2ai",
   "description": "Self-hosted search gateway for AI agents. Unified search, news and page extraction with provider fallback. REST API, MCP server and TypeScript library.",
   "homepage": "https://s1.dev/open-source/search2ai",
-  "stars": 1291,
+  "stars": 1292,
   "forks": 202,
-  "open_issues": 15,
+  "open_issues": 16,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -28,26 +28,26 @@
     "web-search"
   ],
   "created_at": "2023-12-18T02:02:46Z",
-  "updated_at": "2026-12-03T02:33:03Z",
+  "updated_at": "2026-12-07T03:25:39Z",
   "pushed_at": "2026-12-04T02:45:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1084,
-  "days_since_push": 2,
+  "age_days": 1085,
+  "days_since_push": 3,
   "health_score": 53,
   "health_components": {
     "popularity": 62.2,
-    "momentum": 0.3,
+    "momentum": 0.4,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 34.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
-    "days_span": 5,
-    "stars_per_day": 0.4,
+    "stars_gained": 3,
+    "days_span": 6,
+    "stars_per_day": 0.5,
     "lifetime_stars_per_day": 1.19,
     "basis": "history",
     "is_fast_riser": false
@@ -149,17 +149,76 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:22+00:00",
+  "fetched_at": "2026-12-07T15:21:57+00:00",
   "categories": [
-    "mcp",
-    "model-routing-2"
+    "model-routing-2",
+    "teams-self-hosting"
   ],
-  "primary_category": "mcp",
+  "primary_category": "teams-self-hosting",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "affaan-m/ECC",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "fatwang2/search2ai",
+      "challenger": "affaan-m/ecc",
+      "incumbent_name": "fatwang2/search2ai",
+      "challenger_name": "affaan-m/ECC",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "api-gateway",
+        "mcp-support",
+        "model-routing",
+        "parallel-execution",
+        "self-hosted"
+      ],
+      "star_ratio": 246.17,
+      "momentum_ratio": 1185.0,
+      "setup_delta": -9,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "246.17x the stars (318,052 vs 1,292)",
+        "1185.00x the star velocity (592.5/day vs 0.5/day)",
+        "no harder to set up (57 vs 66 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "api-gateway",
+          "mcp-support",
+          "model-routing",
+          "parallel-execution",
+          "self-hosted"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "parallel-execution",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 53,
+        "challenger_health": 89,
+        "incumbent_setup_score": 66,
+        "challenger_setup_score": 57
+      }
+    }
   }
 }

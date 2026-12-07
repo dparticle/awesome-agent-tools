@@ -8,7 +8,7 @@
   "homepage": "https://dev3.h0x91b.com/",
   "stars": 339,
   "forks": 47,
-  "open_issues": 55,
+  "open_issues": 57,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -33,8 +33,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 291,
-  "days_since_push": 1,
+  "age_days": 292,
+  "days_since_push": 2,
   "health_score": 55,
   "health_components": {
     "popularity": 50.6,
@@ -46,8 +46,8 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 2,
-    "days_span": 5,
-    "stars_per_day": 0.4,
+    "days_span": 6,
+    "stars_per_day": 0.33,
     "lifetime_stars_per_day": 1.16,
     "basis": "history",
     "is_fast_riser": false
@@ -178,13 +178,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:58+00:00",
+  "fetched_at": "2026-12-07T15:22:41+00:00",
   "categories": [
     "failover-2",
-    "isolation",
-    "mobile"
+    "mobile",
+    "parallelism"
   ],
-  "primary_category": "mobile",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 383 |
-| Star velocity | 1.6/day (lifetime basis, 244d span) |
+| Stars | 435 |
+| Star velocity | 1.8/day (lifetime basis, 245d span) |
 | Health score | 51/100 |
 | Documentation | 55/100 |
 | Tier | 🔹 Notable |
@@ -75,8 +75,8 @@ Score **55/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 51.7 |
-| momentum | 1.3 |
+| popularity | 52.8 |
+| momentum | 1.5 |
 | maintenance | 100.0 |
 | documentation | 55.0 |
 | accessibility | 63.0 |

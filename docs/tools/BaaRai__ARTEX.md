@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 33,145 |
-| Star velocity | 938.4/day (history basis, 5d span) |
+| Stars | 33,913 |
+| Star velocity | 910.0/day (history basis, 6d span) |
 | Health score | 84/100 |
 | Documentation | 73/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | AGPL-3.0 |
 | Language | Go |
 | Created | 2026-10-08 |
-| Last push | 2026-12-06 (0 days ago) |
-| Analyzed README | 64,396 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-07 (0 days ago) |
+| Analyzed README | 64,317 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -38,7 +38,7 @@
 
 ### Model / provider routing
 
-> *LLM**: export ANTHROPICAPIKEY=sk-...
+> model list and the connection test only reach public addresses; to test a local server, add its exact host:port to ARTEXLLMPRIVATEENDPOINTS (comma-separated, for example host.docker.internal:11434).
 
 ### API gateway / proxy
 
@@ -48,7 +48,7 @@
 
 ### Skills & plugins
 
-> rst image is published, download
+> stack without a git checkout:
 
 ### MCP support
 
@@ -106,7 +106,7 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 90.4 |
+| popularity | 90.6 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 73.0 |

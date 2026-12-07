@@ -6,9 +6,9 @@
   "url": "https://github.com/callstack/agent-device",
   "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud.",
   "homepage": "https://agent-device.dev",
-  "stars": 5644,
-  "forks": 445,
-  "open_issues": 164,
+  "stars": 5654,
+  "forks": 447,
+  "open_issues": 161,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -31,27 +31,27 @@
     "xcuitest"
   ],
   "created_at": "2026-01-30T18:41:54Z",
-  "updated_at": "2026-12-06T08:59:28Z",
-  "pushed_at": "2026-12-06T11:12:57Z",
+  "updated_at": "2026-12-07T09:12:33Z",
+  "pushed_at": "2026-12-07T14:22:58Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 309,
+  "age_days": 310,
   "days_since_push": 0,
   "health_score": 65,
   "health_components": {
     "popularity": 75.0,
-    "momentum": 9.3,
+    "momentum": 9.2,
     "maintenance": 100.0,
     "documentation": 59.0,
     "accessibility": 100.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 56,
-    "days_span": 5,
-    "stars_per_day": 11.2,
-    "lifetime_stars_per_day": 18.27,
+    "stars_gained": 66,
+    "days_span": 6,
+    "stars_per_day": 11.0,
+    "lifetime_stars_per_day": 18.24,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -160,9 +160,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:06+00:00",
+  "fetched_at": "2026-12-07T15:21:36+00:00",
   "categories": [
-    "isolation",
+    "desktop-ui",
     "mobile",
     "parallelism"
   ],
@@ -193,14 +193,14 @@
         "remote-control",
         "worktree-isolation"
       ],
-      "star_ratio": 4.828,
-      "momentum_ratio": 11.804,
+      "star_ratio": 4.844,
+      "momentum_ratio": 12.182,
       "setup_delta": 6,
       "dominance": 0.97,
       "reasons": [
         "covers 100% of capabilities (9/9)",
-        "4.83x the stars (27,247 vs 5,644)",
-        "11.80x the star velocity (132.2/day vs 11.2/day)",
+        "4.84x the stars (27,390 vs 5,654)",
+        "12.18x the star velocity (134.0/day vs 11.0/day)",
         "slightly heavier setup (+6 friction, within tolerance)"
       ],
       "reasons_zh": [],

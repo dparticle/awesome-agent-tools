@@ -1,10 +1,10 @@
 <!-- GENERATED FILE — do not edit by hand. Run `python scripts/agentindex.py build` (or wait for the daily workflow). -->
 
-# ZMGID/kivio
+# kivio-app/kivio
 
 > macOS / Windows 本地多 CLI 编排工作台 · 纯 Rust Agent 引擎 · 屏幕级 AI 助手
 
-[Repository](https://github.com/ZMGID/kivio) · [Back to index](../../README.md) · Category: **None**
+[Repository](https://github.com/kivio-app/kivio) · [Back to index](../../README.md) · Category: **None**
 
 ---
 
@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 606 |
-| Star velocity | 1.7/day (lifetime basis, 354d span) |
+| Stars | 611 |
+| Star velocity | 1.7/day (lifetime basis, 355d span) |
 | Health score | 60/100 |
 | Documentation | 75/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | GPL-3.0 |
 | Language | Rust |
 | Created | 2025-12-17 |
-| Last push | 2026-12-05 (1 days ago) |
+| Last push | 2026-12-07 (0 days ago) |
 | Analyzed README | 9,069 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -104,7 +104,7 @@ Score **75/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 55.6 |
+| popularity | 55.7 |
 | momentum | 1.4 |
 | maintenance | 100.0 |
 | documentation | 75.0 |

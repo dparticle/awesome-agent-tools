@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 20,112 |
-| Star velocity | 126.8/day (history basis, 5d span) |
+| Stars | 20,302 |
+| Star velocity | 137.3/day (history basis, 6d span) |
 | Health score | 90/100 |
 | Documentation | 60/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-10-07 |
-| Last push | 2026-12-06 (0 days ago) |
-| Analyzed README | 20,875 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-07 (0 days ago) |
+| Analyzed README | 21,206 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,7 +32,7 @@
 
 ### GUI / desktop app
 
-> appimage], or a [Snap package][linux-snap]
+> ull video, recorded with the demo script.
 
 ## Setup reality check
 
@@ -64,7 +64,7 @@ Score **60/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 86.1 |
+| popularity | 86.2 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 60.0 |

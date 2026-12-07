@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 842 |
-| Star velocity | 2.0/day (history basis, 15d span) |
+| Stars | 845 |
+| Star velocity | 2.1/day (history basis, 16d span) |
 | Health score | 53/100 |
 | Documentation | 48/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-09-24 |
-| Last push | 2026-12-04 (2 days ago) |
+| Last push | 2026-12-04 (3 days ago) |
 | Analyzed README | 15,112 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)** — Superseded by iOfficeAI/AionUi: covers 100% of capabilities (4/4).

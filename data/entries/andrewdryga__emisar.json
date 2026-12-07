@@ -8,7 +8,7 @@
   "homepage": "https://emisar.dev/",
   "stars": 471,
   "forks": 26,
-  "open_issues": 2,
+  "open_issues": 3,
   "language": "Elixir",
   "license": "NOASSERTION",
   "topics": [
@@ -30,11 +30,11 @@
   ],
   "created_at": "2026-05-19T01:21:19Z",
   "updated_at": "2026-12-06T10:10:19Z",
-  "pushed_at": "2026-12-06T06:38:56Z",
+  "pushed_at": "2026-12-07T09:24:17Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 201,
+  "age_days": 202,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
@@ -47,9 +47,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 15,
-    "days_span": 18,
-    "stars_per_day": 0.83,
-    "lifetime_stars_per_day": 2.34,
+    "days_span": 19,
+    "stars_per_day": 0.79,
+    "lifetime_stars_per_day": 2.33,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -140,16 +140,71 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:48+00:00",
+  "fetched_at": "2026-12-07T15:22:29+00:00",
   "categories": [
-    "security-remote-control"
+    "mobile"
   ],
-  "primary_category": "security-remote-control",
+  "primary_category": "mobile",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by getpaseo/paseo: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 getpaseo/paseo 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "getpaseo/paseo",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "andrewdryga/emisar",
+      "challenger": "getpaseo/paseo",
+      "incumbent_name": "AndrewDryga/emisar",
+      "challenger_name": "getpaseo/paseo",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "mcp-support",
+        "remote-control",
+        "security-isolation"
+      ],
+      "star_ratio": 58.153,
+      "momentum_ratio": 169.62,
+      "setup_delta": -1,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "58.15x the stars (27,390 vs 471)",
+        "169.62x the star velocity (134.0/day vs 0.8/day)",
+        "no harder to set up (24 vs 25 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "remote-control",
+          "security-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "mobile-access",
+          "multi-agent-orchestration",
+          "parallel-execution",
+          "remote-control",
+          "security-isolation",
+          "self-hosted",
+          "voice-input",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 53,
+        "challenger_health": 87,
+        "incumbent_setup_score": 25,
+        "challenger_setup_score": 24
+      }
+    }
   }
 }

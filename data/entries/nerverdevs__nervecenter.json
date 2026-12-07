@@ -6,7 +6,7 @@
   "url": "https://github.com/NerverDevs/nervecenter",
   "description": "new-api / sub2api 中转站账号管理中心：余额、API Key、用量、倍率、模型比价 | https://nvcenter.cc",
   "homepage": "https://nvcenter.cc",
-  "stars": 878,
+  "stars": 900,
   "forks": 1,
   "open_issues": 0,
   "language": "Go",
@@ -22,27 +22,27 @@
     "sub2api"
   ],
   "created_at": "2026-10-23T15:07:06Z",
-  "updated_at": "2026-12-06T11:29:30Z",
+  "updated_at": "2026-12-07T07:32:39Z",
   "pushed_at": "2026-12-01T05:44:08Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 43,
-  "days_since_push": 5,
+  "age_days": 45,
+  "days_since_push": 6,
   "health_score": 54,
   "health_components": {
-    "popularity": 58.9,
-    "momentum": 17.3,
+    "popularity": 59.1,
+    "momentum": 17.5,
     "maintenance": 100.0,
     "documentation": 45.0,
     "accessibility": 54.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 104,
-    "days_span": 5,
-    "stars_per_day": 20.8,
-    "lifetime_stars_per_day": 20.42,
+    "stars_gained": 126,
+    "days_span": 6,
+    "stars_per_day": 21.0,
+    "lifetime_stars_per_day": 20.0,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -172,11 +172,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-06T13:31:31+00:00",
+  "fetched_at": "2026-12-07T15:22:08+00:00",
   "categories": [
     "billing",
     "failover",
-    "mcp"
+    "model-routing-2"
   ],
   "primary_category": "billing",
   "lifecycle": {

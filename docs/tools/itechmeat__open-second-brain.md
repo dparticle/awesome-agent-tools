@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 642 |
-| Star velocity | 1.0/day (history basis, 5d span) |
+| Stars | 643 |
+| Star velocity | 1.0/day (history basis, 6d span) |
 | Health score | 51/100 |
 | Documentation | 42/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-05-06 |
-| Last push | 2026-12-05 (0 days ago) |
+| Last push | 2026-12-05 (1 days ago) |
 | Analyzed README | 7,002 chars from `raw:HEAD/README.md` |
 
 ## What it solves

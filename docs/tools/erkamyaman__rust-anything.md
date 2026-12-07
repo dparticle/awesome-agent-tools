@@ -2,7 +2,7 @@
 
 # erkamyaman/rust-anything
 
-> 13.8K GitHub stars · 1.1K forks · 86 contributors (read 2026-12-04) · #1 Rust repository of the day and the week on Trendshift · live on Product Hunt today
+> 14.6K GitHub stars · 1.2K forks · 108 contributors · #1 Rust repository of the day and the week on Trendshift
 
 [Repository](https://github.com/erkamyaman/rust-anything) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,23 +12,21 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 14,559 |
-| Star velocity | 468.5/day (history basis, 10d span) |
+| Stars | 14,860 |
+| Star velocity | 453.3/day (history basis, 11d span) |
 | Health score | 83/100 |
-| Documentation | 42/100 |
+| Documentation | 43/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Rust |
 | Created | 2026-11-16 |
-| Last push | 2026-12-06 (0 days ago) |
-| Analyzed README | 17,296 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-07 (0 days ago) |
+| Analyzed README | 17,947 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Agent runtime
-
-> K GitHub stars · 1.1K forks · 86 contributors (read 2026-12-04) · #1 Rust repository of the day and the week on Trendshift · live on Product Hunt today
 
 ### MCP support
 
@@ -61,7 +59,7 @@
 
 ## Documentation quality
 
-Score **42/100**, based on these detected signals:
+Score **43/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -75,10 +73,10 @@ Score **42/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 83.3 |
+| popularity | 83.4 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 42.0 |
+| documentation | 43.0 |
 | accessibility | 75.0 |
 
 ---

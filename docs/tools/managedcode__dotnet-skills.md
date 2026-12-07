@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 530 |
-| Star velocity | 0.6/day (history basis, 5d span) |
+| Star velocity | 0.5/day (history basis, 6d span) |
 | Health score | 56/100 |
 | Documentation | 64/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | C# |
 | Created | 2026-03-15 |
-| Last push | 2026-12-06 (0 days ago) |
+| Last push | 2026-12-06 (1 days ago) |
 | Analyzed README | 32,440 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [data-goblin/power-bi-agentic-development](https://github.com/data-goblin/power-bi-agentic-development)** — Superseded by data-goblin/power-bi-agentic-development: covers 100% of capabilities (6/6).
@@ -84,7 +84,7 @@ Score **64/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 54.5 |
-| momentum | 0.5 |
+| momentum | 0.4 |
 | maintenance | 100.0 |
 | documentation | 64.0 |
 | accessibility | 90.0 |

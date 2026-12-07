@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,015 |
-| Star velocity | 155.0/day (lifetime basis, 13d span) |
-| Health score | 82/100 |
-| Documentation | 59/100 |
+| Stars | 2,093 |
+| Star velocity | 149.5/day (lifetime basis, 14d span) |
+| Health score | 83/100 |
+| Documentation | 60/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-11-22 |
-| Last push | 2026-12-06 (0 days ago) |
-| Analyzed README | 23,673 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-07 (0 days ago) |
+| Analyzed README | 26,620 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -33,6 +33,10 @@
 ### API gateway / proxy
 
 > he Gemini CLI extension with the same /watch command, generated from the Claude watch skill.
+
+### MCP support
+
+> dex, or only the Clipy skill with --skill-only.
 
 ### Self-hostable
 
@@ -61,7 +65,7 @@
 
 ## Documentation quality
 
-Score **59/100**, based on these detected signals:
+Score **60/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -78,10 +82,10 @@ Score **59/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 66.1 |
+| popularity | 66.4 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 59.0 |
+| documentation | 60.0 |
 | accessibility | 86.0 |
 
 ---

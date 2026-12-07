@@ -13,16 +13,18 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 582 |
-| Star velocity | 0.0/day (history basis, 5d span) |
+| Star velocity | 0.0/day (history basis, 6d span) |
 | Health score | 46/100 |
 | Documentation | 35/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Python |
 | Created | 2024-12-13 |
-| Last push | 2026-11-24 (12 days ago) |
+| Last push | 2026-11-24 (13 days ago) |
 | Analyzed README | 7,685 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [langfuse/langfuse](https://github.com/langfuse/langfuse)** — Superseded by langfuse/langfuse: covers 100% of capabilities (4/4).
 
 ## What it solves
 

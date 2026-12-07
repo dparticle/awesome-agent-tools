@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 402 |
-| Star velocity | 1.4/day (history basis, 5d span) |
+| Stars | 406 |
+| Star velocity | 1.8/day (history basis, 6d span) |
 | Health score | 53/100 |
 | Documentation | 65/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | Apache-2.0 |
 | Language | C# |
 | Created | 2026-06-04 |
-| Last push | 2026-12-05 (0 days ago) |
+| Last push | 2026-12-05 (1 days ago) |
 | Analyzed README | 22,505 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -75,8 +75,8 @@ Score **65/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 52.1 |
-| momentum | 1.2 |
+| popularity | 52.2 |
+| momentum | 1.5 |
 | maintenance | 100.0 |
 | documentation | 65.0 |
 | accessibility | 63.0 |
