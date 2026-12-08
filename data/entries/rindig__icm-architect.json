@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "full_name": "RinDig/icm-architect",
+  "name": "icm-architect",
+  "owner": "RinDig",
+  "url": "https://github.com/RinDig/icm-architect",
+  "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+  "homepage": "",
+  "stars": 9746,
+  "forks": 951,
+  "open_issues": 30,
+  "language": "Python",
+  "license": "MIT",
+  "topics": [],
+  "created_at": "2026-07-18T14:11:04Z",
+  "updated_at": "2026-12-08T15:30:33Z",
+  "pushed_at": "2026-10-24T02:19:43Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 143,
+  "days_since_push": 45,
+  "health_score": 63,
+  "health_components": {
+    "popularity": 79.8,
+    "momentum": 56.8,
+    "maintenance": 78.0,
+    "documentation": 24.0,
+    "accessibility": 64.0
+  },
+  "tier": "recommended",
+  "momentum": {
+    "stars_gained": 9746,
+    "days_span": 143,
+    "stars_per_day": 68.15,
+    "lifetime_stars_per_day": 68.15,
+    "basis": "lifetime",
+    "is_fast_riser": false
+  },
+  "analysis": {
+    "full_name": "RinDig/icm-architect",
+    "readme_chars": 3995,
+    "capabilities": [
+      "multi-agent-orchestration",
+      "skills-plugins",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "multi-agent-orchestration": "agent that reads SKILL.md (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot and others) and in any model you hand the folder to.",
+      "skills-plugins": "skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one.",
+      "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Cursor"
+    },
+    "capability_hits": {
+      "multi-agent-orchestration": 1,
+      "skills-plugins": 1,
+      "cross-agent-support": 5
+    },
+    "friction": {
+      "level": "low",
+      "score": 36,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
+      "easy_signals": [],
+      "hard_signals": [],
+      "config_signals": [
+        "database migration"
+      ],
+      "friendliness_signals": [],
+      "platforms": [
+        "Linux"
+      ],
+      "note_en": "Easy. configure database migration",
+      "note_zh": "较易上手。需配置 database migration"
+    },
+    "doc_score": 24,
+    "doc_signals": [
+      "has section headings",
+      "documents installation",
+      "documents configuration",
+      "mentions licensing",
+      "explains architecture"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Gemini CLI",
+      "Cursor",
+      "Copilot",
+      "Droid"
+    ],
+    "summary_en": "An agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one.",
+    "summary_zh": "",
+    "install_hint": "",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.751
+    },
+    "highlights": [
+      "Restructure: audits an existing folder, classifies every file (catalog / contract / factory / product / dead), finds what points at each one, proposes a migration map for approval, then mig…",
+      "Build: extracts the structure already present in how you describe your work (the stages, the checks, what's stable vs.",
+      "Paper: Interpretable Context Methodology: Folder Structure as Agent Architecture (Van Clief & McDermott)"
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "rising",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-08T15:31:25+00:00",
+  "categories": [
+    "failover-2"
+  ],
+  "primary_category": "failover-2",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

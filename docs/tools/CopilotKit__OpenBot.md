@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 14,837 |
-| Star velocity | 78.2/day (history basis, 6d span) |
-| Health score | 76/100 |
+| Stars | 14,907 |
+| Star velocity | 71.2/day (history basis, 5d span) |
+| Health score | 74/100 |
 | Documentation | 78/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-08-17 |
-| Last push | 2026-12-07 (0 days ago) |
-| Analyzed README | 57,015 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-08 (0 days ago) |
+| Analyzed README | 58,004 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (9/9).
 
@@ -38,13 +38,15 @@
 
 ### MCP support
 
-> il closed**: rules are Cedar policies, checked against OpenBot's schema when they are saved, and can inspect tool.name, intent, bot.id, actor.id, page.url, page.host, element.*, key, command, file.*, mcp.* and initiator…
+> il closed**: rules are Cedar policies, checked against OpenBot's schema when they are saved, and can inspect tool.name, intent, bot.id, actor.id, page.url, page.host, element.*, key, command, file.*, mcp.*, app.*, windo…
 
 ### Security & isolation
 
 > e who gets in: /admin/people lists everybody who has signed in, promotes and demotes them, and removes access, which ends the session they are using and stops the next sign-in.
 
 ### Self-hostable
+
+> organization, project and key in it.
 
 ### GUI / desktop app
 
@@ -87,8 +89,8 @@ Score **78/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 83.4 |
-| momentum | 65.1 |
+| popularity | 83.5 |
+| momentum | 59.3 |
 | maintenance | 100.0 |
 | documentation | 78.0 |
 | accessibility | 36.0 |

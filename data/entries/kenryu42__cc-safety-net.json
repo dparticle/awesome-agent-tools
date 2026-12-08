@@ -6,9 +6,9 @@
   "url": "https://github.com/kenryu42/cc-safety-net",
   "description": "A pre-execution guard for AI coding agents. It blocks destructive Git and file system commands, plus common attempts to access sensitive files, before a tool call runs. Supports Amp Code, Antigravity CLI, Claude Code, Codex, Cursor, DeepSeek Harness, Devin CLI, GitHub Copilot CLI, Grok Build, Hermes Agent, Kimi Code, OpenClaw, OpenCode, and Pi.",
   "homepage": "https://ccsafetynet.com",
-  "stars": 2193,
-  "forks": 104,
-  "open_issues": 13,
+  "stars": 2200,
+  "forks": 106,
+  "open_issues": 6,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,26 +34,26 @@
     "security"
   ],
   "created_at": "2025-12-25T17:52:57Z",
-  "updated_at": "2026-12-07T14:27:08Z",
-  "pushed_at": "2026-12-07T10:11:54Z",
+  "updated_at": "2026-12-08T12:04:28Z",
+  "pushed_at": "2026-12-08T15:27:57Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 346,
+  "age_days": 347,
   "days_since_push": 0,
   "health_score": 61,
   "health_components": {
     "popularity": 66.8,
-    "momentum": 6.4,
+    "momentum": 6.5,
     "maintenance": 100.0,
     "documentation": 57.0,
     "accessibility": 100.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 46,
-    "days_span": 6,
-    "stars_per_day": 7.67,
+    "stars_gained": 39,
+    "days_span": 5,
+    "stars_per_day": 7.8,
     "lifetime_stars_per_day": 6.34,
     "basis": "history",
     "is_fast_riser": true
@@ -147,10 +147,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:21:47+00:00",
+  "fetched_at": "2026-12-08T15:32:06+00:00",
   "categories": [
     "desktop-ui",
-    "failover"
+    "failover",
+    "mcp"
   ],
   "primary_category": "failover",
   "lifecycle": {

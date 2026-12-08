@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 492 |
-| Star velocity | 0.0/day (history basis, 8d span) |
+| Star velocity | 0.0/day (history basis, 9d span) |
 | Health score | 46/100 |
 | Documentation | 61/100 |
 | Tier | 🔹 Notable |
@@ -21,10 +21,10 @@
 | License | Apache-2.0 |
 | Language | JavaScript |
 | Created | 2026-02-09 |
-| Last push | 2026-11-02 (35 days ago) |
+| Last push | 2026-11-02 (36 days ago) |
 | Analyzed README | 12,297 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer)** — Superseded by microsoft/TokenEconomizer: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (4/4).
 
 ## What it solves
 

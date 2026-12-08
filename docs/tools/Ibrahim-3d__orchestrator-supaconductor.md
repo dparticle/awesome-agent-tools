@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 384 |
-| Star velocity | 0.0/day (history basis, 6d span) |
+| Stars | 383 |
+| Star velocity | 0.0/day (history basis, 24d span) |
 | Health score | 44/100 |
 | Documentation | 69/100 |
 | Tier | 👀 Watchlist |
@@ -21,7 +21,7 @@
 | License | AGPL-3.0 |
 | Language | Python |
 | Created | 2026-02-17 |
-| Last push | 2026-09-27 (70 days ago) |
+| Last push | 2026-09-27 (71 days ago) |
 | Analyzed README | 20,137 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)** — Superseded by iOfficeAI/AionUi: covers 100% of capabilities (5/5).

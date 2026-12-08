@@ -24,27 +24,27 @@
     "template"
   ],
   "created_at": "2026-02-28T21:41:41Z",
-  "updated_at": "2026-12-07T12:21:39Z",
+  "updated_at": "2026-12-08T02:04:55Z",
   "pushed_at": "2026-10-17T23:34:40Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 281,
-  "days_since_push": 50,
+  "age_days": 282,
+  "days_since_push": 51,
   "health_score": 55,
   "health_components": {
     "popularity": 74.9,
-    "momentum": 1.8,
+    "momentum": 1.3,
     "maintenance": 78.0,
     "documentation": 81.0,
     "accessibility": 42.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 13,
-    "days_span": 6,
-    "stars_per_day": 2.17,
-    "lifetime_stars_per_day": 19.88,
+    "stars_gained": 8,
+    "days_span": 5,
+    "stars_per_day": 1.6,
+    "lifetime_stars_per_day": 19.81,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -152,8 +152,8 @@
     "highlights_zh": [
       "Node 22+ LTS（用于钩子脚本 — 通常与 Claude Code / Codex / Gemini CLI 一起已安装）",
       "/om-review-brief 通过汇总所有内容生成完整的评估简报：成就记录、决策、事件、能力证据和 1:1 反馈",
-      "能力项笔记 在 perf/competencies/ 中定义你所在组织的能力框架——每个能力项一个笔记",
-      "/om-peer-scan 深度扫描同事的 GitHub PR，并将结构化证据写入 perf/evidence/"
+      "/om-peer-scan 深度扫描同事的 GitHub PR，并将结构化证据写入 perf/evidence/",
+      "Competency Note（能力项笔记） — date、description、current-level、target-level、熟练度表格"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -162,11 +162,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:21:37+00:00",
+  "fetched_at": "2026-12-08T15:31:58+00:00",
   "categories": [
     "failover",
     "failover-2",
-    "sessions-memory"
+    "mcp"
   ],
   "primary_category": "failover",
   "lifecycle": {

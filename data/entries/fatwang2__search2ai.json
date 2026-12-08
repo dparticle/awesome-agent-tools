@@ -8,7 +8,7 @@
   "homepage": "https://s1.dev/open-source/search2ai",
   "stars": 1292,
   "forks": 202,
-  "open_issues": 16,
+  "open_issues": 15,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -29,32 +29,32 @@
   ],
   "created_at": "2023-12-18T02:02:46Z",
   "updated_at": "2026-12-07T03:25:39Z",
-  "pushed_at": "2026-12-04T02:45:12Z",
+  "pushed_at": "2026-12-08T14:35:37Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1085,
-  "days_since_push": 3,
+  "age_days": 1086,
+  "days_since_push": 0,
   "health_score": 53,
   "health_components": {
     "popularity": 62.2,
-    "momentum": 0.4,
+    "momentum": 0.2,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 34.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
-    "days_span": 6,
-    "stars_per_day": 0.5,
+    "stars_gained": 1,
+    "days_span": 5,
+    "stars_per_day": 0.2,
     "lifetime_stars_per_day": 1.19,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "fatwang2/search2ai",
-    "readme_chars": 27502,
+    "readme_chars": 27613,
     "capabilities": [
       "parallel-execution",
       "model-routing",
@@ -132,7 +132,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.291
+      "external_link_ratio": 0.29
     },
     "highlights": [
       "Google returns at most 10 results per query; the current Brave, Tavily, Outcrawl and Sofya adapters cap results at 20, the cloro adapter at 20 (two pages), or 10 (one page) when a time filt…",
@@ -149,9 +149,8 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:21:57+00:00",
+  "fetched_at": "2026-12-08T15:32:15+00:00",
   "categories": [
-    "model-routing-2",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",
@@ -177,14 +176,14 @@
         "parallel-execution",
         "self-hosted"
       ],
-      "star_ratio": 246.17,
-      "momentum_ratio": 1185.0,
+      "star_ratio": 247.043,
+      "momentum_ratio": 3785.0,
       "setup_delta": -9,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "246.17x the stars (318,052 vs 1,292)",
-        "1185.00x the star velocity (592.5/day vs 0.5/day)",
+        "247.04x the stars (319,179 vs 1,292)",
+        "3785.00x the star velocity (757.0/day vs 0.2/day)",
         "no harder to set up (57 vs 66 friction)"
       ],
       "reasons_zh": [],

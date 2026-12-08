@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 25,725 |
-| Star velocity | 222.8/day (history basis, 6d span) |
-| Health score | 86/100 |
+| Stars | 26,120 |
+| Star velocity | 302.0/day (history basis, 5d span) |
+| Health score | 85/100 |
 | Documentation | 43/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2026-09-13 |
-| Last push | 2026-12-07 (0 days ago) |
-| Analyzed README | 11,044 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-08 (0 days ago) |
+| Analyzed README | 12,214 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,7 +32,7 @@
 
 ### Agent runtime
 
-> d standards with /egm-review-loop.
+> l request review later found that a chart had lost its standard actions and that the code changed a protected stylesheet.
 
 ### GUI / desktop app
 
@@ -46,11 +46,13 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 23/100)
+- **Difficulty:** 🟢 Easy (friction score 32/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** yes
 
-*Easy. GUI application*
+**Signals that add work:** npm install/build
+
+*Easy. needs npm install/build; GUI application*
 
 ## Documentation quality
 
@@ -68,11 +70,11 @@ Score **43/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 88.2 |
+| popularity | 88.3 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 43.0 |
-| accessibility | 85.0 |
+| accessibility | 76.0 |
 
 ---
 

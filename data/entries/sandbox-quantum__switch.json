@@ -6,9 +6,9 @@
   "url": "https://github.com/sandbox-quantum/switch",
   "description": "Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Bring Claude Code, Codex, Gemini (Antigravity), Cursor, GitHub Copilot or your own agent on any model, and connect them to GitHub, Jira, Notion, Linear, Google Workspace and more. Self-hosted multi-agent orchestration with MCP.",
   "homepage": "https://www.switchagents.ai",
-  "stars": 5239,
-  "forks": 427,
-  "open_issues": 575,
+  "stars": 5260,
+  "forks": 428,
+  "open_issues": 580,
   "language": "Python",
   "license": "NOASSERTION",
   "topics": [
@@ -34,27 +34,27 @@
     "telegram"
   ],
   "created_at": "2026-07-16T09:52:46Z",
-  "updated_at": "2026-12-07T15:19:38Z",
-  "pushed_at": "2026-12-07T15:11:15Z",
+  "updated_at": "2026-12-08T15:22:35Z",
+  "pushed_at": "2026-12-08T15:29:36Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 144,
+  "age_days": 145,
   "days_since_push": 0,
-  "health_score": 69,
+  "health_score": 70,
   "health_components": {
     "popularity": 74.4,
-    "momentum": 32.1,
+    "momentum": 34.0,
     "maintenance": 100.0,
     "documentation": 55.0,
     "accessibility": 100.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 231,
-    "days_span": 6,
-    "stars_per_day": 38.5,
-    "lifetime_stars_per_day": 36.38,
+    "stars_gained": 204,
+    "days_span": 5,
+    "stars_per_day": 40.8,
+    "lifetime_stars_per_day": 36.28,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -150,17 +150,75 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:21:08+00:00",
+  "fetched_at": "2026-12-08T15:31:31+00:00",
   "categories": [
     "desktop-ui",
+    "mcp",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by genspark-ai/genoffice: covers 100% of capabilities (6/6).",
+    "note_zh": "已被 genspark-ai/genoffice 取代：covers 100% of capabilities (6/6)。",
+    "superseded_by": "genspark-ai/genoffice",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "sandbox-quantum/switch",
+      "challenger": "genspark-ai/genoffice",
+      "incumbent_name": "sandbox-quantum/switch",
+      "challenger_name": "genspark-ai/genoffice",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "self-hosted",
+        "usage-analytics"
+      ],
+      "star_ratio": 2.566,
+      "momentum_ratio": 1.044,
+      "setup_delta": 11,
+      "dominance": 0.715,
+      "reasons": [
+        "covers 100% of capabilities (6/6)",
+        "2.57x the stars (13,495 vs 5,260)",
+        "1.04x the star velocity (42.6/day vs 40.8/day)",
+        "slightly heavier setup (+11 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "self-hosted",
+          "usage-analytics"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "parallel-execution",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics"
+        ],
+        "incumbent_health": 70,
+        "challenger_health": 71,
+        "incumbent_setup_score": 9,
+        "challenger_setup_score": 20
+      }
+    }
   }
 }

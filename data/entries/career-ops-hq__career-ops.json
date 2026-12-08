@@ -6,9 +6,9 @@
   "url": "https://github.com/career-ops-hq/career-ops",
   "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
   "homepage": "https://career-ops.org",
-  "stars": 87103,
-  "forks": 15900,
-  "open_issues": 616,
+  "stars": 87346,
+  "forks": 15943,
+  "open_issues": 624,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "resume"
   ],
   "created_at": "2026-04-04T18:21:18Z",
-  "updated_at": "2026-12-07T15:14:40Z",
-  "pushed_at": "2026-12-07T15:17:43Z",
+  "updated_at": "2026-12-08T15:27:57Z",
+  "pushed_at": "2026-12-08T14:33:04Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 246,
+  "age_days": 247,
   "days_since_push": 0,
   "health_score": 90,
   "health_components": {
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1159,
-    "days_span": 6,
-    "stars_per_day": 193.17,
-    "lifetime_stars_per_day": 354.08,
+    "stars_gained": 1134,
+    "days_span": 5,
+    "stars_per_day": 226.8,
+    "lifetime_stars_per_day": 353.63,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -157,73 +157,16 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:21:20+00:00",
+  "fetched_at": "2026-12-08T15:31:43+00:00",
   "categories": [
-    "model-routing-2"
+    "teams-self-hosting"
   ],
-  "primary_category": "model-routing-2",
+  "primary_category": "teams-self-hosting",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by farion1231/cc-switch: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 farion1231/cc-switch 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "farion1231/cc-switch",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "career-ops-hq/career-ops",
-      "challenger": "farion1231/cc-switch",
-      "incumbent_name": "career-ops-hq/career-ops",
-      "challenger_name": "farion1231/cc-switch",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "api-gateway",
-        "cross-agent-support",
-        "gui-desktop",
-        "model-routing",
-        "skills-plugins"
-      ],
-      "star_ratio": 1.833,
-      "momentum_ratio": 1.008,
-      "setup_delta": -20,
-      "dominance": 0.689,
-      "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "1.83x the stars (159,680 vs 87,103)",
-        "1.01x the star velocity (194.7/day vs 193.2/day)",
-        "no harder to set up (23 vs 43 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "api-gateway",
-          "cross-agent-support",
-          "gui-desktop",
-          "model-routing",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "api-gateway",
-          "auto-failover",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-account-switching",
-          "parallel-execution",
-          "provider-aggregation",
-          "session-persistence",
-          "skills-plugins",
-          "usage-analytics"
-        ],
-        "incumbent_health": 90,
-        "challenger_health": 94,
-        "incumbent_setup_score": 43,
-        "challenger_setup_score": 23
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

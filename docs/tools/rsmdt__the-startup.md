@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 590 |
-| Star velocity | 0.3/day (history basis, 6d span) |
+| Star velocity | 0.4/day (history basis, 5d span) |
 | Health score | 48/100 |
 | Documentation | 51/100 |
 | Tier | 🔹 Notable |
@@ -21,10 +21,10 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2025-08-12 |
-| Last push | 2026-10-26 (41 days ago) |
+| Last push | 2026-10-26 (42 days ago) |
 | Analyzed README | 26,375 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [pedrohcgs/claude-code-my-workflow](https://github.com/pedrohcgs/claude-code-my-workflow)** — Superseded by pedrohcgs/claude-code-my-workflow: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files)** — Superseded by OthmanAdi/planning-with-files: covers 100% of capabilities (4/4).
 
 ## What it solves
 

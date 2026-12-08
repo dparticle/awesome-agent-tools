@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 28,420 |
-| Star velocity | 17.8/day (history basis, 6d span) |
+| Stars | 28,433 |
+| Star velocity | 18.4/day (history basis, 5d span) |
 | Health score | 69/100 |
 | Documentation | 73/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Shell |
 | Created | 2026-01-03 |
-| Last push | 2026-12-06 (0 days ago) |
-| Analyzed README | 116,345 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-07 (0 days ago) |
+| Analyzed README | 116,243 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -40,7 +40,7 @@
 
 ### API gateway / proxy
 
-> nt to GPT, Claude, and Gemini.
+> See it survive /clear → · Install Sponsors & supporters V-API gpt.ge · Connect your coding agent to GPT, Claude, and Gemini.
 
 ### Session persistence
 
@@ -100,7 +100,7 @@ Score **73/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 89.1 |
-| momentum | 14.9 |
+| momentum | 15.3 |
 | maintenance | 100.0 |
 | documentation | 73.0 |
 | accessibility | 73.0 |

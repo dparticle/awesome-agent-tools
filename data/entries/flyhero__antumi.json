@@ -6,9 +6,9 @@
   "url": "https://github.com/flyhero/antumi",
   "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
   "homepage": "",
-  "stars": 1030,
-  "forks": 147,
-  "open_issues": 49,
+  "stars": 1086,
+  "forks": 153,
+  "open_issues": 60,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -27,33 +27,33 @@
     "multi-agent"
   ],
   "created_at": "2026-09-25T08:18:28Z",
-  "updated_at": "2026-12-07T14:44:07Z",
-  "pushed_at": "2026-12-07T14:58:34Z",
+  "updated_at": "2026-12-08T15:28:08Z",
+  "pushed_at": "2026-12-08T15:06:26Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 73,
+  "age_days": 74,
   "days_since_push": 0,
-  "health_score": 78,
+  "health_score": 75,
   "health_components": {
-    "popularity": 60.3,
-    "momentum": 99.0,
+    "popularity": 60.7,
+    "momentum": 85.5,
     "maintenance": 100.0,
-    "documentation": 60.0,
+    "documentation": 61.0,
     "accessibility": 66.0
   },
-  "tier": "flagship",
+  "tier": "recommended",
   "momentum": {
-    "stars_gained": 713,
-    "days_span": 6,
-    "stars_per_day": 118.83,
-    "lifetime_stars_per_day": 14.11,
+    "stars_gained": 513,
+    "days_span": 5,
+    "stars_per_day": 102.6,
+    "lifetime_stars_per_day": 14.68,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "flyhero/antumi",
-    "readme_chars": 16707,
+    "readme_chars": 18263,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -70,13 +70,13 @@
     ],
     "capability_evidence": {
       "multi-account-switching": "",
-      "quota-management": "同事在飞书、Lark、钉钉或 Slack 里 @ 智能体，它读代码来回答。",
+      "quota-management": "或鸿蒙手机上看会话、回答确认、发消息和文件、新建和开始任务；Android 还能在「智能体」页处理派出去的活。",
       "mobile-access": "x64 windows-x64.exe SmartScreen 拦一下，点「更多信息 → 仍要运行」",
-      "worktree-isolation": "委派、团队、群聊怎么选 委派 团队 群聊 --- --- --- --- 适合 交出一块独立的活：审查、补测试、查根因 一件要拆开做的事 动手之前，先把方案聊清楚 开始 输入框打 @，选一个已就绪的 Agent 或存好的智能体 把任务交给一个团队 新建群聊，选 2–5 个成员 改代码 只读分析，或在独立 worktree 里开发，可以同时进行 开发成员改，队长拆分、评审把关 都不改，只讨论 结果 自动回到主会话 都在同一个 workt…",
-      "billing-metering": "mi 建好独立的 worktree，Agent 先出计划，你批准后它才改代码。",
-      "usage-analytics": "",
+      "worktree-isolation": "、查根因 一件要拆开做的事 动手之前，先把方案聊清楚",
+      "billing-metering": "",
+      "usage-analytics": "### 几个智能体一起干 打 @ 把一块活交给另一个智能体，结果自动回到主会话；成员拿不准时先问主会话。",
       "memory-context": "",
-      "mcp-support": "**手机端** 在 Android 或鸿蒙手机上看会话、回答确认、发消息和图片、新建和开始任务。",
+      "mcp-support": "",
       "security-isolation": "",
       "gui-desktop": "macOS · Apple Silicon macos-arm64.dmg 拖进「应用程序」，再去掉隔离属性（见下）",
       "notifications": "id android-arm64-v8a.apk 在手机端的版本里，装好后和电脑配对",
@@ -84,7 +84,7 @@
     },
     "capability_hits": {
       "multi-account-switching": 2,
-      "quota-management": 3,
+      "quota-management": 2,
       "mobile-access": 1,
       "worktree-isolation": 1,
       "billing-metering": 3,
@@ -119,7 +119,7 @@
       "note_en": "Easy. install via native installer / package; needs git clone (build from source), pnpm install/build",
       "note_zh": "较易上手。可通过 native installer / package 安装；需要 git clone (build from source)、pnpm install/build"
     },
-    "doc_score": 60,
+    "doc_score": 61,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -139,7 +139,7 @@
       "OpenCode",
       "Cursor"
     ],
-    "summary_en": "Antumi 是一个桌面工作台：任务和 Bug 进来它先接手，同事在群里问代码它来答，额度用完换号接着跑。",
+    "summary_en": "给 Claude Code、Codex 起个名字，交代好职责、记忆和权限，它就是一个能独立干活的智能体： 有自己的常驻会话，接 Bug、做任务、按点巡视、在群里答同事的问题，把要你点头的事收到一处。",
     "summary_zh": "",
     "install_hint": "",
     "source": "raw:HEAD/README.md",
@@ -149,13 +149,13 @@
       "signals": [
         "Chinese: directory framing"
       ],
-      "external_link_ratio": 1.137
+      "external_link_ratio": 1.04
     },
     "highlights": [
       "都在你的电脑上。 任务、会话和设置存在 ~/.antumi/。后端只监听 127.0.0.1，连它要带本机的 token；打开手机连接后，才另开一个给已配对手机用的端口。",
       "密钥单独放。 任务来源的 token 存在权限 600 的文件里，只交给对应的来源，不会返回给界面，也不会交给 Agent。",
       "ZCode 用桌面版（装在默认位置即可，不需要命令行）或 zcode-app-cli；Antigravity 在设置 → 外部智能体里下载。",
-      "交一个小任务。 侧栏「任务」点 +，选项目和 Agent，写一句要改什么，点「开始执行」。Antumi 建好独立的 worktree，Agent 先出计划，你批准后它才改代码。"
+      "交一个小任务。 侧栏「任务」点 +，选项目，执行者选刚建的智能体，写一句要改什么，点「开始执行」。Antumi 建好独立的 worktree，先出计划，你批准后它才改代码。"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -166,11 +166,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:22:03+00:00",
+  "fetched_at": "2026-12-08T15:32:18+00:00",
   "categories": [
     "billing",
-    "billing-3",
-    "sessions-memory"
+    "desktop-ui"
   ],
   "primary_category": "billing",
   "lifecycle": {

@@ -6,9 +6,9 @@
   "url": "https://github.com/google/elephant-goldfish-model",
   "description": "Open-source plugin for designing and reviewing software with agents",
   "homepage": "https://egm.dev",
-  "stars": 25725,
-  "forks": 1905,
-  "open_issues": 158,
+  "stars": 26120,
+  "forks": 1944,
+  "open_issues": 165,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -30,33 +30,33 @@
     "spec-driven-development"
   ],
   "created_at": "2026-09-13T16:31:06Z",
-  "updated_at": "2026-12-07T15:18:40Z",
-  "pushed_at": "2026-12-07T14:12:40Z",
+  "updated_at": "2026-12-08T15:28:23Z",
+  "pushed_at": "2026-12-08T15:16:21Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 84,
+  "age_days": 85,
   "days_since_push": 0,
-  "health_score": 86,
+  "health_score": 85,
   "health_components": {
-    "popularity": 88.2,
+    "popularity": 88.3,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 43.0,
-    "accessibility": 85.0
+    "accessibility": 76.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1337,
-    "days_span": 6,
-    "stars_per_day": 222.83,
-    "lifetime_stars_per_day": 306.25,
+    "stars_gained": 1510,
+    "days_span": 5,
+    "stars_per_day": 302.0,
+    "lifetime_stars_per_day": 307.29,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "google/elephant-goldfish-model",
-    "readme_chars": 11044,
+    "readme_chars": 12214,
     "capabilities": [
       "multi-agent-orchestration",
       "agent-runtime",
@@ -66,7 +66,7 @@
     ],
     "capability_evidence": {
       "multi-agent-orchestration": "he commands below use the /egm: prefix for Antigravity (agy CLI) and Claude Code.",
-      "agent-runtime": "d standards with /egm-review-loop.",
+      "agent-runtime": "l request review later found that a chart had lost its standard actions and that the code changed a protected stylesheet.",
       "gui-desktop": "",
       "notifications": "ifference, you decide whether to update the document or the code.",
       "cross-agent-support": "Mentions Claude Code, Codex"
@@ -80,18 +80,20 @@
     },
     "friction": {
       "level": "low",
-      "score": 23,
+      "score": 32,
       "out_of_the_box": false,
       "non_programmer_friendly": true,
       "easy_signals": [],
-      "hard_signals": [],
+      "hard_signals": [
+        "npm install/build"
+      ],
       "config_signals": [],
       "friendliness_signals": [
         "GUI application"
       ],
       "platforms": [],
-      "note_en": "Easy. GUI application",
-      "note_zh": "较易上手。GUI application"
+      "note_en": "Easy. needs npm install/build; GUI application",
+      "note_zh": "较易上手。需要 npm install/build；GUI application"
     },
     "doc_score": 43,
     "doc_signals": [
@@ -117,7 +119,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.634
+      "external_link_ratio": 0.573
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -129,12 +131,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:20:49+00:00",
+  "fetched_at": "2026-12-08T15:31:15+00:00",
   "categories": [
     "desktop-ui",
     "failover-2"
   ],
-  "primary_category": "failover-2",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

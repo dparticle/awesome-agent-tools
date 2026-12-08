@@ -6,8 +6,8 @@
   "url": "https://github.com/alchaincyf/huashu-art-motion",
   "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
   "homepage": "https://www.huasheng.ai/skills/huashu-art-motion/",
-  "stars": 8389,
-  "forks": 816,
+  "stars": 8452,
+  "forks": 824,
   "open_issues": 2,
   "language": "JavaScript",
   "license": "MIT",
@@ -26,33 +26,33 @@
     "video"
   ],
   "created_at": "2026-10-06T04:49:37Z",
-  "updated_at": "2026-12-07T15:14:10Z",
-  "pushed_at": "2026-12-05T08:56:18Z",
+  "updated_at": "2026-12-08T15:09:36Z",
+  "pushed_at": "2026-12-08T03:57:01Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 62,
-  "days_since_push": 2,
-  "health_score": 73,
+  "age_days": 63,
+  "days_since_push": 0,
+  "health_score": 75,
   "health_components": {
     "popularity": 78.5,
-    "momentum": 43.1,
+    "momentum": 50.8,
     "maintenance": 100.0,
     "documentation": 59.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 310,
-    "days_span": 6,
-    "stars_per_day": 51.67,
-    "lifetime_stars_per_day": 135.31,
+    "stars_gained": 305,
+    "days_span": 5,
+    "stars_per_day": 61.0,
+    "lifetime_stars_per_day": 134.16,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "alchaincyf/huashu-art-motion",
-    "readme_chars": 12522,
+    "readme_chars": 13208,
     "capabilities": [
       "auto-failover",
       "skills-plugins",
@@ -109,7 +109,7 @@
       "signals": [
         "Chinese: directory framing"
       ],
-      "external_link_ratio": 2.236
+      "external_link_ratio": 2.498
     },
     "highlights": [
       "兼容性与验证范围：三家安装重装通过；Codex在线回归通过，Claude Code/Kimi在线回归受测试账户条件阻塞，待补验。",
@@ -126,10 +126,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:21:02+00:00",
+  "fetched_at": "2026-12-08T15:31:26+00:00",
   "categories": [
     "failover",
-    "failover-2"
+    "failover-2",
+    "mcp"
   ],
   "primary_category": "failover",
   "lifecycle": {

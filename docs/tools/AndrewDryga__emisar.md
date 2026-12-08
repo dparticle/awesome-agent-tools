@@ -13,18 +13,16 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 471 |
-| Star velocity | 0.8/day (history basis, 19d span) |
+| Star velocity | 0.8/day (history basis, 20d span) |
 | Health score | 53/100 |
 | Documentation | 53/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | NOASSERTION |
 | Language | Elixir |
 | Created | 2026-05-19 |
-| Last push | 2026-12-07 (0 days ago) |
+| Last push | 2026-12-08 (0 days ago) |
 | Analyzed README | 10,701 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [getpaseo/paseo](https://github.com/getpaseo/paseo)** — Superseded by getpaseo/paseo: covers 100% of capabilities (5/5).
 
 ## What it solves
 
@@ -74,7 +72,7 @@ Score **53/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 53.5 |
-| momentum | 0.7 |
+| momentum | 0.6 |
 | maintenance | 100.0 |
 | documentation | 53.0 |
 | accessibility | 75.0 |

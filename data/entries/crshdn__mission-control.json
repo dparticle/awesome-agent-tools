@@ -22,8 +22,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 310,
-  "days_since_push": 6,
+  "age_days": 311,
+  "days_since_push": 7,
   "health_score": 54,
   "health_components": {
     "popularity": 66.7,
@@ -35,9 +35,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 9,
+    "days_span": 10,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 6.97,
+    "lifetime_stars_per_day": 6.95,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -138,7 +138,7 @@
       "Gateway catalog sync — Local agent role assignments are now preserved during gateway sync instead of being overwritten every 60 seconds.",
       "🔒 Bearer token auth, HMAC webhooks, Zod validation",
       "🔀 Workspace isolation (git worktrees + task sandboxes)",
-      "v2.2.x — Preference learning, token tracking, health check endpoints, backup API"
+      "🎯 Kanban board with drag-and-drop across 7 status columns"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -149,11 +149,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:21:48+00:00",
+  "fetched_at": "2026-12-08T15:32:07+00:00",
   "categories": [
-    "billing-3",
-    "parallelism",
-    "teams-self-hosting"
+    "parallelism"
   ],
   "primary_category": "parallelism",
   "lifecycle": {

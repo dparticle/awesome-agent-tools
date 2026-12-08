@@ -6,8 +6,8 @@
   "url": "https://github.com/oil-oil/oil-ui",
   "description": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。",
   "homepage": "https://ui.oiloil.org",
-  "stars": 4377,
-  "forks": 259,
+  "stars": 4452,
+  "forks": 266,
   "open_issues": 3,
   "language": "Python",
   "license": "MIT",
@@ -27,27 +27,27 @@
     "ux-design"
   ],
   "created_at": "2026-09-30T03:55:35Z",
-  "updated_at": "2026-12-07T15:18:03Z",
+  "updated_at": "2026-12-08T15:20:20Z",
   "pushed_at": "2026-12-07T12:15:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 68,
-  "days_since_push": 0,
-  "health_score": 67,
+  "age_days": 69,
+  "days_since_push": 1,
+  "health_score": 70,
   "health_components": {
-    "popularity": 72.8,
-    "momentum": 27.8,
+    "popularity": 73.0,
+    "momentum": 39.7,
     "maintenance": 100.0,
     "documentation": 51.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 200,
-    "days_span": 6,
-    "stars_per_day": 33.33,
-    "lifetime_stars_per_day": 64.37,
+    "stars_gained": 238,
+    "days_span": 5,
+    "stars_per_day": 47.6,
+    "lifetime_stars_per_day": 64.52,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -140,7 +140,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:21:10+00:00",
+  "fetched_at": "2026-12-08T15:31:33+00:00",
   "categories": [
     "desktop-ui",
     "failover-2"
@@ -168,14 +168,14 @@
         "self-hosted",
         "skills-plugins"
       ],
-      "star_ratio": 11.649,
-      "momentum_ratio": 1.677,
+      "star_ratio": 11.481,
+      "momentum_ratio": 1.301,
       "setup_delta": 7,
-      "dominance": 0.829,
+      "dominance": 0.798,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "11.65x the stars (50,987 vs 4,377)",
-        "1.68x the star velocity (55.9/day vs 33.3/day)",
+        "11.48x the stars (51,115 vs 4,452)",
+        "1.30x the star velocity (61.9/day vs 47.6/day)",
         "slightly heavier setup (+7 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -204,8 +204,8 @@
           "team-collaboration",
           "usage-analytics"
         ],
-        "incumbent_health": 67,
-        "challenger_health": 80,
+        "incumbent_health": 70,
+        "challenger_health": 81,
         "incumbent_setup_score": 16,
         "challenger_setup_score": 23
       }

@@ -6,7 +6,7 @@
   "url": "https://github.com/RooAGI/Membrick",
   "description": "Persistent memory layer for AI coding agents — current-state retrieval that knows what is still true. Claude Code, Codex, Gemini CLI.",
   "homepage": "https://rooagi.github.io/Membrick/",
-  "stars": 435,
+  "stars": 455,
   "forks": 9,
   "open_issues": 0,
   "language": "Rust",
@@ -34,16 +34,16 @@
     "rust"
   ],
   "created_at": "2026-04-05T18:48:23Z",
-  "updated_at": "2026-12-07T15:06:08Z",
-  "pushed_at": "2026-12-06T15:46:26Z",
+  "updated_at": "2026-12-08T14:00:34Z",
+  "pushed_at": "2026-12-08T06:40:09Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 245,
+  "age_days": 246,
   "days_since_push": 0,
-  "health_score": 51,
+  "health_score": 52,
   "health_components": {
-    "popularity": 52.8,
+    "popularity": 53.2,
     "momentum": 1.5,
     "maintenance": 100.0,
     "documentation": 55.0,
@@ -51,10 +51,10 @@
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 435,
-    "days_span": 245,
-    "stars_per_day": 1.78,
-    "lifetime_stars_per_day": 1.78,
+    "stars_gained": 455,
+    "days_span": 246,
+    "stars_per_day": 1.85,
+    "lifetime_stars_per_day": 1.85,
     "basis": "lifetime",
     "is_fast_riser": false
   },
@@ -145,9 +145,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:22:34+00:00",
+  "fetched_at": "2026-12-08T15:32:42+00:00",
   "categories": [
     "desktop-ui",
+    "mcp",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
@@ -172,14 +173,14 @@
         "mcp-support",
         "memory-context"
       ],
-      "star_ratio": 19.391,
-      "momentum_ratio": 5.433,
+      "star_ratio": 18.598,
+      "momentum_ratio": 7.351,
       "setup_delta": -3,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "19.39x the stars (8,435 vs 435)",
-        "5.43x the star velocity (9.7/day vs 1.8/day)",
+        "18.60x the stars (8,462 vs 455)",
+        "7.35x the star velocity (13.6/day vs 1.9/day)",
         "no harder to set up (34 vs 37 friction)"
       ],
       "reasons_zh": [],
@@ -197,8 +198,8 @@
           "memory-context",
           "session-persistence"
         ],
-        "incumbent_health": 51,
-        "challenger_health": 60,
+        "incumbent_health": 52,
+        "challenger_health": 61,
         "incumbent_setup_score": 37,
         "challenger_setup_score": 34
       }

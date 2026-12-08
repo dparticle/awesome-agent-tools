@@ -12,11 +12,11 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,092 |
-| Star velocity | 35.0/day (history basis, 6d span) |
-| Health score | 63/100 |
+| Stars | 5,108 |
+| Star velocity | 22.8/day (history basis, 5d span) |
+| Health score | 61/100 |
 | Documentation | 44/100 |
-| Tier | ✅ Recommended |
+| Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | AGPL-3.0 |
 | Language | TypeScript |
@@ -77,8 +77,8 @@ Score **44/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 74.1 |
-| momentum | 29.2 |
+| popularity | 74.2 |
+| momentum | 19.0 |
 | maintenance | 100.0 |
 | documentation | 44.0 |
 | accessibility | 72.0 |

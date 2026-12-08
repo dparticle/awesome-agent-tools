@@ -2,7 +2,7 @@
 
 # cheaper-inference/OmniRoute
 
-> ~11.8B\* free tokens a month.
+> Created by Diego Souza
 
 [Repository](https://github.com/cheaper-inference/OmniRoute) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 92,750 |
-| Star velocity | 312.3/day (lifetime basis, 297d span) |
+| Stars | 92,934 |
+| Star velocity | 210.8/day (history basis, 5d span) |
 | Health score | 93/100 |
 | Documentation | 84/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-02-13 |
-| Last push | 2026-12-07 (0 days ago) |
-| Analyzed README | 227,192 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-08 (0 days ago) |
+| Analyzed README | 224,398 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -36,7 +36,7 @@
 
 ### Mobile access
 
-> ed runtime.** A best-effort compatibility path lets bun install -g omniroute start on bun:sqlite, without the same support guarantee.
+> rces: npm downloads API, Docker Hub API, GitHub Releases API, Visual Studio Marketplace gallery API, Open VSX API.
 
 ### Multi-agent orchestration
 
@@ -52,7 +52,7 @@
 
 ### API gateway / proxy
 
-> # OmniRoute — The Free AI Gateway
+> ps with an invite code get $50 more (checked 2026-11-28; free server, expect higher latency — best for testing, not production).
 
 ### Billing & metering
 
@@ -135,7 +135,7 @@ Score **84/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 99.3 |
+| popularity | 99.4 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 84.0 |

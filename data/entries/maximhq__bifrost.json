@@ -6,9 +6,9 @@
   "url": "https://github.com/maximhq/bifrost",
   "description": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS.",
   "homepage": "https://www.getmaxim.ai/bifrost",
-  "stars": 10257,
-  "forks": 1721,
-  "open_issues": 1739,
+  "stars": 10299,
+  "forks": 1730,
+  "open_issues": 1743,
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [
@@ -34,27 +34,27 @@
     "semantic-cache"
   ],
   "created_at": "2025-03-19T07:21:26Z",
-  "updated_at": "2026-12-07T14:16:11Z",
-  "pushed_at": "2026-12-07T15:17:03Z",
+  "updated_at": "2026-12-08T15:23:53Z",
+  "pushed_at": "2026-12-08T15:03:54Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "dev",
-  "age_days": 628,
+  "age_days": 629,
   "days_since_push": 0,
-  "health_score": 63,
+  "health_score": 64,
   "health_components": {
-    "popularity": 80.2,
-    "momentum": 15.4,
+    "popularity": 80.3,
+    "momentum": 21.2,
     "maintenance": 100.0,
     "documentation": 72.0,
     "accessibility": 43.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 111,
-    "days_span": 6,
-    "stars_per_day": 18.5,
-    "lifetime_stars_per_day": 16.33,
+    "stars_gained": 127,
+    "days_span": 5,
+    "stars_per_day": 25.4,
+    "lifetime_stars_per_day": 16.37,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -160,23 +160,24 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:21:34+00:00",
+  "fetched_at": "2026-12-08T15:31:54+00:00",
   "categories": [
     "failover",
-    "model-routing-2"
+    "mcp",
+    "teams-self-hosting"
   ],
-  "primary_category": "model-routing-2",
+  "primary_category": "teams-self-hosting",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by farion1231/cc-switch: covers 100% of capabilities (7/7).",
-    "note_zh": "已被 farion1231/cc-switch 取代：covers 100% of capabilities (7/7)。",
-    "superseded_by": "farion1231/cc-switch",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (7/7).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (7/7)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
     "challenger": "",
     "supersede": {
       "incumbent": "maximhq/bifrost",
-      "challenger": "farion1231/cc-switch",
+      "challenger": "cheaper-inference/omniroute",
       "incumbent_name": "maximhq/bifrost",
-      "challenger_name": "farion1231/cc-switch",
+      "challenger_name": "cheaper-inference/OmniRoute",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -190,15 +191,15 @@
         "skills-plugins",
         "usage-analytics"
       ],
-      "star_ratio": 15.568,
-      "momentum_ratio": 10.523,
-      "setup_delta": -34,
+      "star_ratio": 9.024,
+      "momentum_ratio": 8.299,
+      "setup_delta": -25,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "15.57x the stars (159,680 vs 10,257)",
-        "10.52x the star velocity (194.7/day vs 18.5/day)",
-        "no harder to set up (23 vs 57 friction)"
+        "9.02x the stars (92,934 vs 10,299)",
+        "8.30x the star velocity (210.8/day vs 25.4/day)",
+        "no harder to set up (32 vs 57 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -212,6 +213,7 @@
           "usage-analytics"
         ],
         "challenger_capabilities": [
+          "agent-runtime",
           "api-gateway",
           "auto-failover",
           "billing-metering",
@@ -219,18 +221,21 @@
           "gui-desktop",
           "mcp-support",
           "memory-context",
+          "mobile-access",
           "model-routing",
-          "multi-account-switching",
-          "parallel-execution",
-          "provider-aggregation",
-          "session-persistence",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
           "skills-plugins",
-          "usage-analytics"
+          "usage-analytics",
+          "worktree-isolation"
         ],
-        "incumbent_health": 63,
-        "challenger_health": 94,
+        "incumbent_health": 64,
+        "challenger_health": 93,
         "incumbent_setup_score": 57,
-        "challenger_setup_score": 23
+        "challenger_setup_score": 32
       }
     }
   }

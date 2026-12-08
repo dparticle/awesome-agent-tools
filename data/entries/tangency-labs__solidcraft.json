@@ -6,9 +6,9 @@
   "url": "https://github.com/tangency-labs/solidcraft",
   "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
   "homepage": "https://solidcraft.io",
-  "stars": 20302,
-  "forks": 2914,
-  "open_issues": 5749,
+  "stars": 20493,
+  "forks": 2946,
+  "open_issues": 5824,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -23,12 +23,12 @@
     "wasm"
   ],
   "created_at": "2026-10-07T18:57:48Z",
-  "updated_at": "2026-12-07T15:19:11Z",
-  "pushed_at": "2026-12-07T15:19:45Z",
+  "updated_at": "2026-12-08T15:13:01Z",
+  "pushed_at": "2026-12-08T15:29:28Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 60,
+  "age_days": 61,
   "days_since_push": 0,
   "health_score": 90,
   "health_components": {
@@ -40,16 +40,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 824,
-    "days_span": 6,
-    "stars_per_day": 137.33,
-    "lifetime_stars_per_day": 338.37,
+    "stars_gained": 844,
+    "days_span": 5,
+    "stars_per_day": 168.8,
+    "lifetime_stars_per_day": 335.95,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "tangency-labs/solidcraft",
-    "readme_chars": 21206,
+    "readme_chars": 21443,
     "capabilities": [
       "mcp-support",
       "gui-desktop"
@@ -109,7 +109,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.283
+      "external_link_ratio": 0.28
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -121,7 +121,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:20:50+00:00",
+  "fetched_at": "2026-12-08T15:31:17+00:00",
   "categories": [
     "desktop-ui"
   ],

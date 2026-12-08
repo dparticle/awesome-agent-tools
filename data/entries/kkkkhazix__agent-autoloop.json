@@ -6,9 +6,9 @@
   "url": "https://github.com/KKKKhazix/agent-autoloop",
   "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
   "homepage": "",
-  "stars": 7216,
-  "forks": 1321,
-  "open_issues": 7,
+  "stars": 7268,
+  "forks": 1329,
+  "open_issues": 1,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -25,33 +25,33 @@
     "workflow"
   ],
   "created_at": "2026-11-03T08:02:11Z",
-  "updated_at": "2026-12-07T14:59:47Z",
-  "pushed_at": "2026-12-07T05:32:46Z",
+  "updated_at": "2026-12-08T15:19:51Z",
+  "pushed_at": "2026-12-08T05:04:19Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 34,
+  "age_days": 35,
   "days_since_push": 0,
-  "health_score": 67,
+  "health_score": 69,
   "health_components": {
     "popularity": 77.2,
-    "momentum": 32.5,
+    "momentum": 37.3,
     "maintenance": 100.0,
     "documentation": 59.0,
     "accessibility": 72.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 234,
-    "days_span": 6,
-    "stars_per_day": 39.0,
-    "lifetime_stars_per_day": 212.24,
+    "stars_gained": 224,
+    "days_span": 5,
+    "stars_per_day": 44.8,
+    "lifetime_stars_per_day": 207.66,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "KKKKhazix/agent-autoloop",
-    "readme_chars": 11828,
+    "readme_chars": 11930,
     "capabilities": [
       "quota-management",
       "api-gateway",
@@ -67,7 +67,7 @@
       "usage-analytics": "上验证过，GitLab Webhook 按官方文档的格式测试，没连过真实 GitLab。",
       "session-persistence": "下面的性能数字 npm run benchmark ### 实测性能 Apple M5 Pro、24 GB、Node 24.21.0。",
       "mcp-support": "进到上线：审代码 → 等 CI → 合并 PR → 等部署 → 核对线上版本。",
-      "notifications": "也失败时，保留原结论并通知你回执没有生效（通用命令没有会话，直接走这一步）。",
+      "notifications": "一次几点恢复；给它写了替补（fallback）的，这期间活先交给替补。",
       "cross-agent-support": "Mentions Claude Code, Codex, Cursor, Gemini CLI"
     },
     "capability_hits": {
@@ -132,7 +132,7 @@
       "signals": [
         "Chinese: directory framing"
       ],
-      "external_link_ratio": 0.93
+      "external_link_ratio": 0.922
     },
     "highlights": [
       "一台电脑、一条命令就能跑。 装在你的 Windows、Mac 或 Linux 上，不用买云服务器，也不用开放公网端口。",
@@ -149,10 +149,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:21:04+00:00",
+  "fetched_at": "2026-12-08T15:31:28+00:00",
   "categories": [
-    "billing",
-    "sessions-memory"
+    "billing"
   ],
   "primary_category": "billing",
   "lifecycle": {

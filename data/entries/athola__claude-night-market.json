@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 379,
-  "days_since_push": 1,
+  "age_days": 380,
+  "days_since_push": 3,
   "health_score": 52,
   "health_components": {
     "popularity": 51.1,
@@ -52,7 +52,7 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 6,
+    "days_span": 5,
     "stars_per_day": 0.0,
     "lifetime_stars_per_day": 0.94,
     "basis": "history",
@@ -142,7 +142,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:22:40+00:00",
+  "fetched_at": "2026-12-08T15:32:49+00:00",
   "categories": [
     "failover-2"
   ],
@@ -168,14 +168,14 @@
         "notifications",
         "skills-plugins"
       ],
-      "star_ratio": 142.422,
-      "momentum_ratio": 1118.2,
+      "star_ratio": 142.779,
+      "momentum_ratio": 1238.4,
       "setup_delta": -19,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "142.42x the stars (50,987 vs 358)",
-        "1118.20x the star velocity (55.9/day vs 0.0/day)",
+        "142.78x the stars (51,115 vs 358)",
+        "1238.40x the star velocity (61.9/day vs 0.0/day)",
         "no harder to set up (23 vs 42 friction)"
       ],
       "reasons_zh": [],
@@ -204,7 +204,7 @@
           "usage-analytics"
         ],
         "incumbent_health": 52,
-        "challenger_health": 80,
+        "challenger_health": 81,
         "incumbent_setup_score": 42,
         "challenger_setup_score": 23
       }

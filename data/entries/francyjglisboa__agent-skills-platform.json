@@ -6,7 +6,7 @@
   "url": "https://github.com/FrancyJGLisboa/agent-skills-platform",
   "description": "Build tested agent skills and govern their lifecycle through a user-defined marketplace: evidence, discovery, updates, rollback, quarantine, and 17-platform distribution.",
   "homepage": "https://francyjglisboa.github.io/agent-skills-platform/",
-  "stars": 2420,
+  "stars": 2421,
   "forks": 265,
   "open_issues": 3,
   "language": "Python",
@@ -24,13 +24,13 @@
     "skill-marketplace"
   ],
   "created_at": "2025-10-18T15:01:46Z",
-  "updated_at": "2026-12-07T08:16:30Z",
+  "updated_at": "2026-12-07T18:20:31Z",
   "pushed_at": "2026-09-15T17:31:46Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 415,
-  "days_since_push": 82,
+  "age_days": 416,
+  "days_since_push": 83,
   "health_score": 52,
   "health_components": {
     "popularity": 67.7,
@@ -42,9 +42,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 2,
-    "days_span": 6,
-    "stars_per_day": 0.33,
-    "lifetime_stars_per_day": 5.83,
+    "days_span": 5,
+    "stars_per_day": 0.4,
+    "lifetime_stars_per_day": 5.82,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -131,11 +131,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:21:46+00:00",
+  "fetched_at": "2026-12-08T15:32:05+00:00",
   "categories": [
     "desktop-ui",
-    "failover-2",
-    "sessions-memory"
+    "failover-2"
   ],
   "primary_category": "failover-2",
   "lifecycle": {
@@ -161,14 +160,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 21.069,
-      "momentum_ratio": 169.424,
+      "star_ratio": 21.113,
+      "momentum_ratio": 154.8,
       "setup_delta": 8,
       "dominance": 0.96,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "21.07x the stars (50,987 vs 2,420)",
-        "169.42x the star velocity (55.9/day vs 0.3/day)",
+        "21.11x the stars (51,115 vs 2,421)",
+        "154.80x the star velocity (61.9/day vs 0.4/day)",
         "slightly heavier setup (+8 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -199,7 +198,7 @@
           "usage-analytics"
         ],
         "incumbent_health": 52,
-        "challenger_health": 80,
+        "challenger_health": 81,
         "incumbent_setup_score": 15,
         "challenger_setup_score": 23
       }

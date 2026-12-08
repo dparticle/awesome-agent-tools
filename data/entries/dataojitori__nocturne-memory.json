@@ -6,8 +6,8 @@
   "url": "https://github.com/Dataojitori/nocturne_memory",
   "description": "A lightweight, rollbackable, and visual Long-Term Memory Server for MCP Agents. Say goodbye to Vector RAG and amnesia. Empower your AI with persistent, graph-like structured memory across any model, session, or tool. Drop-in replacement for OpenClaw.",
   "homepage": "https://misaligned.top/memory",
-  "stars": 1445,
-  "forks": 177,
+  "stars": 1446,
+  "forks": 178,
   "open_issues": 6,
   "language": "Python",
   "license": "MIT",
@@ -31,17 +31,17 @@
     "sqlite"
   ],
   "created_at": "2025-12-25T08:45:54Z",
-  "updated_at": "2026-12-06T18:30:02Z",
+  "updated_at": "2026-12-08T07:59:17Z",
   "pushed_at": "2026-11-03T20:01:16Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 347,
-  "days_since_push": 33,
+  "age_days": 348,
+  "days_since_push": 34,
   "health_score": 49,
   "health_components": {
     "popularity": 63.2,
-    "momentum": 0.6,
+    "momentum": 0.7,
     "maintenance": 78.0,
     "documentation": 66.0,
     "accessibility": 40.0
@@ -49,8 +49,8 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 4,
-    "days_span": 6,
-    "stars_per_day": 0.67,
+    "days_span": 5,
+    "stars_per_day": 0.8,
     "lifetime_stars_per_day": 4.16,
     "basis": "history",
     "is_fast_riser": false
@@ -153,8 +153,8 @@
     "highlights": [
       "Valid Domains：AI 可以创建记忆的命名空间（默认：core, writer, game, notes, narrative）。",
       "Boot URIs：system://boot 启动时自动载入的记忆——你的 AI 的\"灵魂锚点\"。",
-      "设置 API Token（点 Generate 自动生成）",
-      "使用命名空间时，可为每个 Agent 指定独立的启动记忆。"
+      "使用命名空间时，可为每个 Agent 指定独立的启动记忆。",
+      "设置 API Token（点 Generate 自动生成）"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -165,8 +165,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:21:52+00:00",
+  "fetched_at": "2026-12-08T15:32:10+00:00",
   "categories": [
+    "security-remote-control",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",

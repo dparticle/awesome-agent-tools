@@ -6,7 +6,7 @@
   "url": "https://github.com/Arvincreator/project-golem",
   "description": "OS-level autonomous AI agent with long-term memory, multi-agent coordination, Titan Chronos scheduler & Moltbot Social Core",
   "homepage": "",
-  "stars": 644,
+  "stars": 643,
   "forks": 104,
   "open_issues": 6,
   "language": "JavaScript",
@@ -24,27 +24,27 @@
     "telegram-bot-ai-assistant"
   ],
   "created_at": "2026-01-30T10:33:16Z",
-  "updated_at": "2026-12-06T18:39:22Z",
+  "updated_at": "2026-12-08T03:44:11Z",
   "pushed_at": "2026-06-22T05:35:37Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 311,
-  "days_since_push": 168,
+  "age_days": 312,
+  "days_since_push": 169,
   "health_score": 38,
   "health_components": {
     "popularity": 56.2,
-    "momentum": 0.1,
+    "momentum": 0.0,
     "maintenance": 55.0,
     "documentation": 30.0,
     "accessibility": 55.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 1,
-    "days_span": 6,
-    "stars_per_day": 0.17,
-    "lifetime_stars_per_day": 2.07,
+    "stars_gained": 0,
+    "days_span": 5,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 2.06,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -119,17 +119,66 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:22:16+00:00",
+  "fetched_at": "2026-12-08T15:32:31+00:00",
   "categories": [
-    "desktop-ui",
-    "failover-2"
+    "failover-2",
+    "mcp"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "mcp",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by hoangsonww/Claude-Code-Agent-Monitor: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 hoangsonww/Claude-Code-Agent-Monitor 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "hoangsonww/Claude-Code-Agent-Monitor",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "arvincreator/project-golem",
+      "challenger": "hoangsonww/claude-code-agent-monitor",
+      "incumbent_name": "Arvincreator/project-golem",
+      "challenger_name": "hoangsonww/Claude-Code-Agent-Monitor",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "gui-desktop",
+        "mcp-support",
+        "multi-agent-orchestration",
+        "skills-plugins"
+      ],
+      "star_ratio": 1.921,
+      "momentum_ratio": 24.0,
+      "setup_delta": -15,
+      "dominance": 0.899,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "1.92x the stars (1,235 vs 643)",
+        "24.00x the star velocity (1.2/day vs 0.0/day)",
+        "no harder to set up (30 vs 45 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "gui-desktop",
+          "mcp-support",
+          "multi-agent-orchestration",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "multi-agent-orchestration",
+          "notifications",
+          "session-persistence",
+          "skills-plugins"
+        ],
+        "incumbent_health": 38,
+        "challenger_health": 55,
+        "incumbent_setup_score": 45,
+        "challenger_setup_score": 30
+      }
+    }
   }
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/EL4CTEO/blender-skills",
   "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
   "homepage": "",
-  "stars": 5142,
-  "forks": 504,
-  "open_issues": 1,
+  "stars": 5243,
+  "forks": 511,
+  "open_issues": 0,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -32,28 +32,28 @@
     "unreal-engine"
   ],
   "created_at": "2026-10-14T19:08:14Z",
-  "updated_at": "2026-12-07T15:14:32Z",
-  "pushed_at": "2026-12-04T22:36:07Z",
+  "updated_at": "2026-12-08T15:30:35Z",
+  "pushed_at": "2026-12-07T19:00:09Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 53,
-  "days_since_push": 2,
-  "health_score": 74,
+  "age_days": 54,
+  "days_since_push": 0,
+  "health_score": 79,
   "health_components": {
-    "popularity": 74.2,
-    "momentum": 80.8,
+    "popularity": 74.4,
+    "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 30.0,
     "accessibility": 75.0
   },
-  "tier": "recommended",
+  "tier": "flagship",
   "momentum": {
-    "stars_gained": 5142,
-    "days_span": 53,
-    "stars_per_day": 97.02,
-    "lifetime_stars_per_day": 97.02,
-    "basis": "lifetime",
+    "stars_gained": 770,
+    "days_span": 5,
+    "stars_per_day": 154.0,
+    "lifetime_stars_per_day": 97.09,
+    "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
@@ -132,9 +132,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:21:08+00:00",
+  "fetched_at": "2026-12-08T15:31:31+00:00",
   "categories": [
-    "failover-2"
+    "failover-2",
+    "mcp"
   ],
   "primary_category": "failover-2",
   "lifecycle": {

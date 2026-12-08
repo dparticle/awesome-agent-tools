@@ -6,7 +6,7 @@
   "url": "https://github.com/shader-effects-inc/shaders",
   "description": "The canvas where agents ship magic.",
   "homepage": "https://shaders.com",
-  "stars": 6146,
+  "stars": 6153,
   "forks": 296,
   "open_issues": 3,
   "language": "TypeScript",
@@ -23,13 +23,13 @@
     "webgpu-shaders"
   ],
   "created_at": "2026-09-29T16:36:26Z",
-  "updated_at": "2026-12-07T14:24:02Z",
+  "updated_at": "2026-12-08T11:39:49Z",
   "pushed_at": "2026-12-04T17:50:46Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 68,
-  "days_since_push": 2,
+  "age_days": 69,
+  "days_since_push": 3,
   "health_score": 59,
   "health_components": {
     "popularity": 75.8,
@@ -40,10 +40,10 @@
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 42,
-    "days_span": 6,
+    "stars_gained": 35,
+    "days_span": 5,
     "stars_per_day": 7.0,
-    "lifetime_stars_per_day": 90.38,
+    "lifetime_stars_per_day": 89.17,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -129,9 +129,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:21:06+00:00",
+  "fetched_at": "2026-12-08T15:31:30+00:00",
   "categories": [
-    "desktop-ui"
+    "desktop-ui",
+    "mcp"
   ],
   "primary_category": "desktop-ui",
   "lifecycle": {

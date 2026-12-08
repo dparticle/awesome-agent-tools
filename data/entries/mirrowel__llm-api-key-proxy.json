@@ -7,7 +7,7 @@
   "description": "Universal LLM Gateway: One API, every LLM. OpenAI/Anthropic-compatible endpoints with multi-provider translation and intelligent load-balancing.",
   "homepage": "",
   "stars": 567,
-  "forks": 107,
+  "forks": 106,
   "open_issues": 18,
   "language": "Python",
   "license": "NOASSERTION",
@@ -24,21 +24,21 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 544,
-  "days_since_push": 5,
+  "age_days": 545,
+  "days_since_push": 6,
   "health_score": 51,
   "health_components": {
     "popularity": 55.1,
-    "momentum": 0.4,
+    "momentum": 0.3,
     "maintenance": 100.0,
     "documentation": 70.0,
     "accessibility": 34.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
-    "days_span": 6,
-    "stars_per_day": 0.5,
+    "stars_gained": 2,
+    "days_span": 5,
+    "stars_per_day": 0.4,
     "lifetime_stars_per_day": 1.04,
     "basis": "history",
     "is_fast_riser": false
@@ -167,13 +167,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:22:19+00:00",
+  "fetched_at": "2026-12-08T15:32:33+00:00",
   "categories": [
     "failover",
-    "model-routing-2",
     "teams-self-hosting"
   ],
-  "primary_category": "model-routing-2",
+  "primary_category": "teams-self-hosting",
   "lifecycle": {
     "state": "active",
     "note_en": "",

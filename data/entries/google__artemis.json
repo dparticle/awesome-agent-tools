@@ -6,9 +6,9 @@
   "url": "https://github.com/google/artemis",
   "description": "ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code.  It also achieves 99%+ success rate on AndroidWorld Benchmark.",
   "homepage": "",
-  "stars": 18486,
-  "forks": 2076,
-  "open_issues": 196,
+  "stars": 18510,
+  "forks": 2082,
+  "open_issues": 198,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -19,27 +19,27 @@
     "testing"
   ],
   "created_at": "2026-08-13T17:59:37Z",
-  "updated_at": "2026-12-07T15:01:41Z",
+  "updated_at": "2026-12-08T14:59:30Z",
   "pushed_at": "2026-10-01T21:37:15Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 115,
-  "days_since_push": 66,
-  "health_score": 61,
+  "age_days": 116,
+  "days_since_push": 67,
+  "health_score": 62,
   "health_components": {
     "popularity": 85.3,
-    "momentum": 22.6,
+    "momentum": 25.7,
     "maintenance": 78.0,
     "documentation": 68.0,
     "accessibility": 44.0
   },
-  "tier": "notable",
+  "tier": "recommended",
   "momentum": {
-    "stars_gained": 163,
-    "days_span": 6,
-    "stars_per_day": 27.17,
-    "lifetime_stars_per_day": 160.75,
+    "stars_gained": 154,
+    "days_span": 5,
+    "stars_per_day": 30.8,
+    "lifetime_stars_per_day": 159.57,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -148,77 +148,16 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:20:51+00:00",
+  "fetched_at": "2026-12-08T15:31:17+00:00",
   "categories": [
-    "mobile"
+    "mcp"
   ],
-  "primary_category": "mobile",
+  "primary_category": "mcp",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by msitarzewski/agency-agents: covers 100% of capabilities (6/6).",
-    "note_zh": "已被 msitarzewski/agency-agents 取代：covers 100% of capabilities (6/6)。",
-    "superseded_by": "msitarzewski/agency-agents",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "google/artemis",
-      "challenger": "msitarzewski/agency-agents",
-      "incumbent_name": "google/artemis",
-      "challenger_name": "msitarzewski/agency-agents",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "auto-failover",
-        "cross-agent-support",
-        "mcp-support",
-        "mobile-access",
-        "multi-agent-orchestration",
-        "notifications"
-      ],
-      "star_ratio": 9.385,
-      "momentum_ratio": 5.735,
-      "setup_delta": -55,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (6/6)",
-        "9.38x the stars (173,490 vs 18,486)",
-        "5.74x the star velocity (155.8/day vs 27.2/day)",
-        "no harder to set up (1 vs 56 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "auto-failover",
-          "cross-agent-support",
-          "mcp-support",
-          "mobile-access",
-          "multi-agent-orchestration",
-          "notifications"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "multi-account-switching",
-          "multi-agent-orchestration",
-          "notifications",
-          "parallel-execution",
-          "security-isolation",
-          "team-collaboration",
-          "voice-input"
-        ],
-        "incumbent_health": 61,
-        "challenger_health": 98,
-        "incumbent_setup_score": 56,
-        "challenger_setup_score": 1
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

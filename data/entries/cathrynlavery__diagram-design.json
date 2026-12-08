@@ -6,9 +6,9 @@
   "url": "https://github.com/cathrynlavery/diagram-design",
   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
   "homepage": "https://diagramdesign.dev",
-  "stars": 80221,
-  "forks": 5573,
-  "open_issues": 47,
+  "stars": 80710,
+  "forks": 5563,
+  "open_issues": 42,
   "language": "HTML",
   "license": "MIT",
   "topics": [
@@ -22,12 +22,12 @@
     "svg"
   ],
   "created_at": "2026-04-16T18:01:16Z",
-  "updated_at": "2026-12-07T15:14:51Z",
-  "pushed_at": "2026-12-06T17:35:54Z",
+  "updated_at": "2026-12-08T15:24:56Z",
+  "pushed_at": "2026-12-08T11:13:19Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 234,
+  "age_days": 235,
   "days_since_push": 0,
   "health_score": 91,
   "health_components": {
@@ -39,16 +39,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 3102,
-    "days_span": 6,
-    "stars_per_day": 517.0,
-    "lifetime_stars_per_day": 342.82,
+    "stars_gained": 2724,
+    "days_span": 5,
+    "stars_per_day": 544.8,
+    "lifetime_stars_per_day": 343.45,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "cathrynlavery/diagram-design",
-    "readme_chars": 62372,
+    "readme_chars": 64301,
     "capabilities": [
       "parallel-execution",
       "billing-metering",
@@ -61,7 +61,7 @@
       "parallel-execution": "board a brand once, save the result as a named profile, then add a .diagram-design marker containing profile: to each client project.",
       "billing-metering": "t; Treemap covers marimekko; Dependency covers arc diagram.",
       "skills-plugins": "skills/diagram-design/SKILL.md, and installs the whole skill (references/, assets/, scripts/) into every host root you select, including Cursor's:",
-      "mcp-support": "?motion=static, wait for document.fonts.ready, and confirm the motion root has data-frame=\"static\" before capture.",
+      "mcp-support": "arding can update references/style-guide.md; profile commands can read and save profiles under ~/.diagram-design/profiles/; and a project can contain a .diagram-design marker selecting a profile.",
       "team-collaboration": "",
       "cross-agent-support": "Mentions Amp, Claude Code, Cline, Codex"
     },
@@ -69,7 +69,7 @@
       "parallel-execution": 1,
       "billing-metering": 1,
       "skills-plugins": 4,
-      "mcp-support": 6,
+      "mcp-support": 8,
       "team-collaboration": 1,
       "cross-agent-support": 9
     },
@@ -136,7 +136,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.289
+      "external_link_ratio": 0.28
     },
     "highlights": [
       "python3 skills/diagram-design/scripts/verify_geometry.py reports 0 findings.",
@@ -152,11 +152,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:21:22+00:00",
+  "fetched_at": "2026-12-08T15:31:45+00:00",
   "categories": [
-    "teams-self-hosting"
+    "billing-3"
   ],
-  "primary_category": "teams-self-hosting",
+  "primary_category": "billing-3",
   "lifecycle": {
     "state": "active",
     "note_en": "",

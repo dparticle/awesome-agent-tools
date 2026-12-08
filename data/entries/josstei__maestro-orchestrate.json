@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 301,
-  "days_since_push": 35,
+  "age_days": 302,
+  "days_since_push": 36,
   "health_score": 46,
   "health_components": {
     "popularity": 53.8,
@@ -52,7 +52,7 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 8,
+    "days_span": 9,
     "stars_per_day": 0.0,
     "lifetime_stars_per_day": 1.63,
     "basis": "history",
@@ -135,22 +135,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:22:26+00:00",
+  "fetched_at": "2026-12-08T15:32:39+00:00",
   "categories": [
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by microsoft/TokenEconomizer: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 microsoft/TokenEconomizer 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "microsoft/TokenEconomizer",
+    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "HKUDS/DeepTutor",
     "challenger": "",
     "supersede": {
       "incumbent": "josstei/maestro-orchestrate",
-      "challenger": "microsoft/tokeneconomizer",
+      "challenger": "hkuds/deeptutor",
       "incumbent_name": "josstei/maestro-orchestrate",
-      "challenger_name": "microsoft/TokenEconomizer",
+      "challenger_name": "HKUDS/DeepTutor",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -161,15 +161,15 @@
         "multi-agent-orchestration",
         "session-persistence"
       ],
-      "star_ratio": 17.171,
-      "momentum_ratio": 493.4,
-      "setup_delta": -15,
+      "star_ratio": 135.014,
+      "momentum_ratio": 4800.0,
+      "setup_delta": -3,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "17.17x the stars (8,448 vs 492)",
-        "493.40x the star velocity (24.7/day vs 0.0/day)",
-        "no harder to set up (36 vs 51 friction)"
+        "135.01x the stars (66,427 vs 492)",
+        "4800.00x the star velocity (240.0/day vs 0.0/day)",
+        "no harder to set up (48 vs 51 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -181,18 +181,27 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "auto-failover",
+          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-account-switching",
           "multi-agent-orchestration",
-          "notifications",
           "security-isolation",
-          "session-persistence"
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics",
+          "worktree-isolation"
         ],
         "incumbent_health": 46,
-        "challenger_health": 65,
+        "challenger_health": 90,
         "incumbent_setup_score": 51,
-        "challenger_setup_score": 36
+        "challenger_setup_score": 48
       }
     }
   }

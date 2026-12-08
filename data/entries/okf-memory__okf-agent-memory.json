@@ -6,8 +6,8 @@
   "url": "https://github.com/okf-memory/okf-agent-memory",
   "description": "Git-native persistent memory for AI coding agents. Implements Google OKF v0.3 with sub-300µs in-memory BM25 search, embedded MCP server, and progressive disclosure. Slashes token bloat by 80% with zero external databases or dependencies. Built in pure Go.",
   "homepage": "https://okf-memory.dev",
-  "stars": 886,
-  "forks": 71,
+  "stars": 887,
+  "forks": 72,
   "open_issues": 2,
   "language": "Go",
   "license": "MIT",
@@ -32,27 +32,27 @@
     "persistent-memory"
   ],
   "created_at": "2026-09-05T21:26:04Z",
-  "updated_at": "2026-12-06T19:31:21Z",
+  "updated_at": "2026-12-08T14:14:54Z",
   "pushed_at": "2026-11-29T09:09:08Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "develop",
-  "age_days": 92,
-  "days_since_push": 8,
+  "age_days": 93,
+  "days_since_push": 9,
   "health_score": 53,
   "health_components": {
-    "popularity": 58.9,
-    "momentum": 0.8,
+    "popularity": 59.0,
+    "momentum": 1.2,
     "maintenance": 92.0,
     "documentation": 70.0,
     "accessibility": 55.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 6,
-    "days_span": 6,
-    "stars_per_day": 1.0,
-    "lifetime_stars_per_day": 9.63,
+    "stars_gained": 7,
+    "days_span": 5,
+    "stars_per_day": 1.4,
+    "lifetime_stars_per_day": 9.54,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -146,24 +146,24 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:22:09+00:00",
+  "fetched_at": "2026-12-08T15:32:24+00:00",
   "categories": [
     "desktop-ui",
-    "failover-2",
+    "mcp",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by kajisho5/ffmpeg-skill: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 kajisho5/ffmpeg-skill 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "kajisho5/ffmpeg-skill",
+    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "HKUDS/DeepTutor",
     "challenger": "",
     "supersede": {
       "incumbent": "okf-memory/okf-agent-memory",
-      "challenger": "kajisho5/ffmpeg-skill",
+      "challenger": "hkuds/deeptutor",
       "incumbent_name": "okf-memory/okf-agent-memory",
-      "challenger_name": "kajisho5/ffmpeg-skill",
+      "challenger_name": "HKUDS/DeepTutor",
       "kind": "supersede",
       "source": "auto",
       "confidence": "medium",
@@ -175,15 +175,15 @@
         "memory-context",
         "multi-agent-orchestration"
       ],
-      "star_ratio": 16.849,
-      "momentum_ratio": 261.67,
-      "setup_delta": 5,
-      "dominance": 0.975,
+      "star_ratio": 74.89,
+      "momentum_ratio": 171.429,
+      "setup_delta": 3,
+      "dominance": 0.985,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "16.85x the stars (14,928 vs 886)",
-        "261.67x the star velocity (261.7/day vs 1.0/day)",
-        "slightly heavier setup (+5 friction, within tolerance)"
+        "74.89x the stars (66,427 vs 887)",
+        "171.43x the star velocity (240.0/day vs 1.4/day)",
+        "slightly heavier setup (+3 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -196,21 +196,27 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "api-gateway",
           "auto-failover",
+          "billing-metering",
           "cross-agent-support",
+          "gui-desktop",
           "mcp-support",
           "memory-context",
+          "model-routing",
+          "multi-account-switching",
           "multi-agent-orchestration",
-          "notifications",
           "security-isolation",
+          "self-hosted",
+          "session-persistence",
           "skills-plugins",
-          "voice-input"
+          "team-collaboration",
+          "usage-analytics",
+          "worktree-isolation"
         ],
         "incumbent_health": 53,
-        "challenger_health": 92,
+        "challenger_health": 90,
         "incumbent_setup_score": 45,
-        "challenger_setup_score": 50
+        "challenger_setup_score": 48
       }
     }
   }

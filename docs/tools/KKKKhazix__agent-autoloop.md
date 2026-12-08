@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 7,216 |
-| Star velocity | 39.0/day (history basis, 6d span) |
-| Health score | 67/100 |
+| Stars | 7,268 |
+| Star velocity | 44.8/day (history basis, 5d span) |
+| Health score | 69/100 |
 | Documentation | 59/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-11-03 |
-| Last push | 2026-12-07 (0 days ago) |
-| Analyzed README | 11,828 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-08 (0 days ago) |
+| Analyzed README | 11,930 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -46,7 +46,7 @@
 
 ### Notifications
 
-> 也失败时，保留原结论并通知你回执没有生效（通用命令没有会话，直接走这一步）。
+> 一次几点恢复；给它写了替补（fallback）的，这期间活先交给替补。
 
 ### Cross-agent support
 
@@ -86,7 +86,7 @@ Score **59/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 77.2 |
-| momentum | 32.5 |
+| momentum | 37.3 |
 | maintenance | 100.0 |
 | documentation | 59.0 |
 | accessibility | 72.0 |

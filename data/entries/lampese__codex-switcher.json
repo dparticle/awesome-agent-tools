@@ -6,8 +6,8 @@
   "url": "https://github.com/Lampese/codex-switcher",
   "description": "A Desktop Application for Managing Multiple OpenAI Codex CLI Accounts",
   "homepage": "",
-  "stars": 949,
-  "forks": 166,
+  "stars": 951,
+  "forks": 167,
   "open_issues": 71,
   "language": "Rust",
   "license": "MIT",
@@ -21,26 +21,26 @@
     "vibe-coding"
   ],
   "created_at": "2026-01-14T02:44:13Z",
-  "updated_at": "2026-12-04T13:20:21Z",
+  "updated_at": "2026-12-08T06:26:28Z",
   "pushed_at": "2026-11-30T13:32:14Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 327,
-  "days_since_push": 7,
-  "health_score": 51,
+  "age_days": 328,
+  "days_since_push": 8,
+  "health_score": 49,
   "health_components": {
-    "popularity": 59.5,
-    "momentum": 0.6,
-    "maintenance": 100.0,
+    "popularity": 59.6,
+    "momentum": 0.8,
+    "maintenance": 92.0,
     "documentation": 34.0,
     "accessibility": 72.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 4,
-    "days_span": 6,
-    "stars_per_day": 0.67,
+    "stars_gained": 5,
+    "days_span": 5,
+    "stars_per_day": 1.0,
     "lifetime_stars_per_day": 2.9,
     "basis": "history",
     "is_fast_riser": false
@@ -133,7 +133,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:22:06+00:00",
+  "fetched_at": "2026-12-08T15:32:22+00:00",
   "categories": [
     "billing"
   ],
@@ -159,14 +159,14 @@
         "multi-agent-orchestration",
         "quota-management"
       ],
-      "star_ratio": 49.031,
-      "momentum_ratio": 544.284,
+      "star_ratio": 49.298,
+      "momentum_ratio": 377.0,
       "setup_delta": -25,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "49.03x the stars (46,530 vs 949)",
-        "544.28x the star velocity (364.7/day vs 0.7/day)",
+        "49.30x the stars (46,882 vs 951)",
+        "377.00x the star velocity (377.0/day vs 1.0/day)",
         "no harder to set up (11 vs 36 friction)"
       ],
       "reasons_zh": [],
@@ -187,7 +187,7 @@
           "multi-agent-orchestration",
           "quota-management"
         ],
-        "incumbent_health": 51,
+        "incumbent_health": 49,
         "challenger_health": 92,
         "incumbent_setup_score": 36,
         "challenger_setup_score": 11

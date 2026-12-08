@@ -6,9 +6,9 @@
   "url": "https://github.com/lemomo-ai/lemo-opuscar",
   "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
   "homepage": "https://lemomo-ai.github.io/lemo-opuscar/",
-  "stars": 26638,
-  "forks": 3536,
-  "open_issues": 3,
+  "stars": 27020,
+  "forks": 3594,
+  "open_issues": 4,
   "language": "JavaScript",
   "license": "NOASSERTION",
   "topics": [
@@ -34,16 +34,16 @@
     "webgl"
   ],
   "created_at": "2026-09-26T10:10:41Z",
-  "updated_at": "2026-12-07T15:16:24Z",
+  "updated_at": "2026-12-08T15:24:25Z",
   "pushed_at": "2026-11-26T09:48:06Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 72,
-  "days_since_push": 11,
+  "age_days": 73,
+  "days_since_push": 12,
   "health_score": 84,
   "health_components": {
-    "popularity": 88.5,
+    "popularity": 88.6,
     "momentum": 100.0,
     "maintenance": 92.0,
     "documentation": 58.0,
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 3001,
-    "days_span": 6,
-    "stars_per_day": 500.17,
-    "lifetime_stars_per_day": 369.97,
+    "stars_gained": 2668,
+    "days_span": 5,
+    "stars_per_day": 533.6,
+    "lifetime_stars_per_day": 370.14,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -139,7 +139,7 @@
       "2026-11-12 · 33 种新风格：现在共 99 种，按画面像什么分成 15 类；画廊有中文版和英文版，每个风格都有自己的一页；部分 demo 片重新做了，修了 bug，优化了风格提示词。",
       "默认输出 1920×1080、24 fps（有些风格自带帧率，比如 30 fps），其他尺寸可以指定。",
       "一个问题一个问题定方案。 拿来做什么（做什么片、发在哪个平台，竖屏就用 1080×1920 或 1080×1440；有没有品牌色、logo、字体或固定角色），想改哪里、往哪个方向改，最后起名字。改库里的风格时，它先把风格分成三组讲给你听：放心改（配色、字体、动作快慢、声音、标志镜头）、一改就变味（材质和画法、配色的逻辑、镜头语法）、不能改（风格的本质，改了就是另一个风格）。每…",
-      "2026-10-22 · 新玩法「改成你自己的风格」：改库里的风格或从空白做，存成你自己的。"
+      "2026-11-26 · 两万颗星，谢谢大家！"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -148,7 +148,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:20:49+00:00",
+  "fetched_at": "2026-12-08T15:31:15+00:00",
   "categories": [
     "desktop-ui",
     "failover"

@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 199,
-  "days_since_push": 130,
+  "age_days": 200,
+  "days_since_push": 131,
   "health_score": 41,
   "health_components": {
     "popularity": 52.9,
@@ -31,9 +31,9 @@
   "tier": "watchlist",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 6,
+    "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 2.23,
+    "lifetime_stars_per_day": 2.21,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -124,26 +124,27 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:22:33+00:00",
+  "fetched_at": "2026-12-08T15:32:43+00:00",
   "categories": [
     "desktop-ui",
-    "failover-2"
+    "failover-2",
+    "sessions-memory"
   ],
-  "primary_category": "failover-2",
+  "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "sickn33/agentic-awesome-skills",
+    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "HKUDS/DeepTutor",
     "challenger": "",
     "supersede": {
       "incumbent": "autoloops/greplica",
-      "challenger": "sickn33/agentic-awesome-skills",
+      "challenger": "hkuds/deeptutor",
       "incumbent_name": "Autoloops/greplica",
-      "challenger_name": "sickn33/agentic-awesome-skills",
+      "challenger_name": "HKUDS/DeepTutor",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "high",
+      "confidence": "medium",
       "coverage": 1.0,
       "covered": [
         "agent-runtime",
@@ -152,15 +153,15 @@
         "self-hosted",
         "skills-plugins"
       ],
-      "star_ratio": 115.095,
-      "momentum_ratio": 1118.2,
-      "setup_delta": -14,
-      "dominance": 1.0,
+      "star_ratio": 149.948,
+      "momentum_ratio": 4800.0,
+      "setup_delta": 11,
+      "dominance": 0.945,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "115.09x the stars (50,987 vs 443)",
-        "1118.20x the star velocity (55.9/day vs 0.0/day)",
-        "no harder to set up (23 vs 37 friction)"
+        "149.95x the stars (66,427 vs 443)",
+        "4800.00x the star velocity (240.0/day vs 0.0/day)",
+        "slightly heavier setup (+11 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -173,25 +174,27 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "auto-failover",
           "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
-          "mobile-access",
           "model-routing",
+          "multi-account-switching",
           "multi-agent-orchestration",
-          "notifications",
           "security-isolation",
           "self-hosted",
+          "session-persistence",
           "skills-plugins",
           "team-collaboration",
-          "usage-analytics"
+          "usage-analytics",
+          "worktree-isolation"
         ],
         "incumbent_health": 41,
-        "challenger_health": 80,
+        "challenger_health": 90,
         "incumbent_setup_score": 37,
-        "challenger_setup_score": 23
+        "challenger_setup_score": 48
       }
     }
   }

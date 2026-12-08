@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 80,221 |
-| Star velocity | 517.0/day (history basis, 6d span) |
+| Stars | 80,710 |
+| Star velocity | 544.8/day (history basis, 5d span) |
 | Health score | 91/100 |
 | Documentation | 68/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | HTML |
 | Created | 2026-04-16 |
-| Last push | 2026-12-06 (0 days ago) |
-| Analyzed README | 62,372 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-08 (0 days ago) |
+| Analyzed README | 64,301 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -40,7 +40,7 @@
 
 ### MCP support
 
-> ?motion=static, wait for document.fonts.ready, and confirm the motion root has data-frame="static" before capture.
+> arding can update references/style-guide.md; profile commands can read and save profiles under ~/.diagram-design/profiles/; and a project can contain a .diagram-design marker selecting a profile.
 
 ### Team collaboration
 

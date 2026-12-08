@@ -6,9 +6,9 @@
   "url": "https://github.com/erkamyaman/rust-anything",
   "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
   "homepage": "https://rustanything.ai",
-  "stars": 14860,
-  "forks": 1261,
-  "open_issues": 8,
+  "stars": 15164,
+  "forks": 1292,
+  "open_issues": 101,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -34,16 +34,16 @@
     "typescript"
   ],
   "created_at": "2026-11-16T12:10:36Z",
-  "updated_at": "2026-12-07T15:16:39Z",
-  "pushed_at": "2026-12-07T15:14:42Z",
+  "updated_at": "2026-12-08T15:29:23Z",
+  "pushed_at": "2026-12-08T10:48:56Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 21,
+  "age_days": 22,
   "days_since_push": 0,
   "health_score": 83,
   "health_components": {
-    "popularity": 83.4,
+    "popularity": 83.6,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 43.0,
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 4986,
-    "days_span": 11,
-    "stars_per_day": 453.27,
-    "lifetime_stars_per_day": 707.62,
+    "stars_gained": 5290,
+    "days_span": 12,
+    "stars_per_day": 440.83,
+    "lifetime_stars_per_day": 689.27,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -153,12 +153,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:20:54+00:00",
+  "fetched_at": "2026-12-08T15:31:19+00:00",
   "categories": [
     "desktop-ui",
-    "sessions-memory"
+    "mcp"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "mcp",
   "lifecycle": {
     "state": "active",
     "note_en": "",

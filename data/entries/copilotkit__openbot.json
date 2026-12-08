@@ -6,9 +6,9 @@
   "url": "https://github.com/CopilotKit/OpenBot",
   "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
   "homepage": "https://open.bot",
-  "stars": 14837,
-  "forks": 1884,
-  "open_issues": 283,
+  "stars": 14907,
+  "forks": 1895,
+  "open_issues": 276,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -21,33 +21,33 @@
     "mcp"
   ],
   "created_at": "2026-08-17T00:44:59Z",
-  "updated_at": "2026-12-07T15:17:22Z",
-  "pushed_at": "2026-12-07T14:35:54Z",
+  "updated_at": "2026-12-08T15:20:13Z",
+  "pushed_at": "2026-12-08T13:09:55Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 112,
+  "age_days": 113,
   "days_since_push": 0,
-  "health_score": 76,
+  "health_score": 74,
   "health_components": {
-    "popularity": 83.4,
-    "momentum": 65.1,
+    "popularity": 83.5,
+    "momentum": 59.3,
     "maintenance": 100.0,
     "documentation": 78.0,
     "accessibility": 36.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 469,
-    "days_span": 6,
-    "stars_per_day": 78.17,
-    "lifetime_stars_per_day": 132.47,
+    "stars_gained": 356,
+    "days_span": 5,
+    "stars_per_day": 71.2,
+    "lifetime_stars_per_day": 131.92,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "CopilotKit/OpenBot",
-    "readme_chars": 57015,
+    "readme_chars": 58004,
     "capabilities": [
       "auto-failover",
       "model-routing",
@@ -64,9 +64,9 @@
       "model-routing": "",
       "api-gateway": "",
       "session-persistence": "",
-      "mcp-support": "il closed**: rules are Cedar policies, checked against OpenBot's schema when they are saved, and can inspect tool.name, intent, bot.id, actor.id, page.url, page.host, element.*, key, command, file.*, mcp.* and initiator…",
+      "mcp-support": "il closed**: rules are Cedar policies, checked against OpenBot's schema when they are saved, and can inspect tool.name, intent, bot.id, actor.id, page.url, page.host, element.*, key, command, file.*, mcp.*, app.*, windo…",
       "security-isolation": "e who gets in: /admin/people lists everybody who has signed in, promotes and demotes them, and removes access, which ends the session they are using and stops the next sign-in.",
-      "self-hosted": "",
+      "self-hosted": "organization, project and key in it.",
       "gui-desktop": "",
       "notifications": ""
     },
@@ -146,7 +146,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.719
+      "external_link_ratio": 0.707
     },
     "highlights": [
       "Loopback by default: computers bind to 127.0.0.1 and require a per-container token, so nothing reaches a logged-in browser by knowing its port.",
@@ -163,10 +163,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:20:54+00:00",
+  "fetched_at": "2026-12-08T15:31:20+00:00",
   "categories": [
-    "model-routing-2",
-    "sessions-memory",
+    "mcp",
+    "security-remote-control",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",
@@ -196,14 +196,14 @@
         "self-hosted",
         "session-persistence"
       ],
-      "star_ratio": 21.436,
-      "momentum_ratio": 7.58,
+      "star_ratio": 21.411,
+      "momentum_ratio": 10.632,
       "setup_delta": -7,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (9/9)",
-        "21.44x the stars (318,052 vs 14,837)",
-        "7.58x the star velocity (592.5/day vs 78.2/day)",
+        "21.41x the stars (319,179 vs 14,907)",
+        "10.63x the star velocity (757.0/day vs 71.2/day)",
         "no harder to set up (57 vs 64 friction)"
       ],
       "reasons_zh": [],
@@ -237,7 +237,7 @@
           "skills-plugins",
           "worktree-isolation"
         ],
-        "incumbent_health": 76,
+        "incumbent_health": 74,
         "challenger_health": 89,
         "incumbent_setup_score": 64,
         "challenger_setup_score": 57

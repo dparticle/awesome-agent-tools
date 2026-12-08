@@ -6,7 +6,7 @@
   "url": "https://github.com/darrenhinde/OpenAgentsControl",
   "description": "AI agent framework for plan-first development workflows with approval-based execution. Multi-language support (TypeScript, Python, Go, Rust) with automatic testing, code review, and validation built for OpenCode",
   "homepage": "",
-  "stars": 4995,
+  "stars": 4996,
   "forks": 395,
   "open_issues": 69,
   "language": "TypeScript",
@@ -23,27 +23,27 @@
     "prompt-engineering"
   ],
   "created_at": "2025-08-14T21:44:01Z",
-  "updated_at": "2026-12-06T19:19:34Z",
+  "updated_at": "2026-12-08T00:24:18Z",
   "pushed_at": "2026-11-24T23:27:35Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 479,
-  "days_since_push": 12,
+  "age_days": 480,
+  "days_since_push": 13,
   "health_score": 63,
   "health_components": {
     "popularity": 74.0,
-    "momentum": 0.1,
+    "momentum": 0.5,
     "maintenance": 92.0,
     "documentation": 72.0,
     "accessibility": 100.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 1,
-    "days_span": 6,
-    "stars_per_day": 0.17,
-    "lifetime_stars_per_day": 10.43,
+    "stars_gained": 3,
+    "days_span": 5,
+    "stars_per_day": 0.6,
+    "lifetime_stars_per_day": 10.41,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -130,7 +130,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:21:39+00:00",
+  "fetched_at": "2026-12-08T15:31:59+00:00",
   "categories": [
     "parallelism"
   ],
@@ -156,14 +156,14 @@
         "multi-agent-orchestration",
         "worktree-isolation"
       ],
-      "star_ratio": 5.69,
-      "momentum_ratio": 104.882,
+      "star_ratio": 5.691,
+      "momentum_ratio": 30.667,
       "setup_delta": -23,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "5.69x the stars (28,420 vs 4,995)",
-        "104.88x the star velocity (17.8/day vs 0.2/day)",
+        "5.69x the stars (28,433 vs 4,996)",
+        "30.67x the star velocity (18.4/day vs 0.6/day)",
         "no harder to set up (27 vs 50 friction)"
       ],
       "reasons_zh": [],

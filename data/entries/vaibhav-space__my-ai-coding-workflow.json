@@ -6,7 +6,7 @@
   "url": "https://github.com/vaibhav-space/my-ai-coding-workflow",
   "description": "Production-grade AI coding instructions, curated skills, and a 3-stage review pipeline (Planning → Critical Review → Diff Audit) built after 4,500+ hours with AI agents. Agent-agnostic.",
   "homepage": "",
-  "stars": 358,
+  "stars": 359,
   "forks": 48,
   "open_issues": 1,
   "language": "HTML",
@@ -19,17 +19,17 @@
     "developer-tools"
   ],
   "created_at": "2026-11-14T13:34:16Z",
-  "updated_at": "2026-12-06T22:58:35Z",
+  "updated_at": "2026-12-08T05:09:44Z",
   "pushed_at": "2026-11-18T18:30:28Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 23,
-  "days_since_push": 18,
+  "age_days": 24,
+  "days_since_push": 19,
   "health_score": 47,
   "health_components": {
     "popularity": 51.1,
-    "momentum": 0.7,
+    "momentum": 0.8,
     "maintenance": 92.0,
     "documentation": 52.0,
     "accessibility": 50.0
@@ -37,9 +37,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 5,
-    "days_span": 6,
-    "stars_per_day": 0.83,
-    "lifetime_stars_per_day": 15.57,
+    "days_span": 5,
+    "stars_per_day": 1.0,
+    "lifetime_stars_per_day": 14.96,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -132,7 +132,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:22:39+00:00",
+  "fetched_at": "2026-12-08T15:32:49+00:00",
   "categories": [
     "failover-2"
   ],
@@ -158,14 +158,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 142.422,
-      "momentum_ratio": 67.361,
+      "star_ratio": 142.382,
+      "momentum_ratio": 61.92,
       "setup_delta": -27,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "142.42x the stars (50,987 vs 358)",
-        "67.36x the star velocity (55.9/day vs 0.8/day)",
+        "142.38x the stars (51,115 vs 359)",
+        "61.92x the star velocity (61.9/day vs 1.0/day)",
         "no harder to set up (23 vs 50 friction)"
       ],
       "reasons_zh": [],
@@ -194,7 +194,7 @@
           "usage-analytics"
         ],
         "incumbent_health": 47,
-        "challenger_health": 80,
+        "challenger_health": 81,
         "incumbent_setup_score": 50,
         "challenger_setup_score": 23
       }

@@ -6,8 +6,8 @@
   "url": "https://github.com/Leonxlnx/earshot",
   "description": "Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source.",
   "homepage": "https://leonxlnx.github.io/earshot-site/",
-  "stars": 6623,
-  "forks": 500,
+  "stars": 6697,
+  "forks": 509,
   "open_issues": 3,
   "language": "Python",
   "license": "MIT",
@@ -21,27 +21,27 @@
     "sound-effects"
   ],
   "created_at": "2026-10-15T06:52:46Z",
-  "updated_at": "2026-12-07T14:58:37Z",
+  "updated_at": "2026-12-08T15:27:12Z",
   "pushed_at": "2026-11-22T00:30:14Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 53,
-  "days_since_push": 15,
-  "health_score": 68,
+  "age_days": 54,
+  "days_since_push": 16,
+  "health_score": 70,
   "health_components": {
-    "popularity": 76.4,
-    "momentum": 53.1,
+    "popularity": 76.5,
+    "momentum": 61.5,
     "maintenance": 92.0,
     "documentation": 57.0,
     "accessibility": 51.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 382,
-    "days_span": 6,
-    "stars_per_day": 63.67,
-    "lifetime_stars_per_day": 124.96,
+    "stars_gained": 369,
+    "days_span": 5,
+    "stars_per_day": 73.8,
+    "lifetime_stars_per_day": 124.02,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -135,12 +135,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:21:05+00:00",
+  "fetched_at": "2026-12-08T15:31:29+00:00",
   "categories": [
     "failover-2",
-    "sessions-memory"
+    "mcp"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "mcp",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by kajisho5/ffmpeg-skill: covers 100% of capabilities (4/4).",
@@ -162,14 +162,14 @@
         "notifications",
         "skills-plugins"
       ],
-      "star_ratio": 2.254,
-      "momentum_ratio": 4.11,
+      "star_ratio": 2.262,
+      "momentum_ratio": 3.78,
       "setup_delta": 1,
-      "dominance": 0.906,
+      "dominance": 0.896,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "2.25x the stars (14,928 vs 6,623)",
-        "4.11x the star velocity (261.7/day vs 63.7/day)",
+        "2.26x the stars (15,151 vs 6,697)",
+        "3.78x the star velocity (279.0/day vs 73.8/day)",
         "slightly heavier setup (+1 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -193,7 +193,7 @@
           "skills-plugins",
           "voice-input"
         ],
-        "incumbent_health": 68,
+        "incumbent_health": 70,
         "challenger_health": 92,
         "incumbent_setup_score": 49,
         "challenger_setup_score": 50

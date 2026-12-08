@@ -6,9 +6,9 @@
   "url": "https://github.com/topoteretes/cognee",
   "description": "Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free",
   "homepage": "https://www.cognee.ai",
-  "stars": 33879,
-  "forks": 3603,
-  "open_issues": 1166,
+  "stars": 33892,
+  "forks": 3609,
+  "open_issues": 1169,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -33,27 +33,27 @@
     "vector-database"
   ],
   "created_at": "2023-08-16T16:16:33Z",
-  "updated_at": "2026-12-07T13:49:41Z",
-  "pushed_at": "2026-12-07T14:43:16Z",
+  "updated_at": "2026-12-08T15:29:15Z",
+  "pushed_at": "2026-12-08T15:20:16Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1208,
+  "age_days": 1209,
   "days_since_push": 0,
   "health_score": 66,
   "health_components": {
     "popularity": 90.6,
-    "momentum": 12.6,
+    "momentum": 12.8,
     "maintenance": 100.0,
     "documentation": 67.0,
     "accessibility": 60.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 91,
-    "days_span": 6,
-    "stars_per_day": 15.17,
-    "lifetime_stars_per_day": 28.05,
+    "stars_gained": 77,
+    "days_span": 5,
+    "stars_per_day": 15.4,
+    "lifetime_stars_per_day": 28.03,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -150,16 +150,76 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:21:29+00:00",
+  "fetched_at": "2026-12-08T15:31:51+00:00",
   "categories": [
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "HKUDS/DeepTutor",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "topoteretes/cognee",
+      "challenger": "hkuds/deeptutor",
+      "incumbent_name": "topoteretes/cognee",
+      "challenger_name": "HKUDS/DeepTutor",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "cross-agent-support",
+        "mcp-support",
+        "memory-context",
+        "model-routing",
+        "self-hosted"
+      ],
+      "star_ratio": 1.96,
+      "momentum_ratio": 15.584,
+      "setup_delta": 8,
+      "dominance": 0.863,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "1.96x the stars (66,427 vs 33,892)",
+        "15.58x the star velocity (240.0/day vs 15.4/day)",
+        "slightly heavier setup (+8 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "cross-agent-support",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "self-hosted"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-account-switching",
+          "multi-agent-orchestration",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 66,
+        "challenger_health": 90,
+        "incumbent_setup_score": 40,
+        "challenger_setup_score": 48
+      }
+    }
   }
 }

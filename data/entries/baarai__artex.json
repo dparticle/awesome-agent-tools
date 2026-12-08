@@ -6,9 +6,9 @@
   "url": "https://github.com/BaaRai/ARTEX",
   "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
   "homepage": "",
-  "stars": 33913,
-  "forks": 12260,
-  "open_issues": 102,
+  "stars": 34658,
+  "forks": 12526,
+  "open_issues": 155,
   "language": "Go",
   "license": "AGPL-3.0",
   "topics": [
@@ -34,16 +34,16 @@
     "typescript"
   ],
   "created_at": "2026-10-08T21:14:39Z",
-  "updated_at": "2026-12-07T15:20:28Z",
-  "pushed_at": "2026-12-07T13:08:50Z",
+  "updated_at": "2026-12-08T15:28:52Z",
+  "pushed_at": "2026-12-08T02:33:57Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 59,
+  "age_days": 60,
   "days_since_push": 0,
   "health_score": 84,
   "health_components": {
-    "popularity": 90.6,
+    "popularity": 90.8,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 73.0,
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 5460,
-    "days_span": 6,
-    "stars_per_day": 910.0,
-    "lifetime_stars_per_day": 574.8,
+    "stars_gained": 4565,
+    "days_span": 5,
+    "stars_per_day": 913.0,
+    "lifetime_stars_per_day": 577.63,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "BaaRai/ARTEX",
-    "readme_chars": 64317,
+    "readme_chars": 64442,
     "capabilities": [
       "auto-failover",
       "multi-agent-orchestration",
@@ -85,7 +85,7 @@
       "skills-plugins": "stack without a git checkout:",
       "mcp-support": "y ARTEX's recording CA SPKI pin rather",
       "security-isolation": "oxies, custom-tool execution specs, capture-proxy rewrite rules and traffic",
-      "self-hosted": "HTTP traffic that prove it.",
+      "self-hosted": "",
       "gui-desktop": "XUPDATECHECK=1 to ask the",
       "notifications": "abilities privately through GitHub Security Advisories; see"
     },
@@ -168,7 +168,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.187
+      "external_link_ratio": 0.186
     },
     "highlights": [
       "nginx and ARTEX both on the host (binary, ./start.sh): the peer is 127.0.0.1; start ARTEX",
@@ -185,10 +185,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:20:48+00:00",
+  "fetched_at": "2026-12-08T15:31:14+00:00",
   "categories": [
     "billing-3",
-    "model-routing-2",
+    "failover",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",

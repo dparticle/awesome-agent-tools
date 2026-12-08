@@ -6,9 +6,9 @@
   "url": "https://github.com/vAPI-Network/vapi-network",
   "description": "Buyer-controlled client for x402 API payments in USDC on Base.",
   "homepage": "https://vapinetwork.ai",
-  "stars": 6282,
-  "forks": 225,
-  "open_issues": 28,
+  "stars": 6299,
+  "forks": 232,
+  "open_issues": 33,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -27,27 +27,27 @@
     "x402"
   ],
   "created_at": "2026-10-02T13:05:19Z",
-  "updated_at": "2026-12-07T14:31:25Z",
-  "pushed_at": "2026-12-04T14:51:24Z",
+  "updated_at": "2026-12-08T15:18:33Z",
+  "pushed_at": "2026-12-08T09:37:42Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 66,
-  "days_since_push": 3,
+  "age_days": 67,
+  "days_since_push": 0,
   "health_score": 72,
   "health_components": {
     "popularity": 76.0,
-    "momentum": 33.1,
+    "momentum": 34.5,
     "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 238,
-    "days_span": 6,
-    "stars_per_day": 39.67,
-    "lifetime_stars_per_day": 95.18,
+    "stars_gained": 207,
+    "days_span": 5,
+    "stars_per_day": 41.4,
+    "lifetime_stars_per_day": 94.01,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -131,11 +131,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:21:06+00:00",
+  "fetched_at": "2026-12-08T15:31:29+00:00",
   "categories": [
-    "sessions-memory"
+    "mcp"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "mcp",
   "lifecycle": {
     "state": "active",
     "note_en": "",

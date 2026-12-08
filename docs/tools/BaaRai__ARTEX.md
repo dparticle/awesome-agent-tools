@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 33,913 |
-| Star velocity | 910.0/day (history basis, 6d span) |
+| Stars | 34,658 |
+| Star velocity | 913.0/day (history basis, 5d span) |
 | Health score | 84/100 |
 | Documentation | 73/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | AGPL-3.0 |
 | Language | Go |
 | Created | 2026-10-08 |
-| Last push | 2026-12-07 (0 days ago) |
-| Analyzed README | 64,317 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-08 (0 days ago) |
+| Analyzed README | 64,442 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -59,8 +59,6 @@
 > oxies, custom-tool execution specs, capture-proxy rewrite rules and traffic
 
 ### Self-hostable
-
-> HTTP traffic that prove it.
 
 ### GUI / desktop app
 
@@ -106,7 +104,7 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 90.6 |
+| popularity | 90.8 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 73.0 |

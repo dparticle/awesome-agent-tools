@@ -6,9 +6,9 @@
   "url": "https://github.com/clipy-recorder/clipy",
   "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
   "homepage": "https://clipy.online",
-  "stars": 2093,
-  "forks": 4303,
-  "open_issues": 190,
+  "stars": 2196,
+  "forks": 4360,
+  "open_issues": 193,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -34,16 +34,16 @@
     "windows"
   ],
   "created_at": "2026-11-22T16:08:49Z",
-  "updated_at": "2026-12-07T15:09:10Z",
-  "pushed_at": "2026-12-07T14:20:59Z",
+  "updated_at": "2026-12-08T15:23:09Z",
+  "pushed_at": "2026-12-08T15:09:49Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 14,
+  "age_days": 15,
   "days_since_push": 0,
   "health_score": 83,
   "health_components": {
-    "popularity": 66.4,
+    "popularity": 66.8,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 60.0,
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 2093,
-    "days_span": 14,
-    "stars_per_day": 149.5,
-    "lifetime_stars_per_day": 149.5,
+    "stars_gained": 2196,
+    "days_span": 15,
+    "stars_per_day": 146.4,
+    "lifetime_stars_per_day": 146.4,
     "basis": "lifetime",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "clipy-recorder/clipy",
-    "readme_chars": 26620,
+    "readme_chars": 27257,
     "capabilities": [
       "mobile-access",
       "model-routing",
@@ -149,7 +149,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 1.39
+      "external_link_ratio": 1.357
     },
     "highlights": [
       "Everywhere you record. macOS, Windows, Linux (the desktop app on X11,",
@@ -164,10 +164,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:21:48+00:00",
+  "fetched_at": "2026-12-08T15:32:06+00:00",
   "categories": [
     "desktop-ui",
-    "model-routing-2"
+    "teams-self-hosting"
   ],
   "primary_category": "desktop-ui",
   "lifecycle": {

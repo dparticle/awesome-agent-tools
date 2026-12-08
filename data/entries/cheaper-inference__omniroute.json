@@ -6,9 +6,9 @@
   "url": "https://github.com/cheaper-inference/OmniRoute",
   "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
   "homepage": "https://omniroute.online",
-  "stars": 92750,
-  "forks": 14635,
-  "open_issues": 1153,
+  "stars": 92934,
+  "forks": 14683,
+  "open_issues": 1179,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,16 +34,16 @@
     "token-saver"
   ],
   "created_at": "2026-02-13T12:38:31Z",
-  "updated_at": "2026-12-07T15:12:49Z",
-  "pushed_at": "2026-12-07T15:09:28Z",
+  "updated_at": "2026-12-08T15:24:17Z",
+  "pushed_at": "2026-12-08T15:02:04Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "release/v3.8.56",
-  "age_days": 297,
+  "age_days": 298,
   "days_since_push": 0,
   "health_score": 93,
   "health_components": {
-    "popularity": 99.3,
+    "popularity": 99.4,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 84.0,
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 92750,
-    "days_span": 297,
-    "stars_per_day": 312.29,
-    "lifetime_stars_per_day": 312.29,
-    "basis": "lifetime",
-    "is_fast_riser": false
+    "stars_gained": 1054,
+    "days_span": 5,
+    "stars_per_day": 210.8,
+    "lifetime_stars_per_day": 311.86,
+    "basis": "history",
+    "is_fast_riser": true
   },
   "analysis": {
     "full_name": "cheaper-inference/OmniRoute",
-    "readme_chars": 227192,
+    "readme_chars": 224398,
     "capabilities": [
       "quota-management",
       "auto-failover",
@@ -84,11 +84,11 @@
     "capability_evidence": {
       "quota-management": "ons docs/OMNIROUTEPROVIDERFAILOVER.md",
       "auto-failover": "s each and where they report docs/architecture/admission-lanes.md",
-      "mobile-access": "ed runtime.** A best-effort compatibility path lets bun install -g omniroute start on bun:sqlite, without the same support guarantee.",
+      "mobile-access": "rces: npm downloads API, Docker Hub API, GitHub Releases API, Visual Studio Marketplace gallery API, Open VSX API.",
       "multi-agent-orchestration": "overy filters, per-key model pinning, the Nadir router and the LLMLingua compression sidecar.",
       "worktree-isolation": "th The smallest reliable development loop for a PR docs/ops/CONTRIBUTIONGOLDENPATH.md",
       "model-routing": "ns also need a signed-in Copilot plan.",
-      "api-gateway": "# OmniRoute — The Free AI Gateway",
+      "api-gateway": "ps with an invite code get $50 more (checked 2026-11-28; free server, expect higher latency — best for testing, not production).",
       "billing-metering": "ded and reported docs/guides/COSTTRACKING.md",
       "usage-analytics": "lures are classified before retry decisions docs/OMNIROUTEPROVIDERFAILOVER.md",
       "memory-context": "r declarative bash-output compaction.",
@@ -108,7 +108,7 @@
       "multi-agent-orchestration": 1,
       "worktree-isolation": 1,
       "model-routing": 3,
-      "api-gateway": 3,
+      "api-gateway": 2,
       "billing-metering": 1,
       "usage-analytics": 1,
       "memory-context": 2,
@@ -193,7 +193,7 @@
       "Crush",
       "Droid"
     ],
-    "summary_en": "~11.8B\\* free tokens a month.",
+    "summary_en": "Created by Diego Souza",
     "summary_zh": "",
     "install_hint": "curl http://localhost:20128/v1/chat/completions \\",
     "source": "raw:HEAD/README.md",
@@ -204,7 +204,7 @@
         "self-describes as a curated list",
         "self-describes as a maintained list"
       ],
-      "external_link_ratio": 0.44
+      "external_link_ratio": 0.419
     },
     "highlights": [
       "MCP over HTTP starts disabled. Turn it on with omniroute mcp enable --transport streamable-http or from the dashboard's Endpoints page. One HTTP transport is active at a time: streamable-ht…",
@@ -221,13 +221,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:21:20+00:00",
+  "fetched_at": "2026-12-08T15:31:43+00:00",
   "categories": [
-    "billing-3",
     "desktop-ui",
-    "model-routing-2"
+    "mcp",
+    "teams-self-hosting"
   ],
-  "primary_category": "model-routing-2",
+  "primary_category": "teams-self-hosting",
   "lifecycle": {
     "state": "active",
     "note_en": "",

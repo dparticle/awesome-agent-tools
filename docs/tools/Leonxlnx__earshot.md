@@ -12,16 +12,16 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 6,623 |
-| Star velocity | 63.7/day (history basis, 6d span) |
-| Health score | 68/100 |
+| Stars | 6,697 |
+| Star velocity | 73.8/day (history basis, 5d span) |
+| Health score | 70/100 |
 | Documentation | 57/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Python |
 | Created | 2026-10-15 |
-| Last push | 2026-11-22 (15 days ago) |
+| Last push | 2026-11-22 (16 days ago) |
 | Analyzed README | 40,209 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** — Superseded by kajisho5/ffmpeg-skill: covers 100% of capabilities (4/4).
@@ -75,8 +75,8 @@ Score **57/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 76.4 |
-| momentum | 53.1 |
+| popularity | 76.5 |
+| momentum | 61.5 |
 | maintenance | 92.0 |
 | documentation | 57.0 |
 | accessibility | 51.0 |

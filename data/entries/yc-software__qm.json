@@ -6,9 +6,9 @@
   "url": "https://github.com/yc-software/qm",
   "description": "Multiplayer agent harness for teams",
   "homepage": "https://labs.ycombinator.com/qm",
-  "stars": 16479,
-  "forks": 2038,
-  "open_issues": 1200,
+  "stars": 16529,
+  "forks": 2045,
+  "open_issues": 1181,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -18,27 +18,27 @@
     "qm"
   ],
   "created_at": "2026-07-29T20:03:08Z",
-  "updated_at": "2026-12-07T15:09:20Z",
-  "pushed_at": "2026-12-07T15:12:05Z",
+  "updated_at": "2026-12-08T14:26:55Z",
+  "pushed_at": "2026-12-08T15:27:05Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 130,
+  "age_days": 131,
   "days_since_push": 0,
-  "health_score": 66,
+  "health_score": 69,
   "health_components": {
-    "popularity": 84.3,
-    "momentum": 44.6,
+    "popularity": 84.4,
+    "momentum": 56.8,
     "maintenance": 100.0,
     "documentation": 54.0,
     "accessibility": 28.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 321,
-    "days_span": 6,
-    "stars_per_day": 53.5,
-    "lifetime_stars_per_day": 126.76,
+    "stars_gained": 341,
+    "days_span": 5,
+    "stars_per_day": 68.2,
+    "lifetime_stars_per_day": 126.18,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -147,13 +147,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:20:51+00:00",
+  "fetched_at": "2026-12-08T15:31:18+00:00",
   "categories": [
     "desktop-ui",
     "failover-2",
-    "teams-self-hosting"
+    "sessions-memory"
   ],
-  "primary_category": "teams-self-hosting",
+  "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "active",
     "note_en": "",

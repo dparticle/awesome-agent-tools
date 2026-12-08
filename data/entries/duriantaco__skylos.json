@@ -7,8 +7,8 @@
   "description": "Free, open-source (Apache-2.0) CLI and PR gate that checks what AI coding agents changed before merge: deleted or skipped tests, packages that don't exist, security bugs, secrets, vulnerable dependencies, quality regressions and dead code. Runs locally, no account. Depth varies by language and check: see the docs.",
   "homepage": "https://skylos.dev/",
   "stars": 962,
-  "forks": 75,
-  "open_issues": 1,
+  "forks": 76,
+  "open_issues": 2,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -35,11 +35,11 @@
   ],
   "created_at": "2025-04-28T14:41:35Z",
   "updated_at": "2026-12-04T19:07:57Z",
-  "pushed_at": "2026-12-07T02:14:22Z",
+  "pushed_at": "2026-12-08T14:07:15Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 588,
+  "age_days": 589,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
@@ -52,9 +52,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 962,
-    "days_span": 588,
-    "stars_per_day": 1.64,
-    "lifetime_stars_per_day": 1.64,
+    "days_span": 589,
+    "stars_per_day": 1.63,
+    "lifetime_stars_per_day": 1.63,
     "basis": "lifetime",
     "is_fast_riser": false
   },
@@ -166,11 +166,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:22:06+00:00",
+  "fetched_at": "2026-12-08T15:32:22+00:00",
   "categories": [
     "billing-3",
     "desktop-ui",
-    "teams-self-hosting"
+    "mcp"
   ],
   "primary_category": "billing-3",
   "lifecycle": {

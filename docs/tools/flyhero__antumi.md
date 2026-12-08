@@ -2,7 +2,7 @@
 
 # flyhero/antumi
 
-> Antumi 是一个桌面工作台：任务和 Bug 进来它先接手，同事在群里问代码它来答，额度用完换号接着跑。
+> 给 Claude Code、Codex 起个名字，交代好职责、记忆和权限，它就是一个能独立干活的智能体： 有自己的常驻会话，接 Bug、做任务、按点巡视、在群里答同事的问题，把要你点头的事收到一处。
 
 [Repository](https://github.com/flyhero/antumi) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,030 |
-| Star velocity | 118.8/day (history basis, 6d span) |
-| Health score | 78/100 |
-| Documentation | 60/100 |
-| Tier | 🏆 Flagship |
+| Stars | 1,086 |
+| Star velocity | 102.6/day (history basis, 5d span) |
+| Health score | 75/100 |
+| Documentation | 61/100 |
+| Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-09-25 |
-| Last push | 2026-12-07 (0 days ago) |
-| Analyzed README | 16,707 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-08 (0 days ago) |
+| Analyzed README | 18,263 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -30,7 +30,7 @@
 
 ### Quota & usage management
 
-> 同事在飞书、Lark、钉钉或 Slack 里 @ 智能体，它读代码来回答。
+> 或鸿蒙手机上看会话、回答确认、发消息和文件、新建和开始任务；Android 还能在「智能体」页处理派出去的活。
 
 ### Mobile access
 
@@ -38,19 +38,17 @@
 
 ### Workspace isolation
 
-> 委派、团队、群聊怎么选 委派 团队 群聊 --- --- --- --- 适合 交出一块独立的活：审查、补测试、查根因 一件要拆开做的事 动手之前，先把方案聊清楚 开始 输入框打 @，选一个已就绪的 Agent 或存好的智能体 把任务交给一个团队 新建群聊，选 2–5 个成员 改代码 只读分析，或在独立 worktree 里开发，可以同时进行 开发成员改，队长拆分、评审把关 都不改，只讨论 结果 自动回到主会话 都在同一个 workt…
+> 、查根因 一件要拆开做的事 动手之前，先把方案聊清楚
 
 ### Billing & metering
 
-> mi 建好独立的 worktree，Agent 先出计划，你批准后它才改代码。
-
 ### Usage analytics
+
+> ### 几个智能体一起干 打 @ 把一块活交给另一个智能体，结果自动回到主会话；成员拿不准时先问主会话。
 
 ### Memory & context
 
 ### MCP support
-
-> **手机端** 在 Android 或鸿蒙手机上看会话、回答确认、发消息和图片、新建和开始任务。
 
 ### Security & isolation
 
@@ -80,7 +78,7 @@
 
 ## Documentation quality
 
-Score **60/100**, based on these detected signals:
+Score **61/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -97,10 +95,10 @@ Score **60/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 60.3 |
-| momentum | 99.0 |
+| popularity | 60.7 |
+| momentum | 85.5 |
 | maintenance | 100.0 |
-| documentation | 60.0 |
+| documentation | 61.0 |
 | accessibility | 66.0 |
 
 ---

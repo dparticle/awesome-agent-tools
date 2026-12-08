@@ -6,8 +6,8 @@
   "url": "https://github.com/eugeniughelbur/obsidian-second-brain",
   "description": "Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 48 commands: semantic search, self-rewriting notes, key-less research, scheduled agents.",
   "homepage": "https://theaioperator.io",
-  "stars": 5598,
-  "forks": 677,
+  "stars": 5610,
+  "forks": 678,
   "open_issues": 3,
   "language": "Python",
   "license": "MIT",
@@ -34,27 +34,27 @@
     "second-brain"
   ],
   "created_at": "2026-03-24T11:58:12Z",
-  "updated_at": "2026-12-07T13:57:45Z",
+  "updated_at": "2026-12-08T15:29:50Z",
   "pushed_at": "2026-12-06T23:03:18Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 258,
-  "days_since_push": 0,
+  "age_days": 259,
+  "days_since_push": 1,
   "health_score": 64,
   "health_components": {
     "popularity": 75.0,
-    "momentum": 9.2,
+    "momentum": 10.7,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 76.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 66,
-    "days_span": 6,
-    "stars_per_day": 11.0,
-    "lifetime_stars_per_day": 21.7,
+    "stars_gained": 64,
+    "days_span": 5,
+    "stars_per_day": 12.8,
+    "lifetime_stars_per_day": 21.66,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -185,13 +185,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-07T15:21:37+00:00",
+  "fetched_at": "2026-12-08T15:31:57+00:00",
   "categories": [
-    "failover",
     "failover-2",
-    "model-routing-2"
+    "mcp",
+    "mobile"
   ],
-  "primary_category": "model-routing-2",
+  "primary_category": "mobile",
   "lifecycle": {
     "state": "active",
     "note_en": "",
