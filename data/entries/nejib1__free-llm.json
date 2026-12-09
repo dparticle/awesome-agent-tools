@@ -4,10 +4,10 @@
   "name": "Free-LLM",
   "owner": "nejib1",
   "url": "https://github.com/nejib1/Free-LLM",
-  "description": "79 free LLM API providers & 460+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill.",
+  "description": "79 free LLM API providers & 470+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill.",
   "homepage": "https://free-llm.com",
-  "stars": 1262,
-  "forks": 175,
+  "stars": 1280,
+  "forks": 180,
   "open_issues": 2,
   "language": "JavaScript",
   "license": "MIT",
@@ -34,33 +34,33 @@
     "qwen"
   ],
   "created_at": "2026-02-13T14:11:27Z",
-  "updated_at": "2026-12-08T11:09:30Z",
-  "pushed_at": "2026-12-08T03:00:06Z",
+  "updated_at": "2026-12-09T16:33:36Z",
+  "pushed_at": "2026-12-09T03:00:07Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 298,
+  "age_days": 299,
   "days_since_push": 0,
-  "health_score": 60,
+  "health_score": 61,
   "health_components": {
-    "popularity": 62.0,
-    "momentum": 8.0,
+    "popularity": 62.1,
+    "momentum": 9.2,
     "maintenance": 100.0,
     "documentation": 80.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 48,
+    "stars_gained": 55,
     "days_span": 5,
-    "stars_per_day": 9.6,
-    "lifetime_stars_per_day": 4.23,
+    "stars_per_day": 11.0,
+    "lifetime_stars_per_day": 4.28,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "nejib1/Free-LLM",
-    "readme_chars": 81577,
+    "readme_chars": 81197,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -82,7 +82,7 @@
       "auto-failover": "ovider = change baseurl, the key and the model ID.",
       "model-routing": "der that serves the same model, or using the Free-LLM Router keeps things running.",
       "api-gateway": "nt to their own provider, no account, no telemetry, zero dependencies",
-      "billing-metering": ".2, Qwen3 4B, Llama 3.2 1B Instruct, Rocinante XL 16B",
+      "billing-metering": "t-oss / Qwen (varies by m… details → GPT-OSS 120B, Qwen3.8 27B, GPT-OSS 20B",
       "skills-plugins": "",
       "agent-runtime": "",
       "mcp-support": "ithout an account (shown on free-llm.com/router) it works with no API key at all.",
@@ -168,7 +168,7 @@
       "is_list": false,
       "score": 1,
       "signals": [],
-      "external_link_ratio": 4.683
+      "external_link_ratio": 4.692
     },
     "highlights": [
       "2026-12-04 ➖ Cloudflare Workers AI — no longer free: Llama 3.2 3B Instruct, Qwen3 30B A3B, Llama 3.1 8B Instruct (fp8) +3 more",
@@ -190,10 +190,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:32:15+00:00",
+  "fetched_at": "2026-12-09T17:57:46+00:00",
   "categories": [
     "billing",
-    "failover",
+    "failover-3",
     "mcp"
   ],
   "primary_category": "billing",

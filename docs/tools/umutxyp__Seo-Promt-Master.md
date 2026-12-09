@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | JavaScript |
 | Created | 2022-03-18 |
-| Last push | 2026-11-21 (17 days ago) |
+| Last push | 2026-11-21 (18 days ago) |
 | Analyzed README | 22,059 chars from `raw:HEAD/README.md` |
 
 ## What it solves

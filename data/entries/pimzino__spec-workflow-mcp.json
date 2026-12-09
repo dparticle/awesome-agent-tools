@@ -6,20 +6,20 @@
   "url": "https://github.com/Pimzino/spec-workflow-mcp",
   "description": "A Model Context Protocol (MCP) server that provides structured spec-driven development workflow tools for AI-assisted software development, featuring a real-time web dashboard and VSCode extension for monitoring and managing your project's progress directly in your development environment.",
   "homepage": "",
-  "stars": 4303,
-  "forks": 359,
+  "stars": 4302,
+  "forks": 360,
   "open_issues": 10,
   "language": "TypeScript",
   "license": "GPL-3.0",
   "topics": [],
   "created_at": "2025-08-07T13:18:06Z",
-  "updated_at": "2026-12-05T03:42:39Z",
+  "updated_at": "2026-12-09T16:23:05Z",
   "pushed_at": "2026-07-03T19:19:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 488,
-  "days_since_push": 157,
+  "age_days": 489,
+  "days_since_push": 158,
   "health_score": 45,
   "health_components": {
     "popularity": 72.7,
@@ -31,9 +31,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 13,
+    "days_span": 15,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 8.82,
+    "lifetime_stars_per_day": 8.8,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -142,8 +142,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:32:00+00:00",
+  "fetched_at": "2026-12-09T17:57:31+00:00",
   "categories": [
+    "mcp",
     "parallelism"
   ],
   "primary_category": "parallelism",

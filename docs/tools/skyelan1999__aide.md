@@ -12,17 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 506 |
-| Star velocity | 19.4/day (history basis, 5d span) |
-| Health score | 53/100 |
+| Stars | 526 |
+| Star velocity | 20.0/day (history basis, 5d span) |
+| Health score | 54/100 |
 | Documentation | 58/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Go |
 | Created | 2026-09-23 |
-| Last push | 2026-12-08 (0 days ago) |
+| Last push | 2026-12-09 (0 days ago) |
 | Analyzed README | 4,433 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (5/5).
 
 ## What it solves
 
@@ -71,8 +73,8 @@ Score **58/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 54.1 |
-| momentum | 16.2 |
+| popularity | 54.4 |
+| momentum | 16.7 |
 | maintenance | 100.0 |
 | documentation | 58.0 |
 | accessibility | 43.0 |

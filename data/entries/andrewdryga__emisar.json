@@ -34,8 +34,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 203,
-  "days_since_push": 0,
+  "age_days": 204,
+  "days_since_push": 1,
   "health_score": 53,
   "health_components": {
     "popularity": 53.5,
@@ -47,9 +47,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 15,
-    "days_span": 20,
-    "stars_per_day": 0.75,
-    "lifetime_stars_per_day": 2.32,
+    "days_span": 21,
+    "stars_per_day": 0.71,
+    "lifetime_stars_per_day": 2.31,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -140,12 +140,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:32:41+00:00",
+  "fetched_at": "2026-12-09T17:58:14+00:00",
   "categories": [
-    "mcp",
-    "security-remote-control"
+    "mcp"
   ],
-  "primary_category": "security-remote-control",
+  "primary_category": "mcp",
   "lifecycle": {
     "state": "active",
     "note_en": "",

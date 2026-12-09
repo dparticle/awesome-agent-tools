@@ -6,7 +6,7 @@
   "url": "https://github.com/josstei/maestro-orchestrate",
   "description": "Multi-agent orchestration platform for Gemini CLI, Claude Code, Codex, and Qwen Code — 39 specialists, parallel subagents, persistent sessions, and built-in code review, debugging, security, SEO, accessibility, and compliance tools",
   "homepage": "https://josstei.github.io/maestro-orchestrate/",
-  "stars": 492,
+  "stars": 493,
   "forks": 40,
   "open_issues": 6,
   "language": "JavaScript",
@@ -34,16 +34,16 @@
     "subagents"
   ],
   "created_at": "2026-02-09T06:49:37Z",
-  "updated_at": "2026-12-05T01:58:45Z",
+  "updated_at": "2026-12-08T20:17:08Z",
   "pushed_at": "2026-11-02T04:41:58Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 302,
-  "days_since_push": 36,
+  "age_days": 303,
+  "days_since_push": 37,
   "health_score": 46,
   "health_components": {
-    "popularity": 53.8,
+    "popularity": 53.9,
     "momentum": 0.0,
     "maintenance": 78.0,
     "documentation": 61.0,
@@ -52,7 +52,7 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 9,
+    "days_span": 5,
     "stars_per_day": 0.0,
     "lifetime_stars_per_day": 1.63,
     "basis": "history",
@@ -135,22 +135,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:32:39+00:00",
+  "fetched_at": "2026-12-09T17:58:12+00:00",
   "categories": [
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "HKUDS/DeepTutor",
+    "note_en": "Superseded by microsoft/TokenEconomizer: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 microsoft/TokenEconomizer 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "microsoft/TokenEconomizer",
     "challenger": "",
     "supersede": {
       "incumbent": "josstei/maestro-orchestrate",
-      "challenger": "hkuds/deeptutor",
+      "challenger": "microsoft/tokeneconomizer",
       "incumbent_name": "josstei/maestro-orchestrate",
-      "challenger_name": "HKUDS/DeepTutor",
+      "challenger_name": "microsoft/TokenEconomizer",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -161,15 +161,15 @@
         "multi-agent-orchestration",
         "session-persistence"
       ],
-      "star_ratio": 135.014,
-      "momentum_ratio": 4800.0,
-      "setup_delta": -3,
+      "star_ratio": 17.252,
+      "momentum_ratio": 624.0,
+      "setup_delta": -15,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "135.01x the stars (66,427 vs 492)",
-        "4800.00x the star velocity (240.0/day vs 0.0/day)",
-        "no harder to set up (48 vs 51 friction)"
+        "17.25x the stars (8,505 vs 493)",
+        "624.00x the star velocity (31.2/day vs 0.0/day)",
+        "no harder to set up (36 vs 51 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -181,27 +181,18 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "auto-failover",
-          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-account-switching",
           "multi-agent-orchestration",
+          "notifications",
           "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
-          "team-collaboration",
-          "usage-analytics",
-          "worktree-isolation"
+          "session-persistence"
         ],
         "incumbent_health": 46,
-        "challenger_health": 90,
+        "challenger_health": 65,
         "incumbent_setup_score": 51,
-        "challenger_setup_score": 48
+        "challenger_setup_score": 36
       }
     }
   }

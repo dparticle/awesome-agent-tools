@@ -2,7 +2,7 @@
 
 # sandbox-quantum/switch
 
-> Open-source AI teammates, working alongside your team in Slack, Teams, Discord, Telegram and Mattermost.
+> Open-source AI teammates, with any agent and any model, working alongside your team in Slack, Teams, Discord, Telegram and Mattermost.
 
 [Repository](https://github.com/sandbox-quantum/switch) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,260 |
-| Star velocity | 40.8/day (history basis, 5d span) |
-| Health score | 70/100 |
-| Documentation | 55/100 |
+| Stars | 5,292 |
+| Star velocity | 37.4/day (history basis, 5d span) |
+| Health score | 68/100 |
+| Documentation | 54/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🔻 Superseded |
 | License | NOASSERTION |
 | Language | Python |
 | Created | 2026-07-16 |
-| Last push | 2026-12-08 (0 days ago) |
-| Analyzed README | 15,350 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-09 (0 days ago) |
+| Analyzed README | 14,944 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)** — Superseded by genspark-ai/genoffice: covers 100% of capabilities (6/6).
 
@@ -40,11 +40,11 @@
 
 ### Self-hostable
 
-> Open-source AI teammates, working alongside your team in Slack, Teams, Discord, Telegram and Mattermost.
+> Open-source AI teammates, with any agent and any model, working alongside your team in Slack, Teams, Discord, Telegram and Mattermost.
 
 ### GUI / desktop app
 
-> dmins choose which connectors are on, and control who has access.
+> Switch Console and choose **On this computer** when it opens.
 
 ### Cross-agent support
 
@@ -52,17 +52,17 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 9/100)
+- **Difficulty:** 🟢 Turnkey (friction score 16/100)
 - **Out of the box:** yes
-- **Non-programmer friendly:** yes
+- **Non-programmer friendly:** no
 
 **Signals that make it easy:** native installer / package
 
-*Turnkey. install via native installer / package; GUI application*
+*Turnkey. install via native installer / package*
 
 ## Documentation quality
 
-Score **55/100**, based on these detected signals:
+Score **54/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -77,11 +77,11 @@ Score **55/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 74.4 |
-| momentum | 34.0 |
+| popularity | 74.5 |
+| momentum | 31.2 |
 | maintenance | 100.0 |
-| documentation | 55.0 |
-| accessibility | 100.0 |
+| documentation | 54.0 |
+| accessibility | 96.0 |
 
 ---
 

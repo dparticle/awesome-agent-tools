@@ -6,9 +6,9 @@
   "url": "https://github.com/Wei-Shaw/sub2api",
   "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
   "homepage": "",
-  "stars": 47143,
-  "forks": 10275,
-  "open_issues": 4003,
+  "stars": 47193,
+  "forks": 10281,
+  "open_issues": 4016,
   "language": "Go",
   "license": "LGPL-3.0",
   "topics": [
@@ -23,27 +23,27 @@
     "gemini"
   ],
   "created_at": "2025-12-18T02:26:18Z",
-  "updated_at": "2026-12-08T15:14:07Z",
-  "pushed_at": "2026-12-08T13:19:11Z",
+  "updated_at": "2026-12-09T16:51:20Z",
+  "pushed_at": "2026-12-09T08:33:27Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 355,
+  "age_days": 356,
   "days_since_push": 0,
-  "health_score": 69,
+  "health_score": 70,
   "health_components": {
     "popularity": 93.5,
-    "momentum": 32.7,
+    "momentum": 35.8,
     "maintenance": 100.0,
     "documentation": 61.0,
     "accessibility": 43.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 196,
+    "stars_gained": 215,
     "days_span": 5,
-    "stars_per_day": 39.2,
-    "lifetime_stars_per_day": 132.8,
+    "stars_per_day": 43.0,
+    "lifetime_stars_per_day": 132.56,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -175,7 +175,7 @@
     "seed_reason": "Turn upstream AI subscriptions into a metered, rate-limited, billable relay.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-08T15:31:12+00:00",
+  "fetched_at": "2026-12-09T17:56:42+00:00",
   "categories": [
     "billing",
     "billing-3",

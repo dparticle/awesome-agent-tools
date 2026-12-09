@@ -12,19 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 10,537 |
-| Star velocity | 80.2/day (history basis, 5d span) |
+| Stars | 10,601 |
+| Star velocity | 81.4/day (history basis, 5d span) |
 | Health score | 80/100 |
 | Documentation | 72/100 |
 | Tier | 🏆 Flagship |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | NOASSERTION |
 | Language | Python |
 | Created | 2026-07-15 |
-| Last push | 2026-12-08 (0 days ago) |
-| Analyzed README | 38,092 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** — Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (8/8).
+| Last push | 2026-12-09 (0 days ago) |
+| Analyzed README | 41,598 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -65,7 +63,7 @@
 - **Difficulty:** 🟢 Easy (friction score 21/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `curl -fsSL https://treg.to/install.sh | sh`
+- **Quickest install:** `npx skills add superdesigndev/treg                        # every public skill`
 
 **Signals that make it easy:** npx one-liner, pip install, curl | sh installer, native installer / package
 
@@ -95,7 +93,7 @@ Score **72/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 80.5 |
-| momentum | 66.8 |
+| momentum | 67.8 |
 | maintenance | 100.0 |
 | documentation | 72.0 |
 | accessibility | 79.0 |

@@ -39,22 +39,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 162,
-  "days_since_push": 0,
+  "age_days": 163,
+  "days_since_push": 1,
   "health_score": 52,
   "health_components": {
     "popularity": 50.8,
-    "momentum": 1.2,
+    "momentum": 0.5,
     "maintenance": 100.0,
     "documentation": 57.0,
     "accessibility": 68.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 7,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 1.4,
-    "lifetime_stars_per_day": 2.15,
+    "stars_per_day": 0.6,
+    "lifetime_stars_per_day": 2.13,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -173,7 +173,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:32:49+00:00",
+  "fetched_at": "2026-12-09T17:58:23+00:00",
   "categories": [
     "billing",
     "billing-3",

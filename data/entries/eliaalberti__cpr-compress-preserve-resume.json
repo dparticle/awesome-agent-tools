@@ -18,21 +18,21 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 277,
-  "days_since_push": 90,
-  "health_score": 43,
+  "age_days": 278,
+  "days_since_push": 91,
+  "health_score": 39,
   "health_components": {
     "popularity": 54.5,
-    "momentum": 0.1,
-    "maintenance": 78.0,
+    "momentum": 0.0,
+    "maintenance": 55.0,
     "documentation": 49.0,
     "accessibility": 37.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 1,
-    "days_span": 10,
-    "stars_per_day": 0.1,
+    "stars_gained": 0,
+    "days_span": 5,
+    "stars_per_day": 0.0,
     "lifetime_stars_per_day": 1.91,
     "basis": "history",
     "is_fast_riser": false
@@ -118,76 +118,16 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:32:36+00:00",
+  "fetched_at": "2026-12-09T17:58:09+00:00",
   "categories": [
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "HKUDS/DeepTutor",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "eliaalberti/cpr-compress-preserve-resume",
-      "challenger": "hkuds/deeptutor",
-      "incumbent_name": "EliaAlberti/cpr-compress-preserve-resume",
-      "challenger_name": "HKUDS/DeepTutor",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "auto-failover",
-        "memory-context",
-        "session-persistence",
-        "skills-plugins",
-        "usage-analytics"
-      ],
-      "star_ratio": 125.334,
-      "momentum_ratio": 2400.0,
-      "setup_delta": -15,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "125.33x the stars (66,427 vs 530)",
-        "2400.00x the star velocity (240.0/day vs 0.1/day)",
-        "no harder to set up (48 vs 63 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "auto-failover",
-          "memory-context",
-          "session-persistence",
-          "skills-plugins",
-          "usage-analytics"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "auto-failover",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-account-switching",
-          "multi-agent-orchestration",
-          "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
-          "team-collaboration",
-          "usage-analytics",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 43,
-        "challenger_health": 90,
-        "incumbent_setup_score": 63,
-        "challenger_setup_score": 48
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

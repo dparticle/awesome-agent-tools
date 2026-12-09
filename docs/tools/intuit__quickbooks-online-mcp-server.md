@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 465 |
-| Star velocity | 0.4/day (history basis, 5d span) |
-| Health score | 43/100 |
-| Documentation | 63/100 |
-| Tier | 👀 Watchlist |
+| Stars | 468 |
+| Star velocity | 1.0/day (history basis, 5d span) |
+| Health score | 50/100 |
+| Documentation | 64/100 |
+| Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2025-10-06 |
-| Last push | 2026-09-15 (83 days ago) |
-| Analyzed README | 18,775 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-08 (0 days ago) |
+| Analyzed README | 22,441 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -36,7 +36,7 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🔴 Involved (friction score 78/100)
+- **Difficulty:** 🔴 Involved (friction score 64/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `npm install`
@@ -45,11 +45,11 @@
 
 **Configuration required:** environment variables, OAuth login flow, sign-in required
 
-*Involved setup. needs git clone (build from source), npm install/build; configure environment variables, OAuth login flow*
+*Involved setup. needs git clone (build from source), npm install/build; configure environment variables, OAuth login flow; no-code positioning*
 
 ## Documentation quality
 
-Score **63/100**, based on these detected signals:
+Score **64/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -61,16 +61,17 @@ Score **63/100**, based on these detected signals:
 - mentions licensing
 - documents changes
 - explains architecture
+- long, detailed README
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
-| popularity | 53.3 |
-| momentum | 0.3 |
-| maintenance | 78.0 |
-| documentation | 63.0 |
-| accessibility | 22.0 |
+| popularity | 53.4 |
+| momentum | 0.8 |
+| maintenance | 100.0 |
+| documentation | 64.0 |
+| accessibility | 36.0 |
 
 ---
 

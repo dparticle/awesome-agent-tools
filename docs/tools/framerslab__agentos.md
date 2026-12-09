@@ -12,19 +12,23 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 695 |
-| Star velocity | 1.7/day (lifetime basis, 406d span) |
-| Health score | 50/100 |
+| Stars | 696 |
+| Star velocity | 1.7/day (lifetime basis, 407d span) |
+| Health score | 49/100 |
 | Documentation | 72/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2025-10-28 |
-| Last push | 2026-12-08 (0 days ago) |
-| Analyzed README | 38,530 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-09 (0 days ago) |
+| Analyzed README | 41,887 chars from `raw:HEAD/README.md` |
 
 ## What it solves
+
+### Automatic failover
+
+> (Anthropic's message also names OPENROUTERAPIKEY, which it falls back to); a call that names no provider or model, when nothing is configured (no default, no key, no OLLAMABASEURL, no Claude Code or Gemini CLI on the pa…
 
 ### Multi-agent orchestration
 
@@ -56,18 +60,22 @@
 
 > ugh partner startup programs, sponsorship, or a provider integration.
 
+### Cross-agent support
+
+> Mentions Claude Code, Gemini CLI
+
 ## Setup reality check
 
-- **Difficulty:** 🔴 Involved (friction score 81/100)
+- **Difficulty:** 🔴 Involved (friction score 93/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `npm install @framers/agentos`
 
 **Signals that add work:** git clone (build from source), pnpm install/build, npm install/build
 
-**Configuration required:** API key configuration, database dependency
+**Configuration required:** API key configuration, .env file, config file, database dependency
 
-*Involved setup. needs git clone (build from source), pnpm install/build; configure API key configuration, database dependency*
+*Involved setup. needs git clone (build from source), pnpm install/build; configure API key configuration, .env file*
 
 ## Documentation quality
 
@@ -90,11 +98,11 @@ Score **72/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 56.8 |
+| popularity | 56.9 |
 | momentum | 1.4 |
 | maintenance | 100.0 |
 | documentation | 72.0 |
-| accessibility | 19.0 |
+| accessibility | 7.0 |
 
 ---
 

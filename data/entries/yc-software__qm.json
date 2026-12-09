@@ -6,9 +6,9 @@
   "url": "https://github.com/yc-software/qm",
   "description": "Multiplayer agent harness for teams",
   "homepage": "https://labs.ycombinator.com/qm",
-  "stars": 16529,
-  "forks": 2045,
-  "open_issues": 1181,
+  "stars": 16559,
+  "forks": 2049,
+  "open_issues": 1190,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -18,33 +18,33 @@
     "qm"
   ],
   "created_at": "2026-07-29T20:03:08Z",
-  "updated_at": "2026-12-08T14:26:55Z",
-  "pushed_at": "2026-12-08T15:27:05Z",
+  "updated_at": "2026-12-09T14:53:35Z",
+  "pushed_at": "2026-12-09T17:55:05Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 131,
+  "age_days": 132,
   "days_since_push": 0,
   "health_score": 69,
   "health_components": {
     "popularity": 84.4,
-    "momentum": 56.8,
+    "momentum": 57.3,
     "maintenance": 100.0,
     "documentation": 54.0,
     "accessibility": 28.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 341,
+    "stars_gained": 344,
     "days_span": 5,
-    "stars_per_day": 68.2,
-    "lifetime_stars_per_day": 126.18,
+    "stars_per_day": 68.8,
+    "lifetime_stars_per_day": 125.45,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "yc-software/qm",
-    "readme_chars": 14290,
+    "readme_chars": 14295,
     "capabilities": [
       "worktree-isolation",
       "model-routing",
@@ -130,7 +130,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.84
+      "external_link_ratio": 0.839
     },
     "highlights": [
       "Shared skills. Skills are scope-owned and shareable by grant, with admin-gated",
@@ -147,13 +147,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:31:18+00:00",
+  "fetched_at": "2026-12-09T17:56:48+00:00",
   "categories": [
     "desktop-ui",
-    "failover-2",
-    "sessions-memory"
+    "failover",
+    "teams-self-hosting"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "teams-self-hosting",
   "lifecycle": {
     "state": "active",
     "note_en": "",

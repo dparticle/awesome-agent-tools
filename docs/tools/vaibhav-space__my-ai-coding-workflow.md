@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 359 |
+| Stars | 360 |
 | Star velocity | 1.0/day (history basis, 5d span) |
 | Health score | 47/100 |
 | Documentation | 52/100 |
@@ -21,10 +21,10 @@
 | License | not declared |
 | Language | HTML |
 | Created | 2026-11-14 |
-| Last push | 2026-11-18 (19 days ago) |
+| Last push | 2026-11-18 (20 days ago) |
 | Analyzed README | 22,084 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [gotalab/cc-sdd](https://github.com/gotalab/cc-sdd)** — Superseded by gotalab/cc-sdd: covers 100% of capabilities (4/4).
 
 ## What it solves
 

@@ -6,35 +6,35 @@
   "url": "https://github.com/wenfxl/openai-cpa",
   "description": "Enterprise Distributed Automation Platform for massive concurrent workload execution. Unifies elastic cluster orchestration, multi-channel identity verification messaging, real-time ops telemetry, and multi-warehouse lifecycle control (CPA / Sub2API / Image2API) in one high-throughput control plane.",
   "homepage": "",
-  "stars": 1403,
+  "stars": 1401,
   "forks": 435,
   "open_issues": 11,
   "language": "",
   "license": "NOASSERTION",
   "topics": [],
   "created_at": "2026-03-23T05:59:01Z",
-  "updated_at": "2026-12-07T11:54:22Z",
+  "updated_at": "2026-12-09T10:40:25Z",
   "pushed_at": "2026-11-17T12:08:56Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 260,
-  "days_since_push": 21,
-  "health_score": 52,
+  "age_days": 261,
+  "days_since_push": 22,
+  "health_score": 53,
   "health_components": {
     "popularity": 62.9,
-    "momentum": 0.0,
+    "momentum": 4.5,
     "maintenance": 92.0,
     "documentation": 67.0,
     "accessibility": 43.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
-    "days_span": 27,
-    "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 5.4,
-    "basis": "history",
+    "stars_gained": 1401,
+    "days_span": 261,
+    "stars_per_day": 5.37,
+    "lifetime_stars_per_day": 5.37,
+    "basis": "lifetime",
     "is_fast_riser": false
   },
   "analysis": {
@@ -131,72 +131,16 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:32:12+00:00",
+  "fetched_at": "2026-12-09T17:57:43+00:00",
   "categories": [
     "failover-2"
   ],
   "primary_category": "failover-2",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "sickn33/agentic-awesome-skills",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "wenfxl/openai-cpa",
-      "challenger": "sickn33/agentic-awesome-skills",
-      "incumbent_name": "wenfxl/openai-cpa",
-      "challenger_name": "sickn33/agentic-awesome-skills",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "multi-agent-orchestration",
-        "notifications",
-        "security-isolation",
-        "skills-plugins"
-      ],
-      "star_ratio": 36.433,
-      "momentum_ratio": 1238.4,
-      "setup_delta": -34,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (4/4)",
-        "36.43x the stars (51,115 vs 1,403)",
-        "1238.40x the star velocity (61.9/day vs 0.0/day)",
-        "no harder to set up (23 vs 57 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "multi-agent-orchestration",
-          "notifications",
-          "security-isolation",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "team-collaboration",
-          "usage-analytics"
-        ],
-        "incumbent_health": 52,
-        "challenger_health": 81,
-        "incumbent_setup_score": 57,
-        "challenger_setup_score": 23
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

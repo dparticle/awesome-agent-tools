@@ -6,40 +6,40 @@
   "url": "https://github.com/intuit/quickbooks-online-mcp-server",
   "description": "The QuickBooks MCP Server lets AI assistants access QuickBooks data via a standard interface. It uses the Model Context Protocol to expose QBO features as callable tools, enabling developers to build AI apps that fetch real-time QBO data through MCP.",
   "homepage": "",
-  "stars": 465,
-  "forks": 269,
-  "open_issues": 50,
+  "stars": 468,
+  "forks": 268,
+  "open_issues": 27,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [],
   "created_at": "2025-10-06T17:17:39Z",
-  "updated_at": "2026-12-07T22:24:52Z",
-  "pushed_at": "2026-09-15T17:56:34Z",
+  "updated_at": "2026-12-09T17:15:44Z",
+  "pushed_at": "2026-12-08T22:25:38Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 427,
-  "days_since_push": 83,
-  "health_score": 43,
+  "age_days": 429,
+  "days_since_push": 0,
+  "health_score": 50,
   "health_components": {
-    "popularity": 53.3,
-    "momentum": 0.3,
-    "maintenance": 78.0,
-    "documentation": 63.0,
-    "accessibility": 22.0
+    "popularity": 53.4,
+    "momentum": 0.8,
+    "maintenance": 100.0,
+    "documentation": 64.0,
+    "accessibility": 36.0
   },
-  "tier": "watchlist",
+  "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 5,
     "days_span": 5,
-    "stars_per_day": 0.4,
+    "stars_per_day": 1.0,
     "lifetime_stars_per_day": 1.09,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "intuit/quickbooks-online-mcp-server",
-    "readme_chars": 18775,
+    "readme_chars": 22441,
     "capabilities": [
       "billing-metering",
       "mcp-support"
@@ -49,12 +49,12 @@
       "mcp-support": "# QuickBooks Online MCP Server"
     },
     "capability_hits": {
-      "billing-metering": 1,
-      "mcp-support": 9
+      "billing-metering": 4,
+      "mcp-support": 13
     },
     "friction": {
       "level": "high",
-      "score": 78,
+      "score": 64,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [],
@@ -67,15 +67,18 @@
         "OAuth login flow",
         "sign-in required"
       ],
-      "friendliness_signals": [],
+      "friendliness_signals": [
+        "no-code positioning",
+        "one-click setup"
+      ],
       "platforms": [
         "Linux",
         "Web"
       ],
-      "note_en": "Involved setup. needs git clone (build from source), npm install/build; configure environment variables, OAuth login flow",
-      "note_zh": "配置较重。需要 git clone (build from source)、npm install/build；需配置 environment variables、OAuth login flow"
+      "note_en": "Involved setup. needs git clone (build from source), npm install/build; configure environment variables, OAuth login flow; no-code positioning",
+      "note_zh": "配置较重。需要 git clone (build from source)、npm install/build；需配置 environment variables、OAuth login flow；no-code positioning"
     },
-    "doc_score": 63,
+    "doc_score": 64,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -86,7 +89,8 @@
       "has contribution guidance",
       "mentions licensing",
       "documents changes",
-      "explains architecture"
+      "explains architecture",
+      "long, detailed README"
     ],
     "agents": [
       "Claude Code"
@@ -99,7 +103,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.586
+      "external_link_ratio": 0.535
     },
     "highlights": [
       "OAuth 2.0 Authentication - Secure token-based authentication",
@@ -116,7 +120,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:32:41+00:00",
+  "fetched_at": "2026-12-09T17:58:15+00:00",
   "categories": [
     "billing-3"
   ],

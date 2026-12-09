@@ -8,7 +8,7 @@
   "homepage": "https://thememoria.ai/",
   "stars": 632,
   "forks": 80,
-  "open_issues": 38,
+  "open_issues": 44,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -25,8 +25,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 273,
-  "days_since_push": 0,
+  "age_days": 274,
+  "days_since_push": 1,
   "health_score": 51,
   "health_components": {
     "popularity": 56.0,
@@ -40,7 +40,7 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 2.32,
+    "lifetime_stars_per_day": 2.31,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -139,7 +139,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:32:31+00:00",
+  "fetched_at": "2026-12-09T17:58:04+00:00",
   "categories": [
     "teams-self-hosting"
   ],
@@ -167,14 +167,14 @@
         "self-hosted",
         "worktree-isolation"
       ],
-      "star_ratio": 505.03,
-      "momentum_ratio": 3785.0,
+      "star_ratio": 506.438,
+      "momentum_ratio": 3993.0,
       "setup_delta": -6,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "505.03x the stars (319,179 vs 632)",
-        "3785.00x the star velocity (757.0/day vs 0.2/day)",
+        "506.44x the stars (320,069 vs 632)",
+        "3993.00x the star velocity (798.6/day vs 0.2/day)",
         "no harder to set up (57 vs 63 friction)"
       ],
       "reasons_zh": [],

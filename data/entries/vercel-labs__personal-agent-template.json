@@ -28,22 +28,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 180,
-  "days_since_push": 13,
+  "age_days": 181,
+  "days_since_push": 14,
   "health_score": 44,
   "health_components": {
     "popularity": 54.2,
-    "momentum": 0.5,
+    "momentum": 0.3,
     "maintenance": 92.0,
     "documentation": 50.0,
     "accessibility": 22.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 3,
+    "stars_gained": 2,
     "days_span": 5,
-    "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 2.85,
+    "stars_per_day": 0.4,
+    "lifetime_stars_per_day": 2.83,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -132,7 +132,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:32:38+00:00",
+  "fetched_at": "2026-12-09T17:58:10+00:00",
   "categories": [
     "desktop-ui",
     "sessions-memory"

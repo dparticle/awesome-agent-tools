@@ -6,33 +6,33 @@
   "url": "https://github.com/kagisearch/kagimcp",
   "description": "The Official Model Context Protocol (MCP) server for Kagi Search & other tools.",
   "homepage": "",
-  "stars": 583,
+  "stars": 584,
   "forks": 54,
-  "open_issues": 9,
+  "open_issues": 8,
   "language": "Python",
   "license": "MIT",
   "topics": [],
   "created_at": "2024-12-13T02:41:16Z",
-  "updated_at": "2026-12-08T13:51:40Z",
-  "pushed_at": "2026-11-24T01:20:49Z",
+  "updated_at": "2026-12-08T23:40:17Z",
+  "pushed_at": "2026-12-08T21:54:34Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 725,
-  "days_since_push": 14,
-  "health_score": 46,
+  "age_days": 726,
+  "days_since_push": 0,
+  "health_score": 48,
   "health_components": {
     "popularity": 55.3,
-    "momentum": 0.2,
-    "maintenance": 92.0,
+    "momentum": 0.3,
+    "maintenance": 100.0,
     "documentation": 35.0,
     "accessibility": 54.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 2,
     "days_span": 5,
-    "stars_per_day": 0.2,
+    "stars_per_day": 0.4,
     "lifetime_stars_per_day": 0.8,
     "basis": "history",
     "is_fast_riser": false
@@ -124,68 +124,16 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:32:32+00:00",
+  "fetched_at": "2026-12-09T17:58:05+00:00",
   "categories": [
-    "teams-self-hosting"
+    "mcp"
   ],
-  "primary_category": "teams-self-hosting",
+  "primary_category": "mcp",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by nexu-io/open-design: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 nexu-io/open-design 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "nexu-io/open-design",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "kagisearch/kagimcp",
-      "challenger": "nexu-io/open-design",
-      "incumbent_name": "kagisearch/kagimcp",
-      "challenger_name": "nexu-io/open-design",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "cross-agent-support",
-        "mcp-support",
-        "model-routing",
-        "self-hosted"
-      ],
-      "star_ratio": 191.297,
-      "momentum_ratio": 743.0,
-      "setup_delta": -17,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (4/4)",
-        "191.30x the stars (111,526 vs 583)",
-        "743.00x the star velocity (148.6/day vs 0.2/day)",
-        "no harder to set up (29 vs 46 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "cross-agent-support",
-          "mcp-support",
-          "model-routing",
-          "self-hosted"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "mobile-access",
-          "model-routing",
-          "quota-distribution",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins"
-        ],
-        "incumbent_health": 46,
-        "challenger_health": 95,
-        "incumbent_setup_score": 46,
-        "challenger_setup_score": 29
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

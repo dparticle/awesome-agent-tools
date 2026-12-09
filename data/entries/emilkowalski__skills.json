@@ -6,8 +6,8 @@
   "url": "https://github.com/emilkowalski/skills",
   "description": "Skills for Designers and Engineers.",
   "homepage": "https://aiforui.dev/skills",
-  "stars": 63711,
-  "forks": 3827,
+  "stars": 64064,
+  "forks": 3850,
   "open_issues": 5,
   "language": "Markdown",
   "license": "MIT",
@@ -20,13 +20,13 @@
     "design-engineering"
   ],
   "created_at": "2026-03-16T13:52:31Z",
-  "updated_at": "2026-12-08T15:14:10Z",
-  "pushed_at": "2026-12-02T15:34:18Z",
+  "updated_at": "2026-12-09T17:53:11Z",
+  "pushed_at": "2026-12-09T13:31:48Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 267,
-  "days_since_push": 5,
+  "age_days": 268,
+  "days_since_push": 0,
   "health_score": 87,
   "health_components": {
     "popularity": 96.1,
@@ -37,16 +37,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1479,
+    "stars_gained": 1514,
     "days_span": 5,
-    "stars_per_day": 295.8,
-    "lifetime_stars_per_day": 238.62,
+    "stars_per_day": 302.8,
+    "lifetime_stars_per_day": 239.04,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "emilkowalski/skills",
-    "readme_chars": 6391,
+    "readme_chars": 6562,
     "capabilities": [
       "skills-plugins"
     ],
@@ -94,7 +94,7 @@
       "is_list": false,
       "score": 1,
       "signals": [],
-      "external_link_ratio": 4.068
+      "external_link_ratio": 4.115
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -106,7 +106,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:31:47+00:00",
+  "fetched_at": "2026-12-09T17:57:18+00:00",
   "categories": [
     "failover-2"
   ],

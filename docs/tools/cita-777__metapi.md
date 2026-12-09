@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 3,347 |
-| Star velocity | 1.8/day (history basis, 5d span) |
-| Health score | 55/100 |
-| Documentation | 73/100 |
+| Stars | 3,348 |
+| Star velocity | 2.4/day (history basis, 5d span) |
+| Health score | 54/100 |
+| Documentation | 71/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-02-27 |
-| Last push | 2026-12-06 (1 days ago) |
-| Analyzed README | 28,476 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-09 (0 days ago) |
+| Analyzed README | 23,733 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -37,10 +37,6 @@
 ### Automatic failover
 
 > hatGPT, Gemini, Kimi, GLM, DeepSeek, and more.
-
-### Model / provider routing
-
-> ultipliers (SiteWeightMultipliers, control per-project upstream preference ratios)
 
 ### API gateway / proxy
 
@@ -68,22 +64,20 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🔴 Involved (friction score 73/100)
+- **Difficulty:** 🔴 Involved (friction score 78/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `docker compose up -d`
 
-**Signals that make it easy:** native installer / package
+**Signals that add work:** docker compose up, docker run
 
-**Signals that add work:** docker compose up, docker run, npm install/build
+**Configuration required:** environment variables, API key configuration, OAuth login flow, sign-in required, API token/secret, database dependency, database migration
 
-**Configuration required:** environment variables, API key configuration, OAuth login flow, sign-in required, API token/secret, database dependency, database migration, server/reverse-proxy setup
-
-*Involved setup. install via native installer / package; needs docker compose up, docker run; configure environment variables, API key configuration*
+*Involved setup. needs docker compose up, docker run; configure environment variables, API key configuration*
 
 ## Documentation quality
 
-Score **73/100**, based on these detected signals:
+Score **71/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -103,10 +97,10 @@ Score **73/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 70.5 |
-| momentum | 1.5 |
+| momentum | 2.0 |
 | maintenance | 100.0 |
-| documentation | 73.0 |
-| accessibility | 27.0 |
+| documentation | 71.0 |
+| accessibility | 22.0 |
 
 ---
 

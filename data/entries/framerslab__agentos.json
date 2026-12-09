@@ -6,9 +6,9 @@
   "url": "https://github.com/framerslab/agentos",
   "description": "Open-source TypeScript AI agent framework. Agents with long-term cognitive memory, multi-agent orchestration, runtime tool forging, RAG, guardrails and voice, across 14 LLM providers through one API.",
   "homepage": "https://docs.agentos.sh",
-  "stars": 695,
-  "forks": 102,
-  "open_issues": 9,
+  "stars": 696,
+  "forks": 103,
+  "open_issues": 7,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,25 +34,25 @@
     "voice-ai"
   ],
   "created_at": "2025-10-28T04:35:14Z",
-  "updated_at": "2026-12-07T04:26:17Z",
-  "pushed_at": "2026-12-08T13:30:03Z",
+  "updated_at": "2026-12-09T11:02:34Z",
+  "pushed_at": "2026-12-09T14:46:41Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 406,
+  "age_days": 407,
   "days_since_push": 0,
-  "health_score": 50,
+  "health_score": 49,
   "health_components": {
-    "popularity": 56.8,
+    "popularity": 56.9,
     "momentum": 1.4,
     "maintenance": 100.0,
     "documentation": 72.0,
-    "accessibility": 19.0
+    "accessibility": 7.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 695,
-    "days_span": 406,
+    "stars_gained": 696,
+    "days_span": 407,
     "stars_per_day": 1.71,
     "lifetime_stars_per_day": 1.71,
     "basis": "lifetime",
@@ -60,8 +60,9 @@
   },
   "analysis": {
     "full_name": "framerslab/agentos",
-    "readme_chars": 38530,
+    "readme_chars": 41887,
     "capabilities": [
+      "auto-failover",
       "multi-agent-orchestration",
       "model-routing",
       "billing-metering",
@@ -69,9 +70,11 @@
       "memory-context",
       "skills-plugins",
       "agent-runtime",
-      "voice-input"
+      "voice-input",
+      "cross-agent-support"
     ],
     "capability_evidence": {
+      "auto-failover": "(Anthropic's message also names OPENROUTERAPIKEY, which it falls back to); a call that names no provider or model, when nothing is configured (no default, no key, no OLLAMABASEURL, no Claude Code or Gemini CLI on the pa…",
       "multi-agent-orchestration": "ty vector that shapes the prompt and scales memory encoding.",
       "model-routing": "lacks a capability the call needs is skipped.",
       "billing-metering": "",
@@ -79,21 +82,24 @@
       "memory-context": "ebate, review-loop, hierarchical, graph and panel teams, with human approval gates and specialists a manager spawns at runtime.",
       "skills-plugins": "alists a manager spawns at runtime.",
       "agent-runtime": "ovider Provider interface, acceptance checklist, sponsorship and disclosure",
-      "voice-input": "ugh partner startup programs, sponsorship, or a provider integration."
+      "voice-input": "ugh partner startup programs, sponsorship, or a provider integration.",
+      "cross-agent-support": "Mentions Claude Code, Gemini CLI"
     },
     "capability_hits": {
+      "auto-failover": 1,
       "multi-agent-orchestration": 3,
-      "model-routing": 2,
+      "model-routing": 1,
       "billing-metering": 1,
       "session-persistence": 4,
       "memory-context": 2,
       "skills-plugins": 1,
       "agent-runtime": 1,
-      "voice-input": 1
+      "voice-input": 1,
+      "cross-agent-support": 2
     },
     "friction": {
       "level": "high",
-      "score": 81,
+      "score": 93,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [],
@@ -104,6 +110,8 @@
       ],
       "config_signals": [
         "API key configuration",
+        ".env file",
+        "config file",
         "database dependency"
       ],
       "friendliness_signals": [],
@@ -111,8 +119,8 @@
         "Linux",
         "Web"
       ],
-      "note_en": "Involved setup. needs git clone (build from source), pnpm install/build; configure API key configuration, database dependency",
-      "note_zh": "配置较重。需要 git clone (build from source)、pnpm install/build；需配置 API key configuration、database dependency"
+      "note_en": "Involved setup. needs git clone (build from source), pnpm install/build; configure API key configuration, .env file",
+      "note_zh": "配置较重。需要 git clone (build from source)、pnpm install/build；需配置 API key configuration、.env file"
     },
     "doc_score": 72,
     "doc_signals": [
@@ -130,6 +138,7 @@
       "long, detailed README"
     ],
     "agents": [
+      "Claude Code",
       "Gemini CLI"
     ],
     "summary_en": "AgentOS is an open-source TypeScript AI agent framework for building agents that remember, adapt, work in multi-agent teams, and write their own tools.",
@@ -140,7 +149,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 2.44
+      "external_link_ratio": 2.244
     },
     "highlights": [
       "Everything around the model. Optional HEXACO personality, guardrails, RAG, voice and telephony, 37 channel packs in the extension catalog; 100+ extensions and 88 skills ship as separate pac…",
@@ -156,10 +165,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:32:29+00:00",
+  "fetched_at": "2026-12-09T17:58:01+00:00",
   "categories": [
-    "billing-3",
-    "failover-2",
+    "failover",
+    "failover-3",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",

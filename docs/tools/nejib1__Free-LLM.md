@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,262 |
-| Star velocity | 9.6/day (history basis, 5d span) |
-| Health score | 60/100 |
+| Stars | 1,280 |
+| Star velocity | 11.0/day (history basis, 5d span) |
+| Health score | 61/100 |
 | Documentation | 80/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-02-13 |
-| Last push | 2026-12-08 (0 days ago) |
-| Analyzed README | 81,577 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-09 (0 days ago) |
+| Analyzed README | 81,197 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -48,7 +48,7 @@
 
 ### Billing & metering
 
-> .2, Qwen3 4B, Llama 3.2 1B Instruct, Rocinante XL 16B
+> t-oss / Qwen (varies by m… details → GPT-OSS 120B, Qwen3.8 27B, GPT-OSS 20B
 
 ### Skills & plugins
 
@@ -111,8 +111,8 @@ Score **80/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 62.0 |
-| momentum | 8.0 |
+| popularity | 62.1 |
+| momentum | 9.2 |
 | maintenance | 100.0 |
 | documentation | 80.0 |
 | accessibility | 70.0 |

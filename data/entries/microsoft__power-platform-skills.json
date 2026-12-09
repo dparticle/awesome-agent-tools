@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/power-platform-skills",
   "description": "A plugin marketplace for GitHub Copilot and other AI agents that provides Power Platform development plugins, including reusable skills, agents, and commands for building and deploying solutions.",
   "homepage": "https://microsoft.github.io/power-platform-skills/",
-  "stars": 1216,
-  "forks": 248,
-  "open_issues": 201,
+  "stars": 1217,
+  "forks": 249,
+  "open_issues": 202,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -21,27 +21,27 @@
     "power-platform"
   ],
   "created_at": "2026-01-21T18:25:14Z",
-  "updated_at": "2026-12-08T09:01:56Z",
-  "pushed_at": "2026-12-08T10:18:12Z",
+  "updated_at": "2026-12-09T02:50:44Z",
+  "pushed_at": "2026-12-09T17:36:10Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 320,
+  "age_days": 321,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
     "popularity": 61.7,
-    "momentum": 1.7,
+    "momentum": 1.2,
     "maintenance": 100.0,
     "documentation": 42.0,
     "accessibility": 71.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 10,
+    "stars_gained": 7,
     "days_span": 5,
-    "stars_per_day": 2.0,
-    "lifetime_stars_per_day": 3.8,
+    "stars_per_day": 1.4,
+    "lifetime_stars_per_day": 3.79,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -142,16 +142,81 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:32:16+00:00",
+  "fetched_at": "2026-12-09T17:57:47+00:00",
   "categories": [
     "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (7/7).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (7/7)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "microsoft/power-platform-skills",
+      "challenger": "cheaper-inference/omniroute",
+      "incumbent_name": "microsoft/power-platform-skills",
+      "challenger_name": "cheaper-inference/OmniRoute",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "mobile-access",
+        "security-isolation",
+        "skills-plugins",
+        "worktree-isolation"
+      ],
+      "star_ratio": 76.57,
+      "momentum_ratio": 155.429,
+      "setup_delta": 3,
+      "dominance": 0.985,
+      "reasons": [
+        "covers 100% of capabilities (7/7)",
+        "76.57x the stars (93,186 vs 1,217)",
+        "155.43x the star velocity (217.6/day vs 1.4/day)",
+        "slightly heavier setup (+3 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "mobile-access",
+          "security-isolation",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 53,
+        "challenger_health": 93,
+        "incumbent_setup_score": 29,
+        "challenger_setup_score": 32
+      }
+    }
   }
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/vAPI-Network/vapi-network",
   "description": "Buyer-controlled client for x402 API payments in USDC on Base.",
   "homepage": "https://vapinetwork.ai",
-  "stars": 6299,
-  "forks": 232,
-  "open_issues": 33,
+  "stars": 6322,
+  "forks": 234,
+  "open_issues": 1,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -27,53 +27,50 @@
     "x402"
   ],
   "created_at": "2026-10-02T13:05:19Z",
-  "updated_at": "2026-12-08T15:18:33Z",
-  "pushed_at": "2026-12-08T09:37:42Z",
+  "updated_at": "2026-12-09T17:56:14Z",
+  "pushed_at": "2026-12-09T17:33:48Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 67,
+  "age_days": 68,
   "days_since_push": 0,
-  "health_score": 72,
+  "health_score": 68,
   "health_components": {
     "popularity": 76.0,
-    "momentum": 34.5,
+    "momentum": 25.7,
     "maintenance": 100.0,
     "documentation": 69.0,
-    "accessibility": 96.0
+    "accessibility": 81.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 207,
+    "stars_gained": 154,
     "days_span": 5,
-    "stars_per_day": 41.4,
-    "lifetime_stars_per_day": 94.01,
+    "stars_per_day": 30.8,
+    "lifetime_stars_per_day": 92.97,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "vAPI-Network/vapi-network",
-    "readme_chars": 16695,
+    "readme_chars": 17097,
     "capabilities": [
       "mcp-support",
-      "gui-desktop",
       "cross-agent-support"
     ],
     "capability_evidence": {
       "mcp-support": "package as SKILL.md, with the",
-      "gui-desktop": "our machine is in this repository under the Apache-2.0",
       "cross-agent-support": "Mentions Claude Code, Codex"
     },
     "capability_hits": {
       "mcp-support": 9,
-      "gui-desktop": 1,
       "cross-agent-support": 2
     },
     "friction": {
       "level": "low",
-      "score": 24,
+      "score": 31,
       "out_of_the_box": true,
-      "non_programmer_friendly": true,
+      "non_programmer_friendly": false,
       "easy_signals": [
         "npx one-liner"
       ],
@@ -83,15 +80,12 @@
       "config_signals": [
         "sign-in required"
       ],
-      "friendliness_signals": [
-        "GUI application"
-      ],
+      "friendliness_signals": [],
       "platforms": [
-        "macOS",
         "Linux"
       ],
-      "note_en": "Easy. install via npx one-liner; needs pnpm install/build; configure sign-in required; GUI application",
-      "note_zh": "较易上手。可通过 npx one-liner 安装；需要 pnpm install/build；需配置 sign-in required；GUI application"
+      "note_en": "Easy. install via npx one-liner; needs pnpm install/build; configure sign-in required",
+      "note_zh": "较易上手。可通过 npx one-liner 安装；需要 pnpm install/build；需配置 sign-in required"
     },
     "doc_score": 69,
     "doc_signals": [
@@ -119,7 +113,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.599
+      "external_link_ratio": 0.585
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -131,7 +125,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:31:29+00:00",
+  "fetched_at": "2026-12-09T17:57:00+00:00",
   "categories": [
     "mcp"
   ],

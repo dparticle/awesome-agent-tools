@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 6,299 |
-| Star velocity | 41.4/day (history basis, 5d span) |
-| Health score | 72/100 |
+| Stars | 6,322 |
+| Star velocity | 30.8/day (history basis, 5d span) |
+| Health score | 68/100 |
 | Documentation | 69/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-10-02 |
-| Last push | 2026-12-08 (0 days ago) |
-| Analyzed README | 16,695 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-09 (0 days ago) |
+| Analyzed README | 17,097 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -30,19 +30,15 @@
 
 > package as SKILL.md, with the
 
-### GUI / desktop app
-
-> our machine is in this repository under the Apache-2.0
-
 ### Cross-agent support
 
 > Mentions Claude Code, Codex
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 24/100)
+- **Difficulty:** 🟢 Easy (friction score 31/100)
 - **Out of the box:** yes
-- **Non-programmer friendly:** yes
+- **Non-programmer friendly:** no
 - **Quickest install:** `npm i -g vapi-network`
 
 **Signals that make it easy:** npx one-liner
@@ -51,7 +47,7 @@
 
 **Configuration required:** sign-in required
 
-*Easy. install via npx one-liner; needs pnpm install/build; configure sign-in required; GUI application*
+*Easy. install via npx one-liner; needs pnpm install/build; configure sign-in required*
 
 ## Documentation quality
 
@@ -74,10 +70,10 @@ Score **69/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 76.0 |
-| momentum | 34.5 |
+| momentum | 25.7 |
 | maintenance | 100.0 |
 | documentation | 69.0 |
-| accessibility | 96.0 |
+| accessibility | 81.0 |
 
 ---
 

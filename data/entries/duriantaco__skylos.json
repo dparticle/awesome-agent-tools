@@ -8,7 +8,7 @@
   "homepage": "https://skylos.dev/",
   "stars": 962,
   "forks": 76,
-  "open_issues": 2,
+  "open_issues": 3,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -35,27 +35,27 @@
   ],
   "created_at": "2025-04-28T14:41:35Z",
   "updated_at": "2026-12-04T19:07:57Z",
-  "pushed_at": "2026-12-08T14:07:15Z",
+  "pushed_at": "2026-12-09T14:07:41Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 589,
+  "age_days": 590,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
     "popularity": 59.7,
-    "momentum": 1.4,
+    "momentum": 0.2,
     "maintenance": 100.0,
     "documentation": 83.0,
     "accessibility": 51.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 962,
-    "days_span": 589,
-    "stars_per_day": 1.63,
+    "stars_gained": 1,
+    "days_span": 5,
+    "stars_per_day": 0.2,
     "lifetime_stars_per_day": 1.63,
-    "basis": "lifetime",
+    "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
@@ -166,11 +166,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:32:22+00:00",
+  "fetched_at": "2026-12-09T17:57:53+00:00",
   "categories": [
     "billing-3",
     "desktop-ui",
-    "mcp"
+    "teams-self-hosting"
   ],
   "primary_category": "billing-3",
   "lifecycle": {

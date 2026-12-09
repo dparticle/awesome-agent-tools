@@ -39,22 +39,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 187,
-  "days_since_push": 2,
+  "age_days": 188,
+  "days_since_push": 3,
   "health_score": 53,
   "health_components": {
     "popularity": 52.3,
-    "momentum": 2.3,
+    "momentum": 2.0,
     "maintenance": 100.0,
     "documentation": 65.0,
     "accessibility": 63.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 14,
+    "stars_gained": 12,
     "days_span": 5,
-    "stars_per_day": 2.8,
-    "lifetime_stars_per_day": 2.19,
+    "stars_per_day": 2.4,
+    "lifetime_stars_per_day": 2.18,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -138,8 +138,8 @@
     },
     "highlights": [
       "Release gate: a release is cut only after the .NET tests, the CLI tests and the Godot 4.3–4.7 editor tests pass.",
-      "Change history: every GitHub release lists its merged changes; godot-cli also keeps a changelog.",
-      "With the .NET CLI, no Node.js. Run it in the folder that holds your project's .csproj:"
+      "With the .NET CLI, no Node.js. Run it in the folder that holds your project's .csproj:",
+      "Change history: every GitHub release lists its merged changes; godot-cli also keeps a changelog."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -150,7 +150,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:32:46+00:00",
+  "fetched_at": "2026-12-09T17:58:19+00:00",
   "categories": [
     "mcp"
   ],

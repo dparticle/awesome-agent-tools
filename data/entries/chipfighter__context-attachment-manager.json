@@ -6,9 +6,9 @@
   "url": "https://github.com/chipfighter/context-attachment-manager",
   "description": "Keep long, image-heavy AI agent chats fast (Codex, Claude Code, WorkBuddy, Gemini CLI, DeepSeek Harness, Hermes Agent & more): earlier images become ID placeholders the model fetches back on demand, even after compaction. Local, cache-friendly, MIT.",
   "homepage": "",
-  "stars": 846,
+  "stars": 847,
   "forks": 86,
-  "open_issues": 0,
+  "open_issues": 1,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,27 +34,27 @@
     "vlm"
   ],
   "created_at": "2026-09-24T05:00:09Z",
-  "updated_at": "2026-12-07T16:40:45Z",
-  "pushed_at": "2026-12-04T13:24:56Z",
+  "updated_at": "2026-12-08T15:39:39Z",
+  "pushed_at": "2026-12-09T12:09:50Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 75,
-  "days_since_push": 4,
+  "age_days": 76,
+  "days_since_push": 0,
   "health_score": 53,
   "health_components": {
-    "popularity": 58.5,
-    "momentum": 0.7,
+    "popularity": 58.6,
+    "momentum": 0.8,
     "maintenance": 100.0,
     "documentation": 48.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 4,
+    "stars_gained": 5,
     "days_span": 5,
-    "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 11.28,
+    "stars_per_day": 1.0,
+    "lifetime_stars_per_day": 11.14,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -143,9 +143,8 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:32:24+00:00",
+  "fetched_at": "2026-12-09T17:57:56+00:00",
   "categories": [
-    "mcp",
     "parallelism"
   ],
   "primary_category": "parallelism",
@@ -170,14 +169,14 @@
         "mcp-support",
         "parallel-execution"
       ],
-      "star_ratio": 41.047,
-      "momentum_ratio": 23.25,
+      "star_ratio": 41.034,
+      "momentum_ratio": 20.8,
       "setup_delta": -28,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "41.05x the stars (34,726 vs 846)",
-        "23.25x the star velocity (18.6/day vs 0.8/day)",
+        "41.03x the stars (34,756 vs 847)",
+        "20.80x the star velocity (20.8/day vs 1.0/day)",
         "no harder to set up (2 vs 30 friction)"
       ],
       "reasons_zh": [],

@@ -6,9 +6,9 @@
   "url": "https://github.com/Gentleman-Programming/gentle-ai",
   "description": "Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.",
   "homepage": "https://gentlemanprogramming.com/",
-  "stars": 9857,
-  "forks": 917,
-  "open_issues": 238,
+  "stars": 9888,
+  "forks": 921,
+  "open_issues": 242,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -31,33 +31,33 @@
     "spec-driven-development"
   ],
   "created_at": "2026-02-27T23:28:01Z",
-  "updated_at": "2026-12-08T15:08:37Z",
-  "pushed_at": "2026-12-08T00:26:23Z",
+  "updated_at": "2026-12-09T17:13:27Z",
+  "pushed_at": "2026-12-09T11:56:44Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 283,
+  "age_days": 284,
   "days_since_push": 0,
-  "health_score": 70,
+  "health_score": 71,
   "health_components": {
     "popularity": 79.9,
-    "momentum": 20.0,
+    "momentum": 22.0,
     "maintenance": 100.0,
     "documentation": 68.0,
     "accessibility": 100.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 120,
+    "stars_gained": 132,
     "days_span": 5,
-    "stars_per_day": 24.0,
-    "lifetime_stars_per_day": 34.83,
+    "stars_per_day": 26.4,
+    "lifetime_stars_per_day": 34.82,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "Gentleman-Programming/gentle-ai",
-    "readme_chars": 26462,
+    "readme_chars": 26525,
     "capabilities": [
       "multi-agent-orchestration",
       "skills-plugins",
@@ -94,6 +94,7 @@
       "friendliness_signals": [],
       "platforms": [
         "macOS",
+        "Windows",
         "Linux"
       ],
       "note_en": "Turnkey. install via Homebrew install, go install; configure database migration",
@@ -143,7 +144,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:31:55+00:00",
+  "fetched_at": "2026-12-09T17:57:25+00:00",
   "categories": [
     "failover-2"
   ],

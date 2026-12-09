@@ -6,9 +6,9 @@
   "url": "https://github.com/openai/codex-security",
   "description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
   "homepage": "https://developers.openai.com/codex/security",
-  "stars": 14621,
-  "forks": 1173,
-  "open_issues": 273,
+  "stars": 14644,
+  "forks": 1174,
+  "open_issues": 347,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -29,33 +29,33 @@
     "vulnerability-scanning"
   ],
   "created_at": "2026-07-13T22:00:13Z",
-  "updated_at": "2026-12-08T15:23:48Z",
-  "pushed_at": "2026-12-08T15:29:08Z",
+  "updated_at": "2026-12-09T16:49:29Z",
+  "pushed_at": "2026-12-09T17:55:28Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 147,
+  "age_days": 148,
   "days_since_push": 0,
   "health_score": 61,
   "health_components": {
     "popularity": 83.3,
-    "momentum": 13.0,
+    "momentum": 13.5,
     "maintenance": 100.0,
     "documentation": 42.0,
     "accessibility": 63.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 78,
+    "stars_gained": 81,
     "days_span": 5,
-    "stars_per_day": 15.6,
-    "lifetime_stars_per_day": 99.46,
+    "stars_per_day": 16.2,
+    "lifetime_stars_per_day": 98.95,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "openai/codex-security",
-    "readme_chars": 10370,
+    "readme_chars": 10332,
     "capabilities": [
       "worktree-isolation",
       "model-routing"
@@ -113,7 +113,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.289
+      "external_link_ratio": 0.29
     },
     "highlights": [
       "Track findings in Linear, Jira, or GitHub, publish completed scans, or export SARIF, JSON, and CSV.",
@@ -130,7 +130,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:31:20+00:00",
+  "fetched_at": "2026-12-09T17:56:51+00:00",
   "categories": [
     "parallelism"
   ],

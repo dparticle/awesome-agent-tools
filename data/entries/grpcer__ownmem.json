@@ -6,7 +6,7 @@
   "url": "https://github.com/grpcer/ownmem",
   "description": "Open-source, Git-native memory for AI coding agents — deterministic local recall for Claude Code, Codex, Cursor, Gemini CLI, and compatible tools.",
   "homepage": "https://www.npmjs.com/package/ownmem",
-  "stars": 430,
+  "stars": 431,
   "forks": 11,
   "open_issues": 1,
   "language": "JavaScript",
@@ -34,27 +34,27 @@
     "project-memory"
   ],
   "created_at": "2026-08-16T12:45:36Z",
-  "updated_at": "2026-12-06T18:47:07Z",
+  "updated_at": "2026-12-09T14:09:13Z",
   "pushed_at": "2026-12-06T15:31:53Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 114,
-  "days_since_push": 2,
+  "age_days": 115,
+  "days_since_push": 3,
   "health_score": 56,
   "health_components": {
     "popularity": 52.7,
-    "momentum": 0.3,
+    "momentum": 0.5,
     "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 87.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 3.77,
+    "stars_per_day": 0.6,
+    "lifetime_stars_per_day": 3.75,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -144,10 +144,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:32:44+00:00",
+  "fetched_at": "2026-12-09T17:58:17+00:00",
   "categories": [
     "desktop-ui",
-    "mcp",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
@@ -172,14 +171,14 @@
         "mcp-support",
         "memory-context"
       ],
-      "star_ratio": 19.679,
-      "momentum_ratio": 34.0,
+      "star_ratio": 19.701,
+      "momentum_ratio": 29.0,
       "setup_delta": 9,
       "dominance": 0.955,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "19.68x the stars (8,462 vs 430)",
-        "34.00x the star velocity (13.6/day vs 0.4/day)",
+        "19.70x the stars (8,491 vs 431)",
+        "29.00x the star velocity (17.4/day vs 0.6/day)",
         "slightly heavier setup (+9 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -198,7 +197,7 @@
           "session-persistence"
         ],
         "incumbent_health": 56,
-        "challenger_health": 61,
+        "challenger_health": 62,
         "incumbent_setup_score": 25,
         "challenger_setup_score": 34
       }

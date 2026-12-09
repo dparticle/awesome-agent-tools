@@ -8,7 +8,7 @@
   "homepage": "",
   "stars": 1188,
   "forks": 239,
-  "open_issues": 24,
+  "open_issues": 23,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -39,22 +39,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 195,
-  "days_since_push": 170,
+  "age_days": 196,
+  "days_since_push": 171,
   "health_score": 48,
   "health_components": {
     "popularity": 61.5,
-    "momentum": 1.8,
+    "momentum": 1.7,
     "maintenance": 55.0,
     "documentation": 60.0,
     "accessibility": 81.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 11,
+    "stars_gained": 10,
     "days_span": 5,
-    "stars_per_day": 2.2,
-    "lifetime_stars_per_day": 6.09,
+    "stars_per_day": 2.0,
+    "lifetime_stars_per_day": 6.06,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -177,10 +177,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:32:17+00:00",
+  "fetched_at": "2026-12-09T17:57:48+00:00",
   "categories": [
     "billing-3",
-    "failover-2",
+    "failover",
     "parallelism"
   ],
   "primary_category": "billing-3",

@@ -2,7 +2,7 @@
 
 # erkamyaman/rust-anything
 
-> 14.6K GitHub stars · 1.2K forks · 108 contributors · #1 Rust repository of the day and the week on Trendshift
+> 15.5K GitHub stars · 1.3K forks · 113 contributors · #1 Rust repository of the day and the week on Trendshift
 
 [Repository](https://github.com/erkamyaman/rust-anything) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 15,164 |
-| Star velocity | 440.8/day (history basis, 12d span) |
+| Stars | 15,602 |
+| Star velocity | 440.6/day (history basis, 13d span) |
 | Health score | 83/100 |
 | Documentation | 43/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Rust |
 | Created | 2026-11-16 |
-| Last push | 2026-12-08 (0 days ago) |
-| Analyzed README | 17,947 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-09 (0 days ago) |
+| Analyzed README | 19,311 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -73,7 +73,7 @@ Score **43/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 83.6 |
+| popularity | 83.9 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 43.0 |

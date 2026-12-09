@@ -6,8 +6,8 @@
   "url": "https://github.com/hex/claude-council",
   "description": "Claude Code plugin that asks several AI coding agents the same question and shows their answers side by side. Gemini, OpenAI, Grok, Perplexity, Kimi and any model OpenRouter routes to over API; codex, antigravity, grok, kimi and cursor CLIs on subscription auth; ollama locally. Codex specialists take coding tasks on their own branch (experimental).",
   "homepage": "",
-  "stars": 975,
-  "forks": 111,
+  "stars": 977,
+  "forks": 112,
   "open_issues": 0,
   "language": "Shell",
   "license": "MIT",
@@ -31,33 +31,33 @@
     "tmux"
   ],
   "created_at": "2025-12-17T20:05:12Z",
-  "updated_at": "2026-12-05T15:16:40Z",
-  "pushed_at": "2026-11-30T11:21:06Z",
+  "updated_at": "2026-12-09T07:50:48Z",
+  "pushed_at": "2026-12-09T08:35:50Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 355,
-  "days_since_push": 8,
-  "health_score": 49,
+  "age_days": 356,
+  "days_since_push": 0,
+  "health_score": 51,
   "health_components": {
     "popularity": 59.8,
-    "momentum": 0.5,
-    "maintenance": 92.0,
+    "momentum": 0.8,
+    "maintenance": 100.0,
     "documentation": 51.0,
     "accessibility": 47.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
+    "stars_gained": 5,
     "days_span": 5,
-    "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 2.75,
+    "stars_per_day": 1.0,
+    "lifetime_stars_per_day": 2.74,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "hex/claude-council",
-    "readme_chars": 20407,
+    "readme_chars": 21024,
     "capabilities": [
       "multi-agent-orchestration",
       "model-routing",
@@ -84,7 +84,7 @@
       "session-persistence": 1,
       "memory-context": 1,
       "agent-runtime": 4,
-      "mcp-support": 2,
+      "mcp-support": 3,
       "gui-desktop": 1,
       "cross-agent-support": 5
     },
@@ -108,7 +108,8 @@
       "platforms": [
         "macOS",
         "Windows",
-        "Linux"
+        "Linux",
+        "Web"
       ],
       "note_en": "Some setup. configure environment variables, API key configuration; GUI application",
       "note_zh": "需要一些配置。需配置 environment variables、API key configuration；GUI application"
@@ -139,7 +140,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.098
+      "external_link_ratio": 0.095
     },
     "highlights": [
       "kill -0 to check a council run is still alive.",
@@ -156,84 +157,18 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:32:21+00:00",
+  "fetched_at": "2026-12-09T17:57:53+00:00",
   "categories": [
     "desktop-ui",
-    "mcp",
+    "failover",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (8/8).",
-    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (8/8)。",
-    "superseded_by": "HKUDS/DeepTutor",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "hex/claude-council",
-      "challenger": "hkuds/deeptutor",
-      "incumbent_name": "hex/claude-council",
-      "challenger_name": "HKUDS/DeepTutor",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "gui-desktop",
-        "mcp-support",
-        "memory-context",
-        "model-routing",
-        "multi-agent-orchestration",
-        "session-persistence"
-      ],
-      "star_ratio": 68.13,
-      "momentum_ratio": 400.0,
-      "setup_delta": -5,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (8/8)",
-        "68.13x the stars (66,427 vs 975)",
-        "400.00x the star velocity (240.0/day vs 0.6/day)",
-        "no harder to set up (48 vs 53 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-agent-orchestration",
-          "session-persistence"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "auto-failover",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-account-switching",
-          "multi-agent-orchestration",
-          "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
-          "team-collaboration",
-          "usage-analytics",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 49,
-        "challenger_health": 90,
-        "incumbent_setup_score": 53,
-        "challenger_setup_score": 48
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

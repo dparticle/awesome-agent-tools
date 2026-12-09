@@ -7,7 +7,7 @@
   "description": "Self-hosted AI gateway for private RAG, natural-language data access, and tool-calling agents.",
   "homepage": "https://github.com/schmitech/orbit",
   "stars": 375,
-  "forks": 67,
+  "forks": 68,
   "open_issues": 0,
   "language": "Python",
   "license": "Apache-2.0",
@@ -34,25 +34,25 @@
   ],
   "created_at": "2025-03-10T02:30:21Z",
   "updated_at": "2026-12-08T03:15:40Z",
-  "pushed_at": "2026-12-07T19:06:25Z",
+  "pushed_at": "2026-12-09T00:04:06Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 638,
+  "age_days": 639,
   "days_since_push": 0,
   "health_score": 48,
   "health_components": {
     "popularity": 51.5,
-    "momentum": 1.2,
+    "momentum": 0.8,
     "maintenance": 100.0,
     "documentation": 50.0,
     "accessibility": 48.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 7,
+    "stars_gained": 5,
     "days_span": 5,
-    "stars_per_day": 1.4,
+    "stars_per_day": 1.0,
     "lifetime_stars_per_day": 0.59,
     "basis": "history",
     "is_fast_riser": false
@@ -153,10 +153,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:32:48+00:00",
+  "fetched_at": "2026-12-09T17:58:21+00:00",
   "categories": [
     "desktop-ui",
-    "sessions-memory",
+    "mcp",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",

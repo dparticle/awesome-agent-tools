@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 471 |
-| Star velocity | 0.8/day (history basis, 20d span) |
+| Star velocity | 0.7/day (history basis, 21d span) |
 | Health score | 53/100 |
 | Documentation | 53/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | NOASSERTION |
 | Language | Elixir |
 | Created | 2026-05-19 |
-| Last push | 2026-12-08 (0 days ago) |
+| Last push | 2026-12-08 (1 days ago) |
 | Analyzed README | 10,701 chars from `raw:HEAD/README.md` |
 
 ## What it solves

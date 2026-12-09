@@ -2,7 +2,7 @@
 
 # zenstory-ai/drama-skills
 
-> 上面这段 68 秒竖屏样片是《让你管账号》第 1 集开头：由一部 20 章小说改编，拆成 20 镜逐镜生成后剪成成片，字幕、系统面板与音效在剪辑阶段叠加。视频生成成本约 40 元。
+> Drama Skills 覆盖 AI 短剧与漫剧从点子或原著到成片的全流程：原著分析 → 分集剧本 → 视觉设定 → 图片提示词与分镜 → 视频提示词 → 确认后生产 → 剪辑成片 → 审查。它以 12 个技能的形式装进你常用的编程 Agent（Claude Code、Codex、Antigravity 及其他支持 Agent Skill 规范的环境），直接使用当前 Agent 的模型写作。
 
 [Repository](https://github.com/zenstory-ai/drama-skills) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,522 |
-| Star velocity | 36.8/day (history basis, 5d span) |
+| Stars | 5,563 |
+| Star velocity | 38.4/day (history basis, 5d span) |
 | Health score | 67/100 |
 | Documentation | 60/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Python |
 | Created | 2026-07-16 |
-| Last push | 2026-12-01 (7 days ago) |
-| Analyzed README | 13,023 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-09 (0 days ago) |
+| Analyzed README | 12,748 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -34,7 +34,7 @@
 
 ### Agent runtime
 
-> github.com/user-attachments/assets/f67e2e04-52e7-42a9-a4a0-e2864ff0f51e
+> 方法、剧本/分镜/提示词规范与审查视角不绑定语言、画幅或目录布局，可以直接用于任意语言或已有项目；本地自动化脚本（跨文档检查、创作台、生产交接与剪辑渲染）目前面向标准中文项目结构，要求使用上述五份中文文档与 剪辑单.md 的约定文件名及中文 Markdown 字段。
 
 ### Notifications
 
@@ -74,8 +74,8 @@ Score **60/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 74.8 |
-| momentum | 30.7 |
+| popularity | 74.9 |
+| momentum | 32.0 |
 | maintenance | 100.0 |
 | documentation | 60.0 |
 | accessibility | 75.0 |

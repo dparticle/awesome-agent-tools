@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 20,493 |
-| Star velocity | 168.8/day (history basis, 5d span) |
+| Stars | 20,723 |
+| Star velocity | 194.2/day (history basis, 5d span) |
 | Health score | 90/100 |
 | Documentation | 60/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-10-07 |
-| Last push | 2026-12-08 (0 days ago) |
-| Analyzed README | 21,443 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-09 (0 days ago) |
+| Analyzed README | 21,628 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -36,13 +36,13 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 9/100)
+- **Difficulty:** 🟢 Turnkey (friction score 0/100)
 - **Out of the box:** yes
 - **Non-programmer friendly:** yes
 
-**Signals that make it easy:** native installer / package
+**Signals that make it easy:** pip install, native installer / package
 
-*Turnkey. install via native installer / package; GUI application*
+*Turnkey. install via pip install, native installer / package; GUI application*
 
 ## Documentation quality
 
@@ -64,7 +64,7 @@ Score **60/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 86.2 |
+| popularity | 86.3 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 60.0 |

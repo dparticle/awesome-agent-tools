@@ -6,9 +6,9 @@
   "url": "https://github.com/tangency-labs/solidcraft",
   "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
   "homepage": "https://solidcraft.io",
-  "stars": 20493,
-  "forks": 2946,
-  "open_issues": 5824,
+  "stars": 20723,
+  "forks": 2984,
+  "open_issues": 5863,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -23,16 +23,16 @@
     "wasm"
   ],
   "created_at": "2026-10-07T18:57:48Z",
-  "updated_at": "2026-12-08T15:13:01Z",
-  "pushed_at": "2026-12-08T15:29:28Z",
+  "updated_at": "2026-12-09T17:49:50Z",
+  "pushed_at": "2026-12-09T17:49:55Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 61,
+  "age_days": 62,
   "days_since_push": 0,
   "health_score": 90,
   "health_components": {
-    "popularity": 86.2,
+    "popularity": 86.3,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 60.0,
@@ -40,16 +40,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 844,
+    "stars_gained": 971,
     "days_span": 5,
-    "stars_per_day": 168.8,
-    "lifetime_stars_per_day": 335.95,
+    "stars_per_day": 194.2,
+    "lifetime_stars_per_day": 334.24,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "tangency-labs/solidcraft",
-    "readme_chars": 21443,
+    "readme_chars": 21628,
     "capabilities": [
       "mcp-support",
       "gui-desktop"
@@ -64,10 +64,11 @@
     },
     "friction": {
       "level": "turnkey",
-      "score": 9,
+      "score": 0,
       "out_of_the_box": true,
       "non_programmer_friendly": true,
       "easy_signals": [
+        "pip install",
         "native installer / package"
       ],
       "hard_signals": [],
@@ -81,8 +82,8 @@
         "Linux",
         "Web"
       ],
-      "note_en": "Turnkey. install via native installer / package; GUI application",
-      "note_zh": "开箱即用。可通过 native installer / package 安装；GUI application"
+      "note_en": "Turnkey. install via pip install, native installer / package; GUI application",
+      "note_zh": "开箱即用。可通过 pip install、native installer / package 安装；GUI application"
     },
     "doc_score": 60,
     "doc_signals": [
@@ -109,7 +110,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.28
+      "external_link_ratio": 0.277
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -121,7 +122,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:31:17+00:00",
+  "fetched_at": "2026-12-09T17:56:47+00:00",
   "categories": [
     "desktop-ui"
   ],

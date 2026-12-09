@@ -6,9 +6,9 @@
   "url": "https://github.com/future-agi/future-agi",
   "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
   "homepage": "https://futureagi.com",
-  "stars": 2322,
-  "forks": 745,
-  "open_issues": 2142,
+  "stars": 2323,
+  "forks": 747,
+  "open_issues": 2187,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,27 +34,27 @@
     "tracing"
   ],
   "created_at": "2026-04-23T14:11:31Z",
-  "updated_at": "2026-12-08T13:20:49Z",
-  "pushed_at": "2026-12-08T15:30:38Z",
+  "updated_at": "2026-12-08T21:09:37Z",
+  "pushed_at": "2026-12-09T17:54:41Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 229,
+  "age_days": 230,
   "days_since_push": 0,
   "health_score": 61,
   "health_components": {
     "popularity": 67.3,
-    "momentum": 2.2,
+    "momentum": 2.0,
     "maintenance": 100.0,
     "documentation": 75.0,
     "accessibility": 77.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 13,
+    "stars_gained": 12,
     "days_span": 5,
-    "stars_per_day": 2.6,
-    "lifetime_stars_per_day": 10.14,
+    "stars_per_day": 2.4,
+    "lifetime_stars_per_day": 10.1,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -170,7 +170,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:32:05+00:00",
+  "fetched_at": "2026-12-09T17:57:37+00:00",
   "categories": [
     "billing-3",
     "mcp",
@@ -205,14 +205,14 @@
         "self-hosted",
         "team-collaboration"
       ],
-      "star_ratio": 13.274,
-      "momentum_ratio": 5.923,
+      "star_ratio": 13.277,
+      "momentum_ratio": 7.083,
       "setup_delta": 9,
       "dominance": 0.955,
       "reasons": [
         "covers 100% of capabilities (11/11)",
-        "13.27x the stars (30,823 vs 2,322)",
-        "5.92x the star velocity (15.4/day vs 2.6/day)",
+        "13.28x the stars (30,843 vs 2,323)",
+        "7.08x the star velocity (17.0/day vs 2.4/day)",
         "slightly heavier setup (+9 friction, within tolerance)"
       ],
       "reasons_zh": [],

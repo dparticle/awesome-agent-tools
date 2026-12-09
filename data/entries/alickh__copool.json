@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 271,
-  "days_since_push": 82,
+  "age_days": 272,
+  "days_since_push": 83,
   "health_score": 42,
   "health_components": {
     "popularity": 50.1,
@@ -118,7 +118,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:32:52+00:00",
+  "fetched_at": "2026-12-09T17:58:26+00:00",
   "categories": [
     "billing"
   ],
@@ -144,14 +144,14 @@
         "multi-account-switching",
         "quota-management"
       ],
-      "star_ratio": 65.922,
-      "momentum_ratio": 1040.0,
+      "star_ratio": 66.134,
+      "momentum_ratio": 1084.0,
       "setup_delta": -9,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "65.92x the stars (21,161 vs 321)",
-        "1040.00x the star velocity (52.0/day vs 0.0/day)",
+        "66.13x the stars (21,229 vs 321)",
+        "1084.00x the star velocity (54.2/day vs 0.0/day)",
         "no harder to set up (32 vs 41 friction)"
       ],
       "reasons_zh": [],
@@ -177,11 +177,12 @@
           "provider-aggregation",
           "quota-management",
           "security-isolation",
+          "usage-analytics",
           "voice-input",
           "worktree-isolation"
         ],
         "incumbent_health": 42,
-        "challenger_health": 73,
+        "challenger_health": 74,
         "incumbent_setup_score": 41,
         "challenger_setup_score": 32
       }

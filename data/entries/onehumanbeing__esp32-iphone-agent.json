@@ -6,9 +6,9 @@
   "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
   "description": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
   "homepage": "https://manina.ai/llm?ref=github",
-  "stars": 5975,
-  "forks": 815,
-  "open_issues": 24,
+  "stars": 6036,
+  "forks": 820,
+  "open_issues": 27,
   "language": "Swift",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "xiao-esp32s3"
   ],
   "created_at": "2026-10-11T19:10:25Z",
-  "updated_at": "2026-12-08T15:25:42Z",
-  "pushed_at": "2026-12-07T12:21:26Z",
+  "updated_at": "2026-12-09T17:19:07Z",
+  "pushed_at": "2026-12-09T14:21:24Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 57,
-  "days_since_push": 1,
-  "health_score": 69,
+  "age_days": 58,
+  "days_since_push": 0,
+  "health_score": 71,
   "health_components": {
-    "popularity": 75.5,
-    "momentum": 23.7,
+    "popularity": 75.6,
+    "momentum": 30.0,
     "maintenance": 100.0,
     "documentation": 66.0,
     "accessibility": 100.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 142,
+    "stars_gained": 180,
     "days_span": 5,
-    "stars_per_day": 28.4,
-    "lifetime_stars_per_day": 104.82,
+    "stars_per_day": 36.0,
+    "lifetime_stars_per_day": 104.07,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "onehumanbeing/esp32-iphone-agent",
-    "readme_chars": 25642,
+    "readme_chars": 25959,
     "capabilities": [
       "mobile-access",
       "model-routing",
@@ -136,7 +136,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 2.808
+      "external_link_ratio": 2.812
     },
     "highlights": [
       "USB or Bluetooth HID (App 1.0.8+, fw v0.2.7+).",
@@ -158,10 +158,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:31:30+00:00",
+  "fetched_at": "2026-12-09T17:57:01+00:00",
   "categories": [
     "failover",
-    "mcp",
+    "failover-3",
     "mobile"
   ],
   "primary_category": "mobile",

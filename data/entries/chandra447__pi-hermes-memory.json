@@ -19,27 +19,27 @@
     "pi"
   ],
   "created_at": "2026-04-23T12:03:56Z",
-  "updated_at": "2026-12-05T06:47:20Z",
+  "updated_at": "2026-12-09T16:10:03Z",
   "pushed_at": "2026-12-08T09:58:07Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 229,
-  "days_since_push": 0,
+  "age_days": 230,
+  "days_since_push": 1,
   "health_score": 49,
   "health_components": {
     "popularity": 54.7,
-    "momentum": 0.3,
+    "momentum": 0.2,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 16.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 2.38,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 2.37,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -141,82 +141,18 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:32:35+00:00",
+  "fetched_at": "2026-12-09T17:58:07+00:00",
   "categories": [
-    "failover",
+    "failover-3",
     "mcp",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (7/7).",
-    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (7/7)。",
-    "superseded_by": "HKUDS/DeepTutor",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "chandra447/pi-hermes-memory",
-      "challenger": "hkuds/deeptutor",
-      "incumbent_name": "chandra447/pi-hermes-memory",
-      "challenger_name": "HKUDS/DeepTutor",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "auto-failover",
-        "mcp-support",
-        "memory-context",
-        "model-routing",
-        "multi-agent-orchestration",
-        "session-persistence",
-        "skills-plugins"
-      ],
-      "star_ratio": 121.661,
-      "momentum_ratio": 600.0,
-      "setup_delta": -36,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (7/7)",
-        "121.66x the stars (66,427 vs 546)",
-        "600.00x the star velocity (240.0/day vs 0.4/day)",
-        "no harder to set up (48 vs 84 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "auto-failover",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-agent-orchestration",
-          "session-persistence",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "auto-failover",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-account-switching",
-          "multi-agent-orchestration",
-          "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
-          "team-collaboration",
-          "usage-analytics",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 49,
-        "challenger_health": 90,
-        "incumbent_setup_score": 84,
-        "challenger_setup_score": 48
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

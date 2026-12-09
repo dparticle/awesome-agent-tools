@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 992 |
-| Star velocity | 5.8/day (history basis, 5d span) |
-| Health score | 60/100 |
+| Stars | 1,003 |
+| Star velocity | 7.2/day (history basis, 5d span) |
+| Health score | 61/100 |
 | Documentation | 68/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2026-07-31 |
-| Last push | 2026-12-08 (0 days ago) |
-| Analyzed README | 52,540 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-09 (0 days ago) |
+| Analyzed README | 53,525 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -52,7 +52,7 @@
 
 ### Agent runtime
 
-> n in detail, open the 47-slide product tour.
+> detail, open the 47-slide product tour.
 
 ### MCP support
 
@@ -112,8 +112,8 @@ Score **68/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 59.9 |
-| momentum | 4.8 |
+| popularity | 60.0 |
+| momentum | 6.0 |
 | maintenance | 100.0 |
 | documentation | 68.0 |
 | accessibility | 96.0 |

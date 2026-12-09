@@ -6,9 +6,9 @@
   "url": "https://github.com/superdesigndev/treg",
   "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
   "homepage": "https://treg.to",
-  "stars": 10537,
-  "forks": 1176,
-  "open_issues": 534,
+  "stars": 10601,
+  "forks": 1199,
+  "open_issues": 562,
   "language": "Python",
   "license": "NOASSERTION",
   "topics": [
@@ -25,33 +25,33 @@
     "secrets"
   ],
   "created_at": "2026-07-15T13:38:07Z",
-  "updated_at": "2026-12-08T13:17:38Z",
-  "pushed_at": "2026-12-08T14:08:49Z",
+  "updated_at": "2026-12-09T17:48:41Z",
+  "pushed_at": "2026-12-09T16:52:02Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 146,
+  "age_days": 147,
   "days_since_push": 0,
   "health_score": 80,
   "health_components": {
     "popularity": 80.5,
-    "momentum": 66.8,
+    "momentum": 67.8,
     "maintenance": 100.0,
     "documentation": 72.0,
     "accessibility": 79.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 401,
+    "stars_gained": 407,
     "days_span": 5,
-    "stars_per_day": 80.2,
-    "lifetime_stars_per_day": 72.17,
+    "stars_per_day": 81.4,
+    "lifetime_stars_per_day": 72.12,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "superdesigndev/treg",
-    "readme_chars": 38092,
+    "readme_chars": 41598,
     "capabilities": [
       "auto-failover",
       "model-routing",
@@ -74,7 +74,7 @@
     },
     "capability_hits": {
       "auto-failover": 1,
-      "model-routing": 5,
+      "model-routing": 4,
       "billing-metering": 1,
       "skills-plugins": 3,
       "mcp-support": 5,
@@ -133,7 +133,7 @@
     ],
     "summary_en": "OpenRouter, but for agent tools instead of models.",
     "summary_zh": "",
-    "install_hint": "curl -fsSL https://treg.to/install.sh | sh",
+    "install_hint": "npx skills add superdesigndev/treg                        # every public skill",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
@@ -141,12 +141,10 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.42
+      "external_link_ratio": 0.361
     },
     "highlights": [
-      "The API — everything the CLI does is plain HTTP; interactive OpenAPI docs live at /docs.",
-      "CLI — a vendor binary (stripe, gh, vercel, ...) run with the credential injected.",
-      "Your own tools — anything a teammate registered: a paid API account, an OAuth connection, a"
+      "The API — everything the CLI does is plain HTTP; interactive OpenAPI docs live at /docs."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -157,7 +155,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:31:24+00:00",
+  "fetched_at": "2026-12-09T17:56:54+00:00",
   "categories": [
     "billing-3",
     "mcp",
@@ -165,77 +163,10 @@
   ],
   "primary_category": "teams-self-hosting",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (8/8).",
-    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (8/8)。",
-    "superseded_by": "cheaper-inference/OmniRoute",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "superdesigndev/treg",
-      "challenger": "cheaper-inference/omniroute",
-      "incumbent_name": "superdesigndev/treg",
-      "challenger_name": "cheaper-inference/OmniRoute",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "auto-failover",
-        "billing-metering",
-        "mcp-support",
-        "model-routing",
-        "notifications",
-        "security-isolation",
-        "self-hosted",
-        "skills-plugins"
-      ],
-      "star_ratio": 8.82,
-      "momentum_ratio": 2.628,
-      "setup_delta": 11,
-      "dominance": 0.865,
-      "reasons": [
-        "covers 100% of capabilities (8/8)",
-        "8.82x the stars (92,934 vs 10,537)",
-        "2.63x the star velocity (210.8/day vs 80.2/day)",
-        "slightly heavier setup (+11 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "auto-failover",
-          "billing-metering",
-          "mcp-support",
-          "model-routing",
-          "notifications",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "quota-management",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "usage-analytics",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 80,
-        "challenger_health": 93,
-        "incumbent_setup_score": 21,
-        "challenger_setup_score": 32
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

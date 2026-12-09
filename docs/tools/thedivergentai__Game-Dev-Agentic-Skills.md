@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,042 |
-| Star velocity | 3.6/day (history basis, 5d span) |
+| Stars | 1,048 |
+| Star velocity | 4.2/day (history basis, 5d span) |
 | Health score | 54/100 |
 | Documentation | 69/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | LGPL-3.0 |
 | Language | GDScript |
 | Created | 2026-02-07 |
-| Last push | 2026-10-16 (52 days ago) |
+| Last push | 2026-10-16 (53 days ago) |
 | Analyzed README | 56,662 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -84,7 +84,7 @@ Score **69/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 60.4 |
-| momentum | 3.0 |
+| momentum | 3.5 |
 | maintenance | 78.0 |
 | documentation | 69.0 |
 | accessibility | 79.0 |

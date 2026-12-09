@@ -6,9 +6,9 @@
   "url": "https://github.com/erkamyaman/rust-anything",
   "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
   "homepage": "https://rustanything.ai",
-  "stars": 15164,
-  "forks": 1292,
-  "open_issues": 101,
+  "stars": 15602,
+  "forks": 1328,
+  "open_issues": 17,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -34,16 +34,16 @@
     "typescript"
   ],
   "created_at": "2026-11-16T12:10:36Z",
-  "updated_at": "2026-12-08T15:29:23Z",
-  "pushed_at": "2026-12-08T10:48:56Z",
+  "updated_at": "2026-12-09T17:51:16Z",
+  "pushed_at": "2026-12-09T17:36:10Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 22,
+  "age_days": 23,
   "days_since_push": 0,
   "health_score": 83,
   "health_components": {
-    "popularity": 83.6,
+    "popularity": 83.9,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 43.0,
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 5290,
-    "days_span": 12,
-    "stars_per_day": 440.83,
-    "lifetime_stars_per_day": 689.27,
+    "stars_gained": 5728,
+    "days_span": 13,
+    "stars_per_day": 440.62,
+    "lifetime_stars_per_day": 678.35,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "erkamyaman/rust-anything",
-    "readme_chars": 17947,
+    "readme_chars": 19311,
     "capabilities": [
       "agent-runtime",
       "mcp-support",
@@ -129,7 +129,7 @@
       "OpenCode",
       "Cursor"
     ],
-    "summary_en": "14.6K GitHub stars · 1.2K forks · 108 contributors · #1 Rust repository of the day and the week on Trendshift",
+    "summary_en": "15.5K GitHub stars · 1.3K forks · 113 contributors · #1 Rust repository of the day and the week on Trendshift",
     "summary_zh": "",
     "install_hint": "cargo install rust-anything   # or: npm install -g rust-anything",
     "source": "raw:HEAD/README.md",
@@ -137,12 +137,13 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.39
+      "external_link_ratio": 0.466
     },
     "highlights": [
       "Checked on real code. Prettier: 17,224 of 17,224 recorded runs byte-identical. ESLint: 10,585 of 10,585. ffmpeg's libavutil: 226,447 of 226,447 recorded calls. See Results.",
-      "Runs on your machine. No telemetry and no account. The plan (analyze) needs no model and costs no tokens.",
-      "One function at a time. Callers keep the same API, the rest of the app stays where it is, and disable switches back."
+      "20 specs passing on day one, more than 34,000 by the end;",
+      "nearly 20,000 pull requests merged by Black Friday;",
+      "about 350 billion requests over the five days of Black Friday and Cyber Monday, without a single incident."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -153,12 +154,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:31:19+00:00",
+  "fetched_at": "2026-12-09T17:56:49+00:00",
   "categories": [
     "desktop-ui",
-    "mcp"
+    "failover"
   ],
-  "primary_category": "mcp",
+  "primary_category": "failover",
   "lifecycle": {
     "state": "active",
     "note_en": "",

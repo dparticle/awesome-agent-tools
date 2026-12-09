@@ -6,9 +6,9 @@
   "url": "https://github.com/sandbox-quantum/switch",
   "description": "Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Bring Claude Code, Codex, Gemini (Antigravity), Cursor, GitHub Copilot or your own agent on any model, and connect them to GitHub, Jira, Notion, Linear, Google Workspace and more. Self-hosted multi-agent orchestration with MCP.",
   "homepage": "https://www.switchagents.ai",
-  "stars": 5260,
-  "forks": 428,
-  "open_issues": 580,
+  "stars": 5292,
+  "forks": 431,
+  "open_issues": 589,
   "language": "Python",
   "license": "NOASSERTION",
   "topics": [
@@ -34,33 +34,33 @@
     "telegram"
   ],
   "created_at": "2026-07-16T09:52:46Z",
-  "updated_at": "2026-12-08T15:22:35Z",
-  "pushed_at": "2026-12-08T15:29:36Z",
+  "updated_at": "2026-12-09T17:33:48Z",
+  "pushed_at": "2026-12-09T17:41:35Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 145,
+  "age_days": 146,
   "days_since_push": 0,
-  "health_score": 70,
+  "health_score": 68,
   "health_components": {
-    "popularity": 74.4,
-    "momentum": 34.0,
+    "popularity": 74.5,
+    "momentum": 31.2,
     "maintenance": 100.0,
-    "documentation": 55.0,
-    "accessibility": 100.0
+    "documentation": 54.0,
+    "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 204,
+    "stars_gained": 187,
     "days_span": 5,
-    "stars_per_day": 40.8,
-    "lifetime_stars_per_day": 36.28,
+    "stars_per_day": 37.4,
+    "lifetime_stars_per_day": 36.25,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "sandbox-quantum/switch",
-    "readme_chars": 15350,
+    "readme_chars": 14944,
     "capabilities": [
       "usage-analytics",
       "agent-runtime",
@@ -73,40 +73,39 @@
       "usage-analytics": "",
       "agent-runtime": "logs and versions, and either files the ticket or tells the reporter what is still missing.",
       "mcp-support": "rough the documentation yourself, connect an agent to it",
-      "self-hosted": "Open-source AI teammates, working alongside your team in Slack, Teams, Discord, Telegram and Mattermost.",
-      "gui-desktop": "dmins choose which connectors are on, and control who has access.",
+      "self-hosted": "Open-source AI teammates, with any agent and any model, working alongside your team in Slack, Teams, Discord, Telegram and Mattermost.",
+      "gui-desktop": "Switch Console and choose **On this computer** when it opens.",
       "cross-agent-support": "Mentions Claude Code, Codex, Cursor, OpenCode"
     },
     "capability_hits": {
       "usage-analytics": 2,
       "agent-runtime": 3,
       "mcp-support": 5,
-      "self-hosted": 2,
+      "self-hosted": 3,
       "gui-desktop": 1,
       "cross-agent-support": 4
     },
     "friction": {
       "level": "turnkey",
-      "score": 9,
+      "score": 16,
       "out_of_the_box": true,
-      "non_programmer_friendly": true,
+      "non_programmer_friendly": false,
       "easy_signals": [
         "native installer / package"
       ],
       "hard_signals": [],
       "config_signals": [],
-      "friendliness_signals": [
-        "GUI application"
-      ],
+      "friendliness_signals": [],
       "platforms": [
         "macOS",
         "Windows",
-        "Linux"
+        "Linux",
+        "Web"
       ],
-      "note_en": "Turnkey. install via native installer / package; GUI application",
-      "note_zh": "开箱即用。可通过 native installer / package 安装；GUI application"
+      "note_en": "Turnkey. install via native installer / package",
+      "note_zh": "开箱即用。可通过 native installer / package 安装"
     },
-    "doc_score": 55,
+    "doc_score": 54,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -123,7 +122,7 @@
       "OpenCode",
       "Cursor"
     ],
-    "summary_en": "Open-source AI teammates, working alongside your team in Slack, Teams, Discord, Telegram and Mattermost.",
+    "summary_en": "Open-source AI teammates, with any agent and any model, working alongside your team in Slack, Teams, Discord, Telegram and Mattermost.",
     "summary_zh": "",
     "install_hint": "",
     "source": "raw:HEAD/README.md",
@@ -133,13 +132,13 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 1.759
+      "external_link_ratio": 1.472
     },
     "highlights": [
+      "⏱️ Your agents run 24/7. Each person gets a cloud machine for their agents, so they keep answering when your laptop is closed.",
       "Stand up a Codex agent that knows one slice of the system well, and let any colleague ask it questions directly.",
       "Work on a feature with a colleague and your Claude Code agent, all in one channel.",
-      "❌ Not an agent provider. Switch ships no agents and no models. You keep Claude Code, Codex, Antigravity, Cursor, OpenCode or whatever you already run, and Switch is what lets them work with…",
-      "A feature request channel where an agent triages what comes in, asks the questions you would have asked, and files it in Jira, Confluence or Notion."
+      "❌ Not an agent provider. Switch ships no agents and no models. You keep Claude Code, Codex, Antigravity, Cursor, OpenCode or whatever you already run, and Switch is what lets them work with…"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -150,10 +149,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-08T15:31:31+00:00",
+  "fetched_at": "2026-12-09T17:57:02+00:00",
   "categories": [
     "desktop-ui",
-    "mcp",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",
@@ -180,15 +178,15 @@
         "self-hosted",
         "usage-analytics"
       ],
-      "star_ratio": 2.566,
-      "momentum_ratio": 1.044,
-      "setup_delta": 11,
-      "dominance": 0.715,
+      "star_ratio": 2.6,
+      "momentum_ratio": 2.337,
+      "setup_delta": 4,
+      "dominance": 0.853,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "2.57x the stars (13,495 vs 5,260)",
-        "1.04x the star velocity (42.6/day vs 40.8/day)",
-        "slightly heavier setup (+11 friction, within tolerance)"
+        "2.60x the stars (13,761 vs 5,292)",
+        "2.34x the star velocity (87.4/day vs 37.4/day)",
+        "slightly heavier setup (+4 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -214,9 +212,9 @@
           "skills-plugins",
           "usage-analytics"
         ],
-        "incumbent_health": 70,
-        "challenger_health": 71,
-        "incumbent_setup_score": 9,
+        "incumbent_health": 68,
+        "challenger_health": 80,
+        "incumbent_setup_score": 16,
         "challenger_setup_score": 20
       }
     }

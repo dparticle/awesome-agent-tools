@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 4,996 |
-| Star velocity | 0.6/day (history basis, 5d span) |
+| Star velocity | 0.4/day (history basis, 5d span) |
 | Health score | 63/100 |
 | Documentation | 72/100 |
 | Tier | ✅ Recommended |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2025-08-14 |
-| Last push | 2026-11-24 (13 days ago) |
+| Last push | 2026-11-24 (14 days ago) |
 | Analyzed README | 30,172 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files)** — Superseded by OthmanAdi/planning-with-files: covers 100% of capabilities (4/4).
@@ -73,7 +73,7 @@ Score **72/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 74.0 |
-| momentum | 0.5 |
+| momentum | 0.3 |
 | maintenance | 92.0 |
 | documentation | 72.0 |
 | accessibility | 100.0 |
