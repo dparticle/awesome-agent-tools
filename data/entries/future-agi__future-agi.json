@@ -6,9 +6,9 @@
   "url": "https://github.com/future-agi/future-agi",
   "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
   "homepage": "https://futureagi.com",
-  "stars": 2323,
-  "forks": 747,
-  "open_issues": 2187,
+  "stars": 2344,
+  "forks": 748,
+  "open_issues": 1991,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,29 +34,29 @@
     "tracing"
   ],
   "created_at": "2026-04-23T14:11:31Z",
-  "updated_at": "2026-12-08T21:09:37Z",
-  "pushed_at": "2026-12-09T17:54:41Z",
+  "updated_at": "2026-12-10T19:14:14Z",
+  "pushed_at": "2026-12-10T19:41:54Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 230,
+  "age_days": 231,
   "days_since_push": 0,
   "health_score": 61,
   "health_components": {
-    "popularity": 67.3,
-    "momentum": 2.0,
+    "popularity": 67.4,
+    "momentum": 5.0,
     "maintenance": 100.0,
     "documentation": 75.0,
     "accessibility": 77.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 12,
+    "stars_gained": 30,
     "days_span": 5,
-    "stars_per_day": 2.4,
-    "lifetime_stars_per_day": 10.1,
+    "stars_per_day": 6.0,
+    "lifetime_stars_per_day": 10.15,
     "basis": "history",
-    "is_fast_riser": false
+    "is_fast_riser": true
   },
   "analysis": {
     "full_name": "future-agi/future-agi",
@@ -170,90 +170,18 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:57:37+00:00",
+  "fetched_at": "2026-12-10T19:43:07+00:00",
   "categories": [
-    "billing-3",
+    "failover-3",
     "mcp",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (11/11).",
-    "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (11/11)。",
-    "superseded_by": "rohitg00/agentmemory",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "future-agi/future-agi",
-      "challenger": "rohitg00/agentmemory",
-      "incumbent_name": "future-agi/future-agi",
-      "challenger_name": "rohitg00/agentmemory",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "api-gateway",
-        "auto-failover",
-        "billing-metering",
-        "mcp-support",
-        "memory-context",
-        "model-routing",
-        "notifications",
-        "security-isolation",
-        "self-hosted",
-        "team-collaboration"
-      ],
-      "star_ratio": 13.277,
-      "momentum_ratio": 7.083,
-      "setup_delta": 9,
-      "dominance": 0.955,
-      "reasons": [
-        "covers 100% of capabilities (11/11)",
-        "13.28x the stars (30,843 vs 2,323)",
-        "7.08x the star velocity (17.0/day vs 2.4/day)",
-        "slightly heavier setup (+9 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "billing-metering",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "notifications",
-          "security-isolation",
-          "self-hosted",
-          "team-collaboration"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "quota-management",
-          "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
-          "team-collaboration"
-        ],
-        "incumbent_health": 61,
-        "challenger_health": 68,
-        "incumbent_setup_score": 23,
-        "challenger_setup_score": 32
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

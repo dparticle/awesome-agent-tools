@@ -6,9 +6,9 @@
   "url": "https://github.com/superdesigndev/treg",
   "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
   "homepage": "https://treg.to",
-  "stars": 10601,
-  "forks": 1199,
-  "open_issues": 562,
+  "stars": 10654,
+  "forks": 1214,
+  "open_issues": 570,
   "language": "Python",
   "license": "NOASSERTION",
   "topics": [
@@ -25,33 +25,33 @@
     "secrets"
   ],
   "created_at": "2026-07-15T13:38:07Z",
-  "updated_at": "2026-12-09T17:48:41Z",
-  "pushed_at": "2026-12-09T16:52:02Z",
+  "updated_at": "2026-12-10T19:38:56Z",
+  "pushed_at": "2026-12-10T19:37:24Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 147,
+  "age_days": 148,
   "days_since_push": 0,
-  "health_score": 80,
+  "health_score": 75,
   "health_components": {
-    "popularity": 80.5,
-    "momentum": 67.8,
+    "popularity": 80.6,
+    "momentum": 47.0,
     "maintenance": 100.0,
     "documentation": 72.0,
     "accessibility": 79.0
   },
-  "tier": "flagship",
+  "tier": "recommended",
   "momentum": {
-    "stars_gained": 407,
+    "stars_gained": 282,
     "days_span": 5,
-    "stars_per_day": 81.4,
-    "lifetime_stars_per_day": 72.12,
+    "stars_per_day": 56.4,
+    "lifetime_stars_per_day": 71.99,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "superdesigndev/treg",
-    "readme_chars": 41598,
+    "readme_chars": 41998,
     "capabilities": [
       "auto-failover",
       "model-routing",
@@ -141,7 +141,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.361
+      "external_link_ratio": 0.357
     },
     "highlights": [
       "The API — everything the CLI does is plain HTTP; interactive OpenAPI docs live at /docs."
@@ -155,9 +155,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:56:54+00:00",
+  "fetched_at": "2026-12-10T19:42:41+00:00",
   "categories": [
-    "billing-3",
+    "failover-3",
     "mcp",
     "teams-self-hosting"
   ],

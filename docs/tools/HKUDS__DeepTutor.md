@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 66,615 |
-| Star velocity | 228.6/day (history basis, 5d span) |
-| Health score | 90/100 |
+| Stars | 66,774 |
+| Star velocity | 212.8/day (history basis, 5d span) |
+| Health score | 89/100 |
 | Documentation | 81/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2025-12-28 |
-| Last push | 2026-12-08 (1 days ago) |
-| Analyzed README | 96,473 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-10 (0 days ago) |
+| Analyzed README | 96,733 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,7 +32,7 @@
 
 ### Automatic failover
 
-> the Contributing Guide for the roles, requirements and how to apply.
+> new speech, media, search, and parsing providers.
 
 ### Multi-agent orchestration
 
@@ -68,7 +68,7 @@
 
 ### Agent runtime
 
-> M provider, and a broad chat, memory, embedding, and parsing reliability sweep.
+> EduHub to browse the catalog and download a skill straight into your library.
 
 ### MCP support
 
@@ -96,18 +96,18 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 48/100)
+- **Difficulty:** 🟡 Some setup (friction score 57/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `docker run --rm --name deeptutor \`
 
-**Signals that make it easy:** npx one-liner, pip install, native installer / package
+**Signals that make it easy:** pip install, native installer / package
 
 **Signals that add work:** docker run, git clone (build from source), pip install -r requirements
 
 **Configuration required:** environment variables, API key configuration, OAuth login flow, sign-in required, database migration, server/reverse-proxy setup
 
-*Some setup. install via npx one-liner, pip install; needs docker run, git clone (build from source); configure environment variables, API key configuration; one-click setup*
+*Some setup. install via pip install, native installer / package; needs docker run, git clone (build from source); configure environment variables, API key configuration; one-click setup*
 
 ## Documentation quality
 
@@ -137,7 +137,7 @@ Score **81/100**, based on these detected signals:
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 81.0 |
-| accessibility | 52.0 |
+| accessibility | 43.0 |
 
 ---
 

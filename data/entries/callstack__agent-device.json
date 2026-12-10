@@ -6,9 +6,9 @@
   "url": "https://github.com/callstack/agent-device",
   "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud.",
   "homepage": "https://agent-device.dev",
-  "stars": 5680,
-  "forks": 447,
-  "open_issues": 172,
+  "stars": 5688,
+  "forks": 450,
+  "open_issues": 178,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -31,33 +31,33 @@
     "xcuitest"
   ],
   "created_at": "2026-01-30T18:41:54Z",
-  "updated_at": "2026-12-09T15:25:27Z",
-  "pushed_at": "2026-12-09T17:45:41Z",
+  "updated_at": "2026-12-10T18:46:16Z",
+  "pushed_at": "2026-12-10T17:20:51Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 312,
+  "age_days": 314,
   "days_since_push": 0,
   "health_score": 65,
   "health_components": {
     "popularity": 75.1,
-    "momentum": 10.7,
+    "momentum": 9.3,
     "maintenance": 100.0,
     "documentation": 59.0,
     "accessibility": 100.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 64,
+    "stars_gained": 56,
     "days_span": 5,
-    "stars_per_day": 12.8,
-    "lifetime_stars_per_day": 18.21,
+    "stars_per_day": 11.2,
+    "lifetime_stars_per_day": 18.11,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "callstack/agent-device",
-    "readme_chars": 14312,
+    "readme_chars": 14504,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -137,7 +137,7 @@
     ],
     "summary_en": "Open source device layer for AI coding agents.",
     "summary_zh": "",
-    "install_hint": "npm install -g agent-device@latest",
+    "install_hint": "npm install -g agent-device@nightly-0.22",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
@@ -145,7 +145,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 2.935
+      "external_link_ratio": 2.758
     },
     "highlights": [
       "\"Implement the onboarding screen, run it on the iOS simulator and Android emulator, and attach screenshots.\"",
@@ -160,9 +160,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:57:28+00:00",
+  "fetched_at": "2026-12-10T19:43:01+00:00",
   "categories": [
-    "desktop-ui",
+    "mcp",
     "mobile",
     "parallelism"
   ],
@@ -193,14 +193,14 @@
         "remote-control",
         "worktree-isolation"
       ],
-      "star_ratio": 4.865,
-      "momentum_ratio": 9.812,
+      "star_ratio": 4.879,
+      "momentum_ratio": 10.536,
       "setup_delta": 6,
       "dominance": 0.97,
       "reasons": [
         "covers 100% of capabilities (9/9)",
-        "4.87x the stars (27,635 vs 5,680)",
-        "9.81x the star velocity (125.6/day vs 12.8/day)",
+        "4.88x the stars (27,752 vs 5,688)",
+        "10.54x the star velocity (118.0/day vs 11.2/day)",
         "slightly heavier setup (+6 friction, within tolerance)"
       ],
       "reasons_zh": [],

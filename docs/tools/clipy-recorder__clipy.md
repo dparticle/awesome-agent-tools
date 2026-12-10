@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,260 |
-| Star velocity | 132.9/day (lifetime basis, 17d span) |
+| Stars | 2,300 |
+| Star velocity | 127.8/day (lifetime basis, 18d span) |
 | Health score | 83/100 |
-| Documentation | 60/100 |
+| Documentation | 64/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-11-22 |
-| Last push | 2026-12-09 (0 days ago) |
-| Analyzed README | 27,257 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-10 (0 days ago) |
+| Analyzed README | 28,796 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -40,9 +40,11 @@
 
 ### Self-hostable
 
+> r AI agent eyes in 30 seconds
+
 ### GUI / desktop app
 
-> . Claude gets what you said,
+> h: Clipy open source in 90 seconds
 
 ### Cross-agent support
 
@@ -65,7 +67,7 @@
 
 ## Documentation quality
 
-Score **60/100**, based on these detected signals:
+Score **64/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -75,6 +77,7 @@ Score **60/100**, based on these detected signals:
 - has troubleshooting/FAQ
 - has contribution guidance
 - mentions licensing
+- has a table of contents
 - documents changes
 - long, detailed README
 
@@ -82,10 +85,10 @@ Score **60/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 67.1 |
+| popularity | 67.2 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 60.0 |
+| documentation | 64.0 |
 | accessibility | 86.0 |
 
 ---

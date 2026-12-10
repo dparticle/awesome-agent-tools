@@ -6,9 +6,9 @@
   "url": "https://github.com/generalaction/emdash",
   "description": "Emdash Classic is the open-source desktop app for running coding agents in parallel. Use your favorite agents in isolated Git worktrees, locally or over SSH.",
   "homepage": "https://emdash.com/classic",
-  "stars": 6366,
-  "forks": 698,
-  "open_issues": 87,
+  "stars": 6369,
+  "forks": 702,
+  "open_issues": 93,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -33,12 +33,12 @@
     "terminal"
   ],
   "created_at": "2025-08-28T07:19:57Z",
-  "updated_at": "2026-12-09T14:23:42Z",
-  "pushed_at": "2026-12-09T17:47:29Z",
+  "updated_at": "2026-12-10T14:15:14Z",
+  "pushed_at": "2026-12-10T14:53:27Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 468,
+  "age_days": 469,
   "days_since_push": 0,
   "health_score": 61,
   "health_components": {
@@ -53,7 +53,7 @@
     "stars_gained": 24,
     "days_span": 5,
     "stars_per_day": 4.8,
-    "lifetime_stars_per_day": 13.6,
+    "lifetime_stars_per_day": 13.58,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -152,9 +152,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:57:27+00:00",
+  "fetched_at": "2026-12-10T19:43:01+00:00",
   "categories": [
-    "desktop-ui",
+    "failover",
     "parallelism"
   ],
   "primary_category": "parallelism",

@@ -39,22 +39,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 303,
-  "days_since_push": 37,
+  "age_days": 304,
+  "days_since_push": 38,
   "health_score": 46,
   "health_components": {
     "popularity": 53.9,
-    "momentum": 0.0,
+    "momentum": 0.2,
     "maintenance": 78.0,
     "documentation": 61.0,
     "accessibility": 49.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 1.63,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 1.62,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -135,25 +135,25 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:58:12+00:00",
+  "fetched_at": "2026-12-10T19:43:30+00:00",
   "categories": [
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by microsoft/TokenEconomizer: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 microsoft/TokenEconomizer 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "microsoft/TokenEconomizer",
+    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "HKUDS/DeepTutor",
     "challenger": "",
     "supersede": {
       "incumbent": "josstei/maestro-orchestrate",
-      "challenger": "microsoft/tokeneconomizer",
+      "challenger": "hkuds/deeptutor",
       "incumbent_name": "josstei/maestro-orchestrate",
-      "challenger_name": "microsoft/TokenEconomizer",
+      "challenger_name": "HKUDS/DeepTutor",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "high",
+      "confidence": "medium",
       "coverage": 1.0,
       "covered": [
         "cross-agent-support",
@@ -161,15 +161,15 @@
         "multi-agent-orchestration",
         "session-persistence"
       ],
-      "star_ratio": 17.252,
-      "momentum_ratio": 624.0,
-      "setup_delta": -15,
-      "dominance": 1.0,
+      "star_ratio": 135.444,
+      "momentum_ratio": 1064.0,
+      "setup_delta": 6,
+      "dominance": 0.97,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "17.25x the stars (8,505 vs 493)",
-        "624.00x the star velocity (31.2/day vs 0.0/day)",
-        "no harder to set up (36 vs 51 friction)"
+        "135.44x the stars (66,774 vs 493)",
+        "1064.00x the star velocity (212.8/day vs 0.2/day)",
+        "slightly heavier setup (+6 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -181,18 +181,27 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "auto-failover",
+          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-account-switching",
           "multi-agent-orchestration",
-          "notifications",
           "security-isolation",
-          "session-persistence"
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics",
+          "worktree-isolation"
         ],
         "incumbent_health": 46,
-        "challenger_health": 65,
+        "challenger_health": 89,
         "incumbent_setup_score": 51,
-        "challenger_setup_score": 36
+        "challenger_setup_score": 57
       }
     }
   }

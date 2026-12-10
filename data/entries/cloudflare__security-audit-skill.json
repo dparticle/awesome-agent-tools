@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "full_name": "cloudflare/security-audit-skill",
+  "name": "security-audit-skill",
+  "owner": "cloudflare",
+  "url": "https://github.com/cloudflare/security-audit-skill",
+  "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+  "homepage": "",
+  "stars": 84149,
+  "forks": 5763,
+  "open_issues": 159,
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [],
+  "created_at": "2026-06-18T14:08:44Z",
+  "updated_at": "2026-12-10T19:40:19Z",
+  "pushed_at": "2026-12-09T20:51:48Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 175,
+  "days_since_push": 0,
+  "health_score": 84,
+  "health_components": {
+    "popularity": 98.5,
+    "momentum": 100.0,
+    "maintenance": 100.0,
+    "documentation": 44.0,
+    "accessibility": 44.0
+  },
+  "tier": "flagship",
+  "momentum": {
+    "stars_gained": 11946,
+    "days_span": 26,
+    "stars_per_day": 459.46,
+    "lifetime_stars_per_day": 480.85,
+    "basis": "history",
+    "is_fast_riser": true
+  },
+  "analysis": {
+    "full_name": "cloudflare/security-audit-skill",
+    "readme_chars": 27695,
+    "capabilities": [
+      "multi-agent-orchestration",
+      "skills-plugins",
+      "agent-runtime",
+      "gui-desktop",
+      "notifications",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "multi-agent-orchestration": "most high findings were real, and about half of the medium and low ones were noise or overstated.",
+      "skills-plugins": "ild your own vulnerability harness.",
+      "agent-runtime": "t proof: the default audit runs no code.",
+      "gui-desktop": "tor-spend hunting classes",
+      "notifications": "LOUD-AND-DEPLOYMENT.md IAM, infrastructure-as-code, container, serverless, ingress, and runtime-configuration hunting classes",
+      "cross-agent-support": "Mentions Claude Code, Codex, OpenCode"
+    },
+    "capability_hits": {
+      "multi-agent-orchestration": 2,
+      "skills-plugins": 2,
+      "agent-runtime": 4,
+      "gui-desktop": 1,
+      "notifications": 1,
+      "cross-agent-support": 3
+    },
+    "friction": {
+      "level": "moderate",
+      "score": 56,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
+      "easy_signals": [],
+      "hard_signals": [
+        "git clone (build from source)"
+      ],
+      "config_signals": [
+        "database dependency",
+        "database migration"
+      ],
+      "friendliness_signals": [
+        "no-code positioning"
+      ],
+      "platforms": [
+        "Linux",
+        "Web"
+      ],
+      "note_en": "Some setup. needs git clone (build from source); configure database dependency, database migration; no-code positioning",
+      "note_zh": "需要一些配置。需要 git clone (build from source)；需配置 database dependency、database migration；no-code positioning"
+    },
+    "doc_score": 44,
+    "doc_signals": [
+      "contains code blocks",
+      "has section headings",
+      "documents installation",
+      "documents configuration",
+      "mentions licensing",
+      "explains architecture",
+      "long, detailed README"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "OpenCode"
+    ],
+    "summary_en": "A coding-agent skill that turns your agent into a security auditor.",
+    "summary_zh": "",
+    "install_hint": "",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.036
+    },
+    "highlights": [
+      "A full audit of a medium repository takes about 1-2.5 hours and $17-51 at effort medium; a small one 20-40 minutes.",
+      "The next unit review reads only the units whose files changed.",
+      "The unit review reads the code that exists and writes a baseline: the content id of each reviewed file and the findings.",
+      "One agent with read-only tools reads each unit completely and returns one JSON object."
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-10T19:42:53+00:00",
+  "categories": [
+    "failover",
+    "failover-2"
+  ],
+  "primary_category": "failover-2",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

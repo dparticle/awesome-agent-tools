@@ -29,8 +29,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 280,
-  "days_since_push": 39,
+  "age_days": 281,
+  "days_since_push": 40,
   "health_score": 47,
   "health_components": {
     "popularity": 54.4,
@@ -161,9 +161,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:58:10+00:00",
+  "fetched_at": "2026-12-10T19:43:29+00:00",
   "categories": [
     "billing-3",
+    "notifications",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",

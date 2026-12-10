@@ -6,9 +6,9 @@
   "url": "https://github.com/CopilotKit/OpenBot",
   "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
   "homepage": "https://open.bot",
-  "stars": 14974,
-  "forks": 1903,
-  "open_issues": 279,
+  "stars": 15043,
+  "forks": 1910,
+  "open_issues": 322,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -21,35 +21,36 @@
     "mcp"
   ],
   "created_at": "2026-08-17T00:44:59Z",
-  "updated_at": "2026-12-09T17:27:06Z",
-  "pushed_at": "2026-12-09T17:44:08Z",
+  "updated_at": "2026-12-10T19:23:38Z",
+  "pushed_at": "2026-12-10T19:38:28Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 114,
+  "age_days": 115,
   "days_since_push": 0,
-  "health_score": 74,
+  "health_score": 73,
   "health_components": {
     "popularity": 83.5,
-    "momentum": 55.7,
+    "momentum": 52.7,
     "maintenance": 100.0,
     "documentation": 78.0,
     "accessibility": 36.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 334,
+    "stars_gained": 316,
     "days_span": 5,
-    "stars_per_day": 66.8,
-    "lifetime_stars_per_day": 131.35,
+    "stars_per_day": 63.2,
+    "lifetime_stars_per_day": 130.81,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "CopilotKit/OpenBot",
-    "readme_chars": 58018,
+    "readme_chars": 58519,
     "capabilities": [
       "auto-failover",
+      "worktree-isolation",
       "model-routing",
       "api-gateway",
       "session-persistence",
@@ -61,6 +62,7 @@
     ],
     "capability_evidence": {
       "auto-failover": "",
+      "worktree-isolation": "Each git worktree gets a block of its own (printed when it starts) and a Compose project named after it, and scripts/start.sh and scripts/stop.sh only reuse or stop what runs from their own checkout: another worktree'",
       "model-routing": "",
       "api-gateway": "",
       "session-persistence": "",
@@ -72,6 +74,7 @@
     },
     "capability_hits": {
       "auto-failover": 1,
+      "worktree-isolation": 2,
       "model-routing": 2,
       "api-gateway": 1,
       "session-persistence": 1,
@@ -146,7 +149,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.707
+      "external_link_ratio": 0.701
     },
     "highlights": [
       "Loopback by default: computers bind to 127.0.0.1 and require a per-container token, so nothing reaches a logged-in browser by knowing its port.",
@@ -163,17 +166,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:56:51+00:00",
+  "fetched_at": "2026-12-10T19:42:39+00:00",
   "categories": [
+    "desktop-ui",
     "failover-3",
-    "mcp",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (9/9).",
-    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (9/9)。",
+    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (10/10).",
+    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (10/10)。",
     "superseded_by": "affaan-m/ECC",
     "challenger": "",
     "supersede": {
@@ -194,16 +197,17 @@
         "notifications",
         "security-isolation",
         "self-hosted",
-        "session-persistence"
+        "session-persistence",
+        "worktree-isolation"
       ],
-      "star_ratio": 21.375,
-      "momentum_ratio": 11.955,
+      "star_ratio": 21.325,
+      "momentum_ratio": 12.554,
       "setup_delta": -7,
       "dominance": 1.0,
       "reasons": [
-        "covers 100% of capabilities (9/9)",
-        "21.37x the stars (320,069 vs 14,974)",
-        "11.96x the star velocity (798.6/day vs 66.8/day)",
+        "covers 100% of capabilities (10/10)",
+        "21.33x the stars (320,796 vs 15,043)",
+        "12.55x the star velocity (793.4/day vs 63.2/day)",
         "no harder to set up (57 vs 64 friction)"
       ],
       "reasons_zh": [],
@@ -217,7 +221,8 @@
           "notifications",
           "security-isolation",
           "self-hosted",
-          "session-persistence"
+          "session-persistence",
+          "worktree-isolation"
         ],
         "challenger_capabilities": [
           "agent-runtime",
@@ -237,7 +242,7 @@
           "skills-plugins",
           "worktree-isolation"
         ],
-        "incumbent_health": 74,
+        "incumbent_health": 73,
         "challenger_health": 89,
         "incumbent_setup_score": 64,
         "challenger_setup_score": 57

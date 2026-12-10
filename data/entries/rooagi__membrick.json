@@ -34,29 +34,29 @@
     "rust"
   ],
   "created_at": "2026-04-05T18:48:23Z",
-  "updated_at": "2026-12-09T13:57:02Z",
+  "updated_at": "2026-12-10T08:38:53Z",
   "pushed_at": "2026-12-08T06:40:09Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 247,
-  "days_since_push": 1,
-  "health_score": 52,
+  "age_days": 249,
+  "days_since_push": 2,
+  "health_score": 55,
   "health_components": {
     "popularity": 53.3,
-    "momentum": 1.6,
+    "momentum": 16.3,
     "maintenance": 100.0,
     "documentation": 55.0,
     "accessibility": 63.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 460,
-    "days_span": 247,
-    "stars_per_day": 1.86,
-    "lifetime_stars_per_day": 1.86,
-    "basis": "lifetime",
-    "is_fast_riser": false
+    "stars_gained": 98,
+    "days_span": 5,
+    "stars_per_day": 19.6,
+    "lifetime_stars_per_day": 1.85,
+    "basis": "history",
+    "is_fast_riser": true
   },
   "analysis": {
     "full_name": "RooAGI/Membrick",
@@ -145,26 +145,26 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:58:15+00:00",
+  "fetched_at": "2026-12-10T19:43:32+00:00",
   "categories": [
-    "desktop-ui",
+    "mcp",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by Gentleman-Programming/engram: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 Gentleman-Programming/engram 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "Gentleman-Programming/engram",
+    "note_en": "Superseded by akitaonrails/ai-memory: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 akitaonrails/ai-memory 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "akitaonrails/ai-memory",
     "challenger": "",
     "supersede": {
       "incumbent": "rooagi/membrick",
-      "challenger": "gentleman-programming/engram",
+      "challenger": "akitaonrails/ai-memory",
       "incumbent_name": "RooAGI/Membrick",
-      "challenger_name": "Gentleman-Programming/engram",
+      "challenger_name": "akitaonrails/ai-memory",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "high",
+      "confidence": "medium",
       "coverage": 1.0,
       "covered": [
         "agent-runtime",
@@ -172,15 +172,15 @@
         "mcp-support",
         "memory-context"
       ],
-      "star_ratio": 18.459,
-      "momentum_ratio": 9.355,
-      "setup_delta": -3,
-      "dominance": 1.0,
+      "star_ratio": 36.859,
+      "momentum_ratio": 1.816,
+      "setup_delta": 9,
+      "dominance": 0.829,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "18.46x the stars (8,491 vs 460)",
-        "9.35x the star velocity (17.4/day vs 1.9/day)",
-        "no harder to set up (34 vs 37 friction)"
+        "36.86x the stars (16,955 vs 460)",
+        "1.82x the star velocity (35.6/day vs 19.6/day)",
+        "slightly heavier setup (+9 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -192,15 +192,21 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "api-gateway",
           "cross-agent-support",
+          "gui-desktop",
           "mcp-support",
           "memory-context",
-          "session-persistence"
+          "model-routing",
+          "security-isolation",
+          "skills-plugins",
+          "team-collaboration",
+          "worktree-isolation"
         ],
-        "incumbent_health": 52,
-        "challenger_health": 62,
+        "incumbent_health": 55,
+        "challenger_health": 69,
         "incumbent_setup_score": 37,
-        "challenger_setup_score": 34
+        "challenger_setup_score": 46
       }
     }
   }

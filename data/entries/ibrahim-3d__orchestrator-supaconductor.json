@@ -28,8 +28,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 295,
-  "days_since_push": 72,
+  "age_days": 296,
+  "days_since_push": 74,
   "health_score": 44,
   "health_components": {
     "popularity": 51.7,
@@ -41,9 +41,9 @@
   "tier": "watchlist",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 25,
+    "days_span": 26,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 1.3,
+    "lifetime_stars_per_day": 1.29,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -136,8 +136,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:58:21+00:00",
+  "fetched_at": "2026-12-10T19:43:36+00:00",
   "categories": [
+    "failover-2",
     "parallelism"
   ],
   "primary_category": "parallelism",
@@ -163,14 +164,14 @@
         "parallel-execution",
         "worktree-isolation"
       ],
-      "star_ratio": 90.747,
-      "momentum_ratio": 416.0,
+      "star_ratio": 90.817,
+      "momentum_ratio": 472.0,
       "setup_delta": -70,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "90.75x the stars (34,756 vs 383)",
-        "416.00x the star velocity (20.8/day vs 0.0/day)",
+        "90.82x the stars (34,783 vs 383)",
+        "472.00x the star velocity (23.6/day vs 0.0/day)",
         "no harder to set up (2 vs 72 friction)"
       ],
       "reasons_zh": [],
@@ -197,7 +198,7 @@
           "worktree-isolation"
         ],
         "incumbent_health": 44,
-        "challenger_health": 67,
+        "challenger_health": 68,
         "incumbent_setup_score": 72,
         "challenger_setup_score": 2
       }

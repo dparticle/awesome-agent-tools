@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 30,843 |
-| Star velocity | 17.0/day (history basis, 5d span) |
+| Stars | 30,863 |
+| Star velocity | 18.2/day (history basis, 5d span) |
 | Health score | 68/100 |
 | Documentation | 73/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-02-25 |
-| Last push | 2026-12-07 (1 days ago) |
-| Analyzed README | 102,192 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-10 (0 days ago) |
+| Analyzed README | 103,387 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -70,7 +70,7 @@
 
 ### Self-hostable
 
-> iagnostics: Run agentmemory doctor or restart with --verbose.
+> d is deleted when the sandbox is removed.
 
 ### Team collaboration
 
@@ -90,18 +90,18 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 32/100)
+- **Difficulty:** 🟡 Some setup (friction score 41/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `npx -y @agentmemory/agentmemory@latest`
 
 **Signals that make it easy:** npx one-liner, global npm install, native installer / package
 
-**Signals that add work:** git clone (build from source), npm install/build
+**Signals that add work:** docker run, git clone (build from source), npm install/build
 
 **Configuration required:** environment variables, API key configuration, config file, config.json/yaml/toml, database dependency, database migration
 
-*Easy. install via npx one-liner, global npm install; needs git clone (build from source), npm install/build; configure environment variables, API key configuration; no code needed*
+*Some setup. install via npx one-liner, global npm install; needs docker run, git clone (build from source); configure environment variables, API key configuration; no code needed*
 
 ## Documentation quality
 
@@ -126,10 +126,10 @@ Score **73/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 89.8 |
-| momentum | 14.2 |
+| momentum | 15.2 |
 | maintenance | 100.0 |
 | documentation | 73.0 |
-| accessibility | 68.0 |
+| accessibility | 59.0 |
 
 ---
 

@@ -12,23 +12,25 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 526 |
-| Star velocity | 20.0/day (history basis, 5d span) |
-| Health score | 54/100 |
+| Stars | 529 |
+| Star velocity | 16.8/day (history basis, 5d span) |
+| Health score | 53/100 |
 | Documentation | 58/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Go |
 | Created | 2026-09-23 |
-| Last push | 2026-12-09 (0 days ago) |
-| Analyzed README | 4,433 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-10 (0 days ago) |
+| Analyzed README | 4,555 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (5/5).
+> ⚠️ **Superseded by [paperclipai/paperclip](https://github.com/paperclipai/paperclip)** — Superseded by paperclipai/paperclip: covers 100% of capabilities (6/6).
 
 ## What it solves
 
 ### Workspace isolation
+
+> 用插件扩展专业能力；开发者从 AGENTS.md 和开发流程进入。
 
 ### Skills & plugins
 
@@ -41,6 +43,10 @@
 ### Self-hostable
 
 ### Team collaboration
+
+### Cross-agent support
+
+> Mentions Claude Code, Codex
 
 ## Setup reality check
 
@@ -73,8 +79,8 @@ Score **58/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 54.4 |
-| momentum | 16.7 |
+| popularity | 54.5 |
+| momentum | 14.0 |
 | maintenance | 100.0 |
 | documentation | 58.0 |
 | accessibility | 43.0 |

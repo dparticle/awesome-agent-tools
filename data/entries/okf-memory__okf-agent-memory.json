@@ -37,22 +37,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "develop",
-  "age_days": 94,
-  "days_since_push": 10,
+  "age_days": 95,
+  "days_since_push": 11,
   "health_score": 53,
   "health_components": {
     "popularity": 59.0,
-    "momentum": 1.0,
+    "momentum": 0.8,
     "maintenance": 92.0,
     "documentation": 70.0,
     "accessibility": 55.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 6,
+    "stars_gained": 5,
     "days_span": 5,
-    "stars_per_day": 1.2,
-    "lifetime_stars_per_day": 9.45,
+    "stars_per_day": 1.0,
+    "lifetime_stars_per_day": 9.35,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -146,26 +146,27 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:57:56+00:00",
+  "fetched_at": "2026-12-10T19:43:20+00:00",
   "categories": [
-    "desktop-ui",
+    "failover-2",
+    "mcp",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by huytieu/COG-second-brain: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 huytieu/COG-second-brain 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "huytieu/COG-second-brain",
+    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "HKUDS/DeepTutor",
     "challenger": "",
     "supersede": {
       "incumbent": "okf-memory/okf-agent-memory",
-      "challenger": "huytieu/cog-second-brain",
+      "challenger": "hkuds/deeptutor",
       "incumbent_name": "okf-memory/okf-agent-memory",
-      "challenger_name": "huytieu/COG-second-brain",
+      "challenger_name": "HKUDS/DeepTutor",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "high",
+      "confidence": "medium",
       "coverage": 1.0,
       "covered": [
         "agent-runtime",
@@ -174,15 +175,15 @@
         "memory-context",
         "multi-agent-orchestration"
       ],
-      "star_ratio": 1.769,
-      "momentum_ratio": 2.0,
-      "setup_delta": -2,
-      "dominance": 0.766,
+      "star_ratio": 75.196,
+      "momentum_ratio": 212.8,
+      "setup_delta": 12,
+      "dominance": 0.94,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "1.77x the stars (1,571 vs 888)",
-        "2.00x the star velocity (2.4/day vs 1.2/day)",
-        "no harder to set up (43 vs 45 friction)"
+        "75.20x the stars (66,774 vs 888)",
+        "212.80x the star velocity (212.8/day vs 1.0/day)",
+        "slightly heavier setup (+12 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -195,19 +196,27 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "auto-failover",
+          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
           "model-routing",
+          "multi-account-switching",
           "multi-agent-orchestration",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
           "skills-plugins",
-          "team-collaboration"
+          "team-collaboration",
+          "usage-analytics",
+          "worktree-isolation"
         ],
         "incumbent_health": 53,
-        "challenger_health": 57,
+        "challenger_health": 89,
         "incumbent_setup_score": 45,
-        "challenger_setup_score": 43
+        "challenger_setup_score": 57
       }
     }
   }

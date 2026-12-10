@@ -34,8 +34,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 239,
-  "days_since_push": 13,
+  "age_days": 240,
+  "days_since_push": 14,
   "health_score": 52,
   "health_components": {
     "popularity": 52.3,
@@ -49,7 +49,7 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 1.72,
+    "lifetime_stars_per_day": 1.71,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -142,22 +142,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:58:19+00:00",
+  "fetched_at": "2026-12-10T19:43:35+00:00",
   "categories": [
-    "parallelism"
+    "sessions-memory"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by pedrohcgs/claude-code-my-workflow: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 pedrohcgs/claude-code-my-workflow 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "pedrohcgs/claude-code-my-workflow",
+    "note_en": "Superseded by kivio-app/kivio: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 kivio-app/kivio 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "kivio-app/kivio",
     "challenger": "",
     "supersede": {
       "incumbent": "gizclaw/flowcraft",
-      "challenger": "pedrohcgs/claude-code-my-workflow",
+      "challenger": "kivio-app/kivio",
       "incumbent_name": "GizClaw/flowcraft",
-      "challenger_name": "pedrohcgs/claude-code-my-workflow",
+      "challenger_name": "kivio-app/kivio",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -169,15 +169,15 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 4.314,
-      "momentum_ratio": 14.0,
-      "setup_delta": -20,
-      "dominance": 1.0,
+      "star_ratio": 1.564,
+      "momentum_ratio": 9.0,
+      "setup_delta": -11,
+      "dominance": 0.852,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "4.31x the stars (1,773 vs 411)",
-        "14.00x the star velocity (2.8/day vs 0.2/day)",
-        "no harder to set up (8 vs 28 friction)"
+        "1.56x the stars (643 vs 411)",
+        "9.00x the star velocity (1.8/day vs 0.2/day)",
+        "no harder to set up (17 vs 28 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -189,21 +189,21 @@
           "worktree-isolation"
         ],
         "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
-          "model-routing",
           "multi-agent-orchestration",
-          "parallel-execution",
-          "security-isolation",
+          "quota-management",
           "skills-plugins",
           "worktree-isolation"
         ],
         "incumbent_health": 52,
-        "challenger_health": 58,
+        "challenger_health": 60,
         "incumbent_setup_score": 28,
-        "challenger_setup_score": 8
+        "challenger_setup_score": 17
       }
     }
   }

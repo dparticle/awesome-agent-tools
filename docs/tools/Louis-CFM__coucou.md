@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 7,633 |
-| Star velocity | 12.6/day (history basis, 5d span) |
+| Stars | 7,646 |
+| Star velocity | 12.2/day (history basis, 5d span) |
 | Health score | 65/100 |
 | Documentation | 67/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Swift |
 | Created | 2026-09-27 |
-| Last push | 2026-12-09 (0 days ago) |
-| Analyzed README | 64,779 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-10 (0 days ago) |
+| Analyzed README | 66,069 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -41,6 +41,8 @@
 ### Model / provider routing
 
 > open the exact terminal window of a session (macOS).
+
+### Memory & context
 
 ### Agent runtime
 
@@ -100,7 +102,7 @@ Score **67/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 77.7 |
-| momentum | 10.5 |
+| momentum | 10.2 |
 | maintenance | 100.0 |
 | documentation | 67.0 |
 | accessibility | 80.0 |

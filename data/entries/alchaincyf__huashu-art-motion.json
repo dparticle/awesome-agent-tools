@@ -6,8 +6,8 @@
   "url": "https://github.com/alchaincyf/huashu-art-motion",
   "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
   "homepage": "https://www.huasheng.ai/skills/huashu-art-motion/",
-  "stars": 8509,
-  "forks": 827,
+  "stars": 8551,
+  "forks": 830,
   "open_issues": 3,
   "language": "JavaScript",
   "license": "MIT",
@@ -26,47 +26,50 @@
     "video"
   ],
   "created_at": "2026-10-06T04:49:37Z",
-  "updated_at": "2026-12-09T17:56:07Z",
-  "pushed_at": "2026-12-08T03:57:01Z",
+  "updated_at": "2026-12-10T19:22:21Z",
+  "pushed_at": "2026-12-10T12:34:16Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 64,
-  "days_since_push": 1,
-  "health_score": 75,
+  "age_days": 65,
+  "days_since_push": 0,
+  "health_score": 74,
   "health_components": {
     "popularity": 78.6,
-    "momentum": 51.2,
+    "momentum": 45.2,
     "maintenance": 100.0,
-    "documentation": 59.0,
+    "documentation": 63.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 307,
+    "stars_gained": 271,
     "days_span": 5,
-    "stars_per_day": 61.4,
-    "lifetime_stars_per_day": 132.95,
+    "stars_per_day": 54.2,
+    "lifetime_stars_per_day": 131.55,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "alchaincyf/huashu-art-motion",
-    "readme_chars": 13208,
+    "readme_chars": 19907,
     "capabilities": [
-      "auto-failover",
       "skills-plugins",
-      "agent-runtime"
+      "agent-runtime",
+      "mcp-support",
+      "cross-agent-support"
     ],
     "capability_evidence": {
-      "auto-failover": "dex在线回归通过，Claude Code/Kimi在线回归受测试账户条件阻塞，待补验。",
-      "skills-plugins": "e glad to see this approach to art animation used in another open-source project, and thank the Open Design team.",
-      "agent-runtime": "简体中文 English Bahasa Indonesia 日本語"
+      "skills-plugins": ", and checking where each segment moves—then drew and animated the paintings layer by layer in code.",
+      "agent-runtime": "English 简体中文 Bahasa Indonesia 日本語",
+      "mcp-support": "",
+      "cross-agent-support": "Mentions Claude Code, Codex"
     },
     "capability_hits": {
-      "auto-failover": 1,
-      "skills-plugins": 1,
-      "agent-runtime": 2
+      "skills-plugins": 2,
+      "agent-runtime": 2,
+      "mcp-support": 1,
+      "cross-agent-support": 2
     },
     "friction": {
       "level": "turnkey",
@@ -79,59 +82,66 @@
       "hard_signals": [],
       "config_signals": [],
       "friendliness_signals": [],
-      "platforms": [],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
       "note_en": "Turnkey. install via npx one-liner",
       "note_zh": "开箱即用。可通过 npx one-liner 安装"
     },
-    "doc_score": 59,
+    "doc_score": 63,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
       "has section headings",
       "documents installation",
       "documents configuration",
+      "has troubleshooting/FAQ",
       "has contribution guidance",
       "mentions licensing",
-      "has a table of contents",
       "links to dedicated docs",
       "has a Chinese translation"
     ],
     "agents": [
-      "Claude Code"
+      "Claude Code",
+      "Codex"
     ],
-    "summary_en": "简体中文 | English | Bahasa Indonesia | 日本語",
+    "summary_en": "English | 简体中文 | Bahasa Indonesia | 日本語",
     "summary_zh": "",
     "install_hint": "npx skills add alchaincyf/huashu-art-motion",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
-      "score": 1,
-      "signals": [
-        "Chinese: directory framing"
-      ],
-      "external_link_ratio": 2.498
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 1.457
     },
     "highlights": [
+      "Voice and private configuration: configure only when needed, or skip it; the legacy koubo entry point remains compatible.",
+      "Image-tool integration: create a plan first, let the agent call the tools, then validate and collect the assets.",
+      "Maintenance, extensions, and releases: public defaults stay separate from private configuration, upgrades preserve personal choices, and release checks inspect the actual Git objects being…"
+    ],
+    "summary_zh_native": "English | 简体中文 | Bahasa Indonesia | 日本語",
+    "highlights_zh": [
       "兼容性与验证范围：三家安装重装通过；Codex在线回归通过，Claude Code/Kimi在线回归受测试账户条件阻塞，待补验。",
       "字体都是 SIL OFL 1.1 开源字体，清单和版权见 scripts/engine/lib/fonts/LICENSES.md。",
       "2026-10：Open Design（nexu-io 出品的开源 AI 设计工作区）的 motion-design skill 把 huashu-art-motion 列为设计来源之一，并在 skills/huashu-art-motion 收录了一份适配版，保留了 MIT 许可和上游出处。",
       "Tak（@cherry_mx_reds） 的《Art History Speedrun》是这个 skill 的起点。"
     ],
-    "summary_zh_native": "",
-    "highlights_zh": [],
-    "chinese_readme": ""
+    "chinese_readme": "README.zh-CN.md"
   },
   "discovery": {
     "source": "rising",
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:56:56+00:00",
+  "fetched_at": "2026-12-10T19:42:42+00:00",
   "categories": [
-    "failover",
-    "failover-3"
+    "failover-2",
+    "mcp"
   ],
-  "primary_category": "failover-3",
+  "primary_category": "failover-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

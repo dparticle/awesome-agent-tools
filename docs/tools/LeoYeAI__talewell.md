@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 547 |
-| Star velocity | 0.0/day (history basis, 61d span) |
+| Star velocity | 0.0/day (history basis, 5d span) |
 | Health score | 47/100 |
 | Documentation | 36/100 |
 | Tier | 🔹 Notable |
@@ -21,10 +21,10 @@
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-03-28 |
-| Last push | 2026-10-01 (69 days ago) |
+| Last push | 2026-10-01 (70 days ago) |
 | Analyzed README | 8,208 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [tigicion/dao-code](https://github.com/tigicion/dao-code)** — Superseded by tigicion/dao-code: covers 100% of capabilities (5/5).
+> ⚠️ **Superseded by [mindmuxai/brain.md](https://github.com/mindmuxai/brain.md)** — Superseded by mindmuxai/brain.md: covers 100% of capabilities (5/5).
 
 ## What it solves
 

@@ -6,9 +6,9 @@
   "url": "https://github.com/anomalyco/hex",
   "description": "Local voice dictation for mac, windows and linux",
   "homepage": "https://anoma.ly/hex",
-  "stars": 10104,
-  "forks": 754,
-  "open_issues": 585,
+  "stars": 10239,
+  "forks": 766,
+  "open_issues": 611,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -29,33 +29,33 @@
     "whisper"
   ],
   "created_at": "2026-07-17T23:48:56Z",
-  "updated_at": "2026-12-09T17:28:10Z",
-  "pushed_at": "2026-12-09T15:47:58Z",
+  "updated_at": "2026-12-10T19:19:31Z",
+  "pushed_at": "2026-12-10T19:40:07Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "dev",
-  "age_days": 144,
+  "age_days": 145,
   "days_since_push": 0,
-  "health_score": 81,
+  "health_score": 82,
   "health_components": {
-    "popularity": 80.1,
-    "momentum": 90.0,
+    "popularity": 80.2,
+    "momentum": 94.0,
     "maintenance": 100.0,
     "documentation": 34.0,
     "accessibility": 100.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 540,
+    "stars_gained": 564,
     "days_span": 5,
-    "stars_per_day": 108.0,
-    "lifetime_stars_per_day": 70.17,
+    "stars_per_day": 112.8,
+    "lifetime_stars_per_day": 70.61,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "anomalyco/hex",
-    "readme_chars": 6997,
+    "readme_chars": 7017,
     "capabilities": [
       "mcp-support",
       "gui-desktop",
@@ -116,7 +116,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 3.001
+      "external_link_ratio": 2.993
     },
     "highlights": [
       "History keeps your dictations, searchable, for 7 days by default",
@@ -133,7 +133,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:56:55+00:00",
+  "fetched_at": "2026-12-10T19:42:41+00:00",
   "categories": [
     "mobile"
   ],
@@ -159,14 +159,14 @@
         "mcp-support",
         "voice-input"
       ],
-      "star_ratio": 3.124,
-      "momentum_ratio": 2.217,
+      "star_ratio": 3.101,
+      "momentum_ratio": 1.759,
       "setup_delta": -16,
-      "dominance": 0.899,
+      "dominance": 0.87,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "3.12x the stars (31,568 vs 10,104)",
-        "2.22x the star velocity (239.4/day vs 108.0/day)",
+        "3.10x the stars (31,747 vs 10,239)",
+        "1.76x the star velocity (198.4/day vs 112.8/day)",
         "no harder to set up (34 vs 50 friction)"
       ],
       "reasons_zh": [],
@@ -191,7 +191,7 @@
           "skills-plugins",
           "voice-input"
         ],
-        "incumbent_health": 81,
+        "incumbent_health": 82,
         "challenger_health": 88,
         "incumbent_setup_score": 50,
         "challenger_setup_score": 34

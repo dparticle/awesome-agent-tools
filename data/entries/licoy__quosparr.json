@@ -6,7 +6,7 @@
   "url": "https://github.com/Licoy/Quosparr",
   "description": "🐦 Native menu bar & tray app for macOS, Windows and Linux: track Codex, Claude, Gemini (Antigravity) and Grok quotas, resets, API-equivalent cost and local sessions, with multi-account and API relay switching | 原生 macOS、Windows、Linux 菜单栏与托盘应用，统一查看 Codex、Claude、Gemini（Antigravity）、Grok 额度、重置动态、API 等价成本与本机会话，支持多账号与中转 API 切换",
   "homepage": "https://quosparr.com",
-  "stars": 348,
+  "stars": 349,
   "forks": 28,
   "open_issues": 1,
   "language": "Go",
@@ -34,16 +34,16 @@
     "windows"
   ],
   "created_at": "2026-06-29T00:39:56Z",
-  "updated_at": "2026-12-08T09:53:30Z",
+  "updated_at": "2026-12-10T05:04:04Z",
   "pushed_at": "2026-12-08T06:48:21Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 163,
-  "days_since_push": 1,
+  "age_days": 164,
+  "days_since_push": 2,
   "health_score": 52,
   "health_components": {
-    "popularity": 50.8,
+    "popularity": 50.9,
     "momentum": 0.5,
     "maintenance": 100.0,
     "documentation": 57.0,
@@ -173,7 +173,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:58:23+00:00",
+  "fetched_at": "2026-12-10T19:43:37+00:00",
   "categories": [
     "billing",
     "billing-3",

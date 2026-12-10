@@ -12,16 +12,16 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 403 |
-| Star velocity | 2.0/day (history basis, 5d span) |
-| Health score | 53/100 |
+| Stars | 421 |
+| Star velocity | 5.6/day (history basis, 5d span) |
+| Health score | 54/100 |
 | Documentation | 74/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Java |
 | Created | 2016-10-13 |
-| Last push | 2026-12-09 (0 days ago) |
+| Last push | 2026-12-10 (0 days ago) |
 | Analyzed README | 32,056 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -110,8 +110,8 @@ Score **74/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 52.1 |
-| momentum | 1.7 |
+| popularity | 52.5 |
+| momentum | 4.7 |
 | maintenance | 100.0 |
 | documentation | 74.0 |
 | accessibility | 51.0 |

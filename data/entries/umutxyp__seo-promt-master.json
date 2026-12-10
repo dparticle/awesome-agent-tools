@@ -6,7 +6,7 @@
   "url": "https://github.com/umutxyp/Seo-Promt-Master",
   "description": "Open-source SEO & GEO audit: a zero-dependency CLI (npx), an agent skill for Claude Code, Cursor, Codex, Gemini & Copilot, 47 SEO prompts and a cited Google/Bing/AI-search knowledge base. Checks robots.txt, sitemaps, canonicals, hreflang, structured data, Core Web Vitals and AI crawlers — then fixes them.",
   "homepage": "https://codeshare.me",
-  "stars": 610,
+  "stars": 611,
   "forks": 323,
   "open_issues": 0,
   "language": "JavaScript",
@@ -34,26 +34,26 @@
     "technical-seo"
   ],
   "created_at": "2022-03-18T13:08:50Z",
-  "updated_at": "2026-12-07T09:57:42Z",
+  "updated_at": "2026-12-10T05:35:13Z",
   "pushed_at": "2026-11-21T13:02:37Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1727,
-  "days_since_push": 18,
+  "age_days": 1728,
+  "days_since_push": 19,
   "health_score": 53,
   "health_components": {
     "popularity": 55.7,
-    "momentum": 0.8,
+    "momentum": 1.0,
     "maintenance": 92.0,
     "documentation": 61.0,
     "accessibility": 72.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 5,
+    "stars_gained": 6,
     "days_span": 5,
-    "stars_per_day": 1.0,
+    "stars_per_day": 1.2,
     "lifetime_stars_per_day": 0.35,
     "basis": "history",
     "is_fast_riser": false
@@ -148,17 +148,65 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:58:04+00:00",
+  "fetched_at": "2026-12-10T19:43:25+00:00",
   "categories": [
-    "desktop-ui",
+    "failover",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by mindmuxai/brain.md: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 mindmuxai/brain.md 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "mindmuxai/brain.md",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "umutxyp/seo-promt-master",
+      "challenger": "mindmuxai/brain.md",
+      "incumbent_name": "umutxyp/Seo-Promt-Master",
+      "challenger_name": "mindmuxai/brain.md",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "gui-desktop",
+        "memory-context"
+      ],
+      "star_ratio": 1.221,
+      "momentum_ratio": 2.833,
+      "setup_delta": -22,
+      "dominance": 0.725,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "1.22x the stars (746 vs 611)",
+        "2.83x the star velocity (3.4/day vs 1.2/day)",
+        "no harder to set up (6 vs 28 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "memory-context"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 53,
+        "challenger_health": 56,
+        "incumbent_setup_score": 28,
+        "challenger_setup_score": 6
+      }
+    }
   }
 }

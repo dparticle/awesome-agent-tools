@@ -6,9 +6,9 @@
   "url": "https://github.com/aoci-spec/aoci-code",
   "description": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.",
   "homepage": "www.aoci.ai",
-  "stars": 3273,
-  "forks": 290,
-  "open_issues": 37,
+  "stars": 3291,
+  "forks": 292,
+  "open_issues": 39,
   "language": "Go",
   "license": "NOASSERTION",
   "topics": [
@@ -34,27 +34,27 @@
     "repo-map"
   ],
   "created_at": "2026-08-08T11:33:08Z",
-  "updated_at": "2026-12-09T14:40:56Z",
+  "updated_at": "2026-12-10T18:01:11Z",
   "pushed_at": "2026-12-09T15:29:04Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 123,
-  "days_since_push": 0,
+  "age_days": 124,
+  "days_since_push": 1,
   "health_score": 58,
   "health_components": {
     "popularity": 70.3,
-    "momentum": 12.5,
+    "momentum": 12.2,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 27.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 75,
+    "stars_gained": 73,
     "days_span": 5,
-    "stars_per_day": 15.0,
-    "lifetime_stars_per_day": 26.61,
+    "stars_per_day": 14.6,
+    "lifetime_stars_per_day": 26.54,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -166,7 +166,7 @@
       "一个受支持的 MCP 宿主，例如 Codex、Claude Code、Cursor 或 OpenCode；",
       "协议一致性 —— 62 项只读检查，覆盖 MCP 线协议表面，locale 相关语句另在",
       "AI Agent 必须沿 next_cursor 自动读取到最后一个 Chunk；",
-      "故障注入场景 —— 118 个场景，在一次性夹具仓库上检验游标篡改、崩溃恢复、"
+      "升级轴 —— 每个已发布版本 80 项检查，覆盖十种仓库形状：每个公开发布版本"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -175,18 +175,86 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:57:34+00:00",
+  "fetched_at": "2026-12-10T19:43:06+00:00",
   "categories": [
-    "desktop-ui",
     "failover-3",
+    "mcp",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (9/9).",
+    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (9/9)。",
+    "superseded_by": "HKUDS/DeepTutor",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "aoci-spec/aoci-code",
+      "challenger": "hkuds/deeptutor",
+      "incumbent_name": "aoci-spec/aoci-code",
+      "challenger_name": "HKUDS/DeepTutor",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "auto-failover",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "memory-context",
+        "model-routing",
+        "multi-agent-orchestration",
+        "session-persistence"
+      ],
+      "star_ratio": 20.29,
+      "momentum_ratio": 14.575,
+      "setup_delta": -16,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (9/9)",
+        "20.29x the stars (66,774 vs 3,291)",
+        "14.58x the star velocity (212.8/day vs 14.6/day)",
+        "no harder to set up (57 vs 73 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "auto-failover",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "session-persistence"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-account-switching",
+          "multi-agent-orchestration",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 58,
+        "challenger_health": 89,
+        "incumbent_setup_score": 73,
+        "challenger_setup_score": 57
+      }
+    }
   }
 }

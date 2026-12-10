@@ -6,8 +6,8 @@
   "url": "https://github.com/yan-labs/yan-skills",
   "description": "Yan's agent skills collection — Google Trends SEO workflows, AI news, autopilot, and more. For Claude Code / Codex / Cursor.",
   "homepage": "",
-  "stars": 324,
-  "forks": 121,
+  "stars": 323,
+  "forks": 120,
   "open_issues": 1,
   "language": "JavaScript",
   "license": "MIT",
@@ -19,27 +19,27 @@
     "skills"
   ],
   "created_at": "2026-07-05T07:14:39Z",
-  "updated_at": "2026-12-09T11:47:21Z",
-  "pushed_at": "2026-12-09T10:50:44Z",
+  "updated_at": "2026-12-09T23:36:03Z",
+  "pushed_at": "2026-12-10T19:21:57Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 157,
+  "age_days": 158,
   "days_since_push": 0,
   "health_score": 51,
   "health_components": {
     "popularity": 50.2,
-    "momentum": 0.0,
+    "momentum": 0.1,
     "maintenance": 100.0,
     "documentation": 55.0,
     "accessibility": 64.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
-    "days_span": 6,
-    "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 2.06,
+    "stars_gained": 1,
+    "days_span": 9,
+    "stars_per_day": 0.11,
+    "lifetime_stars_per_day": 2.04,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -150,11 +150,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:58:24+00:00",
+  "fetched_at": "2026-12-10T19:43:39+00:00",
   "categories": [
     "billing",
-    "parallelism",
-    "sharing"
+    "billing-3",
+    "parallelism"
   ],
   "primary_category": "billing",
   "lifecycle": {

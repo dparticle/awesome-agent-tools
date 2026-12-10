@@ -6,9 +6,9 @@
   "url": "https://github.com/paperclipai/paperclip",
   "description": "The open-source app everyone uses to manage agents at work",
   "homepage": "https://paperclip.ing",
-  "stars": 120675,
-  "forks": 20153,
-  "open_issues": 6815,
+  "stars": 120910,
+  "forks": 20184,
+  "open_issues": 6864,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "workflow-automation"
   ],
   "created_at": "2026-03-02T15:01:51Z",
-  "updated_at": "2026-12-09T17:49:24Z",
-  "pushed_at": "2026-12-09T17:49:04Z",
+  "updated_at": "2026-12-10T19:35:47Z",
+  "pushed_at": "2026-12-10T19:35:41Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 282,
+  "age_days": 283,
   "days_since_push": 0,
   "health_score": 89,
   "health_components": {
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1389,
+    "stars_gained": 1276,
     "days_span": 5,
-    "stars_per_day": 277.8,
-    "lifetime_stars_per_day": 427.93,
+    "stars_per_day": 255.2,
+    "lifetime_stars_per_day": 427.24,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -192,13 +192,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:57:09+00:00",
+  "fetched_at": "2026-12-10T19:42:50+00:00",
   "categories": [
-    "mobile",
+    "notifications",
     "sessions-memory",
     "teams-self-hosting"
   ],
-  "primary_category": "mobile",
+  "primary_category": "teams-self-hosting",
   "lifecycle": {
     "state": "active",
     "note_en": "",

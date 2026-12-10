@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 410 |
+| Stars | 412 |
 | Star velocity | 2.4/day (history basis, 5d span) |
 | Health score | 53/100 |
 | Documentation | 65/100 |
@@ -21,7 +21,7 @@
 | License | Apache-2.0 |
 | Language | C# |
 | Created | 2026-06-04 |
-| Last push | 2026-12-05 (3 days ago) |
+| Last push | 2026-12-05 (5 days ago) |
 | Analyzed README | 22,505 chars from `raw:HEAD/README.md` |
 
 ## What it solves

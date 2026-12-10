@@ -6,9 +6,9 @@
   "url": "https://github.com/HKUDS/DeepTutor",
   "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.",
   "homepage": "http://arxiv.org/abs/2604.26962",
-  "stars": 66615,
-  "forks": 8017,
-  "open_issues": 367,
+  "stars": 66774,
+  "forks": 8043,
+  "open_issues": 379,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -23,33 +23,33 @@
     "rag"
   ],
   "created_at": "2025-12-28T15:35:54Z",
-  "updated_at": "2026-12-09T17:53:31Z",
-  "pushed_at": "2026-12-08T12:48:12Z",
+  "updated_at": "2026-12-10T19:39:06Z",
+  "pushed_at": "2026-12-10T13:23:43Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 346,
-  "days_since_push": 1,
-  "health_score": 90,
+  "age_days": 347,
+  "days_since_push": 0,
+  "health_score": 89,
   "health_components": {
     "popularity": 96.5,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 81.0,
-    "accessibility": 52.0
+    "accessibility": 43.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1143,
+    "stars_gained": 1064,
     "days_span": 5,
-    "stars_per_day": 228.6,
-    "lifetime_stars_per_day": 192.53,
+    "stars_per_day": 212.8,
+    "lifetime_stars_per_day": 192.43,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "HKUDS/DeepTutor",
-    "readme_chars": 96473,
+    "readme_chars": 96733,
     "capabilities": [
       "multi-account-switching",
       "auto-failover",
@@ -71,7 +71,7 @@
     ],
     "capability_evidence": {
       "multi-account-switching": "v1.5.8 — Memory: a real heap ceiling for the dev server, source installs serve a production build, bounded LLM client and index caches, and a keep-alive fix for stray 500s.",
-      "auto-failover": "the Contributing Guide for the roles, requirements and how to apply.",
+      "auto-failover": "new speech, media, search, and parsing providers.",
       "multi-agent-orchestration": "ld versioned libraries with LlamaIndex, PageIndex, GraphRAG, or LightRAG, connect external knowledge sources, and learn beside documents, video, and audio with source-linked citations.",
       "worktree-isolation": "icy, adds an adaptive profile, and supports revocable device credentials with expiry and daily limits; authorized guardians can view reports, approve materials, and reset credentials.",
       "model-routing": "Docker CORS recovery, DISABLESSLVERIFY across SDK providers, safer code-block citations, and optional Matrix E2EE add-on.",
@@ -80,7 +80,7 @@
       "session-persistence": "arer streaming conversations, persistent usage accounting, and recoverable archives with explicit permanent deletion.",
       "memory-context": "inese, and book creation no longer times out.",
       "skills-plugins": "\"a chat that has a personality and a phone number.\" Its SOUL.md, model selection, tool policy, and library remain editable after creation.",
-      "agent-runtime": "M provider, and a broad chat, memory, embedding, and parsing reliability sweep.",
+      "agent-runtime": "EduHub to browse the catalog and download a skill straight into your library.",
       "mcp-support": "and home starter suggestions drawn from memory.",
       "security-isolation": "x-only RAG, and a unified Settings + Capabilities surface.",
       "self-hosted": "**LlamaIndex** (the default, hybrid vector + BM25 with optional cross-encoder reranking and exact-flat or HNSW FAISS indexes), **PageIndex** (reasoning retrieval with page-level citations, hosted or self-hosted OSS), **…",
@@ -98,7 +98,7 @@
       "usage-analytics": 1,
       "session-persistence": 3,
       "memory-context": 21,
-      "skills-plugins": 10,
+      "skills-plugins": 12,
       "agent-runtime": 1,
       "mcp-support": 8,
       "security-isolation": 1,
@@ -109,11 +109,10 @@
     },
     "friction": {
       "level": "moderate",
-      "score": 48,
+      "score": 57,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
-        "npx one-liner",
         "pip install",
         "native installer / package"
       ],
@@ -139,8 +138,8 @@
         "Linux",
         "Web"
       ],
-      "note_en": "Some setup. install via npx one-liner, pip install; needs docker run, git clone (build from source); configure environment variables, API key configuration; one-click setup",
-      "note_zh": "需要一些配置。可通过 npx one-liner、pip install 安装；需要 docker run、git clone (build from source)；需配置 environment variables、API key configuration；one-click setup"
+      "note_en": "Some setup. install via pip install, native installer / package; needs docker run, git clone (build from source); configure environment variables, API key configuration; one-click setup",
+      "note_zh": "需要一些配置。可通过 pip install、native installer / package 安装；需要 docker run、git clone (build from source)；需配置 environment variables、API key configuration；one-click setup"
     },
     "doc_score": 81,
     "doc_signals": [
@@ -174,7 +173,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.441
+      "external_link_ratio": 1.468
     },
     "highlights": [
       "2026-10-28 🚀 DeepTutor v1.7.0 is here!",
@@ -191,13 +190,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:57:18+00:00",
+  "fetched_at": "2026-12-10T19:42:56+00:00",
   "categories": [
-    "billing-3",
+    "failover-2",
     "sessions-memory",
     "teams-self-hosting"
   ],
-  "primary_category": "teams-self-hosting",
+  "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "active",
     "note_en": "",

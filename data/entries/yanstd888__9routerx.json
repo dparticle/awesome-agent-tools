@@ -6,9 +6,9 @@
   "url": "https://github.com/yanstd888/9routerx",
   "description": "Self-hosted LLM gateway in one Go binary: 395 providers, 245 free models. Use Claude Code, Cursor, Codex & Cline: auto-failover, token saver, reversible compaction, per-key budgets. 9Router / LiteLLM alternative.",
   "homepage": "https://yanstd888.github.io/9routerx",
-  "stars": 336,
-  "forks": 188,
-  "open_issues": 7,
+  "stars": 338,
+  "forks": 189,
+  "open_issues": 1,
   "language": "Go",
   "license": "NOASSERTION",
   "topics": [
@@ -34,33 +34,33 @@
     "token-saver"
   ],
   "created_at": "2026-11-07T11:54:33Z",
-  "updated_at": "2026-12-09T14:29:54Z",
-  "pushed_at": "2026-12-09T02:50:58Z",
+  "updated_at": "2026-12-10T19:11:19Z",
+  "pushed_at": "2026-12-10T17:44:08Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 32,
+  "age_days": 33,
   "days_since_push": 0,
   "health_score": 54,
   "health_components": {
-    "popularity": 50.5,
-    "momentum": 8.8,
+    "popularity": 50.6,
+    "momentum": 8.5,
     "maintenance": 100.0,
     "documentation": 76.0,
     "accessibility": 43.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 336,
-    "days_span": 32,
-    "stars_per_day": 10.5,
-    "lifetime_stars_per_day": 10.5,
+    "stars_gained": 338,
+    "days_span": 33,
+    "stars_per_day": 10.24,
+    "lifetime_stars_per_day": 10.24,
     "basis": "lifetime",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "yanstd888/9routerx",
-    "readme_chars": 69376,
+    "readme_chars": 70216,
     "capabilities": [
       "multi-account-switching",
       "auto-failover",
@@ -91,7 +91,7 @@
       "agent-runtime": "back to Free-Tier / Keyless models (245 free models across 37 providers, including 24 keyless models) when primary limits are exhausted.",
       "mcp-support": "ed Svelte 5 + Vite + Tailwind 4 dashboard, listening on loopback port 20128 by default.",
       "security-isolation": ", reusable **Plan Templates** (internal/policy, internal/guardrails, internal/keikey), SSRF dispatch protection, PII masking, encrypted credential storage (internal/vault, internal/sessionvault), and audit logs (interna…",
-      "self-hosted": "put token consumption by 20–40%, automate multi-tier failover (Subscription → Cheap → Free), and route across 395 AI providers and 245 free models with zero Node.js runtime overhead.",
+      "self-hosted": "put token consumption by 20–40%, automate multi-tier failover (Subscription → Cheap → Free), and route across 398 AI providers and 245 free models with zero Node.js runtime overhead.",
       "team-collaboration": "system prompt injection, and scoped endpoint permissions (internal/policy, internal/guardrails, internal/keikey) before distributing local gateway keys (sk-...) to autonomous agents, CI pipelines, or team members.",
       "gui-desktop": "written to DATADIR/run/gateway.log.",
       "notifications": "MCPTOKEN to enable it; an empty token keeps the server disabled.",
@@ -194,7 +194,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 1.139
+      "external_link_ratio": 1.182
     },
     "highlights": [
       "Gateway Auth Note: RequireApiKey (internal/middleware/auth.go) validates client keys against your local SQLite database (0 keys configured = 401 Authentication required).",
@@ -211,9 +211,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:58:24+00:00",
+  "fetched_at": "2026-12-10T19:43:38+00:00",
   "categories": [
-    "billing-3",
+    "desktop-ui",
     "mcp",
     "teams-self-hosting"
   ],

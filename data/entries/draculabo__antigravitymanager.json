@@ -6,9 +6,9 @@
   "url": "https://github.com/Draculabo/AntigravityManager",
   "description": "Antigravity Manager is a desktop application for managing the Google accounts used by Antigravity clients (including Classic, Antigravity IDE and agy CLI). View model quota in real time, switch client accounts seamlessly, and connect AI coding tools like Claude Code, Codex and OpenCode through a high-performance local API gateway.",
   "homepage": "",
-  "stars": 2683,
-  "forks": 314,
-  "open_issues": 18,
+  "stars": 2690,
+  "forks": 315,
+  "open_issues": 20,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -24,26 +24,26 @@
     "gemini-pro"
   ],
   "created_at": "2025-11-29T15:50:32Z",
-  "updated_at": "2026-12-09T16:24:07Z",
+  "updated_at": "2026-12-10T17:20:47Z",
   "pushed_at": "2026-12-08T06:04:21Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 375,
-  "days_since_push": 1,
+  "age_days": 376,
+  "days_since_push": 2,
   "health_score": 56,
   "health_components": {
     "popularity": 68.6,
-    "momentum": 7.0,
+    "momentum": 6.3,
     "maintenance": 100.0,
     "documentation": 61.0,
     "accessibility": 43.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 42,
+    "stars_gained": 38,
     "days_span": 5,
-    "stars_per_day": 8.4,
+    "stars_per_day": 7.6,
     "lifetime_stars_per_day": 7.15,
     "basis": "history",
     "is_fast_riser": true
@@ -158,11 +158,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:57:36+00:00",
+  "fetched_at": "2026-12-10T19:43:07+00:00",
   "categories": [
     "billing",
-    "failover-3",
-    "sharing"
+    "desktop-ui",
+    "failover-3"
   ],
   "primary_category": "billing",
   "lifecycle": {
@@ -189,14 +189,14 @@
         "notifications",
         "quota-management"
       ],
-      "star_ratio": 7.912,
-      "momentum_ratio": 6.452,
+      "star_ratio": 7.913,
+      "momentum_ratio": 7.289,
       "setup_delta": -25,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "7.91x the stars (21,229 vs 2,683)",
-        "6.45x the star velocity (54.2/day vs 8.4/day)",
+        "7.91x the stars (21,287 vs 2,690)",
+        "7.29x the star velocity (55.4/day vs 7.6/day)",
         "no harder to set up (32 vs 57 friction)"
       ],
       "reasons_zh": [],

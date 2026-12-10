@@ -2,7 +2,7 @@
 
 # yc-software/qm
 
-> A multiplayer agent harness for teams.
+> A multiplayer agent harness for teams in Slack and on the web.
 
 [Repository](https://github.com/yc-software/qm) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,17 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 16,559 |
-| Star velocity | 68.8/day (history basis, 5d span) |
+| Stars | 16,588 |
+| Star velocity | 52.2/day (history basis, 5d span) |
 | Health score | 69/100 |
-| Documentation | 54/100 |
+| Documentation | 59/100 |
 | Tier | ✅ Recommended |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-07-29 |
-| Last push | 2026-12-09 (0 days ago) |
-| Analyzed README | 14,295 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-10 (0 days ago) |
+| Analyzed README | 13,425 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (10/10).
 
 ## What it solves
 
@@ -30,33 +32,33 @@
 
 ### Model / provider routing
 
-> n an existing repository: run tests, open PRs, monitor CI, check system logs
-
-### Session persistence
-
-> e with an explicit surface command.
+> ilt-in notebook, and a deployment can add its own compute as a sandbox provider.
 
 ### Skills & plugins
 
-> Create an organization-owned deployment repository that depends on @yc-software/qm: Render also needs --repo and --branch; see docs/getting-started.md. Initialization materializes a deployment skill for an agent and wal…
+> d and publish custom internal apps scoped to selected people or capability links.
 
 ### Agent runtime
 
+> Render, or Fly.io: Initialize an empty private repo with qm init .
+
+### MCP support
+
+> ted people or capability links.
+
 ### Security & isolation
 
-> observe, or enforce, with securityScreen.classifier choosing the built-in
+### Self-hostable
 
-### Team collaboration
-
-> t agents are designed like personal assistants.
+> A multiplayer agent harness for teams in Slack and on the web.
 
 ### GUI / desktop app
 
-> ests need one too: DATABASEURL= npm test creates a
+> poses a small fixed tool surface including execute, which runs commands inside a scope's isolated sandbox.
 
 ### Notifications
 
-> has its own scoped memory, files, keychain view, permissions,
+> art · How it works · Security · Customize · Contribute · Docs
 
 ### Cross-agent support
 
@@ -64,40 +66,40 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🔴 Involved (friction score 72/100)
+- **Difficulty:** 🟡 Some setup (friction score 57/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `npm install`
 
-**Signals that add work:** git clone (build from source), npm install/build
+**Signals that add work:** npm install/build
 
-**Configuration required:** database dependency, database migration
+**Configuration required:** environment variables, API key configuration, database dependency
 
-*Involved setup. needs git clone (build from source), npm install/build; configure database dependency, database migration*
+*Some setup. needs npm install/build; configure environment variables, API key configuration*
 
 ## Documentation quality
 
-Score **54/100**, based on these detected signals:
+Score **59/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
 - has section headings
+- has a quick-start section
 - documents installation
 - documents configuration
 - has contribution guidance
 - mentions licensing
 - links to dedicated docs
-- explains architecture
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
 | popularity | 84.4 |
-| momentum | 57.3 |
+| momentum | 43.5 |
 | maintenance | 100.0 |
-| documentation | 54.0 |
-| accessibility | 28.0 |
+| documentation | 59.0 |
+| accessibility | 43.0 |
 
 ---
 

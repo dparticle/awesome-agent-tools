@@ -2,7 +2,7 @@
 
 # alchaincyf/huashu-art-motion
 
-> 简体中文 | English | Bahasa Indonesia | 日本語
+> English | 简体中文 | Bahasa Indonesia | 日本語
 
 [Repository](https://github.com/alchaincyf/huashu-art-motion) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,31 +12,33 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 8,509 |
-| Star velocity | 61.4/day (history basis, 5d span) |
-| Health score | 75/100 |
-| Documentation | 59/100 |
+| Stars | 8,551 |
+| Star velocity | 54.2/day (history basis, 5d span) |
+| Health score | 74/100 |
+| Documentation | 63/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-10-06 |
-| Last push | 2026-12-08 (1 days ago) |
-| Analyzed README | 13,208 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-10 (0 days ago) |
+| Analyzed README | 19,907 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
-### Automatic failover
-
-> dex在线回归通过，Claude Code/Kimi在线回归受测试账户条件阻塞，待补验。
-
 ### Skills & plugins
 
-> e glad to see this approach to art animation used in another open-source project, and thank the Open Design team.
+> , and checking where each segment moves—then drew and animated the paintings layer by layer in code.
 
 ### Agent runtime
 
-> 简体中文 English Bahasa Indonesia 日本語
+> English 简体中文 Bahasa Indonesia 日本語
+
+### MCP support
+
+### Cross-agent support
+
+> Mentions Claude Code, Codex
 
 ## Setup reality check
 
@@ -51,16 +53,16 @@
 
 ## Documentation quality
 
-Score **59/100**, based on these detected signals:
+Score **63/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
 - has section headings
 - documents installation
 - documents configuration
+- has troubleshooting/FAQ
 - has contribution guidance
 - mentions licensing
-- has a table of contents
 - links to dedicated docs
 - has a Chinese translation
 
@@ -69,9 +71,9 @@ Score **59/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 78.6 |
-| momentum | 51.2 |
+| momentum | 45.2 |
 | maintenance | 100.0 |
-| documentation | 59.0 |
+| documentation | 63.0 |
 | accessibility | 96.0 |
 
 ---

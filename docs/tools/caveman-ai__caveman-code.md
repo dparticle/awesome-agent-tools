@@ -17,12 +17,14 @@
 | Health score | 47/100 |
 | Documentation | 33/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-04-08 |
-| Last push | 2026-12-08 (1 days ago) |
+| Last push | 2026-12-08 (2 days ago) |
 | Analyzed README | 5,881 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (6/6).
 
 ## What it solves
 

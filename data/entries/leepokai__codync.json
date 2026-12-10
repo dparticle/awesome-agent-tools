@@ -6,9 +6,9 @@
   "url": "https://github.com/leepokai/Codync",
   "description": "Open source Grok Bot alternative, Bring your own agent and subscription: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ AI agents as bots on your own computer, from iPhone, Mac, Windows, Linux or terminal. Agent-agnostic and free. Also a Muse and Dots alternative. Built in Rust.",
   "homepage": "https://www.codync.dev",
-  "stars": 2664,
-  "forks": 294,
-  "open_issues": 238,
+  "stars": 2676,
+  "forks": 298,
+  "open_issues": 254,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -34,26 +34,26 @@
     "self-hosted"
   ],
   "created_at": "2026-03-18T11:11:05Z",
-  "updated_at": "2026-12-09T16:05:33Z",
-  "pushed_at": "2026-12-09T16:43:04Z",
+  "updated_at": "2026-12-10T19:07:25Z",
+  "pushed_at": "2026-12-10T19:38:00Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 266,
+  "age_days": 267,
   "days_since_push": 0,
   "health_score": 63,
   "health_components": {
     "popularity": 68.5,
-    "momentum": 9.7,
+    "momentum": 9.0,
     "maintenance": 100.0,
     "documentation": 64.0,
     "accessibility": 91.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 58,
+    "stars_gained": 54,
     "days_span": 5,
-    "stars_per_day": 11.6,
+    "stars_per_day": 10.8,
     "lifetime_stars_per_day": 10.02,
     "basis": "history",
     "is_fast_riser": true
@@ -181,10 +181,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:57:36+00:00",
+  "fetched_at": "2026-12-10T19:43:07+00:00",
   "categories": [
-    "desktop-ui",
     "mobile",
+    "notifications",
     "parallelism"
   ],
   "primary_category": "mobile",

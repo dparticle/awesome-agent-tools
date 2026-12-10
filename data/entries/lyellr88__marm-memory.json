@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "MARM-main",
-  "age_days": 547,
-  "days_since_push": 6,
+  "age_days": 548,
+  "days_since_push": 7,
   "health_score": 54,
   "health_components": {
     "popularity": 52.9,
@@ -54,7 +54,7 @@
     "stars_gained": 2,
     "days_span": 5,
     "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 0.81,
+    "lifetime_stars_per_day": 0.8,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -196,7 +196,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:58:17+00:00",
+  "fetched_at": "2026-12-10T19:43:34+00:00",
   "categories": [
     "failover-3",
     "mcp",

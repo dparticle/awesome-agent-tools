@@ -25,8 +25,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 615,
-  "days_since_push": 69,
+  "age_days": 616,
+  "days_since_push": 70,
   "health_score": 42,
   "health_components": {
     "popularity": 52.5,
@@ -118,8 +118,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:58:19+00:00",
+  "fetched_at": "2026-12-10T19:43:35+00:00",
   "categories": [
+    "failover-2",
     "mcp"
   ],
   "primary_category": "mcp",

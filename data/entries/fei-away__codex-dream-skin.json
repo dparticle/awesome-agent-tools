@@ -6,36 +6,36 @@
   "url": "https://github.com/Fei-Away/Codex-Dream-Skin",
   "description": "Codex Dream Skin",
   "homepage": "https://www.dreamskin.cc",
-  "stars": 15552,
+  "stars": 15555,
   "forks": 1411,
-  "open_issues": 66,
+  "open_issues": 67,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [],
   "created_at": "2026-07-15T12:34:51Z",
-  "updated_at": "2026-12-09T15:24:42Z",
+  "updated_at": "2026-12-10T14:10:43Z",
   "pushed_at": "2026-12-09T10:39:54Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 147,
-  "days_since_push": 0,
+  "age_days": 148,
+  "days_since_push": 1,
   "health_score": 62,
   "health_components": {
     "popularity": 83.8,
-    "momentum": 3.8,
+    "momentum": 3.5,
     "maintenance": 100.0,
     "documentation": 35.0,
     "accessibility": 100.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 23,
+    "stars_gained": 21,
     "days_span": 5,
-    "stars_per_day": 4.6,
-    "lifetime_stars_per_day": 105.8,
+    "stars_per_day": 4.2,
+    "lifetime_stars_per_day": 105.1,
     "basis": "history",
-    "is_fast_riser": true
+    "is_fast_riser": false
   },
   "analysis": {
     "full_name": "Fei-Away/Codex-Dream-Skin",
@@ -115,7 +115,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:56:49+00:00",
+  "fetched_at": "2026-12-10T19:42:38+00:00",
   "categories": [
     "desktop-ui"
   ],

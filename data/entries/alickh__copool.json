@@ -6,33 +6,33 @@
   "url": "https://github.com/AlickH/Copool",
   "description": "Copool is a macOS SwiftUI app for Codex/ChatGPT account switching and API proxy management｜Copool 是一个用于 Codex/ChatGPT 账号切换与 API 代理管理的 macOS SwiftUI 应用",
   "homepage": "",
-  "stars": 321,
+  "stars": 322,
   "forks": 41,
   "open_issues": 5,
   "language": "Swift",
   "license": "MIT",
   "topics": [],
   "created_at": "2026-03-12T10:21:24Z",
-  "updated_at": "2026-12-02T23:27:38Z",
+  "updated_at": "2026-12-10T01:43:41Z",
   "pushed_at": "2026-09-17T02:38:28Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 272,
-  "days_since_push": 83,
+  "age_days": 273,
+  "days_since_push": 84,
   "health_score": 42,
   "health_components": {
-    "popularity": 50.1,
-    "momentum": 0.0,
+    "popularity": 50.2,
+    "momentum": 0.2,
     "maintenance": 78.0,
     "documentation": 31.0,
     "accessibility": 59.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 0,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.0,
+    "stars_per_day": 0.2,
     "lifetime_stars_per_day": 1.18,
     "basis": "history",
     "is_fast_riser": false
@@ -118,9 +118,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:58:26+00:00",
+  "fetched_at": "2026-12-10T19:43:39+00:00",
   "categories": [
-    "billing"
+    "billing",
+    "billing-3"
   ],
   "primary_category": "billing",
   "lifecycle": {
@@ -144,14 +145,14 @@
         "multi-account-switching",
         "quota-management"
       ],
-      "star_ratio": 66.134,
-      "momentum_ratio": 1084.0,
+      "star_ratio": 66.109,
+      "momentum_ratio": 277.0,
       "setup_delta": -9,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "66.13x the stars (21,229 vs 321)",
-        "1084.00x the star velocity (54.2/day vs 0.0/day)",
+        "66.11x the stars (21,287 vs 322)",
+        "277.00x the star velocity (55.4/day vs 0.2/day)",
         "no harder to set up (32 vs 41 friction)"
       ],
       "reasons_zh": [],

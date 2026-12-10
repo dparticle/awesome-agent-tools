@@ -36,22 +36,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 349,
-  "days_since_push": 35,
+  "age_days": 350,
+  "days_since_push": 36,
   "health_score": 49,
   "health_components": {
     "popularity": 63.2,
-    "momentum": 0.7,
+    "momentum": 0.5,
     "maintenance": 78.0,
     "documentation": 66.0,
     "accessibility": 40.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 4,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 4.14,
+    "stars_per_day": 0.6,
+    "lifetime_stars_per_day": 4.13,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -153,8 +153,8 @@
     "highlights": [
       "Valid Domains：AI 可以创建记忆的命名空间（默认：core, writer, game, notes, narrative）。",
       "Boot URIs：system://boot 启动时自动载入的记忆——你的 AI 的\"灵魂锚点\"。",
-      "使用命名空间时，可为每个 Agent 指定独立的启动记忆。",
-      "设置 API Token（点 Generate 自动生成）"
+      "设置 API Token（点 Generate 自动生成）",
+      "使用命名空间时，可为每个 Agent 指定独立的启动记忆。"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -165,8 +165,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:57:41+00:00",
+  "fetched_at": "2026-12-10T19:43:11+00:00",
   "categories": [
+    "notifications",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",

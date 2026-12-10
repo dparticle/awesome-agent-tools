@@ -6,34 +6,34 @@
   "url": "https://github.com/Pimzino/spec-workflow-mcp",
   "description": "A Model Context Protocol (MCP) server that provides structured spec-driven development workflow tools for AI-assisted software development, featuring a real-time web dashboard and VSCode extension for monitoring and managing your project's progress directly in your development environment.",
   "homepage": "",
-  "stars": 4302,
+  "stars": 4305,
   "forks": 360,
   "open_issues": 10,
   "language": "TypeScript",
   "license": "GPL-3.0",
   "topics": [],
   "created_at": "2025-08-07T13:18:06Z",
-  "updated_at": "2026-12-09T16:23:05Z",
+  "updated_at": "2026-12-10T17:57:20Z",
   "pushed_at": "2026-07-03T19:19:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 489,
-  "days_since_push": 158,
+  "age_days": 490,
+  "days_since_push": 160,
   "health_score": 45,
   "health_components": {
     "popularity": 72.7,
-    "momentum": 0.0,
+    "momentum": 0.3,
     "maintenance": 55.0,
     "documentation": 58.0,
     "accessibility": 36.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
-    "days_span": 15,
-    "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 8.8,
+    "stars_gained": 2,
+    "days_span": 5,
+    "stars_per_day": 0.4,
+    "lifetime_stars_per_day": 8.79,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -142,17 +142,78 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:57:31+00:00",
+  "fetched_at": "2026-12-10T19:43:03+00:00",
   "categories": [
-    "mcp",
-    "parallelism"
+    "desktop-ui",
+    "teams-self-hosting"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "teams-self-hosting",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (6/6).",
+    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (6/6)。",
+    "superseded_by": "affaan-m/ECC",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "pimzino/spec-workflow-mcp",
+      "challenger": "affaan-m/ecc",
+      "incumbent_name": "Pimzino/spec-workflow-mcp",
+      "challenger_name": "affaan-m/ECC",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "api-gateway",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "security-isolation",
+        "worktree-isolation"
+      ],
+      "star_ratio": 74.517,
+      "momentum_ratio": 1983.5,
+      "setup_delta": -7,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (6/6)",
+        "74.52x the stars (320,796 vs 4,305)",
+        "1983.50x the star velocity (793.4/day vs 0.4/day)",
+        "no harder to set up (57 vs 64 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "api-gateway",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "security-isolation",
+          "worktree-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "parallel-execution",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 45,
+        "challenger_health": 89,
+        "incumbent_setup_score": 64,
+        "challenger_setup_score": 57
+      }
+    }
   }
 }

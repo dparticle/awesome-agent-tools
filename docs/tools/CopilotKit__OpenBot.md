@@ -12,23 +12,27 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 14,974 |
-| Star velocity | 66.8/day (history basis, 5d span) |
-| Health score | 74/100 |
+| Stars | 15,043 |
+| Star velocity | 63.2/day (history basis, 5d span) |
+| Health score | 73/100 |
 | Documentation | 78/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-08-17 |
-| Last push | 2026-12-09 (0 days ago) |
-| Analyzed README | 58,018 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-10 (0 days ago) |
+| Analyzed README | 58,519 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (9/9).
+> ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (10/10).
 
 ## What it solves
 
 ### Automatic failover
+
+### Workspace isolation
+
+> Each git worktree gets a block of its own (printed when it starts) and a Compose project named after it, and scripts/start.sh and scripts/stop.sh only reuse or stop what runs from their own checkout: another worktree'
 
 ### Model / provider routing
 
@@ -90,7 +94,7 @@ Score **78/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 83.5 |
-| momentum | 55.7 |
+| momentum | 52.7 |
 | maintenance | 100.0 |
 | documentation | 78.0 |
 | accessibility | 36.0 |

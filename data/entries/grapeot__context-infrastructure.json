@@ -8,7 +8,7 @@
   "homepage": "",
   "stars": 892,
   "forks": 200,
-  "open_issues": 3,
+  "open_issues": 2,
   "language": "Python",
   "license": "",
   "topics": [],
@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 268,
-  "days_since_push": 14,
+  "age_days": 269,
+  "days_since_push": 16,
   "health_score": 49,
   "health_components": {
     "popularity": 59.0,
@@ -33,7 +33,7 @@
     "stars_gained": 7,
     "days_span": 5,
     "stars_per_day": 1.4,
-    "lifetime_stars_per_day": 3.33,
+    "lifetime_stars_per_day": 3.32,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -105,7 +105,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:57:55+00:00",
+  "fetched_at": "2026-12-10T19:43:20+00:00",
   "categories": [
     "billing-3"
   ],

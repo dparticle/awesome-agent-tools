@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,680 |
-| Star velocity | 12.8/day (history basis, 5d span) |
+| Stars | 5,688 |
+| Star velocity | 11.2/day (history basis, 5d span) |
 | Health score | 65/100 |
 | Documentation | 59/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-01-30 |
-| Last push | 2026-12-09 (0 days ago) |
-| Analyzed README | 14,312 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-10 (0 days ago) |
+| Analyzed README | 14,504 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [getpaseo/paseo](https://github.com/getpaseo/paseo)** — Superseded by getpaseo/paseo: covers 100% of capabilities (9/9).
 
@@ -63,7 +63,7 @@
 - **Difficulty:** 🟢 Turnkey (friction score 18/100)
 - **Out of the box:** yes
 - **Non-programmer friendly:** yes
-- **Quickest install:** `npm install -g agent-device@latest`
+- **Quickest install:** `npm install -g agent-device@nightly-0.22`
 
 **Signals that make it easy:** global npm install
 
@@ -90,7 +90,7 @@ Score **59/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 75.1 |
-| momentum | 10.7 |
+| momentum | 9.3 |
 | maintenance | 100.0 |
 | documentation | 59.0 |
 | accessibility | 100.0 |

@@ -6,9 +6,9 @@
   "url": "https://github.com/duriantaco/skylos",
   "description": "Free, open-source (Apache-2.0) CLI and PR gate that checks what AI coding agents changed before merge: deleted or skipped tests, packages that don't exist, security bugs, secrets, vulnerable dependencies, quality regressions and dead code. Runs locally, no account. Depth varies by language and check: see the docs.",
   "homepage": "https://skylos.dev/",
-  "stars": 962,
-  "forks": 76,
-  "open_issues": 3,
+  "stars": 963,
+  "forks": 77,
+  "open_issues": 2,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,12 +34,12 @@
     "typescript"
   ],
   "created_at": "2025-04-28T14:41:35Z",
-  "updated_at": "2026-12-04T19:07:57Z",
-  "pushed_at": "2026-12-09T14:07:41Z",
+  "updated_at": "2026-12-09T20:04:22Z",
+  "pushed_at": "2026-12-10T13:10:33Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 590,
+  "age_days": 591,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
@@ -166,18 +166,84 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:57:53+00:00",
+  "fetched_at": "2026-12-10T19:43:18+00:00",
   "categories": [
-    "billing-3",
-    "desktop-ui",
+    "mcp",
+    "notifications",
     "teams-self-hosting"
   ],
-  "primary_category": "billing-3",
+  "primary_category": "teams-self-hosting",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (8/8).",
+    "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (8/8)。",
+    "superseded_by": "rohitg00/agentmemory",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "duriantaco/skylos",
+      "challenger": "rohitg00/agentmemory",
+      "incumbent_name": "duriantaco/skylos",
+      "challenger_name": "rohitg00/agentmemory",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "billing-metering",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "notifications",
+        "security-isolation",
+        "self-hosted"
+      ],
+      "star_ratio": 32.049,
+      "momentum_ratio": 91.0,
+      "setup_delta": -8,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (8/8)",
+        "32.05x the stars (30,863 vs 963)",
+        "91.00x the star velocity (18.2/day vs 0.2/day)",
+        "no harder to set up (41 vs 49 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "notifications",
+          "security-isolation",
+          "self-hosted"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "team-collaboration"
+        ],
+        "incumbent_health": 56,
+        "challenger_health": 68,
+        "incumbent_setup_score": 49,
+        "challenger_setup_score": 41
+      }
+    }
   }
 }

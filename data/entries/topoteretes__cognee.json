@@ -4,11 +4,11 @@
   "name": "cognee",
   "owner": "topoteretes",
   "url": "https://github.com/topoteretes/cognee",
-  "description": "Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free",
+  "description": "Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free",
   "homepage": "https://www.cognee.ai",
-  "stars": 33903,
-  "forks": 3614,
-  "open_issues": 589,
+  "stars": 33931,
+  "forks": 3619,
+  "open_issues": 596,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -33,49 +33,52 @@
     "vector-database"
   ],
   "created_at": "2023-08-16T16:16:33Z",
-  "updated_at": "2026-12-09T15:32:50Z",
-  "pushed_at": "2026-12-09T17:54:57Z",
+  "updated_at": "2026-12-10T19:00:42Z",
+  "pushed_at": "2026-12-10T17:24:32Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1211,
+  "age_days": 1212,
   "days_since_push": 0,
   "health_score": 66,
   "health_components": {
     "popularity": 90.6,
-    "momentum": 12.2,
+    "momentum": 13.2,
     "maintenance": 100.0,
-    "documentation": 67.0,
-    "accessibility": 60.0
+    "documentation": 68.0,
+    "accessibility": 51.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 73,
+    "stars_gained": 79,
     "days_span": 5,
-    "stars_per_day": 14.6,
+    "stars_per_day": 15.8,
     "lifetime_stars_per_day": 28.0,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "topoteretes/cognee",
-    "readme_chars": 18422,
+    "readme_chars": 20303,
     "capabilities": [
       "model-routing",
+      "api-gateway",
       "memory-context",
       "mcp-support",
       "self-hosted",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "model-routing": "natively, create a .env file using our template.",
+      "model-routing": "ds .env on import, from the working directory or any parent.",
+      "api-gateway": "ds .env on import, from the working directory or any parent.",
       "memory-context": "ion, conversations, tickets, code, and agent work into shared memory.",
-      "mcp-support": "gins, and source connectors.",
+      "mcp-support": "— remember, recall, forget, and improve:",
       "self-hosted": "",
       "cross-agent-support": "Mentions Claude Code, Cline, Codex, Cursor"
     },
     "capability_hits": {
       "model-routing": 1,
+      "api-gateway": 1,
       "memory-context": 5,
       "mcp-support": 3,
       "self-hosted": 1,
@@ -83,19 +86,18 @@
     },
     "friction": {
       "level": "moderate",
-      "score": 40,
+      "score": 49,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
-        "pip install",
-        "native installer / package"
+        "pip install"
       ],
       "hard_signals": [
         "docker run"
       ],
       "config_signals": [
+        "API key configuration",
         "config.json/yaml/toml",
-        "OAuth login flow",
         "database dependency",
         "server/reverse-proxy setup"
       ],
@@ -103,10 +105,10 @@
       "platforms": [
         "Linux"
       ],
-      "note_en": "Some setup. install via pip install, native installer / package; needs docker run; configure config.json/yaml/toml, OAuth login flow",
-      "note_zh": "需要一些配置。可通过 pip install、native installer / package 安装；需要 docker run；需配置 config.json/yaml/toml、OAuth login flow"
+      "note_en": "Some setup. install via pip install; needs docker run; configure API key configuration, config.json/yaml/toml",
+      "note_zh": "需要一些配置。可通过 pip install 安装；需要 docker run；需配置 API key configuration、config.json/yaml/toml"
     },
-    "doc_score": 67,
+    "doc_score": 68,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -118,7 +120,8 @@
       "mentions licensing",
       "links to dedicated docs",
       "reports benchmarks",
-      "explains architecture"
+      "explains architecture",
+      "long, detailed README"
     ],
     "agents": [
       "Claude Code",
@@ -126,7 +129,7 @@
       "Cursor",
       "Cline / Roo"
     ],
-    "summary_en": "We rely on free small models that use your CPU.",
+    "summary_en": "No key?",
     "summary_zh": "",
     "install_hint": "docker run --rm -it -p 8000:8000 \\",
     "source": "raw:HEAD/README.md",
@@ -134,12 +137,13 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.683
+      "external_link_ratio": 1.576
     },
     "highlights": [
-      "v1.6.0 — Keyless workflows & pipeline reliability (September 18, 2026): build and search text memory with local models and no cloud LLM key; LLM-dependent improvement stages skip when no LL…",
-      "Run the prebuilt API with Docker Compose or use the deployment templates.",
-      "Run with local Ollama models, including a local embedding model."
+      "v1.6.11 — Retrieval & connector improvements (November 26, 2026): Granola connector, BROAD retrieval off the event loop, local embeddings default to pplx-embed-v1-0.6b, robust text-encoding…",
+      "v1.6.10 — Reliability & observability (November 18, 2026): bounded Postgres per-dataset connection pools, LLM call capture of nested calls with caller metadata, stricter chunk validation.",
+      "v1.6.12 — Storage backends & integration reliability (December 4, 2026): Azure Blob Storage backend, safer Postgres graph migrations, more reliable Slack and Asana connectors.",
+      "v1.6.0 — Keyless workflows (September 18, 2026): build and search text memory with local models and no cloud LLM key; LLM-dependent improvement stages skip when no LLM is configured."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -150,8 +154,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:57:22+00:00",
+  "fetched_at": "2026-12-10T19:42:58+00:00",
   "categories": [
+    "desktop-ui",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",

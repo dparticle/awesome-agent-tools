@@ -6,9 +6,9 @@
   "url": "https://github.com/qybaihe/bla",
   "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
   "homepage": "https://bla.tools",
-  "stars": 8571,
-  "forks": 1024,
-  "open_issues": 6,
+  "stars": 8644,
+  "forks": 1034,
+  "open_issues": 9,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -33,33 +33,33 @@
     "webassembly"
   ],
   "created_at": "2026-10-25T05:25:45Z",
-  "updated_at": "2026-12-09T17:09:03Z",
-  "pushed_at": "2026-12-09T14:23:18Z",
+  "updated_at": "2026-12-10T19:29:27Z",
+  "pushed_at": "2026-12-10T14:49:32Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 45,
+  "age_days": 46,
   "days_since_push": 0,
-  "health_score": 87,
+  "health_score": 77,
   "health_components": {
     "popularity": 78.7,
-    "momentum": 100.0,
+    "momentum": 58.5,
     "maintenance": 100.0,
     "documentation": 81.0,
     "accessibility": 65.0
   },
-  "tier": "flagship",
+  "tier": "recommended",
   "momentum": {
-    "stars_gained": 837,
+    "stars_gained": 351,
     "days_span": 5,
-    "stars_per_day": 167.4,
-    "lifetime_stars_per_day": 190.47,
+    "stars_per_day": 70.2,
+    "lifetime_stars_per_day": 187.91,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "qybaihe/bla",
-    "readme_chars": 37436,
+    "readme_chars": 37443,
     "capabilities": [
       "multi-account-switching",
       "multi-agent-orchestration",
@@ -131,7 +131,7 @@
     "agents": [],
     "summary_en": "English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Türkçe · Русский · Tiếng Việt · ไทย · Deutsch · Español · Français · Українська · Polski · Português (Brasil) · العربية · فارسی · Bahasa Indonesia · Italiano · Ελληνικά · മലയാളം · Roman Urdu · Română",
     "summary_zh": "",
-    "install_hint": "npx -y bla-agents@3.9.1 harden . --dry-run",
+    "install_hint": "npx -y bla-agents@3.10.1 harden . --dry-run",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
@@ -153,12 +153,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:56:56+00:00",
+  "fetched_at": "2026-12-10T19:42:42+00:00",
   "categories": [
-    "desktop-ui",
-    "failover"
+    "failover",
+    "failover-2",
+    "mcp"
   ],
-  "primary_category": "failover",
+  "primary_category": "mcp",
   "lifecycle": {
     "state": "active",
     "note_en": "",

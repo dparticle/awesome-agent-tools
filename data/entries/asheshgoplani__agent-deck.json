@@ -6,9 +6,9 @@
   "url": "https://github.com/asheshgoplani/agent-deck",
   "description": "Terminal session manager for AI coding agents. One TUI for Claude, Gemini, OpenCode, Codex, and more.",
   "homepage": "https://discord.gg/e4xSs6NBN8",
-  "stars": 1381,
+  "stars": 1383,
   "forks": 247,
-  "open_issues": 48,
+  "open_issues": 73,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -32,26 +32,26 @@
     "tui"
   ],
   "created_at": "2025-12-03T17:08:12Z",
-  "updated_at": "2026-12-09T13:04:02Z",
-  "pushed_at": "2026-12-09T16:58:56Z",
+  "updated_at": "2026-12-10T14:02:39Z",
+  "pushed_at": "2026-12-10T17:55:57Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 371,
+  "age_days": 372,
   "days_since_push": 0,
   "health_score": 60,
   "health_components": {
     "popularity": 62.8,
-    "momentum": 5.2,
+    "momentum": 4.2,
     "maintenance": 100.0,
     "documentation": 60.0,
     "accessibility": 100.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 31,
+    "stars_gained": 25,
     "days_span": 5,
-    "stars_per_day": 6.2,
+    "stars_per_day": 5.0,
     "lifetime_stars_per_day": 3.72,
     "basis": "history",
     "is_fast_riser": true
@@ -154,9 +154,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:57:43+00:00",
+  "fetched_at": "2026-12-10T19:43:12+00:00",
   "categories": [
-    "desktop-ui",
+    "failover",
+    "mcp",
     "mobile"
   ],
   "primary_category": "mobile",

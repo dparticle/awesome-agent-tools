@@ -6,9 +6,9 @@
   "url": "https://github.com/yc-software/qm",
   "description": "Multiplayer agent harness for teams",
   "homepage": "https://labs.ycombinator.com/qm",
-  "stars": 16559,
-  "forks": 2049,
-  "open_issues": 1190,
+  "stars": 16588,
+  "forks": 2052,
+  "open_issues": 1223,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -18,126 +18,119 @@
     "qm"
   ],
   "created_at": "2026-07-29T20:03:08Z",
-  "updated_at": "2026-12-09T14:53:35Z",
-  "pushed_at": "2026-12-09T17:55:05Z",
+  "updated_at": "2026-12-10T19:30:40Z",
+  "pushed_at": "2026-12-10T19:33:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 132,
+  "age_days": 133,
   "days_since_push": 0,
   "health_score": 69,
   "health_components": {
     "popularity": 84.4,
-    "momentum": 57.3,
+    "momentum": 43.5,
     "maintenance": 100.0,
-    "documentation": 54.0,
-    "accessibility": 28.0
+    "documentation": 59.0,
+    "accessibility": 43.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 344,
+    "stars_gained": 261,
     "days_span": 5,
-    "stars_per_day": 68.8,
-    "lifetime_stars_per_day": 125.45,
+    "stars_per_day": 52.2,
+    "lifetime_stars_per_day": 124.72,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "yc-software/qm",
-    "readme_chars": 14295,
+    "readme_chars": 13425,
     "capabilities": [
       "worktree-isolation",
       "model-routing",
-      "session-persistence",
       "skills-plugins",
       "agent-runtime",
+      "mcp-support",
       "security-isolation",
-      "team-collaboration",
+      "self-hosted",
       "gui-desktop",
       "notifications",
       "cross-agent-support"
     ],
     "capability_evidence": {
       "worktree-isolation": "",
-      "model-routing": "n an existing repository: run tests, open PRs, monitor CI, check system logs",
-      "session-persistence": "e with an explicit surface command.",
-      "skills-plugins": "Create an organization-owned deployment repository that depends on @yc-software/qm: Render also needs --repo and --branch; see docs/getting-started.md. Initialization materializes a deployment skill for an agent and wal…",
-      "agent-runtime": "",
-      "security-isolation": "observe, or enforce, with securityScreen.classifier choosing the built-in",
-      "team-collaboration": "t agents are designed like personal assistants.",
-      "gui-desktop": "ests need one too: DATABASEURL= npm test creates a",
-      "notifications": "has its own scoped memory, files, keychain view, permissions,",
+      "model-routing": "ilt-in notebook, and a deployment can add its own compute as a sandbox provider.",
+      "skills-plugins": "d and publish custom internal apps scoped to selected people or capability links.",
+      "agent-runtime": "Render, or Fly.io: Initialize an empty private repo with qm init .",
+      "mcp-support": "ted people or capability links.",
+      "security-isolation": "",
+      "self-hosted": "A multiplayer agent harness for teams in Slack and on the web.",
+      "gui-desktop": "poses a small fixed tool surface including execute, which runs commands inside a scope's isolated sandbox.",
+      "notifications": "art · How it works · Security · Customize · Contribute · Docs",
       "cross-agent-support": "Mentions Claude Code, Codex, OpenCode"
     },
     "capability_hits": {
       "worktree-isolation": 1,
-      "model-routing": 2,
-      "session-persistence": 1,
-      "skills-plugins": 2,
+      "model-routing": 1,
+      "skills-plugins": 1,
       "agent-runtime": 2,
+      "mcp-support": 1,
       "security-isolation": 1,
-      "team-collaboration": 1,
-      "gui-desktop": 4,
+      "self-hosted": 2,
+      "gui-desktop": 1,
       "notifications": 2,
       "cross-agent-support": 3
     },
     "friction": {
-      "level": "high",
-      "score": 72,
+      "level": "moderate",
+      "score": 57,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [],
       "hard_signals": [
-        "git clone (build from source)",
         "npm install/build"
       ],
       "config_signals": [
-        "database dependency",
-        "database migration"
+        "environment variables",
+        "API key configuration",
+        "database dependency"
       ],
       "friendliness_signals": [],
       "platforms": [
         "Linux",
         "Web"
       ],
-      "note_en": "Involved setup. needs git clone (build from source), npm install/build; configure database dependency, database migration",
-      "note_zh": "配置较重。需要 git clone (build from source)、npm install/build；需配置 database dependency、database migration"
+      "note_en": "Some setup. needs npm install/build; configure environment variables, API key configuration",
+      "note_zh": "需要一些配置。需要 npm install/build；需配置 environment variables、API key configuration"
     },
-    "doc_score": 54,
+    "doc_score": 59,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
       "has section headings",
+      "has a quick-start section",
       "documents installation",
       "documents configuration",
       "has contribution guidance",
       "mentions licensing",
-      "links to dedicated docs",
-      "explains architecture"
+      "links to dedicated docs"
     ],
     "agents": [
       "Claude Code",
       "Codex",
       "OpenCode"
     ],
-    "summary_en": "A multiplayer agent harness for teams.",
+    "summary_en": "A multiplayer agent harness for teams in Slack and on the web.",
     "summary_zh": "",
     "install_hint": "npm install",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
-      "score": 1,
-      "signals": [
-        "bullet list of external links"
-      ],
-      "external_link_ratio": 0.839
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.894
     },
-    "highlights": [
-      "Shared skills. Skills are scope-owned and shareable by grant, with admin-gated",
-      "Background work. Crons, watches, and inbound webhooks work while you're away.",
-      "Admin control. Set org-level configuration, security and sharing postures. Choose which",
-      "Personal and shared scopes. People customize the agent to be theirs, and still"
-    ],
+    "highlights": [],
     "summary_zh_native": "",
     "highlights_zh": [],
     "chinese_readme": ""
@@ -147,18 +140,87 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:56:48+00:00",
+  "fetched_at": "2026-12-10T19:42:37+00:00",
   "categories": [
-    "desktop-ui",
     "failover",
+    "notifications",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (10/10).",
+    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (10/10)。",
+    "superseded_by": "affaan-m/ECC",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "yc-software/qm",
+      "challenger": "affaan-m/ecc",
+      "incumbent_name": "yc-software/qm",
+      "challenger_name": "affaan-m/ECC",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "model-routing",
+        "notifications",
+        "security-isolation",
+        "self-hosted",
+        "skills-plugins",
+        "worktree-isolation"
+      ],
+      "star_ratio": 19.339,
+      "momentum_ratio": 15.199,
+      "setup_delta": 0,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (10/10)",
+        "19.34x the stars (320,796 vs 16,588)",
+        "15.20x the star velocity (793.4/day vs 52.2/day)",
+        "no harder to set up (57 vs 57 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "model-routing",
+          "notifications",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "parallel-execution",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 69,
+        "challenger_health": 89,
+        "incumbent_setup_score": 57,
+        "challenger_setup_score": 57
+      }
+    }
   }
 }

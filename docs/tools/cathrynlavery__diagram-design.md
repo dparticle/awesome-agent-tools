@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 81,055 |
-| Star velocity | 470.6/day (history basis, 5d span) |
-| Health score | 91/100 |
-| Documentation | 68/100 |
+| Stars | 81,304 |
+| Star velocity | 381.2/day (history basis, 5d span) |
+| Health score | 92/100 |
+| Documentation | 73/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | HTML |
 | Created | 2026-04-16 |
-| Last push | 2026-12-09 (0 days ago) |
-| Analyzed README | 64,732 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-10 (0 days ago) |
+| Analyzed README | 66,018 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -65,7 +65,7 @@
 
 ## Documentation quality
 
-Score **68/100**, based on these detected signals:
+Score **73/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -73,6 +73,7 @@ Score **68/100**, based on these detected signals:
 - has a quick-start section
 - documents installation
 - documents configuration
+- has troubleshooting/FAQ
 - has contribution guidance
 - mentions licensing
 - documents changes
@@ -86,7 +87,7 @@ Score **68/100**, based on these detected signals:
 | popularity | 98.2 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 68.0 |
+| documentation | 73.0 |
 | accessibility | 73.0 |
 
 ---

@@ -6,9 +6,9 @@
   "url": "https://github.com/sandbox-quantum/switch",
   "description": "Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Bring Claude Code, Codex, Gemini (Antigravity), Cursor, GitHub Copilot or your own agent on any model, and connect them to GitHub, Jira, Notion, Linear, Google Workspace and more. Self-hosted multi-agent orchestration with MCP.",
   "homepage": "https://www.switchagents.ai",
-  "stars": 5292,
-  "forks": 431,
-  "open_issues": 589,
+  "stars": 5311,
+  "forks": 433,
+  "open_issues": 602,
   "language": "Python",
   "license": "NOASSERTION",
   "topics": [
@@ -34,27 +34,27 @@
     "telegram"
   ],
   "created_at": "2026-07-16T09:52:46Z",
-  "updated_at": "2026-12-09T17:33:48Z",
-  "pushed_at": "2026-12-09T17:41:35Z",
+  "updated_at": "2026-12-10T19:09:57Z",
+  "pushed_at": "2026-12-10T19:37:39Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 146,
+  "age_days": 147,
   "days_since_push": 0,
   "health_score": 68,
   "health_components": {
     "popularity": 74.5,
-    "momentum": 31.2,
+    "momentum": 28.0,
     "maintenance": 100.0,
     "documentation": 54.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 187,
+    "stars_gained": 168,
     "days_span": 5,
-    "stars_per_day": 37.4,
-    "lifetime_stars_per_day": 36.25,
+    "stars_per_day": 33.6,
+    "lifetime_stars_per_day": 36.13,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -149,9 +149,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:57:02+00:00",
+  "fetched_at": "2026-12-10T19:42:46+00:00",
   "categories": [
-    "desktop-ui",
+    "failover",
+    "mcp",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",
@@ -178,14 +179,14 @@
         "self-hosted",
         "usage-analytics"
       ],
-      "star_ratio": 2.6,
-      "momentum_ratio": 2.337,
+      "star_ratio": 2.654,
+      "momentum_ratio": 4.357,
       "setup_delta": 4,
-      "dominance": 0.853,
+      "dominance": 0.935,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "2.60x the stars (13,761 vs 5,292)",
-        "2.34x the star velocity (87.4/day vs 37.4/day)",
+        "2.65x the stars (14,096 vs 5,311)",
+        "4.36x the star velocity (146.4/day vs 33.6/day)",
         "slightly heavier setup (+4 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -213,7 +214,7 @@
           "usage-analytics"
         ],
         "incumbent_health": 68,
-        "challenger_health": 80,
+        "challenger_health": 86,
         "incumbent_setup_score": 16,
         "challenger_setup_score": 20
       }

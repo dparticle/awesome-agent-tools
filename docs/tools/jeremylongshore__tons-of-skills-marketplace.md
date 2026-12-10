@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,987 |
-| Star velocity | 4.0/day (history basis, 5d span) |
+| Stars | 2,990 |
+| Star velocity | 3.4/day (history basis, 5d span) |
 | Health score | 55/100 |
 | Documentation | 41/100 |
 | Tier | 🔹 Notable |
@@ -21,12 +21,10 @@
 | License | MIT |
 | Language | Python |
 | Created | 2025-10-10 |
-| Last push | 2026-12-09 (0 days ago) |
-| Analyzed README | 13,839 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-10 (0 days ago) |
+| Analyzed README | 13,959 chars from `raw:HEAD/README.md` |
 
 ## What it solves
-
-### Multi-agent orchestration
 
 ### Skills & plugins
 
@@ -59,7 +57,7 @@ Score **41/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 69.5 |
-| momentum | 3.3 |
+| momentum | 2.8 |
 | maintenance | 100.0 |
 | documentation | 41.0 |
 | accessibility | 71.0 |

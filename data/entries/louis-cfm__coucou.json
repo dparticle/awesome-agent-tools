@@ -6,9 +6,9 @@
   "url": "https://github.com/Louis-CFM/coucou",
   "description": "A tiny friend in your Mac's notch and on your iPhone that keeps an eye on your AI coding agents: Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more. Approve from the notch or your Lock Screen. Remembers your Claude sessions, and Mochis, small agents, work on your repos.",
   "homepage": "https://louis-cfm.github.io/coucou/",
-  "stars": 7633,
-  "forks": 1266,
-  "open_issues": 496,
+  "stars": 7646,
+  "forks": 1268,
+  "open_issues": 501,
   "language": "Swift",
   "license": "MIT",
   "topics": [
@@ -34,38 +34,39 @@
     "windows"
   ],
   "created_at": "2026-09-27T21:54:12Z",
-  "updated_at": "2026-12-09T16:05:41Z",
-  "pushed_at": "2026-12-09T08:54:13Z",
+  "updated_at": "2026-12-10T17:55:06Z",
+  "pushed_at": "2026-12-10T17:41:11Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 72,
+  "age_days": 73,
   "days_since_push": 0,
   "health_score": 65,
   "health_components": {
     "popularity": 77.7,
-    "momentum": 10.5,
+    "momentum": 10.2,
     "maintenance": 100.0,
     "documentation": 67.0,
     "accessibility": 80.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 63,
+    "stars_gained": 61,
     "days_span": 5,
-    "stars_per_day": 12.6,
-    "lifetime_stars_per_day": 106.01,
+    "stars_per_day": 12.2,
+    "lifetime_stars_per_day": 104.74,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "Louis-CFM/coucou",
-    "readme_chars": 64779,
+    "readme_chars": 66069,
     "capabilities": [
       "auto-failover",
       "remote-control",
       "mobile-access",
       "model-routing",
+      "memory-context",
       "agent-runtime",
       "security-isolation",
       "gui-desktop",
@@ -78,6 +79,7 @@
       "remote-control": "too? That's Botan: the founders list is open.",
       "mobile-access": "ries, no hook files, no recap history.",
       "model-routing": "open the exact terminal window of a session (macOS).",
+      "memory-context": "",
       "agent-runtime": "",
       "security-isolation": "See what Claude is editing, live in the notch: each file modification shows the file name and +N −M counts in the ticker, tap to read the full diff",
       "gui-desktop": "Coucou on the iPhone, allow notifications, and start a Claude Code session on the Mac.",
@@ -90,6 +92,7 @@
       "remote-control": 2,
       "mobile-access": 4,
       "model-routing": 1,
+      "memory-context": 1,
       "agent-runtime": 1,
       "security-isolation": 4,
       "gui-desktop": 11,
@@ -161,7 +164,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.883
+      "external_link_ratio": 1.937
     },
     "highlights": [
       "📋 Declare the tools you use — open Settings → Active pills and pick your main workspace tool (VS Code, Cursor, Codex or Antigravity), then toggle up to 4 more: Gemini CLI, Anthropic, Google…",
@@ -178,11 +181,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:56:58+00:00",
+  "fetched_at": "2026-12-10T19:42:43+00:00",
   "categories": [
-    "desktop-ui",
     "failover-3",
-    "mobile"
+    "mobile",
+    "notifications"
   ],
   "primary_category": "mobile",
   "lifecycle": {

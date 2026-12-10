@@ -6,7 +6,7 @@
   "url": "https://github.com/skyelan1999/aide",
   "description": "aide, AI+IDE. Self-hosted AI workspace for developers and engineers. Bring your own models, work with local or SSH projects, and automate coding and project workflows with AI agents, plugins, skills, and MCP. Keep your files, tools, and reviewable changes in one place.",
   "homepage": "https://skyelan1999.github.io/aide/",
-  "stars": 526,
+  "stars": 529,
   "forks": 3,
   "open_issues": 8,
   "language": "Go",
@@ -25,53 +25,56 @@
     "workflow-automation"
   ],
   "created_at": "2026-09-23T11:56:05Z",
-  "updated_at": "2026-12-09T17:51:40Z",
-  "pushed_at": "2026-12-09T02:55:51Z",
+  "updated_at": "2026-12-10T15:11:34Z",
+  "pushed_at": "2026-12-10T06:09:31Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 77,
+  "age_days": 78,
   "days_since_push": 0,
-  "health_score": 54,
+  "health_score": 53,
   "health_components": {
-    "popularity": 54.4,
-    "momentum": 16.7,
+    "popularity": 54.5,
+    "momentum": 14.0,
     "maintenance": 100.0,
     "documentation": 58.0,
     "accessibility": 43.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 100,
+    "stars_gained": 84,
     "days_span": 5,
-    "stars_per_day": 20.0,
-    "lifetime_stars_per_day": 6.83,
+    "stars_per_day": 16.8,
+    "lifetime_stars_per_day": 6.78,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "skyelan1999/aide",
-    "readme_chars": 4433,
+    "readme_chars": 4555,
     "capabilities": [
       "worktree-isolation",
       "skills-plugins",
       "security-isolation",
       "self-hosted",
-      "team-collaboration"
+      "team-collaboration",
+      "cross-agent-support"
     ],
     "capability_evidence": {
-      "worktree-isolation": "",
+      "worktree-isolation": "用插件扩展专业能力；开发者从 AGENTS.md 和开发流程进入。",
       "skills-plugins": "文件与资料 本地与 SSH/SFTP 工作区、引用的可见/只读/可写控制、Markdown 编辑与历史、可解析文档和图片附件",
       "security-isolation": "### AI + IDE：把项目、模型、工具与执行过程放进同一个工作台。",
       "self-hosted": "",
-      "team-collaboration": ""
+      "team-collaboration": "",
+      "cross-agent-support": "Mentions Claude Code, Codex"
     },
     "capability_hits": {
       "worktree-isolation": 1,
       "skills-plugins": 1,
       "security-isolation": 2,
       "self-hosted": 1,
-      "team-collaboration": 1
+      "team-collaboration": 1,
+      "cross-agent-support": 2
     },
     "friction": {
       "level": "moderate",
@@ -106,7 +109,10 @@
       "has a Chinese translation",
       "explains architecture"
     ],
-    "agents": [],
+    "agents": [
+      "Claude Code",
+      "Codex"
+    ],
     "summary_en": "aide.",
     "summary_zh": "",
     "install_hint": "",
@@ -115,7 +121,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.353
+      "external_link_ratio": 1.317
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -127,46 +133,48 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:58:09+00:00",
+  "fetched_at": "2026-12-10T19:43:29+00:00",
   "categories": [
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "HKUDS/DeepTutor",
+    "note_en": "Superseded by paperclipai/paperclip: covers 100% of capabilities (6/6).",
+    "note_zh": "已被 paperclipai/paperclip 取代：covers 100% of capabilities (6/6)。",
+    "superseded_by": "paperclipai/paperclip",
     "challenger": "",
     "supersede": {
       "incumbent": "skyelan1999/aide",
-      "challenger": "hkuds/deeptutor",
+      "challenger": "paperclipai/paperclip",
       "incumbent_name": "skyelan1999/aide",
-      "challenger_name": "HKUDS/DeepTutor",
+      "challenger_name": "paperclipai/paperclip",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
       "coverage": 1.0,
       "covered": [
+        "cross-agent-support",
         "security-isolation",
         "self-hosted",
         "skills-plugins",
         "team-collaboration",
         "worktree-isolation"
       ],
-      "star_ratio": 126.644,
-      "momentum_ratio": 11.43,
-      "setup_delta": -9,
+      "star_ratio": 228.563,
+      "momentum_ratio": 15.19,
+      "setup_delta": -12,
       "dominance": 1.0,
       "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "126.64x the stars (66,615 vs 526)",
-        "11.43x the star velocity (228.6/day vs 20.0/day)",
-        "no harder to set up (48 vs 57 friction)"
+        "covers 100% of capabilities (6/6)",
+        "228.56x the stars (120,910 vs 529)",
+        "15.19x the star velocity (255.2/day vs 16.8/day)",
+        "no harder to set up (45 vs 57 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
         "incumbent_capabilities": [
+          "cross-agent-support",
           "security-isolation",
           "self-hosted",
           "skills-plugins",
@@ -175,15 +183,15 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "auto-failover",
-          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
+          "mobile-access",
           "model-routing",
-          "multi-account-switching",
           "multi-agent-orchestration",
+          "notifications",
+          "remote-control",
           "security-isolation",
           "self-hosted",
           "session-persistence",
@@ -192,10 +200,10 @@
           "usage-analytics",
           "worktree-isolation"
         ],
-        "incumbent_health": 54,
-        "challenger_health": 90,
+        "incumbent_health": 53,
+        "challenger_health": 89,
         "incumbent_setup_score": 57,
-        "challenger_setup_score": 48
+        "challenger_setup_score": 45
       }
     }
   }

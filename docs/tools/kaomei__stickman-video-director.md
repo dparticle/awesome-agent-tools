@@ -12,19 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 10,839 |
-| Star velocity | 206.6/day (history basis, 5d span) |
+| Stars | 11,087 |
+| Star velocity | 217.8/day (history basis, 5d span) |
 | Health score | 88/100 |
 | Documentation | 73/100 |
 | Tier | 🏆 Flagship |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
-| Language | JavaScript |
+| Language | Python |
 | Created | 2026-08-03 |
-| Last push | 2026-12-09 (0 days ago) |
-| Analyzed README | 63,171 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** — Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (7/7).
+| Last push | 2026-12-10 (0 days ago) |
+| Analyzed README | 68,673 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -56,11 +54,13 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 23/100)
+- **Difficulty:** 🟢 Easy (friction score 29/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** yes
 
-*Easy. GUI application*
+**Configuration required:** environment variables
+
+*Easy. configure environment variables; GUI application*
 
 ## Documentation quality
 
@@ -83,11 +83,11 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 80.7 |
+| popularity | 80.9 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 73.0 |
-| accessibility | 85.0 |
+| accessibility | 79.0 |
 
 ---
 

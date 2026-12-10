@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 10,104 |
-| Star velocity | 108.0/day (history basis, 5d span) |
-| Health score | 81/100 |
+| Stars | 10,239 |
+| Star velocity | 112.8/day (history basis, 5d span) |
+| Health score | 82/100 |
 | Documentation | 34/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Rust |
 | Created | 2026-07-17 |
-| Last push | 2026-12-09 (0 days ago) |
-| Analyzed README | 6,997 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-10 (0 days ago) |
+| Analyzed README | 7,017 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)** — Superseded by milind-soni/OpenMausBot: covers 100% of capabilities (4/4).
 
@@ -69,8 +69,8 @@ Score **34/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 80.1 |
-| momentum | 90.0 |
+| popularity | 80.2 |
+| momentum | 94.0 |
 | maintenance | 100.0 |
 | documentation | 34.0 |
 | accessibility | 100.0 |

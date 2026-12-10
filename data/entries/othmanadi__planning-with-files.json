@@ -6,9 +6,9 @@
   "url": "https://github.com/OthmanAdi/planning-with-files",
   "description": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx skills. Codex, Cursor, OpenCode, 60+ agents.",
   "homepage": "https://planningwithfiles.tech/",
-  "stars": 28456,
-  "forks": 2348,
-  "open_issues": 13,
+  "stars": 28473,
+  "forks": 2353,
+  "open_issues": 12,
   "language": "Shell",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "session-recovery"
   ],
   "created_at": "2026-01-03T07:37:28Z",
-  "updated_at": "2026-12-09T16:26:56Z",
-  "pushed_at": "2026-12-08T18:59:20Z",
+  "updated_at": "2026-12-10T17:26:04Z",
+  "pushed_at": "2026-12-09T19:55:25Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 340,
+  "age_days": 341,
   "days_since_push": 0,
-  "health_score": 69,
+  "health_score": 70,
   "health_components": {
     "popularity": 89.1,
-    "momentum": 17.0,
+    "momentum": 17.3,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 73.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 102,
+    "stars_gained": 104,
     "days_span": 5,
-    "stars_per_day": 20.4,
-    "lifetime_stars_per_day": 83.69,
+    "stars_per_day": 20.8,
+    "lifetime_stars_per_day": 83.5,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "OthmanAdi/planning-with-files",
-    "readme_chars": 116964,
+    "readme_chars": 117154,
     "capabilities": [
       "multi-agent-orchestration",
       "parallel-execution",
@@ -176,9 +176,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-09T17:57:24+00:00",
+  "fetched_at": "2026-12-10T19:42:59+00:00",
   "categories": [
-    "failover",
+    "failover-2",
     "parallelism",
     "sessions-memory"
   ],
