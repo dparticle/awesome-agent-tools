@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,688 |
-| Star velocity | 11.2/day (history basis, 5d span) |
+| Stars | 5,703 |
+| Star velocity | 11.8/day (history basis, 5d span) |
 | Health score | 65/100 |
-| Documentation | 59/100 |
+| Documentation | 60/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-01-30 |
-| Last push | 2026-12-10 (0 days ago) |
-| Analyzed README | 14,504 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-11 (0 days ago) |
+| Analyzed README | 16,180 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [getpaseo/paseo](https://github.com/getpaseo/paseo)** — Superseded by getpaseo/paseo: covers 100% of capabilities (9/9).
 
@@ -60,7 +60,7 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 18/100)
+- **Difficulty:** 🟢 Easy (friction score 24/100)
 - **Out of the box:** yes
 - **Non-programmer friendly:** yes
 - **Quickest install:** `npm install -g agent-device@nightly-0.22`
@@ -69,11 +69,13 @@
 
 **Signals that add work:** npm install/build
 
-*Turnkey. install via global npm install; needs npm install/build; GUI application*
+**Configuration required:** API key configuration
+
+*Easy. install via global npm install; needs npm install/build; configure API key configuration; GUI application*
 
 ## Documentation quality
 
-Score **59/100**, based on these detected signals:
+Score **60/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -90,10 +92,10 @@ Score **59/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 75.1 |
-| momentum | 9.3 |
+| momentum | 9.8 |
 | maintenance | 100.0 |
-| documentation | 59.0 |
-| accessibility | 100.0 |
+| documentation | 60.0 |
+| accessibility | 96.0 |
 
 ---
 

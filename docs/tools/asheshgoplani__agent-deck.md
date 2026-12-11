@@ -2,7 +2,7 @@
 
 # asheshgoplani/agent-deck
 
-> Agent Deck runs all your AI coding agents (Claude Code, Codex, Gemini CLI, Antigravity CLI, OpenCode and more) in one terminal and shows which ones are working, waiting, or done.
+> Run many AI agent harnesses side by side, jump between them, and hand work from one to another.
 
 [Repository](https://github.com/asheshgoplani/agent-deck) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,66 +12,68 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,383 |
-| Star velocity | 5.0/day (history basis, 5d span) |
+| Stars | 1,387 |
+| Star velocity | 4.6/day (history basis, 5d span) |
 | Health score | 60/100 |
-| Documentation | 60/100 |
+| Documentation | 61/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Go |
 | Created | 2025-12-03 |
-| Last push | 2026-12-10 (0 days ago) |
-| Analyzed README | 5,448 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-11 (0 days ago) |
+| Analyzed README | 8,353 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Remote control
 
-> groups and config: MCP and skills managers, groups, accounts, search, status, forking, archive, feedback
-
 ### Mobile access
 
-> groups and config: MCP and skills managers, groups, accounts, search, status, forking, archive, feedback
+### Multi-agent orchestration
+
+> and hand work from one to another.
 
 ### Workspace isolation
 
-> very guide and reference in one list
+> o report a vulnerability, follow SECURITY.md.
 
 ### Usage analytics
 
-> search, status, forking, archive, feedback
+> ups, search, forking, archive
 
-### Session persistence
+### Skills & plugins
 
-> ways to install, updates, uninstall and shell completion: Install and update.
-
-### Agent runtime
+> urity before you open the web UI beyond 127.0.0.1.
 
 ### MCP support
 
+> gent-deck remote add puts an SSH host's sessions next to your local ones; agent-deck web serves them all in a browser, with an optional phone layout.
+
 ### GUI / desktop app
 
-> sandboxes: git worktrees, Docker sandbox
+> i, Pi and more, each in its own tmux session, all in one list.
 
 ### Cross-agent support
 
-> Mentions Claude Code, Codex, Gemini CLI, OpenCode
+> Mentions Claude Code, Codex, Copilot, Crush
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 7/100)
+- **Difficulty:** 🟢 Turnkey (friction score 4/100)
 - **Out of the box:** yes
 - **Non-programmer friendly:** no
 - **Quickest install:** `curl -fsSL https://raw.githubusercontent.com/asheshgoplani/agent-deck/main/install.sh | bash`
 
-**Signals that make it easy:** Homebrew install, curl | sh installer
+**Signals that make it easy:** Homebrew install, go install, curl | sh installer
 
-*Turnkey. install via Homebrew install, curl | sh installer*
+**Configuration required:** server/reverse-proxy setup
+
+*Turnkey. install via Homebrew install, go install; configure server/reverse-proxy setup*
 
 ## Documentation quality
 
-Score **60/100**, based on these detected signals:
+Score **61/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -89,9 +91,9 @@ Score **60/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 62.8 |
-| momentum | 4.2 |
+| momentum | 3.8 |
 | maintenance | 100.0 |
-| documentation | 60.0 |
+| documentation | 61.0 |
 | accessibility | 100.0 |
 
 ---

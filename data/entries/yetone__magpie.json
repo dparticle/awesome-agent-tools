@@ -6,9 +6,9 @@
   "url": "https://github.com/yetone/magpie",
   "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
   "homepage": "https://usemagpie.ai",
-  "stars": 47592,
-  "forks": 4451,
-  "open_issues": 6570,
+  "stars": 47904,
+  "forks": 4482,
+  "open_issues": 6691,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -29,12 +29,12 @@
     "windows"
   ],
   "created_at": "2026-09-23T16:22:35Z",
-  "updated_at": "2026-12-10T19:39:18Z",
-  "pushed_at": "2026-12-10T19:35:40Z",
+  "updated_at": "2026-12-11T20:38:05Z",
+  "pushed_at": "2026-12-11T20:45:37Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 78,
+  "age_days": 79,
   "days_since_push": 0,
   "health_score": 92,
   "health_components": {
@@ -46,16 +46,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1693,
+    "stars_gained": 1778,
     "days_span": 5,
-    "stars_per_day": 338.6,
-    "lifetime_stars_per_day": 610.15,
+    "stars_per_day": 355.6,
+    "lifetime_stars_per_day": 606.38,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "yetone/magpie",
-    "readme_chars": 26152,
+    "readme_chars": 26162,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -148,7 +148,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.415
+      "external_link_ratio": 1.414
     },
     "highlights": [
       "WSL: on Windows, agents inside WSL distros are wired too, and their sessions counted.",
@@ -168,7 +168,7 @@
     "seed_reason": "One place for every agent's model; pools accounts and reroutes models.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-10T19:42:31+00:00",
+  "fetched_at": "2026-12-11T20:52:53+00:00",
   "categories": [
     "billing",
     "desktop-ui",

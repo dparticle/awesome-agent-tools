@@ -6,9 +6,9 @@
   "url": "https://github.com/Gentleman-Programming/gentle-ai",
   "description": "Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.",
   "homepage": "https://gentlemanprogramming.com/",
-  "stars": 9918,
+  "stars": 9938,
   "forks": 920,
-  "open_issues": 260,
+  "open_issues": 262,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -31,27 +31,27 @@
     "spec-driven-development"
   ],
   "created_at": "2026-02-27T23:28:01Z",
-  "updated_at": "2026-12-10T18:15:43Z",
-  "pushed_at": "2026-12-10T15:15:29Z",
+  "updated_at": "2026-12-11T19:32:25Z",
+  "pushed_at": "2026-12-11T00:15:16Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 285,
+  "age_days": 286,
   "days_since_push": 0,
   "health_score": 71,
   "health_components": {
     "popularity": 79.9,
-    "momentum": 25.0,
+    "momentum": 25.3,
     "maintenance": 100.0,
     "documentation": 68.0,
     "accessibility": 100.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 150,
+    "stars_gained": 152,
     "days_span": 5,
-    "stars_per_day": 30.0,
-    "lifetime_stars_per_day": 34.8,
+    "stars_per_day": 30.4,
+    "lifetime_stars_per_day": 34.75,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -144,7 +144,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:43:00+00:00",
+  "fetched_at": "2026-12-11T20:53:37+00:00",
   "categories": [
     "failover-2"
   ],

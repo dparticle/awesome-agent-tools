@@ -6,9 +6,9 @@
   "url": "https://github.com/aoci-spec/aoci-code",
   "description": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.",
   "homepage": "www.aoci.ai",
-  "stars": 3291,
+  "stars": 3310,
   "forks": 292,
-  "open_issues": 39,
+  "open_issues": 40,
   "language": "Go",
   "license": "NOASSERTION",
   "topics": [
@@ -34,33 +34,33 @@
     "repo-map"
   ],
   "created_at": "2026-08-08T11:33:08Z",
-  "updated_at": "2026-12-10T18:01:11Z",
-  "pushed_at": "2026-12-09T15:29:04Z",
+  "updated_at": "2026-12-11T14:23:09Z",
+  "pushed_at": "2026-12-11T15:23:13Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 124,
-  "days_since_push": 1,
+  "age_days": 125,
+  "days_since_push": 0,
   "health_score": 58,
   "health_components": {
-    "popularity": 70.3,
-    "momentum": 12.2,
+    "popularity": 70.4,
+    "momentum": 13.7,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 27.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 73,
+    "stars_gained": 82,
     "days_span": 5,
-    "stars_per_day": 14.6,
-    "lifetime_stars_per_day": 26.54,
+    "stars_per_day": 16.4,
+    "lifetime_stars_per_day": 26.48,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "aoci-spec/aoci-code",
-    "readme_chars": 81068,
+    "readme_chars": 82786,
     "capabilities": [
       "auto-failover",
       "multi-agent-orchestration",
@@ -90,7 +90,7 @@
       "session-persistence": 1,
       "memory-context": 3,
       "agent-runtime": 3,
-      "mcp-support": 31,
+      "mcp-support": 32,
       "gui-desktop": 1,
       "cross-agent-support": 4
     },
@@ -153,20 +153,20 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.086
+      "external_link_ratio": 0.085
     },
     "highlights": [
+      "Close any pending AOCI work with the 0.1.x binary first.",
+      "Upgrade every machine that works on the repository together.",
       "Fault-injection scenarios — 118 scenarios covering cursor tampering,",
-      "Protocol conformance — 62 read-only checks of the MCP wire surface,",
-      "generating a deterministic plan, target set, and source SHA-256 values;",
-      "Database Cognition. Table-level entries built and governed from explicitly accepted PostgreSQL/MySQL/openGauss/SQLite schema evidence."
+      "Protocol conformance — 62 read-only checks of the MCP wire surface,"
     ],
     "summary_zh_native": "AOCI-CODE 是一种为 AI Agent 建立软件项目全局认知的索引方法，可提供持久化、可治理的代码仓库认知地图。",
     "highlights_zh": [
+      "先用 0.1.x 的二进制收尾未完成的 AOCI 工作：Guide 报告有待恢复的事务或未完成的写入时，让那个版本把它做完。",
+      "同一个仓库的所有机器一起升级。由 0.2.0 初始化的仓库，旧版本会按不同的规则读取。",
       "一个受支持的 MCP 宿主，例如 Codex、Claude Code、Cursor 或 OpenCode；",
-      "协议一致性 —— 62 项只读检查，覆盖 MCP 线协议表面，locale 相关语句另在",
-      "AI Agent 必须沿 next_cursor 自动读取到最后一个 Chunk；",
-      "升级轴 —— 每个已发布版本 80 项检查，覆盖十种仓库形状：每个公开发布版本"
+      "协议一致性 —— 62 项只读检查，覆盖 MCP 线协议表面，locale 相关语句另在"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -175,7 +175,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:43:06+00:00",
+  "fetched_at": "2026-12-11T20:53:46+00:00",
   "categories": [
     "failover-3",
     "mcp",
@@ -208,14 +208,14 @@
         "multi-agent-orchestration",
         "session-persistence"
       ],
-      "star_ratio": 20.29,
-      "momentum_ratio": 14.575,
+      "star_ratio": 20.224,
+      "momentum_ratio": 12.902,
       "setup_delta": -16,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (9/9)",
-        "20.29x the stars (66,774 vs 3,291)",
-        "14.58x the star velocity (212.8/day vs 14.6/day)",
+        "20.22x the stars (66,941 vs 3,310)",
+        "12.90x the star velocity (211.6/day vs 16.4/day)",
         "no harder to set up (57 vs 73 friction)"
       ],
       "reasons_zh": [],

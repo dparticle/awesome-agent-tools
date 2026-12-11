@@ -39,13 +39,13 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "MARM-main",
-  "age_days": 548,
-  "days_since_push": 7,
-  "health_score": 54,
+  "age_days": 549,
+  "days_since_push": 8,
+  "health_score": 53,
   "health_components": {
     "popularity": 52.9,
     "momentum": 0.3,
-    "maintenance": 100.0,
+    "maintenance": 92.0,
     "documentation": 82.0,
     "accessibility": 52.0
   },
@@ -196,11 +196,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:43:34+00:00",
+  "fetched_at": "2026-12-11T20:54:27+00:00",
   "categories": [
-    "failover-3",
     "mcp",
-    "sessions-memory"
+    "sessions-memory",
+    "teams-self-hosting"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {

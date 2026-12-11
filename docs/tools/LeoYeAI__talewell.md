@@ -21,10 +21,10 @@
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-03-28 |
-| Last push | 2026-10-01 (70 days ago) |
+| Last push | 2026-10-01 (71 days ago) |
 | Analyzed README | 8,208 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [mindmuxai/brain.md](https://github.com/mindmuxai/brain.md)** — Superseded by mindmuxai/brain.md: covers 100% of capabilities (5/5).
+> ⚠️ **Superseded by [tigicion/dao-code](https://github.com/tigicion/dao-code)** — Superseded by tigicion/dao-code: covers 100% of capabilities (5/5).
 
 ## What it solves
 

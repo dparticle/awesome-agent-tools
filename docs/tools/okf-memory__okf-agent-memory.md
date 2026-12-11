@@ -13,15 +13,15 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 888 |
-| Star velocity | 1.0/day (history basis, 5d span) |
-| Health score | 53/100 |
+| Star velocity | 0.8/day (history basis, 5d span) |
+| Health score | 54/100 |
 | Documentation | 70/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Go |
 | Created | 2026-09-05 |
-| Last push | 2026-11-29 (11 days ago) |
+| Last push | 2026-12-10 (1 days ago) |
 | Analyzed README | 21,493 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (5/5).
@@ -36,7 +36,7 @@
 
 ### Agent runtime
 
-> .2 compliant persistent memory bundle (index.md, log.md)
+> .3 compliant persistent memory bundle (index.md, log.md)
 
 ### MCP support
 
@@ -79,8 +79,8 @@ Score **70/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 59.0 |
-| momentum | 0.8 |
-| maintenance | 92.0 |
+| momentum | 0.7 |
+| maintenance | 100.0 |
 | documentation | 70.0 |
 | accessibility | 55.0 |
 

@@ -8,7 +8,7 @@
   "homepage": "",
   "stars": 1243,
   "forks": 300,
-  "open_issues": 44,
+  "open_issues": 41,
   "language": "Python",
   "license": "",
   "topics": [
@@ -23,8 +23,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 282,
-  "days_since_push": 6,
+  "age_days": 283,
+  "days_since_push": 7,
   "health_score": 50,
   "health_components": {
     "popularity": 61.9,
@@ -38,7 +38,7 @@
     "stars_gained": 3,
     "days_span": 5,
     "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 4.41,
+    "lifetime_stars_per_day": 4.39,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -108,7 +108,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:43:14+00:00",
+  "fetched_at": "2026-12-11T20:53:58+00:00",
   "categories": [
     "failover-2"
   ],

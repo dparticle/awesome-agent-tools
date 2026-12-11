@@ -6,9 +6,9 @@
   "url": "https://github.com/erkamyaman/rust-anything",
   "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
   "homepage": "https://rustanything.ai",
-  "stars": 15892,
-  "forks": 1357,
-  "open_issues": 18,
+  "stars": 16150,
+  "forks": 1376,
+  "open_issues": 24,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -28,22 +28,22 @@
     "porting",
     "pyo3",
     "python",
+    "rea",
     "rewrite",
-    "ruby",
     "rust",
     "typescript"
   ],
   "created_at": "2026-11-16T12:10:36Z",
-  "updated_at": "2026-12-10T19:40:45Z",
-  "pushed_at": "2026-12-10T18:36:32Z",
+  "updated_at": "2026-12-11T20:48:26Z",
+  "pushed_at": "2026-12-11T20:23:18Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 24,
+  "age_days": 25,
   "days_since_push": 0,
   "health_score": 83,
   "health_components": {
-    "popularity": 84.0,
+    "popularity": 84.2,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 43.0,
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1654,
+    "stars_gained": 1591,
     "days_span": 5,
-    "stars_per_day": 330.8,
-    "lifetime_stars_per_day": 662.17,
+    "stars_per_day": 318.2,
+    "lifetime_stars_per_day": 646.0,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "erkamyaman/rust-anything",
-    "readme_chars": 19634,
+    "readme_chars": 19880,
     "capabilities": [
       "agent-runtime",
       "mcp-support",
@@ -69,7 +69,7 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "agent-runtime": "",
+      "agent-runtime": "no coin or token, and never will.",
       "mcp-support": "The MCP server offers obligations, obligationscheck and obligationsfallbacks; the first two only read, the third writes only when given write or inputs, and none of them waives, attests or binds a case to an",
       "gui-desktop": "",
       "notifications": "app wire moves units over one at a time, app replay must stay at 100% while the fallback rate drops to zero, and app lift leaves a pure Rust app.",
@@ -137,7 +137,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.458
+      "external_link_ratio": 0.453
     },
     "highlights": [
       "Checked on real code. Prettier: 17,224 of 17,224 recorded runs byte-identical. ESLint: 10,585 of 10,585. ffmpeg's libavutil: 226,447 of 226,447 recorded calls. See Results.",
@@ -154,7 +154,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:42:38+00:00",
+  "fetched_at": "2026-12-11T20:53:01+00:00",
   "categories": [
     "failover",
     "mcp"

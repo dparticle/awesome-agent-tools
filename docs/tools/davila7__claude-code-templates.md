@@ -12,25 +12,29 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 34,948 |
-| Star velocity | 28.2/day (history basis, 5d span) |
-| Health score | 70/100 |
+| Stars | 34,970 |
+| Star velocity | 25.6/day (history basis, 5d span) |
+| Health score | 69/100 |
 | Documentation | 62/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2025-07-04 |
-| Last push | 2026-12-10 (0 days ago) |
-| Analyzed README | 10,683 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-11 (0 days ago) |
+| Analyzed README | 11,401 chars from `raw:HEAD/README.md` |
 
 ## What it solves
+
+### Multi-account switching
 
 ### Remote control
 
 > versations in a mobile-friendly UI at localhost:9876
 
 ### Multi-agent orchestration
+
+> e session per account for cleaner IP isolation.
 
 ### Workspace isolation
 
@@ -46,7 +50,7 @@
 
 ### MCP support
 
-> al IPs across 220+ locations, targeting by country, city, or ISP, and 24/7 support.
+> open the conversation browser from another device, forward the port over SSH: ssh -L 9876:localhost:9876 .
 
 ### Security & isolation
 
@@ -85,7 +89,7 @@ Score **62/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 90.9 |
-| momentum | 23.5 |
+| momentum | 21.3 |
 | maintenance | 100.0 |
 | documentation | 62.0 |
 | accessibility | 72.0 |

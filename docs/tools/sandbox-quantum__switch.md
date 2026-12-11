@@ -12,16 +12,16 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,311 |
-| Star velocity | 33.6/day (history basis, 5d span) |
-| Health score | 68/100 |
+| Stars | 5,323 |
+| Star velocity | 26.2/day (history basis, 5d span) |
+| Health score | 66/100 |
 | Documentation | 54/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🔻 Superseded |
 | License | NOASSERTION |
 | Language | Python |
 | Created | 2026-07-16 |
-| Last push | 2026-12-10 (0 days ago) |
+| Last push | 2026-12-11 (0 days ago) |
 | Analyzed README | 14,944 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)** — Superseded by genspark-ai/genoffice: covers 100% of capabilities (6/6).
@@ -78,7 +78,7 @@ Score **54/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 74.5 |
-| momentum | 28.0 |
+| momentum | 21.8 |
 | maintenance | 100.0 |
 | documentation | 54.0 |
 | accessibility | 96.0 |

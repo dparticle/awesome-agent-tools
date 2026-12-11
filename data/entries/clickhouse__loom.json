@@ -1,0 +1,178 @@
+{
+  "schema": 1,
+  "full_name": "ClickHouse/loom",
+  "name": "loom",
+  "owner": "ClickHouse",
+  "url": "https://github.com/ClickHouse/loom",
+  "description": "Shared long-term memory, document search and a code index for AI agents, linked to your code. Memories point at the files and symbols they're about and surface when an agent edits them. MCP server, Claude Code and Codex plugins, SDKs. Self-hosted on ClickHouse.",
+  "homepage": "https://loom.clickhouse.com/docs",
+  "stars": 313,
+  "forks": 72,
+  "open_issues": 185,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "agent-memory",
+    "agentic-memory",
+    "ai-agents",
+    "claude-code",
+    "claude-code-plugin",
+    "clickhouse",
+    "code-intelligence",
+    "code-search",
+    "codex",
+    "codex-plugin",
+    "document-search",
+    "gemini-cli-extension",
+    "knowledge-base",
+    "knowledge-factory",
+    "long-term-memory",
+    "mcp-server",
+    "multi-agent",
+    "rag",
+    "self-hosted",
+    "software-factory"
+  ],
+  "created_at": "2026-10-08T12:50:03Z",
+  "updated_at": "2026-12-11T19:24:39Z",
+  "pushed_at": "2026-12-11T20:50:24Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 64,
+  "days_since_push": 0,
+  "health_score": 55,
+  "health_components": {
+    "popularity": 49.9,
+    "momentum": 4.1,
+    "maintenance": 100.0,
+    "documentation": 78.0,
+    "accessibility": 60.0
+  },
+  "tier": "notable",
+  "momentum": {
+    "stars_gained": 313,
+    "days_span": 64,
+    "stars_per_day": 4.89,
+    "lifetime_stars_per_day": 4.89,
+    "basis": "lifetime",
+    "is_fast_riser": true
+  },
+  "analysis": {
+    "full_name": "ClickHouse/loom",
+    "readme_chars": 26985,
+    "capabilities": [
+      "multi-agent-orchestration",
+      "session-persistence",
+      "memory-context",
+      "skills-plugins",
+      "agent-runtime",
+      "mcp-support",
+      "self-hosted",
+      "team-collaboration",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "multi-agent-orchestration": "rom the Python or TypeScript SDK.",
+      "session-persistence": "",
+      "memory-context": "P, HTTP, Python or TypeScript, and memory and the code index are",
+      "skills-plugins": "command and the Codespaces button are in Try it.",
+      "agent-runtime": "Memory linked to your code, for coding agents.",
+      "mcp-support": "ing lesson, and a person accepts",
+      "self-hosted": "d memory and the code index are",
+      "team-collaboration": "citations**, including PDF, .docx and .pptx files the",
+      "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Cursor"
+    },
+    "capability_hits": {
+      "multi-agent-orchestration": 4,
+      "session-persistence": 1,
+      "memory-context": 2,
+      "skills-plugins": 2,
+      "agent-runtime": 6,
+      "mcp-support": 9,
+      "self-hosted": 2,
+      "team-collaboration": 3,
+      "cross-agent-support": 4
+    },
+    "friction": {
+      "level": "moderate",
+      "score": 40,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
+      "easy_signals": [
+        "native installer / package"
+      ],
+      "hard_signals": [],
+      "config_signals": [
+        "API key configuration",
+        "config file",
+        "sign-in required",
+        "database dependency"
+      ],
+      "friendliness_signals": [],
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "note_en": "Some setup. install via native installer / package; configure API key configuration, config file",
+      "note_zh": "需要一些配置。可通过 native installer / package 安装；需配置 API key configuration、config file"
+    },
+    "doc_score": 78,
+    "doc_signals": [
+      "contains code blocks",
+      "contains screenshots/diagrams",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "documents configuration",
+      "has troubleshooting/FAQ",
+      "has contribution guidance",
+      "mentions licensing",
+      "has a Chinese translation",
+      "publishes a roadmap",
+      "reports benchmarks",
+      "explains architecture",
+      "long, detailed README"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Copilot",
+      "Droid"
+    ],
+    "summary_en": "Lessons follow refactors and are flagged when the code changes.",
+    "summary_zh": "",
+    "install_hint": "curl -fsSL https://github.com/ClickHouse/loom/releases/latest/download/install.sh -o loom-install.sh && sh lo…",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.889
+    },
+    "highlights": [],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-11T20:54:37+00:00",
+  "categories": [
+    "failover-2",
+    "mcp",
+    "sessions-memory"
+  ],
+  "primary_category": "sessions-memory",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

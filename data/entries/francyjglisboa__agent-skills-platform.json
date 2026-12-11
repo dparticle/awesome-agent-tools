@@ -6,9 +6,9 @@
   "url": "https://github.com/FrancyJGLisboa/agent-skills-platform",
   "description": "Build tested agent skills and govern their lifecycle through a user-defined marketplace: evidence, discovery, updates, rollback, quarantine, and 17-platform distribution.",
   "homepage": "https://francyjglisboa.github.io/agent-skills-platform/",
-  "stars": 2420,
+  "stars": 2419,
   "forks": 265,
-  "open_issues": 3,
+  "open_issues": 4,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -24,27 +24,27 @@
     "skill-marketplace"
   ],
   "created_at": "2025-10-18T15:01:46Z",
-  "updated_at": "2026-12-09T00:00:51Z",
+  "updated_at": "2026-12-11T09:24:06Z",
   "pushed_at": "2026-09-15T17:31:46Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 418,
-  "days_since_push": 86,
+  "age_days": 419,
+  "days_since_push": 87,
   "health_score": 52,
   "health_components": {
     "popularity": 67.7,
-    "momentum": 0.3,
+    "momentum": 0.2,
     "maintenance": 78.0,
     "documentation": 42.0,
     "accessibility": 85.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 5.79,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 5.77,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -131,7 +131,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:43:07+00:00",
+  "fetched_at": "2026-12-11T20:53:48+00:00",
   "categories": [
     "failover-2"
   ],

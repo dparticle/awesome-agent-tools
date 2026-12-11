@@ -6,9 +6,9 @@
   "url": "https://github.com/BaaRai/ARTEX",
   "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
   "homepage": "",
-  "stars": 36357,
-  "forks": 13198,
-  "open_issues": 214,
+  "stars": 37930,
+  "forks": 13692,
+  "open_issues": 159,
   "language": "Go",
   "license": "AGPL-3.0",
   "topics": [
@@ -34,16 +34,16 @@
     "typescript"
   ],
   "created_at": "2026-10-08T21:14:39Z",
-  "updated_at": "2026-12-10T19:40:33Z",
-  "pushed_at": "2026-12-10T16:25:03Z",
+  "updated_at": "2026-12-11T20:52:43Z",
+  "pushed_at": "2026-12-11T19:21:53Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 62,
+  "age_days": 63,
   "days_since_push": 0,
   "health_score": 84,
   "health_components": {
-    "popularity": 91.2,
+    "popularity": 91.6,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 73.0,
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 3781,
+    "stars_gained": 4785,
     "days_span": 5,
-    "stars_per_day": 756.2,
-    "lifetime_stars_per_day": 586.4,
+    "stars_per_day": 957.0,
+    "lifetime_stars_per_day": 602.06,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "BaaRai/ARTEX",
-    "readme_chars": 64442,
+    "readme_chars": 65974,
     "capabilities": [
       "auto-failover",
       "multi-agent-orchestration",
@@ -79,13 +79,13 @@
       "auto-failover": "nt providers; each intent",
       "multi-agent-orchestration": "check and run ./scripts/verify.sh --security (CI runs this on every push and pull request)",
       "worktree-isolation": "",
-      "model-routing": "model list and the connection test only reach public addresses; to test a local server, add its exact host:port to ARTEXLLMPRIVATEENDPOINTS (comma-separated, for example host.docker.internal:11434).",
+      "model-routing": "*LLM**: export ANTHROPICAPIKEY=sk-...",
       "api-gateway": "",
-      "billing-metering": "rchives for repeatable engagements.",
+      "billing-metering": "",
       "skills-plugins": "stack without a git checkout:",
       "mcp-support": "y ARTEX's recording CA SPKI pin rather",
       "security-isolation": "oxies, custom-tool execution specs, capture-proxy rewrite rules and traffic",
-      "self-hosted": "",
+      "self-hosted": "l list and the connection test only reach public addresses; to test a local server, add its exact host:port to ARTEXLLMPRIVATEENDPOINTS (comma-separated, for example host.docker.internal:11434).",
       "gui-desktop": "XUPDATECHECK=1 to ask the",
       "notifications": "abilities privately through GitHub Security Advisories; see"
     },
@@ -97,9 +97,9 @@
       "api-gateway": 1,
       "billing-metering": 1,
       "skills-plugins": 4,
-      "mcp-support": 7,
+      "mcp-support": 8,
       "security-isolation": 1,
-      "self-hosted": 4,
+      "self-hosted": 5,
       "gui-desktop": 1,
       "notifications": 2
     },
@@ -168,7 +168,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.186
+      "external_link_ratio": 0.182
     },
     "highlights": [
       "nginx and ARTEX both on the host (binary, ./start.sh): the peer is 127.0.0.1; start ARTEX",
@@ -185,7 +185,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:42:34+00:00",
+  "fetched_at": "2026-12-11T20:52:56+00:00",
   "categories": [
     "desktop-ui",
     "failover-3",

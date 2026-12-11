@@ -7,7 +7,7 @@
   "description": "Self-hosted search gateway for AI agents. Unified search, news and page extraction with provider fallback. REST API, MCP server and TypeScript library.",
   "homepage": "https://s1.dev/open-source/search2ai",
   "stars": 1293,
-  "forks": 202,
+  "forks": 203,
   "open_issues": 15,
   "language": "TypeScript",
   "license": "MIT",
@@ -29,12 +29,12 @@
   ],
   "created_at": "2023-12-18T02:02:46Z",
   "updated_at": "2026-12-10T01:00:48Z",
-  "pushed_at": "2026-12-08T14:35:37Z",
+  "pushed_at": "2026-12-11T13:36:02Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1088,
-  "days_since_push": 2,
+  "age_days": 1089,
+  "days_since_push": 0,
   "health_score": 53,
   "health_components": {
     "popularity": 62.2,
@@ -54,7 +54,7 @@
   },
   "analysis": {
     "full_name": "fatwang2/search2ai",
-    "readme_chars": 27613,
+    "readme_chars": 27659,
     "capabilities": [
       "parallel-execution",
       "model-routing",
@@ -132,7 +132,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.29
+      "external_link_ratio": 0.289
     },
     "highlights": [
       "Google returns at most 10 results per query; the current Brave, Tavily, Outcrawl and Sofya adapters cap results at 20, the cloro adapter at 20 (two pages), or 10 (one page) when a time filt…",
@@ -149,7 +149,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:43:14+00:00",
+  "fetched_at": "2026-12-11T20:53:58+00:00",
   "categories": [
     "desktop-ui",
     "teams-self-hosting"
@@ -177,14 +177,14 @@
         "parallel-execution",
         "self-hosted"
       ],
-      "star_ratio": 248.102,
-      "momentum_ratio": 1983.5,
+      "star_ratio": 248.492,
+      "momentum_ratio": 1947.0,
       "setup_delta": -9,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "248.10x the stars (320,796 vs 1,293)",
-        "1983.50x the star velocity (793.4/day vs 0.4/day)",
+        "248.49x the stars (321,300 vs 1,293)",
+        "1947.00x the star velocity (778.8/day vs 0.4/day)",
         "no harder to set up (57 vs 66 friction)"
       ],
       "reasons_zh": [],

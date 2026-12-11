@@ -6,9 +6,9 @@
   "url": "https://github.com/kivio-app/kivio",
   "description": "Open-source desktop workspace for the coding CLIs you already use (Claude Code, Codex, OpenCode, and more), plus a Rust agent, translation, and screen Q&A.",
   "homepage": "https://kivio-desktop.xyz",
-  "stars": 643,
+  "stars": 647,
   "forks": 45,
-  "open_issues": 13,
+  "open_issues": 14,
   "language": "Rust",
   "license": "GPL-3.0",
   "topics": [
@@ -27,13 +27,13 @@
     "windows"
   ],
   "created_at": "2025-12-17T03:04:18Z",
-  "updated_at": "2026-12-10T05:23:55Z",
-  "pushed_at": "2026-12-09T07:46:50Z",
+  "updated_at": "2026-12-11T17:02:55Z",
+  "pushed_at": "2026-12-11T18:39:25Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 358,
-  "days_since_push": 1,
+  "age_days": 359,
+  "days_since_push": 0,
   "health_score": 60,
   "health_components": {
     "popularity": 56.2,
@@ -44,8 +44,8 @@
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 643,
-    "days_span": 358,
+    "stars_gained": 647,
+    "days_span": 359,
     "stars_per_day": 1.8,
     "lifetime_stars_per_day": 1.8,
     "basis": "lifetime",
@@ -53,7 +53,7 @@
   },
   "analysis": {
     "full_name": "kivio-app/kivio",
-    "readme_chars": 9069,
+    "readme_chars": 9407,
     "capabilities": [
       "quota-management",
       "multi-agent-orchestration",
@@ -63,6 +63,7 @@
       "skills-plugins",
       "agent-runtime",
       "mcp-support",
+      "security-isolation",
       "gui-desktop",
       "cross-agent-support"
     ],
@@ -71,10 +72,11 @@
       "multi-agent-orchestration": "的 Claude Code、Codex 或 Antigravity——Kivio 用一个 ~33 MiB 的原生桌面应用，把 10+ 本地编码 CLI 调度与跨代理派工、纯 Rust 内置 Agent 循环，以及常驻托盘的 翻译 / 截图 OCR / Lens 视觉问答 收进同一个工作区。",
       "worktree-isolation": "导入或单独指定第三方供应商与环境变量，仅对 Kivio 拉起的进程生效，不修改本机原有的 ~/.claude、~/.codex 等配置文件。",
       "api-gateway": "t Worktree 隔离与右侧审查 Dock — 支持按项目与独立 Git Worktree 隔离多代理并行修改，每轮回复自动生成变更文件卡片，一键联动右侧文件树、行级 Diff、分支提交与内置终端。",
-      "memory-context": "侧栏「任务」同时提供类 n8n 的可视化 自动化 画布（串联触发器、可插拔槽位 Agent、HTTP、命令与条件分支）与按日历/Cron 向绑定对话投递消息的 定时任务。",
+      "memory-context": "- 数字员工（Bots）与多平台消息渠道（IM） — 为专项角色创建拥有独立家目录、长期记忆与事项看板的数字员工，并可在「设置 → 消息渠道」一键挂载 13 大免公网 IP 平台（飞书 / 企业微信 / 个人微信 / QQ 官方 & OneBot 个人号 / Telegram / 钉钉 / Discord / Slack / KOOK / Mattermost / Matrix / macOS iMessage），支持扫码接入、智能私…",
       "skills-plugins": "nt、HTTP、命令与条件分支）与按日历/Cron 向绑定对话投递消息的 定时任务。",
       "agent-runtime": "- 同负载对比主流开源编码 Agent（热态常驻 + 冷启动双场景） — 在 Apple M4（16 GB）同一本机回环 OpenAI SSE + 4 工具 Schema + 磁盘文件读取负载下，对比 Pi Agent v1.7.0（TypeScript · Node.js v24）与 OpenCode v1.18.34（TypeScript · Bun）：即便排除冷启动、全部采用各自原生常驻热态（Kivio 进程内 Tokio vs",
       "mcp-support": "、Kimi CLI、Pi、Hermes、DeepSeek Harness；支持导入既有原生会话，绑定原工作目录无缝续聊。",
+      "security-isolation": "可在「设置 → 消息渠道」一键挂载 13 大免公网 IP 平台（飞书 / 企业微信 / 个人微信 / QQ 官方 & OneBot 个人号 / Telegram / 钉钉 / Discord / Slack / KOOK / Mattermost / Matrix / macOS iMessage），支持扫码接入、智能私聊/群聊路由、实时分段气泡、本地文转图、语音转文字、群聊上下文与 IM 侧远程审批（详见 消息渠道说明）。",
       "gui-desktop": "wn 富文本笔记、图像/视频生成媒体站、Skills 与 MCP 插件市场、12 套明暗主题及进程内原生绘制的墨墨桌宠。",
       "cross-agent-support": "Mentions Claude Code, Codex, Gemini CLI, OpenCode"
     },
@@ -87,6 +89,7 @@
       "skills-plugins": 1,
       "agent-runtime": 1,
       "mcp-support": 2,
+      "security-isolation": 1,
       "gui-desktop": 3,
       "cross-agent-support": 4
     },
@@ -146,7 +149,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.213
+      "external_link_ratio": 1.169
     },
     "highlights": [
       "完整桌面 GUI 比纯终端 CLI 更轻量 — 独立 kivio-agent-sdk 引擎仅 12.0 MiB，含完整桌面界面、Rust 核心与 OCR 的 macOS 安装包仅 32.6 MiB（解包 .app 82.0 MiB），体积不足 OpenCode 终端单文件（138 MiB）的 1/4、不足 Pi + Node 运行时（278 MiB）的 1/8；长对话按 60…",
@@ -163,13 +166,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:43:25+00:00",
+  "fetched_at": "2026-12-11T20:54:13+00:00",
   "categories": [
+    "desktop-ui",
     "failover-2",
-    "parallelism",
-    "sessions-memory"
+    "parallelism"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

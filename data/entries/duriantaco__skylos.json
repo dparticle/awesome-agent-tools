@@ -6,9 +6,9 @@
   "url": "https://github.com/duriantaco/skylos",
   "description": "Free, open-source (Apache-2.0) CLI and PR gate that checks what AI coding agents changed before merge: deleted or skipped tests, packages that don't exist, security bugs, secrets, vulnerable dependencies, quality regressions and dead code. Runs locally, no account. Depth varies by language and check: see the docs.",
   "homepage": "https://skylos.dev/",
-  "stars": 963,
+  "stars": 964,
   "forks": 77,
-  "open_issues": 2,
+  "open_issues": 1,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,26 +34,26 @@
     "typescript"
   ],
   "created_at": "2025-04-28T14:41:35Z",
-  "updated_at": "2026-12-09T20:04:22Z",
-  "pushed_at": "2026-12-10T13:10:33Z",
+  "updated_at": "2026-12-11T01:22:58Z",
+  "pushed_at": "2026-12-11T08:13:43Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 591,
+  "age_days": 592,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
     "popularity": 59.7,
-    "momentum": 0.2,
+    "momentum": 0.3,
     "maintenance": 100.0,
     "documentation": 83.0,
     "accessibility": 51.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 2,
     "days_span": 5,
-    "stars_per_day": 0.2,
+    "stars_per_day": 0.4,
     "lifetime_stars_per_day": 1.63,
     "basis": "history",
     "is_fast_riser": false
@@ -166,7 +166,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:43:18+00:00",
+  "fetched_at": "2026-12-11T20:54:05+00:00",
   "categories": [
     "mcp",
     "notifications",
@@ -198,14 +198,14 @@
         "security-isolation",
         "self-hosted"
       ],
-      "star_ratio": 32.049,
-      "momentum_ratio": 91.0,
+      "star_ratio": 32.031,
+      "momentum_ratio": 47.5,
       "setup_delta": -8,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "32.05x the stars (30,863 vs 963)",
-        "91.00x the star velocity (18.2/day vs 0.2/day)",
+        "32.03x the stars (30,878 vs 964)",
+        "47.50x the star velocity (19.0/day vs 0.4/day)",
         "no harder to set up (41 vs 49 friction)"
       ],
       "reasons_zh": [],

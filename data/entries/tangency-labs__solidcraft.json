@@ -6,9 +6,9 @@
   "url": "https://github.com/tangency-labs/solidcraft",
   "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
   "homepage": "https://solidcraft.io",
-  "stars": 20882,
-  "forks": 3015,
-  "open_issues": 5989,
+  "stars": 21023,
+  "forks": 3047,
+  "open_issues": 6069,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -23,16 +23,16 @@
     "wasm"
   ],
   "created_at": "2026-10-07T18:57:48Z",
-  "updated_at": "2026-12-10T19:23:44Z",
-  "pushed_at": "2026-12-10T19:42:24Z",
+  "updated_at": "2026-12-11T20:49:47Z",
+  "pushed_at": "2026-12-11T20:52:36Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 64,
+  "age_days": 65,
   "days_since_push": 0,
   "health_score": 90,
   "health_components": {
-    "popularity": 86.4,
+    "popularity": 86.5,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 60.0,
@@ -40,10 +40,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 926,
+    "stars_gained": 911,
     "days_span": 5,
-    "stars_per_day": 185.2,
-    "lifetime_stars_per_day": 326.28,
+    "stars_per_day": 182.2,
+    "lifetime_stars_per_day": 323.43,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -122,7 +122,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:42:36+00:00",
+  "fetched_at": "2026-12-11T20:52:59+00:00",
   "categories": [
     "desktop-ui"
   ],

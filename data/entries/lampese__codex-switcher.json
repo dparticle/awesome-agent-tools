@@ -6,7 +6,7 @@
   "url": "https://github.com/Lampese/codex-switcher",
   "description": "A Desktop Application for Managing Multiple OpenAI Codex CLI Accounts",
   "homepage": "",
-  "stars": 954,
+  "stars": 955,
   "forks": 167,
   "open_issues": 71,
   "language": "Rust",
@@ -21,26 +21,26 @@
     "vibe-coding"
   ],
   "created_at": "2026-01-14T02:44:13Z",
-  "updated_at": "2026-12-09T09:07:06Z",
+  "updated_at": "2026-12-11T11:50:39Z",
   "pushed_at": "2026-11-30T13:32:14Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 330,
-  "days_since_push": 10,
+  "age_days": 331,
+  "days_since_push": 11,
   "health_score": 49,
   "health_components": {
     "popularity": 59.6,
-    "momentum": 0.8,
+    "momentum": 1.0,
     "maintenance": 92.0,
     "documentation": 34.0,
     "accessibility": 72.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 5,
+    "stars_gained": 6,
     "days_span": 5,
-    "stars_per_day": 1.0,
+    "stars_per_day": 1.2,
     "lifetime_stars_per_day": 2.89,
     "basis": "history",
     "is_fast_riser": false
@@ -133,7 +133,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:43:19+00:00",
+  "fetched_at": "2026-12-11T20:54:05+00:00",
   "categories": [
     "billing"
   ],
@@ -159,14 +159,14 @@
         "multi-agent-orchestration",
         "quota-management"
       ],
-      "star_ratio": 49.887,
-      "momentum_ratio": 338.6,
+      "star_ratio": 50.161,
+      "momentum_ratio": 296.333,
       "setup_delta": -25,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "49.89x the stars (47,592 vs 954)",
-        "338.60x the star velocity (338.6/day vs 1.0/day)",
+        "50.16x the stars (47,904 vs 955)",
+        "296.33x the star velocity (355.6/day vs 1.2/day)",
         "no harder to set up (11 vs 36 friction)"
       ],
       "reasons_zh": [],

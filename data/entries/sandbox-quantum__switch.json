@@ -6,9 +6,9 @@
   "url": "https://github.com/sandbox-quantum/switch",
   "description": "Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Bring Claude Code, Codex, Gemini (Antigravity), Cursor, GitHub Copilot or your own agent on any model, and connect them to GitHub, Jira, Notion, Linear, Google Workspace and more. Self-hosted multi-agent orchestration with MCP.",
   "homepage": "https://www.switchagents.ai",
-  "stars": 5311,
+  "stars": 5323,
   "forks": 433,
-  "open_issues": 602,
+  "open_issues": 567,
   "language": "Python",
   "license": "NOASSERTION",
   "topics": [
@@ -34,27 +34,27 @@
     "telegram"
   ],
   "created_at": "2026-07-16T09:52:46Z",
-  "updated_at": "2026-12-10T19:09:57Z",
-  "pushed_at": "2026-12-10T19:37:39Z",
+  "updated_at": "2026-12-11T20:20:45Z",
+  "pushed_at": "2026-12-11T20:46:13Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 147,
+  "age_days": 148,
   "days_since_push": 0,
-  "health_score": 68,
+  "health_score": 66,
   "health_components": {
     "popularity": 74.5,
-    "momentum": 28.0,
+    "momentum": 21.8,
     "maintenance": 100.0,
     "documentation": 54.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 168,
+    "stars_gained": 131,
     "days_span": 5,
-    "stars_per_day": 33.6,
-    "lifetime_stars_per_day": 36.13,
+    "stars_per_day": 26.2,
+    "lifetime_stars_per_day": 35.97,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -149,7 +149,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:42:46+00:00",
+  "fetched_at": "2026-12-11T20:53:14+00:00",
   "categories": [
     "failover",
     "mcp",
@@ -179,14 +179,14 @@
         "self-hosted",
         "usage-analytics"
       ],
-      "star_ratio": 2.654,
-      "momentum_ratio": 4.357,
+      "star_ratio": 2.713,
+      "momentum_ratio": 7.931,
       "setup_delta": 4,
-      "dominance": 0.935,
+      "dominance": 0.957,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "2.65x the stars (14,096 vs 5,311)",
-        "4.36x the star velocity (146.4/day vs 33.6/day)",
+        "2.71x the stars (14,439 vs 5,323)",
+        "7.93x the star velocity (207.8/day vs 26.2/day)",
         "slightly heavier setup (+4 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -213,7 +213,7 @@
           "skills-plugins",
           "usage-analytics"
         ],
-        "incumbent_health": 68,
+        "incumbent_health": 66,
         "challenger_health": 86,
         "incumbent_setup_score": 16,
         "challenger_setup_score": 20

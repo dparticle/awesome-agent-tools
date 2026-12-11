@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 93,384 |
-| Star velocity | 210.4/day (history basis, 5d span) |
+| Stars | 93,538 |
+| Star velocity | 203.2/day (history basis, 5d span) |
 | Health score | 93/100 |
 | Documentation | 84/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-02-13 |
-| Last push | 2026-12-10 (0 days ago) |
-| Analyzed README | 224,398 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-11 (0 days ago) |
+| Analyzed README | 225,590 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,11 +32,11 @@
 
 ### Automatic failover
 
-> s each and where they report docs/architecture/admission-lanes.md
+> r page → · How Radar works →
 
 ### Mobile access
 
-> rces: npm downloads API, Docker Hub API, GitHub Releases API, Visual Studio Marketplace gallery API, Open VSX API.
+> eases API, member counts from Discord, Telegram and WhatsApp, Visual Studio Marketplace gallery API, Open VSX API.
 
 ### Multi-agent orchestration
 

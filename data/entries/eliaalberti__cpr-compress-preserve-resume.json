@@ -7,8 +7,8 @@
   "description": "Persistent memory for Claude Code, packaged as a plugin. Save, search, and restore conversation context across sessions.",
   "homepage": "",
   "stars": 531,
-  "forks": 34,
-  "open_issues": 0,
+  "forks": 35,
+  "open_issues": 1,
   "language": "Python",
   "license": "MIT",
   "topics": [],
@@ -18,22 +18,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 280,
-  "days_since_push": 92,
+  "age_days": 281,
+  "days_since_push": 93,
   "health_score": 39,
   "health_components": {
     "popularity": 54.5,
-    "momentum": 0.3,
+    "momentum": 0.2,
     "maintenance": 55.0,
     "documentation": 49.0,
     "accessibility": 37.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 1.9,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 1.89,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -118,7 +118,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:43:28+00:00",
+  "fetched_at": "2026-12-11T20:54:19+00:00",
   "categories": [
     "sessions-memory"
   ],
@@ -145,14 +145,14 @@
         "skills-plugins",
         "usage-analytics"
       ],
-      "star_ratio": 125.751,
-      "momentum_ratio": 532.0,
+      "star_ratio": 126.066,
+      "momentum_ratio": 1058.0,
       "setup_delta": -6,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "125.75x the stars (66,774 vs 531)",
-        "532.00x the star velocity (212.8/day vs 0.4/day)",
+        "126.07x the stars (66,941 vs 531)",
+        "1058.00x the star velocity (211.6/day vs 0.2/day)",
         "no harder to set up (57 vs 63 friction)"
       ],
       "reasons_zh": [],

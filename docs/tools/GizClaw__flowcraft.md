@@ -21,10 +21,10 @@
 | License | MIT |
 | Language | Go |
 | Created | 2026-04-14 |
-| Last push | 2026-11-26 (14 days ago) |
+| Last push | 2026-11-26 (15 days ago) |
 | Analyzed README | 20,365 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [kivio-app/kivio](https://github.com/kivio-app/kivio)** — Superseded by kivio-app/kivio: covers 100% of capabilities (5/5).
+> ⚠️ **Superseded by [pedrohcgs/claude-code-my-workflow](https://github.com/pedrohcgs/claude-code-my-workflow)** — Superseded by pedrohcgs/claude-code-my-workflow: covers 100% of capabilities (5/5).
 
 ## What it solves
 

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 338 |
-| Star velocity | 10.2/day (lifetime basis, 33d span) |
+| Stars | 346 |
+| Star velocity | 10.2/day (lifetime basis, 34d span) |
 | Health score | 54/100 |
 | Documentation | 76/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | NOASSERTION |
 | Language | Go |
 | Created | 2026-11-07 |
-| Last push | 2026-12-10 (0 days ago) |
+| Last push | 2026-12-11 (0 days ago) |
 | Analyzed README | 70,216 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -70,7 +70,7 @@
 
 ### Self-hostable
 
-> put token consumption by 20–40%, automate multi-tier failover (Subscription → Cheap → Free), and route across 398 AI providers and 245 free models with zero Node.js runtime overhead.
+> put token consumption by 20–40%, automate multi-tier failover (Subscription → Cheap → Free), and route across 399 AI providers and 245 free models with zero Node.js runtime overhead.
 
 ### Team collaboration
 
@@ -125,7 +125,7 @@ Score **76/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 50.6 |
+| popularity | 50.8 |
 | momentum | 8.5 |
 | maintenance | 100.0 |
 | documentation | 76.0 |

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 15,892 |
-| Star velocity | 330.8/day (history basis, 5d span) |
+| Stars | 16,150 |
+| Star velocity | 318.2/day (history basis, 5d span) |
 | Health score | 83/100 |
 | Documentation | 43/100 |
 | Tier | 🏆 Flagship |
@@ -21,12 +21,14 @@
 | License | MIT |
 | Language | Rust |
 | Created | 2026-11-16 |
-| Last push | 2026-12-10 (0 days ago) |
-| Analyzed README | 19,634 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-11 (0 days ago) |
+| Analyzed README | 19,880 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Agent runtime
+
+> no coin or token, and never will.
 
 ### MCP support
 
@@ -73,7 +75,7 @@ Score **43/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 84.0 |
+| popularity | 84.2 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 43.0 |

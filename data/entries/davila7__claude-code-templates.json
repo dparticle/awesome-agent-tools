@@ -6,9 +6,9 @@
   "url": "https://github.com/davila7/claude-code-templates",
   "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
   "homepage": "https://www.aitmpl.com",
-  "stars": 34948,
-  "forks": 4350,
-  "open_issues": 747,
+  "stars": 34970,
+  "forks": 4377,
+  "open_issues": 776,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -24,34 +24,35 @@
     "registry"
   ],
   "created_at": "2025-07-04T01:26:26Z",
-  "updated_at": "2026-12-10T19:20:09Z",
-  "pushed_at": "2026-12-10T15:58:47Z",
+  "updated_at": "2026-12-11T19:37:24Z",
+  "pushed_at": "2026-12-11T17:20:59Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 524,
+  "age_days": 525,
   "days_since_push": 0,
-  "health_score": 70,
+  "health_score": 69,
   "health_components": {
     "popularity": 90.9,
-    "momentum": 23.5,
+    "momentum": 21.3,
     "maintenance": 100.0,
     "documentation": 62.0,
     "accessibility": 72.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 141,
+    "stars_gained": 128,
     "days_span": 5,
-    "stars_per_day": 28.2,
-    "lifetime_stars_per_day": 66.69,
+    "stars_per_day": 25.6,
+    "lifetime_stars_per_day": 66.61,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "davila7/claude-code-templates",
-    "readme_chars": 10683,
+    "readme_chars": 11401,
     "capabilities": [
+      "multi-account-switching",
       "remote-control",
       "multi-agent-orchestration",
       "worktree-isolation",
@@ -61,15 +62,17 @@
       "security-isolation"
     ],
     "capability_evidence": {
+      "multi-account-switching": "",
       "remote-control": "versations in a mobile-friendly UI at localhost:9876",
-      "multi-agent-orchestration": "",
+      "multi-agent-orchestration": "e session per account for cleaner IP isolation.",
       "worktree-isolation": "ndition Docs sweep, build-test-fix, adversarial review",
       "session-persistence": "pl marketplace Champion Kit",
       "skills-plugins": "alidator and scanned by NVIDIA SkillSpector.",
-      "mcp-support": "al IPs across 220+ locations, targeting by country, city, or ISP, and 24/7 support.",
+      "mcp-support": "open the conversation browser from another device, forward the port over SSH: ssh -L 9876:localhost:9876 .",
       "security-isolation": "Timeouts, permissions, status lines"
     },
     "capability_hits": {
+      "multi-account-switching": 1,
       "remote-control": 1,
       "multi-agent-orchestration": 1,
       "worktree-isolation": 1,
@@ -123,7 +126,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.217
+      "external_link_ratio": 1.14
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -135,13 +138,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:42:57+00:00",
+  "fetched_at": "2026-12-11T20:53:32+00:00",
   "categories": [
     "failover-2",
-    "parallelism",
-    "sessions-memory"
+    "notifications",
+    "parallelism"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 643 |
-| Star velocity | 1.8/day (lifetime basis, 358d span) |
+| Stars | 647 |
+| Star velocity | 1.8/day (lifetime basis, 359d span) |
 | Health score | 60/100 |
 | Documentation | 75/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | GPL-3.0 |
 | Language | Rust |
 | Created | 2025-12-17 |
-| Last push | 2026-12-09 (1 days ago) |
-| Analyzed README | 9,069 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-11 (0 days ago) |
+| Analyzed README | 9,407 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -44,7 +44,7 @@
 
 ### Memory & context
 
-> 侧栏「任务」同时提供类 n8n 的可视化 自动化 画布（串联触发器、可插拔槽位 Agent、HTTP、命令与条件分支）与按日历/Cron 向绑定对话投递消息的 定时任务。
+> - 数字员工（Bots）与多平台消息渠道（IM） — 为专项角色创建拥有独立家目录、长期记忆与事项看板的数字员工，并可在「设置 → 消息渠道」一键挂载 13 大免公网 IP 平台（飞书 / 企业微信 / 个人微信 / QQ 官方 & OneBot 个人号 / Telegram / 钉钉 / Discord / Slack / KOOK / Mattermost / Matrix / macOS iMessage），支持扫码接入、智能私…
 
 ### Skills & plugins
 
@@ -57,6 +57,10 @@
 ### MCP support
 
 > 、Kimi CLI、Pi、Hermes、DeepSeek Harness；支持导入既有原生会话，绑定原工作目录无缝续聊。
+
+### Security & isolation
+
+> 可在「设置 → 消息渠道」一键挂载 13 大免公网 IP 平台（飞书 / 企业微信 / 个人微信 / QQ 官方 & OneBot 个人号 / Telegram / 钉钉 / Discord / Slack / KOOK / Mattermost / Matrix / macOS iMessage），支持扫码接入、智能私聊/群聊路由、实时分段气泡、本地文转图、语音转文字、群聊上下文与 IM 侧远程审批（详见 消息渠道说明）。
 
 ### GUI / desktop app
 

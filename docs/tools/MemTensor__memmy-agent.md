@@ -17,12 +17,14 @@
 | Health score | 56/100 |
 | Documentation | 65/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-07-16 |
-| Last push | 2026-12-10 (0 days ago) |
+| Last push | 2026-12-11 (0 days ago) |
 | Analyzed README | 10,163 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory)** — Superseded by akitaonrails/ai-memory: covers 100% of capabilities (7/7).
 
 ## What it solves
 

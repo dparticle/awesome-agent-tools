@@ -6,9 +6,9 @@
   "url": "https://github.com/Louis-CFM/coucou",
   "description": "A tiny friend in your Mac's notch and on your iPhone that keeps an eye on your AI coding agents: Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more. Approve from the notch or your Lock Screen. Remembers your Claude sessions, and Mochis, small agents, work on your repos.",
   "homepage": "https://louis-cfm.github.io/coucou/",
-  "stars": 7646,
-  "forks": 1268,
-  "open_issues": 501,
+  "stars": 7654,
+  "forks": 1272,
+  "open_issues": 502,
   "language": "Swift",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "windows"
   ],
   "created_at": "2026-09-27T21:54:12Z",
-  "updated_at": "2026-12-10T17:55:06Z",
-  "pushed_at": "2026-12-10T17:41:11Z",
+  "updated_at": "2026-12-11T19:33:49Z",
+  "pushed_at": "2026-12-11T11:00:09Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 73,
+  "age_days": 74,
   "days_since_push": 0,
-  "health_score": 65,
+  "health_score": 64,
   "health_components": {
     "popularity": 77.7,
-    "momentum": 10.2,
+    "momentum": 9.7,
     "maintenance": 100.0,
     "documentation": 67.0,
     "accessibility": 80.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 61,
+    "stars_gained": 58,
     "days_span": 5,
-    "stars_per_day": 12.2,
-    "lifetime_stars_per_day": 104.74,
+    "stars_per_day": 11.6,
+    "lifetime_stars_per_day": 103.43,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "Louis-CFM/coucou",
-    "readme_chars": 66069,
+    "readme_chars": 66340,
     "capabilities": [
       "auto-failover",
       "remote-control",
@@ -164,7 +164,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.937
+      "external_link_ratio": 1.96
     },
     "highlights": [
       "📋 Declare the tools you use — open Settings → Active pills and pick your main workspace tool (VS Code, Cursor, Codex or Antigravity), then toggle up to 4 more: Gemini CLI, Anthropic, Google…",
@@ -181,7 +181,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:42:43+00:00",
+  "fetched_at": "2026-12-11T20:53:10+00:00",
   "categories": [
     "failover-3",
     "mobile",

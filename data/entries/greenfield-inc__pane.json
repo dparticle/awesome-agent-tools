@@ -8,7 +8,7 @@
   "homepage": "https://runpane.com/",
   "stars": 725,
   "forks": 248,
-  "open_issues": 221,
+  "open_issues": 231,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -35,18 +35,18 @@
   ],
   "created_at": "2026-02-27T01:34:13Z",
   "updated_at": "2026-12-10T04:10:08Z",
-  "pushed_at": "2026-12-10T19:33:42Z",
+  "pushed_at": "2026-12-11T20:48:38Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 286,
+  "age_days": 287,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
     "popularity": 57.2,
     "momentum": 2.5,
     "maintenance": 100.0,
-    "documentation": 65.0,
+    "documentation": 62.0,
     "accessibility": 79.0
   },
   "tier": "notable",
@@ -60,7 +60,7 @@
   },
   "analysis": {
     "full_name": "greenfield-inc/Pane",
-    "readme_chars": 52337,
+    "readme_chars": 58281,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -68,10 +68,10 @@
       "parallel-execution",
       "worktree-isolation",
       "model-routing",
-      "session-persistence",
       "agent-runtime",
       "mcp-support",
       "self-hosted",
+      "team-collaboration",
       "gui-desktop",
       "notifications",
       "voice-input",
@@ -82,28 +82,28 @@
       "mobile-access": "ome, or Add a device in Settings › Remote Access.",
       "multi-agent-orchestration": "es opens the Onboarding Session, which brings them in, groups them into Sessions, and opens a Start here page.",
       "parallel-execution": "know how git worktrees work?\"",
-      "worktree-isolation": "ack of which agent is on which branch.",
+      "worktree-isolation": "rack of which agent is on which branch.",
       "model-routing": "estions and exits reach this computer's runpane watch, Approvals and phone, and your answers go back to its tab.",
-      "session-persistence": "",
-      "agent-runtime": "Run any coding agent, on any OS, from desktop or phone .",
-      "mcp-support": "s only command names, arguments, and safe usage notes.",
-      "self-hosted": "d Antigravity drive Pane through the runpane CLI, without the pane MCP tools or Pane's skills.",
-      "gui-desktop": "with one agent, is a terminal hack that requires tmux, treats Windows as an afterthought, or wants to be your editor, your terminal, and your agent all at once.",
+      "agent-runtime": "x · Pane and Conductor · Pane and Paradev · all comparisons",
+      "mcp-support": "ad the diff, then commit, rebase and merge from the keyboard.",
+      "self-hosted": "an coordinate your other agents across repositories, panes, tabs, worktrees, and review loops.",
+      "team-collaboration": "phone app that runs agents as chat threads Terminal app, with a server on each machine you use Agents in Capy's cloud or on your computers Desktop app for agents, with cloud workspaces from the Team plan up Mac app for…",
+      "gui-desktop": "o each machine counts once however many Pane installs read it.",
       "notifications": "y notes, and security model, or docs/SELFHOSTEDREMOTEDAEMON.md in this repo.",
       "voice-input": "structions, API key notes, and security model, or docs/SELFHOSTEDREMOTEDAEMON.md in this repo.",
       "cross-agent-support": "Mentions Aider, Claude Code, Codex, Cursor"
     },
     "capability_hits": {
-      "remote-control": 1,
+      "remote-control": 2,
       "mobile-access": 2,
       "multi-agent-orchestration": 8,
       "parallel-execution": 1,
-      "worktree-isolation": 22,
+      "worktree-isolation": 23,
       "model-routing": 2,
-      "session-persistence": 1,
       "agent-runtime": 5,
-      "mcp-support": 6,
+      "mcp-support": 7,
       "self-hosted": 1,
+      "team-collaboration": 1,
       "gui-desktop": 3,
       "notifications": 1,
       "voice-input": 1,
@@ -116,6 +116,7 @@
       "non_programmer_friendly": true,
       "easy_signals": [
         "pip install",
+        "Homebrew install",
         "curl | sh installer",
         "PowerShell irm | iex installer",
         "global npm install",
@@ -144,10 +145,10 @@
         "Android",
         "Web"
       ],
-      "note_en": "Easy. install via pip install, curl | sh installer; needs git clone (build from source), pnpm install/build; configure API key configuration, sign-in required; one-click setup",
-      "note_zh": "较易上手。可通过 pip install、curl | sh installer 安装；需要 git clone (build from source)、pnpm install/build；需配置 API key configuration、sign-in required；one-click setup"
+      "note_en": "Easy. install via pip install, Homebrew install; needs git clone (build from source), pnpm install/build; configure API key configuration, sign-in required; one-click setup",
+      "note_zh": "较易上手。可通过 pip install、Homebrew install 安装；需要 git clone (build from source)、pnpm install/build；需配置 API key configuration、sign-in required；one-click setup"
     },
-    "doc_score": 65,
+    "doc_score": 62,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -158,7 +159,6 @@
       "has contribution guidance",
       "mentions licensing",
       "documents changes",
-      "publishes a roadmap",
       "long, detailed README"
     ],
     "agents": [
@@ -169,9 +169,9 @@
       "Aider",
       "Goose"
     ],
-    "summary_en": "Appearance follows your OS — see Appearance.",
+    "summary_en": "Pane is a free, open-source app for running coding agents.",
     "summary_zh": "",
-    "install_hint": "npx --yes runpane@latest",
+    "install_hint": "curl -fsSL https://runpane.com/install.sh | sh",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
@@ -179,12 +179,12 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.611
+      "external_link_ratio": 0.772
     },
     "highlights": [
-      "Developers on any OS: Mac, Windows, and Linux are all first-class citizens, with no \"Mac-first with a Windows waitlist\"",
-      "Claude Code on Windows is non-functional when your Windows username contains a period — standard in enterprise Active Directory environments.",
-      "Conductor is Mac-only. No Windows version exists. The founder publicly said Windows support is \"hopefully soon-ish.\"",
+      "Developers on any OS: Pane has desktop apps for Windows, macOS and Linux, and opens repos inside WSL",
+      "Let agents test what they build.",
+      "Keep API keys out of the chat. An agent asks for a key on a masked card, and Pane hands it to the command that needs it. It works with 1Password too.",
       "Anyone tired of juggling terminal windows, alt-tabbing between diff viewers and git clients, or waiting for agents one at a time"
     ],
     "summary_zh_native": "",
@@ -196,7 +196,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:43:23+00:00",
+  "fetched_at": "2026-12-11T20:54:11+00:00",
   "categories": [
     "failover",
     "mobile",

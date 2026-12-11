@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 36,357 |
-| Star velocity | 756.2/day (history basis, 5d span) |
+| Stars | 37,930 |
+| Star velocity | 957.0/day (history basis, 5d span) |
 | Health score | 84/100 |
 | Documentation | 73/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | AGPL-3.0 |
 | Language | Go |
 | Created | 2026-10-08 |
-| Last push | 2026-12-10 (0 days ago) |
-| Analyzed README | 64,442 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-11 (0 days ago) |
+| Analyzed README | 65,974 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -38,13 +38,11 @@
 
 ### Model / provider routing
 
-> model list and the connection test only reach public addresses; to test a local server, add its exact host:port to ARTEXLLMPRIVATEENDPOINTS (comma-separated, for example host.docker.internal:11434).
+> *LLM**: export ANTHROPICAPIKEY=sk-...
 
 ### API gateway / proxy
 
 ### Billing & metering
-
-> rchives for repeatable engagements.
 
 ### Skills & plugins
 
@@ -59,6 +57,8 @@
 > oxies, custom-tool execution specs, capture-proxy rewrite rules and traffic
 
 ### Self-hostable
+
+> l list and the connection test only reach public addresses; to test a local server, add its exact host:port to ARTEXLLMPRIVATEENDPOINTS (comma-separated, for example host.docker.internal:11434).
 
 ### GUI / desktop app
 
@@ -104,7 +104,7 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 91.2 |
+| popularity | 91.6 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 73.0 |

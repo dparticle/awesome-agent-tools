@@ -6,9 +6,9 @@
   "url": "https://github.com/paperclipai/paperclip",
   "description": "The open-source app everyone uses to manage agents at work",
   "homepage": "https://paperclip.ing",
-  "stars": 120910,
-  "forks": 20184,
-  "open_issues": 6864,
+  "stars": 121134,
+  "forks": 20222,
+  "open_issues": 6602,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "workflow-automation"
   ],
   "created_at": "2026-03-02T15:01:51Z",
-  "updated_at": "2026-12-10T19:35:47Z",
-  "pushed_at": "2026-12-10T19:35:41Z",
+  "updated_at": "2026-12-11T20:50:21Z",
+  "pushed_at": "2026-12-11T20:49:43Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 283,
+  "age_days": 284,
   "days_since_push": 0,
   "health_score": 89,
   "health_components": {
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1276,
+    "stars_gained": 1262,
     "days_span": 5,
-    "stars_per_day": 255.2,
-    "lifetime_stars_per_day": 427.24,
+    "stars_per_day": 252.4,
+    "lifetime_stars_per_day": 426.53,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "paperclipai/paperclip",
-    "readme_chars": 34249,
+    "readme_chars": 34243,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -192,7 +192,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:42:50+00:00",
+  "fetched_at": "2026-12-11T20:53:21+00:00",
   "categories": [
     "notifications",
     "sessions-memory",

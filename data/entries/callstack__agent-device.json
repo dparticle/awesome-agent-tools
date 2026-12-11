@@ -6,9 +6,9 @@
   "url": "https://github.com/callstack/agent-device",
   "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud.",
   "homepage": "https://agent-device.dev",
-  "stars": 5688,
-  "forks": 450,
-  "open_issues": 178,
+  "stars": 5703,
+  "forks": 453,
+  "open_issues": 181,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -31,33 +31,33 @@
     "xcuitest"
   ],
   "created_at": "2026-01-30T18:41:54Z",
-  "updated_at": "2026-12-10T18:46:16Z",
-  "pushed_at": "2026-12-10T17:20:51Z",
+  "updated_at": "2026-12-11T20:20:35Z",
+  "pushed_at": "2026-12-11T20:40:22Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 314,
+  "age_days": 315,
   "days_since_push": 0,
   "health_score": 65,
   "health_components": {
     "popularity": 75.1,
-    "momentum": 9.3,
+    "momentum": 9.8,
     "maintenance": 100.0,
-    "documentation": 59.0,
-    "accessibility": 100.0
+    "documentation": 60.0,
+    "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 56,
+    "stars_gained": 59,
     "days_span": 5,
-    "stars_per_day": 11.2,
-    "lifetime_stars_per_day": 18.11,
+    "stars_per_day": 11.8,
+    "lifetime_stars_per_day": 18.1,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "callstack/agent-device",
-    "readme_chars": 14504,
+    "readme_chars": 16180,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -92,8 +92,8 @@
       "cross-agent-support": 5
     },
     "friction": {
-      "level": "turnkey",
-      "score": 18,
+      "level": "low",
+      "score": 24,
       "out_of_the_box": true,
       "non_programmer_friendly": true,
       "easy_signals": [
@@ -102,7 +102,9 @@
       "hard_signals": [
         "npm install/build"
       ],
-      "config_signals": [],
+      "config_signals": [
+        "API key configuration"
+      ],
       "friendliness_signals": [
         "GUI application"
       ],
@@ -113,10 +115,10 @@
         "Android",
         "Web"
       ],
-      "note_en": "Turnkey. install via global npm install; needs npm install/build; GUI application",
-      "note_zh": "开箱即用。可通过 global npm install 安装；需要 npm install/build；GUI application"
+      "note_en": "Easy. install via global npm install; needs npm install/build; configure API key configuration; GUI application",
+      "note_zh": "较易上手。可通过 global npm install 安装；需要 npm install/build；需配置 API key configuration；GUI application"
     },
-    "doc_score": 59,
+    "doc_score": 60,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -145,7 +147,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 2.758
+      "external_link_ratio": 2.781
     },
     "highlights": [
       "\"Implement the onboarding screen, run it on the iOS simulator and Android emulator, and attach screenshots.\"",
@@ -160,7 +162,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:43:01+00:00",
+  "fetched_at": "2026-12-11T20:53:39+00:00",
   "categories": [
     "mcp",
     "mobile",
@@ -180,7 +182,7 @@
       "challenger_name": "getpaseo/paseo",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "medium",
+      "confidence": "high",
       "coverage": 1.0,
       "covered": [
         "agent-runtime",
@@ -193,15 +195,15 @@
         "remote-control",
         "worktree-isolation"
       ],
-      "star_ratio": 4.879,
-      "momentum_ratio": 10.536,
-      "setup_delta": 6,
-      "dominance": 0.97,
+      "star_ratio": 4.883,
+      "momentum_ratio": 10.186,
+      "setup_delta": 0,
+      "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (9/9)",
-        "4.88x the stars (27,752 vs 5,688)",
-        "10.54x the star velocity (118.0/day vs 11.2/day)",
-        "slightly heavier setup (+6 friction, within tolerance)"
+        "4.88x the stars (27,848 vs 5,703)",
+        "10.19x the star velocity (120.2/day vs 11.8/day)",
+        "no harder to set up (24 vs 24 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -232,7 +234,7 @@
         ],
         "incumbent_health": 65,
         "challenger_health": 87,
-        "incumbent_setup_score": 18,
+        "incumbent_setup_score": 24,
         "challenger_setup_score": 24
       }
     }

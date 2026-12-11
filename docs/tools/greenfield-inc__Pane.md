@@ -2,7 +2,7 @@
 
 # greenfield-inc/Pane
 
-> Appearance follows your OS — see Appearance.
+> Pane is a free, open-source app for running coding agents.
 
 [Repository](https://github.com/greenfield-inc/Pane) · [Back to index](../../README.md) · Category: **None**
 
@@ -15,14 +15,14 @@
 | Stars | 725 |
 | Star velocity | 3.0/day (history basis, 5d span) |
 | Health score | 56/100 |
-| Documentation | 65/100 |
+| Documentation | 62/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | NOASSERTION |
 | Language | TypeScript |
 | Created | 2026-02-27 |
-| Last push | 2026-12-10 (0 days ago) |
-| Analyzed README | 52,337 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-11 (0 days ago) |
+| Analyzed README | 58,281 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -44,29 +44,31 @@
 
 ### Workspace isolation
 
-> ack of which agent is on which branch.
+> rack of which agent is on which branch.
 
 ### Model / provider routing
 
 > estions and exits reach this computer's runpane watch, Approvals and phone, and your answers go back to its tab.
 
-### Session persistence
-
 ### Agent runtime
 
-> Run any coding agent, on any OS, from desktop or phone .
+> x · Pane and Conductor · Pane and Paradev · all comparisons
 
 ### MCP support
 
-> s only command names, arguments, and safe usage notes.
+> ad the diff, then commit, rebase and merge from the keyboard.
 
 ### Self-hostable
 
-> d Antigravity drive Pane through the runpane CLI, without the pane MCP tools or Pane's skills.
+> an coordinate your other agents across repositories, panes, tabs, worktrees, and review loops.
+
+### Team collaboration
+
+> phone app that runs agents as chat threads Terminal app, with a server on each machine you use Agents in Capy's cloud or on your computers Desktop app for agents, with cloud workspaces from the Team plan up Mac app for…
 
 ### GUI / desktop app
 
-> with one agent, is a terminal hack that requires tmux, treats Windows as an afterthought, or wants to be your editor, your terminal, and your agent all at once.
+> o each machine counts once however many Pane installs read it.
 
 ### Notifications
 
@@ -85,19 +87,19 @@
 - **Difficulty:** 🟢 Easy (friction score 29/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** yes
-- **Quickest install:** `npx --yes runpane@latest`
+- **Quickest install:** `curl -fsSL https://runpane.com/install.sh | sh`
 
-**Signals that make it easy:** pip install, curl | sh installer, PowerShell irm | iex installer, global npm install, download a release binary, native installer / package
+**Signals that make it easy:** pip install, Homebrew install, curl | sh installer, PowerShell irm | iex installer, global npm install, download a release binary, native installer / package
 
 **Signals that add work:** git clone (build from source), pnpm install/build, npm install/build
 
 **Configuration required:** API key configuration, sign-in required, database migration
 
-*Easy. install via pip install, curl | sh installer; needs git clone (build from source), pnpm install/build; configure API key configuration, sign-in required; one-click setup*
+*Easy. install via pip install, Homebrew install; needs git clone (build from source), pnpm install/build; configure API key configuration, sign-in required; one-click setup*
 
 ## Documentation quality
 
-Score **65/100**, based on these detected signals:
+Score **62/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -108,7 +110,6 @@ Score **65/100**, based on these detected signals:
 - has contribution guidance
 - mentions licensing
 - documents changes
-- publishes a roadmap
 - long, detailed README
 
 ## Score breakdown
@@ -118,7 +119,7 @@ Score **65/100**, based on these detected signals:
 | popularity | 57.2 |
 | momentum | 2.5 |
 | maintenance | 100.0 |
-| documentation | 65.0 |
+| documentation | 62.0 |
 | accessibility | 79.0 |
 
 ---

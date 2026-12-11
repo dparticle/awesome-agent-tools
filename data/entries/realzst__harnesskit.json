@@ -8,7 +8,7 @@
   "homepage": "https://harness-kit.dev/",
   "stars": 518,
   "forks": 56,
-  "open_issues": 5,
+  "open_issues": 8,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -27,8 +27,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 258,
-  "days_since_push": 4,
+  "age_days": 259,
+  "days_since_push": 5,
   "health_score": 56,
   "health_components": {
     "popularity": 54.3,
@@ -42,7 +42,7 @@
     "stars_gained": 8,
     "days_span": 5,
     "stars_per_day": 1.6,
-    "lifetime_stars_per_day": 2.01,
+    "lifetime_stars_per_day": 2.0,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -139,7 +139,7 @@
       "Cross-agent deployment — See which agents have the extension and which don't — deploy to any missing agent with one click.",
       "Portable bundles — Export any Kit as a self-contained .hk-kit.zip to share with teammates or carry across machines.",
       "Agent-first CLI — Discover CLI tools built specifically for agents — the newest frontier of the agent extension ecosystem.",
-      "One-click audit — Run a full security scan across all extensions with a single click."
+      "Effortless management — Enable or disable right from the list."
     ],
     "summary_zh_native": "免费、开源的一站式平台，统一管理你所有的 AI 编程 Agent —— 覆盖桌面、CLI、Web 三端。",
     "highlights_zh": [
@@ -155,7 +155,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:43:29+00:00",
+  "fetched_at": "2026-12-11T20:54:20+00:00",
   "categories": [
     "desktop-ui",
     "mcp",

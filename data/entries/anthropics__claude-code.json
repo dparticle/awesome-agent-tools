@@ -6,19 +6,19 @@
   "url": "https://github.com/anthropics/claude-code",
   "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
   "homepage": "https://code.claude.com/docs/en/overview",
-  "stars": 158835,
-  "forks": 25268,
-  "open_issues": 13553,
+  "stars": 158999,
+  "forks": 25296,
+  "open_issues": 13227,
   "language": "TypeScript",
   "license": "",
   "topics": [],
   "created_at": "2025-02-22T17:41:21Z",
-  "updated_at": "2026-12-10T19:27:07Z",
-  "pushed_at": "2026-12-10T18:24:58Z",
+  "updated_at": "2026-12-11T20:52:50Z",
+  "pushed_at": "2026-12-11T19:54:56Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 656,
+  "age_days": 657,
   "days_since_push": 0,
   "health_score": 90,
   "health_components": {
@@ -30,10 +30,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 650,
+    "stars_gained": 709,
     "days_span": 5,
-    "stars_per_day": 130.0,
-    "lifetime_stars_per_day": 242.13,
+    "stars_per_day": 141.8,
+    "lifetime_stars_per_day": 242.01,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -105,7 +105,7 @@
     "seed_reason": "The reference agentic coding tool.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-10T19:42:33+00:00",
+  "fetched_at": "2026-12-11T20:52:55+00:00",
   "categories": [
     "failover"
   ],

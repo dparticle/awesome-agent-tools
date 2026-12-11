@@ -6,9 +6,9 @@
   "url": "https://github.com/qybaihe/bla",
   "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
   "homepage": "https://bla.tools",
-  "stars": 8644,
-  "forks": 1034,
-  "open_issues": 9,
+  "stars": 8693,
+  "forks": 1038,
+  "open_issues": 11,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -33,27 +33,27 @@
     "webassembly"
   ],
   "created_at": "2026-10-25T05:25:45Z",
-  "updated_at": "2026-12-10T19:29:27Z",
-  "pushed_at": "2026-12-10T14:49:32Z",
+  "updated_at": "2026-12-11T20:50:30Z",
+  "pushed_at": "2026-12-11T16:52:33Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 46,
+  "age_days": 47,
   "days_since_push": 0,
-  "health_score": 77,
+  "health_score": 76,
   "health_components": {
-    "popularity": 78.7,
-    "momentum": 58.5,
+    "popularity": 78.8,
+    "momentum": 54.8,
     "maintenance": 100.0,
     "documentation": 81.0,
     "accessibility": 65.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 351,
+    "stars_gained": 329,
     "days_span": 5,
-    "stars_per_day": 70.2,
-    "lifetime_stars_per_day": 187.91,
+    "stars_per_day": 65.8,
+    "lifetime_stars_per_day": 184.96,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -131,7 +131,7 @@
     "agents": [],
     "summary_en": "English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Türkçe · Русский · Tiếng Việt · ไทย · Deutsch · Español · Français · Українська · Polski · Português (Brasil) · العربية · فارسی · Bahasa Indonesia · Italiano · Ελληνικά · മലയാളം · Roman Urdu · Română",
     "summary_zh": "",
-    "install_hint": "npx -y bla-agents@3.10.1 harden . --dry-run",
+    "install_hint": "npx -y bla-agents@3.10.3 harden . --dry-run",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
@@ -153,7 +153,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:42:42+00:00",
+  "fetched_at": "2026-12-11T20:53:09+00:00",
   "categories": [
     "failover",
     "failover-2",

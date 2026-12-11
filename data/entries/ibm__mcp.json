@@ -6,7 +6,7 @@
   "url": "https://github.com/IBM/mcp",
   "description": "A collection of Model Context Protocol (MCP) servers, clients and developer tools by IBM.",
   "homepage": "https://www.ibm.com/think/topics/model-context-protocol",
-  "stars": 421,
+  "stars": 423,
   "forks": 93,
   "open_issues": 3,
   "language": "",
@@ -20,27 +20,27 @@
     "tools"
   ],
   "created_at": "2025-04-02T23:35:03Z",
-  "updated_at": "2026-12-07T21:51:00Z",
+  "updated_at": "2026-12-11T16:55:28Z",
   "pushed_at": "2026-10-01T16:12:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 616,
-  "days_since_push": 70,
+  "age_days": 617,
+  "days_since_push": 71,
   "health_score": 42,
   "health_components": {
     "popularity": 52.5,
-    "momentum": 0.0,
+    "momentum": 0.3,
     "maintenance": 78.0,
     "documentation": 36.0,
     "accessibility": 52.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 0,
+    "stars_gained": 2,
     "days_span": 5,
-    "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 0.68,
+    "stars_per_day": 0.4,
+    "lifetime_stars_per_day": 0.69,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -118,7 +118,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:43:35+00:00",
+  "fetched_at": "2026-12-11T20:54:29+00:00",
   "categories": [
     "failover-2",
     "mcp"

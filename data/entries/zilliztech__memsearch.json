@@ -6,9 +6,9 @@
   "url": "https://github.com/zilliztech/memsearch",
   "description": "A persistent, unified memory layer for all your AI agents (e.g. Claude Code, Codex, DSH), backed by Markdown and Milvus.",
   "homepage": "https://zilliztech.github.io/memsearch/",
-  "stars": 3031,
-  "forks": 304,
-  "open_issues": 262,
+  "stars": 3042,
+  "forks": 306,
+  "open_issues": 256,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -33,26 +33,26 @@
     "skills"
   ],
   "created_at": "2026-02-09T02:29:16Z",
-  "updated_at": "2026-12-10T18:17:41Z",
-  "pushed_at": "2026-12-10T10:11:33Z",
+  "updated_at": "2026-12-11T18:56:15Z",
+  "pushed_at": "2026-12-11T11:07:54Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 304,
+  "age_days": 305,
   "days_since_push": 0,
   "health_score": 57,
   "health_components": {
-    "popularity": 69.6,
-    "momentum": 4.7,
+    "popularity": 69.7,
+    "momentum": 6.0,
     "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 45.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 28,
+    "stars_gained": 36,
     "days_span": 5,
-    "stars_per_day": 5.6,
+    "stars_per_day": 7.2,
     "lifetime_stars_per_day": 9.97,
     "basis": "history",
     "is_fast_riser": true
@@ -155,7 +155,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:43:06+00:00",
+  "fetched_at": "2026-12-11T20:53:46+00:00",
   "categories": [
     "failover",
     "failover-2",
@@ -186,14 +186,14 @@
         "skills-plugins",
         "team-collaboration"
       ],
-      "star_ratio": 22.03,
-      "momentum_ratio": 38.0,
+      "star_ratio": 22.006,
+      "momentum_ratio": 29.389,
       "setup_delta": 2,
       "dominance": 0.99,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "22.03x the stars (66,774 vs 3,031)",
-        "38.00x the star velocity (212.8/day vs 5.6/day)",
+        "22.01x the stars (66,941 vs 3,042)",
+        "29.39x the star velocity (211.6/day vs 7.2/day)",
         "slightly heavier setup (+2 friction, within tolerance)"
       ],
       "reasons_zh": [],

@@ -12,19 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 611 |
+| Stars | 612 |
 | Star velocity | 1.2/day (history basis, 5d span) |
 | Health score | 53/100 |
 | Documentation | 61/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2022-03-18 |
-| Last push | 2026-11-21 (19 days ago) |
+| Last push | 2026-11-21 (20 days ago) |
 | Analyzed README | 22,059 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [mindmuxai/brain.md](https://github.com/mindmuxai/brain.md)** — Superseded by mindmuxai/brain.md: covers 100% of capabilities (4/4).
 
 ## What it solves
 

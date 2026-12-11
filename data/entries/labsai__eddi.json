@@ -8,7 +8,7 @@
   "homepage": "https://eddi.technology",
   "stars": 421,
   "forks": 135,
-  "open_issues": 91,
+  "open_issues": 88,
   "language": "Java",
   "license": "Apache-2.0",
   "topics": [
@@ -33,11 +33,11 @@
   ],
   "created_at": "2016-10-13T13:29:22Z",
   "updated_at": "2026-12-10T11:00:17Z",
-  "pushed_at": "2026-12-10T19:41:11Z",
+  "pushed_at": "2026-12-11T20:38:21Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 3710,
+  "age_days": 3711,
   "days_since_push": 0,
   "health_score": 54,
   "health_components": {
@@ -164,7 +164,7 @@
     },
     "highlights": [
       "Authentication: OAuth 2.0 with Keycloak, role-based access, and enforced token audience.",
-      "Open protocols. EDDI is an MCP server (131 tools) and an MCP client, speaks A2A, and can serve deployed agents through an OpenAI-compatible /v1 API (off by default).",
+      "Open protocols. EDDI is an MCP server (133 tools) and an MCP client, speaks A2A, and can serve deployed agents through an OpenAI-compatible /v1 API (off by default).",
       "Secrets vault: envelope encryption (PBKDF2 and AES-256-GCM) with key rotation.",
       "Run. Agents work alone or as a team, with any of 19 model providers, local models included, on your own servers. It installs with one Docker command or on Kubernetes and OpenShift, on Mongo…"
     ],
@@ -177,7 +177,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:43:35+00:00",
+  "fetched_at": "2026-12-11T20:54:29+00:00",
   "categories": [
     "desktop-ui",
     "sessions-memory",

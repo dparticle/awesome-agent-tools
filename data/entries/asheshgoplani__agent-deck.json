@@ -6,9 +6,9 @@
   "url": "https://github.com/asheshgoplani/agent-deck",
   "description": "Terminal session manager for AI coding agents. One TUI for Claude, Gemini, OpenCode, Codex, and more.",
   "homepage": "https://discord.gg/e4xSs6NBN8",
-  "stars": 1383,
-  "forks": 247,
-  "open_issues": 73,
+  "stars": 1387,
+  "forks": 249,
+  "open_issues": 25,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -32,77 +32,80 @@
     "tui"
   ],
   "created_at": "2025-12-03T17:08:12Z",
-  "updated_at": "2026-12-10T14:02:39Z",
-  "pushed_at": "2026-12-10T17:55:57Z",
+  "updated_at": "2026-12-11T10:23:57Z",
+  "pushed_at": "2026-12-11T20:45:59Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 372,
+  "age_days": 373,
   "days_since_push": 0,
   "health_score": 60,
   "health_components": {
     "popularity": 62.8,
-    "momentum": 4.2,
+    "momentum": 3.8,
     "maintenance": 100.0,
-    "documentation": 60.0,
+    "documentation": 61.0,
     "accessibility": 100.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 25,
+    "stars_gained": 23,
     "days_span": 5,
-    "stars_per_day": 5.0,
+    "stars_per_day": 4.6,
     "lifetime_stars_per_day": 3.72,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "asheshgoplani/agent-deck",
-    "readme_chars": 5448,
+    "readme_chars": 8353,
     "capabilities": [
       "remote-control",
       "mobile-access",
+      "multi-agent-orchestration",
       "worktree-isolation",
       "usage-analytics",
-      "session-persistence",
-      "agent-runtime",
+      "skills-plugins",
       "mcp-support",
       "gui-desktop",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "remote-control": "groups and config: MCP and skills managers, groups, accounts, search, status, forking, archive, feedback",
-      "mobile-access": "groups and config: MCP and skills managers, groups, accounts, search, status, forking, archive, feedback",
-      "worktree-isolation": "very guide and reference in one list",
-      "usage-analytics": "search, status, forking, archive, feedback",
-      "session-persistence": "ways to install, updates, uninstall and shell completion: Install and update.",
-      "agent-runtime": "",
-      "mcp-support": "",
-      "gui-desktop": "sandboxes: git worktrees, Docker sandbox",
-      "cross-agent-support": "Mentions Claude Code, Codex, Gemini CLI, OpenCode"
+      "remote-control": "",
+      "mobile-access": "",
+      "multi-agent-orchestration": "and hand work from one to another.",
+      "worktree-isolation": "o report a vulnerability, follow SECURITY.md.",
+      "usage-analytics": "ups, search, forking, archive",
+      "skills-plugins": "urity before you open the web UI beyond 127.0.0.1.",
+      "mcp-support": "gent-deck remote add puts an SSH host's sessions next to your local ones; agent-deck web serves them all in a browser, with an optional phone layout.",
+      "gui-desktop": "i, Pi and more, each in its own tmux session, all in one list.",
+      "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Crush"
     },
     "capability_hits": {
       "remote-control": 1,
       "mobile-access": 1,
-      "worktree-isolation": 2,
+      "multi-agent-orchestration": 1,
+      "worktree-isolation": 3,
       "usage-analytics": 1,
-      "session-persistence": 1,
-      "agent-runtime": 1,
-      "mcp-support": 1,
-      "gui-desktop": 1,
-      "cross-agent-support": 4
+      "skills-plugins": 1,
+      "mcp-support": 2,
+      "gui-desktop": 4,
+      "cross-agent-support": 7
     },
     "friction": {
       "level": "turnkey",
-      "score": 7,
+      "score": 4,
       "out_of_the_box": true,
       "non_programmer_friendly": false,
       "easy_signals": [
         "Homebrew install",
+        "go install",
         "curl | sh installer"
       ],
       "hard_signals": [],
-      "config_signals": [],
+      "config_signals": [
+        "server/reverse-proxy setup"
+      ],
       "friendliness_signals": [],
       "platforms": [
         "macOS",
@@ -110,10 +113,10 @@
         "Linux",
         "Web"
       ],
-      "note_en": "Turnkey. install via Homebrew install, curl | sh installer",
-      "note_zh": "开箱即用。可通过 Homebrew install、curl | sh installer 安装"
+      "note_en": "Turnkey. install via Homebrew install, go install; configure server/reverse-proxy setup",
+      "note_zh": "开箱即用。可通过 Homebrew install、go install 安装；需配置 server/reverse-proxy setup"
     },
-    "doc_score": 60,
+    "doc_score": 61,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -130,9 +133,12 @@
       "Claude Code",
       "Codex",
       "Gemini CLI",
-      "OpenCode"
+      "OpenCode",
+      "Cursor",
+      "Copilot",
+      "Crush"
     ],
-    "summary_en": "Agent Deck runs all your AI coding agents (Claude Code, Codex, Gemini CLI, Antigravity CLI, OpenCode and more) in one terminal and shows which ones are working, waiting, or done.",
+    "summary_en": "Run many AI agent harnesses side by side, jump between them, and hand work from one to another.",
     "summary_zh": "",
     "install_hint": "curl -fsSL https://raw.githubusercontent.com/asheshgoplani/agent-deck/main/install.sh | bash",
     "source": "raw:HEAD/README.md",
@@ -140,10 +146,12 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 2.753
+      "external_link_ratio": 1.676
     },
     "highlights": [
-      "Worktrees and sandboxes: git worktrees, Docker sandbox"
+      "Run several harnesses on one project.",
+      "Worktrees and sandboxes: git worktrees, Docker sandbox",
+      "Give each session its own setup."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -154,11 +162,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:43:12+00:00",
+  "fetched_at": "2026-12-11T20:53:55+00:00",
   "categories": [
-    "failover",
-    "mcp",
-    "mobile"
+    "failover-2",
+    "mobile",
+    "parallelism"
   ],
   "primary_category": "mobile",
   "lifecycle": {

@@ -6,7 +6,7 @@
   "url": "https://github.com/superagent-ai/grok-cli",
   "description": "An open-source coding agent for the Grok API",
   "homepage": "",
-  "stars": 3528,
+  "stars": 3529,
   "forks": 428,
   "open_issues": 37,
   "language": "TypeScript",
@@ -21,27 +21,27 @@
     "xai"
   ],
   "created_at": "2025-07-14T07:57:39Z",
-  "updated_at": "2026-12-08T22:42:15Z",
+  "updated_at": "2026-12-11T12:54:17Z",
   "pushed_at": "2026-07-06T14:05:33Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 514,
-  "days_since_push": 157,
+  "age_days": 515,
+  "days_since_push": 158,
   "health_score": 51,
   "health_components": {
     "popularity": 71.0,
-    "momentum": 0.5,
+    "momentum": 1.0,
     "maintenance": 55.0,
     "documentation": 57.0,
     "accessibility": 90.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
+    "stars_gained": 6,
     "days_span": 5,
-    "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 6.86,
+    "stars_per_day": 1.2,
+    "lifetime_stars_per_day": 6.85,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -144,7 +144,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:43:05+00:00",
+  "fetched_at": "2026-12-11T20:53:44+00:00",
   "categories": [
     "mobile",
     "notifications",

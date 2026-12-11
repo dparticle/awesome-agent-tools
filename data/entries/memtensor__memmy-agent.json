@@ -7,8 +7,8 @@
   "description": "🍙  A personal AI agent & local memory hub for all AI agents, gives every AI one shared, fully controlled memory and persistent context — all AI remember the same you. Now supports Claude Code, Codex, OpenClaw and Hermes Agent etc.",
   "homepage": "https://memmy.bot",
   "stars": 2386,
-  "forks": 233,
-  "open_issues": 46,
+  "forks": 234,
+  "open_issues": 48,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "tui"
   ],
   "created_at": "2026-07-16T07:57:45Z",
-  "updated_at": "2026-12-10T14:10:50Z",
-  "pushed_at": "2026-12-10T12:56:52Z",
+  "updated_at": "2026-12-11T16:20:23Z",
+  "pushed_at": "2026-12-11T09:03:02Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 147,
+  "age_days": 148,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
@@ -54,7 +54,7 @@
     "stars_gained": 5,
     "days_span": 5,
     "stars_per_day": 1.0,
-    "lifetime_stars_per_day": 16.23,
+    "lifetime_stars_per_day": 16.12,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -163,18 +163,76 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:43:07+00:00",
+  "fetched_at": "2026-12-11T20:53:48+00:00",
   "categories": [
     "desktop-ui",
     "failover",
     "sessions-memory"
   ],
-  "primary_category": "failover",
+  "primary_category": "sessions-memory",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by akitaonrails/ai-memory: covers 100% of capabilities (7/7).",
+    "note_zh": "已被 akitaonrails/ai-memory 取代：covers 100% of capabilities (7/7)。",
+    "superseded_by": "akitaonrails/ai-memory",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "memtensor/memmy-agent",
+      "challenger": "akitaonrails/ai-memory",
+      "incumbent_name": "MemTensor/memmy-agent",
+      "challenger_name": "akitaonrails/ai-memory",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "memory-context",
+        "model-routing",
+        "team-collaboration"
+      ],
+      "star_ratio": 7.115,
+      "momentum_ratio": 35.4,
+      "setup_delta": 4,
+      "dominance": 0.98,
+      "reasons": [
+        "covers 100% of capabilities (7/7)",
+        "7.12x the stars (16,977 vs 2,386)",
+        "35.40x the star velocity (35.4/day vs 1.0/day)",
+        "slightly heavier setup (+4 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "team-collaboration"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "security-isolation",
+          "skills-plugins",
+          "team-collaboration",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 56,
+        "challenger_health": 69,
+        "incumbent_setup_score": 42,
+        "challenger_setup_score": 46
+      }
+    }
   }
 }

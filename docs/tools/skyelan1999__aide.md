@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 529 |
-| Star velocity | 16.8/day (history basis, 5d span) |
+| Stars | 536 |
+| Star velocity | 15.8/day (history basis, 5d span) |
 | Health score | 53/100 |
 | Documentation | 58/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Go |
 | Created | 2026-09-23 |
-| Last push | 2026-12-10 (0 days ago) |
+| Last push | 2026-12-10 (1 days ago) |
 | Analyzed README | 4,555 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [paperclipai/paperclip](https://github.com/paperclipai/paperclip)** — Superseded by paperclipai/paperclip: covers 100% of capabilities (6/6).
@@ -79,8 +79,8 @@ Score **58/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 54.5 |
-| momentum | 14.0 |
+| popularity | 54.6 |
+| momentum | 13.2 |
 | maintenance | 100.0 |
 | documentation | 58.0 |
 | accessibility | 43.0 |

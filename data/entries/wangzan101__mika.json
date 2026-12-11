@@ -6,9 +6,9 @@
   "url": "https://github.com/wangzan101/Mika",
   "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
   "homepage": "https://mikaphone.com",
-  "stars": 11219,
-  "forks": 2518,
-  "open_issues": 27,
+  "stars": 11276,
+  "forks": 2534,
+  "open_issues": 33,
   "language": "Kotlin",
   "license": "Apache-2.0",
   "topics": [
@@ -22,33 +22,33 @@
     "mobile-agent"
   ],
   "created_at": "2026-10-29T14:34:07Z",
-  "updated_at": "2026-12-10T19:38:26Z",
-  "pushed_at": "2026-12-10T19:40:04Z",
+  "updated_at": "2026-12-11T20:51:35Z",
+  "pushed_at": "2026-12-11T16:39:17Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 42,
+  "age_days": 43,
   "days_since_push": 0,
   "health_score": 77,
   "health_components": {
     "popularity": 81.0,
-    "momentum": 68.3,
+    "momentum": 69.3,
     "maintenance": 100.0,
     "documentation": 49.0,
     "accessibility": 80.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 410,
+    "stars_gained": 416,
     "days_span": 5,
-    "stars_per_day": 82.0,
-    "lifetime_stars_per_day": 267.12,
+    "stars_per_day": 83.2,
+    "lifetime_stars_per_day": 262.23,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "wangzan101/Mika",
-    "readme_chars": 21521,
+    "readme_chars": 21916,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -122,13 +122,13 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.279
+      "external_link_ratio": 0.274
     },
     "highlights": [
       "Automation: \"Do my daily check-ins in these shopping apps, and every day at 8 from now on\", \"Tell me when this drops by more than $50\"",
       "Phone data: \"Move tomorrow's meeting to 4 and text everyone invited\", \"What was that verification code just now?\", \"Turn on Do Not Disturb and turn it off at 7 tomorrow\" (asks you before de…",
       "Extensions: MCP servers (Notion, GitHub and more, with guided setup) and plugins; a Feishu bot (Feishu).",
-      "Create: send a photo, \"change the background to a beach\"; \"make a 5-second video from this photo\" (images with OpenAI or Gemini, videos with Volcengine Ark Seedance, all on your own key)"
+      "Create: send a photo, \"change the background to a beach\"; \"make a 5-second video from this photo\" (images with OpenAI or Gemini, videos with Volcengine Ark Seedance or OpenAI, all on your o…"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -139,7 +139,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:42:40+00:00",
+  "fetched_at": "2026-12-11T20:53:05+00:00",
   "categories": [
     "mobile"
   ],

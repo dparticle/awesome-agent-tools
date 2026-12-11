@@ -6,34 +6,34 @@
   "url": "https://github.com/trycompai/crm",
   "description": "Comp AI CRM is an open source, CRM designed for AI agents. Agentic-first CRM.",
   "homepage": "https://trycrm.ai",
-  "stars": 12414,
-  "forks": 1853,
+  "stars": 12426,
+  "forks": 1855,
   "open_issues": 23,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
   "created_at": "2026-07-31T21:38:51Z",
-  "updated_at": "2026-12-10T18:47:33Z",
+  "updated_at": "2026-12-11T18:19:45Z",
   "pushed_at": "2026-11-01T22:51:10Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "release",
-  "age_days": 131,
-  "days_since_push": 38,
-  "health_score": 49,
+  "age_days": 132,
+  "days_since_push": 39,
+  "health_score": 50,
   "health_components": {
     "popularity": 81.9,
-    "momentum": 7.7,
+    "momentum": 8.5,
     "maintenance": 78.0,
     "documentation": 49.0,
     "accessibility": 10.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 46,
+    "stars_gained": 51,
     "days_span": 5,
-    "stars_per_day": 9.2,
-    "lifetime_stars_per_day": 94.76,
+    "stars_per_day": 10.2,
+    "lifetime_stars_per_day": 94.14,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -121,16 +121,69 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:42:39+00:00",
+  "fetched_at": "2026-12-11T20:53:03+00:00",
   "categories": [
-    "billing-3"
+    "teams-self-hosting"
   ],
-  "primary_category": "billing-3",
+  "primary_category": "teams-self-hosting",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by BaaRai/ARTEX: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 BaaRai/ARTEX 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "BaaRai/ARTEX",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "trycompai/crm",
+      "challenger": "baarai/artex",
+      "incumbent_name": "trycompai/crm",
+      "challenger_name": "BaaRai/ARTEX",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "billing-metering",
+        "mcp-support",
+        "model-routing",
+        "self-hosted"
+      ],
+      "star_ratio": 3.052,
+      "momentum_ratio": 93.824,
+      "setup_delta": -15,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "3.05x the stars (37,930 vs 12,426)",
+        "93.82x the star velocity (957.0/day vs 10.2/day)",
+        "no harder to set up (75 vs 90 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "billing-metering",
+          "mcp-support",
+          "model-routing",
+          "self-hosted"
+        ],
+        "challenger_capabilities": [
+          "api-gateway",
+          "auto-failover",
+          "billing-metering",
+          "gui-desktop",
+          "mcp-support",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 50,
+        "challenger_health": 84,
+        "incumbent_setup_score": 90,
+        "challenger_setup_score": 75
+      }
+    }
   }
 }

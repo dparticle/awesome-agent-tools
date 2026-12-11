@@ -21,7 +21,7 @@
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-03-27 |
-| Last push | 2026-12-06 (4 days ago) |
+| Last push | 2026-12-06 (5 days ago) |
 | Analyzed README | 18,963 chars from `raw:HEAD/README.md` |
 
 ## What it solves

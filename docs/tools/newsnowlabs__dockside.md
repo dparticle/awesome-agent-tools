@@ -14,14 +14,14 @@
 | --- | --- |
 | Stars | 324 |
 | Star velocity | 0.0/day (history basis, 5d span) |
-| Health score | 44/100 |
+| Health score | 48/100 |
 | Documentation | 62/100 |
-| Tier | 👀 Watchlist |
+| Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2021-09-12 |
-| Last push | 2026-11-01 (38 days ago) |
+| Last push | 2026-12-11 (0 days ago) |
 | Analyzed README | 25,556 chars from `raw:HEAD/docs/README.md` |
 
 ## What it solves
@@ -87,7 +87,7 @@ Score **62/100**, based on these detected signals:
 | --- | ---: |
 | popularity | 50.2 |
 | momentum | 0.0 |
-| maintenance | 78.0 |
+| maintenance | 100.0 |
 | documentation | 62.0 |
 | accessibility | 35.0 |
 

@@ -4,11 +4,11 @@
   "name": "context-attachment-manager",
   "owner": "chipfighter",
   "url": "https://github.com/chipfighter/context-attachment-manager",
-  "description": "Keep long, image-heavy AI agent chats fast (Codex, Claude Code, WorkBuddy, Gemini CLI, DeepSeek Harness, Hermes Agent & more): earlier images become ID placeholders the model fetches back on demand, even after compaction. Local, cache-friendly, MIT.",
+  "description": "Keep long, image-heavy chats fast in Codex, Claude Code, Google Antigravity App, WorkBuddy, Gemini CLI, DeepSeek Harness, Hermes Agent and more. CAM replaces earlier images with short IDs and fetches originals on demand, even after compaction. Local, cache-friendly, MIT.",
   "homepage": "",
-  "stars": 847,
+  "stars": 849,
   "forks": 86,
-  "open_issues": 1,
+  "open_issues": 4,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "vlm"
   ],
   "created_at": "2026-09-24T05:00:09Z",
-  "updated_at": "2026-12-08T15:39:39Z",
-  "pushed_at": "2026-12-09T12:09:50Z",
+  "updated_at": "2026-12-11T07:17:39Z",
+  "pushed_at": "2026-12-11T07:46:49Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 77,
-  "days_since_push": 1,
-  "health_score": 53,
+  "age_days": 78,
+  "days_since_push": 0,
+  "health_score": 52,
   "health_components": {
     "popularity": 58.6,
-    "momentum": 0.8,
+    "momentum": 1.2,
     "maintenance": 100.0,
     "documentation": 48.0,
-    "accessibility": 70.0
+    "accessibility": 64.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 5,
+    "stars_gained": 7,
     "days_span": 5,
-    "stars_per_day": 1.0,
-    "lifetime_stars_per_day": 11.0,
+    "stars_per_day": 1.4,
+    "lifetime_stars_per_day": 10.88,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "chipfighter/context-attachment-manager",
-    "readme_chars": 15112,
+    "readme_chars": 15593,
     "capabilities": [
       "parallel-execution",
       "agent-runtime",
@@ -68,9 +68,9 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "parallel-execution": "penCode, pi, Qwen Code, Cline, Kilo Code, goose and Cherry Studio also have adapters that we have not tested live yet).",
+      "parallel-execution": "ave not tested live yet).",
       "agent-runtime": "heir code and docs, and have not been tested live yet.",
-      "mcp-support": "nd Hermes Agent are tested live (OpenCode, pi, Qwen Code, Cline, Kilo Code, goose and Cherry Studio also have adapters that we have not tested live yet).",
+      "mcp-support": "tudio also have adapters that we have not tested live yet).",
       "cross-agent-support": "Mentions Claude Code, Cline, Codex, Gemini CLI"
     },
     "capability_hits": {
@@ -81,19 +81,23 @@
     },
     "friction": {
       "level": "low",
-      "score": 30,
+      "score": 36,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [],
       "hard_signals": [],
-      "config_signals": [],
+      "config_signals": [
+        "sign-in required"
+      ],
       "friendliness_signals": [],
       "platforms": [
+        "macOS",
+        "Windows",
         "Linux",
         "Web"
       ],
-      "note_en": "Easy. No setup signals found in the README.",
-      "note_zh": "较易上手。README 中没有找到安装/配置说明。"
+      "note_en": "Easy. configure sign-in required",
+      "note_zh": "较易上手。需配置 sign-in required"
     },
     "doc_score": 48,
     "doc_signals": [
@@ -123,7 +127,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.926
+      "external_link_ratio": 0.962
     },
     "highlights": [
       "Claude Code (Sonnet 5.5): in a 16-turn short-film task whose images exist only in the conversation, we compacted the chat and then asked about the images.",
@@ -143,7 +147,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:43:20+00:00",
+  "fetched_at": "2026-12-11T20:54:07+00:00",
   "categories": [
     "mcp",
     "parallelism"
@@ -170,15 +174,15 @@
         "mcp-support",
         "parallel-execution"
       ],
-      "star_ratio": 41.066,
-      "momentum_ratio": 23.6,
-      "setup_delta": -28,
+      "star_ratio": 40.989,
+      "momentum_ratio": 18.143,
+      "setup_delta": -34,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "41.07x the stars (34,783 vs 847)",
-        "23.60x the star velocity (23.6/day vs 1.0/day)",
-        "no harder to set up (2 vs 30 friction)"
+        "40.99x the stars (34,800 vs 849)",
+        "18.14x the star velocity (25.4/day vs 1.4/day)",
+        "no harder to set up (2 vs 36 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -202,9 +206,9 @@
           "team-collaboration",
           "worktree-isolation"
         ],
-        "incumbent_health": 53,
+        "incumbent_health": 52,
         "challenger_health": 68,
-        "incumbent_setup_score": 30,
+        "incumbent_setup_score": 36,
         "challenger_setup_score": 2
       }
     }

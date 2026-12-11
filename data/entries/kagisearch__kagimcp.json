@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 727,
-  "days_since_push": 1,
+  "age_days": 728,
+  "days_since_push": 2,
   "health_score": 48,
   "health_components": {
     "popularity": 55.3,
@@ -124,7 +124,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:43:26+00:00",
+  "fetched_at": "2026-12-11T20:54:15+00:00",
   "categories": [
     "teams-self-hosting"
   ],
@@ -150,14 +150,14 @@
         "model-routing",
         "self-hosted"
       ],
-      "star_ratio": 207.038,
-      "momentum_ratio": 638.0,
+      "star_ratio": 207.421,
+      "momentum_ratio": 631.0,
       "setup_delta": -1,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "207.04x the stars (120,910 vs 584)",
-        "638.00x the star velocity (255.2/day vs 0.4/day)",
+        "207.42x the stars (121,134 vs 584)",
+        "631.00x the star velocity (252.4/day vs 0.4/day)",
         "no harder to set up (45 vs 46 friction)"
       ],
       "reasons_zh": [],

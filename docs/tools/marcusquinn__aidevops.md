@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 483 |
+| Stars | 484 |
 | Star velocity | 0.4/day (history basis, 5d span) |
 | Health score | 55/100 |
 | Documentation | 76/100 |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Shell |
 | Created | 2025-11-09 |
-| Last push | 2026-12-10 (0 days ago) |
-| Analyzed README | 43,633 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-11 (0 days ago) |
+| Analyzed README | 45,184 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -89,9 +89,9 @@
 
 **Signals that add work:** git clone (build from source), npm install/build
 
-**Configuration required:** environment variables, sign-in required, database migration, server/reverse-proxy setup, process manager
+**Configuration required:** environment variables, OAuth login flow, sign-in required, database migration, server/reverse-proxy setup, process manager
 
-*Some setup. install via Homebrew install, global npm install; needs git clone (build from source), npm install/build; configure environment variables, sign-in required; GUI application*
+*Some setup. install via Homebrew install, global npm install; needs git clone (build from source), npm install/build; configure environment variables, OAuth login flow; GUI application*
 
 ## Documentation quality
 

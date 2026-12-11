@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 6,509 |
-| Star velocity | 70.4/day (history basis, 5d span) |
-| Health score | 75/100 |
-| Documentation | 68/100 |
+| Stars | 6,574 |
+| Star velocity | 63.6/day (history basis, 5d span) |
+| Health score | 74/100 |
+| Documentation | 69/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | NOASSERTION |
 | Language | TypeScript |
 | Created | 2026-11-10 |
-| Last push | 2026-12-10 (0 days ago) |
-| Analyzed README | 29,717 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-11 (0 days ago) |
+| Analyzed README | 30,037 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -39,6 +39,8 @@
 ### GUI / desktop app
 
 > conversations up to 128K–256K also stay within consumer VRAM limits instead of running out of memory — including Qwen4-35B-A3B with native vision (mmproj-BF16), embedded MTP speculative decoding, and native Apple Silico…
+
+### Notifications
 
 ### Cross-agent support
 
@@ -61,7 +63,7 @@
 
 ## Documentation quality
 
-Score **68/100**, based on these detected signals:
+Score **69/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -80,10 +82,10 @@ Score **68/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 76.3 |
-| momentum | 58.7 |
+| popularity | 76.4 |
+| momentum | 53.0 |
 | maintenance | 100.0 |
-| documentation | 68.0 |
+| documentation | 69.0 |
 | accessibility | 75.0 |
 
 ---

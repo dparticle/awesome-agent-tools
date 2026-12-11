@@ -6,9 +6,9 @@
   "url": "https://github.com/langfuse/langfuse",
   "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
   "homepage": "https://langfuse.com",
-  "stars": 38472,
-  "forks": 4436,
-  "open_issues": 1310,
+  "stars": 38510,
+  "forks": 4447,
+  "open_issues": 1331,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -34,26 +34,26 @@
     "self-hosted"
   ],
   "created_at": "2023-05-18T17:47:09Z",
-  "updated_at": "2026-12-10T19:20:13Z",
-  "pushed_at": "2026-12-10T19:41:07Z",
+  "updated_at": "2026-12-11T20:34:17Z",
+  "pushed_at": "2026-12-11T20:08:33Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1302,
+  "age_days": 1303,
   "days_since_push": 0,
   "health_score": 78,
   "health_components": {
     "popularity": 91.7,
-    "momentum": 39.5,
+    "momentum": 40.2,
     "maintenance": 100.0,
     "documentation": 81.0,
     "accessibility": 84.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 237,
+    "stars_gained": 241,
     "days_span": 5,
-    "stars_per_day": 47.4,
+    "stars_per_day": 48.2,
     "lifetime_stars_per_day": 29.55,
     "basis": "history",
     "is_fast_riser": true
@@ -161,8 +161,8 @@
     "highlights": [
       "Comprehensive API: Langfuse is frequently used to power bespoke AI engineering workflows while using the building blocks provided by Langfuse via the API.",
       "Topics (beta) continuously clusters production traces into named topics across Intent, Sentiment, Outcome, and Issues, so you can see how your agent is used and where it breaks without read…",
-      "Metrics and Dashboards: Track latency, cost, and quality across any dimension with custom dashboards, the metrics API, and alerts.",
-      "AI Gateway gives your organization one endpoint for calls to your model providers."
+      "AI Gateway gives your organization one endpoint for calls to your model providers.",
+      "Metrics and Dashboards: Track latency, cost, and quality across any dimension with custom dashboards, the metrics API, and alerts."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -173,7 +173,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:42:57+00:00",
+  "fetched_at": "2026-12-11T20:53:31+00:00",
   "categories": [
     "failover",
     "failover-2",

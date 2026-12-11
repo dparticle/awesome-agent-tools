@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 847 |
-| Star velocity | 1.0/day (history basis, 5d span) |
-| Health score | 53/100 |
+| Stars | 849 |
+| Star velocity | 1.4/day (history basis, 5d span) |
+| Health score | 52/100 |
 | Documentation | 48/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-09-24 |
-| Last push | 2026-12-09 (1 days ago) |
-| Analyzed README | 15,112 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-11 (0 days ago) |
+| Analyzed README | 15,593 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)** — Superseded by iOfficeAI/AionUi: covers 100% of capabilities (4/4).
 
@@ -30,7 +30,7 @@
 
 ### Parallel execution
 
-> penCode, pi, Qwen Code, Cline, Kilo Code, goose and Cherry Studio also have adapters that we have not tested live yet).
+> ave not tested live yet).
 
 ### Agent runtime
 
@@ -38,7 +38,7 @@
 
 ### MCP support
 
-> nd Hermes Agent are tested live (OpenCode, pi, Qwen Code, Cline, Kilo Code, goose and Cherry Studio also have adapters that we have not tested live yet).
+> tudio also have adapters that we have not tested live yet).
 
 ### Cross-agent support
 
@@ -46,11 +46,13 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 30/100)
+- **Difficulty:** 🟢 Easy (friction score 36/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 
-*Easy. No setup signals found in the README.*
+**Configuration required:** sign-in required
+
+*Easy. configure sign-in required*
 
 ## Documentation quality
 
@@ -70,10 +72,10 @@ Score **48/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 58.6 |
-| momentum | 0.8 |
+| momentum | 1.2 |
 | maintenance | 100.0 |
 | documentation | 48.0 |
-| accessibility | 70.0 |
+| accessibility | 64.0 |
 
 ---
 

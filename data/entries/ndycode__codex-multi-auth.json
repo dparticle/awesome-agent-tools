@@ -8,7 +8,7 @@
   "homepage": "https://www.npmjs.com/package/codex-multi-auth",
   "stars": 577,
   "forks": 76,
-  "open_issues": 4,
+  "open_issues": 5,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -35,32 +35,32 @@
   ],
   "created_at": "2026-02-22T22:37:04Z",
   "updated_at": "2026-12-09T11:54:31Z",
-  "pushed_at": "2026-11-30T20:01:08Z",
+  "pushed_at": "2026-12-11T20:49:21Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 290,
-  "days_since_push": 9,
-  "health_score": 52,
+  "age_days": 291,
+  "days_since_push": 0,
+  "health_score": 54,
   "health_components": {
     "popularity": 55.2,
-    "momentum": 0.3,
-    "maintenance": 92.0,
+    "momentum": 0.2,
+    "maintenance": 100.0,
     "documentation": 63.0,
     "accessibility": 67.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 1.99,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 1.98,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "ndycode/codex-multi-auth",
-    "readme_chars": 13221,
+    "readme_chars": 13316,
     "capabilities": [
       "multi-account-switching",
       "auto-failover",
@@ -134,7 +134,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.378
+      "external_link_ratio": 0.375
     },
     "highlights": [
       "Account pool — OAuth login for multiple ChatGPT accounts, stored locally under ~/.codex/multi-auth (files 0600, directories 0700), with per-project pools under projects/ /.",
@@ -151,10 +151,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:43:26+00:00",
+  "fetched_at": "2026-12-11T20:54:16+00:00",
   "categories": [
     "billing",
-    "desktop-ui"
+    "desktop-ui",
+    "failover-3"
   ],
   "primary_category": "billing",
   "lifecycle": {
@@ -180,14 +181,14 @@
         "multi-account-switching",
         "voice-input"
       ],
-      "star_ratio": 36.893,
-      "momentum_ratio": 138.5,
+      "star_ratio": 37.01,
+      "momentum_ratio": 314.0,
       "setup_delta": -9,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "36.89x the stars (21,287 vs 577)",
-        "138.50x the star velocity (55.4/day vs 0.4/day)",
+        "37.01x the stars (21,355 vs 577)",
+        "314.00x the star velocity (62.8/day vs 0.2/day)",
         "no harder to set up (32 vs 41 friction)"
       ],
       "reasons_zh": [],
@@ -219,8 +220,8 @@
           "voice-input",
           "worktree-isolation"
         ],
-        "incumbent_health": 52,
-        "challenger_health": 74,
+        "incumbent_health": 54,
+        "challenger_health": 76,
         "incumbent_setup_score": 41,
         "challenger_setup_score": 32
       }

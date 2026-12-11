@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 359 |
-| Star velocity | 0.8/day (history basis, 5d span) |
+| Stars | 360 |
+| Star velocity | 0.6/day (history basis, 5d span) |
 | Health score | 47/100 |
 | Documentation | 52/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | not declared |
 | Language | HTML |
 | Created | 2026-11-14 |
-| Last push | 2026-11-18 (22 days ago) |
+| Last push | 2026-11-18 (23 days ago) |
 | Analyzed README | 22,084 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)** — Superseded by cloudflare/security-audit-skill: covers 100% of capabilities (4/4).
@@ -75,7 +75,7 @@ Score **52/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 51.1 |
-| momentum | 0.7 |
+| momentum | 0.5 |
 | maintenance | 92.0 |
 | documentation | 52.0 |
 | accessibility | 50.0 |

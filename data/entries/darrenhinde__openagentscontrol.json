@@ -6,7 +6,7 @@
   "url": "https://github.com/darrenhinde/OpenAgentsControl",
   "description": "AI agent framework for plan-first development workflows with approval-based execution. Multi-language support (TypeScript, Python, Go, Rust) with automatic testing, code review, and validation built for OpenCode",
   "homepage": "",
-  "stars": 4997,
+  "stars": 4998,
   "forks": 395,
   "open_issues": 69,
   "language": "TypeScript",
@@ -23,27 +23,27 @@
     "prompt-engineering"
   ],
   "created_at": "2025-08-14T21:44:01Z",
-  "updated_at": "2026-12-10T15:32:15Z",
+  "updated_at": "2026-12-11T06:07:01Z",
   "pushed_at": "2026-11-24T23:27:35Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 482,
-  "days_since_push": 15,
+  "age_days": 483,
+  "days_since_push": 16,
   "health_score": 63,
   "health_components": {
     "popularity": 74.0,
-    "momentum": 0.8,
+    "momentum": 0.7,
     "maintenance": 92.0,
     "documentation": 72.0,
     "accessibility": 100.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 5,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 1.0,
-    "lifetime_stars_per_day": 10.37,
+    "stars_per_day": 0.8,
+    "lifetime_stars_per_day": 10.35,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -130,26 +130,25 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:43:03+00:00",
+  "fetched_at": "2026-12-11T20:53:41+00:00",
   "categories": [
-    "parallelism",
-    "sessions-memory"
+    "parallelism"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "HKUDS/DeepTutor",
+    "note_en": "Superseded by OthmanAdi/planning-with-files: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 OthmanAdi/planning-with-files 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "OthmanAdi/planning-with-files",
     "challenger": "",
     "supersede": {
       "incumbent": "darrenhinde/openagentscontrol",
-      "challenger": "hkuds/deeptutor",
+      "challenger": "othmanadi/planning-with-files",
       "incumbent_name": "darrenhinde/OpenAgentsControl",
-      "challenger_name": "HKUDS/DeepTutor",
+      "challenger_name": "OthmanAdi/planning-with-files",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "medium",
+      "confidence": "high",
       "coverage": 1.0,
       "covered": [
         "cross-agent-support",
@@ -157,15 +156,15 @@
         "multi-agent-orchestration",
         "worktree-isolation"
       ],
-      "star_ratio": 13.363,
-      "momentum_ratio": 212.8,
-      "setup_delta": 7,
-      "dominance": 0.965,
+      "star_ratio": 5.703,
+      "momentum_ratio": 30.25,
+      "setup_delta": -23,
+      "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "13.36x the stars (66,774 vs 4,997)",
-        "212.80x the star velocity (212.8/day vs 1.0/day)",
-        "slightly heavier setup (+7 friction, within tolerance)"
+        "5.70x the stars (28,506 vs 4,998)",
+        "30.25x the star velocity (24.2/day vs 0.8/day)",
+        "no harder to set up (27 vs 50 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -177,27 +176,20 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "auto-failover",
-          "billing-metering",
+          "api-gateway",
           "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
           "memory-context",
-          "model-routing",
-          "multi-account-switching",
           "multi-agent-orchestration",
+          "parallel-execution",
           "security-isolation",
-          "self-hosted",
           "session-persistence",
           "skills-plugins",
-          "team-collaboration",
-          "usage-analytics",
           "worktree-isolation"
         ],
         "incumbent_health": 63,
-        "challenger_health": 89,
+        "challenger_health": 70,
         "incumbent_setup_score": 50,
-        "challenger_setup_score": 57
+        "challenger_setup_score": 27
       }
     }
   }

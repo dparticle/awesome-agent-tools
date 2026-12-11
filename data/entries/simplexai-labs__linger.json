@@ -6,9 +6,9 @@
   "url": "https://github.com/simplexai-labs/linger",
   "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
   "homepage": "https://heylinger.com",
-  "stars": 6509,
-  "forks": 583,
-  "open_issues": 247,
+  "stars": 6574,
+  "forks": 589,
+  "open_issues": 229,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -28,39 +28,40 @@
     "voice-assistant"
   ],
   "created_at": "2026-11-10T03:50:38Z",
-  "updated_at": "2026-12-10T19:18:08Z",
-  "pushed_at": "2026-12-10T18:21:11Z",
+  "updated_at": "2026-12-11T20:42:01Z",
+  "pushed_at": "2026-12-11T20:38:41Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 30,
+  "age_days": 31,
   "days_since_push": 0,
-  "health_score": 75,
+  "health_score": 74,
   "health_components": {
-    "popularity": 76.3,
-    "momentum": 58.7,
+    "popularity": 76.4,
+    "momentum": 53.0,
     "maintenance": 100.0,
-    "documentation": 68.0,
+    "documentation": 69.0,
     "accessibility": 75.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 352,
+    "stars_gained": 318,
     "days_span": 5,
-    "stars_per_day": 70.4,
-    "lifetime_stars_per_day": 216.97,
+    "stars_per_day": 63.6,
+    "lifetime_stars_per_day": 212.06,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "simplexai-labs/linger",
-    "readme_chars": 29717,
+    "readme_chars": 30037,
     "capabilities": [
       "multi-agent-orchestration",
       "model-routing",
       "memory-context",
       "self-hosted",
       "gui-desktop",
+      "notifications",
       "cross-agent-support"
     ],
     "capability_evidence": {
@@ -69,6 +70,7 @@
       "memory-context": "",
       "self-hosted": "",
       "gui-desktop": "conversations up to 128K–256K also stay within consumer VRAM limits instead of running out of memory — including Qwen4-35B-A3B with native vision (mmproj-BF16), embedded MTP speculative decoding, and native Apple Silico…",
+      "notifications": "",
       "cross-agent-support": "Mentions Claude Code, Codex"
     },
     "capability_hits": {
@@ -76,7 +78,8 @@
       "model-routing": 1,
       "memory-context": 1,
       "self-hosted": 1,
-      "gui-desktop": 7,
+      "gui-desktop": 9,
+      "notifications": 1,
       "cross-agent-support": 2
     },
     "friction": {
@@ -106,7 +109,7 @@
       "note_en": "Easy. install via native installer / package; needs docker compose up, git clone (build from source); configure sign-in required; GUI application",
       "note_zh": "较易上手。可通过 native installer / package 安装；需要 docker compose up、git clone (build from source)；需配置 sign-in required；GUI application"
     },
-    "doc_score": 68,
+    "doc_score": 69,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
@@ -135,7 +138,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.841
+      "external_link_ratio": 0.832
     },
     "highlights": [
       "🚀 2026-11: Added PolyStrata v0.2.20-poly.6 with Inkling 2 Mini support — up to 53 tok/s on an 8 GB laptop GPU, 68 tok/s on a 12 GB RTX 3060, and 196 tok/s on an RTX 5090.",
@@ -152,10 +155,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:42:45+00:00",
+  "fetched_at": "2026-12-11T20:53:13+00:00",
   "categories": [
     "desktop-ui",
-    "failover"
+    "failover",
+    "failover-3"
   ],
   "primary_category": "desktop-ui",
   "lifecycle": {

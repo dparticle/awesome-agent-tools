@@ -8,7 +8,7 @@
   "homepage": "https://okf-memory.dev",
   "stars": 888,
   "forks": 72,
-  "open_issues": 2,
+  "open_issues": 3,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -33,26 +33,26 @@
   ],
   "created_at": "2026-09-05T21:26:04Z",
   "updated_at": "2026-12-09T14:35:29Z",
-  "pushed_at": "2026-11-29T09:09:08Z",
+  "pushed_at": "2026-12-10T20:45:29Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "develop",
-  "age_days": 95,
-  "days_since_push": 11,
-  "health_score": 53,
+  "age_days": 96,
+  "days_since_push": 1,
+  "health_score": 54,
   "health_components": {
     "popularity": 59.0,
-    "momentum": 0.8,
-    "maintenance": 92.0,
+    "momentum": 0.7,
+    "maintenance": 100.0,
     "documentation": 70.0,
     "accessibility": 55.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 5,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 1.0,
-    "lifetime_stars_per_day": 9.35,
+    "stars_per_day": 0.8,
+    "lifetime_stars_per_day": 9.25,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -69,7 +69,7 @@
     "capability_evidence": {
       "multi-agent-orchestration": "",
       "memory-context": "Syntax Canonical URN Storage Location Priority Precedence & Rules",
-      "agent-runtime": ".2 compliant persistent memory bundle (index.md, log.md)",
+      "agent-runtime": ".3 compliant persistent memory bundle (index.md, log.md)",
       "mcp-support": "",
       "cross-agent-support": "Mentions Claude Code, Codex, Cursor"
     },
@@ -133,8 +133,8 @@
     },
     "highlights": [
       "Agent Action Grammar (AAG): Ultra-compact, deterministic ASCII micro-syntax saving ~78–85% tokens compared to natural language prompt instructions.",
-      "Graph Integrity (30%): Strict OKF v0.2 graph health (0 broken links, 0 orphans, valid DAG).",
-      "Layer 2: Semantic Domain Memory (Pull Layer): An OKF v0.2 knowledge bundle (knowledge/) that consumes 0 tokens at baseline and is queried on-demand in microseconds.",
+      "Graph Integrity (30%): Strict OKF v0.3 graph health (0 broken links, 0 orphans, valid DAG).",
+      "Layer 2: Semantic Domain Memory (Pull Layer): An OKF v0.3 knowledge bundle (knowledge/) that consumes 0 tokens at baseline and is queried on-demand in microseconds.",
       "Zero API Costs for Memory Retrieval: Local lexical BM25 indexing eliminates recurring vector embedding API costs and network roundtrips."
     ],
     "summary_zh_native": "",
@@ -146,7 +146,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-10T19:43:20+00:00",
+  "fetched_at": "2026-12-11T20:54:07+00:00",
   "categories": [
     "failover-2",
     "mcp",
@@ -175,14 +175,14 @@
         "memory-context",
         "multi-agent-orchestration"
       ],
-      "star_ratio": 75.196,
-      "momentum_ratio": 212.8,
+      "star_ratio": 75.384,
+      "momentum_ratio": 264.5,
       "setup_delta": 12,
       "dominance": 0.94,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "75.20x the stars (66,774 vs 888)",
-        "212.80x the star velocity (212.8/day vs 1.0/day)",
+        "75.38x the stars (66,941 vs 888)",
+        "264.50x the star velocity (211.6/day vs 0.8/day)",
         "slightly heavier setup (+12 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -213,7 +213,7 @@
           "usage-analytics",
           "worktree-isolation"
         ],
-        "incumbent_health": 53,
+        "incumbent_health": 54,
         "challenger_health": 89,
         "incumbent_setup_score": 45,
         "challenger_setup_score": 57
