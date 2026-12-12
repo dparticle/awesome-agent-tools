@@ -6,9 +6,9 @@
   "url": "https://github.com/zilliztech/memsearch",
   "description": "A persistent, unified memory layer for all your AI agents (e.g. Claude Code, Codex, DSH), backed by Markdown and Milvus.",
   "homepage": "https://zilliztech.github.io/memsearch/",
-  "stars": 3042,
-  "forks": 306,
-  "open_issues": 256,
+  "stars": 3045,
+  "forks": 307,
+  "open_issues": 258,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -33,27 +33,27 @@
     "skills"
   ],
   "created_at": "2026-02-09T02:29:16Z",
-  "updated_at": "2026-12-11T18:56:15Z",
+  "updated_at": "2026-12-12T17:03:09Z",
   "pushed_at": "2026-12-11T11:07:54Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 305,
-  "days_since_push": 0,
+  "age_days": 306,
+  "days_since_push": 1,
   "health_score": 57,
   "health_components": {
     "popularity": 69.7,
-    "momentum": 6.0,
+    "momentum": 5.3,
     "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 45.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 36,
+    "stars_gained": 32,
     "days_span": 5,
-    "stars_per_day": 7.2,
-    "lifetime_stars_per_day": 9.97,
+    "stars_per_day": 6.4,
+    "lifetime_stars_per_day": 9.95,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -155,9 +155,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:53:46+00:00",
+  "fetched_at": "2026-12-12T19:41:11+00:00",
   "categories": [
-    "failover",
+    "desktop-ui",
     "failover-2",
     "sessions-memory"
   ],
@@ -186,14 +186,14 @@
         "skills-plugins",
         "team-collaboration"
       ],
-      "star_ratio": 22.006,
-      "momentum_ratio": 29.389,
+      "star_ratio": 22.022,
+      "momentum_ratio": 28.75,
       "setup_delta": 2,
       "dominance": 0.99,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "22.01x the stars (66,941 vs 3,042)",
-        "29.39x the star velocity (211.6/day vs 7.2/day)",
+        "22.02x the stars (67,058 vs 3,045)",
+        "28.75x the star velocity (184.0/day vs 6.4/day)",
         "slightly heavier setup (+2 friction, within tolerance)"
       ],
       "reasons_zh": [],

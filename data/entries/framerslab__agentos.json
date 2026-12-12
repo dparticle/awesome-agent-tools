@@ -8,7 +8,7 @@
   "homepage": "https://docs.agentos.sh",
   "stars": 696,
   "forks": 105,
-  "open_issues": 12,
+  "open_issues": 9,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -35,71 +35,53 @@
   ],
   "created_at": "2025-10-28T04:35:14Z",
   "updated_at": "2026-12-09T11:02:34Z",
-  "pushed_at": "2026-12-11T19:21:21Z",
+  "pushed_at": "2026-12-12T19:19:21Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 409,
+  "age_days": 410,
   "days_since_push": 0,
-  "health_score": 48,
+  "health_score": 47,
   "health_components": {
     "popularity": 56.9,
-    "momentum": 0.5,
+    "momentum": 0.2,
     "maintenance": 100.0,
-    "documentation": 72.0,
-    "accessibility": 7.0
+    "documentation": 61.0,
+    "accessibility": 13.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.6,
+    "stars_per_day": 0.2,
     "lifetime_stars_per_day": 1.7,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "framerslab/agentos",
-    "readme_chars": 41887,
+    "readme_chars": 16869,
     "capabilities": [
-      "auto-failover",
       "multi-agent-orchestration",
-      "model-routing",
-      "billing-metering",
       "session-persistence",
       "memory-context",
-      "skills-plugins",
-      "agent-runtime",
-      "voice-input",
-      "cross-agent-support"
+      "skills-plugins"
     ],
     "capability_evidence": {
-      "auto-failover": "(Anthropic's message also names OPENROUTERAPIKEY, which it falls back to); a call that names no provider or model, when nothing is configured (no default, no key, no OLLAMABASEURL, no Claude Code or Gemini CLI on the pa…",
-      "multi-agent-orchestration": "ty vector that shapes the prompt and scales memory encoding.",
-      "model-routing": "lacks a capability the call needs is skipped.",
-      "billing-metering": "",
-      "session-persistence": "missions, plus personality-driven routing.",
-      "memory-context": "ebate, review-loop, hierarchical, graph and panel teams, with human approval gates and specialists a manager spawns at runtime.",
-      "skills-plugins": "alists a manager spawns at runtime.",
-      "agent-runtime": "ovider Provider interface, acceptance checklist, sponsorship and disclosure",
-      "voice-input": "ugh partner startup programs, sponsorship, or a provider integration.",
-      "cross-agent-support": "Mentions Claude Code, Gemini CLI"
+      "multi-agent-orchestration": "# AgentOS — Open-Source TypeScript Runtime for Persistent AI Agents (GMIs)",
+      "session-persistence": "ersistent AI worlds), Paracosm (agent swarm simulation — live demo), and Wunderland.",
+      "memory-context": "c, Gemini, Groq, Ollama, OpenRouter, Requesty, Opper, LiteLLM, Together, Mistral, xAI, MiniMax, Claude CLI, Gemini CLI; multi-key pools & default-on prompt caching.",
+      "skills-plugins": "overy and manifest auto-loader (createCuratedManifest()) for extensions."
     },
     "capability_hits": {
-      "auto-failover": 1,
       "multi-agent-orchestration": 3,
-      "model-routing": 1,
-      "billing-metering": 1,
-      "session-persistence": 4,
-      "memory-context": 2,
-      "skills-plugins": 1,
-      "agent-runtime": 1,
-      "voice-input": 1,
-      "cross-agent-support": 2
+      "session-persistence": 1,
+      "memory-context": 1,
+      "skills-plugins": 1
     },
     "friction": {
       "level": "high",
-      "score": 93,
+      "score": 87,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [],
@@ -109,39 +91,34 @@
         "npm install/build"
       ],
       "config_signals": [
-        "API key configuration",
         ".env file",
-        "config file",
-        "database dependency"
+        "database dependency",
+        "server/reverse-proxy setup"
       ],
       "friendliness_signals": [],
       "platforms": [
-        "Linux",
-        "Web"
+        "Linux"
       ],
-      "note_en": "Involved setup. needs git clone (build from source), pnpm install/build; configure API key configuration, .env file",
-      "note_zh": "配置较重。需要 git clone (build from source)、pnpm install/build；需配置 API key configuration、.env file"
+      "note_en": "Involved setup. needs git clone (build from source), pnpm install/build; configure .env file, database dependency",
+      "note_zh": "配置较重。需要 git clone (build from source)、pnpm install/build；需配置 .env file、database dependency"
     },
-    "doc_score": 72,
+    "doc_score": 61,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
       "has section headings",
       "has a quick-start section",
       "documents installation",
-      "documents configuration",
       "has contribution guidance",
       "mentions licensing",
       "links to dedicated docs",
       "reports benchmarks",
-      "explains architecture",
-      "long, detailed README"
+      "explains architecture"
     ],
     "agents": [
-      "Claude Code",
       "Gemini CLI"
     ],
-    "summary_en": "AgentOS is an open-source TypeScript AI agent framework for building agents that remember, adapt, work in multi-agent teams, and write their own tools.",
+    "summary_en": "Open-source TypeScript runtime for AI agents that remember across sessions, adapt personality and mood, orchestrate multi-agent teams, and forge tools at runtime.",
     "summary_zh": "",
     "install_hint": "npm install @framers/agentos",
     "source": "raw:HEAD/README.md",
@@ -149,12 +126,10 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 2.244
+      "external_link_ratio": 3.083
     },
     "highlights": [
-      "Everything around the model. Optional HEXACO personality, guardrails, RAG, voice and telephony, 37 channel packs in the extension catalog; 100+ extensions and 88 skills ship as separate pac…",
-      "Memory that lasts. Persistent cognitive memory with Ebbinghaus decay and 8 neuroscience-backed mechanisms, among them retrieval-induced forgetting, reconsolidation and source-confidence dec…",
-      "Teams of agents. agency() runs sequential, parallel, debate, review-loop, hierarchical, graph and panel teams, with human approval gates and specialists a manager spawns at runtime."
+      "Verified Memory Accuracy: 85.6% on LongMemEval-S ($0.0090/correct, 3.6s p50) and 70.2% on LongMemEval-M (1.5M-token / 500-session haystacks) on the open, reproducible agentos-bench harness."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -165,18 +140,75 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:54:11+00:00",
+  "fetched_at": "2026-12-12T19:41:33+00:00",
   "categories": [
     "failover-2",
-    "failover-3",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "HKUDS/DeepTutor",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "framerslab/agentos",
+      "challenger": "hkuds/deeptutor",
+      "incumbent_name": "framerslab/agentos",
+      "challenger_name": "HKUDS/DeepTutor",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "memory-context",
+        "multi-agent-orchestration",
+        "session-persistence",
+        "skills-plugins"
+      ],
+      "star_ratio": 96.348,
+      "momentum_ratio": 920.0,
+      "setup_delta": -30,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "96.35x the stars (67,058 vs 696)",
+        "920.00x the star velocity (184.0/day vs 0.2/day)",
+        "no harder to set up (57 vs 87 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "memory-context",
+          "multi-agent-orchestration",
+          "session-persistence",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-account-switching",
+          "multi-agent-orchestration",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 47,
+        "challenger_health": 89,
+        "incumbent_setup_score": 87,
+        "challenger_setup_score": 57
+      }
+    }
   }
 }

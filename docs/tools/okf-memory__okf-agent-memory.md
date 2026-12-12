@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 888 |
+| Stars | 890 |
 | Star velocity | 0.8/day (history basis, 5d span) |
 | Health score | 54/100 |
 | Documentation | 70/100 |

@@ -6,9 +6,9 @@
   "url": "https://github.com/chipfighter/context-attachment-manager",
   "description": "Keep long, image-heavy chats fast in Codex, Claude Code, Google Antigravity App, WorkBuddy, Gemini CLI, DeepSeek Harness, Hermes Agent and more. CAM replaces earlier images with short IDs and fetches originals on demand, even after compaction. Local, cache-friendly, MIT.",
   "homepage": "",
-  "stars": 849,
+  "stars": 850,
   "forks": 86,
-  "open_issues": 4,
+  "open_issues": 1,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "vlm"
   ],
   "created_at": "2026-09-24T05:00:09Z",
-  "updated_at": "2026-12-11T07:17:39Z",
-  "pushed_at": "2026-12-11T07:46:49Z",
+  "updated_at": "2026-12-12T16:53:23Z",
+  "pushed_at": "2026-12-12T16:07:24Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 78,
+  "age_days": 79,
   "days_since_push": 0,
   "health_score": 52,
   "health_components": {
     "popularity": 58.6,
-    "momentum": 1.2,
+    "momentum": 0.8,
     "maintenance": 100.0,
     "documentation": 48.0,
     "accessibility": 64.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 7,
+    "stars_gained": 5,
     "days_span": 5,
-    "stars_per_day": 1.4,
-    "lifetime_stars_per_day": 10.88,
+    "stars_per_day": 1.0,
+    "lifetime_stars_per_day": 10.76,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "chipfighter/context-attachment-manager",
-    "readme_chars": 15593,
+    "readme_chars": 15739,
     "capabilities": [
       "parallel-execution",
       "agent-runtime",
@@ -68,8 +68,8 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "parallel-execution": "ave not tested live yet).",
-      "agent-runtime": "heir code and docs, and have not been tested live yet.",
+      "parallel-execution": "have not tested live yet).",
+      "agent-runtime": "The remaining agents below have adapters based on their code and documentation.",
       "mcp-support": "tudio also have adapters that we have not tested live yet).",
       "cross-agent-support": "Mentions Claude Code, Cline, Codex, Gemini CLI"
     },
@@ -127,7 +127,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.962
+      "external_link_ratio": 0.953
     },
     "highlights": [
       "Claude Code (Sonnet 5.5): in a 16-turn short-film task whose images exist only in the conversation, we compacted the chat and then asked about the images.",
@@ -147,7 +147,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:54:07+00:00",
+  "fetched_at": "2026-12-12T19:41:30+00:00",
   "categories": [
     "mcp",
     "parallelism"
@@ -174,14 +174,14 @@
         "mcp-support",
         "parallel-execution"
       ],
-      "star_ratio": 40.989,
-      "momentum_ratio": 18.143,
+      "star_ratio": 40.966,
+      "momentum_ratio": 25.8,
       "setup_delta": -34,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "40.99x the stars (34,800 vs 849)",
-        "18.14x the star velocity (25.4/day vs 1.4/day)",
+        "40.97x the stars (34,821 vs 850)",
+        "25.80x the star velocity (25.8/day vs 1.0/day)",
         "no harder to set up (2 vs 36 friction)"
       ],
       "reasons_zh": [],

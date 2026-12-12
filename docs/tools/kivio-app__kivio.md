@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 647 |
-| Star velocity | 1.8/day (lifetime basis, 359d span) |
-| Health score | 60/100 |
+| Stars | 656 |
+| Star velocity | 9.0/day (history basis, 5d span) |
+| Health score | 62/100 |
 | Documentation | 75/100 |
-| Tier | 🔹 Notable |
+| Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | GPL-3.0 |
 | Language | Rust |
 | Created | 2025-12-17 |
-| Last push | 2026-12-11 (0 days ago) |
-| Analyzed README | 9,407 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-12 (0 days ago) |
+| Analyzed README | 9,630 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -64,7 +64,7 @@
 
 ### GUI / desktop app
 
-> wn 富文本笔记、图像/视频生成媒体站、Skills 与 MCP 插件市场、12 套明暗主题及进程内原生绘制的墨墨桌宠。
+> zmair.kivio 数据（请勿在两个版本同时续聊同一条外部 CLI 原生会话）。
 
 ### Cross-agent support
 
@@ -108,8 +108,8 @@ Score **75/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 56.2 |
-| momentum | 1.5 |
+| popularity | 56.3 |
+| momentum | 7.5 |
 | maintenance | 100.0 |
 | documentation | 75.0 |
 | accessibility | 100.0 |

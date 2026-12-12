@@ -34,22 +34,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 241,
-  "days_since_push": 15,
+  "age_days": 242,
+  "days_since_push": 16,
   "health_score": 52,
   "health_components": {
     "popularity": 52.3,
-    "momentum": 0.2,
+    "momentum": 0.0,
     "maintenance": 92.0,
     "documentation": 64.0,
     "accessibility": 72.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 0,
     "days_span": 5,
-    "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 1.71,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 1.7,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -142,11 +142,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:54:29+00:00",
+  "fetched_at": "2026-12-12T19:41:48+00:00",
   "categories": [
-    "parallelism"
+    "isolation"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "isolation",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by pedrohcgs/claude-code-my-workflow: covers 100% of capabilities (5/5).",
@@ -169,14 +169,14 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 4.338,
-      "momentum_ratio": 19.0,
+      "star_ratio": 4.343,
+      "momentum_ratio": 76.0,
       "setup_delta": -20,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "4.34x the stars (1,783 vs 411)",
-        "19.00x the star velocity (3.8/day vs 0.2/day)",
+        "4.34x the stars (1,785 vs 411)",
+        "76.00x the star velocity (3.8/day vs 0.0/day)",
         "no harder to set up (8 vs 28 friction)"
       ],
       "reasons_zh": [],

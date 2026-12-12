@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 31,909 |
-| Star velocity | 193.8/day (history basis, 5d span) |
+| Stars | 32,066 |
+| Star velocity | 182.0/day (history basis, 5d span) |
 | Health score | 89/100 |
 | Documentation | 71/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-08-11 |
-| Last push | 2026-12-11 (0 days ago) |
-| Analyzed README | 35,983 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-12 (0 days ago) |
+| Analyzed README | 36,343 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -46,7 +46,7 @@
 
 ### MCP support
 
-> ure bots/channels/tasks, send work, wait for completion, switch models, and interrupt turns.
+> 4 x64: .deb or AppImage beta &nbsp;·&nbsp; Fedora x64: .rpm &nbsp;·&nbsp; all releases
 
 ### Security & isolation
 
@@ -56,15 +56,15 @@
 
 ### GUI / desktop app
 
-> Also in the box: streaming replies with tool-run activity chips · dictation from the composer mic (on-device Apple speech recognition on macOS, Fish Audio speech-to-text on Windows and Linux, in the desktop app) · SupaM…
+> lso in the box:** streaming replies with tool-run activity chips · dictation from the
 
 ### Notifications
 
-> ly" and it sets the trigger up in that turn with
+> reply" and it sets the trigger up in that turn with
 
 ### Voice input
 
-> microphone transcription remains unchanged.
+> ophone transcription remains unchanged.
 
 ### Cross-agent support
 

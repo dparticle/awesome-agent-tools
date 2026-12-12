@@ -6,9 +6,9 @@
   "url": "https://github.com/chandra447/pi-hermes-memory",
   "description": "Hermes-style persistent memory and learning loop for Pi coding agent",
   "homepage": "",
-  "stars": 549,
+  "stars": 551,
   "forks": 147,
-  "open_issues": 47,
+  "open_issues": 46,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -19,33 +19,33 @@
     "pi"
   ],
   "created_at": "2026-04-23T12:03:56Z",
-  "updated_at": "2026-12-11T17:18:24Z",
-  "pushed_at": "2026-12-08T09:58:07Z",
+  "updated_at": "2026-12-12T12:44:57Z",
+  "pushed_at": "2026-12-12T00:54:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 232,
-  "days_since_push": 3,
+  "age_days": 233,
+  "days_since_push": 0,
   "health_score": 49,
   "health_components": {
     "popularity": 54.8,
-    "momentum": 0.5,
+    "momentum": 0.8,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 16.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
+    "stars_gained": 5,
     "days_span": 5,
-    "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 2.37,
+    "stars_per_day": 1.0,
+    "lifetime_stars_per_day": 2.36,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "chandra447/pi-hermes-memory",
-    "readme_chars": 45752,
+    "readme_chars": 45514,
     "capabilities": [
       "auto-failover",
       "multi-agent-orchestration",
@@ -124,7 +124,7 @@
       "signals": [
         "has an index/catalogue section"
       ],
-      "external_link_ratio": 0.087
+      "external_link_ratio": 0.088
     },
     "highlights": [
       "session-start.persistence-sync and session-start.load",
@@ -141,10 +141,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:54:17+00:00",
+  "fetched_at": "2026-12-12T19:41:38+00:00",
   "categories": [
+    "failover-2",
     "failover-3",
-    "mcp",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
@@ -172,14 +172,14 @@
         "session-persistence",
         "skills-plugins"
       ],
-      "star_ratio": 121.933,
-      "momentum_ratio": 352.667,
+      "star_ratio": 121.702,
+      "momentum_ratio": 184.0,
       "setup_delta": -27,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "121.93x the stars (66,941 vs 549)",
-        "352.67x the star velocity (211.6/day vs 0.6/day)",
+        "121.70x the stars (67,058 vs 551)",
+        "184.00x the star velocity (184.0/day vs 1.0/day)",
         "no harder to set up (57 vs 84 friction)"
       ],
       "reasons_zh": [],

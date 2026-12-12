@@ -6,9 +6,9 @@
   "url": "https://github.com/flyhero/antumi",
   "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
   "homepage": "",
-  "stars": 1223,
-  "forks": 178,
-  "open_issues": 39,
+  "stars": 1233,
+  "forks": 182,
+  "open_issues": 46,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -27,33 +27,33 @@
     "multi-agent"
   ],
   "created_at": "2026-09-25T08:18:28Z",
-  "updated_at": "2026-12-11T19:31:45Z",
-  "pushed_at": "2026-12-11T16:15:22Z",
+  "updated_at": "2026-12-12T18:30:04Z",
+  "pushed_at": "2026-12-12T14:39:17Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 77,
+  "age_days": 78,
   "days_since_push": 0,
-  "health_score": 66,
+  "health_score": 63,
   "health_components": {
-    "popularity": 61.7,
-    "momentum": 44.2,
+    "popularity": 61.8,
+    "momentum": 33.8,
     "maintenance": 100.0,
     "documentation": 61.0,
     "accessibility": 66.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 265,
+    "stars_gained": 203,
     "days_span": 5,
-    "stars_per_day": 53.0,
-    "lifetime_stars_per_day": 15.88,
+    "stars_per_day": 40.6,
+    "lifetime_stars_per_day": 15.81,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "flyhero/antumi",
-    "readme_chars": 18263,
+    "readme_chars": 18669,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -149,7 +149,7 @@
       "signals": [
         "Chinese: directory framing"
       ],
-      "external_link_ratio": 1.04
+      "external_link_ratio": 1.018
     },
     "highlights": [
       "都在你的电脑上。 任务、会话和设置存在 ~/.antumi/。后端只监听 127.0.0.1，连它要带本机的 token；打开手机连接后，才另开一个给已配对手机用的端口。",
@@ -166,7 +166,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:53:59+00:00",
+  "fetched_at": "2026-12-12T19:41:22+00:00",
   "categories": [
     "billing",
     "billing-3",

@@ -39,12 +39,12 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "develop",
-  "age_days": 196,
-  "days_since_push": 0,
+  "age_days": 197,
+  "days_since_push": 1,
   "health_score": 53,
   "health_components": {
     "popularity": 50.4,
-    "momentum": 2.6,
+    "momentum": 2.4,
     "maintenance": 100.0,
     "documentation": 62.0,
     "accessibility": 70.0
@@ -52,8 +52,8 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 38,
-    "days_span": 12,
-    "stars_per_day": 3.17,
+    "days_span": 13,
+    "stars_per_day": 2.92,
     "lifetime_stars_per_day": 1.69,
     "basis": "history",
     "is_fast_riser": false
@@ -160,8 +160,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:54:33+00:00",
+  "fetched_at": "2026-12-12T19:41:51+00:00",
   "categories": [
+    "desktop-ui",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",

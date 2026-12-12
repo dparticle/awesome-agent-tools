@@ -6,9 +6,9 @@
   "url": "https://github.com/yetone/magpie",
   "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
   "homepage": "https://usemagpie.ai",
-  "stars": 47904,
-  "forks": 4482,
-  "open_issues": 6691,
+  "stars": 48123,
+  "forks": 4512,
+  "open_issues": 6793,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -29,12 +29,12 @@
     "windows"
   ],
   "created_at": "2026-09-23T16:22:35Z",
-  "updated_at": "2026-12-11T20:38:05Z",
-  "pushed_at": "2026-12-11T20:45:37Z",
+  "updated_at": "2026-12-12T19:16:48Z",
+  "pushed_at": "2026-12-12T13:33:31Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 79,
+  "age_days": 80,
   "days_since_push": 0,
   "health_score": 92,
   "health_components": {
@@ -46,16 +46,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1778,
+    "stars_gained": 1593,
     "days_span": 5,
-    "stars_per_day": 355.6,
-    "lifetime_stars_per_day": 606.38,
+    "stars_per_day": 318.6,
+    "lifetime_stars_per_day": 601.54,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "yetone/magpie",
-    "readme_chars": 26162,
+    "readme_chars": 26440,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -148,7 +148,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.414
+      "external_link_ratio": 1.399
     },
     "highlights": [
       "WSL: on Windows, agents inside WSL distros are wired too, and their sessions counted.",
@@ -168,11 +168,9 @@
     "seed_reason": "One place for every agent's model; pools accounts and reroutes models.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-11T20:52:53+00:00",
+  "fetched_at": "2026-12-12T19:40:26+00:00",
   "categories": [
-    "billing",
-    "desktop-ui",
-    "failover"
+    "billing"
   ],
   "primary_category": "billing",
   "lifecycle": {

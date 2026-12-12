@@ -6,9 +6,9 @@
   "url": "https://github.com/Lampese/codex-switcher",
   "description": "A Desktop Application for Managing Multiple OpenAI Codex CLI Accounts",
   "homepage": "",
-  "stars": 955,
+  "stars": 956,
   "forks": 167,
-  "open_issues": 71,
+  "open_issues": 72,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -21,27 +21,27 @@
     "vibe-coding"
   ],
   "created_at": "2026-01-14T02:44:13Z",
-  "updated_at": "2026-12-11T11:50:39Z",
+  "updated_at": "2026-12-12T17:27:04Z",
   "pushed_at": "2026-11-30T13:32:14Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 331,
-  "days_since_push": 11,
+  "age_days": 332,
+  "days_since_push": 12,
   "health_score": 49,
   "health_components": {
     "popularity": 59.6,
-    "momentum": 1.0,
+    "momentum": 1.2,
     "maintenance": 92.0,
     "documentation": 34.0,
     "accessibility": 72.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 6,
+    "stars_gained": 7,
     "days_span": 5,
-    "stars_per_day": 1.2,
-    "lifetime_stars_per_day": 2.89,
+    "stars_per_day": 1.4,
+    "lifetime_stars_per_day": 2.88,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -133,7 +133,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:54:05+00:00",
+  "fetched_at": "2026-12-12T19:41:28+00:00",
   "categories": [
     "billing"
   ],
@@ -159,14 +159,14 @@
         "multi-agent-orchestration",
         "quota-management"
       ],
-      "star_ratio": 50.161,
-      "momentum_ratio": 296.333,
+      "star_ratio": 50.338,
+      "momentum_ratio": 227.571,
       "setup_delta": -25,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "50.16x the stars (47,904 vs 955)",
-        "296.33x the star velocity (355.6/day vs 1.2/day)",
+        "50.34x the stars (48,123 vs 956)",
+        "227.57x the star velocity (318.6/day vs 1.4/day)",
         "no harder to set up (11 vs 36 friction)"
       ],
       "reasons_zh": [],

@@ -21,10 +21,10 @@
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2025-04-28 |
-| Last push | 2026-12-11 (0 days ago) |
+| Last push | 2026-12-11 (1 days ago) |
 | Analyzed README | 26,059 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory)** — Superseded by rohitg00/agentmemory: covers 100% of capabilities (8/8).
+> ⚠️ **Superseded by [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** — Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (8/8).
 
 ## What it solves
 

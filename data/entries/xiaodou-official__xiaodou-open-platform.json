@@ -6,8 +6,8 @@
   "url": "https://github.com/xiaodou-official/xiaodou-open-platform",
   "description": "个人支付接口：小豆支付开放平台——个人支付接口无需营业执照，身份证+银行卡即可接入支付宝、微信支付接口；兼容易支付协议插件零代码迁移，支持聚合收款与分账，已兼容 Sub2API、New API（源码级核对）。RSA2 签名、webhook 验签、持牌机构清算、次日中午前到账。China individual payment API: Alipay + WeChat Pay.",
   "homepage": "https://xdfair.cn/",
-  "stars": 834,
-  "forks": 10,
+  "stars": 835,
+  "forks": 11,
   "open_issues": 1,
   "language": "",
   "license": "NOASSERTION",
@@ -34,12 +34,12 @@
     "wechat-pay"
   ],
   "created_at": "2026-09-27T12:05:21Z",
-  "updated_at": "2026-12-11T08:16:04Z",
-  "pushed_at": "2026-12-11T13:34:27Z",
+  "updated_at": "2026-12-12T15:13:05Z",
+  "pushed_at": "2026-12-12T10:14:36Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 75,
+  "age_days": 76,
   "days_since_push": 0,
   "health_score": 54,
   "health_components": {
@@ -54,7 +54,7 @@
     "stars_gained": 4,
     "days_span": 5,
     "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 11.12,
+    "lifetime_stars_per_day": 10.99,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -152,7 +152,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:54:07+00:00",
+  "fetched_at": "2026-12-12T19:41:30+00:00",
   "categories": [
     "billing",
     "billing-3",

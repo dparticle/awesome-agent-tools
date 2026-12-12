@@ -2,7 +2,7 @@
 
 # rohitg00/pro-workflow
 
-> Self-correcting memory + persistent FTS5-indexed wikis + auto-research loop, all on one SQLite store.
+> Pro Workflow gives Claude Code a searchable record of your coding decisions.
 
 [Repository](https://github.com/rohitg00/pro-workflow) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,101 +12,61 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,985 |
-| Star velocity | 2.2/day (history basis, 5d span) |
-| Health score | 49/100 |
-| Documentation | 46/100 |
+| Stars | 2,984 |
+| Star velocity | 1.2/day (history basis, 5d span) |
+| Health score | 52/100 |
+| Documentation | 30/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | not declared |
 | Language | JavaScript |
 | Created | 2026-02-01 |
-| Last push | 2026-09-29 (73 days ago) |
-| Analyzed README | 26,932 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-12 (0 days ago) |
+| Analyzed README | 9,909 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
-### Remote control
-
-> + Cursor together, skills add cross-agent
-
-### Multi-agent orchestration
-
-> ences/system-one-classifiers.md.
-
-### Parallel execution
-
-> search / /list Search and list stored learnings
-
-### Workspace isolation
-
-> hase Research → Plan → Implement → Review
-
-### Model / provider routing
-
-### Usage analytics
-
-> on disk + FTS5 shadow index, queryable from any session, optionally grown by an auto-research loop.
-
 ### Memory & context
-
-### Skills & plugins
-
-### Agent runtime
-
-> iciency Anti-sycophancy + tool-call budgets + read-before-write
-
-### MCP support
-
-> as Devin Desktop, which speaks the Agent Client Protocol (ACP); gemini-cli was superseded by the Antigravity CLI for consumers.
 
 ### Security & isolation
 
-### Notifications
-
-> Stop, PreCompact, PostCompact, SubagentStart, SubagentStop, TaskCreated, TaskCompleted, PermissionRequest, PermissionDenied, PostToolUseFailure, TeammateIdle, StopFailure, FileChanged, ConfigChange, Notification, Setup,…
-
 ### Cross-agent support
 
-> Mentions Amp, Claude Code, Cline, Codex
+> Mentions Claude Code, Codex, Cursor
 
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 49/100)
+- **Difficulty:** 🟡 Some setup (friction score 40/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `npx skills add rohitg00/pro-workflow`
+- **Quickest install:** `npx skills add rohitg00/pro-workflow --skill session-handoff --agent codex`
 
-**Signals that make it easy:** npx one-liner, native installer / package
+**Signals that make it easy:** npx one-liner
 
 **Signals that add work:** git clone (build from source), npm install/build
 
-**Configuration required:** config.json/yaml/toml, database dependency, database migration, server/reverse-proxy setup
+**Configuration required:** database dependency
 
-*Some setup. install via npx one-liner, native installer / package; needs git clone (build from source), npm install/build; configure config.json/yaml/toml, database dependency*
+*Some setup. install via npx one-liner; needs git clone (build from source), npm install/build; configure database dependency*
 
 ## Documentation quality
 
-Score **46/100**, based on these detected signals:
+Score **30/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
 - documents installation
 - documents configuration
-- mentions licensing
-- reports benchmarks
-- explains architecture
-- long, detailed README
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
 | popularity | 69.5 |
-| momentum | 1.8 |
-| maintenance | 78.0 |
-| documentation | 46.0 |
-| accessibility | 51.0 |
+| momentum | 1.0 |
+| maintenance | 100.0 |
+| documentation | 30.0 |
+| accessibility | 60.0 |
 
 ---
 

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 26,795 |
-| Star velocity | 276.8/day (history basis, 5d span) |
+| Stars | 26,922 |
+| Star velocity | 239.4/day (history basis, 5d span) |
 | Health score | 85/100 |
 | Documentation | 44/100 |
 | Tier | 🏆 Flagship |
@@ -22,13 +22,13 @@
 | Language | Python |
 | Created | 2026-09-13 |
 | Last push | 2026-12-11 (0 days ago) |
-| Analyzed README | 12,563 chars from `raw:HEAD/README.md` |
+| Analyzed README | 13,184 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-agent orchestration
 
-> he commands below use the /egm: prefix for Antigravity (agy CLI) and Claude Code.
+> t the corresponding specialist in the skill picker.
 
 ### Agent runtime
 

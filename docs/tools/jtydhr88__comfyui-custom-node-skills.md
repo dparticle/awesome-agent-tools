@@ -21,10 +21,10 @@
 | License | MIT |
 | Language | Python |
 | Created | 2026-03-05 |
-| Last push | 2026-10-17 (55 days ago) |
+| Last push | 2026-10-17 (56 days ago) |
 | Analyzed README | 6,433 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [FrancyJGLisboa/agent-skills-platform](https://github.com/FrancyJGLisboa/agent-skills-platform)** — Superseded by FrancyJGLisboa/agent-skills-platform: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)** — Superseded by cloudflare/security-audit-skill: covers 100% of capabilities (4/4).
 
 ## What it solves
 

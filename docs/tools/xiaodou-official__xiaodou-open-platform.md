@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 834 |
+| Stars | 835 |
 | Star velocity | 0.8/day (history basis, 5d span) |
 | Health score | 54/100 |
 | Documentation | 59/100 |
@@ -21,7 +21,7 @@
 | License | NOASSERTION |
 | Language | n/a |
 | Created | 2026-09-27 |
-| Last push | 2026-12-11 (0 days ago) |
+| Last push | 2026-12-12 (0 days ago) |
 | Analyzed README | 19,422 chars from `raw:HEAD/README.md` |
 
 ## What it solves

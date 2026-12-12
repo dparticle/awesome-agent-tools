@@ -6,7 +6,7 @@
   "url": "https://github.com/rsmdt/the-startup",
   "description": "The Agentic Startup - A collection of Claude Code commands, skills, and agents.",
   "homepage": "https://www.r16t.com/agentic-startup",
-  "stars": 590,
+  "stars": 589,
   "forks": 71,
   "open_issues": 0,
   "language": "TypeScript",
@@ -18,26 +18,26 @@
     "claude-plugin"
   ],
   "created_at": "2025-08-12T10:54:59Z",
-  "updated_at": "2026-12-07T14:30:10Z",
+  "updated_at": "2026-12-12T05:27:55Z",
   "pushed_at": "2026-10-26T22:43:25Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 486,
-  "days_since_push": 45,
+  "age_days": 487,
+  "days_since_push": 46,
   "health_score": 48,
   "health_components": {
     "popularity": 55.4,
-    "momentum": 0.2,
+    "momentum": 0.0,
     "maintenance": 78.0,
     "documentation": 51.0,
     "accessibility": 75.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
-    "days_span": 5,
-    "stars_per_day": 0.2,
+    "stars_gained": 0,
+    "days_span": 6,
+    "stars_per_day": 0.0,
     "lifetime_stars_per_day": 1.21,
     "basis": "history",
     "is_fast_riser": false
@@ -124,7 +124,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:54:15+00:00",
+  "fetched_at": "2026-12-12T19:41:36+00:00",
   "categories": [
     "failover-2",
     "parallelism"
@@ -132,15 +132,15 @@
   "primary_category": "parallelism",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by pedrohcgs/claude-code-my-workflow: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 pedrohcgs/claude-code-my-workflow 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "pedrohcgs/claude-code-my-workflow",
+    "note_en": "Superseded by thedivergentai/Game-Dev-Agentic-Skills: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 thedivergentai/Game-Dev-Agentic-Skills 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "thedivergentai/Game-Dev-Agentic-Skills",
     "challenger": "",
     "supersede": {
       "incumbent": "rsmdt/the-startup",
-      "challenger": "pedrohcgs/claude-code-my-workflow",
+      "challenger": "thedivergentai/game-dev-agentic-skills",
       "incumbent_name": "rsmdt/the-startup",
-      "challenger_name": "pedrohcgs/claude-code-my-workflow",
+      "challenger_name": "thedivergentai/Game-Dev-Agentic-Skills",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -151,15 +151,15 @@
         "parallel-execution",
         "skills-plugins"
       ],
-      "star_ratio": 3.022,
-      "momentum_ratio": 19.0,
-      "setup_delta": -17,
-      "dominance": 1.0,
+      "star_ratio": 1.8,
+      "momentum_ratio": 84.0,
+      "setup_delta": -4,
+      "dominance": 0.884,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "3.02x the stars (1,783 vs 590)",
-        "19.00x the star velocity (3.8/day vs 0.2/day)",
-        "no harder to set up (8 vs 25 friction)"
+        "1.80x the stars (1,060 vs 589)",
+        "84.00x the star velocity (4.2/day vs 0.0/day)",
+        "no harder to set up (21 vs 25 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -170,21 +170,19 @@
           "skills-plugins"
         ],
         "challenger_capabilities": [
+          "agent-runtime",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
-          "model-routing",
           "multi-agent-orchestration",
           "parallel-execution",
-          "security-isolation",
-          "skills-plugins",
-          "worktree-isolation"
+          "skills-plugins"
         ],
         "incumbent_health": 48,
-        "challenger_health": 58,
+        "challenger_health": 54,
         "incumbent_setup_score": 25,
-        "challenger_setup_score": 8
+        "challenger_setup_score": 21
       }
     }
   }

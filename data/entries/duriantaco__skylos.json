@@ -7,8 +7,8 @@
   "description": "Free, open-source (Apache-2.0) CLI and PR gate that checks what AI coding agents changed before merge: deleted or skipped tests, packages that don't exist, security bugs, secrets, vulnerable dependencies, quality regressions and dead code. Runs locally, no account. Depth varies by language and check: see the docs.",
   "homepage": "https://skylos.dev/",
   "stars": 964,
-  "forks": 77,
-  "open_issues": 1,
+  "forks": 78,
+  "open_issues": 2,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 592,
-  "days_since_push": 0,
+  "age_days": 593,
+  "days_since_push": 1,
   "health_score": 56,
   "health_components": {
     "popularity": 59.7,
@@ -166,24 +166,24 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:54:05+00:00",
+  "fetched_at": "2026-12-12T19:41:28+00:00",
   "categories": [
+    "billing-3",
     "mcp",
-    "notifications",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (8/8).",
-    "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (8/8)。",
-    "superseded_by": "rohitg00/agentmemory",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (8/8).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (8/8)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
     "challenger": "",
     "supersede": {
       "incumbent": "duriantaco/skylos",
-      "challenger": "rohitg00/agentmemory",
+      "challenger": "cheaper-inference/omniroute",
       "incumbent_name": "duriantaco/skylos",
-      "challenger_name": "rohitg00/agentmemory",
+      "challenger_name": "cheaper-inference/OmniRoute",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -198,15 +198,15 @@
         "security-isolation",
         "self-hosted"
       ],
-      "star_ratio": 32.031,
-      "momentum_ratio": 47.5,
-      "setup_delta": -8,
+      "star_ratio": 97.188,
+      "momentum_ratio": 469.5,
+      "setup_delta": -17,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "32.03x the stars (30,878 vs 964)",
-        "47.50x the star velocity (19.0/day vs 0.4/day)",
-        "no harder to set up (41 vs 49 friction)"
+        "97.19x the stars (93,689 vs 964)",
+        "469.50x the star velocity (187.8/day vs 0.4/day)",
+        "no harder to set up (32 vs 49 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -229,20 +229,21 @@
           "gui-desktop",
           "mcp-support",
           "memory-context",
+          "mobile-access",
           "model-routing",
           "multi-agent-orchestration",
           "notifications",
           "quota-management",
           "security-isolation",
           "self-hosted",
-          "session-persistence",
           "skills-plugins",
-          "team-collaboration"
+          "usage-analytics",
+          "worktree-isolation"
         ],
         "incumbent_health": 56,
-        "challenger_health": 68,
+        "challenger_health": 93,
         "incumbent_setup_score": 49,
-        "challenger_setup_score": 41
+        "challenger_setup_score": 32
       }
     }
   }

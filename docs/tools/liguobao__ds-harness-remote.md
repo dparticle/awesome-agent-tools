@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 4,490 |
-| Star velocity | 43.4/day (history basis, 5d span) |
+| Stars | 4,548 |
+| Star velocity | 46.6/day (history basis, 5d span) |
 | Health score | 69/100 |
 | Documentation | 66/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-08-14 |
-| Last push | 2026-12-11 (0 days ago) |
-| Analyzed README | 22,494 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-12 (0 days ago) |
+| Analyzed README | 22,239 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -36,11 +36,11 @@
 
 ### Mobile access
 
-> **Bot mode**, powered by Fei2411/DS-Bot.
+> rness in your pocket: run it locally on your phone or control your computer remotely.
 
 ### Parallel execution
 
-> ther tools through ACP integrations, with remote file browsing and terminals.
+> ness Agent, and other tools via ACP.
 
 ### Model / provider routing
 
@@ -48,11 +48,11 @@
 
 ### Security & isolation
 
-> onversation models with the same smooth workflow as local use.
+> conversation stays on your device.
 
 ### Self-hostable
 
-> once, and use **Bot mode**, powered by Fei2411/DS-Bot.
+> to the same account to see your Hosts.
 
 ### Team collaboration
 
@@ -60,7 +60,7 @@
 
 ### GUI / desktop app
 
-> ive addons inside the host process; Linux musl uses werift.
+> ote sidebar Supported Control other devices or act as a Host—the choice is yours!
 
 ### Cross-agent support
 
@@ -68,7 +68,7 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 21/100)
+- **Difficulty:** 🟢 Easy (friction score 28/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 
@@ -76,7 +76,7 @@
 
 **Configuration required:** sign-in required, process manager
 
-*Easy. install via native installer / package; configure sign-in required, process manager; GUI application*
+*Easy. install via native installer / package; configure sign-in required, process manager*
 
 ## Documentation quality
 
@@ -99,11 +99,11 @@ Score **66/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 73.0 |
-| momentum | 36.2 |
+| popularity | 73.2 |
+| momentum | 38.8 |
 | maintenance | 100.0 |
 | documentation | 66.0 |
-| accessibility | 79.0 |
+| accessibility | 72.0 |
 
 ---
 

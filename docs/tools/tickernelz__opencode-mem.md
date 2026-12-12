@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,933 |
-| Star velocity | 2.4/day (history basis, 5d span) |
-| Health score | 56/100 |
-| Documentation | 74/100 |
+| Stars | 1,937 |
+| Star velocity | 2.6/day (history basis, 5d span) |
+| Health score | 55/100 |
+| Documentation | 69/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-01-10 |
 | Last push | 2026-12-11 (0 days ago) |
-| Analyzed README | 78,814 chars from `raw:HEAD/README.md` |
+| Analyzed README | 69,380 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -64,7 +64,7 @@
 
 ### GUI / desktop app
 
-> ax, OrcaRouter, Atlas Cloud, Cheaper Inference, API Route, Runcrate, CloudGPU.
+> r a manual API: OpenAI Chat Completions, OpenAI Responses, Anthropic, MiniMax.
 
 ### Notifications
 
@@ -80,13 +80,13 @@
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 
-**Configuration required:** API key configuration, config file, OAuth login flow, database dependency, database migration
+**Configuration required:** environment variables, API key configuration, config file, OAuth login flow, database dependency, database migration
 
-*Involved setup. configure API key configuration, config file*
+*Involved setup. configure environment variables, API key configuration*
 
 ## Documentation quality
 
-Score **74/100**, based on these detected signals:
+Score **69/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -97,7 +97,6 @@ Score **74/100**, based on these detected signals:
 - has troubleshooting/FAQ
 - has contribution guidance
 - mentions licensing
-- links to dedicated docs
 - explains architecture
 - long, detailed README
 
@@ -106,9 +105,9 @@ Score **74/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 65.7 |
-| momentum | 2.0 |
+| momentum | 2.2 |
 | maintenance | 100.0 |
-| documentation | 74.0 |
+| documentation | 69.0 |
 | accessibility | 40.0 |
 
 ---

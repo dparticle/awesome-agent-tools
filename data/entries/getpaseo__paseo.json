@@ -6,9 +6,9 @@
   "url": "https://github.com/getpaseo/paseo",
   "description": "Orchestrate multiple coding agents from desktop and mobile",
   "homepage": "https://paseo.sh",
-  "stars": 27848,
-  "forks": 3444,
-  "open_issues": 2151,
+  "stars": 27921,
+  "forks": 3457,
+  "open_issues": 2149,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -29,27 +29,27 @@
     "windows"
   ],
   "created_at": "2025-10-13T12:27:02Z",
-  "updated_at": "2026-12-11T20:52:34Z",
-  "pushed_at": "2026-12-11T20:42:50Z",
+  "updated_at": "2026-12-12T18:56:25Z",
+  "pushed_at": "2026-12-12T18:42:49Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 424,
+  "age_days": 425,
   "days_since_push": 0,
-  "health_score": 87,
+  "health_score": 84,
   "health_components": {
     "popularity": 88.9,
-    "momentum": 100.0,
+    "momentum": 88.5,
     "maintenance": 100.0,
     "documentation": 51.0,
     "accessibility": 84.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 601,
+    "stars_gained": 531,
     "days_span": 5,
-    "stars_per_day": 120.2,
-    "lifetime_stars_per_day": 65.68,
+    "stars_per_day": 106.2,
+    "lifetime_stars_per_day": 65.7,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -176,11 +176,11 @@
     "seed_reason": "Orchestrate several coding agents from desktop and mobile; easier on-ramp than Orca.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-11T20:52:52+00:00",
+  "fetched_at": "2026-12-12T19:40:25+00:00",
   "categories": [
+    "isolation",
     "mobile",
-    "parallelism",
-    "teams-self-hosting"
+    "parallelism"
   ],
   "primary_category": "mobile",
   "lifecycle": {

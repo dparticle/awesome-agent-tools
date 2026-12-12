@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 281,
-  "days_since_push": 55,
+  "age_days": 282,
+  "days_since_push": 56,
   "health_score": 41,
   "health_components": {
     "popularity": 50.2,
@@ -33,7 +33,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 1.16,
+    "lifetime_stars_per_day": 1.15,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -117,25 +117,25 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:54:34+00:00",
+  "fetched_at": "2026-12-12T19:41:52+00:00",
   "categories": [
     "failover-2"
   ],
   "primary_category": "failover-2",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by FrancyJGLisboa/agent-skills-platform: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 FrancyJGLisboa/agent-skills-platform 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "FrancyJGLisboa/agent-skills-platform",
+    "note_en": "Superseded by cloudflare/security-audit-skill: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 cloudflare/security-audit-skill 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "cloudflare/security-audit-skill",
     "challenger": "",
     "supersede": {
       "incumbent": "jtydhr88/comfyui-custom-node-skills",
-      "challenger": "francyjglisboa/agent-skills-platform",
+      "challenger": "cloudflare/security-audit-skill",
       "incumbent_name": "jtydhr88/comfyui-custom-node-skills",
-      "challenger_name": "FrancyJGLisboa/agent-skills-platform",
+      "challenger_name": "cloudflare/security-audit-skill",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "high",
+      "confidence": "medium",
       "coverage": 1.0,
       "covered": [
         "cross-agent-support",
@@ -143,15 +143,15 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 7.443,
-      "momentum_ratio": 4.0,
-      "setup_delta": -35,
-      "dominance": 0.972,
+      "star_ratio": 265.055,
+      "momentum_ratio": 9957.2,
+      "setup_delta": 6,
+      "dominance": 0.97,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "7.44x the stars (2,419 vs 325)",
-        "4.00x the star velocity (0.2/day vs 0.0/day)",
-        "no harder to set up (15 vs 50 friction)"
+        "265.06x the stars (86,143 vs 325)",
+        "9957.20x the star velocity (497.9/day vs 0.0/day)",
+        "slightly heavier setup (+6 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -162,17 +162,17 @@
           "skills-plugins"
         ],
         "challenger_capabilities": [
+          "agent-runtime",
           "cross-agent-support",
           "gui-desktop",
-          "mcp-support",
-          "memory-context",
           "multi-agent-orchestration",
+          "notifications",
           "skills-plugins"
         ],
         "incumbent_health": 41,
-        "challenger_health": 52,
+        "challenger_health": 84,
         "incumbent_setup_score": 50,
-        "challenger_setup_score": 15
+        "challenger_setup_score": 56
       }
     }
   }

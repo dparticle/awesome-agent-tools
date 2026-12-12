@@ -39,12 +39,12 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 267,
-  "days_since_push": 1,
+  "age_days": 268,
+  "days_since_push": 2,
   "health_score": 54,
   "health_components": {
     "popularity": 52.0,
-    "momentum": 0.2,
+    "momentum": 0.1,
     "maintenance": 100.0,
     "documentation": 64.0,
     "accessibility": 80.0
@@ -52,8 +52,8 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 1,
-    "days_span": 5,
-    "stars_per_day": 0.2,
+    "days_span": 6,
+    "stars_per_day": 0.17,
     "lifetime_stars_per_day": 1.48,
     "basis": "history",
     "is_fast_riser": false
@@ -163,9 +163,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:54:30+00:00",
+  "fetched_at": "2026-12-12T19:41:48+00:00",
   "categories": [
-    "failover",
+    "desktop-ui",
     "failover-2",
     "mcp"
   ],

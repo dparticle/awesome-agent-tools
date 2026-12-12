@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 11,276 |
-| Star velocity | 83.2/day (history basis, 5d span) |
-| Health score | 77/100 |
+| Stars | 11,315 |
+| Star velocity | 73.6/day (history basis, 5d span) |
+| Health score | 75/100 |
 | Documentation | 49/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Kotlin |
 | Created | 2026-10-29 |
-| Last push | 2026-12-11 (0 days ago) |
-| Analyzed README | 21,916 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-12 (0 days ago) |
+| Analyzed README | 21,943 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -41,6 +41,8 @@
 ### Billing & metering
 
 > Apps 阿里巴巴, 支付宝, Amazon, Android 设置, 百度, 百家号, 哔哩哔哩, BOSS直聘, ChatGPT, Chrome, 得到, 大众点评, Discord, 抖音, 飞书, GitHub, Gmail, Google Calendar, Google Maps, Instagram, 京东, 即刻, 快手, 领英, 美团, 美团外卖, Netflix, 拼多多, QQ, QQ邮箱, QQ音乐
+
+### Memory & context
 
 ### MCP support
 
@@ -78,8 +80,8 @@ Score **49/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 81.0 |
-| momentum | 69.3 |
+| popularity | 81.1 |
+| momentum | 61.3 |
 | maintenance | 100.0 |
 | documentation | 49.0 |
 | accessibility | 80.0 |

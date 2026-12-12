@@ -2,7 +2,7 @@
 
 # EL4CTEO/blender-skills
 
-> The full 3D pipeline as Agent Skills: modeling, UVs, texturing, baking, rigging, animation, clothing, hair, environments, toon, optimization, export, rendering, video, weather, simulation and QA.
+> Give an agent a Blender scene and a measurable goal.
 
 [Repository](https://github.com/EL4CTEO/blender-skills) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,31 +12,25 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,686 |
-| Star velocity | 137.4/day (history basis, 5d span) |
-| Health score | 79/100 |
-| Documentation | 30/100 |
+| Stars | 5,776 |
+| Star velocity | 126.8/day (history basis, 5d span) |
+| Health score | 81/100 |
+| Documentation | 40/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-10-14 |
-| Last push | 2026-12-07 (4 days ago) |
-| Analyzed README | 6,011 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-11 (0 days ago) |
+| Analyzed README | 14,348 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Skills & plugins
 
-> 28 tested Blender skills for AI coding agents: Claude Code, Codex, OpenCode, Gemini CLI, Copilot, Cursor.
-
-### Agent runtime
-
-> 28 tested Blender skills for AI coding agents: Claude Code, Codex, OpenCode, Gemini CLI, Copilot, Cursor.
-
 ### MCP support
 
-> hair, environments, toon, optimization, export, rendering, video, weather, simulation and QA.
+> refer 5.3.1 and review what changed in the patch, especially if a Geometry Nodes graph samples a color image.
 
 ### Cross-agent support
 
@@ -44,36 +38,40 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 25/100)
+- **Difficulty:** 🟢 Easy (friction score 22/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `npx @el4cteo/blender-skills                      # Claude Code + ~/.agents/skills`
+- **Quickest install:** `npx @el4cteo/blender-skills list`
 
-**Signals that make it easy:** npx one-liner
+**Signals that make it easy:** npx one-liner, native installer / package
 
 **Signals that add work:** git clone (build from source)
 
-*Easy. install via npx one-liner; needs git clone (build from source)*
+**Configuration required:** database migration
+
+*Easy. install via npx one-liner, native installer / package; needs git clone (build from source); configure database migration*
 
 ## Documentation quality
 
-Score **30/100**, based on these detected signals:
+Score **40/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
 - documents installation
 - has contribution guidance
 - mentions licensing
+- documents changes
+- reports benchmarks
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
-| popularity | 75.1 |
+| popularity | 75.2 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 30.0 |
-| accessibility | 75.0 |
+| documentation | 40.0 |
+| accessibility | 78.0 |
 
 ---
 

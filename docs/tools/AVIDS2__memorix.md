@@ -2,7 +2,7 @@
 
 # AVIDS2/memorix
 
-> One project memory system for Claude Code, Codex, CodeBuddy Code, Cursor, Windsurf, Copilot, Gemini CLI, OpenCode, Grok Build, OpenClaw, Hermes Agent, Oh-my-Pi, Pi, Kiro, Antigravity, Trae, DeepSeek Harness, WorkBuddy, and any MCP-capable…
+> One Git-anchored, evidence-backed memory layer shared across Claude Code, Codex, CodeBuddy Code, Cursor, Windsurf, Copilot, Gemini CLI, OpenCode, Grok Build, OpenClaw, Hermes Agent, Oh-my-Pi, Pi, Kiro, Antigravity, Trae, DeepSeek Harness,…
 
 [Repository](https://github.com/AVIDS2/memorix) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,57 +12,49 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 984 |
-| Star velocity | 3.4/day (history basis, 5d span) |
-| Health score | 52/100 |
-| Documentation | 73/100 |
+| Stars | 986 |
+| Star velocity | 2.4/day (history basis, 5d span) |
+| Health score | 53/100 |
+| Documentation | 78/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-02-14 |
-| Last push | 2026-12-11 (0 days ago) |
-| Analyzed README | 43,194 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-12 (0 days ago) |
+| Analyzed README | 36,427 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (10/10).
+> ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (8/8).
 
 ## What it solves
 
 ### Multi-agent orchestration
 
-> ae, DeepSeek Harness, WorkBuddy, and any MCP-capable agent.
+> to --mode micro (8 tools) to keep agent tool schemas tiny.
 
 ### Workspace isolation
 
-> th camelCase and kebab-case flags are accepted.
-
-### Model / provider routing
-
-> Requesty in memorix init or set provider = "requesty" in [memory.llm] (endpoint https://router.requesty.ai/v1, key from REQUESTYAPIKEY or MEMORIXLLMAPIKEY).
-
-### Session persistence
-
-> irty to run with uncommitted changes, and --no-auto-merge to preserve task worktrees for manual review.
+> runs skip unchanged files and never delete your hand-written notes.
 
 ### Memory & context
 
-> One project memory system for Claude Code, Codex, CodeBuddy Code, Cursor, Windsurf, Copilot, Gemini CLI, OpenCode, Grok Build, OpenClaw, Hermes Agent, Oh-my-Pi, Pi, Kiro, Antigravity, Trae, DeepSeek Harness, WorkBuddy,
+> under your Git project — never trapped inside a single chat window or vendor silo.
 
 ### Skills & plugins
 
-> the plugin hook definition once with /hooks; --noHooks skips automatic capture.
+> nfig or sandbox settings.
 
 ### Agent runtime
 
-> y; media vectors are created only by a provider that explicitly
+> ryday memory, continuity, media, and session workflows.
 
 ### MCP support
 
-> or Claude Code, Codex, CodeBuddy Code, Cursor, Windsurf, Copilot, Gemini CLI, OpenCode, Grok Build, OpenClaw, Hermes Agent, Oh-my-Pi, Pi, Kiro, Antigravity, Trae, DeepSeek Harness, WorkBuddy, and any MCP-capable agent.
+> ss Claude Code, Codex, CodeBuddy Code, Cursor, Windsurf, Copilot, Gemini CLI, OpenCode, Grok Build, OpenClaw, Hermes Agent, Oh-my-Pi, Pi, Kiro, Antigravity, Trae, DeepSeek Harness, WorkBuddy, and any MCP client.
 
 ### GUI / desktop app
 
-> Dashboard and HTTP A local web UI and shared MCP endpoint for browsing memory, project state, teams, diagnostics, and preview-first cleanup, consolidation, deduplication, and retention actions memorix dashboard, memorix…
+> e Code entries, include "alwaysLoad": true so tools load in print mode (memorix doctor agents --agent claude checks and repairs this automatically).
 
 ### Cross-agent support
 
@@ -85,7 +77,7 @@
 
 ## Documentation quality
 
-Score **73/100**, based on these detected signals:
+Score **78/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -96,6 +88,7 @@ Score **73/100**, based on these detected signals:
 - has contribution guidance
 - mentions licensing
 - links to dedicated docs
+- has a Chinese translation
 - documents changes
 - reports benchmarks
 - explains architecture
@@ -106,9 +99,9 @@ Score **73/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 59.9 |
-| momentum | 2.8 |
+| momentum | 2.0 |
 | maintenance | 100.0 |
-| documentation | 73.0 |
+| documentation | 78.0 |
 | accessibility | 27.0 |
 
 ---

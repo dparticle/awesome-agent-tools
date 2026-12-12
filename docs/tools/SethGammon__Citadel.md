@@ -2,7 +2,7 @@
 
 # SethGammon/Citadel
 
-> An open-source operating layer for Claude Code and OpenAI Codex.
+> Hand work to Claude Code or OpenAI Codex and pick it up again with the evidence intact.
 
 [Repository](https://github.com/SethGammon/Citadel) · [Back to index](../../README.md) · Category: **None**
 
@@ -13,32 +13,26 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 943 |
-| Star velocity | 0.2/day (history basis, 5d span) |
-| Health score | 55/100 |
-| Documentation | 56/100 |
+| Star velocity | 0.0/day (history basis, 5d span) |
+| Health score | 54/100 |
+| Documentation | 55/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-03-20 |
-| Last push | 2026-12-10 (1 days ago) |
-| Analyzed README | 14,664 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)** — Superseded by iOfficeAI/AionUi: covers 100% of capabilities (6/6).
+| Last push | 2026-12-12 (0 days ago) |
+| Analyzed README | 11,935 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
-### Multi-agent orchestration
-
-### Parallel execution
-
 ### Workspace isolation
+
+> ing in parallel got in each other's way.
 
 ### Skills & plugins
 
-### Agent runtime
-
-> de Code and OpenAI Codex.
+> below do not include the inspector.
 
 ### Cross-agent support
 
@@ -46,19 +40,15 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 25/100)
+- **Difficulty:** 🟢 Easy (friction score 30/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 
-**Signals that make it easy:** native installer / package
-
-**Signals that add work:** git clone (build from source)
-
-*Easy. install via native installer / package; needs git clone (build from source)*
+*Easy. No setup signals found in the README.*
 
 ## Documentation quality
 
-Score **56/100**, based on these detected signals:
+Score **55/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -76,10 +66,10 @@ Score **56/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 59.5 |
-| momentum | 0.2 |
+| momentum | 0.0 |
 | maintenance | 100.0 |
-| documentation | 56.0 |
-| accessibility | 75.0 |
+| documentation | 55.0 |
+| accessibility | 70.0 |
 
 ---
 

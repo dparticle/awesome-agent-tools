@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 985 |
-| Star velocity | 14.8/day (history basis, 5d span) |
+| Stars | 995 |
+| Star velocity | 13.2/day (history basis, 5d span) |
 | Health score | 54/100 |
 | Documentation | 44/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | Go |
 | Created | 2026-08-11 |
-| Last push | 2026-12-11 (0 days ago) |
-| Analyzed README | 8,617 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-12 (0 days ago) |
+| Analyzed README | 8,734 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,9 +32,9 @@
 
 ### Agent runtime
 
-> teway that speaks the OpenAI Realtime protocol.
-
 ### GUI / desktop app
+
+> gents when needed, and runs outbound campaigns.
 
 ### Cross-agent support
 
@@ -71,8 +71,8 @@ Score **44/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 59.9 |
-| momentum | 12.3 |
+| popularity | 60.0 |
+| momentum | 11.0 |
 | maintenance | 100.0 |
 | documentation | 44.0 |
 | accessibility | 63.0 |

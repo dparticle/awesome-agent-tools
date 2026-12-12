@@ -33,22 +33,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 167,
-  "days_since_push": 154,
+  "age_days": 168,
+  "days_since_push": 155,
   "health_score": 41,
   "health_components": {
     "popularity": 54.0,
-    "momentum": 0.2,
+    "momentum": 0.0,
     "maintenance": 55.0,
     "documentation": 53.0,
     "accessibility": 55.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 0,
     "days_span": 5,
-    "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 3.01,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 2.99,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -134,25 +134,26 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:54:21+00:00",
+  "fetched_at": "2026-12-12T19:41:41+00:00",
   "categories": [
-    "mcp"
+    "mcp",
+    "teams-self-hosting"
   ],
-  "primary_category": "mcp",
+  "primary_category": "teams-self-hosting",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by kajisho5/ffmpeg-skill: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 kajisho5/ffmpeg-skill 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "kajisho5/ffmpeg-skill",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
     "challenger": "",
     "supersede": {
       "incumbent": "linxidnju/opentag",
-      "challenger": "kajisho5/ffmpeg-skill",
+      "challenger": "cheaper-inference/omniroute",
       "incumbent_name": "linxidnju/OpenTag",
-      "challenger_name": "kajisho5/ffmpeg-skill",
+      "challenger_name": "cheaper-inference/OmniRoute",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "medium",
+      "confidence": "high",
       "coverage": 1.0,
       "covered": [
         "agent-runtime",
@@ -160,15 +161,15 @@
         "mcp-support",
         "security-isolation"
       ],
-      "star_ratio": 31.74,
-      "momentum_ratio": 1332.0,
-      "setup_delta": 5,
-      "dominance": 0.975,
+      "star_ratio": 186.26,
+      "momentum_ratio": 3756.0,
+      "setup_delta": -13,
+      "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "31.74x the stars (15,965 vs 503)",
-        "1332.00x the star velocity (266.4/day vs 0.2/day)",
-        "slightly heavier setup (+5 friction, within tolerance)"
+        "186.26x the stars (93,689 vs 503)",
+        "3756.00x the star velocity (187.8/day vs 0.0/day)",
+        "no harder to set up (32 vs 45 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -182,19 +183,26 @@
           "agent-runtime",
           "api-gateway",
           "auto-failover",
+          "billing-metering",
           "cross-agent-support",
+          "gui-desktop",
           "mcp-support",
           "memory-context",
+          "mobile-access",
+          "model-routing",
           "multi-agent-orchestration",
           "notifications",
+          "quota-management",
           "security-isolation",
+          "self-hosted",
           "skills-plugins",
-          "voice-input"
+          "usage-analytics",
+          "worktree-isolation"
         ],
         "incumbent_health": 41,
-        "challenger_health": 92,
+        "challenger_health": 93,
         "incumbent_setup_score": 45,
-        "challenger_setup_score": 50
+        "challenger_setup_score": 32
       }
     }
   }

@@ -6,9 +6,9 @@
   "url": "https://github.com/anomalyco/hex",
   "description": "Local voice dictation for mac, windows and linux",
   "homepage": "https://anoma.ly/hex",
-  "stars": 10386,
-  "forks": 778,
-  "open_issues": 633,
+  "stars": 10460,
+  "forks": 790,
+  "open_issues": 649,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -29,27 +29,27 @@
     "whisper"
   ],
   "created_at": "2026-07-17T23:48:56Z",
-  "updated_at": "2026-12-11T20:50:26Z",
-  "pushed_at": "2026-12-11T18:26:56Z",
+  "updated_at": "2026-12-12T19:21:48Z",
+  "pushed_at": "2026-12-12T19:37:25Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "dev",
-  "age_days": 146,
+  "age_days": 147,
   "days_since_push": 0,
   "health_score": 84,
   "health_components": {
-    "popularity": 80.3,
-    "momentum": 100.0,
+    "popularity": 80.4,
+    "momentum": 99.5,
     "maintenance": 100.0,
     "documentation": 34.0,
     "accessibility": 100.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 651,
+    "stars_gained": 597,
     "days_span": 5,
-    "stars_per_day": 130.2,
-    "lifetime_stars_per_day": 71.14,
+    "stars_per_day": 119.4,
+    "lifetime_stars_per_day": 71.16,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -133,7 +133,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:53:07+00:00",
+  "fetched_at": "2026-12-12T19:40:38+00:00",
   "categories": [
     "mobile"
   ],
@@ -159,14 +159,14 @@
         "mcp-support",
         "voice-input"
       ],
-      "star_ratio": 3.072,
-      "momentum_ratio": 1.488,
+      "star_ratio": 3.066,
+      "momentum_ratio": 1.524,
       "setup_delta": -16,
-      "dominance": 0.849,
+      "dominance": 0.852,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "3.07x the stars (31,909 vs 10,386)",
-        "1.49x the star velocity (193.8/day vs 130.2/day)",
+        "3.07x the stars (32,066 vs 10,460)",
+        "1.52x the star velocity (182.0/day vs 119.4/day)",
         "no harder to set up (34 vs 50 friction)"
       ],
       "reasons_zh": [],

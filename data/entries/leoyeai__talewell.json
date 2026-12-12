@@ -6,7 +6,7 @@
   "url": "https://github.com/LeoYeAI/talewell",
   "description": "Plugin-first long-term memory for agent platforms — reference implementation of AMP (Agent Memory Protocol).",
   "homepage": "https://myclaw.ai",
-  "stars": 547,
+  "stars": 548,
   "forks": 28,
   "open_issues": 1,
   "language": "JavaScript",
@@ -21,26 +21,26 @@
     "openclaw"
   ],
   "created_at": "2026-03-28T06:38:18Z",
-  "updated_at": "2026-12-05T00:09:05Z",
+  "updated_at": "2026-12-12T09:05:44Z",
   "pushed_at": "2026-10-01T16:15:03Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 258,
-  "days_since_push": 71,
+  "age_days": 259,
+  "days_since_push": 72,
   "health_score": 47,
   "health_components": {
     "popularity": 54.8,
-    "momentum": 0.0,
+    "momentum": 0.2,
     "maintenance": 78.0,
     "documentation": 36.0,
     "accessibility": 85.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.0,
+    "stars_per_day": 0.2,
     "lifetime_stars_per_day": 2.12,
     "basis": "history",
     "is_fast_riser": false
@@ -131,7 +131,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:54:18+00:00",
+  "fetched_at": "2026-12-12T19:41:38+00:00",
   "categories": [
     "failover-2",
     "mcp",
@@ -139,63 +139,10 @@
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by tigicion/dao-code: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 tigicion/dao-code 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "tigicion/dao-code",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "leoyeai/talewell",
-      "challenger": "tigicion/dao-code",
-      "incumbent_name": "LeoYeAI/talewell",
-      "challenger_name": "tigicion/dao-code",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "mcp-support",
-        "memory-context",
-        "skills-plugins"
-      ],
-      "star_ratio": 1.442,
-      "momentum_ratio": 4.0,
-      "setup_delta": 11,
-      "dominance": 0.751,
-      "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "1.44x the stars (789 vs 547)",
-        "4.00x the star velocity (0.2/day vs 0.0/day)",
-        "slightly heavier setup (+11 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "mcp-support",
-          "memory-context",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "multi-account-switching",
-          "multi-agent-orchestration",
-          "skills-plugins",
-          "usage-analytics",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 47,
-        "challenger_health": 55,
-        "incumbent_setup_score": 23,
-        "challenger_setup_score": 34
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 281,
-  "days_since_push": 93,
+  "age_days": 282,
+  "days_since_push": 94,
   "health_score": 39,
   "health_components": {
     "popularity": 54.5,
@@ -33,7 +33,7 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 1.89,
+    "lifetime_stars_per_day": 1.88,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -118,22 +118,23 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:54:19+00:00",
+  "fetched_at": "2026-12-12T19:41:39+00:00",
   "categories": [
+    "failover-3",
     "sessions-memory"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "failover-3",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "HKUDS/DeepTutor",
+    "note_en": "Superseded by farion1231/cc-switch: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 farion1231/cc-switch 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "farion1231/cc-switch",
     "challenger": "",
     "supersede": {
       "incumbent": "eliaalberti/cpr-compress-preserve-resume",
-      "challenger": "hkuds/deeptutor",
+      "challenger": "farion1231/cc-switch",
       "incumbent_name": "EliaAlberti/cpr-compress-preserve-resume",
-      "challenger_name": "HKUDS/DeepTutor",
+      "challenger_name": "farion1231/cc-switch",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -145,15 +146,15 @@
         "skills-plugins",
         "usage-analytics"
       ],
-      "star_ratio": 126.066,
-      "momentum_ratio": 1058.0,
-      "setup_delta": -6,
+      "star_ratio": 302.702,
+      "momentum_ratio": 1055.0,
+      "setup_delta": -40,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "126.07x the stars (66,941 vs 531)",
-        "1058.00x the star velocity (211.6/day vs 0.2/day)",
-        "no harder to set up (57 vs 63 friction)"
+        "302.70x the stars (160,735 vs 531)",
+        "1055.00x the star velocity (211.0/day vs 0.2/day)",
+        "no harder to set up (23 vs 63 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -165,7 +166,7 @@
           "usage-analytics"
         ],
         "challenger_capabilities": [
-          "agent-runtime",
+          "api-gateway",
           "auto-failover",
           "billing-metering",
           "cross-agent-support",
@@ -174,19 +175,16 @@
           "memory-context",
           "model-routing",
           "multi-account-switching",
-          "multi-agent-orchestration",
-          "security-isolation",
-          "self-hosted",
+          "parallel-execution",
+          "provider-aggregation",
           "session-persistence",
           "skills-plugins",
-          "team-collaboration",
-          "usage-analytics",
-          "worktree-isolation"
+          "usage-analytics"
         ],
         "incumbent_health": 39,
-        "challenger_health": 89,
+        "challenger_health": 94,
         "incumbent_setup_score": 63,
-        "challenger_setup_score": 57
+        "challenger_setup_score": 23
       }
     }
   }

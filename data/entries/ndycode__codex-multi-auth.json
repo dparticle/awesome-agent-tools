@@ -6,9 +6,9 @@
   "url": "https://github.com/ndycode/codex-multi-auth",
   "description": "Codex CLI multi-account OAuth manager with account switching, health checks, runtime rotation, diagnostics, and recovery tools for @openai/codex",
   "homepage": "https://www.npmjs.com/package/codex-multi-auth",
-  "stars": 577,
+  "stars": 578,
   "forks": 76,
-  "open_issues": 5,
+  "open_issues": 0,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,35 +34,36 @@
     "typescript"
   ],
   "created_at": "2026-02-22T22:37:04Z",
-  "updated_at": "2026-12-09T11:54:31Z",
-  "pushed_at": "2026-12-11T20:49:21Z",
+  "updated_at": "2026-12-11T23:25:10Z",
+  "pushed_at": "2026-12-12T08:50:53Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 291,
+  "age_days": 292,
   "days_since_push": 0,
   "health_score": 54,
   "health_components": {
     "popularity": 55.2,
-    "momentum": 0.2,
+    "momentum": 0.3,
     "maintenance": 100.0,
-    "documentation": 63.0,
+    "documentation": 66.0,
     "accessibility": 67.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 2,
     "days_span": 5,
-    "stars_per_day": 0.2,
+    "stars_per_day": 0.4,
     "lifetime_stars_per_day": 1.98,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "ndycode/codex-multi-auth",
-    "readme_chars": 13316,
+    "readme_chars": 13667,
     "capabilities": [
       "multi-account-switching",
+      "quota-management",
       "auto-failover",
       "api-gateway",
       "gui-desktop",
@@ -71,14 +72,16 @@
     ],
     "capability_evidence": {
       "multi-account-switching": "OpenAI install keeps owning that command.",
+      "quota-management": "",
       "auto-failover": "pports Global and US endpoints per credential.",
       "api-gateway": "h, including the local real-time web dashboard.",
       "gui-desktop": "witch, forecast, rotation, fix, ...).",
-      "voice-input": "let health- and quota-aware hybrid selection rotate for you.",
+      "voice-input": ". Useful for shared accounts that must always keep headroom.",
       "cross-agent-support": "Mentions Codex, OpenCode"
     },
     "capability_hits": {
       "multi-account-switching": 3,
+      "quota-management": 1,
       "auto-failover": 2,
       "api-gateway": 1,
       "gui-desktop": 1,
@@ -109,7 +112,7 @@
       "note_en": "Some setup. configure OAuth login flow, sign-in required; GUI application",
       "note_zh": "需要一些配置。需配置 OAuth login flow、sign-in required；GUI application"
     },
-    "doc_score": 63,
+    "doc_score": 66,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -120,6 +123,7 @@
       "has troubleshooting/FAQ",
       "mentions licensing",
       "documents changes",
+      "reports benchmarks",
       "explains architecture"
     ],
     "agents": [
@@ -134,13 +138,13 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.375
+      "external_link_ratio": 0.366
     },
     "highlights": [
+      "Per-account quota floor — codex-multi-auth account min-remaining keeps a reserve on one account: rotation still uses it, but the runtime benches it once its 5-hour (optionally --weekly 7-da…",
       "Account pool — OAuth login for multiple ChatGPT accounts, stored locally under ~/.codex/multi-auth (files 0600, directories 0700), with per-project pools under projects/ /.",
       "Luna Reserve fallback — treats gpt-reserve as a separately metered Luna allowance, automatically falls back after a genuine Luna quota 429, and exposes the Reserve percentage through limits…",
-      "API model metadata — login --api can attach operator-declared Daybreak Red access and reasoning efforts to a selected model when discovery omits them.",
-      "API capability evidence — opted-in API/ZDR routes receive daily billable checks while the router runs; status distinguishes configured access programs from verified responses."
+      "API model metadata — login --api can attach operator-declared Daybreak Red access and reasoning efforts to a selected model when discovery omits them."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -151,17 +155,15 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:54:16+00:00",
+  "fetched_at": "2026-12-12T19:41:36+00:00",
   "categories": [
-    "billing",
-    "desktop-ui",
-    "failover-3"
+    "billing"
   ],
   "primary_category": "billing",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by jlcodes99/cockpit-tools: covers 100% of capabilities (6/6).",
-    "note_zh": "已被 jlcodes99/cockpit-tools 取代：covers 100% of capabilities (6/6)。",
+    "note_en": "Superseded by jlcodes99/cockpit-tools: covers 100% of capabilities (7/7).",
+    "note_zh": "已被 jlcodes99/cockpit-tools 取代：covers 100% of capabilities (7/7)。",
     "superseded_by": "jlcodes99/cockpit-tools",
     "challenger": "",
     "supersede": {
@@ -179,16 +181,17 @@
         "cross-agent-support",
         "gui-desktop",
         "multi-account-switching",
+        "quota-management",
         "voice-input"
       ],
-      "star_ratio": 37.01,
-      "momentum_ratio": 314.0,
+      "star_ratio": 37.057,
+      "momentum_ratio": 159.0,
       "setup_delta": -9,
       "dominance": 1.0,
       "reasons": [
-        "covers 100% of capabilities (6/6)",
-        "37.01x the stars (21,355 vs 577)",
-        "314.00x the star velocity (62.8/day vs 0.2/day)",
+        "covers 100% of capabilities (7/7)",
+        "37.06x the stars (21,419 vs 578)",
+        "159.00x the star velocity (63.6/day vs 0.4/day)",
         "no harder to set up (32 vs 41 friction)"
       ],
       "reasons_zh": [],
@@ -199,6 +202,7 @@
           "cross-agent-support",
           "gui-desktop",
           "multi-account-switching",
+          "quota-management",
           "voice-input"
         ],
         "challenger_capabilities": [

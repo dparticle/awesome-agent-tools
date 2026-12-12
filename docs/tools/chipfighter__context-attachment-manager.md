@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 849 |
-| Star velocity | 1.4/day (history basis, 5d span) |
+| Stars | 850 |
+| Star velocity | 1.0/day (history basis, 5d span) |
 | Health score | 52/100 |
 | Documentation | 48/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-09-24 |
-| Last push | 2026-12-11 (0 days ago) |
-| Analyzed README | 15,593 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-12 (0 days ago) |
+| Analyzed README | 15,739 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)** — Superseded by iOfficeAI/AionUi: covers 100% of capabilities (4/4).
 
@@ -30,11 +30,11 @@
 
 ### Parallel execution
 
-> ave not tested live yet).
+> have not tested live yet).
 
 ### Agent runtime
 
-> heir code and docs, and have not been tested live yet.
+> The remaining agents below have adapters based on their code and documentation.
 
 ### MCP support
 
@@ -72,7 +72,7 @@ Score **48/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 58.6 |
-| momentum | 1.2 |
+| momentum | 0.8 |
 | maintenance | 100.0 |
 | documentation | 48.0 |
 | accessibility | 64.0 |

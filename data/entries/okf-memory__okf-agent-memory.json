@@ -6,7 +6,7 @@
   "url": "https://github.com/okf-memory/okf-agent-memory",
   "description": "Git-native persistent memory for AI coding agents. Implements Google OKF v0.3 with sub-300µs in-memory BM25 search, embedded MCP server, and progressive disclosure. Slashes token bloat by 80% with zero external databases or dependencies. Built in pure Go.",
   "homepage": "https://okf-memory.dev",
-  "stars": 888,
+  "stars": 890,
   "forks": 72,
   "open_issues": 3,
   "language": "Go",
@@ -32,12 +32,12 @@
     "persistent-memory"
   ],
   "created_at": "2026-09-05T21:26:04Z",
-  "updated_at": "2026-12-09T14:35:29Z",
+  "updated_at": "2026-12-12T05:07:31Z",
   "pushed_at": "2026-12-10T20:45:29Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "develop",
-  "age_days": 96,
+  "age_days": 97,
   "days_since_push": 1,
   "health_score": 54,
   "health_components": {
@@ -52,7 +52,7 @@
     "stars_gained": 4,
     "days_span": 5,
     "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 9.25,
+    "lifetime_stars_per_day": 9.18,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -146,9 +146,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:54:07+00:00",
+  "fetched_at": "2026-12-12T19:41:29+00:00",
   "categories": [
-    "failover-2",
+    "desktop-ui",
     "mcp",
     "sessions-memory"
   ],
@@ -175,14 +175,14 @@
         "memory-context",
         "multi-agent-orchestration"
       ],
-      "star_ratio": 75.384,
-      "momentum_ratio": 264.5,
+      "star_ratio": 75.346,
+      "momentum_ratio": 230.0,
       "setup_delta": 12,
       "dominance": 0.94,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "75.38x the stars (66,941 vs 888)",
-        "264.50x the star velocity (211.6/day vs 0.8/day)",
+        "75.35x the stars (67,058 vs 890)",
+        "230.00x the star velocity (184.0/day vs 0.8/day)",
         "slightly heavier setup (+12 friction, within tolerance)"
       ],
       "reasons_zh": [],

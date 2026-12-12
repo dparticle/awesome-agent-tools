@@ -8,7 +8,7 @@
   "homepage": "https://sethgammon.github.io/Citadel/",
   "stars": 943,
   "forks": 84,
-  "open_issues": 3,
+  "open_issues": 0,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -23,67 +23,54 @@
   ],
   "created_at": "2026-03-20T05:42:54Z",
   "updated_at": "2026-12-06T18:32:43Z",
-  "pushed_at": "2026-12-10T18:03:55Z",
+  "pushed_at": "2026-12-12T05:08:01Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 266,
-  "days_since_push": 1,
-  "health_score": 55,
+  "age_days": 267,
+  "days_since_push": 0,
+  "health_score": 54,
   "health_components": {
     "popularity": 59.5,
-    "momentum": 0.2,
+    "momentum": 0.0,
     "maintenance": 100.0,
-    "documentation": 56.0,
-    "accessibility": 75.0
+    "documentation": 55.0,
+    "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 0,
     "days_span": 5,
-    "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 3.55,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 3.53,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "SethGammon/Citadel",
-    "readme_chars": 14664,
+    "readme_chars": 11935,
     "capabilities": [
-      "multi-agent-orchestration",
-      "parallel-execution",
       "worktree-isolation",
       "skills-plugins",
-      "agent-runtime",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "multi-agent-orchestration": "",
-      "parallel-execution": "",
-      "worktree-isolation": "",
-      "skills-plugins": "",
-      "agent-runtime": "de Code and OpenAI Codex.",
+      "worktree-isolation": "ing in parallel got in each other's way.",
+      "skills-plugins": "below do not include the inspector.",
       "cross-agent-support": "Mentions Claude Code, Codex"
     },
     "capability_hits": {
-      "multi-agent-orchestration": 1,
-      "parallel-execution": 1,
       "worktree-isolation": 1,
       "skills-plugins": 1,
-      "agent-runtime": 3,
       "cross-agent-support": 2
     },
     "friction": {
       "level": "low",
-      "score": 25,
+      "score": 30,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
-      "easy_signals": [
-        "native installer / package"
-      ],
-      "hard_signals": [
-        "git clone (build from source)"
-      ],
+      "easy_signals": [],
+      "hard_signals": [],
       "config_signals": [],
       "friendliness_signals": [],
       "platforms": [
@@ -91,10 +78,10 @@
         "Windows",
         "Linux"
       ],
-      "note_en": "Easy. install via native installer / package; needs git clone (build from source)",
-      "note_zh": "较易上手。可通过 native installer / package 安装；需要 git clone (build from source)"
+      "note_en": "Easy. No setup signals found in the README.",
+      "note_zh": "较易上手。README 中没有找到安装/配置说明。"
     },
-    "doc_score": 56,
+    "doc_score": 55,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -111,7 +98,7 @@
       "Claude Code",
       "Codex"
     ],
-    "summary_en": "An open-source operating layer for Claude Code and OpenAI Codex.",
+    "summary_en": "Hand work to Claude Code or OpenAI Codex and pick it up again with the evidence intact.",
     "summary_zh": "",
     "install_hint": "",
     "source": "raw:HEAD/README.md",
@@ -119,10 +106,10 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.75
+      "external_link_ratio": 1.005
     },
     "highlights": [
-      "Citadel runs with the permissions of Claude Code or Codex."
+      "Compare the archive's SHA-256 with both published values before extraction."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -133,74 +120,16 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:54:05+00:00",
+  "fetched_at": "2026-12-12T19:41:28+00:00",
   "categories": [
-    "failover-2",
-    "parallelism"
+    "isolation"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "isolation",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by iOfficeAI/AionUi: covers 100% of capabilities (6/6).",
-    "note_zh": "已被 iOfficeAI/AionUi 取代：covers 100% of capabilities (6/6)。",
-    "superseded_by": "iOfficeAI/AionUi",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "sethgammon/citadel",
-      "challenger": "iofficeai/aionui",
-      "incumbent_name": "SethGammon/Citadel",
-      "challenger_name": "iOfficeAI/AionUi",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "multi-agent-orchestration",
-        "parallel-execution",
-        "skills-plugins",
-        "worktree-isolation"
-      ],
-      "star_ratio": 36.903,
-      "momentum_ratio": 127.0,
-      "setup_delta": -23,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (6/6)",
-        "36.90x the stars (34,800 vs 943)",
-        "127.00x the star velocity (25.4/day vs 0.2/day)",
-        "no harder to set up (2 vs 25 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "multi-agent-orchestration",
-          "parallel-execution",
-          "skills-plugins",
-          "worktree-isolation"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "multi-agent-orchestration",
-          "notifications",
-          "parallel-execution",
-          "remote-control",
-          "skills-plugins",
-          "team-collaboration",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 55,
-        "challenger_health": 68,
-        "incumbent_setup_score": 25,
-        "challenger_setup_score": 2
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

@@ -12,17 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 6,669 |
-| Star velocity | 55.0/day (history basis, 5d span) |
-| Health score | 69/100 |
+| Stars | 6,658 |
+| Star velocity | 38.2/day (history basis, 5d span) |
+| Health score | 66/100 |
 | Documentation | 71/100 |
 | Tier | ✅ Recommended |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | NOASSERTION |
 | Language | Go |
 | Created | 2026-07-28 |
-| Last push | 2026-12-11 (0 days ago) |
+| Last push | 2026-12-12 (0 days ago) |
 | Analyzed README | 23,741 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** — Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (10/10).
 
 ## What it solves
 
@@ -101,7 +103,7 @@ Score **71/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 76.5 |
-| momentum | 45.8 |
+| momentum | 31.8 |
 | maintenance | 100.0 |
 | documentation | 71.0 |
 | accessibility | 45.0 |

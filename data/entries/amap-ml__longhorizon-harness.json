@@ -6,7 +6,7 @@
   "url": "https://github.com/AMAP-ML/LongHorizon-Harness",
   "description": "The long-horizon computer-use harness. Run AI agents across desktop apps and the CLI for extended periods while preserving task state and making reliable progress on complex workflows. Features fresh-context execution, durable verified state, independent auditing, recoverable progress, and native Claude Code / Codex / OpenClaw integration.",
   "homepage": "https://lh-harness.pages.dev",
-  "stars": 1923,
+  "stars": 1924,
   "forks": 201,
   "open_issues": 25,
   "language": "Python",
@@ -31,27 +31,27 @@
     "loop-engineering"
   ],
   "created_at": "2026-08-04T04:30:58Z",
-  "updated_at": "2026-12-11T15:53:10Z",
+  "updated_at": "2026-12-12T16:14:11Z",
   "pushed_at": "2026-12-01T07:50:15Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 129,
-  "days_since_push": 10,
-  "health_score": 58,
+  "age_days": 130,
+  "days_since_push": 11,
+  "health_score": 57,
   "health_components": {
     "popularity": 65.7,
-    "momentum": 1.8,
+    "momentum": 1.0,
     "maintenance": 92.0,
     "documentation": 75.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 11,
+    "stars_gained": 6,
     "days_span": 5,
-    "stars_per_day": 2.2,
-    "lifetime_stars_per_day": 14.91,
+    "stars_per_day": 1.2,
+    "lifetime_stars_per_day": 14.8,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -161,18 +161,84 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:53:51+00:00",
+  "fetched_at": "2026-12-12T19:41:15+00:00",
   "categories": [
-    "desktop-ui",
-    "failover-3",
+    "mcp",
     "teams-self-hosting"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "teams-self-hosting",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (8/8).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (8/8)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "amap-ml/longhorizon-harness",
+      "challenger": "cheaper-inference/omniroute",
+      "incumbent_name": "AMAP-ML/LongHorizon-Harness",
+      "challenger_name": "cheaper-inference/OmniRoute",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "api-gateway",
+        "auto-failover",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "model-routing",
+        "security-isolation",
+        "self-hosted"
+      ],
+      "star_ratio": 48.695,
+      "momentum_ratio": 156.5,
+      "setup_delta": 2,
+      "dominance": 0.99,
+      "reasons": [
+        "covers 100% of capabilities (8/8)",
+        "48.69x the stars (93,689 vs 1,924)",
+        "156.50x the star velocity (187.8/day vs 1.2/day)",
+        "slightly heavier setup (+2 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "api-gateway",
+          "auto-failover",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "model-routing",
+          "security-isolation",
+          "self-hosted"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 57,
+        "challenger_health": 93,
+        "incumbent_setup_score": 30,
+        "challenger_setup_score": 32
+      }
+    }
   }
 }

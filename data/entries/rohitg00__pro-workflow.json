@@ -6,7 +6,7 @@
   "url": "https://github.com/rohitg00/pro-workflow",
   "description": "Claude Code learns from your corrections: self-correcting memory that compounds over 50+ sessions. Context engineering, parallel worktrees, agent teams, and 17 battle-tested skills.",
   "homepage": "https://rohitg00.github.io/pro-workflow/infographic.html",
-  "stars": 2985,
+  "stars": 2984,
   "forks": 299,
   "open_issues": 35,
   "language": "JavaScript",
@@ -33,144 +33,94 @@
     "worktrees"
   ],
   "created_at": "2026-02-01T19:47:29Z",
-  "updated_at": "2026-12-11T16:28:06Z",
-  "pushed_at": "2026-09-29T10:12:13Z",
+  "updated_at": "2026-12-12T11:23:03Z",
+  "pushed_at": "2026-12-12T19:21:11Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
   "age_days": 313,
-  "days_since_push": 73,
-  "health_score": 49,
+  "days_since_push": 0,
+  "health_score": 52,
   "health_components": {
     "popularity": 69.5,
-    "momentum": 1.8,
-    "maintenance": 78.0,
-    "documentation": 46.0,
-    "accessibility": 51.0
+    "momentum": 1.0,
+    "maintenance": 100.0,
+    "documentation": 30.0,
+    "accessibility": 60.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 11,
+    "stars_gained": 6,
     "days_span": 5,
-    "stars_per_day": 2.2,
-    "lifetime_stars_per_day": 9.54,
+    "stars_per_day": 1.2,
+    "lifetime_stars_per_day": 9.53,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "rohitg00/pro-workflow",
-    "readme_chars": 26932,
+    "readme_chars": 9909,
     "capabilities": [
-      "remote-control",
-      "multi-agent-orchestration",
-      "parallel-execution",
-      "worktree-isolation",
-      "model-routing",
-      "usage-analytics",
       "memory-context",
-      "skills-plugins",
-      "agent-runtime",
-      "mcp-support",
       "security-isolation",
-      "notifications",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "remote-control": "+ Cursor together, skills add cross-agent",
-      "multi-agent-orchestration": "ences/system-one-classifiers.md.",
-      "parallel-execution": "search / /list Search and list stored learnings",
-      "worktree-isolation": "hase Research → Plan → Implement → Review",
-      "model-routing": "",
-      "usage-analytics": "on disk + FTS5 shadow index, queryable from any session, optionally grown by an auto-research loop.",
       "memory-context": "",
-      "skills-plugins": "",
-      "agent-runtime": "iciency Anti-sycophancy + tool-call budgets + read-before-write",
-      "mcp-support": "as Devin Desktop, which speaks the Agent Client Protocol (ACP); gemini-cli was superseded by the Antigravity CLI for consumers.",
       "security-isolation": "",
-      "notifications": "Stop, PreCompact, PostCompact, SubagentStart, SubagentStop, TaskCreated, TaskCompleted, PermissionRequest, PermissionDenied, PostToolUseFailure, TeammateIdle, StopFailure, FileChanged, ConfigChange, Notification, Setup,…",
-      "cross-agent-support": "Mentions Amp, Claude Code, Cline, Codex"
+      "cross-agent-support": "Mentions Claude Code, Codex, Cursor"
     },
     "capability_hits": {
-      "remote-control": 1,
-      "multi-agent-orchestration": 3,
-      "parallel-execution": 1,
-      "worktree-isolation": 1,
-      "model-routing": 1,
-      "usage-analytics": 1,
       "memory-context": 1,
-      "skills-plugins": 1,
-      "agent-runtime": 1,
-      "mcp-support": 5,
       "security-isolation": 1,
-      "notifications": 1,
-      "cross-agent-support": 11
+      "cross-agent-support": 3
     },
     "friction": {
       "level": "moderate",
-      "score": 49,
+      "score": 40,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
-        "npx one-liner",
-        "native installer / package"
+        "npx one-liner"
       ],
       "hard_signals": [
         "git clone (build from source)",
         "npm install/build"
       ],
       "config_signals": [
-        "config.json/yaml/toml",
-        "database dependency",
-        "database migration",
-        "server/reverse-proxy setup"
+        "database dependency"
       ],
       "friendliness_signals": [],
       "platforms": [
-        "Linux",
-        "Web"
+        "Linux"
       ],
-      "note_en": "Some setup. install via npx one-liner, native installer / package; needs git clone (build from source), npm install/build; configure config.json/yaml/toml, database dependency",
-      "note_zh": "需要一些配置。可通过 npx one-liner、native installer / package 安装；需要 git clone (build from source)、npm install/build；需配置 config.json/yaml/toml、database dependency"
+      "note_en": "Some setup. install via npx one-liner; needs git clone (build from source), npm install/build; configure database dependency",
+      "note_zh": "需要一些配置。可通过 npx one-liner 安装；需要 git clone (build from source)、npm install/build；需配置 database dependency"
     },
-    "doc_score": 46,
+    "doc_score": 30,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
       "documents installation",
-      "documents configuration",
-      "mentions licensing",
-      "reports benchmarks",
-      "explains architecture",
-      "long, detailed README"
+      "documents configuration"
     ],
     "agents": [
       "Claude Code",
       "Codex",
-      "Gemini CLI",
-      "OpenCode",
-      "Cursor",
-      "Copilot",
-      "Cline / Roo",
-      "Goose",
-      "Crush",
-      "Droid"
+      "Cursor"
     ],
-    "summary_en": "Self-correcting memory + persistent FTS5-indexed wikis + auto-research loop, all on one SQLite store.",
+    "summary_en": "Pro Workflow gives Claude Code a searchable record of your coding decisions.",
     "summary_zh": "",
-    "install_hint": "npx skills add rohitg00/pro-workflow",
+    "install_hint": "npx skills add rohitg00/pro-workflow --skill session-handoff --agent codex",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
-      "score": 1,
-      "signals": [
-        "self-describes as a maintained list"
-      ],
-      "external_link_ratio": 0.557
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.101
     },
     "highlights": [
-      "playwright &mdash; browser automation (most token-efficient)",
-      "Orchestrate, don't micromanage &mdash; wire patterns together, let agents execute.",
-      "Quality gates &mdash; LLM-powered hooks, deterministic git/secret guards, compaction-aware state, cost tracking."
+      "Run /pro-workflow:learn save in Claude Code."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -181,13 +131,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:53:46+00:00",
+  "fetched_at": "2026-12-12T19:41:12+00:00",
   "categories": [
-    "failover-2",
-    "notifications",
-    "parallelism"
+    "sessions-memory"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "active",
     "note_en": "",

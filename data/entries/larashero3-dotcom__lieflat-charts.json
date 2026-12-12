@@ -6,7 +6,7 @@
   "url": "https://github.com/larashero3-dotcom/lieflat-charts",
   "description": "Data visualization Skill for AI Agents, turning data into polished, interactive HTML charts. 面向 AI Agents 的数据可视化 Skill，将数据快速生成精致、可交互的 HTML 图表。",
   "homepage": "https://lieflat.work/skills/charts/",
-  "stars": 7133,
+  "stars": 7140,
   "forks": 428,
   "open_issues": 0,
   "language": "HTML",
@@ -22,27 +22,27 @@
     "svg"
   ],
   "created_at": "2026-07-16T11:17:49Z",
-  "updated_at": "2026-12-11T20:31:26Z",
+  "updated_at": "2026-12-12T14:51:12Z",
   "pushed_at": "2026-11-12T08:29:24Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 148,
-  "days_since_push": 29,
+  "age_days": 149,
+  "days_since_push": 30,
   "health_score": 59,
   "health_components": {
     "popularity": 77.1,
-    "momentum": 7.2,
+    "momentum": 7.1,
     "maintenance": 92.0,
     "documentation": 37.0,
     "accessibility": 96.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 130,
-    "days_span": 15,
-    "stars_per_day": 8.67,
-    "lifetime_stars_per_day": 48.2,
+    "stars_gained": 137,
+    "days_span": 16,
+    "stars_per_day": 8.56,
+    "lifetime_stars_per_day": 47.92,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -112,7 +112,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:53:11+00:00",
+  "fetched_at": "2026-12-12T19:40:41+00:00",
   "categories": [
     "failover-2"
   ],

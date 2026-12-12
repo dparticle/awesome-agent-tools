@@ -8,7 +8,7 @@
   "homepage": "https://microsoft.github.io/power-platform-skills/",
   "stars": 1224,
   "forks": 251,
-  "open_issues": 203,
+  "open_issues": 206,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -21,27 +21,27 @@
     "power-platform"
   ],
   "created_at": "2026-01-21T18:25:14Z",
-  "updated_at": "2026-12-11T12:48:50Z",
-  "pushed_at": "2026-12-11T20:18:14Z",
+  "updated_at": "2026-12-12T11:34:04Z",
+  "pushed_at": "2026-12-12T19:23:58Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 324,
+  "age_days": 325,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
     "popularity": 61.8,
-    "momentum": 1.7,
+    "momentum": 1.5,
     "maintenance": 100.0,
     "documentation": 42.0,
     "accessibility": 71.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 10,
+    "stars_gained": 9,
     "days_span": 5,
-    "stars_per_day": 2.0,
-    "lifetime_stars_per_day": 3.78,
+    "stars_per_day": 1.8,
+    "lifetime_stars_per_day": 3.77,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -142,81 +142,18 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:53:58+00:00",
+  "fetched_at": "2026-12-12T19:41:23+00:00",
   "categories": [
+    "isolation",
+    "mcp",
     "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (7/7).",
-    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (7/7)。",
-    "superseded_by": "cheaper-inference/OmniRoute",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "microsoft/power-platform-skills",
-      "challenger": "cheaper-inference/omniroute",
-      "incumbent_name": "microsoft/power-platform-skills",
-      "challenger_name": "cheaper-inference/OmniRoute",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "cross-agent-support",
-        "gui-desktop",
-        "mcp-support",
-        "mobile-access",
-        "security-isolation",
-        "skills-plugins",
-        "worktree-isolation"
-      ],
-      "star_ratio": 76.42,
-      "momentum_ratio": 101.6,
-      "setup_delta": 3,
-      "dominance": 0.985,
-      "reasons": [
-        "covers 100% of capabilities (7/7)",
-        "76.42x the stars (93,538 vs 1,224)",
-        "101.60x the star velocity (203.2/day vs 2.0/day)",
-        "slightly heavier setup (+3 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "mobile-access",
-          "security-isolation",
-          "skills-plugins",
-          "worktree-isolation"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "quota-management",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "usage-analytics",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 53,
-        "challenger_health": 93,
-        "incumbent_setup_score": 29,
-        "challenger_setup_score": 32
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

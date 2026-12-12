@@ -6,9 +6,9 @@
   "url": "https://github.com/simplexai-labs/linger",
   "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
   "homepage": "https://heylinger.com",
-  "stars": 6574,
-  "forks": 589,
-  "open_issues": 229,
+  "stars": 6725,
+  "forks": 597,
+  "open_issues": 237,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -28,27 +28,27 @@
     "voice-assistant"
   ],
   "created_at": "2026-11-10T03:50:38Z",
-  "updated_at": "2026-12-11T20:42:01Z",
-  "pushed_at": "2026-12-11T20:38:41Z",
+  "updated_at": "2026-12-12T19:37:50Z",
+  "pushed_at": "2026-12-12T17:09:06Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 31,
+  "age_days": 32,
   "days_since_push": 0,
-  "health_score": 74,
+  "health_score": 77,
   "health_components": {
-    "popularity": 76.4,
-    "momentum": 53.0,
+    "popularity": 76.6,
+    "momentum": 65.0,
     "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 75.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 318,
+    "stars_gained": 390,
     "days_span": 5,
-    "stars_per_day": 63.6,
-    "lifetime_stars_per_day": 212.06,
+    "stars_per_day": 78.0,
+    "lifetime_stars_per_day": 210.16,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -155,11 +155,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:53:13+00:00",
+  "fetched_at": "2026-12-12T19:40:42+00:00",
   "categories": [
-    "desktop-ui",
-    "failover",
-    "failover-3"
+    "desktop-ui"
   ],
   "primary_category": "desktop-ui",
   "lifecycle": {

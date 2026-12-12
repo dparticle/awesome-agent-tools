@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 313 |
-| Star velocity | 4.9/day (lifetime basis, 64d span) |
+| Stars | 316 |
+| Star velocity | 4.9/day (lifetime basis, 65d span) |
 | Health score | 55/100 |
 | Documentation | 78/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2026-10-08 |
-| Last push | 2026-12-11 (0 days ago) |
-| Analyzed README | 26,985 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-12 (0 days ago) |
+| Analyzed README | 27,161 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -42,7 +42,7 @@
 
 ### Agent runtime
 
-> Memory linked to your code, for coding agents.
+> ClickHouse Loom: memory for coding agents, linked to your code
 
 ### MCP support
 
@@ -50,7 +50,7 @@
 
 ### Self-hostable
 
-> d memory and the code index are
+> · 한국어 · Português (Brasil) · Español
 
 ### Team collaboration
 
@@ -96,7 +96,7 @@ Score **78/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 49.9 |
+| popularity | 50.0 |
 | momentum | 4.1 |
 | maintenance | 100.0 |
 | documentation | 78.0 |

@@ -6,7 +6,7 @@
   "url": "https://github.com/RooAGI/Membrick",
   "description": "Persistent memory layer for AI coding agents — current-state retrieval that knows what is still true. Claude Code, Codex, Gemini CLI.",
   "homepage": "https://rooagi.github.io/Membrick/",
-  "stars": 463,
+  "stars": 470,
   "forks": 10,
   "open_issues": 1,
   "language": "Rust",
@@ -34,27 +34,27 @@
     "rust"
   ],
   "created_at": "2026-04-05T18:48:23Z",
-  "updated_at": "2026-12-11T08:33:59Z",
+  "updated_at": "2026-12-12T13:03:44Z",
   "pushed_at": "2026-12-11T01:54:15Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 250,
-  "days_since_push": 0,
-  "health_score": 54,
+  "age_days": 251,
+  "days_since_push": 1,
+  "health_score": 53,
   "health_components": {
-    "popularity": 53.3,
-    "momentum": 13.3,
+    "popularity": 53.4,
+    "momentum": 5.8,
     "maintenance": 100.0,
     "documentation": 55.0,
     "accessibility": 63.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 80,
+    "stars_gained": 35,
     "days_span": 5,
-    "stars_per_day": 16.0,
-    "lifetime_stars_per_day": 1.85,
+    "stars_per_day": 7.0,
+    "lifetime_stars_per_day": 1.87,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -145,26 +145,27 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-11T20:54:25+00:00",
+  "fetched_at": "2026-12-12T19:41:44+00:00",
   "categories": [
+    "desktop-ui",
     "mcp",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by akitaonrails/ai-memory: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 akitaonrails/ai-memory 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "akitaonrails/ai-memory",
+    "note_en": "Superseded by Gentleman-Programming/engram: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 Gentleman-Programming/engram 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "Gentleman-Programming/engram",
     "challenger": "",
     "supersede": {
       "incumbent": "rooagi/membrick",
-      "challenger": "akitaonrails/ai-memory",
+      "challenger": "gentleman-programming/engram",
       "incumbent_name": "RooAGI/Membrick",
-      "challenger_name": "akitaonrails/ai-memory",
+      "challenger_name": "Gentleman-Programming/engram",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "medium",
+      "confidence": "high",
       "coverage": 1.0,
       "covered": [
         "agent-runtime",
@@ -172,15 +173,15 @@
         "mcp-support",
         "memory-context"
       ],
-      "star_ratio": 36.667,
-      "momentum_ratio": 2.212,
-      "setup_delta": 9,
-      "dominance": 0.854,
+      "star_ratio": 18.17,
+      "momentum_ratio": 3.0,
+      "setup_delta": -3,
+      "dominance": 0.937,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "36.67x the stars (16,977 vs 463)",
-        "2.21x the star velocity (35.4/day vs 16.0/day)",
-        "slightly heavier setup (+9 friction, within tolerance)"
+        "18.17x the stars (8,540 vs 470)",
+        "3.00x the star velocity (21.0/day vs 7.0/day)",
+        "no harder to set up (34 vs 37 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -192,21 +193,15 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "api-gateway",
           "cross-agent-support",
-          "gui-desktop",
           "mcp-support",
           "memory-context",
-          "model-routing",
-          "security-isolation",
-          "skills-plugins",
-          "team-collaboration",
-          "worktree-isolation"
+          "session-persistence"
         ],
-        "incumbent_health": 54,
-        "challenger_health": 69,
+        "incumbent_health": 53,
+        "challenger_health": 64,
         "incumbent_setup_score": 37,
-        "challenger_setup_score": 46
+        "challenger_setup_score": 34
       }
     }
   }

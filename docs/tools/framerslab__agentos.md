@@ -2,7 +2,7 @@
 
 # framerslab/agentos
 
-> AgentOS is an open-source TypeScript AI agent framework for building agents that remember, adapt, work in multi-agent teams, and write their own tools.
+> Open-source TypeScript runtime for AI agents that remember across sessions, adapt personality and mood, orchestrate multi-agent teams, and forge tools at runtime.
 
 [Repository](https://github.com/framerslab/agentos) · [Back to index](../../README.md) · Category: **None**
 
@@ -13,96 +13,74 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 696 |
-| Star velocity | 0.6/day (history basis, 5d span) |
-| Health score | 48/100 |
-| Documentation | 72/100 |
+| Star velocity | 0.2/day (history basis, 5d span) |
+| Health score | 47/100 |
+| Documentation | 61/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2025-10-28 |
-| Last push | 2026-12-11 (0 days ago) |
-| Analyzed README | 41,887 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-12 (0 days ago) |
+| Analyzed README | 16,869 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (4/4).
 
 ## What it solves
 
-### Automatic failover
-
-> (Anthropic's message also names OPENROUTERAPIKEY, which it falls back to); a call that names no provider or model, when nothing is configured (no default, no key, no OLLAMABASEURL, no Claude Code or Gemini CLI on the pa…
-
 ### Multi-agent orchestration
 
-> ty vector that shapes the prompt and scales memory encoding.
-
-### Model / provider routing
-
-> lacks a capability the call needs is skipped.
-
-### Billing & metering
+> # AgentOS — Open-Source TypeScript Runtime for Persistent AI Agents (GMIs)
 
 ### Session persistence
 
-> missions, plus personality-driven routing.
+> ersistent AI worlds), Paracosm (agent swarm simulation — live demo), and Wunderland.
 
 ### Memory & context
 
-> ebate, review-loop, hierarchical, graph and panel teams, with human approval gates and specialists a manager spawns at runtime.
+> c, Gemini, Groq, Ollama, OpenRouter, Requesty, Opper, LiteLLM, Together, Mistral, xAI, MiniMax, Claude CLI, Gemini CLI; multi-key pools & default-on prompt caching.
 
 ### Skills & plugins
 
-> alists a manager spawns at runtime.
-
-### Agent runtime
-
-> ovider Provider interface, acceptance checklist, sponsorship and disclosure
-
-### Voice input
-
-> ugh partner startup programs, sponsorship, or a provider integration.
-
-### Cross-agent support
-
-> Mentions Claude Code, Gemini CLI
+> overy and manifest auto-loader (createCuratedManifest()) for extensions.
 
 ## Setup reality check
 
-- **Difficulty:** 🔴 Involved (friction score 93/100)
+- **Difficulty:** 🔴 Involved (friction score 87/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `npm install @framers/agentos`
 
 **Signals that add work:** git clone (build from source), pnpm install/build, npm install/build
 
-**Configuration required:** API key configuration, .env file, config file, database dependency
+**Configuration required:** .env file, database dependency, server/reverse-proxy setup
 
-*Involved setup. needs git clone (build from source), pnpm install/build; configure API key configuration, .env file*
+*Involved setup. needs git clone (build from source), pnpm install/build; configure .env file, database dependency*
 
 ## Documentation quality
 
-Score **72/100**, based on these detected signals:
+Score **61/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
 - has section headings
 - has a quick-start section
 - documents installation
-- documents configuration
 - has contribution guidance
 - mentions licensing
 - links to dedicated docs
 - reports benchmarks
 - explains architecture
-- long, detailed README
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
 | popularity | 56.9 |
-| momentum | 0.5 |
+| momentum | 0.2 |
 | maintenance | 100.0 |
-| documentation | 72.0 |
-| accessibility | 7.0 |
+| documentation | 61.0 |
+| accessibility | 13.0 |
 
 ---
 
