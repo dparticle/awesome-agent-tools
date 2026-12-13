@@ -6,20 +6,20 @@
   "url": "https://github.com/kagisearch/kagimcp",
   "description": "The Official Model Context Protocol (MCP) server for Kagi Search & other tools.",
   "homepage": "",
-  "stars": 584,
+  "stars": 585,
   "forks": 54,
   "open_issues": 8,
   "language": "Python",
   "license": "MIT",
   "topics": [],
   "created_at": "2024-12-13T02:41:16Z",
-  "updated_at": "2026-12-08T23:40:17Z",
+  "updated_at": "2026-12-13T00:50:14Z",
   "pushed_at": "2026-12-08T21:54:34Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 729,
-  "days_since_push": 3,
+  "age_days": 730,
+  "days_since_push": 4,
   "health_score": 48,
   "health_components": {
     "popularity": 55.3,
@@ -124,7 +124,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-12T19:41:36+00:00",
+  "fetched_at": "2026-12-13T19:07:35+00:00",
   "categories": [
     "teams-self-hosting"
   ],
@@ -150,14 +150,14 @@
         "model-routing",
         "self-hosted"
       ],
-      "star_ratio": 160.426,
-      "momentum_ratio": 469.5,
+      "star_ratio": 160.477,
+      "momentum_ratio": 472.5,
       "setup_delta": -14,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "160.43x the stars (93,689 vs 584)",
-        "469.50x the star velocity (187.8/day vs 0.4/day)",
+        "160.48x the stars (93,879 vs 585)",
+        "472.50x the star velocity (189.0/day vs 0.4/day)",
         "no harder to set up (32 vs 46 friction)"
       ],
       "reasons_zh": [],

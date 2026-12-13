@@ -6,8 +6,8 @@
   "url": "https://github.com/athola/claude-night-market",
   "description": "23 Claude Code plugins: TDD enforcement hooks, git/PR workflows, spec-driven development, code review, documentation and AI-slop detection, project lifecycle, fix-from-error, maintenance automation, context optimization, research, and multi-LLM delegation. 199 skills, 134 commands, 57 agents.",
   "homepage": "https://athola.github.io/claude-night-market",
-  "stars": 358,
-  "forks": 46,
+  "stars": 359,
+  "forks": 47,
   "open_issues": 8,
   "language": "Python",
   "license": "MIT",
@@ -34,26 +34,26 @@
     "test-driven-development"
   ],
   "created_at": "2025-11-23T06:45:40Z",
-  "updated_at": "2026-12-01T11:52:23Z",
-  "pushed_at": "2026-12-12T05:19:24Z",
+  "updated_at": "2026-12-13T18:01:50Z",
+  "pushed_at": "2026-12-13T18:40:37Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 384,
+  "age_days": 385,
   "days_since_push": 0,
   "health_score": 52,
   "health_components": {
     "popularity": 51.1,
-    "momentum": 0.0,
+    "momentum": 0.2,
     "maintenance": 100.0,
     "documentation": 65.0,
     "accessibility": 58.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.0,
+    "stars_per_day": 0.2,
     "lifetime_stars_per_day": 0.93,
     "basis": "history",
     "is_fast_riser": false
@@ -142,7 +142,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-12T19:41:50+00:00",
+  "fetched_at": "2026-12-13T19:07:52+00:00",
   "categories": [
     "failover-2",
     "notifications"

@@ -6,19 +6,19 @@
   "url": "https://github.com/anomalyco/opencode",
   "description": "The open source coding agent.",
   "homepage": "https://opencode.ai",
-  "stars": 232632,
-  "forks": 31897,
-  "open_issues": 4406,
-  "language": "TypeScript",
+  "stars": 232813,
+  "forks": 31934,
+  "open_issues": 4446,
+  "language": "Rust",
   "license": "MIT",
   "topics": [],
   "created_at": "2025-04-30T20:08:00Z",
-  "updated_at": "2026-12-12T19:36:10Z",
-  "pushed_at": "2026-12-12T19:38:05Z",
+  "updated_at": "2026-12-13T18:52:05Z",
+  "pushed_at": "2026-12-13T19:05:23Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "dev",
-  "age_days": 590,
+  "age_days": 591,
   "days_since_push": 0,
   "health_score": 90,
   "health_components": {
@@ -30,16 +30,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1059,
+    "stars_gained": 1016,
     "days_span": 5,
-    "stars_per_day": 211.8,
-    "lifetime_stars_per_day": 394.29,
+    "stars_per_day": 203.2,
+    "lifetime_stars_per_day": 393.93,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "anomalyco/opencode",
-    "readme_chars": 4541,
+    "readme_chars": 4654,
     "capabilities": [
       "multi-agent-orchestration",
       "agent-runtime",
@@ -98,7 +98,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.101
+      "external_link_ratio": 1.074
     },
     "highlights": [],
     "summary_zh_native": "curl -fsSL https://opencode.ai/v2/install | bash",
@@ -110,7 +110,7 @@
     "seed_reason": "Open-source terminal agent with broad provider support.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-12T19:40:28+00:00",
+  "fetched_at": "2026-12-13T19:05:55+00:00",
   "categories": [
     "desktop-ui",
     "failover-2"

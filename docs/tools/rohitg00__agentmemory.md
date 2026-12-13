@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 30,893 |
-| Star velocity | 17.0/day (history basis, 5d span) |
+| Stars | 30,910 |
+| Star velocity | 17.4/day (history basis, 5d span) |
 | Health score | 67/100 |
 | Documentation | 73/100 |
 | Tier | ✅ Recommended |
@@ -21,16 +21,12 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-02-25 |
-| Last push | 2026-12-12 (0 days ago) |
-| Analyzed README | 103,387 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-13 (0 days ago) |
+| Analyzed README | 112,799 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Quota & usage management
-
-### Automatic failover
-
-> y, paste the block inside { "mcpServers": { ...
 
 ### Multi-agent orchestration
 
@@ -50,11 +46,11 @@
 
 ### Memory & context
 
-> Persistent memory across coding sessions and agents.
+> Auto-forget checks contradictions only between memories with the same agent scope, excluding pairs with different explicit projects; an unscoped project can still be compared with a scoped one.
 
 ### Skills & plugins
 
-> mes://plugin/install?catalog=agentmemory.
+> Memory is listed in the OpenAI plugin directory.
 
 ### Agent runtime
 
@@ -62,19 +58,15 @@
 
 ### MCP support
 
-> memory across coding sessions and agents.
+> Persistent memory across coding sessions and agents.
 
 ### Security & isolation
-
-> memoryclaudebridgesync Read MEMORY.md or create a project export, preserving existing files
 
 ### Self-hostable
 
 > d is deleted when the sandbox is removed.
 
 ### Team collaboration
-
-> laude bridge Read MEMORY.md and export project memories without replacing existing files
 
 ### GUI / desktop app
 
@@ -126,7 +118,7 @@ Score **73/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 89.8 |
-| momentum | 14.2 |
+| momentum | 14.5 |
 | maintenance | 100.0 |
 | documentation | 73.0 |
 | accessibility | 59.0 |

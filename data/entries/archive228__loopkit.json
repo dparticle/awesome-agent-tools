@@ -6,34 +6,34 @@
   "url": "https://github.com/Archive228/loopkit",
   "description": "33 battle-tested skills + minimal .claude harness for any coding agent (Claude Code, Cursor, Codex, Gemini CLI).",
   "homepage": "",
-  "stars": 761,
+  "stars": 760,
   "forks": 128,
   "open_issues": 0,
   "language": "Shell",
   "license": "MIT",
   "topics": [],
   "created_at": "2026-06-30T08:46:55Z",
-  "updated_at": "2026-12-09T17:25:35Z",
+  "updated_at": "2026-12-13T14:44:00Z",
   "pushed_at": "2026-07-14T21:10:06Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 165,
-  "days_since_push": 150,
+  "age_days": 166,
+  "days_since_push": 151,
   "health_score": 46,
   "health_components": {
     "popularity": 57.6,
-    "momentum": 0.3,
+    "momentum": 0.2,
     "maintenance": 55.0,
     "documentation": 54.0,
     "accessibility": 81.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 4.61,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 4.58,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -128,10 +128,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-12T19:41:32+00:00",
+  "fetched_at": "2026-12-13T19:07:28+00:00",
   "categories": [
-    "failover-2",
-    "mcp"
+    "failover-2"
   ],
   "primary_category": "failover-2",
   "lifecycle": {
@@ -156,14 +155,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 1.378,
-      "momentum_ratio": 7.625,
+      "star_ratio": 1.38,
+      "momentum_ratio": 15.2,
       "setup_delta": -3,
       "dominance": 0.823,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "1.38x the stars (1,049 vs 761)",
-        "7.62x the star velocity (3.0/day vs 0.4/day)",
+        "1.38x the stars (1,049 vs 760)",
+        "15.20x the star velocity (3.0/day vs 0.2/day)",
         "no harder to set up (16 vs 19 friction)"
       ],
       "reasons_zh": [],

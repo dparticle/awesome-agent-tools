@@ -6,9 +6,9 @@
   "url": "https://github.com/duriantaco/skylos",
   "description": "Free, open-source (Apache-2.0) CLI and PR gate that checks what AI coding agents changed before merge: deleted or skipped tests, packages that don't exist, security bugs, secrets, vulnerable dependencies, quality regressions and dead code. Runs locally, no account. Depth varies by language and check: see the docs.",
   "homepage": "https://skylos.dev/",
-  "stars": 964,
-  "forks": 78,
-  "open_issues": 2,
+  "stars": 963,
+  "forks": 79,
+  "open_issues": 1,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,27 +34,27 @@
     "typescript"
   ],
   "created_at": "2025-04-28T14:41:35Z",
-  "updated_at": "2026-12-11T01:22:58Z",
-  "pushed_at": "2026-12-11T08:13:43Z",
+  "updated_at": "2026-12-13T13:30:05Z",
+  "pushed_at": "2026-12-13T10:38:26Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 593,
-  "days_since_push": 1,
+  "age_days": 594,
+  "days_since_push": 0,
   "health_score": 56,
   "health_components": {
     "popularity": 59.7,
-    "momentum": 0.3,
+    "momentum": 0.2,
     "maintenance": 100.0,
     "documentation": 83.0,
     "accessibility": 51.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 1.63,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 1.62,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -166,85 +166,18 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-12T19:41:28+00:00",
+  "fetched_at": "2026-12-13T19:07:22+00:00",
   "categories": [
-    "billing-3",
-    "mcp",
+    "desktop-ui",
+    "notifications",
     "teams-self-hosting"
   ],
-  "primary_category": "teams-self-hosting",
+  "primary_category": "notifications",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (8/8).",
-    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (8/8)。",
-    "superseded_by": "cheaper-inference/OmniRoute",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "duriantaco/skylos",
-      "challenger": "cheaper-inference/omniroute",
-      "incumbent_name": "duriantaco/skylos",
-      "challenger_name": "cheaper-inference/OmniRoute",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "billing-metering",
-        "cross-agent-support",
-        "gui-desktop",
-        "mcp-support",
-        "notifications",
-        "security-isolation",
-        "self-hosted"
-      ],
-      "star_ratio": 97.188,
-      "momentum_ratio": 469.5,
-      "setup_delta": -17,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (8/8)",
-        "97.19x the stars (93,689 vs 964)",
-        "469.50x the star velocity (187.8/day vs 0.4/day)",
-        "no harder to set up (32 vs 49 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "notifications",
-          "security-isolation",
-          "self-hosted"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "quota-management",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "usage-analytics",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 56,
-        "challenger_health": 93,
-        "incumbent_setup_score": 49,
-        "challenger_setup_score": 32
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

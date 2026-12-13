@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 306,
-  "days_since_push": 40,
+  "age_days": 307,
+  "days_since_push": 41,
   "health_score": 46,
   "health_components": {
     "popularity": 53.9,
@@ -135,25 +135,25 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-12T19:41:41+00:00",
+  "fetched_at": "2026-12-13T19:07:42+00:00",
   "categories": [
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "HKUDS/DeepTutor",
+    "note_en": "Superseded by hoangsonww/Claude-Code-Agent-Monitor: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 hoangsonww/Claude-Code-Agent-Monitor 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "hoangsonww/Claude-Code-Agent-Monitor",
     "challenger": "",
     "supersede": {
       "incumbent": "josstei/maestro-orchestrate",
-      "challenger": "hkuds/deeptutor",
+      "challenger": "hoangsonww/claude-code-agent-monitor",
       "incumbent_name": "josstei/maestro-orchestrate",
-      "challenger_name": "HKUDS/DeepTutor",
+      "challenger_name": "hoangsonww/Claude-Code-Agent-Monitor",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "medium",
+      "confidence": "high",
       "coverage": 1.0,
       "covered": [
         "cross-agent-support",
@@ -161,15 +161,15 @@
         "multi-agent-orchestration",
         "session-persistence"
       ],
-      "star_ratio": 136.02,
-      "momentum_ratio": 920.0,
-      "setup_delta": 6,
-      "dominance": 0.97,
+      "star_ratio": 2.55,
+      "momentum_ratio": 22.0,
+      "setup_delta": -21,
+      "dominance": 0.963,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "136.02x the stars (67,058 vs 493)",
-        "920.00x the star velocity (184.0/day vs 0.2/day)",
-        "slightly heavier setup (+6 friction, within tolerance)"
+        "2.55x the stars (1,257 vs 493)",
+        "22.00x the star velocity (4.4/day vs 0.2/day)",
+        "no harder to set up (30 vs 51 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -181,27 +181,18 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "auto-failover",
-          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-account-switching",
           "multi-agent-orchestration",
-          "security-isolation",
-          "self-hosted",
+          "notifications",
           "session-persistence",
-          "skills-plugins",
-          "team-collaboration",
-          "usage-analytics",
-          "worktree-isolation"
+          "skills-plugins"
         ],
         "incumbent_health": 46,
-        "challenger_health": 89,
+        "challenger_health": 56,
         "incumbent_setup_score": 51,
-        "challenger_setup_score": 57
+        "challenger_setup_score": 30
       }
     }
   }

@@ -27,8 +27,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1917,
-  "days_since_push": 1,
+  "age_days": 1918,
+  "days_since_push": 2,
   "health_score": 48,
   "health_components": {
     "popularity": 50.2,
@@ -148,9 +148,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-12T19:41:53+00:00",
+  "fetched_at": "2026-12-13T19:07:56+00:00",
   "categories": [
-    "parallelism"
+    "billing-2",
+    "parallelism",
+    "teams-self-hosting"
   ],
   "primary_category": "parallelism",
   "lifecycle": {

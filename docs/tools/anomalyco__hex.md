@@ -12,19 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 10,460 |
-| Star velocity | 119.4/day (history basis, 5d span) |
-| Health score | 84/100 |
+| Stars | 10,532 |
+| Star velocity | 108.4/day (history basis, 5d span) |
+| Health score | 82/100 |
 | Documentation | 34/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Rust |
 | Created | 2026-07-17 |
-| Last push | 2026-12-12 (0 days ago) |
+| Last push | 2026-12-13 (0 days ago) |
 | Analyzed README | 7,017 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)** — Superseded by milind-soni/OpenMausBot: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)** — Superseded by msitarzewski/agency-agents: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -69,8 +69,8 @@ Score **34/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 80.4 |
-| momentum | 99.5 |
+| popularity | 80.5 |
+| momentum | 90.3 |
 | maintenance | 100.0 |
 | documentation | 34.0 |
 | accessibility | 100.0 |

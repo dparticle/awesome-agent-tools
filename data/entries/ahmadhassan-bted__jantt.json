@@ -6,9 +6,9 @@
   "url": "https://github.com/AhmadHassan-BTed/Jantt",
   "description": "Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, dependencies, and budgets offline or in free cloud rooms, import/export MS Project and P6, or embed in React, Vue, Svelte, Python, and MCP.",
   "homepage": "https://ahmadhassan-bted.github.io/Jantt/",
-  "stars": 6229,
-  "forks": 30,
-  "open_issues": 2,
+  "stars": 6230,
+  "forks": 31,
+  "open_issues": 3,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,27 +34,27 @@
     "typescript"
   ],
   "created_at": "2026-08-28T07:32:35Z",
-  "updated_at": "2026-12-12T17:20:57Z",
+  "updated_at": "2026-12-13T16:02:27Z",
   "pushed_at": "2026-12-09T13:46:17Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 106,
-  "days_since_push": 3,
+  "age_days": 107,
+  "days_since_push": 4,
   "health_score": 74,
   "health_components": {
     "popularity": 75.9,
-    "momentum": 49.0,
+    "momentum": 48.5,
     "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 87.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 6229,
-    "days_span": 106,
-    "stars_per_day": 58.76,
-    "lifetime_stars_per_day": 58.76,
+    "stars_gained": 6230,
+    "days_span": 107,
+    "stars_per_day": 58.22,
+    "lifetime_stars_per_day": 58.22,
     "basis": "lifetime",
     "is_fast_riser": true
   },
@@ -164,16 +164,79 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-12T19:40:43+00:00",
+  "fetched_at": "2026-12-13T19:06:19+00:00",
   "categories": [
     "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by VoltAgent/claude-code-skills: covers 100% of capabilities (6/6).",
+    "note_zh": "已被 VoltAgent/claude-code-skills 取代：covers 100% of capabilities (6/6)。",
+    "superseded_by": "VoltAgent/claude-code-skills",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "ahmadhassan-bted/jantt",
+      "challenger": "voltagent/claude-code-skills",
+      "incumbent_name": "AhmadHassan-BTed/Jantt",
+      "challenger_name": "VoltAgent/claude-code-skills",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "mobile-access",
+        "model-routing",
+        "team-collaboration"
+      ],
+      "star_ratio": 6.109,
+      "momentum_ratio": 1.591,
+      "setup_delta": 10,
+      "dominance": 0.808,
+      "reasons": [
+        "covers 100% of capabilities (6/6)",
+        "6.11x the stars (38,058 vs 6,230)",
+        "1.59x the star velocity (92.6/day vs 58.2/day)",
+        "slightly heavier setup (+10 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "mobile-access",
+          "model-routing",
+          "team-collaboration"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "parallel-execution",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics",
+          "voice-input",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 74,
+        "challenger_health": 86,
+        "incumbent_setup_score": 13,
+        "challenger_setup_score": 23
+      }
+    }
   }
 }

@@ -1,0 +1,222 @@
+{
+  "schema": 1,
+  "full_name": "VoltAgent/claude-code-skills",
+  "name": "claude-code-skills",
+  "owner": "VoltAgent",
+  "url": "https://github.com/VoltAgent/claude-code-skills",
+  "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
+  "homepage": "https://getdesign.md/design-md-pro",
+  "stars": 38058,
+  "forks": 4474,
+  "open_issues": 9,
+  "language": "",
+  "license": "MIT",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "awesome-list",
+    "claude-code",
+    "claude-code-skills",
+    "claude-skills",
+    "codex",
+    "codex-skills",
+    "cursor",
+    "cursor-skills",
+    "gemini-skills",
+    "skills"
+  ],
+  "created_at": "2025-10-28T08:55:32Z",
+  "updated_at": "2026-12-13T18:25:17Z",
+  "pushed_at": "2026-12-13T03:13:19Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 411,
+  "days_since_push": 0,
+  "health_score": 86,
+  "health_components": {
+    "popularity": 91.6,
+    "momentum": 77.2,
+    "maintenance": 100.0,
+    "documentation": 77.0,
+    "accessibility": 77.0
+  },
+  "tier": "flagship",
+  "momentum": {
+    "stars_gained": 38058,
+    "days_span": 411,
+    "stars_per_day": 92.6,
+    "lifetime_stars_per_day": 92.6,
+    "basis": "lifetime",
+    "is_fast_riser": false
+  },
+  "analysis": {
+    "full_name": "VoltAgent/claude-code-skills",
+    "readme_chars": 266001,
+    "capabilities": [
+      "mobile-access",
+      "multi-agent-orchestration",
+      "parallel-execution",
+      "worktree-isolation",
+      "model-routing",
+      "billing-metering",
+      "usage-analytics",
+      "memory-context",
+      "skills-plugins",
+      "agent-runtime",
+      "mcp-support",
+      "security-isolation",
+      "self-hosted",
+      "team-collaboration",
+      "gui-desktop",
+      "notifications",
+      "voice-input",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "mobile-access": "affold Auth0 integration automatically",
+      "multi-agent-orchestration": "media content for LinkedIn, Twitter/X, and Instagram",
+      "parallel-execution": "ht, Puppeteer, and Cypress",
+      "worktree-isolation": "-a-development-branch - Complete Git code branches",
+      "model-routing": "tore deployments and management using ASC CLI",
+      "billing-metering": "ts, and compatibility mappings",
+      "usage-analytics": "gleworkspace/gws-gmail** - Send, read, and manage Gmail email",
+      "memory-context": "bber-guard - Sanitize PII and secrets in RAM before agent calls",
+      "skills-plugins": "and retriever backed by the Crawling API",
+      "agent-runtime": "er creation guide for LLM tool integration",
+      "mcp-support": "A collection of official Agent Skills from leading development teams and the community.",
+      "security-isolation": "",
+      "self-hosted": "",
+      "team-collaboration": "vert documentation websites, GitHub repositories, and PDFs into Claude AI skills in minutes",
+      "gui-desktop": "definitions in Java, JS, or Ruby",
+      "notifications": "e-best-practices - Best practices for building Stripe integrations",
+      "voice-input": "s, voices, formats, and streaming",
+      "cross-agent-support": "Mentions Aider, Claude Code, Cline, Codex"
+    },
+    "capability_hits": {
+      "mobile-access": 3,
+      "multi-agent-orchestration": 13,
+      "parallel-execution": 1,
+      "worktree-isolation": 4,
+      "model-routing": 2,
+      "billing-metering": 4,
+      "usage-analytics": 3,
+      "memory-context": 5,
+      "skills-plugins": 105,
+      "agent-runtime": 21,
+      "mcp-support": 57,
+      "security-isolation": 1,
+      "self-hosted": 1,
+      "team-collaboration": 1,
+      "gui-desktop": 3,
+      "notifications": 2,
+      "voice-input": 5,
+      "cross-agent-support": 9
+    },
+    "friction": {
+      "level": "low",
+      "score": 23,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
+      "easy_signals": [
+        "npx one-liner",
+        "native installer / package"
+      ],
+      "hard_signals": [],
+      "config_signals": [
+        "environment variables",
+        "API key configuration",
+        "OAuth login flow",
+        "database dependency",
+        "database migration",
+        "server/reverse-proxy setup",
+        "process manager"
+      ],
+      "friendliness_signals": [
+        "no-code positioning",
+        "GUI application"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "iOS",
+        "Android",
+        "Web"
+      ],
+      "note_en": "Easy. install via npx one-liner, native installer / package; configure environment variables, API key configuration; no-code positioning",
+      "note_zh": "较易上手。可通过 npx one-liner、native installer / package 安装；需配置 environment variables、API key configuration；no-code positioning"
+    },
+    "doc_score": 77,
+    "doc_signals": [
+      "contains screenshots/diagrams",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "documents configuration",
+      "has troubleshooting/FAQ",
+      "has contribution guidance",
+      "mentions licensing",
+      "has a table of contents",
+      "links to dedicated docs",
+      "documents changes",
+      "publishes a roadmap",
+      "reports benchmarks",
+      "explains architecture",
+      "long, detailed README"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Gemini CLI",
+      "OpenCode",
+      "Cursor",
+      "Copilot",
+      "Aider",
+      "Cline / Roo",
+      "Goose",
+      "Droid"
+    ],
+    "summary_en": "Hand-picked, not AI-slop generated.",
+    "summary_zh": "",
+    "install_hint": "",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 2,
+      "signals": [
+        "bullet list of external links",
+        "self-describes as a maintained list"
+      ],
+      "external_link_ratio": 3.568
+    },
+    "highlights": [
+      "postgres-ai/postgres-migrations - Zero-downtime PostgreSQL 17-19 schema migrations, lock-safe DDL, batched backfills, and major upgrades",
+      "garrytan/plan-design-review - Senior Designer review: rates each design dimension 0-10, explains what a 10 looks like, AI Slop detection",
+      "google-gemini/vertex-ai-api-dev - Developing Gemini-powered apps on Google Cloud Vertex AI using the Gen AI SDK",
+      "google-gemini/gemini-api-dev - Best practices for developing Gemini-powered apps using the Gemini API"
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-13T19:06:44+00:00",
+  "categories": [
+    "failover-2",
+    "mobile",
+    "teams-self-hosting"
+  ],
+  "primary_category": "mobile",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

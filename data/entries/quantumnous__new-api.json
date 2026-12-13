@@ -6,9 +6,9 @@
   "url": "https://github.com/QuantumNous/new-api",
   "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
   "homepage": "https://www.newapi.ai",
-  "stars": 53396,
-  "forks": 13122,
-  "open_issues": 1264,
+  "stars": 53434,
+  "forks": 13128,
+  "open_issues": 1245,
   "language": "Go",
   "license": "AGPL-3.0",
   "topics": [
@@ -25,27 +25,27 @@
     "self-hosted"
   ],
   "created_at": "2023-11-10T19:33:36Z",
-  "updated_at": "2026-12-12T19:09:01Z",
-  "pushed_at": "2026-12-12T10:35:40Z",
+  "updated_at": "2026-12-13T18:58:27Z",
+  "pushed_at": "2026-12-13T17:10:50Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
   "age_days": 1128,
   "days_since_push": 0,
-  "health_score": 69,
+  "health_score": 68,
   "health_components": {
     "popularity": 94.6,
-    "momentum": 45.7,
+    "momentum": 41.7,
     "maintenance": 100.0,
     "documentation": 75.0,
     "accessibility": 0.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 274,
+    "stars_gained": 250,
     "days_span": 5,
-    "stars_per_day": 54.8,
-    "lifetime_stars_per_day": 47.34,
+    "stars_per_day": 50.0,
+    "lifetime_stars_per_day": 47.37,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -147,8 +147,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-12T19:40:58+00:00",
+  "fetched_at": "2026-12-13T19:06:40+00:00",
   "categories": [
+    "notifications",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",
@@ -176,14 +177,14 @@
         "skills-plugins",
         "usage-analytics"
       ],
-      "star_ratio": 1.755,
-      "momentum_ratio": 3.427,
+      "star_ratio": 1.757,
+      "momentum_ratio": 3.78,
       "setup_delta": -68,
-      "dominance": 0.831,
+      "dominance": 0.843,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "1.75x the stars (93,689 vs 53,396)",
-        "3.43x the star velocity (187.8/day vs 54.8/day)",
+        "1.76x the stars (93,879 vs 53,434)",
+        "3.78x the star velocity (189.0/day vs 50.0/day)",
         "no harder to set up (32 vs 100 friction)"
       ],
       "reasons_zh": [],
@@ -217,7 +218,7 @@
           "usage-analytics",
           "worktree-isolation"
         ],
-        "incumbent_health": 69,
+        "incumbent_health": 68,
         "challenger_health": 93,
         "incumbent_setup_score": 100,
         "challenger_setup_score": 32

@@ -39,21 +39,21 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 634,
-  "days_since_push": 90,
-  "health_score": 46,
+  "age_days": 635,
+  "days_since_push": 91,
+  "health_score": 41,
   "health_components": {
     "popularity": 54.1,
-    "momentum": 1.0,
-    "maintenance": 78.0,
+    "momentum": 0.5,
+    "maintenance": 55.0,
     "documentation": 43.0,
     "accessibility": 64.0
   },
-  "tier": "notable",
+  "tier": "watchlist",
   "momentum": {
-    "stars_gained": 6,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 1.2,
+    "stars_per_day": 0.6,
     "lifetime_stars_per_day": 0.8,
     "basis": "history",
     "is_fast_riser": false
@@ -133,16 +133,66 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-12T19:41:40+00:00",
+  "fetched_at": "2026-12-13T19:07:41+00:00",
   "categories": [
     "failover-2"
   ],
   "primary_category": "failover-2",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by huytieu/COG-second-brain: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 huytieu/COG-second-brain 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "huytieu/COG-second-brain",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "appautomaton/latex-arxiv-skill",
+      "challenger": "huytieu/cog-second-brain",
+      "incumbent_name": "appautomaton/latex-arxiv-SKILL",
+      "challenger_name": "huytieu/COG-second-brain",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "model-routing",
+        "skills-plugins"
+      ],
+      "star_ratio": 3.122,
+      "momentum_ratio": 4.667,
+      "setup_delta": 7,
+      "dominance": 0.956,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "3.12x the stars (1,583 vs 507)",
+        "4.67x the star velocity (2.8/day vs 0.6/day)",
+        "slightly heavier setup (+7 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "model-routing",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "skills-plugins",
+          "team-collaboration"
+        ],
+        "incumbent_health": 41,
+        "challenger_health": 57,
+        "incumbent_setup_score": 36,
+        "challenger_setup_score": 43
+      }
+    }
   }
 }

@@ -2,7 +2,7 @@
 
 # Vincentwei1021/video-shotcraft
 
-> English | 中文 | 繁體中文 | 日本語 | Русский | Türkçe
+> English | 中文 | 繁體中文 | 日本語 | Русский | Türkçe | العربية
 
 [Repository](https://github.com/Vincentwei1021/video-shotcraft) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 26,683 |
-| Star velocity | 224.2/day (history basis, 5d span) |
+| Stars | 26,844 |
+| Star velocity | 204.0/day (history basis, 5d span) |
 | Health score | 87/100 |
 | Documentation | 56/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-07-19 |
-| Last push | 2026-12-12 (0 days ago) |
-| Analyzed README | 19,180 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-13 (0 days ago) |
+| Analyzed README | 19,206 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -61,7 +61,7 @@ Score **56/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 88.5 |
+| popularity | 88.6 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 56.0 |

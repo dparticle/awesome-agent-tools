@@ -7,7 +7,7 @@
   "description": "Samurai-inspired multi-agent system for Claude Code. Orchestrate parallel AI tasks via tmux with shogun → karo → ashigaru hierarchy.",
   "homepage": "",
   "stars": 1419,
-  "forks": 292,
+  "forks": 291,
   "open_issues": 7,
   "language": "Shell",
   "license": "MIT",
@@ -29,8 +29,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 321,
-  "days_since_push": 128,
+  "age_days": 322,
+  "days_since_push": 129,
   "health_score": 47,
   "health_components": {
     "popularity": 63.0,
@@ -44,7 +44,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 4.42,
+    "lifetime_stars_per_day": 4.41,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -192,11 +192,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-12T19:41:18+00:00",
+  "fetched_at": "2026-12-13T19:07:08+00:00",
   "categories": [
     "desktop-ui",
     "mobile",
-    "parallelism"
+    "sessions-memory"
   ],
   "primary_category": "mobile",
   "lifecycle": {

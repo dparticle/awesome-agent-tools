@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 396 |
-| Star velocity | 0.2/day (history basis, 6d span) |
+| Star velocity | 0.1/day (history basis, 7d span) |
 | Health score | 54/100 |
 | Documentation | 64/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-03-18 |
-| Last push | 2026-12-10 (2 days ago) |
+| Last push | 2026-12-10 (3 days ago) |
 | Analyzed README | 42,102 chars from `raw:HEAD/README.md` |
 
 ## What it solves

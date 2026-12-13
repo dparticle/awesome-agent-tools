@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1730,
-  "days_since_push": 21,
+  "age_days": 1731,
+  "days_since_push": 22,
   "health_score": 52,
   "health_components": {
     "popularity": 55.7,
@@ -148,17 +148,64 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-12T19:41:35+00:00",
+  "fetched_at": "2026-12-13T19:07:34+00:00",
   "categories": [
     "desktop-ui",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by riponcm/projectmem: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 riponcm/projectmem 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "riponcm/projectmem",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "umutxyp/seo-promt-master",
+      "challenger": "riponcm/projectmem",
+      "incumbent_name": "umutxyp/Seo-Promt-Master",
+      "challenger_name": "riponcm/projectmem",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "gui-desktop",
+        "memory-context"
+      ],
+      "star_ratio": 1.463,
+      "momentum_ratio": 3.0,
+      "setup_delta": -20,
+      "dominance": 0.773,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "1.46x the stars (894 vs 611)",
+        "3.00x the star velocity (0.6/day vs 0.2/day)",
+        "no harder to set up (8 vs 28 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "memory-context"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "usage-analytics"
+        ],
+        "incumbent_health": 52,
+        "challenger_health": 58,
+        "incumbent_setup_score": 28,
+        "challenger_setup_score": 8
+      }
+    }
   }
 }

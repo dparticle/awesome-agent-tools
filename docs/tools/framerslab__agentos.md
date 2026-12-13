@@ -14,17 +14,15 @@
 | --- | --- |
 | Stars | 696 |
 | Star velocity | 0.2/day (history basis, 5d span) |
-| Health score | 47/100 |
-| Documentation | 61/100 |
+| Health score | 48/100 |
+| Documentation | 64/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2025-10-28 |
-| Last push | 2026-12-12 (0 days ago) |
-| Analyzed README | 16,869 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (4/4).
+| Last push | 2026-12-13 (0 days ago) |
+| Analyzed README | 23,796 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -42,8 +40,6 @@
 
 ### Skills & plugins
 
-> overy and manifest auto-loader (createCuratedManifest()) for extensions.
-
 ## Setup reality check
 
 - **Difficulty:** 🔴 Involved (friction score 87/100)
@@ -59,7 +55,7 @@
 
 ## Documentation quality
 
-Score **61/100**, based on these detected signals:
+Score **64/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -71,6 +67,7 @@ Score **61/100**, based on these detected signals:
 - links to dedicated docs
 - reports benchmarks
 - explains architecture
+- long, detailed README
 
 ## Score breakdown
 
@@ -79,7 +76,7 @@ Score **61/100**, based on these detected signals:
 | popularity | 56.9 |
 | momentum | 0.2 |
 | maintenance | 100.0 |
-| documentation | 61.0 |
+| documentation | 64.0 |
 | accessibility | 13.0 |
 
 ---

@@ -7,7 +7,7 @@
   "description": "More than a skill manager — manage skills, MCP servers, plugins, hooks, CLIs, configs, memory & rules across every AI coding agent. 🌟 Star if you like it!",
   "homepage": "https://harness-kit.dev/",
   "stars": 519,
-  "forks": 56,
+  "forks": 57,
   "open_issues": 8,
   "language": "Rust",
   "license": "Apache-2.0",
@@ -27,22 +27,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 260,
-  "days_since_push": 6,
+  "age_days": 261,
+  "days_since_push": 7,
   "health_score": 56,
   "health_components": {
     "popularity": 54.3,
-    "momentum": 1.2,
+    "momentum": 0.8,
     "maintenance": 100.0,
     "documentation": 56.0,
     "accessibility": 98.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 7,
+    "stars_gained": 5,
     "days_span": 5,
-    "stars_per_day": 1.4,
-    "lifetime_stars_per_day": 2.0,
+    "stars_per_day": 1.0,
+    "lifetime_stars_per_day": 1.99,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -155,11 +155,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-12T19:41:40+00:00",
+  "fetched_at": "2026-12-13T19:07:40+00:00",
   "categories": [
     "desktop-ui",
-    "isolation",
-    "mcp"
+    "failover-2"
   ],
   "primary_category": "desktop-ui",
   "lifecycle": {

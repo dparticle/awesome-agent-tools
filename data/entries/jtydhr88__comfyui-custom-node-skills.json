@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 282,
-  "days_since_push": 56,
+  "age_days": 283,
+  "days_since_push": 57,
   "health_score": 41,
   "health_components": {
     "popularity": 50.2,
@@ -117,25 +117,25 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-12T19:41:52+00:00",
+  "fetched_at": "2026-12-13T19:07:54+00:00",
   "categories": [
     "failover-2"
   ],
   "primary_category": "failover-2",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by cloudflare/security-audit-skill: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 cloudflare/security-audit-skill 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "cloudflare/security-audit-skill",
+    "note_en": "Superseded by huytieu/COG-second-brain: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 huytieu/COG-second-brain 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "huytieu/COG-second-brain",
     "challenger": "",
     "supersede": {
       "incumbent": "jtydhr88/comfyui-custom-node-skills",
-      "challenger": "cloudflare/security-audit-skill",
+      "challenger": "huytieu/cog-second-brain",
       "incumbent_name": "jtydhr88/comfyui-custom-node-skills",
-      "challenger_name": "cloudflare/security-audit-skill",
+      "challenger_name": "huytieu/COG-second-brain",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "medium",
+      "confidence": "high",
       "coverage": 1.0,
       "covered": [
         "cross-agent-support",
@@ -143,15 +143,15 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 265.055,
-      "momentum_ratio": 9957.2,
-      "setup_delta": 6,
-      "dominance": 0.97,
+      "star_ratio": 4.871,
+      "momentum_ratio": 56.0,
+      "setup_delta": -7,
+      "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "265.06x the stars (86,143 vs 325)",
-        "9957.20x the star velocity (497.9/day vs 0.0/day)",
-        "slightly heavier setup (+6 friction, within tolerance)"
+        "4.87x the stars (1,583 vs 325)",
+        "56.00x the star velocity (2.8/day vs 0.0/day)",
+        "no harder to set up (43 vs 50 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -165,14 +165,17 @@
           "agent-runtime",
           "cross-agent-support",
           "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
           "multi-agent-orchestration",
-          "notifications",
-          "skills-plugins"
+          "skills-plugins",
+          "team-collaboration"
         ],
         "incumbent_health": 41,
-        "challenger_health": 84,
+        "challenger_health": 57,
         "incumbent_setup_score": 50,
-        "challenger_setup_score": 56
+        "challenger_setup_score": 43
       }
     }
   }

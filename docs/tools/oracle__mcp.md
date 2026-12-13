@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 491 |
-| Star velocity | 0.2/day (history basis, 5d span) |
+| Stars | 493 |
+| Star velocity | 0.8/day (history basis, 5d span) |
 | Health score | 53/100 |
 | Documentation | 60/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | UPL-1.0 |
 | Language | Python |
 | Created | 2025-07-27 |
-| Last push | 2026-12-11 (1 days ago) |
+| Last push | 2026-12-11 (2 days ago) |
 | Analyzed README | 29,993 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -78,8 +78,8 @@ Score **60/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 53.8 |
-| momentum | 0.2 |
+| popularity | 53.9 |
+| momentum | 0.7 |
 | maintenance | 100.0 |
 | documentation | 60.0 |
 | accessibility | 72.0 |

@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 11,315 |
-| Star velocity | 73.6/day (history basis, 5d span) |
-| Health score | 75/100 |
+| Stars | 11,351 |
+| Star velocity | 67.0/day (history basis, 5d span) |
+| Health score | 74/100 |
 | Documentation | 49/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Kotlin |
 | Created | 2026-10-29 |
-| Last push | 2026-12-12 (0 days ago) |
-| Analyzed README | 21,943 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-13 (0 days ago) |
+| Analyzed README | 21,928 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -36,7 +36,7 @@
 
 ### Model / provider routing
 
-> ing Plan, 火山方舟 Agent Plan, MiniMax, 阶跃星辰, 腾讯混元, 百度千帆, OpenRouter, OpenDesign Go, OpenCode Go, Anthropic, Gemini, OpenAI, xAI, Mistral, Groq, Cloudflare Workers AI, Ollama, LM Studio and more; for any other provider pick…
+> 火山方舟, 火山方舟 Coding Plan, 火山方舟 Agent Plan, MiniMax, 阶跃星辰, 腾讯混元, 百度千帆, OpenRouter, OpenCode Go, Anthropic, Gemini, OpenAI, xAI, Mistral, Groq, Cloudflare Workers AI, Ollama, LM Studio and more; for any other provider pick…
 
 ### Billing & metering
 
@@ -81,7 +81,7 @@ Score **49/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 81.1 |
-| momentum | 61.3 |
+| momentum | 55.8 |
 | maintenance | 100.0 |
 | documentation | 49.0 |
 | accessibility | 80.0 |

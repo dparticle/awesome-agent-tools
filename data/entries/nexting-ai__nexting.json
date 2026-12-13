@@ -7,8 +7,8 @@
   "description": "Not static workflows. Live agent scheduling. Open-source scheduler, MCP server, and skill for Claude Code, Codex, Cursor, Grok & more — route by live quota, guard file scope, cross-review diffs, and approve from your phone.",
   "homepage": "https://nexting.ai",
   "stars": 2472,
-  "forks": 61,
-  "open_issues": 3,
+  "forks": 92,
+  "open_issues": 5,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,39 +34,38 @@
     "windows"
   ],
   "created_at": "2026-03-10T08:15:23Z",
-  "updated_at": "2026-12-12T04:36:14Z",
-  "pushed_at": "2026-12-12T16:16:22Z",
+  "updated_at": "2026-12-13T01:33:13Z",
+  "pushed_at": "2026-12-13T12:01:22Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 277,
+  "age_days": 278,
   "days_since_push": 0,
   "health_score": 57,
   "health_components": {
     "popularity": 67.9,
     "momentum": 7.4,
     "maintenance": 100.0,
-    "documentation": 51.0,
-    "accessibility": 69.0
+    "documentation": 55.0,
+    "accessibility": 63.0
   },
   "tier": "notable",
   "momentum": {
     "stars_gained": 2472,
-    "days_span": 277,
-    "stars_per_day": 8.92,
-    "lifetime_stars_per_day": 8.92,
+    "days_span": 278,
+    "stars_per_day": 8.89,
+    "lifetime_stars_per_day": 8.89,
     "basis": "lifetime",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "Nexting-ai/nexting",
-    "readme_chars": 11525,
+    "readme_chars": 8686,
     "capabilities": [
       "quota-management",
       "remote-control",
       "mobile-access",
       "multi-agent-orchestration",
-      "parallel-execution",
       "model-routing",
       "billing-metering",
       "skills-plugins",
@@ -78,40 +77,38 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "quota-management": "cp install / uninstall; to remove everything, run sh nexting/skills/nexting/install.sh --uninstall).",
-      "remote-control": "open-source mobile or browser client to view the exact same local ledger (~/.nexting-harness/scheduler) as your terminal MCP dispatches — check progress, answer approval gates, and continue sessions from anywhere:",
+      "quota-management": "",
+      "remote-control": "",
       "mobile-access": "",
       "multi-agent-orchestration": "## Official apps & hardware Everything a single developer needs to schedule and supervise agents on their own computer is MIT-licensed here.",
-      "parallel-execution": "# How it stays under control",
-      "model-routing": "",
+      "model-routing": "re availability, remaining quota and performance on similar tasks.",
       "billing-metering": "eloper needs to schedule and supervise agents on their own computer is MIT-licensed here.",
       "skills-plugins": "t, Orca, T3 Code, and Autoloop, see How it differs.",
-      "agent-runtime": "(4-minute wait sped up 14×): Codex states a 2-file scope, implements the feature and tests, Grok Build reviews read-only, and Claude verifies all 7/7 tests pass.",
-      "mcp-support": "The installer builds the local MCP server once, registers it with Claude Code and Codex, and installs the Nexting skill (the built CLI also supports nexting-mcp install / uninstall; to remove everything, run sh nexting/…",
-      "security-isolation": "utside scope or over budget pause for your approval; a different model reviews the diff read-only before handing back.",
-      "self-hosted": "ackages/connect/) provides a stable HTTPS tunnel URL.",
+      "agent-runtime": "",
+      "mcp-support": ". For how Nexting compares with agent-cast, Orca, T3 Code, and Autoloop, see How it differs.",
+      "security-isolation": "works · Benchmarks · Task plans · Local control",
+      "self-hosted": "ages/bridge/ Native CLI & ACP agent adapters and local supervisor daemon",
       "voice-input": "ule and supervise agents on their own computer is MIT-licensed here.",
       "cross-agent-support": "Mentions Claude Code, Codex, Cursor, OpenCode"
     },
     "capability_hits": {
       "quota-management": 1,
-      "remote-control": 3,
+      "remote-control": 2,
       "mobile-access": 2,
       "multi-agent-orchestration": 2,
-      "parallel-execution": 1,
       "model-routing": 1,
       "billing-metering": 1,
       "skills-plugins": 1,
-      "agent-runtime": 2,
-      "mcp-support": 4,
-      "security-isolation": 2,
+      "agent-runtime": 1,
+      "mcp-support": 1,
+      "security-isolation": 1,
       "self-hosted": 1,
       "voice-input": 1,
       "cross-agent-support": 4
     },
     "friction": {
-      "level": "low",
-      "score": 31,
+      "level": "moderate",
+      "score": 37,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
@@ -121,6 +118,7 @@
         "git clone (build from source)"
       ],
       "config_signals": [
+        "sign-in required",
         "process manager"
       ],
       "friendliness_signals": [],
@@ -132,20 +130,20 @@
         "Android",
         "Web"
       ],
-      "note_en": "Easy. install via native installer / package; needs git clone (build from source); configure process manager",
-      "note_zh": "较易上手。可通过 native installer / package 安装；需要 git clone (build from source)；需配置 process manager"
+      "note_en": "Some setup. install via native installer / package; needs git clone (build from source); configure sign-in required, process manager",
+      "note_zh": "需要一些配置。可通过 native installer / package 安装；需要 git clone (build from source)；需配置 sign-in required、process manager"
     },
-    "doc_score": 51,
+    "doc_score": 55,
     "doc_signals": [
       "contains code blocks",
+      "contains screenshots/diagrams",
       "has section headings",
       "has a quick-start section",
       "documents installation",
       "has troubleshooting/FAQ",
       "has contribution guidance",
       "mentions licensing",
-      "reports benchmarks",
-      "explains architecture"
+      "reports benchmarks"
     ],
     "agents": [
       "Claude Code",
@@ -161,20 +159,18 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.174
+      "external_link_ratio": 0.23
     },
     "highlights": [
-      "Tethered to your desk: Long tasks take 5–10 minutes, and stepping away means missing an approval gate or letting an edit drift.",
-      "Live team quota & real track record: See which agents are installed, how much 5-hour/weekly quota each has left, who is busy, and each agent's per-task-kind first-pass rate and total cost —…",
       "Nexting App (iPhone, Android, Mac, Windows): official signed apps with accounts, managed sync, multi-computer orchestration, and remote control.",
-      "Zero VPS (Connect bootstrap): The relay runs on your own computer while a lightweight Cloudflare Worker (packages/connect/) provides a stable HTTPS tunnel URL."
+      "Before delegation, compare availability, remaining quota and performance on similar tasks."
     ],
     "summary_zh_native": "开源。赋予 Agent 像你一样调度 Agent 的能力——读懂每个 Agent 的实时上下文，把任务交给最熟悉这项工作的那一个。",
     "highlights_zh": [
       "离桌心里没底：一个大任务跑 5 到 10 分钟，离开工位就不知道是不是卡在权限确认或改偏了。",
       "Nexting App（iPhone、Android、Mac、Windows）：官方签名全端应用，开箱即用。",
       "打通多订阅额度与实战表现：无需额外消耗模型调用，实时汇总本机各家 Agent 的剩余额度、忙碌状态，以及写代码 / 调研 / Review 分开统计的一次通过率与总耗时。",
-      "「这块交给 Codex 实现并补上单元测试，先告诉我它打算动哪些文件。"
+      "「让 Codex 用 JavaScript 写一个 slugify 函数，用 node:test 补测试。"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -183,10 +179,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-12T19:41:13+00:00",
+  "fetched_at": "2026-12-13T19:07:03+00:00",
   "categories": [
+    "billing",
     "failover-2",
-    "mcp",
     "mobile"
   ],
   "primary_category": "mobile",

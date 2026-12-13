@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,270 |
-| Star velocity | 2.8/day (lifetime basis, 452d span) |
+| Stars | 1,272 |
+| Star velocity | 2.8/day (lifetime basis, 453d span) |
 | Health score | 59/100 |
 | Documentation | 59/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2025-09-16 |
-| Last push | 2026-12-12 (0 days ago) |
-| Analyzed README | 14,078 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-13 (0 days ago) |
+| Analyzed README | 14,990 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -38,14 +38,16 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 0/100)
+- **Difficulty:** 🟢 Turnkey (friction score 4/100)
 - **Out of the box:** yes
 - **Non-programmer friendly:** no
 - **Quickest install:** `curl -fsSL https://adk.mo.ai.kr/install.sh | sh`
 
 **Signals that make it easy:** curl | sh installer, PowerShell irm | iex installer, native installer / package
 
-*Turnkey. install via curl | sh installer, PowerShell irm | iex installer*
+**Configuration required:** database migration
+
+*Turnkey. install via curl | sh installer, PowerShell irm | iex installer; configure database migration*
 
 ## Documentation quality
 

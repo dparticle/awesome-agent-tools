@@ -21,10 +21,10 @@
 | License | MIT |
 | Language | Python |
 | Created | 2026-03-05 |
-| Last push | 2026-10-17 (56 days ago) |
+| Last push | 2026-10-17 (57 days ago) |
 | Analyzed README | 6,433 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)** — Superseded by cloudflare/security-audit-skill: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain)** — Superseded by huytieu/COG-second-brain: covers 100% of capabilities (4/4).
 
 ## What it solves
 

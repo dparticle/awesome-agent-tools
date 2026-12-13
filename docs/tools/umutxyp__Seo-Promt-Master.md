@@ -17,12 +17,14 @@
 | Health score | 52/100 |
 | Documentation | 61/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2022-03-18 |
-| Last push | 2026-11-21 (21 days ago) |
+| Last push | 2026-11-21 (22 days ago) |
 | Analyzed README | 22,059 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [riponcm/projectmem](https://github.com/riponcm/projectmem)** — Superseded by riponcm/projectmem: covers 100% of capabilities (4/4).
 
 ## What it solves
 

@@ -2,7 +2,7 @@
 
 # erkamyaman/rust-anything
 
-> 15.5K GitHub stars · 1.3K forks · 113 contributors · #1 Rust repository of the day and the week on Trendshift
+> Your coding agent writes Rust.
 
 [Repository](https://github.com/erkamyaman/rust-anything) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,61 +12,52 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 16,331 |
-| Star velocity | 294.2/day (history basis, 5d span) |
-| Health score | 83/100 |
-| Documentation | 43/100 |
+| Stars | 16,496 |
+| Star velocity | 266.4/day (history basis, 5d span) |
+| Health score | 82/100 |
+| Documentation | 38/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Rust |
 | Created | 2026-11-16 |
-| Last push | 2026-12-12 (0 days ago) |
-| Analyzed README | 19,880 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-13 (0 days ago) |
+| Analyzed README | 19,744 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Agent runtime
 
-> no coin or token, and never will.
+> un analyze and try the example below.
 
 ### MCP support
 
-> The MCP server offers obligations, obligationscheck and obligationsfallbacks; the first two only read, the third writes only when given write or inputs, and none of them waives, attests or binds a case to an
-
-### GUI / desktop app
+> on macOS, bubblewrap on Linux; doctor checks for it).
 
 ### Notifications
 
-> app wire moves units over one at a time, app replay must stay at 100% while the fallback rate drops to zero, and app lift leaves a pure Rust app.
-
-### Cross-agent support
-
-> Mentions Claude Code, Codex, Cursor, Gemini CLI
+> ases only for synthetic test data to save plaintext requests and responses for replay.
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 25/100)
+- **Difficulty:** 🟢 Easy (friction score 28/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `cargo install rust-anything   # or: npm install -g rust-anything`
+- **Quickest install:** `cargo install rust-anything`
 
-**Signals that make it easy:** npx one-liner, Homebrew install, scoop install, cargo install, global npm install, native installer / package
+**Signals that make it easy:** cargo install
 
-**Signals that add work:** npm install/build
+**Configuration required:** database dependency, database migration
 
-**Configuration required:** environment variables, database dependency, database migration
-
-*Easy. install via npx one-liner, Homebrew install; needs npm install/build; configure environment variables, database dependency*
+*Easy. install via cargo install; configure database dependency, database migration*
 
 ## Documentation quality
 
-Score **43/100**, based on these detected signals:
+Score **38/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
 - documents installation
-- documents configuration
 - has contribution guidance
 - mentions licensing
 - reports benchmarks
@@ -78,8 +69,8 @@ Score **43/100**, based on these detected signals:
 | popularity | 84.3 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 43.0 |
-| accessibility | 75.0 |
+| documentation | 38.0 |
+| accessibility | 72.0 |
 
 ---
 

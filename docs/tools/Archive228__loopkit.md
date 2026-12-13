@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 761 |
-| Star velocity | 0.4/day (history basis, 5d span) |
+| Stars | 760 |
+| Star velocity | 0.2/day (history basis, 5d span) |
 | Health score | 46/100 |
 | Documentation | 54/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Shell |
 | Created | 2026-06-30 |
-| Last push | 2026-07-14 (150 days ago) |
+| Last push | 2026-07-14 (151 days ago) |
 | Analyzed README | 15,078 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [numman-ali/n-skills](https://github.com/numman-ali/n-skills)** — Superseded by numman-ali/n-skills: covers 100% of capabilities (5/5).
@@ -81,7 +81,7 @@ Score **54/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 57.6 |
-| momentum | 0.3 |
+| momentum | 0.2 |
 | maintenance | 55.0 |
 | documentation | 54.0 |
 | accessibility | 81.0 |

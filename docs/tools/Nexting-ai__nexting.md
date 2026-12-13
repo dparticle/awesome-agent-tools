@@ -13,26 +13,22 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 2,472 |
-| Star velocity | 8.9/day (lifetime basis, 277d span) |
+| Star velocity | 8.9/day (lifetime basis, 278d span) |
 | Health score | 57/100 |
-| Documentation | 51/100 |
+| Documentation | 55/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-03-10 |
-| Last push | 2026-12-12 (0 days ago) |
-| Analyzed README | 11,525 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-13 (0 days ago) |
+| Analyzed README | 8,686 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Quota & usage management
 
-> cp install / uninstall; to remove everything, run sh nexting/skills/nexting/install.sh --uninstall).
-
 ### Remote control
-
-> open-source mobile or browser client to view the exact same local ledger (~/.nexting-harness/scheduler) as your terminal MCP dispatches — check progress, answer approval gates, and continue sessions from anywhere:
 
 ### Mobile access
 
@@ -40,11 +36,9 @@
 
 > ## Official apps & hardware Everything a single developer needs to schedule and supervise agents on their own computer is MIT-licensed here.
 
-### Parallel execution
-
-> # How it stays under control
-
 ### Model / provider routing
+
+> re availability, remaining quota and performance on similar tasks.
 
 ### Billing & metering
 
@@ -56,19 +50,17 @@
 
 ### Agent runtime
 
-> (4-minute wait sped up 14×): Codex states a 2-file scope, implements the feature and tests, Grok Build reviews read-only, and Claude verifies all 7/7 tests pass.
-
 ### MCP support
 
-> The installer builds the local MCP server once, registers it with Claude Code and Codex, and installs the Nexting skill (the built CLI also supports nexting-mcp install / uninstall; to remove everything, run sh nexting/…
+> . For how Nexting compares with agent-cast, Orca, T3 Code, and Autoloop, see How it differs.
 
 ### Security & isolation
 
-> utside scope or over budget pause for your approval; a different model reviews the diff read-only before handing back.
+> works · Benchmarks · Task plans · Local control
 
 ### Self-hostable
 
-> ackages/connect/) provides a stable HTTPS tunnel URL.
+> ages/bridge/ Native CLI & ACP agent adapters and local supervisor daemon
 
 ### Voice input
 
@@ -80,7 +72,7 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 31/100)
+- **Difficulty:** 🟡 Some setup (friction score 37/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 
@@ -88,15 +80,16 @@
 
 **Signals that add work:** git clone (build from source)
 
-**Configuration required:** process manager
+**Configuration required:** sign-in required, process manager
 
-*Easy. install via native installer / package; needs git clone (build from source); configure process manager*
+*Some setup. install via native installer / package; needs git clone (build from source); configure sign-in required, process manager*
 
 ## Documentation quality
 
-Score **51/100**, based on these detected signals:
+Score **55/100**, based on these detected signals:
 
 - contains code blocks
+- contains screenshots/diagrams
 - has section headings
 - has a quick-start section
 - documents installation
@@ -104,7 +97,6 @@ Score **51/100**, based on these detected signals:
 - has contribution guidance
 - mentions licensing
 - reports benchmarks
-- explains architecture
 
 ## Score breakdown
 
@@ -113,8 +105,8 @@ Score **51/100**, based on these detected signals:
 | popularity | 67.9 |
 | momentum | 7.4 |
 | maintenance | 100.0 |
-| documentation | 51.0 |
-| accessibility | 69.0 |
+| documentation | 55.0 |
+| accessibility | 63.0 |
 
 ---
 

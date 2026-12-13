@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 850 |
+| Stars | 851 |
 | Star velocity | 1.0/day (history basis, 5d span) |
 | Health score | 52/100 |
 | Documentation | 48/100 |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-09-24 |
-| Last push | 2026-12-12 (0 days ago) |
-| Analyzed README | 15,739 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-13 (0 days ago) |
+| Analyzed README | 16,042 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)** — Superseded by iOfficeAI/AionUi: covers 100% of capabilities (4/4).
 
@@ -30,7 +30,7 @@
 
 ### Parallel execution
 
-> have not tested live yet).
+> App, WorkBuddy, Gemini CLI, DeepSeek Harness and Hermes Agent live.
 
 ### Agent runtime
 
@@ -38,7 +38,7 @@
 
 ### MCP support
 
-> tudio also have adapters that we have not tested live yet).
+> , Claude Code, Google Antigravity App, WorkBuddy, Gemini CLI, DeepSeek Harness and Hermes Agent live.
 
 ### Cross-agent support
 

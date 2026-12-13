@@ -6,9 +6,9 @@
   "url": "https://github.com/kajisho5/ffmpeg-skill",
   "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
   "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
-  "stars": 16187,
-  "forks": 1236,
-  "open_issues": 15,
+  "stars": 16409,
+  "forks": 1254,
+  "open_issues": 14,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -34,16 +34,16 @@
     "whisper"
   ],
   "created_at": "2026-09-03T14:33:38Z",
-  "updated_at": "2026-12-12T19:18:25Z",
+  "updated_at": "2026-12-13T18:52:12Z",
   "pushed_at": "2026-12-12T12:51:23Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 100,
-  "days_since_push": 0,
+  "age_days": 101,
+  "days_since_push": 1,
   "health_score": 92,
   "health_components": {
-    "popularity": 84.2,
+    "popularity": 84.3,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 76.0,
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1259,
+    "stars_gained": 1258,
     "days_span": 5,
-    "stars_per_day": 251.8,
-    "lifetime_stars_per_day": 161.87,
+    "stars_per_day": 251.6,
+    "lifetime_stars_per_day": 162.47,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -173,13 +173,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-12T19:40:34+00:00",
+  "fetched_at": "2026-12-13T19:06:06+00:00",
   "categories": [
     "failover-2",
-    "mcp",
-    "notifications"
+    "notifications",
+    "sessions-memory"
   ],
-  "primary_category": "mcp",
+  "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "active",
     "note_en": "",

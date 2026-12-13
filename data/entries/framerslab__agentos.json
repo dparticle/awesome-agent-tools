@@ -8,7 +8,7 @@
   "homepage": "https://docs.agentos.sh",
   "stars": 696,
   "forks": 105,
-  "open_issues": 9,
+  "open_issues": 10,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -35,18 +35,18 @@
   ],
   "created_at": "2025-10-28T04:35:14Z",
   "updated_at": "2026-12-09T11:02:34Z",
-  "pushed_at": "2026-12-12T19:19:21Z",
+  "pushed_at": "2026-12-13T14:02:00Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 410,
+  "age_days": 411,
   "days_since_push": 0,
-  "health_score": 47,
+  "health_score": 48,
   "health_components": {
     "popularity": 56.9,
     "momentum": 0.2,
     "maintenance": 100.0,
-    "documentation": 61.0,
+    "documentation": 64.0,
     "accessibility": 13.0
   },
   "tier": "notable",
@@ -54,13 +54,13 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 1.7,
+    "lifetime_stars_per_day": 1.69,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "framerslab/agentos",
-    "readme_chars": 16869,
+    "readme_chars": 23796,
     "capabilities": [
       "multi-agent-orchestration",
       "session-persistence",
@@ -71,7 +71,7 @@
       "multi-agent-orchestration": "# AgentOS — Open-Source TypeScript Runtime for Persistent AI Agents (GMIs)",
       "session-persistence": "ersistent AI worlds), Paracosm (agent swarm simulation — live demo), and Wunderland.",
       "memory-context": "c, Gemini, Groq, Ollama, OpenRouter, Requesty, Opper, LiteLLM, Together, Mistral, xAI, MiniMax, Claude CLI, Gemini CLI; multi-key pools & default-on prompt caching.",
-      "skills-plugins": "overy and manifest auto-loader (createCuratedManifest()) for extensions."
+      "skills-plugins": ""
     },
     "capability_hits": {
       "multi-agent-orchestration": 3,
@@ -102,7 +102,7 @@
       "note_en": "Involved setup. needs git clone (build from source), pnpm install/build; configure .env file, database dependency",
       "note_zh": "配置较重。需要 git clone (build from source)、pnpm install/build；需配置 .env file、database dependency"
     },
-    "doc_score": 61,
+    "doc_score": 64,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -113,7 +113,8 @@
       "mentions licensing",
       "links to dedicated docs",
       "reports benchmarks",
-      "explains architecture"
+      "explains architecture",
+      "long, detailed README"
     ],
     "agents": [
       "Gemini CLI"
@@ -126,7 +127,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 3.083
+      "external_link_ratio": 2.353
     },
     "highlights": [
       "Verified Memory Accuracy: 85.6% on LongMemEval-S ($0.0090/correct, 3.6s p50) and 70.2% on LongMemEval-M (1.5M-token / 500-session haystacks) on the open, reproducible agentos-bench harness."
@@ -140,75 +141,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-12T19:41:33+00:00",
+  "fetched_at": "2026-12-13T19:07:30+00:00",
   "categories": [
     "failover-2",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "HKUDS/DeepTutor",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "framerslab/agentos",
-      "challenger": "hkuds/deeptutor",
-      "incumbent_name": "framerslab/agentos",
-      "challenger_name": "HKUDS/DeepTutor",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "memory-context",
-        "multi-agent-orchestration",
-        "session-persistence",
-        "skills-plugins"
-      ],
-      "star_ratio": 96.348,
-      "momentum_ratio": 920.0,
-      "setup_delta": -30,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (4/4)",
-        "96.35x the stars (67,058 vs 696)",
-        "920.00x the star velocity (184.0/day vs 0.2/day)",
-        "no harder to set up (57 vs 87 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "memory-context",
-          "multi-agent-orchestration",
-          "session-persistence",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "auto-failover",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-account-switching",
-          "multi-agent-orchestration",
-          "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
-          "team-collaboration",
-          "usage-analytics",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 47,
-        "challenger_health": 89,
-        "incumbent_setup_score": 87,
-        "challenger_setup_score": 57
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

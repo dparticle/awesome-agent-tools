@@ -22,8 +22,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 315,
-  "days_since_push": 11,
+  "age_days": 316,
+  "days_since_push": 12,
   "health_score": 53,
   "health_components": {
     "popularity": 66.7,
@@ -37,7 +37,7 @@
     "stars_gained": 2,
     "days_span": 5,
     "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 6.87,
+    "lifetime_stars_per_day": 6.85,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -149,13 +149,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-12T19:41:14+00:00",
+  "fetched_at": "2026-12-13T19:07:04+00:00",
   "categories": [
-    "isolation",
+    "notifications",
     "parallelism",
     "teams-self-hosting"
   ],
-  "primary_category": "teams-self-hosting",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

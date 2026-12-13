@@ -2,7 +2,7 @@
 
 # nightly-labs/openbot
 
-> OpenBot is a local-first desktop workspace for persistent AI teammates.
+> Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.
 
 [Repository](https://github.com/nightly-labs/openbot) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 16,480 |
-| Star velocity | 297.4/day (history basis, 5d span) |
+| Stars | 16,671 |
+| Star velocity | 274.2/day (history basis, 5d span) |
 | Health score | 86/100 |
 | Documentation | 73/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | NOASSERTION |
 | Language | TypeScript |
 | Created | 2026-08-12 |
-| Last push | 2026-12-12 (0 days ago) |
-| Analyzed README | 73,634 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-13 (0 days ago) |
+| Analyzed README | 77,347 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -60,7 +60,7 @@
 
 ### Self-hostable
 
-> t on a VPS or home server (Ubuntu 24.04 or
+> Run a team of AI agents on your computer.
 
 ### Team collaboration
 
@@ -68,11 +68,13 @@
 
 ### GUI / desktop app
 
-> k, and installed plugins may connect to their own services.
+> nBot is ready for production use.
 
 ### Notifications
 
 > access window.openbot or managed local attachments.
+
+### Voice input
 
 ### Cross-agent support
 
@@ -115,7 +117,7 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 84.3 |
+| popularity | 84.4 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 73.0 |

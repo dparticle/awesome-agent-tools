@@ -4,9 +4,9 @@
   "name": "context-attachment-manager",
   "owner": "chipfighter",
   "url": "https://github.com/chipfighter/context-attachment-manager",
-  "description": "Keep long, image-heavy chats fast in Codex, Claude Code, Google Antigravity App, WorkBuddy, Gemini CLI, DeepSeek Harness, Hermes Agent and more. CAM replaces earlier images with short IDs and fetches originals on demand, even after compaction. Local, cache-friendly, MIT.",
+  "description": "Keep long chats fast in Codex, Claude Code, Google Antigravity App, WorkBuddy, Gemini CLI, DeepSeek Harness, Hermes Agent and more. CAM replaces earlier images with short IDs and fetches originals on demand, even after compaction. In Antigravity it also skips repeated MP4 and MP3 uploads. Local, cache-friendly, MIT.",
   "homepage": "",
-  "stars": 850,
+  "stars": 851,
   "forks": 86,
   "open_issues": 1,
   "language": "TypeScript",
@@ -34,12 +34,12 @@
     "vlm"
   ],
   "created_at": "2026-09-24T05:00:09Z",
-  "updated_at": "2026-12-12T16:53:23Z",
-  "pushed_at": "2026-12-12T16:07:24Z",
+  "updated_at": "2026-12-13T10:47:32Z",
+  "pushed_at": "2026-12-13T09:35:48Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 79,
+  "age_days": 80,
   "days_since_push": 0,
   "health_score": 52,
   "health_components": {
@@ -54,13 +54,13 @@
     "stars_gained": 5,
     "days_span": 5,
     "stars_per_day": 1.0,
-    "lifetime_stars_per_day": 10.76,
+    "lifetime_stars_per_day": 10.64,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "chipfighter/context-attachment-manager",
-    "readme_chars": 15739,
+    "readme_chars": 16042,
     "capabilities": [
       "parallel-execution",
       "agent-runtime",
@@ -68,9 +68,9 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "parallel-execution": "have not tested live yet).",
+      "parallel-execution": "App, WorkBuddy, Gemini CLI, DeepSeek Harness and Hermes Agent live.",
       "agent-runtime": "The remaining agents below have adapters based on their code and documentation.",
-      "mcp-support": "tudio also have adapters that we have not tested live yet).",
+      "mcp-support": ", Claude Code, Google Antigravity App, WorkBuddy, Gemini CLI, DeepSeek Harness and Hermes Agent live.",
       "cross-agent-support": "Mentions Claude Code, Cline, Codex, Gemini CLI"
     },
     "capability_hits": {
@@ -127,18 +127,19 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.953
+      "external_link_ratio": 0.935
     },
     "highlights": [
       "Claude Code (Sonnet 5.5): in a 16-turn short-film task whose images exist only in the conversation, we compacted the chat and then asked about the images.",
+      "Google Antigravity App — In a live Gemini test, CAM reduced a text follow-up from 8.39 MB to 72 KB after Gemini watched a video.",
       "Codex: a chat with nine keyframes grew to 42.4 MB and could not be sent after a restart or a compaction; with the plugin the same requests were 0.12 MB."
     ],
     "summary_zh_native": "1.",
     "highlights_zh": [
       "Claude Code（Sonnet 5.5）：一段 16 轮的短片任务，图只在对话里，压缩之后再问这些图：装插件 20 题全对，不装插件对 8 题；最大一次请求是 41,859 个 token，不装是 110,671 个，花费差不多。",
       "Codex：一段有九张关键帧的对话涨到 42.4 MB，重启或压缩之后发不出去；装上插件，同样的请求是 0.12 MB。",
-      "凭印象找图：搜“雨夜”或“脸最好”，按记得的画面和你说过的评价找回来。",
-      "占位符只写一次：图片在它出现的下一轮换成占位符，之后每次请求里都是同样的文字。"
+      "在 Google Antigravity App 的真机测试中，Gemini 看完视频后，下一轮文字追问的请求从 8.39 MB 降到 72 KB。",
+      "凭印象找图：搜“雨夜”或“脸最好”，按记得的画面和你说过的评价找回来。"
     ],
     "chinese_readme": "README_CN.md"
   },
@@ -147,9 +148,8 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-12T19:41:30+00:00",
+  "fetched_at": "2026-12-13T19:07:25+00:00",
   "categories": [
-    "mcp",
     "parallelism"
   ],
   "primary_category": "parallelism",
@@ -174,14 +174,14 @@
         "mcp-support",
         "parallel-execution"
       ],
-      "star_ratio": 40.966,
-      "momentum_ratio": 25.8,
+      "star_ratio": 40.94,
+      "momentum_ratio": 22.8,
       "setup_delta": -34,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "40.97x the stars (34,821 vs 850)",
-        "25.80x the star velocity (25.8/day vs 1.0/day)",
+        "40.94x the stars (34,840 vs 851)",
+        "22.80x the star velocity (22.8/day vs 1.0/day)",
         "no harder to set up (2 vs 36 friction)"
       ],
       "reasons_zh": [],
@@ -207,7 +207,7 @@
           "worktree-isolation"
         ],
         "incumbent_health": 52,
-        "challenger_health": 68,
+        "challenger_health": 67,
         "incumbent_setup_score": 36,
         "challenger_setup_score": 2
       }

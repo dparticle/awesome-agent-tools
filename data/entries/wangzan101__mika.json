@@ -6,9 +6,9 @@
   "url": "https://github.com/wangzan101/Mika",
   "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
   "homepage": "https://mikaphone.com",
-  "stars": 11315,
-  "forks": 2550,
-  "open_issues": 34,
+  "stars": 11351,
+  "forks": 2552,
+  "open_issues": 37,
   "language": "Kotlin",
   "license": "Apache-2.0",
   "topics": [
@@ -22,33 +22,33 @@
     "mobile-agent"
   ],
   "created_at": "2026-10-29T14:34:07Z",
-  "updated_at": "2026-12-12T19:05:27Z",
-  "pushed_at": "2026-12-12T16:28:52Z",
+  "updated_at": "2026-12-13T18:32:25Z",
+  "pushed_at": "2026-12-13T18:50:09Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 44,
+  "age_days": 45,
   "days_since_push": 0,
-  "health_score": 75,
+  "health_score": 74,
   "health_components": {
     "popularity": 81.1,
-    "momentum": 61.3,
+    "momentum": 55.8,
     "maintenance": 100.0,
     "documentation": 49.0,
     "accessibility": 80.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 368,
+    "stars_gained": 335,
     "days_span": 5,
-    "stars_per_day": 73.6,
-    "lifetime_stars_per_day": 257.16,
+    "stars_per_day": 67.0,
+    "lifetime_stars_per_day": 252.24,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "wangzan101/Mika",
-    "readme_chars": 21943,
+    "readme_chars": 21928,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -61,7 +61,7 @@
     "capability_evidence": {
       "remote-control": "a water-intake tracker\", \"How much water did I drink this week?\" (little tools Mika builds in chat, each with its own data and screen; scheduled tasks and reminders can write into them)",
       "mobile-access": "China: WeChat is the main messaging app there, Meituan is for food delivery, and Xiaohongshu (RED) and Dianping are for finding places to go.",
-      "model-routing": "ing Plan, 火山方舟 Agent Plan, MiniMax, 阶跃星辰, 腾讯混元, 百度千帆, OpenRouter, OpenDesign Go, OpenCode Go, Anthropic, Gemini, OpenAI, xAI, Mistral, Groq, Cloudflare Workers AI, Ollama, LM Studio and more; for any other provider pick…",
+      "model-routing": "火山方舟, 火山方舟 Coding Plan, 火山方舟 Agent Plan, MiniMax, 阶跃星辰, 腾讯混元, 百度千帆, OpenRouter, OpenCode Go, Anthropic, Gemini, OpenAI, xAI, Mistral, Groq, Cloudflare Workers AI, Ollama, LM Studio and more; for any other provider pick…",
       "billing-metering": "Apps 阿里巴巴, 支付宝, Amazon, Android 设置, 百度, 百家号, 哔哩哔哩, BOSS直聘, ChatGPT, Chrome, 得到, 大众点评, Discord, 抖音, 飞书, GitHub, Gmail, Google Calendar, Google Maps, Instagram, 京东, 即刻, 快手, 领英, 美团, 美团外卖, Netflix, 拼多多, QQ, QQ邮箱, QQ音乐",
       "memory-context": "",
       "mcp-support": "often as templates with blanks; chain several steps and it does them in order.",
@@ -125,7 +125,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.273
+      "external_link_ratio": 0.274
     },
     "highlights": [
       "Automation: \"Do my daily check-ins in these shopping apps, and every day at 8 from now on\", \"Tell me when this drops by more than $50\"",
@@ -142,9 +142,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-12T19:40:37+00:00",
+  "fetched_at": "2026-12-13T19:06:09+00:00",
   "categories": [
-    "mobile"
+    "mobile",
+    "sessions-memory"
   ],
   "primary_category": "mobile",
   "lifecycle": {

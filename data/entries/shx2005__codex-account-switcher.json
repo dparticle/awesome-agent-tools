@@ -24,22 +24,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 70,
-  "days_since_push": 53,
+  "age_days": 71,
+  "days_since_push": 54,
   "health_score": 45,
   "health_components": {
     "popularity": 59.8,
-    "momentum": 0.2,
+    "momentum": 0.0,
     "maintenance": 78.0,
     "documentation": 59.0,
     "accessibility": 25.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 0,
     "days_span": 5,
-    "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 13.99,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 13.79,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -138,7 +138,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-12T19:41:27+00:00",
+  "fetched_at": "2026-12-13T19:07:22+00:00",
   "categories": [
     "billing",
     "sharing",

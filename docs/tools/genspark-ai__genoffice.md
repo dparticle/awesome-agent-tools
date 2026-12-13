@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 14,601 |
-| Star velocity | 233.2/day (history basis, 5d span) |
-| Health score | 86/100 |
-| Documentation | 58/100 |
+| Stars | 14,738 |
+| Star velocity | 248.6/day (history basis, 5d span) |
+| Health score | 87/100 |
+| Documentation | 61/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-07-31 |
-| Last push | 2026-12-11 (1 days ago) |
-| Analyzed README | 54,225 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-13 (0 days ago) |
+| Analyzed README | 56,184 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -54,7 +54,7 @@
 
 ### Agent runtime
 
-> etails and requirements in Download.
+> ails and requirements in Download.
 
 ### MCP support
 
@@ -89,7 +89,7 @@
 
 ## Documentation quality
 
-Score **58/100**, based on these detected signals:
+Score **61/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -99,16 +99,17 @@ Score **58/100**, based on these detected signals:
 - has contribution guidance
 - mentions licensing
 - has a Chinese translation
+- explains architecture
 - long, detailed README
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
-| popularity | 83.3 |
+| popularity | 83.4 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 58.0 |
+| documentation | 61.0 |
 | accessibility | 80.0 |
 
 ---

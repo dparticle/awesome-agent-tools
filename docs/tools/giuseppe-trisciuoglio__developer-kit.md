@@ -12,17 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 374 |
-| Star velocity | 0.0/day (history basis, 7d span) |
+| Stars | 375 |
+| Star velocity | 0.0/day (history basis, 5d span) |
 | Health score | 39/100 |
 | Documentation | 59/100 |
 | Tier | 👀 Watchlist |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Python |
 | Created | 2025-10-21 |
-| Last push | 2026-09-10 (93 days ago) |
+| Last push | 2026-09-10 (94 days ago) |
 | Analyzed README | 9,755 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain)** — Superseded by huytieu/COG-second-brain: covers 100% of capabilities (5/5).
 
 ## What it solves
 

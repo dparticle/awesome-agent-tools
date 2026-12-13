@@ -6,8 +6,8 @@
   "url": "https://github.com/microsoft/power-platform-skills",
   "description": "A plugin marketplace for GitHub Copilot and other AI agents that provides Power Platform development plugins, including reusable skills, agents, and commands for building and deploying solutions.",
   "homepage": "https://microsoft.github.io/power-platform-skills/",
-  "stars": 1224,
-  "forks": 251,
+  "stars": 1229,
+  "forks": 252,
   "open_issues": 206,
   "language": "JavaScript",
   "license": "MIT",
@@ -21,26 +21,26 @@
     "power-platform"
   ],
   "created_at": "2026-01-21T18:25:14Z",
-  "updated_at": "2026-12-12T11:34:04Z",
-  "pushed_at": "2026-12-12T19:23:58Z",
+  "updated_at": "2026-12-13T11:34:39Z",
+  "pushed_at": "2026-12-13T05:31:04Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 325,
+  "age_days": 326,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
     "popularity": 61.8,
-    "momentum": 1.5,
+    "momentum": 2.2,
     "maintenance": 100.0,
     "documentation": 42.0,
     "accessibility": 71.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 9,
+    "stars_gained": 13,
     "days_span": 5,
-    "stars_per_day": 1.8,
+    "stars_per_day": 2.6,
     "lifetime_stars_per_day": 3.77,
     "basis": "history",
     "is_fast_riser": false
@@ -142,18 +142,81 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-12T19:41:23+00:00",
+  "fetched_at": "2026-12-13T19:07:16+00:00",
   "categories": [
-    "isolation",
-    "mcp",
     "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by VoltAgent/claude-code-skills: covers 100% of capabilities (7/7).",
+    "note_zh": "已被 VoltAgent/claude-code-skills 取代：covers 100% of capabilities (7/7)。",
+    "superseded_by": "VoltAgent/claude-code-skills",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "microsoft/power-platform-skills",
+      "challenger": "voltagent/claude-code-skills",
+      "incumbent_name": "microsoft/power-platform-skills",
+      "challenger_name": "VoltAgent/claude-code-skills",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "mobile-access",
+        "security-isolation",
+        "skills-plugins",
+        "worktree-isolation"
+      ],
+      "star_ratio": 30.967,
+      "momentum_ratio": 35.615,
+      "setup_delta": -6,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (7/7)",
+        "30.97x the stars (38,058 vs 1,229)",
+        "35.62x the star velocity (92.6/day vs 2.6/day)",
+        "no harder to set up (23 vs 29 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "mobile-access",
+          "security-isolation",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "parallel-execution",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics",
+          "voice-input",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 53,
+        "challenger_health": 86,
+        "incumbent_setup_score": 29,
+        "challenger_setup_score": 23
+      }
+    }
   }
 }

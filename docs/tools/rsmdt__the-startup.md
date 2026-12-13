@@ -13,15 +13,15 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 589 |
-| Star velocity | 0.0/day (history basis, 6d span) |
-| Health score | 48/100 |
+| Star velocity | 0.0/day (history basis, 7d span) |
+| Health score | 53/100 |
 | Documentation | 51/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2025-08-12 |
-| Last push | 2026-10-26 (46 days ago) |
+| Last push | 2026-12-13 (0 days ago) |
 | Analyzed README | 26,375 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [thedivergentai/Game-Dev-Agentic-Skills](https://github.com/thedivergentai/Game-Dev-Agentic-Skills)** — Superseded by thedivergentai/Game-Dev-Agentic-Skills: covers 100% of capabilities (4/4).
@@ -74,7 +74,7 @@ Score **51/100**, based on these detected signals:
 | --- | ---: |
 | popularity | 55.4 |
 | momentum | 0.0 |
-| maintenance | 78.0 |
+| maintenance | 100.0 |
 | documentation | 51.0 |
 | accessibility | 75.0 |
 

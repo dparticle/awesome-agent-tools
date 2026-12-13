@@ -6,8 +6,8 @@
   "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
   "description": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
   "homepage": "https://manina.ai/llm?ref=github",
-  "stars": 6133,
-  "forks": 838,
+  "stars": 6141,
+  "forks": 839,
   "open_issues": 33,
   "language": "Swift",
   "license": "MIT",
@@ -34,33 +34,33 @@
     "xiao-esp32s3"
   ],
   "created_at": "2026-10-11T19:10:25Z",
-  "updated_at": "2026-12-12T19:05:22Z",
-  "pushed_at": "2026-12-11T12:47:56Z",
+  "updated_at": "2026-12-13T17:52:19Z",
+  "pushed_at": "2026-12-13T15:44:54Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
   "age_days": 62,
-  "days_since_push": 1,
-  "health_score": 71,
+  "days_since_push": 0,
+  "health_score": 70,
   "health_components": {
     "popularity": 75.8,
-    "momentum": 30.7,
+    "momentum": 27.7,
     "maintenance": 100.0,
     "documentation": 66.0,
     "accessibility": 100.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 184,
+    "stars_gained": 166,
     "days_span": 5,
-    "stars_per_day": 36.8,
-    "lifetime_stars_per_day": 98.92,
+    "stars_per_day": 33.2,
+    "lifetime_stars_per_day": 99.05,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "onehumanbeing/esp32-iphone-agent",
-    "readme_chars": 26255,
+    "readme_chars": 27214,
     "capabilities": [
       "mobile-access",
       "model-routing",
@@ -69,10 +69,10 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "mobile-access": "**Run a task:** type a goal (*\"Open Settings and go to Wi-Fi\"*) and tap **Start** (also triggerable via Siri, Shortcuts, widgets, or Control Center).",
+      "mobile-access": ".md · docs/note4-bluetooth.md.",
       "model-routing": "y, and DRM video over AirPlay; keep the phone unlocked in portrait (iPad supports both orientations full-screen); Chinese input types pinyin via Ctrl+Space (no emoji).",
       "agent-runtime": "",
-      "mcp-support": "the iOS app from source (generated via XcodeGen from ios/project.yml; works with a free Apple ID, manual Wi-Fi password fallback without paid Hotspot Configuration):",
+      "mcp-support": "e iOS app from source** (generated via XcodeGen from ios/project.yml; works with a free Apple ID, manual Wi-Fi password fallback without paid Hotspot Configuration):",
       "cross-agent-support": "Mentions Claude Code, Cline, Codex, Cursor"
     },
     "capability_hits": {
@@ -136,7 +136,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 2.78
+      "external_link_ratio": 2.756
     },
     "highlights": [
       "USB or Bluetooth HID (App 1.0.8+, fw v0.2.7+).",
@@ -158,17 +158,77 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-12T19:40:43+00:00",
+  "fetched_at": "2026-12-13T19:06:20+00:00",
   "categories": [
-    "mcp",
     "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by VoltAgent/claude-code-skills: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 VoltAgent/claude-code-skills 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "VoltAgent/claude-code-skills",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "onehumanbeing/esp32-iphone-agent",
+      "challenger": "voltagent/claude-code-skills",
+      "incumbent_name": "onehumanbeing/esp32-iphone-agent",
+      "challenger_name": "VoltAgent/claude-code-skills",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "mcp-support",
+        "mobile-access",
+        "model-routing"
+      ],
+      "star_ratio": 6.197,
+      "momentum_ratio": 2.789,
+      "setup_delta": 8,
+      "dominance": 0.887,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "6.20x the stars (38,058 vs 6,141)",
+        "2.79x the star velocity (92.6/day vs 33.2/day)",
+        "slightly heavier setup (+8 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "mobile-access",
+          "model-routing"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "parallel-execution",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics",
+          "voice-input",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 70,
+        "challenger_health": 86,
+        "incumbent_setup_score": 15,
+        "challenger_setup_score": 23
+      }
+    }
   }
 }

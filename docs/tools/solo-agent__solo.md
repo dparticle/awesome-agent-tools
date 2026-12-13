@@ -14,14 +14,14 @@
 | --- | --- |
 | Stars | 608 |
 | Star velocity | 0.2/day (history basis, 5d span) |
-| Health score | 45/100 |
+| Health score | 40/100 |
 | Documentation | 48/100 |
-| Tier | 🔹 Notable |
+| Tier | 👀 Watchlist |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Go |
 | Created | 2026-06-12 |
-| Last push | 2026-09-13 (90 days ago) |
+| Last push | 2026-09-13 (91 days ago) |
 | Analyzed README | 6,581 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -72,7 +72,7 @@ Score **48/100**, based on these detected signals:
 | --- | ---: |
 | popularity | 55.7 |
 | momentum | 0.2 |
-| maintenance | 78.0 |
+| maintenance | 55.0 |
 | documentation | 48.0 |
 | accessibility | 49.0 |
 

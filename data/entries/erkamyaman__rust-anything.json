@@ -6,9 +6,9 @@
   "url": "https://github.com/erkamyaman/rust-anything",
   "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
   "homepage": "https://rustanything.ai",
-  "stars": 16331,
-  "forks": 1388,
-  "open_issues": 11,
+  "stars": 16496,
+  "forks": 1406,
+  "open_issues": 17,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -34,72 +34,58 @@
     "typescript"
   ],
   "created_at": "2026-11-16T12:10:36Z",
-  "updated_at": "2026-12-12T19:34:10Z",
-  "pushed_at": "2026-12-12T19:34:56Z",
+  "updated_at": "2026-12-13T19:01:44Z",
+  "pushed_at": "2026-12-13T19:05:13Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 26,
+  "age_days": 27,
   "days_since_push": 0,
-  "health_score": 83,
+  "health_score": 82,
   "health_components": {
     "popularity": 84.3,
     "momentum": 100.0,
     "maintenance": 100.0,
-    "documentation": 43.0,
-    "accessibility": 75.0
+    "documentation": 38.0,
+    "accessibility": 72.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1471,
+    "stars_gained": 1332,
     "days_span": 5,
-    "stars_per_day": 294.2,
-    "lifetime_stars_per_day": 628.12,
+    "stars_per_day": 266.4,
+    "lifetime_stars_per_day": 610.96,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "erkamyaman/rust-anything",
-    "readme_chars": 19880,
+    "readme_chars": 19744,
     "capabilities": [
       "agent-runtime",
       "mcp-support",
-      "gui-desktop",
-      "notifications",
-      "cross-agent-support"
+      "notifications"
     ],
     "capability_evidence": {
-      "agent-runtime": "no coin or token, and never will.",
-      "mcp-support": "The MCP server offers obligations, obligationscheck and obligationsfallbacks; the first two only read, the third writes only when given write or inputs, and none of them waives, attests or binds a case to an",
-      "gui-desktop": "",
-      "notifications": "app wire moves units over one at a time, app replay must stay at 100% while the fallback rate drops to zero, and app lift leaves a pure Rust app.",
-      "cross-agent-support": "Mentions Claude Code, Codex, Cursor, Gemini CLI"
+      "agent-runtime": "un analyze and try the example below.",
+      "mcp-support": "on macOS, bubblewrap on Linux; doctor checks for it).",
+      "notifications": "ases only for synthetic test data to save plaintext requests and responses for replay."
     },
     "capability_hits": {
-      "agent-runtime": 4,
-      "mcp-support": 4,
-      "gui-desktop": 1,
-      "notifications": 1,
-      "cross-agent-support": 5
+      "agent-runtime": 2,
+      "mcp-support": 1,
+      "notifications": 1
     },
     "friction": {
       "level": "low",
-      "score": 25,
+      "score": 28,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
-        "npx one-liner",
-        "Homebrew install",
-        "scoop install",
-        "cargo install",
-        "global npm install",
-        "native installer / package"
+        "cargo install"
       ],
-      "hard_signals": [
-        "npm install/build"
-      ],
+      "hard_signals": [],
       "config_signals": [
-        "environment variables",
         "database dependency",
         "database migration"
       ],
@@ -109,41 +95,36 @@
         "Linux",
         "Android"
       ],
-      "note_en": "Easy. install via npx one-liner, Homebrew install; needs npm install/build; configure environment variables, database dependency",
-      "note_zh": "较易上手。可通过 npx one-liner、Homebrew install 安装；需要 npm install/build；需配置 environment variables、database dependency"
+      "note_en": "Easy. install via cargo install; configure database dependency, database migration",
+      "note_zh": "较易上手。可通过 cargo install 安装；需配置 database dependency、database migration"
     },
-    "doc_score": 43,
+    "doc_score": 38,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
       "documents installation",
-      "documents configuration",
       "has contribution guidance",
       "mentions licensing",
       "reports benchmarks"
     ],
     "agents": [
-      "Claude Code",
-      "Codex",
-      "Gemini CLI",
-      "OpenCode",
-      "Cursor"
+      "Codex"
     ],
-    "summary_en": "15.5K GitHub stars · 1.3K forks · 113 contributors · #1 Rust repository of the day and the week on Trendshift",
+    "summary_en": "Your coding agent writes Rust.",
     "summary_zh": "",
-    "install_hint": "cargo install rust-anything   # or: npm install -g rust-anything",
+    "install_hint": "cargo install rust-anything",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.453
+      "external_link_ratio": 0.456
     },
     "highlights": [
-      "Checked on real code. Prettier: 17,224 of 17,224 recorded runs byte-identical. ESLint: 10,585 of 10,585. ffmpeg's libavutil: 226,447 of 226,447 recorded calls. See Results.",
       "20 specs passing on day one, more than 34,000 by the end;",
       "nearly 20,000 pull requests merged by Black Friday;",
-      "about 350 billion requests over the five days of Black Friday and Cyber Monday, without a single incident."
+      "about 350 billion requests over the five days of Black Friday and Cyber Monday, without a single incident.",
+      "half the CPU and half the median response time of Ruby, with median server response time down 48%;"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -154,12 +135,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-12T19:40:33+00:00",
+  "fetched_at": "2026-12-13T19:06:04+00:00",
   "categories": [
-    "desktop-ui",
-    "mcp"
+    "notifications"
   ],
-  "primary_category": "mcp",
+  "primary_category": "notifications",
   "lifecycle": {
     "state": "active",
     "note_en": "",

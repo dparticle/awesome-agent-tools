@@ -17,12 +17,14 @@
 | Health score | 47/100 |
 | Documentation | 36/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-03-28 |
-| Last push | 2026-10-01 (72 days ago) |
+| Last push | 2026-10-01 (73 days ago) |
 | Analyzed README | 8,208 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [tigicion/dao-code](https://github.com/tigicion/dao-code)** — Superseded by tigicion/dao-code: covers 100% of capabilities (5/5).
 
 ## What it solves
 

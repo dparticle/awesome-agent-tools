@@ -7,8 +7,8 @@
   "description": "🍙  A personal AI agent & local memory hub for all AI agents, gives every AI one shared, fully controlled memory and persistent context — all AI remember the same you. Now supports Claude Code, Codex, OpenClaw and Hermes Agent etc.",
   "homepage": "https://memmy.bot",
   "stars": 2388,
-  "forks": 234,
-  "open_issues": 48,
+  "forks": 235,
+  "open_issues": 53,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 149,
-  "days_since_push": 1,
+  "age_days": 150,
+  "days_since_push": 2,
   "health_score": 56,
   "health_components": {
     "popularity": 67.6,
@@ -54,7 +54,7 @@
     "stars_gained": 5,
     "days_span": 5,
     "stars_per_day": 1.0,
-    "lifetime_stars_per_day": 16.03,
+    "lifetime_stars_per_day": 15.92,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -163,27 +163,27 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-12T19:41:13+00:00",
+  "fetched_at": "2026-12-13T19:07:03+00:00",
   "categories": [
     "desktop-ui",
-    "mcp",
-    "sessions-memory"
+    "sessions-memory",
+    "teams-self-hosting"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "teams-self-hosting",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by akitaonrails/ai-memory: covers 100% of capabilities (7/7).",
-    "note_zh": "已被 akitaonrails/ai-memory 取代：covers 100% of capabilities (7/7)。",
-    "superseded_by": "akitaonrails/ai-memory",
+    "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (7/7).",
+    "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (7/7)。",
+    "superseded_by": "rohitg00/agentmemory",
     "challenger": "",
     "supersede": {
       "incumbent": "memtensor/memmy-agent",
-      "challenger": "akitaonrails/ai-memory",
+      "challenger": "rohitg00/agentmemory",
       "incumbent_name": "MemTensor/memmy-agent",
-      "challenger_name": "akitaonrails/ai-memory",
+      "challenger_name": "rohitg00/agentmemory",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "medium",
+      "confidence": "high",
       "coverage": 1.0,
       "covered": [
         "agent-runtime",
@@ -194,15 +194,15 @@
         "model-routing",
         "team-collaboration"
       ],
-      "star_ratio": 7.116,
-      "momentum_ratio": 28.0,
-      "setup_delta": 4,
-      "dominance": 0.98,
+      "star_ratio": 12.944,
+      "momentum_ratio": 17.4,
+      "setup_delta": -1,
+      "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "7.12x the stars (16,994 vs 2,388)",
-        "28.00x the star velocity (28.0/day vs 1.0/day)",
-        "slightly heavier setup (+4 friction, within tolerance)"
+        "12.94x the stars (30,910 vs 2,388)",
+        "17.40x the star velocity (17.4/day vs 1.0/day)",
+        "no harder to set up (41 vs 42 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -218,20 +218,25 @@
         "challenger_capabilities": [
           "agent-runtime",
           "api-gateway",
+          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
           "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
           "security-isolation",
+          "self-hosted",
+          "session-persistence",
           "skills-plugins",
-          "team-collaboration",
-          "worktree-isolation"
+          "team-collaboration"
         ],
         "incumbent_health": 56,
         "challenger_health": 67,
         "incumbent_setup_score": 42,
-        "challenger_setup_score": 46
+        "challenger_setup_score": 41
       }
     }
   }

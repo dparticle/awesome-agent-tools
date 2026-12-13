@@ -6,8 +6,8 @@
   "url": "https://github.com/oil-oil/oil-ui",
   "description": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。",
   "homepage": "https://ui.oiloil.org",
-  "stars": 4564,
-  "forks": 269,
+  "stars": 4582,
+  "forks": 270,
   "open_issues": 3,
   "language": "Python",
   "license": "MIT",
@@ -27,33 +27,33 @@
     "ux-design"
   ],
   "created_at": "2026-09-30T03:55:35Z",
-  "updated_at": "2026-12-12T15:33:09Z",
-  "pushed_at": "2026-12-12T09:29:18Z",
+  "updated_at": "2026-12-13T18:28:24Z",
+  "pushed_at": "2026-12-13T15:35:07Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 73,
+  "age_days": 74,
   "days_since_push": 0,
-  "health_score": 68,
+  "health_score": 65,
   "health_components": {
     "popularity": 73.2,
-    "momentum": 31.2,
+    "momentum": 21.7,
     "maintenance": 100.0,
     "documentation": 51.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 187,
+    "stars_gained": 130,
     "days_span": 5,
-    "stars_per_day": 37.4,
-    "lifetime_stars_per_day": 62.52,
+    "stars_per_day": 26.0,
+    "lifetime_stars_per_day": 61.92,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "oil-oil/oil-ui",
-    "readme_chars": 17769,
+    "readme_chars": 18195,
     "capabilities": [
       "skills-plugins",
       "agent-runtime",
@@ -120,16 +120,18 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.632
+      "external_link_ratio": 1.594
     },
     "highlights": [
+      "Agent & scenario guides: Claude Code · OpenAI Codex · SaaS Landing Pages · Dashboards & Workspaces · Interactive Walkthrough",
       "3-direction comparison (reproduces the hero above):",
+      "Fixing Generic \"AI Slop\" UI: Concrete subtraction checklist for removing eyebrow pills, 4px accent bars, nested card wrappers, and invented metrics.",
       "Finish with a subtraction pass."
     ],
     "summary_zh_native": "English · 中文 · 日本語 · 한국어 · Deutsch · Español",
     "highlights_zh": [
       "兼容宿主：Claude Code、Cursor、Codex、Windsurf、Cline、Antigravity、OpenCode、GitHub Copilot、Roo Code、DeepSeek Harness（dsh-oil-ui）、Kimi Code、Trae 及任意支持 SKILL.md 的 Agent。",
-      "4 款 UI 设计 Skill 实测对比（15 次独立生成 + 在线 Demo）：同模型同题测试 Oil UI、frontend-design、UI UX Pro Max、Impeccable 与无 Skill 对照，公开 15 次匿名视觉评分、功能验收细节与真机演示。",
+      "客观对比文档：Oil UI vs. frontend-design vs. Impeccable vs. UI UX Pro Max：一张能力表列出版本、价格、依赖与安装命令。",
       "运行依赖：核心为宿主中立的 Markdown 流程。",
       "Agent 与场景实战：Claude Code 指南 · OpenAI Codex 指南 · 官网与落地页实战 · 后台与桌面工作台实战 · 交互式方法展厅"
     ],
@@ -140,7 +142,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-12T19:40:45+00:00",
+  "fetched_at": "2026-12-13T19:06:22+00:00",
   "categories": [
     "desktop-ui",
     "failover-2"

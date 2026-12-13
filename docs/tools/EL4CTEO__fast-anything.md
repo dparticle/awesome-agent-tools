@@ -2,7 +2,7 @@
 
 # EL4CTEO/fast-anything
 
-> Most of an app's runtime sits in a few functions.
+> Give Fast Anything the command that feels slow.
 
 [Repository](https://github.com/EL4CTEO/fast-anything) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,78 +12,64 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 7,337 |
-| Star velocity | 83.2/day (history basis, 5d span) |
-| Health score | 76/100 |
-| Documentation | 38/100 |
+| Stars | 7,456 |
+| Star velocity | 85.6/day (history basis, 5d span) |
+| Health score | 74/100 |
+| Documentation | 51/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-11-21 |
-| Last push | 2026-12-12 (0 days ago) |
-| Analyzed README | 11,011 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-13 (0 days ago) |
+| Analyzed README | 8,081 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
-### Mobile access
+### Billing & metering
 
-> ommand links explicit Rust device code into a CUDA kernel wrapper, and cuda-trace records GPU activity with Nsight Systems.
-
-### Skills & plugins
-
-> mport gfxinfo, perfetto, simpleperf, json) go in the report in their own section.
+> ric enums 676.5 ms 396.1 ms 1.71×
 
 ### Agent runtime
 
-> Don't rewrite it in Rust.
-
 ### MCP support
 
-> ude Code: /plugin marketplace add EL4CTEO/fast-anything, then /plugin install fast-anything@fast-anything
-
-### GUI / desktop app
-
-> guages aren't coming: docs/LANGUAGES.md.
-
-### Cross-agent support
-
-> Mentions Claude Code, Codex
+> n verify a patch and you can review it later with diff --session ID.
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 15/100)
-- **Out of the box:** yes
+- **Difficulty:** 🟡 Some setup (friction score 39/100)
+- **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `npm i -g @el4cteo/fast-anything      # or: cargo install fast-anything`
+- **Quickest install:** `npm i -g @el4cteo/fast-anything`
 
-**Signals that make it easy:** cargo install
+**Signals that add work:** npm install/build
 
-**Configuration required:** database dependency
-
-*Turnkey. install via cargo install; configure database dependency; GUI application*
+*Some setup. needs npm install/build*
 
 ## Documentation quality
 
-Score **38/100**, based on these detected signals:
+Score **51/100**, based on these detected signals:
 
 - contains code blocks
+- contains screenshots/diagrams
 - has section headings
 - documents installation
+- documents configuration
 - has contribution guidance
 - mentions licensing
-- publishes a roadmap
+- documents changes
 - reports benchmarks
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
-| popularity | 77.3 |
-| momentum | 69.3 |
+| popularity | 77.5 |
+| momentum | 71.3 |
 | maintenance | 100.0 |
-| documentation | 38.0 |
-| accessibility | 97.0 |
+| documentation | 51.0 |
+| accessibility | 61.0 |
 
 ---
 

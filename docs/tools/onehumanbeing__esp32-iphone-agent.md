@@ -12,23 +12,25 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 6,133 |
-| Star velocity | 36.8/day (history basis, 5d span) |
-| Health score | 71/100 |
+| Stars | 6,141 |
+| Star velocity | 33.2/day (history basis, 5d span) |
+| Health score | 70/100 |
 | Documentation | 66/100 |
 | Tier | ✅ Recommended |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Swift |
 | Created | 2026-10-11 |
-| Last push | 2026-12-11 (1 days ago) |
-| Analyzed README | 26,255 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-13 (0 days ago) |
+| Analyzed README | 27,214 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills)** — Superseded by VoltAgent/claude-code-skills: covers 100% of capabilities (5/5).
 
 ## What it solves
 
 ### Mobile access
 
-> **Run a task:** type a goal (*"Open Settings and go to Wi-Fi"*) and tap **Start** (also triggerable via Siri, Shortcuts, widgets, or Control Center).
+> .md · docs/note4-bluetooth.md.
 
 ### Model / provider routing
 
@@ -38,7 +40,7 @@
 
 ### MCP support
 
-> the iOS app from source (generated via XcodeGen from ios/project.yml; works with a free Apple ID, manual Wi-Fi password fallback without paid Hotspot Configuration):
+> e iOS app from source** (generated via XcodeGen from ios/project.yml; works with a free Apple ID, manual Wi-Fi password fallback without paid Hotspot Configuration):
 
 ### Cross-agent support
 
@@ -79,7 +81,7 @@ Score **66/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 75.8 |
-| momentum | 30.7 |
+| momentum | 27.7 |
 | maintenance | 100.0 |
 | documentation | 66.0 |
 | accessibility | 100.0 |
