@@ -6,9 +6,9 @@
   "url": "https://github.com/liguobao/ds-harness-remote",
   "description": "基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.)",
   "homepage": "https://dsh.r2049.cn/",
-  "stars": 4590,
-  "forks": 336,
-  "open_issues": 51,
+  "stars": 4637,
+  "forks": 339,
+  "open_issues": 52,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -16,33 +16,33 @@
     "dsh-plugin"
   ],
   "created_at": "2026-08-14T15:33:53Z",
-  "updated_at": "2026-12-13T17:53:09Z",
-  "pushed_at": "2026-12-13T18:54:44Z",
+  "updated_at": "2026-12-14T20:48:18Z",
+  "pushed_at": "2026-12-14T18:03:03Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 121,
+  "age_days": 122,
   "days_since_push": 0,
   "health_score": 69,
   "health_components": {
-    "popularity": 73.2,
-    "momentum": 37.7,
+    "popularity": 73.3,
+    "momentum": 37.3,
     "maintenance": 100.0,
     "documentation": 66.0,
     "accessibility": 72.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 226,
+    "stars_gained": 224,
     "days_span": 5,
-    "stars_per_day": 45.2,
-    "lifetime_stars_per_day": 37.93,
+    "stars_per_day": 44.8,
+    "lifetime_stars_per_day": 38.01,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "liguobao/ds-harness-remote",
-    "readme_chars": 22239,
+    "readme_chars": 22408,
     "capabilities": [
       "auto-failover",
       "remote-control",
@@ -133,7 +133,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.944
+      "external_link_ratio": 0.982
     },
     "highlights": [
       "The current development baseline is dsh-v0.2.3-alpha.4; validation scope is documented in the compatibility guide.",
@@ -150,11 +150,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:06:54+00:00",
+  "fetched_at": "2026-12-14T20:54:19+00:00",
   "categories": [
+    "failover",
     "mobile",
-    "parallelism",
-    "teams-self-hosting"
+    "security"
   ],
   "primary_category": "mobile",
   "lifecycle": {

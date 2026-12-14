@@ -6,9 +6,9 @@
   "url": "https://github.com/Vincentwei1021/video-shotcraft",
   "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
   "homepage": "https://vincentwei1021.github.io/video-shotcraft/",
-  "stars": 26844,
-  "forks": 2415,
-  "open_issues": 2,
+  "stars": 27075,
+  "forks": 2441,
+  "open_issues": 4,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -28,16 +28,16 @@
     "video-production"
   ],
   "created_at": "2026-07-19T11:44:41Z",
-  "updated_at": "2026-12-13T18:47:19Z",
-  "pushed_at": "2026-12-13T08:14:39Z",
+  "updated_at": "2026-12-14T20:48:00Z",
+  "pushed_at": "2026-12-14T07:24:28Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 147,
+  "age_days": 148,
   "days_since_push": 0,
   "health_score": 87,
   "health_components": {
-    "popularity": 88.6,
+    "popularity": 88.7,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 56.0,
@@ -45,16 +45,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1020,
+    "stars_gained": 994,
     "days_span": 5,
-    "stars_per_day": 204.0,
-    "lifetime_stars_per_day": 182.61,
+    "stars_per_day": 198.8,
+    "lifetime_stars_per_day": 182.94,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "Vincentwei1021/video-shotcraft",
-    "readme_chars": 19206,
+    "readme_chars": 19209,
     "capabilities": [
       "cross-agent-support"
     ],
@@ -109,7 +109,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.25
+      "external_link_ratio": 1.249
     },
     "highlights": [
       "2026-08 · JianYing (CapCut CN) export.",
@@ -129,11 +129,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:06:00+00:00",
+  "fetched_at": "2026-12-14T20:53:24+00:00",
   "categories": [
-    "failover-2"
+    "desktop-ui"
   ],
-  "primary_category": "failover-2",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

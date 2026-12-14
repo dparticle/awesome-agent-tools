@@ -6,9 +6,9 @@
   "url": "https://github.com/callstack/agent-device",
   "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud.",
   "homepage": "https://agent-device.dev",
-  "stars": 5715,
+  "stars": 5729,
   "forks": 458,
-  "open_issues": 166,
+  "open_issues": 163,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -31,16 +31,16 @@
     "xcuitest"
   ],
   "created_at": "2026-01-30T18:41:54Z",
-  "updated_at": "2026-12-13T18:11:12Z",
-  "pushed_at": "2026-12-13T19:03:11Z",
+  "updated_at": "2026-12-14T19:55:13Z",
+  "pushed_at": "2026-12-14T17:29:27Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 317,
+  "age_days": 318,
   "days_since_push": 0,
   "health_score": 64,
   "health_components": {
-    "popularity": 75.1,
+    "popularity": 75.2,
     "momentum": 8.2,
     "maintenance": 100.0,
     "documentation": 60.0,
@@ -51,7 +51,7 @@
     "stars_gained": 49,
     "days_span": 5,
     "stars_per_day": 9.8,
-    "lifetime_stars_per_day": 18.03,
+    "lifetime_stars_per_day": 18.02,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -162,9 +162,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:06:51+00:00",
+  "fetched_at": "2026-12-14T20:54:15+00:00",
   "categories": [
-    "desktop-ui",
+    "desktop-ui-2",
     "mobile",
     "parallelism"
   ],
@@ -196,13 +196,13 @@
         "worktree-isolation"
       ],
       "star_ratio": 4.896,
-      "momentum_ratio": 9.673,
+      "momentum_ratio": 8.51,
       "setup_delta": 0,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (9/9)",
-        "4.90x the stars (27,978 vs 5,715)",
-        "9.67x the star velocity (94.8/day vs 9.8/day)",
+        "4.90x the stars (28,052 vs 5,729)",
+        "8.51x the star velocity (83.4/day vs 9.8/day)",
         "no harder to set up (24 vs 24 friction)"
       ],
       "reasons_zh": [],
@@ -233,7 +233,7 @@
           "worktree-isolation"
         ],
         "incumbent_health": 64,
-        "challenger_health": 82,
+        "challenger_health": 80,
         "incumbent_setup_score": 24,
         "challenger_setup_score": 24
       }

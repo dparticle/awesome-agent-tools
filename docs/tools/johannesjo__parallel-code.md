@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,122 |
-| Star velocity | 0.6/day (history basis, 5d span) |
+| Stars | 1,124 |
+| Star velocity | 0.8/day (history basis, 5d span) |
 | Health score | 55/100 |
 | Documentation | 57/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-02-18 |
-| Last push | 2026-12-12 (0 days ago) |
-| Analyzed README | 9,030 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-14 (0 days ago) |
+| Analyzed README | 8,964 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [leepokai/Codync](https://github.com/leepokai/Codync)** — Superseded by leepokai/Codync: covers 100% of capabilities (7/7).
 
@@ -88,7 +88,7 @@ Score **57/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 61.0 |
-| momentum | 0.5 |
+| momentum | 0.7 |
 | maintenance | 100.0 |
 | documentation | 57.0 |
 | accessibility | 75.0 |

@@ -7,7 +7,7 @@
   "description": "Profile-based coding runtime for Claude Code and Codex. Lean core; opt-in quality, context, memory, orchestration and dashboard.",
   "homepage": "",
   "stars": 554,
-  "forks": 46,
+  "forks": 47,
   "open_issues": 13,
   "language": "C#",
   "license": "MIT",
@@ -34,8 +34,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 274,
-  "days_since_push": 31,
+  "age_days": 275,
+  "days_since_push": 32,
   "health_score": 49,
   "health_components": {
     "popularity": 54.9,
@@ -49,7 +49,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 2.02,
+    "lifetime_stars_per_day": 2.01,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -143,12 +143,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:07:36+00:00",
+  "fetched_at": "2026-12-14T20:55:03+00:00",
   "categories": [
-    "failover-2",
+    "desktop-ui",
     "sessions-memory"
   ],
-  "primary_category": "failover-2",
+  "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by huytieu/COG-second-brain: covers 100% of capabilities (5/5).",
@@ -171,14 +171,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 2.857,
-      "momentum_ratio": 56.0,
+      "star_ratio": 2.866,
+      "momentum_ratio": 68.0,
       "setup_delta": 6,
-      "dominance": 0.959,
+      "dominance": 0.96,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "2.86x the stars (1,583 vs 554)",
-        "56.00x the star velocity (2.8/day vs 0.0/day)",
+        "2.87x the stars (1,588 vs 554)",
+        "68.00x the star velocity (3.4/day vs 0.0/day)",
         "slightly heavier setup (+6 friction, within tolerance)"
       ],
       "reasons_zh": [],

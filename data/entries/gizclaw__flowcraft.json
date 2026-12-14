@@ -34,8 +34,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 243,
-  "days_since_push": 17,
+  "age_days": 244,
+  "days_since_push": 18,
   "health_score": 52,
   "health_components": {
     "popularity": 52.3,
@@ -49,7 +49,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 1.69,
+    "lifetime_stars_per_day": 1.68,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -142,25 +142,25 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:07:49+00:00",
+  "fetched_at": "2026-12-14T20:55:19+00:00",
   "categories": [
-    "sessions-memory"
+    "isolation"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "isolation",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by tigicion/dao-code: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 tigicion/dao-code 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "tigicion/dao-code",
+    "note_en": "Superseded by pedrohcgs/claude-code-my-workflow: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 pedrohcgs/claude-code-my-workflow 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "pedrohcgs/claude-code-my-workflow",
     "challenger": "",
     "supersede": {
       "incumbent": "gizclaw/flowcraft",
-      "challenger": "tigicion/dao-code",
+      "challenger": "pedrohcgs/claude-code-my-workflow",
       "incumbent_name": "GizClaw/flowcraft",
-      "challenger_name": "tigicion/dao-code",
+      "challenger_name": "pedrohcgs/claude-code-my-workflow",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "medium",
+      "confidence": "high",
       "coverage": 1.0,
       "covered": [
         "cross-agent-support",
@@ -169,15 +169,15 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 1.922,
-      "momentum_ratio": 4.0,
-      "setup_delta": 6,
-      "dominance": 0.841,
+      "star_ratio": 4.35,
+      "momentum_ratio": 60.0,
+      "setup_delta": -20,
+      "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "1.92x the stars (790 vs 411)",
-        "4.00x the star velocity (0.2/day vs 0.0/day)",
-        "slightly heavier setup (+6 friction, within tolerance)"
+        "4.35x the stars (1,788 vs 411)",
+        "60.00x the star velocity (3.0/day vs 0.0/day)",
+        "no harder to set up (8 vs 28 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -189,21 +189,21 @@
           "worktree-isolation"
         ],
         "challenger_capabilities": [
-          "agent-runtime",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
-          "multi-account-switching",
+          "model-routing",
           "multi-agent-orchestration",
+          "parallel-execution",
+          "security-isolation",
           "skills-plugins",
-          "usage-analytics",
           "worktree-isolation"
         ],
         "incumbent_health": 52,
-        "challenger_health": 55,
+        "challenger_health": 58,
         "incumbent_setup_score": 28,
-        "challenger_setup_score": 34
+        "challenger_setup_score": 8
       }
     }
   }

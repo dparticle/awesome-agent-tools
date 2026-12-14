@@ -6,9 +6,9 @@
   "url": "https://github.com/yanstd888/9routerx",
   "description": "Self-hosted LLM gateway in one Go binary: 395 providers, 245 free models. Use Claude Code, Cursor, Codex & Cline: auto-failover, token saver, reversible compaction, per-key budgets. 9Router / LiteLLM alternative.",
   "homepage": "https://yanstd888.github.io/9routerx",
-  "stars": 362,
+  "stars": 363,
   "forks": 199,
-  "open_issues": 2,
+  "open_issues": 1,
   "language": "Go",
   "license": "NOASSERTION",
   "topics": [
@@ -34,33 +34,33 @@
     "token-saver"
   ],
   "created_at": "2026-11-07T11:54:33Z",
-  "updated_at": "2026-12-13T18:18:18Z",
-  "pushed_at": "2026-12-13T18:49:53Z",
+  "updated_at": "2026-12-14T16:05:17Z",
+  "pushed_at": "2026-12-14T20:22:22Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 36,
+  "age_days": 37,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
     "popularity": 51.2,
-    "momentum": 6.7,
+    "momentum": 4.5,
     "maintenance": 100.0,
     "documentation": 76.0,
     "accessibility": 43.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 40,
+    "stars_gained": 27,
     "days_span": 5,
-    "stars_per_day": 8.0,
-    "lifetime_stars_per_day": 10.06,
+    "stars_per_day": 5.4,
+    "lifetime_stars_per_day": 9.81,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "yanstd888/9routerx",
-    "readme_chars": 70216,
+    "readme_chars": 70869,
     "capabilities": [
       "multi-account-switching",
       "auto-failover",
@@ -194,7 +194,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 1.182
+      "external_link_ratio": 1.171
     },
     "highlights": [
       "Gateway Auth Note: RequireApiKey (internal/middleware/auth.go) validates client keys against your local SQLite database (0 keys configured = 401 Authentication required).",
@@ -211,10 +211,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:07:52+00:00",
+  "fetched_at": "2026-12-14T20:55:21+00:00",
   "categories": [
-    "billing",
-    "notifications",
+    "isolation",
+    "security",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",

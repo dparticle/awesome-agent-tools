@@ -34,8 +34,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 199,
-  "days_since_push": 60,
+  "age_days": 200,
+  "days_since_push": 61,
   "health_score": 49,
   "health_components": {
     "popularity": 49.8,
@@ -47,9 +47,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 1,
-    "days_span": 12,
+    "days_span": 13,
     "stars_per_day": 0.08,
-    "lifetime_stars_per_day": 1.56,
+    "lifetime_stars_per_day": 1.55,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -160,9 +160,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:07:58+00:00",
+  "fetched_at": "2026-12-14T20:55:28+00:00",
   "categories": [
-    "desktop-ui",
+    "desktop-ui-2",
+    "isolation",
     "notifications"
   ],
   "primary_category": "notifications",

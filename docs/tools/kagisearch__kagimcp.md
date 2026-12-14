@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 585 |
-| Star velocity | 0.4/day (history basis, 5d span) |
+| Stars | 587 |
+| Star velocity | 0.6/day (history basis, 5d span) |
 | Health score | 48/100 |
 | Documentation | 35/100 |
 | Tier | 🔹 Notable |
@@ -21,10 +21,10 @@
 | License | MIT |
 | Language | Python |
 | Created | 2024-12-13 |
-| Last push | 2026-12-08 (4 days ago) |
+| Last push | 2026-12-08 (5 days ago) |
 | Analyzed README | 7,685 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** — Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [nexu-io/opengame](https://github.com/nexu-io/opengame)** — Superseded by nexu-io/opengame: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -73,8 +73,8 @@ Score **35/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 55.3 |
-| momentum | 0.3 |
+| popularity | 55.4 |
+| momentum | 0.5 |
 | maintenance | 100.0 |
 | documentation | 35.0 |
 | accessibility | 54.0 |

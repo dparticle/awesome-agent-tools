@@ -6,7 +6,7 @@
   "url": "https://github.com/AhmadHassan-BTed/Jantt",
   "description": "Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, dependencies, and budgets offline or in free cloud rooms, import/export MS Project and P6, or embed in React, Vue, Svelte, Python, and MCP.",
   "homepage": "https://ahmadhassan-bted.github.io/Jantt/",
-  "stars": 6230,
+  "stars": 6232,
   "forks": 31,
   "open_issues": 3,
   "language": "TypeScript",
@@ -34,33 +34,33 @@
     "typescript"
   ],
   "created_at": "2026-08-28T07:32:35Z",
-  "updated_at": "2026-12-13T16:02:27Z",
-  "pushed_at": "2026-12-09T13:46:17Z",
+  "updated_at": "2026-12-14T10:26:26Z",
+  "pushed_at": "2026-12-13T23:15:48Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 107,
-  "days_since_push": 4,
-  "health_score": 74,
+  "age_days": 108,
+  "days_since_push": 0,
+  "health_score": 63,
   "health_components": {
     "popularity": 75.9,
-    "momentum": 48.5,
+    "momentum": 0.0,
     "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 87.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 6230,
-    "days_span": 107,
-    "stars_per_day": 58.22,
-    "lifetime_stars_per_day": 58.22,
-    "basis": "lifetime",
-    "is_fast_riser": true
+    "stars_gained": 0,
+    "days_span": 5,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 57.7,
+    "basis": "history",
+    "is_fast_riser": false
   },
   "analysis": {
     "full_name": "AhmadHassan-BTed/Jantt",
-    "readme_chars": 42523,
+    "readme_chars": 42656,
     "capabilities": [
       "mobile-access",
       "model-routing",
@@ -147,7 +147,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.4
+      "external_link_ratio": 0.422
     },
     "highlights": [
       "Executive Analytics Built In: Earned Value Management (EVM: ANSI/EIA-748), DCMA-14 schedule health grading (A-F), PERT 3-point estimates, 5,000-run Monte Carlo risk simulation, and automate…",
@@ -164,8 +164,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:06:19+00:00",
+  "fetched_at": "2026-12-14T20:53:42+00:00",
   "categories": [
+    "desktop-ui-2",
     "mobile"
   ],
   "primary_category": "mobile",
@@ -192,14 +193,14 @@
         "model-routing",
         "team-collaboration"
       ],
-      "star_ratio": 6.109,
-      "momentum_ratio": 1.591,
+      "star_ratio": 6.112,
+      "momentum_ratio": 1849.2,
       "setup_delta": 10,
-      "dominance": 0.808,
+      "dominance": 0.95,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "6.11x the stars (38,058 vs 6,230)",
-        "1.59x the star velocity (92.6/day vs 58.2/day)",
+        "6.11x the stars (38,093 vs 6,232)",
+        "1849.20x the star velocity (92.5/day vs 0.0/day)",
         "slightly heavier setup (+10 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -232,7 +233,7 @@
           "voice-input",
           "worktree-isolation"
         ],
-        "incumbent_health": 74,
+        "incumbent_health": 63,
         "challenger_health": 86,
         "incumbent_setup_score": 13,
         "challenger_setup_score": 23

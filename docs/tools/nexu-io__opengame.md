@@ -12,23 +12,25 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 6,824 |
-| Star velocity | 120.8/day (history basis, 5d span) |
-| Health score | 85/100 |
+| Stars | 6,903 |
+| Star velocity | 90.2/day (history basis, 5d span) |
+| Health score | 79/100 |
 | Documentation | 64/100 |
 | Tier | 🏆 Flagship |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-11-25 |
-| Last push | 2026-12-13 (0 days ago) |
-| Analyzed README | 48,792 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-14 (0 days ago) |
+| Analyzed README | 49,427 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** — Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (7/7).
 
 ## What it solves
 
 ### Model / provider routing
 
-> gshu, Telegram, and itch.io) or export 9:16 Playable Ads for 9 ad networks (AppLovin, Google Ads, Unity, Meta, TikTok / Pangle, Mintegral, Moloco, Liftoff & MRAID).
+> eepSeek, or pushing AAA-grade 3D & shader ambition with Claude Fable 5.2, Opus, Codex, and Gemini.
 
 ### Billing & metering
 
@@ -36,9 +38,15 @@
 
 ### Agent runtime
 
+> or API-key setup required — open https://apps.open-design.ai to create, remix, playtest, and publish games and media directly with the hosted Super Agent in your browser.
+
 ### MCP support
 
 > The First Super Game Agent — Ship Your First $100K Game
+
+### Self-hostable
+
+> ttps://apps.open-design.ai to create, remix, playtest, and publish games and media directly with the hosted Super Agent in your browser.
 
 ### GUI / desktop app
 
@@ -81,8 +89,8 @@ Score **64/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 76.7 |
-| momentum | 100.0 |
+| popularity | 76.8 |
+| momentum | 75.2 |
 | maintenance | 100.0 |
 | documentation | 64.0 |
 | accessibility | 77.0 |

@@ -6,9 +6,9 @@
   "url": "https://github.com/paperclipai/paperclip",
   "description": "The open-source app everyone uses to manage agents at work",
   "homepage": "https://paperclip.ing",
-  "stars": 121506,
-  "forks": 20312,
-  "open_issues": 6888,
+  "stars": 121909,
+  "forks": 20365,
+  "open_issues": 6932,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "workflow-automation"
   ],
   "created_at": "2026-03-02T15:01:51Z",
-  "updated_at": "2026-12-13T19:00:51Z",
-  "pushed_at": "2026-12-13T18:58:03Z",
+  "updated_at": "2026-12-14T20:49:14Z",
+  "pushed_at": "2026-12-14T20:47:33Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 286,
+  "age_days": 287,
   "days_since_push": 0,
   "health_score": 89,
   "health_components": {
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1091,
+    "stars_gained": 1234,
     "days_span": 5,
-    "stars_per_day": 218.2,
-    "lifetime_stars_per_day": 424.85,
+    "stars_per_day": 246.8,
+    "lifetime_stars_per_day": 424.77,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "paperclipai/paperclip",
-    "readme_chars": 34243,
+    "readme_chars": 35676,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -91,13 +91,13 @@
       "memory-context": "",
       "skills-plugins": "ntelemetry/api is a normal server dependency; the SDK, auto-instrumentation, and exporter packages are optional peer dependencies — install them only if you want tracing.",
       "agent-runtime": "delegation and supported managed connections.",
-      "mcp-support": ", boxd, self-hosted Kubernetes)",
+      "mcp-support": "xe.dev, self-hosted Kubernetes)",
       "security-isolation": "bility-gated host services, job scheduling, tool exposure, and UI contributions.",
       "self-hosted": "ion sign-in also needs Python 3 and the",
       "team-collaboration": "",
       "gui-desktop": "",
       "notifications": "ll or write shared skills , test them with saved inputs, inspect results, and restore earlier versions.",
-      "cross-agent-support": "Mentions Claude Code, Codex, Cursor, Gemini CLI"
+      "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Cursor"
     },
     "capability_hits": {
       "remote-control": 2,
@@ -116,7 +116,7 @@
       "team-collaboration": 1,
       "gui-desktop": 1,
       "notifications": 3,
-      "cross-agent-support": 5
+      "cross-agent-support": 6
     },
     "friction": {
       "level": "moderate",
@@ -164,7 +164,8 @@
       "Codex",
       "Gemini CLI",
       "OpenCode",
-      "Cursor"
+      "Cursor",
+      "Copilot"
     ],
     "summary_en": "Open-source orchestration for teams of AI agents.",
     "summary_zh": "",
@@ -176,7 +177,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.526
+      "external_link_ratio": 0.505
     },
     "highlights": [
       "✅ You have 20 simultaneous Claude Code terminals open and lose track of what everyone is doing",
@@ -192,11 +193,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:06:29+00:00",
+  "fetched_at": "2026-12-14T20:53:52+00:00",
   "categories": [
+    "isolation",
     "mobile",
-    "notifications",
-    "teams-self-hosting"
+    "sessions-memory"
   ],
   "primary_category": "mobile",
   "lifecycle": {

@@ -6,9 +6,9 @@
   "url": "https://github.com/yc-software/qm",
   "description": "Multiplayer agent harness for teams",
   "homepage": "https://labs.ycombinator.com/qm",
-  "stars": 16613,
-  "forks": 2061,
-  "open_issues": 1286,
+  "stars": 16626,
+  "forks": 2062,
+  "open_issues": 1299,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -18,27 +18,27 @@
     "qm"
   ],
   "created_at": "2026-07-29T20:03:08Z",
-  "updated_at": "2026-12-13T18:09:32Z",
-  "pushed_at": "2026-12-13T18:48:58Z",
+  "updated_at": "2026-12-14T20:51:26Z",
+  "pushed_at": "2026-12-14T20:43:11Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 136,
+  "age_days": 138,
   "days_since_push": 0,
-  "health_score": 62,
+  "health_score": 61,
   "health_components": {
     "popularity": 84.4,
-    "momentum": 14.0,
+    "momentum": 11.2,
     "maintenance": 100.0,
     "documentation": 59.0,
     "accessibility": 43.0
   },
-  "tier": "recommended",
+  "tier": "notable",
   "momentum": {
-    "stars_gained": 84,
+    "stars_gained": 67,
     "days_span": 5,
-    "stars_per_day": 16.8,
-    "lifetime_stars_per_day": 122.15,
+    "stars_per_day": 13.4,
+    "lifetime_stars_per_day": 120.48,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -140,18 +140,87 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:06:03+00:00",
+  "fetched_at": "2026-12-14T20:53:29+00:00",
   "categories": [
-    "desktop-ui",
-    "notifications",
+    "desktop-ui-2",
+    "security",
     "teams-self-hosting"
   ],
-  "primary_category": "notifications",
+  "primary_category": "teams-self-hosting",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (10/10).",
+    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (10/10)。",
+    "superseded_by": "affaan-m/ECC",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "yc-software/qm",
+      "challenger": "affaan-m/ecc",
+      "incumbent_name": "yc-software/qm",
+      "challenger_name": "affaan-m/ECC",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "model-routing",
+        "notifications",
+        "security-isolation",
+        "self-hosted",
+        "skills-plugins",
+        "worktree-isolation"
+      ],
+      "star_ratio": 19.419,
+      "momentum_ratio": 41.761,
+      "setup_delta": 0,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (10/10)",
+        "19.42x the stars (322,867 vs 16,626)",
+        "41.76x the star velocity (559.6/day vs 13.4/day)",
+        "no harder to set up (57 vs 57 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "model-routing",
+          "notifications",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "parallel-execution",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 61,
+        "challenger_health": 89,
+        "incumbent_setup_score": 57,
+        "challenger_setup_score": 57
+      }
+    }
   }
 }

@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 21,477 |
-| Star velocity | 63.2/day (history basis, 5d span) |
-| Health score | 76/100 |
+| Stars | 21,577 |
+| Star velocity | 69.6/day (history basis, 5d span) |
+| Health score | 77/100 |
 | Documentation | 66/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | not declared |
 | Language | Rust |
 | Created | 2026-01-16 |
-| Last push | 2026-12-13 (0 days ago) |
-| Analyzed README | 24,170 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-14 (0 days ago) |
+| Analyzed README | 24,596 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -65,6 +65,8 @@
 > tom 工具、客户端工具发现和结果回传；工具由客户端执行，网关不代为执行本地操作。
 
 ### Usage analytics
+
+### Session persistence
 
 ### MCP support
 
@@ -126,8 +128,8 @@ Score **66/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 86.6 |
-| momentum | 52.7 |
+| popularity | 86.7 |
+| momentum | 58.0 |
 | maintenance | 100.0 |
 | documentation | 66.0 |
 | accessibility | 68.0 |

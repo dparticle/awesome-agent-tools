@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 475 |
-| Star velocity | 4.0/day (history basis, 5d span) |
+| Stars | 477 |
+| Star velocity | 3.4/day (history basis, 5d span) |
 | Health score | 52/100 |
 | Documentation | 55/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-04-05 |
-| Last push | 2026-12-11 (2 days ago) |
+| Last push | 2026-12-11 (3 days ago) |
 | Analyzed README | 8,054 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram)** — Superseded by Gentleman-Programming/engram: covers 100% of capabilities (4/4).
@@ -75,8 +75,8 @@ Score **55/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 53.5 |
-| momentum | 3.3 |
+| popularity | 53.6 |
+| momentum | 2.8 |
 | maintenance | 100.0 |
 | documentation | 55.0 |
 | accessibility | 63.0 |

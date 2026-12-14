@@ -6,8 +6,8 @@
   "url": "https://github.com/hex/claude-council",
   "description": "Claude Code plugin that asks several AI coding agents the same question and shows their answers side by side. Gemini, OpenAI, Grok, Perplexity, Kimi and any model OpenRouter routes to over API; codex, antigravity, grok, kimi and cursor CLIs on subscription auth; ollama locally. Codex specialists take coding tasks on their own branch (experimental).",
   "homepage": "",
-  "stars": 985,
-  "forks": 113,
+  "stars": 986,
+  "forks": 112,
   "open_issues": 0,
   "language": "Shell",
   "license": "MIT",
@@ -31,27 +31,27 @@
     "tmux"
   ],
   "created_at": "2025-12-17T20:05:12Z",
-  "updated_at": "2026-12-13T07:50:06Z",
+  "updated_at": "2026-12-14T16:36:36Z",
   "pushed_at": "2026-12-10T15:59:20Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 360,
-  "days_since_push": 3,
+  "age_days": 362,
+  "days_since_push": 4,
   "health_score": 51,
   "health_components": {
     "popularity": 59.9,
-    "momentum": 1.7,
+    "momentum": 1.5,
     "maintenance": 100.0,
     "documentation": 51.0,
     "accessibility": 47.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 10,
+    "stars_gained": 9,
     "days_span": 5,
-    "stars_per_day": 2.0,
-    "lifetime_stars_per_day": 2.74,
+    "stars_per_day": 1.8,
+    "lifetime_stars_per_day": 2.72,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -157,18 +157,84 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:07:22+00:00",
+  "fetched_at": "2026-12-14T20:54:47+00:00",
   "categories": [
     "desktop-ui",
-    "failover-2",
+    "desktop-ui-2",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (8/8).",
+    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (8/8)。",
+    "superseded_by": "HKUDS/DeepTutor",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "hex/claude-council",
+      "challenger": "hkuds/deeptutor",
+      "incumbent_name": "hex/claude-council",
+      "challenger_name": "HKUDS/DeepTutor",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "memory-context",
+        "model-routing",
+        "multi-agent-orchestration",
+        "session-persistence"
+      ],
+      "star_ratio": 68.394,
+      "momentum_ratio": 91.222,
+      "setup_delta": 4,
+      "dominance": 0.98,
+      "reasons": [
+        "covers 100% of capabilities (8/8)",
+        "68.39x the stars (67,436 vs 986)",
+        "91.22x the star velocity (164.2/day vs 1.8/day)",
+        "slightly heavier setup (+4 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "session-persistence"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-account-switching",
+          "multi-agent-orchestration",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 51,
+        "challenger_health": 89,
+        "incumbent_setup_score": 53,
+        "challenger_setup_score": 57
+      }
+    }
   }
 }

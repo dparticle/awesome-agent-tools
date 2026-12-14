@@ -1,10 +1,10 @@
 <!-- GENERATED FILE — do not edit by hand. Run `python scripts/agentindex.py build` (or wait for the daily workflow). -->
 
-# kaomei/stickman-video-director
+# doorlessai/stickman-video-director
 
 > 🇺🇸 EN · 🇨🇳 简中 · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇫🇷 FR · 🇧🇷 PT-BR · 🇹🇷 TR · 🇮🇩 ID · 🇪🇸 ES
 
-[Repository](https://github.com/kaomei/stickman-video-director) · [Back to index](../../README.md) · Category: **None**
+[Repository](https://github.com/doorlessai/stickman-video-director) · [Back to index](../../README.md) · Category: **None**
 
 ---
 
@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 11,570 |
-| Star velocity | 205.6/day (history basis, 5d span) |
-| Health score | 88/100 |
+| Stars | 11,758 |
+| Star velocity | 88.4/day (lifetime basis, 133d span) |
+| Health score | 82/100 |
 | Documentation | 73/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-08-03 |
-| Last push | 2026-12-13 (0 days ago) |
-| Analyzed README | 67,989 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-14 (0 days ago) |
+| Analyzed README | 68,365 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -83,8 +83,8 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 81.3 |
-| momentum | 100.0 |
+| popularity | 81.4 |
+| momentum | 73.7 |
 | maintenance | 100.0 |
 | documentation | 73.0 |
 | accessibility | 79.0 |

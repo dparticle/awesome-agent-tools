@@ -6,7 +6,7 @@
   "url": "https://github.com/yan-labs/yan-skills",
   "description": "Yan's agent skills collection — Google Trends SEO workflows, AI news, autopilot, and more. For Claude Code / Codex / Cursor.",
   "homepage": "",
-  "stars": 324,
+  "stars": 323,
   "forks": 122,
   "open_issues": 1,
   "language": "JavaScript",
@@ -19,33 +19,33 @@
     "skills"
   ],
   "created_at": "2026-07-05T07:14:39Z",
-  "updated_at": "2026-12-11T09:13:53Z",
-  "pushed_at": "2026-12-13T18:32:53Z",
+  "updated_at": "2026-12-14T13:59:59Z",
+  "pushed_at": "2026-12-14T20:06:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 161,
+  "age_days": 162,
   "days_since_push": 0,
   "health_score": 51,
   "health_components": {
     "popularity": 50.2,
-    "momentum": 0.0,
+    "momentum": 0.1,
     "maintenance": 100.0,
     "documentation": 55.0,
     "accessibility": 64.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
-    "days_span": 10,
-    "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 2.01,
+    "stars_gained": 1,
+    "days_span": 13,
+    "stars_per_day": 0.08,
+    "lifetime_stars_per_day": 1.99,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "yan-labs/yan-skills",
-    "readme_chars": 28982,
+    "readme_chars": 28875,
     "capabilities": [
       "quota-management",
       "multi-agent-orchestration",
@@ -150,12 +150,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:07:54+00:00",
+  "fetched_at": "2026-12-14T20:55:26+00:00",
   "categories": [
     "billing",
-    "notifications"
+    "billing-2",
+    "teams-self-hosting"
   ],
-  "primary_category": "billing",
+  "primary_category": "billing-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

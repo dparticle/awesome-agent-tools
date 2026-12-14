@@ -35,32 +35,32 @@
   ],
   "created_at": "2026-09-24T05:00:09Z",
   "updated_at": "2026-12-13T10:47:32Z",
-  "pushed_at": "2026-12-13T09:35:48Z",
+  "pushed_at": "2026-12-14T07:02:45Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 80,
+  "age_days": 81,
   "days_since_push": 0,
   "health_score": 52,
   "health_components": {
     "popularity": 58.6,
-    "momentum": 0.8,
+    "momentum": 0.7,
     "maintenance": 100.0,
     "documentation": 48.0,
     "accessibility": 64.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 5,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 1.0,
-    "lifetime_stars_per_day": 10.64,
+    "stars_per_day": 0.8,
+    "lifetime_stars_per_day": 10.51,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "chipfighter/context-attachment-manager",
-    "readme_chars": 16042,
+    "readme_chars": 16693,
     "capabilities": [
       "parallel-execution",
       "agent-runtime",
@@ -127,7 +127,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.935
+      "external_link_ratio": 0.899
     },
     "highlights": [
       "Claude Code (Sonnet 5.5): in a 16-turn short-film task whose images exist only in the conversation, we compacted the chat and then asked about the images.",
@@ -148,7 +148,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:07:25+00:00",
+  "fetched_at": "2026-12-14T20:54:50+00:00",
   "categories": [
     "parallelism"
   ],
@@ -174,14 +174,14 @@
         "mcp-support",
         "parallel-execution"
       ],
-      "star_ratio": 40.94,
-      "momentum_ratio": 22.8,
+      "star_ratio": 40.954,
+      "momentum_ratio": 24.0,
       "setup_delta": -34,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "40.94x the stars (34,840 vs 851)",
-        "22.80x the star velocity (22.8/day vs 1.0/day)",
+        "40.95x the stars (34,852 vs 851)",
+        "24.00x the star velocity (19.2/day vs 0.8/day)",
         "no harder to set up (2 vs 36 friction)"
       ],
       "reasons_zh": [],

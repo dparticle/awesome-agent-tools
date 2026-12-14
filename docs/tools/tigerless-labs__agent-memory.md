@@ -12,17 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 3,731 |
-| Star velocity | 0.4/day (history basis, 59d span) |
+| Stars | 3,732 |
+| Star velocity | 0.4/day (history basis, 60d span) |
 | Health score | 52/100 |
 | Documentation | 66/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Python |
 | Created | 2026-09-01 |
-| Last push | 2026-11-12 (31 days ago) |
+| Last push | 2026-11-12 (32 days ago) |
 | Analyzed README | 35,007 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory)** — Superseded by akitaonrails/ai-memory: covers 100% of capabilities (6/6).
 
 ## What it solves
 

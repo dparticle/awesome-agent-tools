@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 86,868 |
-| Star velocity | 505.7/day (history basis, 29d span) |
+| Stars | 87,609 |
+| Star velocity | 513.5/day (history basis, 30d span) |
 | Health score | 84/100 |
 | Documentation | 44/100 |
 | Tier | 🏆 Flagship |
@@ -21,14 +21,14 @@
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-06-18 |
-| Last push | 2026-12-09 (3 days ago) |
-| Analyzed README | 27,695 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-14 (0 days ago) |
+| Analyzed README | 29,376 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-agent orchestration
 
-> most high findings were real, and about half of the medium and low ones were noise or overstated.
+> dit also needs a sandbox for target code, described below.
 
 ### Skills & plugins
 
@@ -78,7 +78,7 @@ Score **44/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 98.8 |
+| popularity | 98.9 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 44.0 |

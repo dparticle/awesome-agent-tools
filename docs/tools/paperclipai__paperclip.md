@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 121,506 |
-| Star velocity | 218.2/day (history basis, 5d span) |
+| Stars | 121,909 |
+| Star velocity | 246.8/day (history basis, 5d span) |
 | Health score | 89/100 |
 | Documentation | 66/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-03-02 |
-| Last push | 2026-12-13 (0 days ago) |
-| Analyzed README | 34,243 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-14 (0 days ago) |
+| Analyzed README | 35,676 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -58,7 +58,7 @@
 
 ### MCP support
 
-> , boxd, self-hosted Kubernetes)
+> xe.dev, self-hosted Kubernetes)
 
 ### Security & isolation
 
@@ -78,7 +78,7 @@
 
 ### Cross-agent support
 
-> Mentions Claude Code, Codex, Cursor, Gemini CLI
+> Mentions Claude Code, Codex, Copilot, Cursor
 
 ## Setup reality check
 

@@ -7,8 +7,8 @@
   "description": "A world-class collection of Claude Code utilities: autonomous skills, expert agents, slash commands, and prompts that supercharge your development workflow",
   "homepage": "https://alirezarezvani.com",
   "stars": 792,
-  "forks": 168,
-  "open_issues": 6,
+  "forks": 167,
+  "open_issues": 5,
   "language": "Shell",
   "license": "MIT",
   "topics": [
@@ -26,8 +26,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 453,
-  "days_since_push": 33,
+  "age_days": 454,
+  "days_since_push": 34,
   "health_score": 48,
   "health_components": {
     "popularity": 58.0,
@@ -41,7 +41,7 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 1.75,
+    "lifetime_stars_per_day": 1.74,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -135,12 +135,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:07:26+00:00",
+  "fetched_at": "2026-12-14T20:54:52+00:00",
   "categories": [
-    "failover-2",
-    "providers-2"
+    "desktop-ui"
   ],
-  "primary_category": "failover-2",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

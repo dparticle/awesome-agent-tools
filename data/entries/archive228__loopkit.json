@@ -18,12 +18,12 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 166,
-  "days_since_push": 151,
+  "age_days": 167,
+  "days_since_push": 152,
   "health_score": 46,
   "health_components": {
     "popularity": 57.6,
-    "momentum": 0.2,
+    "momentum": 0.1,
     "maintenance": 55.0,
     "documentation": 54.0,
     "accessibility": 81.0
@@ -31,9 +31,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 1,
-    "days_span": 5,
-    "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 4.58,
+    "days_span": 6,
+    "stars_per_day": 0.17,
+    "lifetime_stars_per_day": 4.55,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -128,11 +128,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:07:28+00:00",
+  "fetched_at": "2026-12-14T20:54:53+00:00",
   "categories": [
-    "failover-2"
+    "desktop-ui"
   ],
-  "primary_category": "failover-2",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by numman-ali/n-skills: covers 100% of capabilities (5/5).",
@@ -156,13 +156,13 @@
         "skills-plugins"
       ],
       "star_ratio": 1.38,
-      "momentum_ratio": 15.2,
+      "momentum_ratio": 17.824,
       "setup_delta": -3,
       "dominance": 0.823,
       "reasons": [
         "covers 100% of capabilities (5/5)",
         "1.38x the stars (1,049 vs 760)",
-        "15.20x the star velocity (3.0/day vs 0.2/day)",
+        "17.82x the star velocity (3.0/day vs 0.2/day)",
         "no harder to set up (16 vs 19 friction)"
       ],
       "reasons_zh": [],

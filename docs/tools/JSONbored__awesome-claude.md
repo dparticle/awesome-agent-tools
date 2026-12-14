@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 309 |
-| Star velocity | 0.0/day (history basis, 12d span) |
+| Star velocity | 0.0/day (history basis, 13d span) |
 | Health score | 54/100 |
 | Documentation | 72/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | MDX |
 | Created | 2025-09-15 |
-| Last push | 2026-12-13 (0 days ago) |
+| Last push | 2026-12-14 (0 days ago) |
 | Analyzed README | 437,989 chars from `raw:HEAD/README.md` |
 
 ## What it solves

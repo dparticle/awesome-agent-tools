@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 452 |
-| Star velocity | 0.0/day (history basis, 5d span) |
+| Stars | 451 |
+| Star velocity | 0.0/day (history basis, 8d span) |
 | Health score | 52/100 |
 | Documentation | 52/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Python |
 | Created | 2026-05-24 |
-| Last push | 2026-12-12 (0 days ago) |
+| Last push | 2026-12-12 (1 days ago) |
 | Analyzed README | 20,425 chars from `raw:HEAD/README.md` |
 
 ## What it solves

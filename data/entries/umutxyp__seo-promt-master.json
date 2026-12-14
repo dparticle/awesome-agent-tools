@@ -6,7 +6,7 @@
   "url": "https://github.com/umutxyp/Seo-Promt-Master",
   "description": "Open-source SEO & GEO audit: a zero-dependency CLI (npx), an agent skill for Claude Code, Cursor, Codex, Gemini & Copilot, 47 SEO prompts and a cited Google/Bing/AI-search knowledge base. Checks robots.txt, sitemaps, canonicals, hreflang, structured data, Core Web Vitals and AI crawlers — then fixes them.",
   "homepage": "https://codeshare.me",
-  "stars": 611,
+  "stars": 609,
   "forks": 323,
   "open_issues": 0,
   "language": "JavaScript",
@@ -34,26 +34,26 @@
     "technical-seo"
   ],
   "created_at": "2022-03-18T13:08:50Z",
-  "updated_at": "2026-12-12T13:35:31Z",
+  "updated_at": "2026-12-14T20:33:47Z",
   "pushed_at": "2026-11-21T13:02:37Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1731,
-  "days_since_push": 22,
+  "age_days": 1732,
+  "days_since_push": 23,
   "health_score": 52,
   "health_components": {
     "popularity": 55.7,
-    "momentum": 0.2,
+    "momentum": 0.3,
     "maintenance": 92.0,
     "documentation": 61.0,
     "accessibility": 72.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
-    "days_span": 5,
-    "stars_per_day": 0.2,
+    "stars_gained": 3,
+    "days_span": 8,
+    "stars_per_day": 0.38,
     "lifetime_stars_per_day": 0.35,
     "basis": "history",
     "is_fast_riser": false
@@ -148,9 +148,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:07:34+00:00",
+  "fetched_at": "2026-12-14T20:55:00+00:00",
   "categories": [
-    "desktop-ui",
+    "desktop-ui-2",
+    "failover",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
@@ -175,14 +176,14 @@
         "gui-desktop",
         "memory-context"
       ],
-      "star_ratio": 1.463,
-      "momentum_ratio": 3.0,
+      "star_ratio": 1.466,
+      "momentum_ratio": 1.053,
       "setup_delta": -20,
-      "dominance": 0.773,
+      "dominance": 0.643,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "1.46x the stars (894 vs 611)",
-        "3.00x the star velocity (0.6/day vs 0.2/day)",
+        "1.47x the stars (893 vs 609)",
+        "1.05x the star velocity (0.4/day vs 0.4/day)",
         "no harder to set up (8 vs 28 friction)"
       ],
       "reasons_zh": [],

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 93,879 |
-| Star velocity | 189.0/day (history basis, 5d span) |
+| Stars | 94,084 |
+| Star velocity | 179.6/day (history basis, 5d span) |
 | Health score | 93/100 |
 | Documentation | 84/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-02-13 |
-| Last push | 2026-12-13 (0 days ago) |
-| Analyzed README | 225,642 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-14 (0 days ago) |
+| Analyzed README | 225,796 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,11 +32,11 @@
 
 ### Automatic failover
 
-> r page → · How Radar works →
+> s each and where they report docs/architecture/admission-lanes.md
 
 ### Mobile access
 
-> eases API, member counts from Discord, Telegram and WhatsApp, Visual Studio Marketplace gallery API, Open VSX API.
+> ed runtime.** A best-effort compatibility path lets bun install -g omniroute start on bun:sqlite, without the same support guarantee.
 
 ### Multi-agent orchestration
 

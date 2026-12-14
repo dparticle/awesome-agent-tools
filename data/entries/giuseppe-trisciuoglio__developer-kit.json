@@ -36,22 +36,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 418,
-  "days_since_push": 94,
+  "age_days": 419,
+  "days_since_push": 95,
   "health_score": 39,
   "health_components": {
     "popularity": 51.5,
-    "momentum": 0.0,
+    "momentum": 0.2,
     "maintenance": 55.0,
     "documentation": 59.0,
     "accessibility": 34.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 0,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 0.9,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 0.89,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -147,23 +147,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:07:50+00:00",
+  "fetched_at": "2026-12-14T20:55:20+00:00",
   "categories": [
-    "desktop-ui",
-    "failover-2"
+    "desktop-ui"
   ],
-  "primary_category": "failover-2",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by huytieu/COG-second-brain: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 huytieu/COG-second-brain 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "huytieu/COG-second-brain",
+    "note_en": "Superseded by kajisho5/ffmpeg-skill: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 kajisho5/ffmpeg-skill 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "kajisho5/ffmpeg-skill",
     "challenger": "",
     "supersede": {
       "incumbent": "giuseppe-trisciuoglio/developer-kit",
-      "challenger": "huytieu/cog-second-brain",
+      "challenger": "kajisho5/ffmpeg-skill",
       "incumbent_name": "giuseppe-trisciuoglio/developer-kit",
-      "challenger_name": "huytieu/COG-second-brain",
+      "challenger_name": "kajisho5/ffmpeg-skill",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -175,15 +174,15 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 4.221,
-      "momentum_ratio": 56.0,
-      "setup_delta": -23,
+      "star_ratio": 44.563,
+      "momentum_ratio": 1311.0,
+      "setup_delta": -16,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "4.22x the stars (1,583 vs 375)",
-        "56.00x the star velocity (2.8/day vs 0.0/day)",
-        "no harder to set up (43 vs 66 friction)"
+        "44.56x the stars (16,711 vs 375)",
+        "1311.00x the star velocity (262.2/day vs 0.2/day)",
+        "no harder to set up (50 vs 66 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -196,19 +195,21 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "api-gateway",
+          "auto-failover",
           "cross-agent-support",
-          "gui-desktop",
           "mcp-support",
           "memory-context",
-          "model-routing",
           "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
           "skills-plugins",
-          "team-collaboration"
+          "voice-input"
         ],
         "incumbent_health": 39,
-        "challenger_health": 57,
+        "challenger_health": 92,
         "incumbent_setup_score": 66,
-        "challenger_setup_score": 43
+        "challenger_setup_score": 50
       }
     }
   }

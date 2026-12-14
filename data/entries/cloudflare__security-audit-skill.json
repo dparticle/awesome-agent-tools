@@ -6,23 +6,23 @@
   "url": "https://github.com/cloudflare/security-audit-skill",
   "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
   "homepage": "",
-  "stars": 86868,
-  "forks": 6312,
-  "open_issues": 173,
+  "stars": 87609,
+  "forks": 6307,
+  "open_issues": 46,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [],
   "created_at": "2026-06-18T14:08:44Z",
-  "updated_at": "2026-12-13T19:02:11Z",
-  "pushed_at": "2026-12-09T20:51:48Z",
+  "updated_at": "2026-12-14T20:50:58Z",
+  "pushed_at": "2026-12-14T19:24:24Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 178,
-  "days_since_push": 3,
+  "age_days": 179,
+  "days_since_push": 0,
   "health_score": 84,
   "health_components": {
-    "popularity": 98.8,
+    "popularity": 98.9,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 44.0,
@@ -30,16 +30,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 14665,
-    "days_span": 29,
-    "stars_per_day": 505.69,
-    "lifetime_stars_per_day": 488.02,
+    "stars_gained": 15406,
+    "days_span": 30,
+    "stars_per_day": 513.53,
+    "lifetime_stars_per_day": 489.44,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "cloudflare/security-audit-skill",
-    "readme_chars": 27695,
+    "readme_chars": 29376,
     "capabilities": [
       "multi-agent-orchestration",
       "skills-plugins",
@@ -49,7 +49,7 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "multi-agent-orchestration": "most high findings were real, and about half of the medium and low ones were noise or overstated.",
+      "multi-agent-orchestration": "dit also needs a sandbox for target code, described below.",
       "skills-plugins": "ild your own vulnerability harness.",
       "agent-runtime": "t proof: the default audit runs no code.",
       "gui-desktop": "tor-spend hunting classes",
@@ -81,6 +81,7 @@
         "no-code positioning"
       ],
       "platforms": [
+        "Windows",
         "Linux",
         "Web"
       ],
@@ -110,7 +111,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.036
+      "external_link_ratio": 0.068
     },
     "highlights": [
       "A full audit of a medium repository takes about 1-2.5 hours and $17-51 at effort medium; a small one 20-40 minutes.",
@@ -127,12 +128,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:06:34+00:00",
+  "fetched_at": "2026-12-14T20:53:58+00:00",
   "categories": [
     "desktop-ui",
-    "failover-2"
+    "desktop-ui-2"
   ],
-  "primary_category": "failover-2",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

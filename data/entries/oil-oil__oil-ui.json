@@ -6,8 +6,8 @@
   "url": "https://github.com/oil-oil/oil-ui",
   "description": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。",
   "homepage": "https://ui.oiloil.org",
-  "stars": 4582,
-  "forks": 270,
+  "stars": 4597,
+  "forks": 271,
   "open_issues": 3,
   "language": "Python",
   "license": "MIT",
@@ -27,33 +27,33 @@
     "ux-design"
   ],
   "created_at": "2026-09-30T03:55:35Z",
-  "updated_at": "2026-12-13T18:28:24Z",
-  "pushed_at": "2026-12-13T15:35:07Z",
+  "updated_at": "2026-12-14T16:03:31Z",
+  "pushed_at": "2026-12-14T08:08:41Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 74,
+  "age_days": 75,
   "days_since_push": 0,
-  "health_score": 65,
+  "health_score": 64,
   "health_components": {
     "popularity": 73.2,
-    "momentum": 21.7,
+    "momentum": 15.7,
     "maintenance": 100.0,
     "documentation": 51.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 130,
+    "stars_gained": 94,
     "days_span": 5,
-    "stars_per_day": 26.0,
-    "lifetime_stars_per_day": 61.92,
+    "stars_per_day": 18.8,
+    "lifetime_stars_per_day": 61.29,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "oil-oil/oil-ui",
-    "readme_chars": 18195,
+    "readme_chars": 18240,
     "capabilities": [
       "skills-plugins",
       "agent-runtime",
@@ -120,7 +120,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.594
+      "external_link_ratio": 1.59
     },
     "highlights": [
       "Agent & scenario guides: Claude Code · OpenAI Codex · SaaS Landing Pages · Dashboards & Workspaces · Interactive Walkthrough",
@@ -142,12 +142,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:06:22+00:00",
+  "fetched_at": "2026-12-14T20:53:45+00:00",
   "categories": [
     "desktop-ui",
-    "failover-2"
+    "desktop-ui-2"
   ],
-  "primary_category": "failover-2",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

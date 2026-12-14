@@ -8,7 +8,7 @@
   "homepage": "",
   "stars": 1049,
   "forks": 108,
-  "open_issues": 50,
+  "open_issues": 51,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [],
@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 345,
-  "days_since_push": 92,
+  "age_days": 346,
+  "days_since_push": 93,
   "health_score": 48,
   "health_components": {
     "popularity": 60.4,
@@ -31,9 +31,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 1049,
-    "days_span": 345,
-    "stars_per_day": 3.04,
-    "lifetime_stars_per_day": 3.04,
+    "days_span": 346,
+    "stars_per_day": 3.03,
+    "lifetime_stars_per_day": 3.03,
     "basis": "lifetime",
     "is_fast_riser": false
   },
@@ -122,11 +122,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:07:20+00:00",
+  "fetched_at": "2026-12-14T20:54:45+00:00",
   "categories": [
-    "failover-2"
+    "desktop-ui"
   ],
-  "primary_category": "failover-2",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -6,8 +6,8 @@
   "url": "https://github.com/aoci-spec/aoci-code",
   "description": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.",
   "homepage": "www.aoci.ai",
-  "stars": 3322,
-  "forks": 295,
+  "stars": 3327,
+  "forks": 296,
   "open_issues": 39,
   "language": "Go",
   "license": "NOASSERTION",
@@ -34,27 +34,27 @@
     "repo-map"
   ],
   "created_at": "2026-08-08T11:33:08Z",
-  "updated_at": "2026-12-13T18:12:04Z",
+  "updated_at": "2026-12-14T17:27:57Z",
   "pushed_at": "2026-12-13T18:08:22Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 127,
-  "days_since_push": 0,
+  "age_days": 128,
+  "days_since_push": 1,
   "health_score": 57,
   "health_components": {
     "popularity": 70.4,
-    "momentum": 9.7,
+    "momentum": 9.0,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 27.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 58,
+    "stars_gained": 54,
     "days_span": 5,
-    "stars_per_day": 11.6,
-    "lifetime_stars_per_day": 26.16,
+    "stars_per_day": 10.8,
+    "lifetime_stars_per_day": 25.99,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -175,18 +175,86 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:07:00+00:00",
+  "fetched_at": "2026-12-14T20:54:24+00:00",
   "categories": [
-    "desktop-ui",
-    "failover-3",
+    "desktop-ui-2",
+    "failover",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (9/9).",
+    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (9/9)。",
+    "superseded_by": "HKUDS/DeepTutor",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "aoci-spec/aoci-code",
+      "challenger": "hkuds/deeptutor",
+      "incumbent_name": "aoci-spec/aoci-code",
+      "challenger_name": "HKUDS/DeepTutor",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "auto-failover",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "memory-context",
+        "model-routing",
+        "multi-agent-orchestration",
+        "session-persistence"
+      ],
+      "star_ratio": 20.269,
+      "momentum_ratio": 15.204,
+      "setup_delta": -16,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (9/9)",
+        "20.27x the stars (67,436 vs 3,327)",
+        "15.20x the star velocity (164.2/day vs 10.8/day)",
+        "no harder to set up (57 vs 73 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "auto-failover",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "session-persistence"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-account-switching",
+          "multi-agent-orchestration",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 57,
+        "challenger_health": 89,
+        "incumbent_setup_score": 73,
+        "challenger_setup_score": 57
+      }
+    }
   }
 }

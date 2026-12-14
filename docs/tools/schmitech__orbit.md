@@ -14,15 +14,15 @@
 | --- | --- |
 | Stars | 375 |
 | Star velocity | 0.0/day (history basis, 5d span) |
-| Health score | 48/100 |
+| Health score | 47/100 |
 | Documentation | 50/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2025-03-10 |
-| Last push | 2026-12-13 (0 days ago) |
-| Analyzed README | 16,023 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-14 (0 days ago) |
+| Analyzed README | 15,136 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -62,7 +62,7 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 52/100)
+- **Difficulty:** 🟡 Some setup (friction score 58/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `docker run -d --name orbit \`
@@ -71,7 +71,7 @@
 
 **Signals that add work:** docker run, npm install/build
 
-**Configuration required:** API key configuration, config.json/yaml/toml, sign-in required
+**Configuration required:** API key configuration, config.json/yaml/toml, sign-in required, database dependency
 
 *Some setup. install via global npm install; needs docker run, npm install/build; configure API key configuration, config.json/yaml/toml*
 
@@ -96,7 +96,7 @@ Score **50/100**, based on these detected signals:
 | momentum | 0.0 |
 | maintenance | 100.0 |
 | documentation | 50.0 |
-| accessibility | 48.0 |
+| accessibility | 42.0 |
 
 ---
 

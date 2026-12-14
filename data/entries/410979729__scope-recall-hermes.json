@@ -7,7 +7,7 @@
   "description": "Local long-term memory for Hermes, Codex, Claude Code, WorkBuddy and dsh agents: one SQLite store, source-backed recall, and tools to inspect, correct or delete what is remembered.",
   "homepage": "",
   "stars": 541,
-  "forks": 47,
+  "forks": 48,
   "open_issues": 11,
   "language": "Python",
   "license": "MIT",
@@ -38,22 +38,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 212,
-  "days_since_push": 30,
-  "health_score": 49,
+  "age_days": 213,
+  "days_since_push": 31,
+  "health_score": 46,
   "health_components": {
     "popularity": 54.7,
     "momentum": 0.0,
-    "maintenance": 92.0,
+    "maintenance": 78.0,
     "documentation": 46.0,
     "accessibility": 66.0
   },
   "tier": "notable",
   "momentum": {
     "stars_gained": 1,
-    "days_span": 32,
+    "days_span": 33,
     "stars_per_day": 0.03,
-    "lifetime_stars_per_day": 2.55,
+    "lifetime_stars_per_day": 2.54,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -128,11 +128,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:07:38+00:00",
+  "fetched_at": "2026-12-14T20:55:04+00:00",
   "categories": [
-    "sessions-memory"
+    "desktop-ui"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

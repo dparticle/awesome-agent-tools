@@ -6,8 +6,8 @@
   "url": "https://github.com/pierridotite/mobile-agent-testers",
   "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
   "homepage": "",
-  "stars": 4442,
-  "forks": 519,
+  "stars": 4551,
+  "forks": 535,
   "open_issues": 10,
   "language": "Python",
   "license": "MIT",
@@ -34,16 +34,16 @@
     "ui-testing"
   ],
   "created_at": "2026-11-16T19:11:44Z",
-  "updated_at": "2026-12-13T19:02:00Z",
-  "pushed_at": "2026-12-11T13:56:21Z",
+  "updated_at": "2026-12-14T20:39:43Z",
+  "pushed_at": "2026-12-14T09:26:31Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 26,
-  "days_since_push": 2,
+  "age_days": 28,
+  "days_since_push": 0,
   "health_score": 83,
   "health_components": {
-    "popularity": 73.0,
+    "popularity": 73.2,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 69.0,
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 4442,
-    "days_span": 26,
-    "stars_per_day": 170.85,
-    "lifetime_stars_per_day": 170.85,
+    "stars_gained": 4551,
+    "days_span": 28,
+    "stars_per_day": 162.54,
+    "lifetime_stars_per_day": 162.54,
     "basis": "lifetime",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "pierridotite/mobile-agent-testers",
-    "readme_chars": 13480,
+    "readme_chars": 13974,
     "capabilities": [
       "api-gateway",
       "skills-plugins",
@@ -122,7 +122,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.632
+      "external_link_ratio": 1.574
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -134,11 +134,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:06:23+00:00",
+  "fetched_at": "2026-12-14T20:53:45+00:00",
   "categories": [
-    "desktop-ui"
+    "gateways"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "active",
     "note_en": "",

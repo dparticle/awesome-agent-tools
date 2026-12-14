@@ -6,7 +6,7 @@
   "url": "https://github.com/IvanMurzak/Godot-MCP",
   "description": "Godot-MCP — Model Context Protocol (MCP) integration for the Godot Engine. AI tools for the Godot Editor in C#, with cloud connection to ai-game.dev. Apache-2.0.",
   "homepage": "https://ai-game.dev",
-  "stars": 425,
+  "stars": 431,
   "forks": 39,
   "open_issues": 4,
   "language": "C#",
@@ -34,27 +34,27 @@
     "openai"
   ],
   "created_at": "2026-06-04T05:09:26Z",
-  "updated_at": "2026-12-13T15:48:54Z",
-  "pushed_at": "2026-12-12T14:47:13Z",
+  "updated_at": "2026-12-14T16:27:12Z",
+  "pushed_at": "2026-12-14T16:50:38Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 192,
-  "days_since_push": 1,
-  "health_score": 53,
+  "age_days": 193,
+  "days_since_push": 0,
+  "health_score": 54,
   "health_components": {
-    "popularity": 52.6,
-    "momentum": 2.5,
+    "popularity": 52.7,
+    "momentum": 3.5,
     "maintenance": 100.0,
     "documentation": 65.0,
     "accessibility": 63.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 15,
+    "stars_gained": 21,
     "days_span": 5,
-    "stars_per_day": 3.0,
-    "lifetime_stars_per_day": 2.21,
+    "stars_per_day": 4.2,
+    "lifetime_stars_per_day": 2.23,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -138,8 +138,8 @@
     },
     "highlights": [
       "Release gate: a release is cut only after the .NET tests, the CLI tests and the Godot 4.3–4.8 editor tests pass.",
-      "With the .NET CLI, no Node.js. Run it in the folder that holds your project's .csproj:",
-      "Change history: every GitHub release lists its merged changes; godot-cli also keeps a changelog."
+      "Change history: every GitHub release lists its merged changes; godot-cli also keeps a changelog.",
+      "With the .NET CLI, no Node.js. Run it in the folder that holds your project's .csproj:"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -150,16 +150,75 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:07:48+00:00",
+  "fetched_at": "2026-12-14T20:55:16+00:00",
   "categories": [
-    "sessions-memory"
+    "teams-self-hosting"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "teams-self-hosting",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "ivanmurzak/godot-mcp",
+      "challenger": "cheaper-inference/omniroute",
+      "incumbent_name": "IvanMurzak/Godot-MCP",
+      "challenger_name": "cheaper-inference/OmniRoute",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "cross-agent-support",
+        "mcp-support",
+        "self-hosted",
+        "skills-plugins"
+      ],
+      "star_ratio": 218.292,
+      "momentum_ratio": 42.762,
+      "setup_delta": -5,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "218.29x the stars (94,084 vs 431)",
+        "42.76x the star velocity (179.6/day vs 4.2/day)",
+        "no harder to set up (32 vs 37 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "cross-agent-support",
+          "mcp-support",
+          "self-hosted",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 54,
+        "challenger_health": 93,
+        "incumbent_setup_score": 37,
+        "challenger_setup_score": 32
+      }
+    }
   }
 }

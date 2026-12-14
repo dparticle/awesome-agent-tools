@@ -6,8 +6,8 @@
   "url": "https://github.com/miqdadbadjuber/anti-slop",
   "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
   "homepage": "https://antislop.ai.id",
-  "stars": 11342,
-  "forks": 752,
+  "stars": 11410,
+  "forks": 758,
   "open_issues": 6,
   "language": "Python",
   "license": "MIT",
@@ -24,27 +24,27 @@
     "ui-design"
   ],
   "created_at": "2026-08-07T10:29:56Z",
-  "updated_at": "2026-12-13T19:03:06Z",
+  "updated_at": "2026-12-14T20:26:20Z",
   "pushed_at": "2026-12-13T01:38:11Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 128,
-  "days_since_push": 0,
+  "age_days": 129,
+  "days_since_push": 1,
   "health_score": 71,
   "health_components": {
     "popularity": 81.1,
-    "momentum": 44.5,
+    "momentum": 41.8,
     "maintenance": 100.0,
     "documentation": 50.0,
     "accessibility": 84.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 267,
+    "stars_gained": 251,
     "days_span": 5,
-    "stars_per_day": 53.4,
-    "lifetime_stars_per_day": 88.61,
+    "stars_per_day": 50.2,
+    "lifetime_stars_per_day": 88.45,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -133,11 +133,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:06:09+00:00",
+  "fetched_at": "2026-12-14T20:53:34+00:00",
   "categories": [
-    "failover-2"
+    "desktop-ui"
   ],
-  "primary_category": "failover-2",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

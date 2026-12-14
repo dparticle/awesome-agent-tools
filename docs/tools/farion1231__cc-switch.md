@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 160,925 |
-| Star velocity | 204.2/day (history basis, 5d span) |
+| Stars | 161,231 |
+| Star velocity | 214.0/day (history basis, 5d span) |
 | Health score | 94/100 |
 | Documentation | 78/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Rust |
 | Created | 2025-08-04 |
-| Last push | 2026-12-13 (0 days ago) |
-| Analyzed README | 38,975 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-14 (0 days ago) |
+| Analyzed README | 41,185 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -42,9 +42,11 @@
 
 ### Multi-provider aggregation
 
+> ### The All-in-One Manager for Claude Code, Claude Desktop, Codex, Gemini CLI, Grok Build, OpenCode, OpenClaw, Hermes Agent, Pi, MiniMax Code, Kimi Code, DeepSeek Harness, Antigravity, Oh My Pi, GitHub Copilot CLI, Work…
+
 ### API gateway / proxy
 
-> config file is written back to this direct provider's configuration.
+> and it reconnects the next time CC Switch starts.
 
 ### Billing & metering
 
@@ -68,11 +70,11 @@
 
 ### MCP support
 
-> l-in-One Manager for Claude Code, Claude Desktop, Codex, Gemini CLI, Grok Build, OpenCode, OpenClaw, Hermes Agent, Pi, MiniMax Code, Kimi Code & Oh My Pi
+> Claw, Hermes Agent, Pi, MiniMax Code, Kimi Code, DeepSeek Harness, Antigravity, Oh My Pi, GitHub Copilot CLI, WorkBuddy, CodeBuddy CLI, ZCode & Qoder CLI
 
 ### GUI / desktop app
 
-> e latest CC-Switch-v{version}-Windows.msi installer or CC-Switch-v{version}-Windows-Portable.zip portable version from the Releases page.
+> witching API providers means hand-editing JSON, TOML, YAML, or .env files, and MCP, Skills, and prompts have to be maintained separately in every tool.
 
 ### Cross-agent support
 

@@ -6,9 +6,9 @@
   "url": "https://github.com/affaan-m/ECC",
   "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
   "homepage": "https://ecc.tools",
-  "stars": 322311,
-  "forks": 47164,
-  "open_issues": 316,
+  "stars": 322867,
+  "forks": 47244,
+  "open_issues": 327,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -22,13 +22,13 @@
     "productivity"
   ],
   "created_at": "2026-01-18T00:51:51Z",
-  "updated_at": "2026-12-13T19:01:10Z",
-  "pushed_at": "2026-12-10T04:25:46Z",
+  "updated_at": "2026-12-14T20:48:05Z",
+  "pushed_at": "2026-12-14T19:30:15Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 329,
-  "days_since_push": 3,
+  "age_days": 330,
+  "days_since_push": 0,
   "health_score": 89,
   "health_components": {
     "popularity": 100.0,
@@ -39,10 +39,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 3132,
+    "stars_gained": 2798,
     "days_span": 5,
-    "stars_per_day": 626.4,
-    "lifetime_stars_per_day": 979.67,
+    "stars_per_day": 559.6,
+    "lifetime_stars_per_day": 978.38,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -196,10 +196,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:06:26+00:00",
+  "fetched_at": "2026-12-14T20:53:49+00:00",
   "categories": [
-    "notifications",
-    "sessions-memory",
+    "failover",
+    "gateways",
     "teams-self-hosting"
   ],
   "primary_category": "teams-self-hosting",

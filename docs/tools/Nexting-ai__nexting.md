@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 2,472 |
-| Star velocity | 8.9/day (lifetime basis, 278d span) |
+| Star velocity | 8.9/day (lifetime basis, 279d span) |
 | Health score | 57/100 |
 | Documentation | 55/100 |
 | Tier | 🔹 Notable |
@@ -21,50 +21,38 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-03-10 |
-| Last push | 2026-12-13 (0 days ago) |
-| Analyzed README | 8,686 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-14 (0 days ago) |
+| Analyzed README | 8,249 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Quota & usage management
 
+> an the installer, remove its managed files and registrations with this command.
+
 ### Remote control
 
 ### Mobile access
-
-### Multi-agent orchestration
-
-> ## Official apps & hardware Everything a single developer needs to schedule and supervise agents on their own computer is MIT-licensed here.
 
 ### Model / provider routing
 
 > re availability, remaining quota and performance on similar tasks.
 
-### Billing & metering
-
-> eloper needs to schedule and supervise agents on their own computer is MIT-licensed here.
-
 ### Skills & plugins
 
-> t, Orca, T3 Code, and Autoloop, see How it differs.
-
-### Agent runtime
+> h your existing CLI logins.
 
 ### MCP support
 
-> . For how Nexting compares with agent-cast, Orca, T3 Code, and Autoloop, see How it differs.
+> ent — Talk to your agent without taking out your phone.
 
 ### Security & isolation
 
-> works · Benchmarks · Task plans · Local control
+> adapters packages/bridge/ Native CLI & ACP agent adapters and local supervisor daemon
 
 ### Self-hostable
 
 > ages/bridge/ Native CLI & ACP agent adapters and local supervisor daemon
-
-### Voice input
-
-> ule and supervise agents on their own computer is MIT-licensed here.
 
 ### Cross-agent support
 

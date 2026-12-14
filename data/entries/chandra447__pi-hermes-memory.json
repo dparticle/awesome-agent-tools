@@ -7,7 +7,7 @@
   "description": "Hermes-style persistent memory and learning loop for Pi coding agent",
   "homepage": "",
   "stars": 551,
-  "forks": 148,
+  "forks": 149,
   "open_issues": 47,
   "language": "TypeScript",
   "license": "MIT",
@@ -24,8 +24,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 234,
-  "days_since_push": 1,
+  "age_days": 235,
+  "days_since_push": 2,
   "health_score": 49,
   "health_components": {
     "popularity": 54.8,
@@ -39,7 +39,7 @@
     "stars_gained": 5,
     "days_span": 5,
     "stars_per_day": 1.0,
-    "lifetime_stars_per_day": 2.35,
+    "lifetime_stars_per_day": 2.34,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -141,18 +141,82 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:07:37+00:00",
+  "fetched_at": "2026-12-14T20:55:03+00:00",
   "categories": [
-    "failover-2",
-    "failover-3",
+    "failover",
+    "gateways",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (7/7).",
+    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (7/7)。",
+    "superseded_by": "HKUDS/DeepTutor",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "chandra447/pi-hermes-memory",
+      "challenger": "hkuds/deeptutor",
+      "incumbent_name": "chandra447/pi-hermes-memory",
+      "challenger_name": "HKUDS/DeepTutor",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "auto-failover",
+        "mcp-support",
+        "memory-context",
+        "model-routing",
+        "multi-agent-orchestration",
+        "session-persistence",
+        "skills-plugins"
+      ],
+      "star_ratio": 122.388,
+      "momentum_ratio": 164.2,
+      "setup_delta": -27,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (7/7)",
+        "122.39x the stars (67,436 vs 551)",
+        "164.20x the star velocity (164.2/day vs 1.0/day)",
+        "no harder to set up (57 vs 84 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "auto-failover",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "session-persistence",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-account-switching",
+          "multi-agent-orchestration",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 49,
+        "challenger_health": 89,
+        "incumbent_setup_score": 84,
+        "challenger_setup_score": 57
+      }
+    }
   }
 }

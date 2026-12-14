@@ -2,7 +2,7 @@
 
 # Dataojitori/nocturne_memory
 
-> English Version | 后端测试说明
+> 中文版 | Backend Testing Guide (CN)
 
 [Repository](https://github.com/Dataojitori/nocturne_memory) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,37 +12,43 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,451 |
-| Star velocity | 1.0/day (history basis, 5d span) |
-| Health score | 49/100 |
-| Documentation | 66/100 |
+| Stars | 1,453 |
+| Star velocity | 1.4/day (history basis, 5d span) |
+| Health score | 54/100 |
+| Documentation | 74/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2025-12-25 |
-| Last push | 2026-11-03 (39 days ago) |
-| Analyzed README | 22,876 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-14 (0 days ago) |
+| Analyzed README | 38,429 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
-### Remote control
+### Parallel execution
 
-### Workspace isolation
+> t targets local single-agent execution with SQLite, and seamlessly scales to remote multi-device state synchronization via PostgreSQL.
 
-> Gemini CLI / OpenAI Codex / Cursor / OpenClaw / Antigravity / GitHub Copilot，以及任何支持 stdio 或 SSE 传输的 MCP 客户端。
-
-### Session persistence
+### Model / provider routing
 
 ### Memory & context
 
-> Brain Cleanup — 系统为每次 AI 操作自动创建版本备份。
+> ameter or X-Namespace header (header takes priority):
+
+### Skills & plugins
+
+> ted frequency: every 30-50 new memories, or whenever the AI keeps repeating the same mistake.
 
 ### MCP support
 
 > # Nocturne Memory: Long-Term Memory Server for MCP Agents
 
-### Notifications
+### Security & isolation
+
+> led in requirements.txt):
+
+### GUI / desktop app
 
 ### Cross-agent support
 
@@ -50,7 +56,7 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🔴 Involved (friction score 60/100)
+- **Difficulty:** 🔴 Involved (friction score 66/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `pip install -r backend/requirements.txt`
@@ -59,13 +65,13 @@
 
 **Signals that add work:** docker compose up, git clone (build from source), npm install/build
 
-**Configuration required:** config.json/yaml/toml, API token/secret, database dependency, server/reverse-proxy setup
+**Configuration required:** environment variables, config.json/yaml/toml, API token/secret, database dependency, database migration, server/reverse-proxy setup
 
-*Involved setup. install via pip install; needs docker compose up, git clone (build from source); configure config.json/yaml/toml, API token/secret; Chinese: beginner/one-click framing*
+*Involved setup. install via pip install; needs docker compose up, git clone (build from source); configure environment variables, config.json/yaml/toml; one-click setup*
 
 ## Documentation quality
 
-Score **66/100**, based on these detected signals:
+Score **74/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -73,9 +79,10 @@ Score **66/100**, based on these detected signals:
 - has a quick-start section
 - documents installation
 - documents configuration
+- has troubleshooting/FAQ
 - mentions licensing
-- has a table of contents
 - links to dedicated docs
+- reports benchmarks
 - explains architecture
 - long, detailed README
 
@@ -84,10 +91,10 @@ Score **66/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 63.2 |
-| momentum | 0.8 |
-| maintenance | 78.0 |
-| documentation | 66.0 |
-| accessibility | 40.0 |
+| momentum | 1.2 |
+| maintenance | 100.0 |
+| documentation | 74.0 |
+| accessibility | 34.0 |
 
 ---
 

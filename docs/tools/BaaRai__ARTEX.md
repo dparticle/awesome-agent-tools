@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 40,048 |
-| Star velocity | 1078.0/day (history basis, 5d span) |
-| Health score | 84/100 |
+| Stars | 41,442 |
+| Star velocity | 1184.2/day (history basis, 5d span) |
+| Health score | 85/100 |
 | Documentation | 73/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | AGPL-3.0 |
 | Language | Go |
 | Created | 2026-10-08 |
-| Last push | 2026-12-13 (0 days ago) |
-| Analyzed README | 65,974 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-14 (0 days ago) |
+| Analyzed README | 69,098 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -104,7 +104,7 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 92.1 |
+| popularity | 92.3 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 73.0 |

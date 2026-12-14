@@ -6,9 +6,9 @@
   "url": "https://github.com/KKKKhazix/agent-autoloop",
   "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
   "homepage": "",
-  "stars": 7390,
-  "forks": 1343,
-  "open_issues": 4,
+  "stars": 7410,
+  "forks": 1353,
+  "open_issues": 6,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -25,27 +25,27 @@
     "workflow"
   ],
   "created_at": "2026-11-03T08:02:11Z",
-  "updated_at": "2026-12-13T18:31:26Z",
-  "pushed_at": "2026-12-13T10:07:22Z",
+  "updated_at": "2026-12-14T18:24:21Z",
+  "pushed_at": "2026-12-14T01:24:16Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 40,
+  "age_days": 41,
   "days_since_push": 0,
-  "health_score": 65,
+  "health_score": 64,
   "health_components": {
     "popularity": 77.4,
-    "momentum": 20.3,
+    "momentum": 18.7,
     "maintenance": 100.0,
     "documentation": 59.0,
     "accessibility": 72.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 122,
+    "stars_gained": 112,
     "days_span": 5,
-    "stars_per_day": 24.4,
-    "lifetime_stars_per_day": 184.75,
+    "stars_per_day": 22.4,
+    "lifetime_stars_per_day": 180.73,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -149,18 +149,83 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:06:17+00:00",
+  "fetched_at": "2026-12-14T20:53:40+00:00",
   "categories": [
     "billing",
-    "failover-3",
-    "sessions-memory"
+    "billing-2",
+    "sharing"
   ],
   "primary_category": "billing",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by jlcodes99/cockpit-tools: covers 100% of capabilities (7/7).",
+    "note_zh": "已被 jlcodes99/cockpit-tools 取代：covers 100% of capabilities (7/7)。",
+    "superseded_by": "jlcodes99/cockpit-tools",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "kkkkhazix/agent-autoloop",
+      "challenger": "jlcodes99/cockpit-tools",
+      "incumbent_name": "KKKKhazix/agent-autoloop",
+      "challenger_name": "jlcodes99/cockpit-tools",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "api-gateway",
+        "cross-agent-support",
+        "mcp-support",
+        "notifications",
+        "quota-management",
+        "session-persistence",
+        "usage-analytics"
+      ],
+      "star_ratio": 2.912,
+      "momentum_ratio": 3.107,
+      "setup_delta": 4,
+      "dominance": 0.914,
+      "reasons": [
+        "covers 100% of capabilities (7/7)",
+        "2.91x the stars (21,577 vs 7,410)",
+        "3.11x the star velocity (69.6/day vs 22.4/day)",
+        "slightly heavier setup (+4 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "api-gateway",
+          "cross-agent-support",
+          "mcp-support",
+          "notifications",
+          "quota-management",
+          "session-persistence",
+          "usage-analytics"
+        ],
+        "challenger_capabilities": [
+          "api-gateway",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "model-routing",
+          "multi-account-switching",
+          "multi-agent-orchestration",
+          "notifications",
+          "parallel-execution",
+          "provider-aggregation",
+          "quota-management",
+          "security-isolation",
+          "session-persistence",
+          "usage-analytics",
+          "voice-input",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 64,
+        "challenger_health": 77,
+        "incumbent_setup_score": 28,
+        "challenger_setup_score": 32
+      }
+    }
   }
 }

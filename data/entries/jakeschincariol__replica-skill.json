@@ -6,9 +6,9 @@
   "url": "https://github.com/Jakeschincariol/replica-skill",
   "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
   "homepage": "https://opusjake.ai",
-  "stars": 12159,
-  "forks": 2221,
-  "open_issues": 55,
+  "stars": 12228,
+  "forks": 2238,
+  "open_issues": 56,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -23,27 +23,27 @@
     "saas"
   ],
   "created_at": "2026-10-03T12:07:49Z",
-  "updated_at": "2026-12-13T18:41:38Z",
+  "updated_at": "2026-12-14T20:17:33Z",
   "pushed_at": "2026-10-03T12:07:53Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 71,
-  "days_since_push": 71,
+  "age_days": 72,
+  "days_since_push": 72,
   "health_score": 61,
   "health_components": {
     "popularity": 81.7,
-    "momentum": 54.7,
+    "momentum": 55.0,
     "maintenance": 78.0,
     "documentation": 32.0,
     "accessibility": 37.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 328,
+    "stars_gained": 330,
     "days_span": 5,
-    "stars_per_day": 65.6,
-    "lifetime_stars_per_day": 171.25,
+    "stars_per_day": 66.0,
+    "lifetime_stars_per_day": 169.83,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -110,11 +110,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:06:08+00:00",
+  "fetched_at": "2026-12-14T20:53:32+00:00",
   "categories": [
-    "failover-2"
+    "desktop-ui"
   ],
-  "primary_category": "failover-2",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -8,7 +8,7 @@
   "homepage": "https://cockpit.jacobmoura.work",
   "stars": 521,
   "forks": 149,
-  "open_issues": 112,
+  "open_issues": 113,
   "language": "Dart",
   "license": "MIT",
   "topics": [
@@ -26,22 +26,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 205,
-  "days_since_push": 0,
+  "age_days": 206,
+  "days_since_push": 1,
   "health_score": 50,
   "health_components": {
     "popularity": 54.3,
-    "momentum": 0.5,
+    "momentum": 0.2,
     "maintenance": 100.0,
     "documentation": 46.0,
     "accessibility": 64.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 2.54,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 2.53,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -119,9 +119,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:07:39+00:00",
+  "fetched_at": "2026-12-14T20:55:07+00:00",
   "categories": [
-    "failover-2",
+    "desktop-ui",
     "mobile"
   ],
   "primary_category": "mobile",
@@ -147,14 +147,14 @@
         "remote-control",
         "self-hosted"
       ],
-      "star_ratio": 53.701,
-      "momentum_ratio": 158.0,
+      "star_ratio": 53.843,
+      "momentum_ratio": 417.0,
       "setup_delta": -12,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "53.70x the stars (27,978 vs 521)",
-        "158.00x the star velocity (94.8/day vs 0.6/day)",
+        "53.84x the stars (28,052 vs 521)",
+        "417.00x the star velocity (83.4/day vs 0.2/day)",
         "no harder to set up (24 vs 36 friction)"
       ],
       "reasons_zh": [],
@@ -181,7 +181,7 @@
           "worktree-isolation"
         ],
         "incumbent_health": 50,
-        "challenger_health": 82,
+        "challenger_health": 80,
         "incumbent_setup_score": 36,
         "challenger_setup_score": 24
       }

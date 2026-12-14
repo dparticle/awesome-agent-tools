@@ -6,7 +6,7 @@
   "url": "https://github.com/ndycode/codex-multi-auth",
   "description": "Codex CLI multi-account OAuth manager with account switching, health checks, runtime rotation, diagnostics, and recovery tools for @openai/codex",
   "homepage": "https://www.npmjs.com/package/codex-multi-auth",
-  "stars": 580,
+  "stars": 581,
   "forks": 76,
   "open_issues": 1,
   "language": "TypeScript",
@@ -34,26 +34,26 @@
     "typescript"
   ],
   "created_at": "2026-02-22T22:37:04Z",
-  "updated_at": "2026-12-13T12:07:24Z",
+  "updated_at": "2026-12-14T16:48:13Z",
   "pushed_at": "2026-12-12T08:50:53Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 293,
-  "days_since_push": 1,
+  "age_days": 294,
+  "days_since_push": 2,
   "health_score": 54,
   "health_components": {
     "popularity": 55.3,
-    "momentum": 0.5,
+    "momentum": 0.7,
     "maintenance": 100.0,
     "documentation": 66.0,
     "accessibility": 67.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 0.6,
+    "stars_per_day": 0.8,
     "lifetime_stars_per_day": 1.98,
     "basis": "history",
     "is_fast_riser": false
@@ -155,9 +155,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:07:35+00:00",
+  "fetched_at": "2026-12-14T20:55:01+00:00",
   "categories": [
-    "billing"
+    "billing",
+    "failover",
+    "sharing"
   ],
   "primary_category": "billing",
   "lifecycle": {
@@ -184,14 +186,14 @@
         "quota-management",
         "voice-input"
       ],
-      "star_ratio": 37.029,
-      "momentum_ratio": 105.333,
+      "star_ratio": 37.138,
+      "momentum_ratio": 87.0,
       "setup_delta": -9,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "37.03x the stars (21,477 vs 580)",
-        "105.33x the star velocity (63.2/day vs 0.6/day)",
+        "37.14x the stars (21,577 vs 581)",
+        "87.00x the star velocity (69.6/day vs 0.8/day)",
         "no harder to set up (32 vs 41 friction)"
       ],
       "reasons_zh": [],
@@ -220,12 +222,13 @@
           "provider-aggregation",
           "quota-management",
           "security-isolation",
+          "session-persistence",
           "usage-analytics",
           "voice-input",
           "worktree-isolation"
         ],
         "incumbent_health": 54,
-        "challenger_health": 76,
+        "challenger_health": 77,
         "incumbent_setup_score": 41,
         "challenger_setup_score": 32
       }

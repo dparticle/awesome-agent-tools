@@ -12,19 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 322 |
-| Star velocity | 4.9/day (lifetime basis, 66d span) |
+| Stars | 328 |
+| Star velocity | 4.9/day (lifetime basis, 67d span) |
 | Health score | 55/100 |
 | Documentation | 78/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2026-10-08 |
-| Last push | 2026-12-13 (0 days ago) |
-| Analyzed README | 27,161 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory)** — Superseded by rohitg00/agentmemory: covers 100% of capabilities (9/9).
+| Last push | 2026-12-14 (0 days ago) |
+| Analyzed README | 27,303 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -44,7 +42,7 @@
 
 ### Agent runtime
 
-> ClickHouse Loom: memory for coding agents, linked to your code
+> ry server that a team's coding agents share: memory linked to code, a code index, document search, decision records, and run history.
 
 ### MCP support
 
@@ -98,7 +96,7 @@ Score **78/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 50.2 |
+| popularity | 50.3 |
 | momentum | 4.1 |
 | maintenance | 100.0 |
 | documentation | 78.0 |

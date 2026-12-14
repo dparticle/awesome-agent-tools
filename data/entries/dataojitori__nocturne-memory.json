@@ -6,9 +6,9 @@
   "url": "https://github.com/Dataojitori/nocturne_memory",
   "description": "A lightweight, rollbackable, and visual Long-Term Memory Server for MCP Agents. Say goodbye to Vector RAG and amnesia. Empower your AI with persistent, graph-like structured memory across any model, session, or tool. Drop-in replacement for OpenClaw.",
   "homepage": "https://misaligned.top/memory",
-  "stars": 1451,
+  "stars": 1453,
   "forks": 178,
-  "open_issues": 6,
+  "open_issues": 1,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -31,63 +31,66 @@
     "sqlite"
   ],
   "created_at": "2025-12-25T08:45:54Z",
-  "updated_at": "2026-12-13T17:03:11Z",
-  "pushed_at": "2026-11-03T20:01:16Z",
+  "updated_at": "2026-12-14T06:33:29Z",
+  "pushed_at": "2026-12-14T10:59:00Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 353,
-  "days_since_push": 39,
-  "health_score": 49,
+  "age_days": 354,
+  "days_since_push": 0,
+  "health_score": 54,
   "health_components": {
     "popularity": 63.2,
-    "momentum": 0.8,
-    "maintenance": 78.0,
-    "documentation": 66.0,
-    "accessibility": 40.0
+    "momentum": 1.2,
+    "maintenance": 100.0,
+    "documentation": 74.0,
+    "accessibility": 34.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 5,
+    "stars_gained": 7,
     "days_span": 5,
-    "stars_per_day": 1.0,
-    "lifetime_stars_per_day": 4.11,
+    "stars_per_day": 1.4,
+    "lifetime_stars_per_day": 4.1,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "Dataojitori/nocturne_memory",
-    "readme_chars": 22876,
+    "readme_chars": 38429,
     "capabilities": [
-      "remote-control",
-      "worktree-isolation",
-      "session-persistence",
+      "parallel-execution",
+      "model-routing",
       "memory-context",
+      "skills-plugins",
       "mcp-support",
-      "notifications",
+      "security-isolation",
+      "gui-desktop",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "remote-control": "",
-      "worktree-isolation": "Gemini CLI / OpenAI Codex / Cursor / OpenClaw / Antigravity / GitHub Copilot，以及任何支持 stdio 或 SSE 传输的 MCP 客户端。",
-      "session-persistence": "",
-      "memory-context": "Brain Cleanup — 系统为每次 AI 操作自动创建版本备份。",
+      "parallel-execution": "t targets local single-agent execution with SQLite, and seamlessly scales to remote multi-device state synchronization via PostgreSQL.",
+      "model-routing": "",
+      "memory-context": "ameter or X-Namespace header (header takes priority):",
+      "skills-plugins": "ted frequency: every 30-50 new memories, or whenever the AI keeps repeating the same mistake.",
       "mcp-support": "# Nocturne Memory: Long-Term Memory Server for MCP Agents",
-      "notifications": "",
+      "security-isolation": "led in requirements.txt):",
+      "gui-desktop": "",
       "cross-agent-support": "Mentions Claude Code, Cline, Codex, Copilot"
     },
     "capability_hits": {
-      "remote-control": 1,
-      "worktree-isolation": 1,
-      "session-persistence": 2,
-      "memory-context": 5,
-      "mcp-support": 27,
-      "notifications": 2,
+      "parallel-execution": 1,
+      "model-routing": 1,
+      "memory-context": 3,
+      "skills-plugins": 1,
+      "mcp-support": 26,
+      "security-isolation": 1,
+      "gui-desktop": 1,
       "cross-agent-support": 7
     },
     "friction": {
       "level": "high",
-      "score": 60,
+      "score": 66,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
@@ -99,23 +102,25 @@
         "npm install/build"
       ],
       "config_signals": [
+        "environment variables",
         "config.json/yaml/toml",
         "API token/secret",
         "database dependency",
+        "database migration",
         "server/reverse-proxy setup"
       ],
       "friendliness_signals": [
-        "Chinese: beginner/one-click framing"
+        "one-click setup"
       ],
       "platforms": [
         "Windows",
         "Linux",
         "Web"
       ],
-      "note_en": "Involved setup. install via pip install; needs docker compose up, git clone (build from source); configure config.json/yaml/toml, API token/secret; Chinese: beginner/one-click framing",
-      "note_zh": "配置较重。可通过 pip install 安装；需要 docker compose up、git clone (build from source)；需配置 config.json/yaml/toml、API token/secret；Chinese: beginner/one-click framing"
+      "note_en": "Involved setup. install via pip install; needs docker compose up, git clone (build from source); configure environment variables, config.json/yaml/toml; one-click setup",
+      "note_zh": "配置较重。可通过 pip install 安装；需要 docker compose up、git clone (build from source)；需配置 environment variables、config.json/yaml/toml；one-click setup"
     },
-    "doc_score": 66,
+    "doc_score": 74,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -123,9 +128,10 @@
       "has a quick-start section",
       "documents installation",
       "documents configuration",
+      "has troubleshooting/FAQ",
       "mentions licensing",
-      "has a table of contents",
       "links to dedicated docs",
+      "reports benchmarks",
       "explains architecture",
       "long, detailed README"
     ],
@@ -138,7 +144,7 @@
       "Copilot",
       "Cline / Roo"
     ],
-    "summary_en": "English Version | 后端测试说明",
+    "summary_en": "中文版 | Backend Testing Guide (CN)",
     "summary_zh": "",
     "install_hint": "pip install -r backend/requirements.txt",
     "source": "raw:HEAD/README.md",
@@ -148,25 +154,32 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.568
+      "external_link_ratio": 0.338
     },
     "highlights": [
+      "When an MCP client (Cursor, Claude, etc.) connects to Nocturne Memory, the system automatically detects any pending migration scripts.",
+      "Set an API Token (click Generate to create one automatically)",
+      "For SQLite users, the system automatically backs up your database file before applying migrations (e.g., yourdb.db.20260303143000.bak).",
+      "Review & Audit — Every AI modification generates a snapshot."
+    ],
+    "summary_zh_native": "English Version | 后端测试说明",
+    "highlights_zh": [
       "Valid Domains：AI 可以创建记忆的命名空间（默认：core, writer, game, notes, narrative）。",
       "Boot URIs：system://boot 启动时自动载入的记忆——你的 AI 的\"灵魂锚点\"。",
       "使用命名空间时，可为每个 Agent 指定独立的启动记忆。",
       "设置 API Token（点 Generate 自动生成）"
     ],
-    "summary_zh_native": "",
-    "highlights_zh": [],
-    "chinese_readme": ""
+    "chinese_readme": "README.zh-CN.md"
   },
   "discovery": {
     "source": "search",
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:07:08+00:00",
+  "fetched_at": "2026-12-14T20:54:33+00:00",
   "categories": [
+    "failover",
+    "gateways",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",

@@ -2,7 +2,7 @@
 
 # vstorm-co/agenticos
 
-> Build, run and govern agents on your own servers and models: shared chat, RAG, skills, a real browser, MCP, budgets, approvals and an audit trail.
+> Run agents on your own servers to check invoices, draft replies and prepare quotes using your tools and files.
 
 [Repository](https://github.com/vstorm-co/agenticos) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,028 |
-| Star velocity | 7.2/day (history basis, 5d span) |
-| Health score | 61/100 |
+| Stars | 1,033 |
+| Star velocity | 6.0/day (history basis, 5d span) |
+| Health score | 60/100 |
 | Documentation | 68/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2026-07-31 |
-| Last push | 2026-12-13 (0 days ago) |
-| Analyzed README | 53,989 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-14 (0 days ago) |
+| Analyzed README | 53,485 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,7 +32,7 @@
 
 ### Multi-agent orchestration
 
-> s, 3D scenes), image generation (OpenAI or Google), speech (OpenAI, ElevenLabs or Google), video clips (Google, BytePlus, xAI or Alibaba), command watches, Tables, Workflows and apps.
+> d overnight, how much they spent and which decisions are waiting for you.
 
 ### Model / provider routing
 
@@ -42,9 +42,17 @@
 
 > iption: ChatGPT, through Codex, after one sign-in.
 
+### Quota sharing / splitting
+
+> to sign in or point to a part of the page and leave a comment.
+
+### Billing & metering
+
+> AgenticOS is an open-source AI agent platform for your whole company.
+
 ### Memory & context
 
-> Open-source, self-hosted AI agent platform for your company's AI teammates.
+> the margin, a colleague approves the terms and another agent builds a quote calculator.
 
 ### Skills & plugins
 
@@ -56,15 +64,15 @@
 
 ### MCP support
 
-> Open-source, self-hosted AI agent platform for your company's AI teammates.
+> e-2.0 &middot; built on Pydantic AI
 
 ### Security & isolation
 
-> self-hosted AI agent platform for your company's AI teammates.
+> ted AgenticOS, your team can build and share agents in the browser, search company documents with RAG and connect business tools through MCP.
 
 ### Self-hostable
 
-> Open-source, self-hosted AI agent platform for your company's AI teammates.
+> plies the conversation surface; recommendations and cart actions still need your catalog, tool integration and permission checks.
 
 ### GUI / desktop app
 
@@ -112,8 +120,8 @@ Score **68/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 60.2 |
-| momentum | 6.0 |
+| popularity | 60.3 |
+| momentum | 5.0 |
 | maintenance | 100.0 |
 | documentation | 68.0 |
 | accessibility | 96.0 |

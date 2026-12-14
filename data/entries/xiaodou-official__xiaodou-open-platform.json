@@ -6,7 +6,7 @@
   "url": "https://github.com/xiaodou-official/xiaodou-open-platform",
   "description": "个人支付接口：小豆支付开放平台——个人支付接口无需营业执照，身份证+银行卡即可接入支付宝、微信支付接口；兼容易支付协议插件零代码迁移，支持聚合收款与分账，已兼容 Sub2API、New API（源码级核对）。RSA2 签名、webhook 验签、持牌机构清算、次日中午前到账。China individual payment API: Alipay + WeChat Pay.",
   "homepage": "https://xdfair.cn/",
-  "stars": 835,
+  "stars": 837,
   "forks": 11,
   "open_issues": 1,
   "language": "",
@@ -34,33 +34,33 @@
     "wechat-pay"
   ],
   "created_at": "2026-09-27T12:05:21Z",
-  "updated_at": "2026-12-12T15:13:05Z",
-  "pushed_at": "2026-12-12T10:14:36Z",
+  "updated_at": "2026-12-14T15:33:03Z",
+  "pushed_at": "2026-12-14T14:00:24Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 77,
-  "days_since_push": 1,
+  "age_days": 78,
+  "days_since_push": 0,
   "health_score": 54,
   "health_components": {
-    "popularity": 58.4,
-    "momentum": 0.7,
+    "popularity": 58.5,
+    "momentum": 1.0,
     "maintenance": 100.0,
     "documentation": 59.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 4,
+    "stars_gained": 6,
     "days_span": 5,
-    "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 10.84,
+    "stars_per_day": 1.2,
+    "lifetime_stars_per_day": 10.73,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "xiaodou-official/xiaodou-open-platform",
-    "readme_chars": 19422,
+    "readme_chars": 19549,
     "capabilities": [
       "quota-management",
       "worktree-isolation",
@@ -135,7 +135,7 @@
       "signals": [
         "Chinese: directory framing"
       ],
-      "external_link_ratio": 0.309
+      "external_link_ratio": 0.307
     },
     "highlights": [
       "费率公开：平台服务费 1.5%～2.8%（商家实收 98.5%～97.2%；存量商户按其冻结费率），手续费 0.01 元起。",
@@ -152,11 +152,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:07:25+00:00",
+  "fetched_at": "2026-12-14T20:54:51+00:00",
   "categories": [
     "billing",
     "billing-2",
-    "notifications"
+    "isolation"
   ],
   "primary_category": "billing-2",
   "lifecycle": {

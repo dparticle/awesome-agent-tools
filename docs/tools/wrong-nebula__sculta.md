@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 22,981 |
-| Star velocity | 1880.4/day (history basis, 5d span) |
-| Health score | 81/100 |
-| Documentation | 61/100 |
+| Stars | 26,006 |
+| Star velocity | 2130.8/day (history basis, 5d span) |
+| Health score | 86/100 |
+| Documentation | 62/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | GPL-3.0 |
 | Language | Rust |
 | Created | 2026-12-02 |
-| Last push | 2026-12-13 (0 days ago) |
-| Analyzed README | 22,320 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-14 (0 days ago) |
+| Analyzed README | 23,315 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -40,20 +40,22 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🔴 Involved (friction score 75/100)
+- **Difficulty:** 🟡 Some setup (friction score 40/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `npx -y sculta-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'`
+
+**Signals that make it easy:** curl | sh installer, PowerShell irm | iex installer
 
 **Signals that add work:** git clone (build from source), npm install/build, cargo build
 
 **Configuration required:** API token/secret
 
-*Involved setup. needs git clone (build from source), npm install/build; configure API token/secret*
+*Some setup. install via curl | sh installer, PowerShell irm | iex installer; needs git clone (build from source), npm install/build; configure API token/secret*
 
 ## Documentation quality
 
-Score **61/100**, based on these detected signals:
+Score **62/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -71,11 +73,11 @@ Score **61/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 87.2 |
+| popularity | 88.3 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 61.0 |
-| accessibility | 25.0 |
+| documentation | 62.0 |
+| accessibility | 60.0 |
 
 ---
 

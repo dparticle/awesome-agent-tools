@@ -2,7 +2,7 @@
 
 # rohitg00/agentmemory
 
-> Persistent memory across coding sessions and agents.
+> Save a decision in Claude Code and recall it in Codex.
 
 [Repository](https://github.com/rohitg00/agentmemory) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 30,910 |
-| Star velocity | 17.4/day (history basis, 5d span) |
+| Stars | 30,927 |
+| Star velocity | 16.8/day (history basis, 5d span) |
 | Health score | 67/100 |
 | Documentation | 73/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-02-25 |
-| Last push | 2026-12-13 (0 days ago) |
-| Analyzed README | 112,799 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-14 (0 days ago) |
+| Analyzed README | 115,159 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -58,7 +58,7 @@
 
 ### MCP support
 
-> Persistent memory across coding sessions and agents.
+> ting sandboxes keep the kits they were created with.
 
 ### Security & isolation
 
@@ -118,7 +118,7 @@ Score **73/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 89.8 |
-| momentum | 14.5 |
+| momentum | 14.0 |
 | maintenance | 100.0 |
 | documentation | 73.0 |
 | accessibility | 59.0 |

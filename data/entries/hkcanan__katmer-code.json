@@ -29,8 +29,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 266,
-  "days_since_push": 89,
+  "age_days": 267,
+  "days_since_push": 90,
   "health_score": 46,
   "health_components": {
     "popularity": 53.6,
@@ -150,11 +150,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:07:43+00:00",
+  "fetched_at": "2026-12-14T20:55:12+00:00",
   "categories": [
-    "sessions-memory"
+    "parallelism"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

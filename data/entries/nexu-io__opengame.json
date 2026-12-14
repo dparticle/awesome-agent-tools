@@ -6,9 +6,9 @@
   "url": "https://github.com/nexu-io/opengame",
   "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
   "homepage": "",
-  "stars": 6824,
-  "forks": 1028,
-  "open_issues": 166,
+  "stars": 6903,
+  "forks": 1035,
+  "open_issues": 169,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,54 +34,57 @@
     "wechat-minigame"
   ],
   "created_at": "2026-11-25T10:35:45Z",
-  "updated_at": "2026-12-13T18:25:24Z",
-  "pushed_at": "2026-12-13T14:52:04Z",
+  "updated_at": "2026-12-14T20:23:23Z",
+  "pushed_at": "2026-12-14T18:57:19Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 18,
+  "age_days": 19,
   "days_since_push": 0,
-  "health_score": 85,
+  "health_score": 79,
   "health_components": {
-    "popularity": 76.7,
-    "momentum": 100.0,
+    "popularity": 76.8,
+    "momentum": 75.2,
     "maintenance": 100.0,
     "documentation": 64.0,
     "accessibility": 77.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 604,
+    "stars_gained": 451,
     "days_span": 5,
-    "stars_per_day": 120.8,
-    "lifetime_stars_per_day": 379.11,
+    "stars_per_day": 90.2,
+    "lifetime_stars_per_day": 363.32,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "nexu-io/opengame",
-    "readme_chars": 48792,
+    "readme_chars": 49427,
     "capabilities": [
       "model-routing",
       "billing-metering",
       "agent-runtime",
       "mcp-support",
+      "self-hosted",
       "gui-desktop",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "model-routing": "gshu, Telegram, and itch.io) or export 9:16 Playable Ads for 9 ad networks (AppLovin, Google Ads, Unity, Meta, TikTok / Pangle, Mintegral, Moloco, Liftoff & MRAID).",
+      "model-routing": "eepSeek, or pushing AAA-grade 3D & shader ambition with Claude Fable 5.2, Opus, Codex, and Gemini.",
       "billing-metering": "scrapers to deliver three final parcels in 90 seconds.",
-      "agent-runtime": "",
+      "agent-runtime": "or API-key setup required — open https://apps.open-design.ai to create, remix, playtest, and publish games and media directly with the hosted Super Agent in your browser.",
       "mcp-support": "The First Super Game Agent — Ship Your First $100K Game",
+      "self-hosted": "ttps://apps.open-design.ai to create, remix, playtest, and publish games and media directly with the hosted Super Agent in your browser.",
       "gui-desktop": "",
       "cross-agent-support": "Mentions Claude Code, Codex, Crush, Cursor"
     },
     "capability_hits": {
-      "model-routing": 3,
+      "model-routing": 2,
       "billing-metering": 1,
-      "agent-runtime": 1,
+      "agent-runtime": 2,
       "mcp-support": 16,
+      "self-hosted": 1,
       "gui-desktop": 1,
       "cross-agent-support": 5
     },
@@ -141,7 +144,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.389
+      "external_link_ratio": 0.425
     },
     "highlights": [
       "Automated Gameplay Trailer (openmotion_game_trailer) — Records three real 5-second headless gameplay clips at 1280×720 (or 720×1280 for portrait games), composes an editable ~19-second titl…",
@@ -163,17 +166,82 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:06:18+00:00",
+  "fetched_at": "2026-12-14T20:53:41+00:00",
   "categories": [
-    "billing-2",
-    "desktop-ui"
+    "desktop-ui-2",
+    "teams-self-hosting"
   ],
-  "primary_category": "billing-2",
+  "primary_category": "teams-self-hosting",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (7/7).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (7/7)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "nexu-io/opengame",
+      "challenger": "cheaper-inference/omniroute",
+      "incumbent_name": "nexu-io/opengame",
+      "challenger_name": "cheaper-inference/OmniRoute",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "billing-metering",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "model-routing",
+        "self-hosted"
+      ],
+      "star_ratio": 13.629,
+      "momentum_ratio": 1.991,
+      "setup_delta": 9,
+      "dominance": 0.841,
+      "reasons": [
+        "covers 100% of capabilities (7/7)",
+        "13.63x the stars (94,084 vs 6,903)",
+        "1.99x the star velocity (179.6/day vs 90.2/day)",
+        "slightly heavier setup (+9 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "model-routing",
+          "self-hosted"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 79,
+        "challenger_health": 93,
+        "incumbent_setup_score": 23,
+        "challenger_setup_score": 32
+      }
+    }
   }
 }

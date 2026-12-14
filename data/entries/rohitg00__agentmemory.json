@@ -6,8 +6,8 @@
   "url": "https://github.com/rohitg00/agentmemory",
   "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
   "homepage": "https://www.agent-memory.dev",
-  "stars": 30910,
-  "forks": 2767,
+  "stars": 30927,
+  "forks": 2765,
   "open_issues": 374,
   "language": "TypeScript",
   "license": "Apache-2.0",
@@ -31,33 +31,33 @@
     "pi"
   ],
   "created_at": "2026-02-25T07:32:52Z",
-  "updated_at": "2026-12-13T16:40:48Z",
-  "pushed_at": "2026-12-13T14:04:46Z",
+  "updated_at": "2026-12-14T20:11:28Z",
+  "pushed_at": "2026-12-14T19:18:59Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 291,
+  "age_days": 292,
   "days_since_push": 0,
   "health_score": 67,
   "health_components": {
     "popularity": 89.8,
-    "momentum": 14.5,
+    "momentum": 14.0,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 59.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 87,
+    "stars_gained": 84,
     "days_span": 5,
-    "stars_per_day": 17.4,
-    "lifetime_stars_per_day": 106.22,
+    "stars_per_day": 16.8,
+    "lifetime_stars_per_day": 105.91,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "rohitg00/agentmemory",
-    "readme_chars": 112799,
+    "readme_chars": 115159,
     "capabilities": [
       "quota-management",
       "multi-agent-orchestration",
@@ -86,7 +86,7 @@
       "memory-context": "Auto-forget checks contradictions only between memories with the same agent scope, excluding pairs with different explicit projects; an unscoped project can still be compared with a scoped one.",
       "skills-plugins": "Memory is listed in the OpenAI plugin directory.",
       "agent-runtime": "hit in default keyless mode through BM25.",
-      "mcp-support": "Persistent memory across coding sessions and agents.",
+      "mcp-support": "ting sandboxes keep the kits they were created with.",
       "security-isolation": "",
       "self-hosted": "d is deleted when the sandbox is removed.",
       "team-collaboration": "",
@@ -104,7 +104,7 @@
       "memory-context": 4,
       "skills-plugins": 3,
       "agent-runtime": 1,
-      "mcp-support": 74,
+      "mcp-support": 72,
       "security-isolation": 1,
       "self-hosted": 3,
       "team-collaboration": 1,
@@ -177,7 +177,7 @@
       "Goose",
       "Droid"
     ],
-    "summary_en": "Persistent memory across coding sessions and agents.",
+    "summary_en": "Save a decision in Claude Code and recall it in Codex.",
     "summary_zh": "",
     "install_hint": "npx -y @agentmemory/agentmemory@latest",
     "source": "raw:HEAD/README.md",
@@ -185,7 +185,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.23
+      "external_link_ratio": 0.234
     },
     "highlights": [
       "It uses the bearer secret and the Origin check of the REST API.",
@@ -201,9 +201,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:06:46+00:00",
+  "fetched_at": "2026-12-14T20:54:10+00:00",
   "categories": [
-    "notifications",
+    "gateways",
     "sessions-memory",
     "teams-self-hosting"
   ],

@@ -7,8 +7,8 @@
   "description": "Not static workflows. Live agent scheduling. Open-source scheduler, MCP server, and skill for Claude Code, Codex, Cursor, Grok & more — route by live quota, guard file scope, cross-review diffs, and approve from your phone.",
   "homepage": "https://nexting.ai",
   "stars": 2472,
-  "forks": 92,
-  "open_issues": 5,
+  "forks": 126,
+  "open_issues": 11,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "windows"
   ],
   "created_at": "2026-03-10T08:15:23Z",
-  "updated_at": "2026-12-13T01:33:13Z",
-  "pushed_at": "2026-12-13T12:01:22Z",
+  "updated_at": "2026-12-14T05:27:20Z",
+  "pushed_at": "2026-12-14T11:50:38Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 278,
+  "age_days": 279,
   "days_since_push": 0,
   "health_score": 57,
   "health_components": {
@@ -52,58 +52,46 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 2472,
-    "days_span": 278,
-    "stars_per_day": 8.89,
-    "lifetime_stars_per_day": 8.89,
+    "days_span": 279,
+    "stars_per_day": 8.86,
+    "lifetime_stars_per_day": 8.86,
     "basis": "lifetime",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "Nexting-ai/nexting",
-    "readme_chars": 8686,
+    "readme_chars": 8249,
     "capabilities": [
       "quota-management",
       "remote-control",
       "mobile-access",
-      "multi-agent-orchestration",
       "model-routing",
-      "billing-metering",
       "skills-plugins",
-      "agent-runtime",
       "mcp-support",
       "security-isolation",
       "self-hosted",
-      "voice-input",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "quota-management": "",
+      "quota-management": "an the installer, remove its managed files and registrations with this command.",
       "remote-control": "",
       "mobile-access": "",
-      "multi-agent-orchestration": "## Official apps & hardware Everything a single developer needs to schedule and supervise agents on their own computer is MIT-licensed here.",
       "model-routing": "re availability, remaining quota and performance on similar tasks.",
-      "billing-metering": "eloper needs to schedule and supervise agents on their own computer is MIT-licensed here.",
-      "skills-plugins": "t, Orca, T3 Code, and Autoloop, see How it differs.",
-      "agent-runtime": "",
-      "mcp-support": ". For how Nexting compares with agent-cast, Orca, T3 Code, and Autoloop, see How it differs.",
-      "security-isolation": "works · Benchmarks · Task plans · Local control",
+      "skills-plugins": "h your existing CLI logins.",
+      "mcp-support": "ent — Talk to your agent without taking out your phone.",
+      "security-isolation": "adapters packages/bridge/ Native CLI & ACP agent adapters and local supervisor daemon",
       "self-hosted": "ages/bridge/ Native CLI & ACP agent adapters and local supervisor daemon",
-      "voice-input": "ule and supervise agents on their own computer is MIT-licensed here.",
       "cross-agent-support": "Mentions Claude Code, Codex, Cursor, OpenCode"
     },
     "capability_hits": {
       "quota-management": 1,
-      "remote-control": 2,
-      "mobile-access": 2,
-      "multi-agent-orchestration": 2,
+      "remote-control": 1,
+      "mobile-access": 1,
       "model-routing": 1,
-      "billing-metering": 1,
       "skills-plugins": 1,
-      "agent-runtime": 1,
       "mcp-support": 1,
       "security-isolation": 1,
       "self-hosted": 1,
-      "voice-input": 1,
       "cross-agent-support": 4
     },
     "friction": {
@@ -159,18 +147,19 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.23
+      "external_link_ratio": 0.242
     },
     "highlights": [
-      "Nexting App (iPhone, Android, Mac, Windows): official signed apps with accounts, managed sync, multi-computer orchestration, and remote control.",
+      "Companion clients · You can build the web and iOS clients.",
+      "Desktop · Verified on macOS. Linux and Windows support is in progress.",
       "Before delegation, compare availability, remaining quota and performance on similar tasks."
     ],
     "summary_zh_native": "开源。赋予 Agent 像你一样调度 Agent 的能力——读懂每个 Agent 的实时上下文，把任务交给最熟悉这项工作的那一个。",
     "highlights_zh": [
-      "离桌心里没底：一个大任务跑 5 到 10 分钟，离开工位就不知道是不是卡在权限确认或改偏了。",
-      "Nexting App（iPhone、Android、Mac、Windows）：官方签名全端应用，开箱即用。",
-      "打通多订阅额度与实战表现：无需额外消耗模型调用，实时汇总本机各家 Agent 的剩余额度、忙碌状态，以及写代码 / 调研 / Review 分开统计的一次通过率与总耗时。",
-      "「让 Codex 用 JavaScript 写一个 slugify 函数，用 node:test 补测试。"
+      "桌面端 · macOS 已验证，Linux 和 Windows 支持仍在完善。",
+      "随身客户端 · Web 和 iOS 版可自行构建，Android 版处于实验阶段。",
+      "硬件与早期生态：devices/（开放硬件设备 SDK）· hardware-opensource/（开源 DIY 语音 PIN）· plugin/（OpenClaw 频道插件）",
+      "Nexting Ring · 开发中 — 不用掏出手机，就能和 Agent 对话。"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -179,11 +168,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-13T19:07:03+00:00",
+  "fetched_at": "2026-12-14T20:54:26+00:00",
   "categories": [
-    "billing",
-    "failover-2",
-    "mobile"
+    "mobile",
+    "security"
   ],
   "primary_category": "mobile",
   "lifecycle": {
