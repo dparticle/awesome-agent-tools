@@ -6,9 +6,9 @@
   "url": "https://github.com/yetone/magpie",
   "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
   "homepage": "https://usemagpie.ai",
-  "stars": 48709,
-  "forks": 4571,
-  "open_issues": 6960,
+  "stars": 49116,
+  "forks": 4610,
+  "open_issues": 7003,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -29,12 +29,12 @@
     "windows"
   ],
   "created_at": "2026-09-23T16:22:35Z",
-  "updated_at": "2026-12-14T20:51:10Z",
-  "pushed_at": "2026-12-14T20:23:01Z",
+  "updated_at": "2026-12-16T00:17:56Z",
+  "pushed_at": "2026-12-16T00:21:05Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 82,
+  "age_days": 83,
   "days_since_push": 0,
   "health_score": 92,
   "health_components": {
@@ -46,16 +46,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1493,
+    "stars_gained": 1212,
     "days_span": 5,
-    "stars_per_day": 298.6,
-    "lifetime_stars_per_day": 594.01,
+    "stars_per_day": 242.4,
+    "lifetime_stars_per_day": 591.76,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "yetone/magpie",
-    "readme_chars": 26440,
+    "readme_chars": 26456,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -157,9 +157,9 @@
     "summary_zh_native": "Claude Code 用你的 ChatGPT Pro，Codex 用你的 Claude Max，Claude Desktop 用你的 GLM Coding Plan。",
     "highlights_zh": [
       "任何模型都能联网搜索：不能搜索的模型由 magpie 代为搜索，用能搜索的 provider 或搜索 API（Tavily、Brave、Exa、Firecrawl、You.com、DeepSeek、Ollama、火山引擎豆包搜索、腾讯云元宝搜索、TinyFish、Jina、Context.dev、SearXNG），按你拖好的顺序调用，每个都能单独关闭而不删除密钥。",
-      "GitHub Copilot、Gemini（Code Assist）、Antigravity（经你自己的 agy CLI）、Grok（SuperGrok） 等等",
       "WSL：在 Windows 上，WSL 发行版里的 Agent 一样能配置，会话也一样统计。",
-      "买过的套餐汇成一池：你登录着的 Claude、ChatGPT、Copilot、Gemini、Grok 订阅，按 key 卖的 Coding Plan（GLM、Kimi Code、火山方舟、百炼、阶跃星辰），按量付费的 key 和本地模型。"
+      "买过的套餐汇成一池：你登录着的 Claude、ChatGPT、Copilot、Gemini、Grok 订阅，按 key 卖的 Coding Plan（GLM、Kimi Code、火山方舟、百炼、阶跃星辰），按量付费的 key 和本地模型。",
+      "GitHub Copilot、Gemini（Code Assist）、Antigravity（经你自己的 agy CLI）、Grok（SuperGrok） 等等"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -168,11 +168,10 @@
     "seed_reason": "One place for every agent's model; pools accounts and reroutes models.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-14T20:53:17+00:00",
+  "fetched_at": "2026-12-16T00:23:19+00:00",
   "categories": [
     "billing",
-    "gateways",
-    "sharing"
+    "gateways-sharing"
   ],
   "primary_category": "billing",
   "lifecycle": {

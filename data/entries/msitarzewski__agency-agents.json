@@ -6,20 +6,20 @@
   "url": "https://github.com/msitarzewski/agency-agents",
   "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
   "homepage": "",
-  "stars": 175484,
-  "forks": 28695,
-  "open_issues": 295,
+  "stars": 176003,
+  "forks": 28763,
+  "open_issues": 297,
   "language": "Shell",
   "license": "MIT",
   "topics": [],
   "created_at": "2025-10-13T12:12:29Z",
-  "updated_at": "2026-12-14T20:48:41Z",
+  "updated_at": "2026-12-16T00:20:32Z",
   "pushed_at": "2026-12-03T17:06:38Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 427,
-  "days_since_push": 11,
+  "age_days": 428,
+  "days_since_push": 12,
   "health_score": 96,
   "health_components": {
     "popularity": 100.0,
@@ -30,10 +30,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1629,
+    "stars_gained": 1777,
     "days_span": 5,
-    "stars_per_day": 325.8,
-    "lifetime_stars_per_day": 410.97,
+    "stars_per_day": 355.4,
+    "lifetime_stars_per_day": 411.22,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -180,11 +180,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:53:51+00:00",
+  "fetched_at": "2026-12-16T00:23:47+00:00",
   "categories": [
-    "failover",
-    "mobile",
-    "notifications"
+    "billing",
+    "desktop-ui-2",
+    "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {

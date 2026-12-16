@@ -6,8 +6,8 @@
   "url": "https://github.com/AhmadHassan-BTed/Jantt",
   "description": "Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, dependencies, and budgets offline or in free cloud rooms, import/export MS Project and P6, or embed in React, Vue, Svelte, Python, and MCP.",
   "homepage": "https://ahmadhassan-bted.github.io/Jantt/",
-  "stars": 6232,
-  "forks": 31,
+  "stars": 6227,
+  "forks": 32,
   "open_issues": 3,
   "language": "TypeScript",
   "license": "MIT",
@@ -34,29 +34,29 @@
     "typescript"
   ],
   "created_at": "2026-08-28T07:32:35Z",
-  "updated_at": "2026-12-14T10:26:26Z",
+  "updated_at": "2026-12-15T23:02:24Z",
   "pushed_at": "2026-12-13T23:15:48Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 108,
-  "days_since_push": 0,
-  "health_score": 63,
+  "age_days": 109,
+  "days_since_push": 2,
+  "health_score": 74,
   "health_components": {
     "popularity": 75.9,
-    "momentum": 0.0,
+    "momentum": 47.6,
     "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 87.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 0,
-    "days_span": 5,
-    "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 57.7,
-    "basis": "history",
-    "is_fast_riser": false
+    "stars_gained": 6227,
+    "days_span": 109,
+    "stars_per_day": 57.13,
+    "lifetime_stars_per_day": 57.13,
+    "basis": "lifetime",
+    "is_fast_riser": true
   },
   "analysis": {
     "full_name": "AhmadHassan-BTed/Jantt",
@@ -164,9 +164,8 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:53:42+00:00",
+  "fetched_at": "2026-12-16T00:23:40+00:00",
   "categories": [
-    "desktop-ui-2",
     "mobile"
   ],
   "primary_category": "mobile",
@@ -193,14 +192,14 @@
         "model-routing",
         "team-collaboration"
       ],
-      "star_ratio": 6.112,
-      "momentum_ratio": 1849.2,
+      "star_ratio": 6.123,
+      "momentum_ratio": 1.616,
       "setup_delta": 10,
-      "dominance": 0.95,
+      "dominance": 0.81,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "6.11x the stars (38,093 vs 6,232)",
-        "1849.20x the star velocity (92.5/day vs 0.0/day)",
+        "6.12x the stars (38,128 vs 6,227)",
+        "1.62x the star velocity (92.3/day vs 57.1/day)",
         "slightly heavier setup (+10 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -233,7 +232,7 @@
           "voice-input",
           "worktree-isolation"
         ],
-        "incumbent_health": 63,
+        "incumbent_health": 74,
         "challenger_health": 86,
         "incumbent_setup_score": 13,
         "challenger_setup_score": 23

@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "full_name": "GoogleCloudPlatform/knowledge-compiler",
+  "name": "knowledge-compiler",
+  "owner": "GoogleCloudPlatform",
+  "url": "https://github.com/GoogleCloudPlatform/knowledge-compiler",
+  "description": "Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats into an OKF v0.3 Markdown wiki and 3D WebGL graph.",
+  "homepage": "https://googlecloudplatform.github.io/knowledge-compiler/",
+  "stars": 312,
+  "forks": 22,
+  "open_issues": 0,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "agent-memory",
+    "agent-skills",
+    "ai-agents",
+    "antigravity",
+    "gemini-cli",
+    "knowledge-base",
+    "knowledge-graph",
+    "llm-wiki",
+    "markdown",
+    "obsidian",
+    "okf",
+    "open-knowledge-format",
+    "python",
+    "webgl",
+    "wikiskill"
+  ],
+  "created_at": "2026-11-04T15:45:40Z",
+  "updated_at": "2026-12-15T23:33:26Z",
+  "pushed_at": "2026-12-11T21:02:02Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 41,
+  "days_since_push": 4,
+  "health_score": 56,
+  "health_components": {
+    "popularity": 49.9,
+    "momentum": 6.3,
+    "maintenance": 100.0,
+    "documentation": 72.0,
+    "accessibility": 73.0
+  },
+  "tier": "notable",
+  "momentum": {
+    "stars_gained": 312,
+    "days_span": 41,
+    "stars_per_day": 7.61,
+    "lifetime_stars_per_day": 7.61,
+    "basis": "lifetime",
+    "is_fast_riser": true
+  },
+  "analysis": {
+    "full_name": "GoogleCloudPlatform/knowledge-compiler",
+    "readme_chars": 37673,
+    "capabilities": [
+      "worktree-isolation",
+      "api-gateway",
+      "memory-context",
+      "skills-plugins",
+      "agent-runtime",
+      "mcp-support",
+      "self-hosted",
+      "gui-desktop",
+      "notifications",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "worktree-isolation": "t detection (stalesyntheses, --strict-drift), plain-text unlinked mention scanning (--mentions), two-phase CAS entity/concept deduplication (--dedup-manifest / --apply-manifest), one-command isolated worktree pattern PR…",
+      "api-gateway": "torial.md, terraform/outputs.tf, README.md): Bootstraps Artifact Registry via Terraform before regional gcloud builds submit, documents fresh-project Cloud Build SA IAM grants and gcloud run services proxy for zero-toke…",
+      "memory-context": "for users who explicitly back their vault with a Git origin remote (with OKF-aware union rebasing for log.md and index.md).",
+      "skills-plugins": "ed) and Git on Windows, macOS, or Linux.",
+      "agent-runtime": "ne, and Antigravity can also read PDFs natively.",
+      "mcp-support": "nest lexical abstention caveats (20% lexical vs.",
+      "self-hosted": "- **Opt-In Tenant-Isolated Cloud Run MCP Server & Terraform Deployment (deploy/cloudrun-mcp/)**: Adds a self-hosted **Model Context Protocol (2025-06-18)** Streamable HTTP server (POST /mcp, GET /graph, GET /healthz) ba…",
+      "gui-desktop": "- Cross-Platform Opt-In Hooks & 1-Command Antigravity Quick Start (hooks.json, README.md, docs/index.html, skills/ingest/SKILL.md): Adds cmd.exe/sh Python fallback chains (python3 py -3 python with -X utf8 -B), promotes…",
+      "notifications": "MCP Apps Bridge & Host Light/Dark Theming (scripts/vault_graph.py, deploy/cloudrun-mcp/mcp_server.py): Upgrades ui://knowledge-compiler/graph-explorer to a two-way SEP-1865 MCP App (ui/initialize, ui/notifications/size-…",
+      "cross-agent-support": "Mentions Claude Code, Codex, Cursor, Gemini CLI"
+    },
+    "capability_hits": {
+      "worktree-isolation": 1,
+      "api-gateway": 1,
+      "memory-context": 2,
+      "skills-plugins": 1,
+      "agent-runtime": 4,
+      "mcp-support": 44,
+      "self-hosted": 2,
+      "gui-desktop": 1,
+      "notifications": 3,
+      "cross-agent-support": 4
+    },
+    "friction": {
+      "level": "low",
+      "score": 27,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
+      "easy_signals": [
+        "pip install",
+        "native installer / package"
+      ],
+      "hard_signals": [
+        "git clone (build from source)"
+      ],
+      "config_signals": [
+        "OAuth login flow",
+        "database migration",
+        "server/reverse-proxy setup"
+      ],
+      "friendliness_signals": [
+        "one-click setup"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "note_en": "Easy. install via pip install, native installer / package; needs git clone (build from source); configure OAuth login flow, database migration; one-click setup",
+      "note_zh": "较易上手。可通过 pip install、native installer / package 安装；需要 git clone (build from source)；需配置 OAuth login flow、database migration；one-click setup"
+    },
+    "doc_score": 72,
+    "doc_signals": [
+      "contains code blocks",
+      "contains screenshots/diagrams",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "documents configuration",
+      "has troubleshooting/FAQ",
+      "has contribution guidance",
+      "mentions licensing",
+      "reports benchmarks",
+      "explains architecture",
+      "long, detailed README"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Gemini CLI",
+      "Cursor"
+    ],
+    "summary_en": "Turn slide decks, PDFs, Office docs, and long working sessions into a clean, local-first Markdown library ( OKF v0.3 ) with a built-in 60 FPS 3D WebGL graph viewer.",
+    "summary_zh": "",
+    "install_hint": "",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.159
+    },
+    "highlights": [
+      "Path Resolution, superseded_by Edges, team: Actors & Attested Computation (§5.4, §6.2, §7, §10.2–§10.3): Supports relative vs leading-/ bundle-root path resolution with automatic v0.2 fallb…",
+      "Verification Currency & Fail-Closed Staleness (§5.3, §5.5, §11.2): derivetrusttier() ignores verifications older than generated.at (staleverificationnotes tracked in vault-lint --json), unp…",
+      "1 Interactive Sidecar (sidecars/vault_graph): Local loopback 2D/3D WebGL Knowledge Graph server (127.0.0.1:8765).",
+      "Root Bundle Metadata & Reserved Files (§8, §9): Fresh vaults emit okf_version: \"0.3\" with title/description in root index.md and frontmatter-free log.md using newest-first ## YYYY-MM-DD dat…"
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-16T00:25:13+00:00",
+  "categories": [
+    "desktop-ui",
+    "desktop-ui-2",
+    "gateways-sharing"
+  ],
+  "primary_category": "gateways-sharing",
+  "lifecycle": {
+    "state": "superseded",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (10/10).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (10/10)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "googlecloudplatform/knowledge-compiler",
+      "challenger": "cheaper-inference/omniroute",
+      "incumbent_name": "GoogleCloudPlatform/knowledge-compiler",
+      "challenger_name": "cheaper-inference/OmniRoute",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "api-gateway",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "memory-context",
+        "notifications",
+        "self-hosted",
+        "skills-plugins",
+        "worktree-isolation"
+      ],
+      "star_ratio": 302.215,
+      "momentum_ratio": 19.79,
+      "setup_delta": 5,
+      "dominance": 0.975,
+      "reasons": [
+        "covers 100% of capabilities (10/10)",
+        "302.21x the stars (94,291 vs 312)",
+        "19.79x the star velocity (150.6/day vs 7.6/day)",
+        "slightly heavier setup (+5 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "notifications",
+          "self-hosted",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 56,
+        "challenger_health": 93,
+        "incumbent_setup_score": 27,
+        "challenger_setup_score": 32
+      }
+    }
+  }
+}

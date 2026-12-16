@@ -6,8 +6,8 @@
   "url": "https://github.com/alirezarezvani/claude-code-tresor",
   "description": "A world-class collection of Claude Code utilities: autonomous skills, expert agents, slash commands, and prompts that supercharge your development workflow",
   "homepage": "https://alirezarezvani.com",
-  "stars": 792,
-  "forks": 167,
+  "stars": 791,
+  "forks": 166,
   "open_issues": 5,
   "language": "Shell",
   "license": "MIT",
@@ -21,26 +21,26 @@
     "claude-code"
   ],
   "created_at": "2025-09-16T09:35:02Z",
-  "updated_at": "2026-12-13T07:55:56Z",
+  "updated_at": "2026-12-15T09:13:02Z",
   "pushed_at": "2026-11-10T16:18:02Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 454,
-  "days_since_push": 34,
+  "age_days": 455,
+  "days_since_push": 35,
   "health_score": 48,
   "health_components": {
     "popularity": 58.0,
-    "momentum": 0.2,
+    "momentum": 0.0,
     "maintenance": 78.0,
     "documentation": 75.0,
     "accessibility": 31.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 0,
     "days_span": 5,
-    "stars_per_day": 0.2,
+    "stars_per_day": 0.0,
     "lifetime_stars_per_day": 1.74,
     "basis": "history",
     "is_fast_riser": false
@@ -135,9 +135,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:54:52+00:00",
+  "fetched_at": "2026-12-16T00:24:41+00:00",
   "categories": [
-    "desktop-ui"
+    "desktop-ui",
+    "providers"
   ],
   "primary_category": "desktop-ui",
   "lifecycle": {

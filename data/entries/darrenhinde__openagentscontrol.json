@@ -7,7 +7,7 @@
   "description": "AI agent framework for plan-first development workflows with approval-based execution. Multi-language support (TypeScript, Python, Go, Rust) with automatic testing, code review, and validation built for OpenCode",
   "homepage": "",
   "stars": 5000,
-  "forks": 394,
+  "forks": 395,
   "open_issues": 69,
   "language": "TypeScript",
   "license": "MIT",
@@ -28,22 +28,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 486,
-  "days_since_push": 19,
+  "age_days": 488,
+  "days_since_push": 21,
   "health_score": 63,
   "health_components": {
     "popularity": 74.0,
-    "momentum": 0.7,
+    "momentum": 0.3,
     "maintenance": 92.0,
     "documentation": 72.0,
     "accessibility": 100.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 4,
+    "stars_gained": 2,
     "days_span": 5,
-    "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 10.29,
+    "stars_per_day": 0.4,
+    "lifetime_stars_per_day": 10.25,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -130,11 +130,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:54:18+00:00",
+  "fetched_at": "2026-12-16T00:24:11+00:00",
   "categories": [
-    "isolation"
+    "parallelism"
   ],
-  "primary_category": "isolation",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

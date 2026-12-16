@@ -6,7 +6,7 @@
   "url": "https://github.com/deepagent-ltd/deepagent-code",
   "description": "DeepAgent Code: AI coding agent with persistent memory and control plane",
   "homepage": "https://ai.deepagent.ltd/",
-  "stars": 430,
+  "stars": 394,
   "forks": 3,
   "open_issues": 1,
   "language": "TypeScript",
@@ -18,28 +18,28 @@
     "open-source"
   ],
   "created_at": "2026-06-23T12:41:42Z",
-  "updated_at": "2026-12-06T18:47:05Z",
+  "updated_at": "2026-12-15T06:55:33Z",
   "pushed_at": "2026-11-05T11:56:35Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "dev",
-  "age_days": 174,
-  "days_since_push": 39,
+  "age_days": 175,
+  "days_since_push": 40,
   "health_score": 47,
   "health_components": {
-    "popularity": 52.7,
-    "momentum": 0.0,
+    "popularity": 51.9,
+    "momentum": 1.9,
     "maintenance": 78.0,
     "documentation": 49.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
-    "days_span": 5,
-    "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 2.47,
-    "basis": "history",
+    "stars_gained": 394,
+    "days_span": 175,
+    "stars_per_day": 2.25,
+    "lifetime_stars_per_day": 2.25,
+    "basis": "lifetime",
     "is_fast_riser": false
   },
   "analysis": {
@@ -149,7 +149,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:55:17+00:00",
+  "fetched_at": "2026-12-16T00:25:05+00:00",
   "categories": [
     "desktop-ui",
     "desktop-ui-2",

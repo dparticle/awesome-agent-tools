@@ -28,8 +28,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 632,
-  "days_since_push": 1,
+  "age_days": 633,
+  "days_since_push": 2,
   "health_score": 50,
   "health_components": {
     "popularity": 52.6,
@@ -155,10 +155,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:55:18+00:00",
+  "fetched_at": "2026-12-16T00:25:03+00:00",
   "categories": [
     "billing-2",
-    "notifications"
+    "providers-2"
   ],
   "primary_category": "billing-2",
   "lifecycle": {

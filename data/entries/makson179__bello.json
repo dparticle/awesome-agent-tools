@@ -4,7 +4,7 @@
   "name": "Bello",
   "owner": "Makson179",
   "url": "https://github.com/Makson179/Bello",
-  "description": "3x more usage on your coding agent, same quality. Have an multi-agent setup in mind? Bello already supports it. Mix models, run agents in parallel, have them check each other’s work, and reduce unnecessary model calls and noisy tool output. Turn on only what you need.",
+  "description": "3x more usage on your coding agent, same quality. Have a multi-agent setup in mind? Bello already supports it. Mix models, run agents in parallel, have them check each other’s work, and reduce unnecessary model calls and noisy tool output. Turn on only what you need.",
   "homepage": "",
   "stars": 451,
   "forks": 57,
@@ -34,13 +34,13 @@
     "software-engineering"
   ],
   "created_at": "2026-05-24T12:11:37Z",
-  "updated_at": "2026-12-14T07:23:51Z",
+  "updated_at": "2026-12-14T23:55:08Z",
   "pushed_at": "2026-12-12T22:26:34Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 204,
-  "days_since_push": 1,
+  "age_days": 205,
+  "days_since_push": 3,
   "health_score": 52,
   "health_components": {
     "popularity": 53.1,
@@ -52,9 +52,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 8,
+    "days_span": 10,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 2.21,
+    "lifetime_stars_per_day": 2.2,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -142,7 +142,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:55:13+00:00",
+  "fetched_at": "2026-12-16T00:25:00+00:00",
   "categories": [
     "billing",
     "desktop-ui"

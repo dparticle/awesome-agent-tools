@@ -6,36 +6,36 @@
   "url": "https://github.com/Gentleman-Programming/engram",
   "description": "Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI.",
   "homepage": "https://gentlemanprogramming.com/engram/",
-  "stars": 8567,
-  "forks": 848,
-  "open_issues": 83,
+  "stars": 8580,
+  "forks": 849,
+  "open_issues": 90,
   "language": "Go",
   "license": "MIT",
   "topics": [
     "gentle-shell-package"
   ],
   "created_at": "2026-02-16T13:38:41Z",
-  "updated_at": "2026-12-14T16:13:33Z",
+  "updated_at": "2026-12-15T21:15:15Z",
   "pushed_at": "2026-12-13T22:29:43Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 301,
-  "days_since_push": 0,
-  "health_score": 63,
+  "age_days": 302,
+  "days_since_push": 2,
+  "health_score": 62,
   "health_components": {
     "popularity": 78.7,
-    "momentum": 12.7,
+    "momentum": 9.2,
     "maintenance": 100.0,
     "documentation": 63.0,
     "accessibility": 66.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 76,
+    "stars_gained": 55,
     "days_span": 5,
-    "stars_per_day": 15.2,
-    "lifetime_stars_per_day": 28.46,
+    "stars_per_day": 11.0,
+    "lifetime_stars_per_day": 28.41,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -130,16 +130,76 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:54:13+00:00",
+  "fetched_at": "2026-12-16T00:24:07+00:00",
   "categories": [
+    "desktop-ui-2",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "rohitg00/agentmemory",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "gentleman-programming/engram",
+      "challenger": "rohitg00/agentmemory",
+      "incumbent_name": "Gentleman-Programming/engram",
+      "challenger_name": "rohitg00/agentmemory",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "mcp-support",
+        "memory-context",
+        "session-persistence"
+      ],
+      "star_ratio": 3.607,
+      "momentum_ratio": 1.218,
+      "setup_delta": 7,
+      "dominance": 0.79,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "3.61x the stars (30,945 vs 8,580)",
+        "1.22x the star velocity (13.4/day vs 11.0/day)",
+        "slightly heavier setup (+7 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "memory-context",
+          "session-persistence"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "team-collaboration"
+        ],
+        "incumbent_health": 62,
+        "challenger_health": 67,
+        "incumbent_setup_score": 34,
+        "challenger_setup_score": 41
+      }
+    }
   }
 }

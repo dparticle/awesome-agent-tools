@@ -7,7 +7,7 @@
   "description": "A collection of Agent skills and Claude Code plugins for HashiCorp products.",
   "homepage": "",
   "stars": 955,
-  "forks": 139,
+  "forks": 138,
   "open_issues": 14,
   "language": "HCL",
   "license": "MPL-2.0",
@@ -20,8 +20,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 401,
-  "days_since_push": 40,
+  "age_days": 402,
+  "days_since_push": 41,
   "health_score": 48,
   "health_components": {
     "popularity": 59.6,
@@ -33,7 +33,7 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 5,
+    "days_span": 7,
     "stars_per_day": 0.0,
     "lifetime_stars_per_day": 2.38,
     "basis": "history",
@@ -112,7 +112,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:54:48+00:00",
+  "fetched_at": "2026-12-16T00:24:38+00:00",
   "categories": [
     "desktop-ui"
   ],

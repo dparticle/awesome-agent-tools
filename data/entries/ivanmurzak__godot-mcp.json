@@ -6,9 +6,9 @@
   "url": "https://github.com/IvanMurzak/Godot-MCP",
   "description": "Godot-MCP — Model Context Protocol (MCP) integration for the Godot Engine. AI tools for the Godot Editor in C#, with cloud connection to ai-game.dev. Apache-2.0.",
   "homepage": "https://ai-game.dev",
-  "stars": 431,
+  "stars": 439,
   "forks": 39,
-  "open_issues": 4,
+  "open_issues": 5,
   "language": "C#",
   "license": "Apache-2.0",
   "topics": [
@@ -34,16 +34,16 @@
     "openai"
   ],
   "created_at": "2026-06-04T05:09:26Z",
-  "updated_at": "2026-12-14T16:27:12Z",
-  "pushed_at": "2026-12-14T16:50:38Z",
+  "updated_at": "2026-12-15T23:04:25Z",
+  "pushed_at": "2026-12-15T05:20:40Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 193,
+  "age_days": 194,
   "days_since_push": 0,
   "health_score": 54,
   "health_components": {
-    "popularity": 52.7,
+    "popularity": 52.8,
     "momentum": 3.5,
     "maintenance": 100.0,
     "documentation": 65.0,
@@ -54,7 +54,7 @@
     "stars_gained": 21,
     "days_span": 5,
     "stars_per_day": 4.2,
-    "lifetime_stars_per_day": 2.23,
+    "lifetime_stars_per_day": 2.26,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -150,22 +150,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:55:16+00:00",
+  "fetched_at": "2026-12-16T00:25:02+00:00",
   "categories": [
-    "teams-self-hosting"
+    "gateways-sharing"
   ],
-  "primary_category": "teams-self-hosting",
+  "primary_category": "gateways-sharing",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "cheaper-inference/OmniRoute",
+    "note_en": "Superseded by nexu-io/open-design: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 nexu-io/open-design 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "nexu-io/open-design",
     "challenger": "",
     "supersede": {
       "incumbent": "ivanmurzak/godot-mcp",
-      "challenger": "cheaper-inference/omniroute",
+      "challenger": "nexu-io/open-design",
       "incumbent_name": "IvanMurzak/Godot-MCP",
-      "challenger_name": "cheaper-inference/OmniRoute",
+      "challenger_name": "nexu-io/open-design",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -176,15 +176,15 @@
         "self-hosted",
         "skills-plugins"
       ],
-      "star_ratio": 218.292,
-      "momentum_ratio": 42.762,
-      "setup_delta": -5,
+      "star_ratio": 255.927,
+      "momentum_ratio": 18.571,
+      "setup_delta": -8,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "218.29x the stars (94,084 vs 431)",
-        "42.76x the star velocity (179.6/day vs 4.2/day)",
-        "no harder to set up (32 vs 37 friction)"
+        "255.93x the stars (112,352 vs 439)",
+        "18.57x the star velocity (78.0/day vs 4.2/day)",
+        "no harder to set up (29 vs 37 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -197,27 +197,20 @@
         "challenger_capabilities": [
           "agent-runtime",
           "api-gateway",
-          "auto-failover",
-          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
-          "memory-context",
           "mobile-access",
           "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "quota-management",
-          "security-isolation",
+          "quota-distribution",
           "self-hosted",
-          "skills-plugins",
-          "usage-analytics",
-          "worktree-isolation"
+          "session-persistence",
+          "skills-plugins"
         ],
         "incumbent_health": 54,
-        "challenger_health": 93,
+        "challenger_health": 87,
         "incumbent_setup_score": 37,
-        "challenger_setup_score": 32
+        "challenger_setup_score": 29
       }
     }
   }

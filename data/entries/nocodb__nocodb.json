@@ -7,8 +7,8 @@
   "description": "🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative",
   "homepage": "https://nocodb.com",
   "stars": 65742,
-  "forks": 5151,
-  "open_issues": 225,
+  "forks": 5152,
+  "open_issues": 227,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -28,12 +28,12 @@
     "swagger"
   ],
   "created_at": "2017-10-29T18:51:48Z",
-  "updated_at": "2026-12-14T17:01:04Z",
-  "pushed_at": "2026-12-14T15:43:45Z",
+  "updated_at": "2026-12-15T23:27:13Z",
+  "pushed_at": "2026-12-15T22:18:51Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "develop",
-  "age_days": 3333,
+  "age_days": 3334,
   "days_since_push": 0,
   "health_score": 65,
   "health_components": {
@@ -46,7 +46,7 @@
   "tier": "recommended",
   "momentum": {
     "stars_gained": 65742,
-    "days_span": 3333,
+    "days_span": 3334,
     "stars_per_day": 19.72,
     "lifetime_stars_per_day": 19.72,
     "basis": "lifetime",
@@ -140,7 +140,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:54:03+00:00",
+  "fetched_at": "2026-12-16T00:23:58+00:00",
   "categories": [
     "notifications",
     "security"

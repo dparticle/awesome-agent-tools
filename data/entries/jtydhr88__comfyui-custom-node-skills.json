@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 284,
-  "days_since_push": 58,
+  "age_days": 285,
+  "days_since_push": 59,
   "health_score": 41,
   "health_components": {
     "popularity": 50.2,
@@ -117,25 +117,25 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:55:24+00:00",
+  "fetched_at": "2026-12-16T00:25:09+00:00",
   "categories": [
     "desktop-ui"
   ],
   "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by cloudflare/security-audit-skill: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 cloudflare/security-audit-skill 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "cloudflare/security-audit-skill",
+    "note_en": "Superseded by thedivergentai/Game-Dev-Agentic-Skills: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 thedivergentai/Game-Dev-Agentic-Skills 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "thedivergentai/Game-Dev-Agentic-Skills",
     "challenger": "",
     "supersede": {
       "incumbent": "jtydhr88/comfyui-custom-node-skills",
-      "challenger": "cloudflare/security-audit-skill",
+      "challenger": "thedivergentai/game-dev-agentic-skills",
       "incumbent_name": "jtydhr88/comfyui-custom-node-skills",
-      "challenger_name": "cloudflare/security-audit-skill",
+      "challenger_name": "thedivergentai/Game-Dev-Agentic-Skills",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "medium",
+      "confidence": "high",
       "coverage": 1.0,
       "covered": [
         "cross-agent-support",
@@ -143,15 +143,15 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 269.566,
-      "momentum_ratio": 10270.6,
-      "setup_delta": 6,
-      "dominance": 0.97,
+      "star_ratio": 3.295,
+      "momentum_ratio": 68.0,
+      "setup_delta": -29,
+      "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "269.57x the stars (87,609 vs 325)",
-        "10270.60x the star velocity (513.5/day vs 0.0/day)",
-        "slightly heavier setup (+6 friction, within tolerance)"
+        "3.30x the stars (1,071 vs 325)",
+        "68.00x the star velocity (3.4/day vs 0.0/day)",
+        "no harder to set up (21 vs 50 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -165,14 +165,16 @@
           "agent-runtime",
           "cross-agent-support",
           "gui-desktop",
+          "mcp-support",
+          "memory-context",
           "multi-agent-orchestration",
-          "notifications",
+          "parallel-execution",
           "skills-plugins"
         ],
         "incumbent_health": 41,
-        "challenger_health": 84,
+        "challenger_health": 54,
         "incumbent_setup_score": 50,
-        "challenger_setup_score": 56
+        "challenger_setup_score": 21
       }
     }
   }

@@ -2,7 +2,7 @@
 
 # vstorm-co/agenticos
 
-> Run agents on your own servers to check invoices, draft replies and prepare quotes using your tools and files.
+> Run agents on your own servers.
 
 [Repository](https://github.com/vstorm-co/agenticos) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,033 |
-| Star velocity | 6.0/day (history basis, 5d span) |
+| Stars | 1,037 |
+| Star velocity | 4.2/day (history basis, 5d span) |
 | Health score | 60/100 |
 | Documentation | 68/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2026-07-31 |
-| Last push | 2026-12-14 (0 days ago) |
-| Analyzed README | 53,485 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-15 (0 days ago) |
+| Analyzed README | 53,115 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -44,15 +44,11 @@
 
 ### Quota sharing / splitting
 
-> to sign in or point to a part of the page and leave a comment.
-
-### Billing & metering
-
-> AgenticOS is an open-source AI agent platform for your whole company.
+> browser, right in the chat
 
 ### Memory & context
 
-> the margin, a colleague approves the terms and another agent builds a quote calculator.
+> n them once and reuse them across agents.
 
 ### Skills & plugins
 
@@ -72,7 +68,7 @@
 
 ### Self-hostable
 
-> plies the conversation surface; recommendations and cart actions still need your catalog, tool integration and permission checks.
+> ll it, open it and enter your team’s workspace address.
 
 ### GUI / desktop app
 
@@ -121,7 +117,7 @@ Score **68/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 60.3 |
-| momentum | 5.0 |
+| momentum | 3.5 |
 | maintenance | 100.0 |
 | documentation | 68.0 |
 | accessibility | 96.0 |

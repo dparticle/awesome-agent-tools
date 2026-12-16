@@ -1,10 +1,10 @@
 <!-- GENERATED FILE — do not edit by hand. Run `python scripts/agentindex.py build` (or wait for the daily workflow). -->
 
-# nightly-labs/openbot
+# openbot-hub/openbot
 
 > Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.
 
-[Repository](https://github.com/nightly-labs/openbot) · [Back to index](../../README.md) · Category: **None**
+[Repository](https://github.com/openbot-hub/openbot) · [Back to index](../../README.md) · Category: **None**
 
 ---
 
@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 16,924 |
-| Star velocity | 254.8/day (history basis, 5d span) |
+| Stars | 17,189 |
+| Star velocity | 137.5/day (lifetime basis, 125d span) |
 | Health score | 86/100 |
 | Documentation | 73/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | NOASSERTION |
 | Language | TypeScript |
 | Created | 2026-08-12 |
-| Last push | 2026-12-14 (0 days ago) |
-| Analyzed README | 80,373 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-16 (0 days ago) |
+| Analyzed README | 80,445 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -85,7 +85,7 @@
 - **Difficulty:** 🟡 Some setup (friction score 48/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `curl -fsSL https://raw.githubusercontent.com/nightly-labs/openbot/main/scripts/install-server.sh | sudo bash`
+- **Quickest install:** `curl -fsSL https://raw.githubusercontent.com/openbot-hub/openbot/main/scripts/install-server.sh | sudo bash`
 
 **Signals that make it easy:** curl | sh installer, native installer / package
 
@@ -117,7 +117,7 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 84.6 |
+| popularity | 84.7 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 73.0 |

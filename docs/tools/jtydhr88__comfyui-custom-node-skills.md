@@ -21,10 +21,10 @@
 | License | MIT |
 | Language | Python |
 | Created | 2026-03-05 |
-| Last push | 2026-10-17 (58 days ago) |
+| Last push | 2026-10-17 (59 days ago) |
 | Analyzed README | 6,433 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)** — Superseded by cloudflare/security-audit-skill: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [thedivergentai/Game-Dev-Agentic-Skills](https://github.com/thedivergentai/Game-Dev-Agentic-Skills)** — Superseded by thedivergentai/Game-Dev-Agentic-Skills: covers 100% of capabilities (4/4).
 
 ## What it solves
 

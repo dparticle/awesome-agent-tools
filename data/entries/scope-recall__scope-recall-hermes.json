@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "full_name": "scope-recall/scope-recall-hermes",
+  "name": "scope-recall-hermes",
+  "owner": "scope-recall",
+  "url": "https://github.com/scope-recall/scope-recall-hermes",
+  "description": "Local long-term memory for Hermes, Codex, Claude Code, WorkBuddy and dsh agents: one SQLite store, source-backed recall, and tools to inspect, correct or delete what is remembered.",
+  "homepage": "",
+  "stars": 543,
+  "forks": 48,
+  "open_issues": 11,
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "agent",
+    "ai-agent",
+    "ai-memory",
+    "claude-code",
+    "codex",
+    "hermes",
+    "hermes-agent",
+    "hermes-plugin",
+    "hybrid-retrieval",
+    "lancedb",
+    "llm-agent",
+    "mcp",
+    "memory",
+    "memory-plugin",
+    "python",
+    "scope-isolation",
+    "scope-recall",
+    "sqlite",
+    "vector-search"
+  ],
+  "created_at": "2026-05-15T10:56:00Z",
+  "updated_at": "2026-12-15T11:24:40Z",
+  "pushed_at": "2026-12-15T09:27:13Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 214,
+  "days_since_push": 0,
+  "health_score": 58,
+  "health_components": {
+    "popularity": 54.7,
+    "momentum": 2.1,
+    "maintenance": 100.0,
+    "documentation": 69.0,
+    "accessibility": 90.0
+  },
+  "tier": "notable",
+  "momentum": {
+    "stars_gained": 543,
+    "days_span": 214,
+    "stars_per_day": 2.54,
+    "lifetime_stars_per_day": 2.54,
+    "basis": "lifetime",
+    "is_fast_riser": false
+  },
+  "analysis": {
+    "full_name": "scope-recall/scope-recall-hermes",
+    "readme_chars": 12981,
+    "capabilities": [
+      "worktree-isolation",
+      "memory-context",
+      "gui-desktop"
+    ],
+    "capability_evidence": {
+      "worktree-isolation": "s and timed recording pauses",
+      "memory-context": "Across 2,094 strictly sealed blind questions on three public benchmarks, single-pass automatic recall beats Naive RAG Top-6 by +23.5pp on MemoryAgentBench ConflictResolution 32k (80.5% vs 57.0%, 2.27 vs 6.00 items/turn)…",
+      "gui-desktop": "current drops to 0.0% on the synthetic dev gate, negated distractors stay at 0.0%, and strict causal timestamps (occurredat ..."
+    },
+    "capability_hits": {
+      "worktree-isolation": 1,
+      "memory-context": 5,
+      "gui-desktop": 1
+    },
+    "friction": {
+      "level": "low",
+      "score": 22,
+      "out_of_the_box": true,
+      "non_programmer_friendly": false,
+      "easy_signals": [
+        "pip install"
+      ],
+      "hard_signals": [],
+      "config_signals": [
+        "database dependency"
+      ],
+      "friendliness_signals": [],
+      "platforms": [
+        "Web"
+      ],
+      "note_en": "Easy. install via pip install; configure database dependency",
+      "note_zh": "较易上手。可通过 pip install 安装；需配置 database dependency"
+    },
+    "doc_score": 69,
+    "doc_signals": [
+      "contains code blocks",
+      "contains screenshots/diagrams",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "documents configuration",
+      "has contribution guidance",
+      "mentions licensing",
+      "has a Chinese translation",
+      "documents changes",
+      "reports benchmarks",
+      "explains architecture"
+    ],
+    "agents": [],
+    "summary_en": "Local-first, source-backed long-term memory for AI coding and desktop assistants.",
+    "summary_zh": "",
+    "install_hint": "",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.462
+    },
+    "highlights": [
+      "Retrieval hygiene (compare_modes, real local ONNX hs-rerank-1): dev passes 12/12 hard limits (0 cross-scope leaks, 0.0% outdatedabovecurrent, 0.0% negated distractors, 100% multi-hop, 100%…",
+      "MemoryAgentBench Conflict_Resolution 6k (200q): 93.5% overall (4.2.0: 51.0%; Naive RAG: 59.0%), with multi-hop jumping from 2.0% to 87.0%.",
+      "Optional local reranking & clues: In the default auto gatekeeper mode, when the optional rerank-onnx extra and hs-rerank-1 model assets are ready, a local cross-encoder scores candidates be…"
+    ],
+    "summary_zh_native": "面向 AI 编程与桌面助手的本地优先、可溯源长期记忆系统。",
+    "highlights_zh": [
+      "高精度、不乱召回、对小模型友好：摒弃“把大量噪音塞满上下文”的粗暴做法，融合词法、结构化主张、时间窗口与向量多路通道，并支持本地 ONNX 交叉编码重排（hs-rerank-1）。",
+      "记得准、新事实压旧事实、严守因果时钟：新决定自动覆盖过期事实（LongMemEval-S 盲测知识更新题 91.8%，领先 Naive RAG +14.3pp；MemoryAgentBench ConflictResolution 32k 达 **80.5%**，其中多跳冲突推理 **63.0%** 达到 Naive RAG 14.0% 的 **4.5 倍**）；合成基准 d…",
+      "MemoryAgentBench Conflict_Resolution 6k（200 题）：总准确率 93.5%（4.2.0 为 51.0%，Naive RAG 为 59.0%），其中多跳冲突推理从 2.0% 跃升至 87.0%。",
+      "检索卫生与隔离门禁（compare_modes，真实本地 ONNX hs-rerank-1）：dev 12/12 硬指标全过（零跨 scope 泄露、outdatedabovecurrent = 0.0%、否定句干扰 0.0%、多跳 100%、时间题 100%、助手归属 100%）；heldout 保持零泄露、多跳 R@3 = 100%、旧值倒挂 6.7%。"
+    ],
+    "chinese_readme": "README.zh-CN.md"
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-16T00:24:53+00:00",
+  "categories": [
+    "desktop-ui-2",
+    "sessions-memory"
+  ],
+  "primary_category": "sessions-memory",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

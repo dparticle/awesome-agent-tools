@@ -21,10 +21,10 @@
 | License | not declared |
 | Language | HTML |
 | Created | 2026-11-14 |
-| Last push | 2026-11-18 (26 days ago) |
+| Last push | 2026-11-18 (27 days ago) |
 | Analyzed README | 22,084 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** — Superseded by kajisho5/ffmpeg-skill: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [gotalab/cc-sdd](https://github.com/gotalab/cc-sdd)** — Superseded by gotalab/cc-sdd: covers 100% of capabilities (4/4).
 
 ## What it solves
 

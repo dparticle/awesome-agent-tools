@@ -27,8 +27,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1919,
-  "days_since_push": 3,
+  "age_days": 1920,
+  "days_since_push": 4,
   "health_score": 48,
   "health_components": {
     "popularity": 50.2,
@@ -148,17 +148,79 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:55:26+00:00",
+  "fetched_at": "2026-12-16T00:25:11+00:00",
   "categories": [
+    "billing-2",
     "parallelism",
     "security"
   ],
   "primary_category": "parallelism",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by greenfield-inc/Pane: covers 100% of capabilities (7/7).",
+    "note_zh": "已被 greenfield-inc/Pane 取代：covers 100% of capabilities (7/7)。",
+    "superseded_by": "greenfield-inc/Pane",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "newsnowlabs/dockside",
+      "challenger": "greenfield-inc/pane",
+      "incumbent_name": "newsnowlabs/dockside",
+      "challenger_name": "greenfield-inc/Pane",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "parallel-execution",
+        "remote-control",
+        "self-hosted",
+        "team-collaboration",
+        "worktree-isolation"
+      ],
+      "star_ratio": 2.256,
+      "momentum_ratio": 24.0,
+      "setup_delta": -36,
+      "dominance": 0.935,
+      "reasons": [
+        "covers 100% of capabilities (7/7)",
+        "2.26x the stars (731 vs 324)",
+        "24.00x the star velocity (1.2/day vs 0.0/day)",
+        "no harder to set up (29 vs 65 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "parallel-execution",
+          "remote-control",
+          "self-hosted",
+          "team-collaboration",
+          "worktree-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "parallel-execution",
+          "remote-control",
+          "self-hosted",
+          "team-collaboration",
+          "voice-input",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 48,
+        "challenger_health": 56,
+        "incumbent_setup_score": 65,
+        "challenger_setup_score": 29
+      }
+    }
   }
 }

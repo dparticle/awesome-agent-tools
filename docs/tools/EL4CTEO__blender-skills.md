@@ -2,7 +2,7 @@
 
 # EL4CTEO/blender-skills
 
-> Give an agent a Blender scene and a measurable goal.
+> Give your coding agent 28 Blender skills and 45 headless tools to build scenes, animate, render and verify exports in Blender 5.2 LTS and 5.3.
 
 [Repository](https://github.com/EL4CTEO/blender-skills) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,25 +12,27 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,962 |
-| Star velocity | 109.6/day (history basis, 5d span) |
-| Health score | 79/100 |
-| Documentation | 40/100 |
+| Stars | 6,340 |
+| Star velocity | 130.8/day (history basis, 5d span) |
+| Health score | 83/100 |
+| Documentation | 39/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-10-14 |
-| Last push | 2026-12-11 (2 days ago) |
-| Analyzed README | 14,348 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-15 (0 days ago) |
+| Analyzed README | 11,775 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Skills & plugins
 
-### MCP support
+> ft, with skills on the right.
 
-> refer 5.3.1 and review what changed in the patch, especially if a Geometry Nodes graph samples a color image.
+### Agent runtime
+
+> Give your coding agent **28 Blender skills** and **45 headless tools** to build scenes, animate, render and verify exports in **Blender 5.2 LTS and 5.3**.
 
 ### Cross-agent support
 
@@ -38,22 +40,18 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 22/100)
-- **Out of the box:** no
+- **Difficulty:** 🟢 Turnkey (friction score 16/100)
+- **Out of the box:** yes
 - **Non-programmer friendly:** no
-- **Quickest install:** `npx @el4cteo/blender-skills list`
+- **Quickest install:** `npx @el4cteo/blender-skills --project . --agent cursor --skills blender-core,blender-asset-qa`
 
-**Signals that make it easy:** npx one-liner, native installer / package
+**Signals that make it easy:** npx one-liner
 
-**Signals that add work:** git clone (build from source)
-
-**Configuration required:** database migration
-
-*Easy. install via npx one-liner, native installer / package; needs git clone (build from source); configure database migration*
+*Turnkey. install via npx one-liner*
 
 ## Documentation quality
 
-Score **40/100**, based on these detected signals:
+Score **39/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -67,11 +65,11 @@ Score **40/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 75.5 |
-| momentum | 91.3 |
+| popularity | 76.0 |
+| momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 40.0 |
-| accessibility | 78.0 |
+| documentation | 39.0 |
+| accessibility | 96.0 |
 
 ---
 

@@ -12,19 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 6,903 |
-| Star velocity | 90.2/day (history basis, 5d span) |
-| Health score | 79/100 |
+| Stars | 6,988 |
+| Star velocity | 57.2/day (history basis, 5d span) |
+| Health score | 72/100 |
 | Documentation | 64/100 |
-| Tier | 🏆 Flagship |
-| Lifecycle | 🔻 Superseded |
+| Tier | ✅ Recommended |
+| Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-11-25 |
-| Last push | 2026-12-14 (0 days ago) |
+| Last push | 2026-12-15 (0 days ago) |
 | Analyzed README | 49,427 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** — Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (7/7).
 
 ## What it solves
 
@@ -89,8 +87,8 @@ Score **64/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 76.8 |
-| momentum | 75.2 |
+| popularity | 76.9 |
+| momentum | 47.7 |
 | maintenance | 100.0 |
 | documentation | 64.0 |
 | accessibility | 77.0 |

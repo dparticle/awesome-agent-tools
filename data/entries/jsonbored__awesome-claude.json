@@ -6,9 +6,9 @@
   "url": "https://github.com/JSONbored/awesome-claude",
   "description": "HeyClaude is a curated registry and distribution surface for Claude and AI-workflow assets: agents, MCP servers, skills, commands, hooks, rules, guides, tools, jobs, Raycast feeds, static data exports, and an npm MCP package.",
   "homepage": "https://heyclau.de",
-  "stars": 309,
-  "forks": 284,
-  "open_issues": 28,
+  "stars": 308,
+  "forks": 290,
+  "open_issues": 35,
   "language": "MDX",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "openclaw-skills"
   ],
   "created_at": "2025-09-15T04:40:32Z",
-  "updated_at": "2026-12-06T03:40:24Z",
-  "pushed_at": "2026-12-14T12:45:21Z",
+  "updated_at": "2026-12-15T19:11:28Z",
+  "pushed_at": "2026-12-15T23:51:25Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 455,
+  "age_days": 456,
   "days_since_push": 0,
   "health_score": 54,
   "health_components": {
@@ -51,18 +51,19 @@
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
-    "days_span": 13,
-    "stars_per_day": 0.0,
+    "stars_gained": 1,
+    "days_span": 37,
+    "stars_per_day": 0.03,
     "lifetime_stars_per_day": 0.68,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "JSONbored/awesome-claude",
-    "readme_chars": 437989,
+    "readme_chars": 446380,
     "capabilities": [
       "multi-account-switching",
+      "quota-management",
       "auto-failover",
       "remote-control",
       "mobile-access",
@@ -72,6 +73,7 @@
       "model-routing",
       "provider-aggregation",
       "api-gateway",
+      "quota-distribution",
       "billing-metering",
       "usage-analytics",
       "session-persistence",
@@ -89,6 +91,7 @@
     ],
     "capability_evidence": {
       "multi-account-switching": "",
+      "quota-management": "- MCP server for AI-assisted development task planning, decomposition, dependency tracking, execution workflow state, reflection, and research mode.",
       "auto-failover": "ional Commit Reminder - Claude Code Hook - Read-only Claude Code Stop hook that checks the current GitHub pull request title against a Conventional Commits style pattern before the session ends, then falls back to the l…",
       "remote-control": "- **Remote Control for Mobile Claude Code Handoff** - Hand off a local Claude Code terminal session to the Claude web or mobile app with Remote Control, including session naming, reconnect behavior, and team rollout gu",
       "mobile-access": "xtraction, summarization, diffing, brand extraction, and optional hosted API fallback for bot-protected pages.",
@@ -98,6 +101,7 @@
       "model-routing": "ss unit, integration, and end-to-end testing",
       "provider-aggregation": "laude Code, Codex, OpenClaw, Cursor, OpenCode, Windsurf, Gemini CLI, and other skills-compatible agents.",
       "api-gateway": "WS Labs MCP server for Amazon Location Service that gives AI assistants place search, geocoding, reverse geocoding, nearby and open-now search, and route calculation with waypoint optimization.",
+      "quota-distribution": "ext Protocol server for OursMeme on BNB Chain Testnet exposing 48 tools: 30 read-only market, analytics, and account queries plus 18 unsigned EVM transaction and request builders covering perpetuals, subaccount authoriz…",
       "billing-metering": "AI Claude Code Platform Agent* - Community reusable agent prompt for operating Claude Code on Google Vertex AI using official setup docs: GCP projects, service accounts, regions, VPC-SC constraints, billing alerts, and…",
       "usage-analytics": "Architect Agent* - An agent prompt for taking Claude Agent SDK apps to production: choosing the SDK vs CLI vs Managed Agents surface, least-privilege tool and permission scoping, session persistence, cost tracking, Open…",
       "session-persistence": "Agent SDK Production Architect Agent* - An agent prompt for taking Claude Agent SDK apps to production: choosing the SDK vs CLI vs Managed Agents surface, least-privilege tool and permission scoping, session persistence…",
@@ -115,6 +119,7 @@
     },
     "capability_hits": {
       "multi-account-switching": 1,
+      "quota-management": 1,
       "auto-failover": 1,
       "remote-control": 2,
       "mobile-access": 3,
@@ -124,15 +129,16 @@
       "model-routing": 10,
       "provider-aggregation": 1,
       "api-gateway": 6,
+      "quota-distribution": 1,
       "billing-metering": 8,
       "usage-analytics": 9,
       "session-persistence": 1,
       "memory-context": 32,
-      "skills-plugins": 102,
-      "agent-runtime": 40,
-      "mcp-support": 1413,
+      "skills-plugins": 104,
+      "agent-runtime": 41,
+      "mcp-support": 1430,
       "security-isolation": 2,
-      "self-hosted": 35,
+      "self-hosted": 36,
       "team-collaboration": 5,
       "gui-desktop": 13,
       "notifications": 17,
@@ -224,7 +230,7 @@
       "signals": [
         "name starts with a list-style word (awesome-claude)"
       ],
-      "external_link_ratio": 3.422
+      "external_link_ratio": 3.403
     },
     "highlights": [
       "Apple Docs 2.0 MCP - MCP server for Apple's developer documentation, Human Interface Guidelines, App Store Connect Help, sample code and 1,700 WWDC sessions (2014–2026) with transcripts and…",
@@ -241,13 +247,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:55:31+00:00",
+  "fetched_at": "2026-12-16T00:25:16+00:00",
   "categories": [
+    "gateways-sharing",
     "mobile",
-    "parallelism",
-    "teams-self-hosting"
+    "parallelism"
   ],
-  "primary_category": "teams-self-hosting",
+  "primary_category": "mobile",
   "lifecycle": {
     "state": "active",
     "note_en": "",

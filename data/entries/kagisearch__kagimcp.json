@@ -6,33 +6,33 @@
   "url": "https://github.com/kagisearch/kagimcp",
   "description": "The Official Model Context Protocol (MCP) server for Kagi Search & other tools.",
   "homepage": "",
-  "stars": 587,
+  "stars": 586,
   "forks": 54,
   "open_issues": 8,
   "language": "Python",
   "license": "MIT",
   "topics": [],
   "created_at": "2024-12-13T02:41:16Z",
-  "updated_at": "2026-12-14T17:17:26Z",
+  "updated_at": "2026-12-15T17:38:27Z",
   "pushed_at": "2026-12-08T21:54:34Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 731,
-  "days_since_push": 5,
+  "age_days": 732,
+  "days_since_push": 7,
   "health_score": 48,
   "health_components": {
     "popularity": 55.4,
-    "momentum": 0.5,
+    "momentum": 0.3,
     "maintenance": 100.0,
     "documentation": 35.0,
     "accessibility": 54.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
+    "stars_gained": 2,
     "days_span": 5,
-    "stars_per_day": 0.6,
+    "stars_per_day": 0.4,
     "lifetime_stars_per_day": 0.8,
     "basis": "history",
     "is_fast_riser": false
@@ -124,22 +124,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:55:01+00:00",
+  "fetched_at": "2026-12-16T00:24:49+00:00",
   "categories": [
-    "teams-self-hosting"
+    "gateways-sharing"
   ],
-  "primary_category": "teams-self-hosting",
+  "primary_category": "gateways-sharing",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by nexu-io/opengame: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 nexu-io/opengame 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "nexu-io/opengame",
+    "note_en": "Superseded by nexu-io/open-design: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 nexu-io/open-design 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "nexu-io/open-design",
     "challenger": "",
     "supersede": {
       "incumbent": "kagisearch/kagimcp",
-      "challenger": "nexu-io/opengame",
+      "challenger": "nexu-io/open-design",
       "incumbent_name": "kagisearch/kagimcp",
-      "challenger_name": "nexu-io/opengame",
+      "challenger_name": "nexu-io/open-design",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -150,15 +150,15 @@
         "model-routing",
         "self-hosted"
       ],
-      "star_ratio": 11.76,
-      "momentum_ratio": 150.333,
-      "setup_delta": -23,
+      "star_ratio": 191.727,
+      "momentum_ratio": 195.0,
+      "setup_delta": -17,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "11.76x the stars (6,903 vs 587)",
-        "150.33x the star velocity (90.2/day vs 0.6/day)",
-        "no harder to set up (23 vs 46 friction)"
+        "191.73x the stars (112,352 vs 586)",
+        "195.00x the star velocity (78.0/day vs 0.4/day)",
+        "no harder to set up (29 vs 46 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -170,17 +170,21 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "billing-metering",
+          "api-gateway",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
+          "mobile-access",
           "model-routing",
-          "self-hosted"
+          "quota-distribution",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins"
         ],
         "incumbent_health": 48,
-        "challenger_health": 79,
+        "challenger_health": 87,
         "incumbent_setup_score": 46,
-        "challenger_setup_score": 23
+        "challenger_setup_score": 29
       }
     }
   }

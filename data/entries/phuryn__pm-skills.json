@@ -6,8 +6,8 @@
   "url": "https://github.com/phuryn/pm-skills",
   "description": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.",
   "homepage": "https://www.productcompass.pm/p/pm-skills-2-red-team-ship",
-  "stars": 28760,
-  "forks": 2912,
+  "stars": 28780,
+  "forks": 2903,
   "open_issues": 55,
   "language": "",
   "license": "MIT",
@@ -21,27 +21,27 @@
     "product-management"
   ],
   "created_at": "2026-03-01T23:33:44Z",
-  "updated_at": "2026-12-14T20:39:05Z",
+  "updated_at": "2026-12-15T23:00:12Z",
   "pushed_at": "2026-11-08T23:10:04Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 287,
-  "days_since_push": 35,
-  "health_score": 62,
+  "age_days": 289,
+  "days_since_push": 37,
+  "health_score": 61,
   "health_components": {
     "popularity": 89.2,
-    "momentum": 18.0,
+    "momentum": 12.7,
     "maintenance": 78.0,
     "documentation": 53.0,
     "accessibility": 73.0
   },
-  "tier": "recommended",
+  "tier": "notable",
   "momentum": {
-    "stars_gained": 108,
+    "stars_gained": 76,
     "days_span": 5,
-    "stars_per_day": 21.6,
-    "lifetime_stars_per_day": 100.21,
+    "stars_per_day": 15.2,
+    "lifetime_stars_per_day": 99.58,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -134,7 +134,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:54:10+00:00",
+  "fetched_at": "2026-12-16T00:24:04+00:00",
   "categories": [
     "desktop-ui"
   ],

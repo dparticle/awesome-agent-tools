@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 760 |
-| Star velocity | 0.2/day (history basis, 6d span) |
+| Star velocity | 0.1/day (history basis, 8d span) |
 | Health score | 46/100 |
 | Documentation | 54/100 |
 | Tier | 🔹 Notable |
@@ -21,10 +21,10 @@
 | License | MIT |
 | Language | Shell |
 | Created | 2026-06-30 |
-| Last push | 2026-07-14 (152 days ago) |
+| Last push | 2026-07-14 (154 days ago) |
 | Analyzed README | 15,078 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [numman-ali/n-skills](https://github.com/numman-ali/n-skills)** — Superseded by numman-ali/n-skills: covers 100% of capabilities (5/5).
+> ⚠️ **Superseded by [thedivergentai/Game-Dev-Agentic-Skills](https://github.com/thedivergentai/Game-Dev-Agentic-Skills)** — Superseded by thedivergentai/Game-Dev-Agentic-Skills: covers 100% of capabilities (5/5).
 
 ## What it solves
 

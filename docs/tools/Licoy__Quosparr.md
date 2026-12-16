@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 350 |
+| Stars | 351 |
 | Star velocity | 0.4/day (history basis, 5d span) |
 | Health score | 52/100 |
 | Documentation | 57/100 |
@@ -21,7 +21,7 @@
 | License | AGPL-3.0 |
 | Language | Go |
 | Created | 2026-06-29 |
-| Last push | 2026-12-08 (6 days ago) |
+| Last push | 2026-12-08 (7 days ago) |
 | Analyzed README | 29,237 chars from `raw:HEAD/README.md` |
 
 ## What it solves

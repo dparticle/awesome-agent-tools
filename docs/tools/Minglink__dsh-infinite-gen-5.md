@@ -12,23 +12,23 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,007 |
-| Star velocity | 14.2/day (history basis, 5d span) |
-| Health score | 66/100 |
+| Stars | 5,000 |
+| Star velocity | 6.2/day (history basis, 5d span) |
+| Health score | 65/100 |
 | Documentation | 67/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | NOASSERTION |
 | Language | JavaScript |
 | Created | 2026-08-15 |
-| Last push | 2026-12-07 (7 days ago) |
-| Analyzed README | 32,475 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-15 (0 days ago) |
+| Analyzed README | 33,445 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Quota & usage management
 
-> Electron UI/IPC 或多进程链可直接用 ig5appobserve 采集真实进程血缘与输出。
+> ）；Electron UI/IPC 或多进程链可直接用 ig5appobserve 采集真实进程血缘与输出。
 
 ### Mobile access
 
@@ -100,7 +100,7 @@ Score **67/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 74.0 |
-| momentum | 11.8 |
+| momentum | 5.2 |
 | maintenance | 100.0 |
 | documentation | 67.0 |
 | accessibility | 100.0 |

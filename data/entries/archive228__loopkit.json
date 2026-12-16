@@ -7,7 +7,7 @@
   "description": "33 battle-tested skills + minimal .claude harness for any coding agent (Claude Code, Cursor, Codex, Gemini CLI).",
   "homepage": "",
   "stars": 760,
-  "forks": 128,
+  "forks": 127,
   "open_issues": 0,
   "language": "Shell",
   "license": "MIT",
@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 167,
-  "days_since_push": 152,
+  "age_days": 168,
+  "days_since_push": 154,
   "health_score": 46,
   "health_components": {
     "popularity": 57.6,
@@ -31,9 +31,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 1,
-    "days_span": 6,
-    "stars_per_day": 0.17,
-    "lifetime_stars_per_day": 4.55,
+    "days_span": 8,
+    "stars_per_day": 0.12,
+    "lifetime_stars_per_day": 4.52,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -128,22 +128,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:54:53+00:00",
+  "fetched_at": "2026-12-16T00:24:42+00:00",
   "categories": [
     "desktop-ui"
   ],
   "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by numman-ali/n-skills: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 numman-ali/n-skills 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "numman-ali/n-skills",
+    "note_en": "Superseded by thedivergentai/Game-Dev-Agentic-Skills: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 thedivergentai/Game-Dev-Agentic-Skills 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "thedivergentai/Game-Dev-Agentic-Skills",
     "challenger": "",
     "supersede": {
       "incumbent": "archive228/loopkit",
-      "challenger": "numman-ali/n-skills",
+      "challenger": "thedivergentai/game-dev-agentic-skills",
       "incumbent_name": "Archive228/loopkit",
-      "challenger_name": "numman-ali/n-skills",
+      "challenger_name": "thedivergentai/Game-Dev-Agentic-Skills",
       "kind": "supersede",
       "source": "auto",
       "confidence": "medium",
@@ -155,15 +155,15 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 1.38,
-      "momentum_ratio": 17.824,
-      "setup_delta": -3,
-      "dominance": 0.823,
+      "star_ratio": 1.409,
+      "momentum_ratio": 28.333,
+      "setup_delta": 2,
+      "dominance": 0.818,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "1.38x the stars (1,049 vs 760)",
-        "17.82x the star velocity (3.0/day vs 0.2/day)",
-        "no harder to set up (16 vs 19 friction)"
+        "1.41x the stars (1,071 vs 760)",
+        "28.33x the star velocity (3.4/day vs 0.1/day)",
+        "slightly heavier setup (+2 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -177,14 +177,17 @@
         "challenger_capabilities": [
           "agent-runtime",
           "cross-agent-support",
+          "gui-desktop",
           "mcp-support",
+          "memory-context",
           "multi-agent-orchestration",
+          "parallel-execution",
           "skills-plugins"
         ],
         "incumbent_health": 46,
-        "challenger_health": 48,
+        "challenger_health": 54,
         "incumbent_setup_score": 19,
-        "challenger_setup_score": 16
+        "challenger_setup_score": 21
       }
     }
   }

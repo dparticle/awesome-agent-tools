@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 589 |
-| Star velocity | 0.0/day (history basis, 8d span) |
+| Stars | 588 |
+| Star velocity | 0.0/day (history basis, 12d span) |
 | Health score | 53/100 |
 | Documentation | 51/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | JavaScript |
 | Created | 2025-08-12 |
-| Last push | 2026-12-14 (0 days ago) |
+| Last push | 2026-12-14 (1 days ago) |
 | Analyzed README | 27,245 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [thedivergentai/Game-Dev-Agentic-Skills](https://github.com/thedivergentai/Game-Dev-Agentic-Skills)** — Superseded by thedivergentai/Game-Dev-Agentic-Skills: covers 100% of capabilities (4/4).

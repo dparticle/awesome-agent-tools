@@ -24,21 +24,21 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 552,
-  "days_since_push": 12,
+  "age_days": 553,
+  "days_since_push": 14,
   "health_score": 49,
   "health_components": {
     "popularity": 55.1,
-    "momentum": 0.0,
+    "momentum": 0.2,
     "maintenance": 92.0,
     "documentation": 70.0,
     "accessibility": 34.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.0,
+    "stars_per_day": 0.2,
     "lifetime_stars_per_day": 1.03,
     "basis": "history",
     "is_fast_riser": false
@@ -167,13 +167,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:55:02+00:00",
+  "fetched_at": "2026-12-16T00:24:51+00:00",
   "categories": [
-    "failover",
-    "sharing",
-    "teams-self-hosting"
+    "gateways-sharing",
+    "providers-2",
+    "security"
   ],
-  "primary_category": "sharing",
+  "primary_category": "providers-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

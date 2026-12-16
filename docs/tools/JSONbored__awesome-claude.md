@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 309 |
-| Star velocity | 0.0/day (history basis, 13d span) |
+| Stars | 308 |
+| Star velocity | 0.0/day (history basis, 37d span) |
 | Health score | 54/100 |
 | Documentation | 72/100 |
 | Tier | 🔹 Notable |
@@ -21,12 +21,16 @@
 | License | MIT |
 | Language | MDX |
 | Created | 2025-09-15 |
-| Last push | 2026-12-14 (0 days ago) |
-| Analyzed README | 437,989 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-15 (0 days ago) |
+| Analyzed README | 446,380 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-account switching
+
+### Quota & usage management
+
+> - MCP server for AI-assisted development task planning, decomposition, dependency tracking, execution workflow state, reflection, and research mode.
 
 ### Automatic failover
 
@@ -63,6 +67,10 @@
 ### API gateway / proxy
 
 > WS Labs MCP server for Amazon Location Service that gives AI assistants place search, geocoding, reverse geocoding, nearby and open-now search, and route calculation with waypoint optimization.
+
+### Quota sharing / splitting
+
+> ext Protocol server for OursMeme on BNB Chain Testnet exposing 48 tools: 30 read-only market, analytics, and account queries plus 18 unsigned EVM transaction and request builders covering perpetuals, subaccount authoriz…
 
 ### Billing & metering
 

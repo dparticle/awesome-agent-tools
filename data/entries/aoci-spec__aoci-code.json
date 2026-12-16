@@ -8,7 +8,7 @@
   "homepage": "www.aoci.ai",
   "stars": 3327,
   "forks": 296,
-  "open_issues": 39,
+  "open_issues": 45,
   "language": "Go",
   "license": "NOASSERTION",
   "topics": [
@@ -34,29 +34,29 @@
     "repo-map"
   ],
   "created_at": "2026-08-08T11:33:08Z",
-  "updated_at": "2026-12-14T17:27:57Z",
+  "updated_at": "2026-12-15T23:27:31Z",
   "pushed_at": "2026-12-13T18:08:22Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 128,
-  "days_since_push": 1,
-  "health_score": 57,
+  "age_days": 129,
+  "days_since_push": 2,
+  "health_score": 55,
   "health_components": {
     "popularity": 70.4,
-    "momentum": 9.0,
+    "momentum": 2.8,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 27.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 54,
+    "stars_gained": 17,
     "days_span": 5,
-    "stars_per_day": 10.8,
-    "lifetime_stars_per_day": 25.99,
+    "stars_per_day": 3.4,
+    "lifetime_stars_per_day": 25.79,
     "basis": "history",
-    "is_fast_riser": true
+    "is_fast_riser": false
   },
   "analysis": {
     "full_name": "aoci-spec/aoci-code",
@@ -175,10 +175,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:54:24+00:00",
+  "fetched_at": "2026-12-16T00:24:16+00:00",
   "categories": [
     "desktop-ui-2",
-    "failover",
+    "providers-2",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
@@ -208,14 +208,14 @@
         "multi-agent-orchestration",
         "session-persistence"
       ],
-      "star_ratio": 20.269,
-      "momentum_ratio": 15.204,
+      "star_ratio": 20.333,
+      "momentum_ratio": 41.588,
       "setup_delta": -16,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (9/9)",
-        "20.27x the stars (67,436 vs 3,327)",
-        "15.20x the star velocity (164.2/day vs 10.8/day)",
+        "20.33x the stars (67,648 vs 3,327)",
+        "41.59x the star velocity (141.4/day vs 3.4/day)",
         "no harder to set up (57 vs 73 friction)"
       ],
       "reasons_zh": [],
@@ -250,7 +250,7 @@
           "usage-analytics",
           "worktree-isolation"
         ],
-        "incumbent_health": 57,
+        "incumbent_health": 55,
         "challenger_health": 89,
         "incumbent_setup_score": 73,
         "challenger_setup_score": 57

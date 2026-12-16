@@ -6,7 +6,7 @@
   "url": "https://github.com/RooAGI/Membrick",
   "description": "Persistent memory layer for AI coding agents — current-state retrieval that knows what is still true. Claude Code, Codex, Gemini CLI.",
   "homepage": "https://rooagi.github.io/Membrick/",
-  "stars": 477,
+  "stars": 489,
   "forks": 10,
   "open_issues": 0,
   "language": "Rust",
@@ -34,29 +34,29 @@
     "rust"
   ],
   "created_at": "2026-04-05T18:48:23Z",
-  "updated_at": "2026-12-14T17:14:06Z",
-  "pushed_at": "2026-12-11T01:54:15Z",
+  "updated_at": "2026-12-16T00:19:52Z",
+  "pushed_at": "2026-12-15T17:31:51Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 253,
-  "days_since_push": 3,
+  "age_days": 254,
+  "days_since_push": 0,
   "health_score": 52,
   "health_components": {
-    "popularity": 53.6,
-    "momentum": 2.8,
+    "popularity": 53.8,
+    "momentum": 4.3,
     "maintenance": 100.0,
     "documentation": 55.0,
     "accessibility": 63.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 17,
+    "stars_gained": 26,
     "days_span": 5,
-    "stars_per_day": 3.4,
-    "lifetime_stars_per_day": 1.89,
+    "stars_per_day": 5.2,
+    "lifetime_stars_per_day": 1.93,
     "basis": "history",
-    "is_fast_riser": false
+    "is_fast_riser": true
   },
   "analysis": {
     "full_name": "RooAGI/Membrick",
@@ -145,25 +145,26 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:55:12+00:00",
+  "fetched_at": "2026-12-16T00:24:57+00:00",
   "categories": [
+    "desktop-ui-2",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by Gentleman-Programming/engram: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 Gentleman-Programming/engram 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "Gentleman-Programming/engram",
+    "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "rohitg00/agentmemory",
     "challenger": "",
     "supersede": {
       "incumbent": "rooagi/membrick",
-      "challenger": "gentleman-programming/engram",
+      "challenger": "rohitg00/agentmemory",
       "incumbent_name": "RooAGI/Membrick",
-      "challenger_name": "Gentleman-Programming/engram",
+      "challenger_name": "rohitg00/agentmemory",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "high",
+      "confidence": "medium",
       "coverage": 1.0,
       "covered": [
         "agent-runtime",
@@ -171,15 +172,15 @@
         "mcp-support",
         "memory-context"
       ],
-      "star_ratio": 17.96,
-      "momentum_ratio": 4.471,
-      "setup_delta": -3,
-      "dominance": 0.986,
+      "star_ratio": 63.282,
+      "momentum_ratio": 2.577,
+      "setup_delta": 4,
+      "dominance": 0.898,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "17.96x the stars (8,567 vs 477)",
-        "4.47x the star velocity (15.2/day vs 3.4/day)",
-        "no harder to set up (34 vs 37 friction)"
+        "63.28x the stars (30,945 vs 489)",
+        "2.58x the star velocity (13.4/day vs 5.2/day)",
+        "slightly heavier setup (+4 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -191,15 +192,26 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "api-gateway",
+          "billing-metering",
           "cross-agent-support",
+          "gui-desktop",
           "mcp-support",
           "memory-context",
-          "session-persistence"
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "team-collaboration"
         ],
         "incumbent_health": 52,
-        "challenger_health": 63,
+        "challenger_health": 67,
         "incumbent_setup_score": 37,
-        "challenger_setup_score": 34
+        "challenger_setup_score": 41
       }
     }
   }

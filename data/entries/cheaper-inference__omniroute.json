@@ -4,11 +4,11 @@
   "name": "OmniRoute",
   "owner": "cheaper-inference",
   "url": "https://github.com/cheaper-inference/OmniRoute",
-  "description": "~11.8B free tokens a month. 505 providers, 76 with free access. 297 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+  "description": "~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
   "homepage": "https://omniroute.online",
-  "stars": 94084,
-  "forks": 14943,
-  "open_issues": 1277,
+  "stars": 94291,
+  "forks": 14974,
+  "open_issues": 1360,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "token-saver"
   ],
   "created_at": "2026-02-13T12:38:31Z",
-  "updated_at": "2026-12-14T20:49:12Z",
-  "pushed_at": "2026-12-14T18:48:14Z",
+  "updated_at": "2026-12-16T00:17:01Z",
+  "pushed_at": "2026-12-16T00:16:45Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "release/v3.8.56",
-  "age_days": 304,
+  "age_days": 305,
   "days_since_push": 0,
   "health_score": 93,
   "health_components": {
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 898,
+    "stars_gained": 753,
     "days_span": 5,
-    "stars_per_day": 179.6,
-    "lifetime_stars_per_day": 309.49,
+    "stars_per_day": 150.6,
+    "lifetime_stars_per_day": 309.15,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "cheaper-inference/OmniRoute",
-    "readme_chars": 225796,
+    "readme_chars": 225781,
     "capabilities": [
       "quota-management",
       "auto-failover",
@@ -221,13 +221,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:53:57+00:00",
+  "fetched_at": "2026-12-16T00:23:53+00:00",
   "categories": [
-    "gateways",
-    "notifications",
-    "teams-self-hosting"
+    "desktop-ui",
+    "desktop-ui-2",
+    "gateways-sharing"
   ],
-  "primary_category": "teams-self-hosting",
+  "primary_category": "gateways-sharing",
   "lifecycle": {
     "state": "active",
     "note_en": "",

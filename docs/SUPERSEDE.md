@@ -49,8 +49,8 @@ A curated entry in `config/overrides.json` is therefore a **nomination, not a ve
 Reasons:
 
 - covers 100% of capabilities (8/8)
-- 68.39x the stars (67,436 vs 986)
-- 91.22x the star velocity (164.2/day vs 1.8/day)
+- 68.40x the stars (67,648 vs 989)
+- 141.40x the star velocity (141.4/day vs 1.0/day)
 - no harder to set up (57 vs 73 friction)
 
 Evidence:
@@ -101,8 +101,8 @@ Evidence:
 Reasons:
 
 - covers 100% of capabilities (4/4)
-- 67.01x the stars (21,577 vs 322)
-- 348.00x the star velocity (69.6/day vs 0.2/day)
+- 67.29x the stars (21,668 vs 322)
+- 1252.00x the star velocity (62.6/day vs 0.0/day)
 - no harder to set up (32 vs 41 friction)
 
 Evidence:
@@ -136,7 +136,7 @@ Evidence:
     "worktree-isolation"
   ],
   "incumbent_health": 42,
-  "challenger_health": 77,
+  "challenger_health": 76,
   "incumbent_setup_score": 41,
   "challenger_setup_score": 32
 }
@@ -150,8 +150,8 @@ Evidence:
 Reasons:
 
 - covers 100% of capabilities (5/5)
-- 59.69x the stars (28,052 vs 470)
-- 154.44x the star velocity (83.4/day vs 0.5/day)
+- 59.89x the stars (28,150 vs 470)
+- 120.80x the star velocity (60.4/day vs 0.5/day)
 - no harder to set up (24 vs 25 friction)
 
 Evidence:
@@ -180,7 +180,7 @@ Evidence:
     "worktree-isolation"
   ],
   "incumbent_health": 53,
-  "challenger_health": 80,
+  "challenger_health": 75,
   "incumbent_setup_score": 25,
   "challenger_setup_score": 24
 }
@@ -194,8 +194,8 @@ Evidence:
 Reasons:
 
 - covers 100% of capabilities (7/7)
-- 8.02x the stars (21,577 vs 2,692)
-- 38.67x the star velocity (69.6/day vs 1.8/day)
+- 8.03x the stars (21,668 vs 2,697)
+- 52.17x the star velocity (62.6/day vs 1.2/day)
 - no harder to set up (32 vs 57 friction)
 
 Evidence:
@@ -232,13 +232,13 @@ Evidence:
     "worktree-isolation"
   ],
   "incumbent_health": 54,
-  "challenger_health": 77,
+  "challenger_health": 76,
   "incumbent_setup_score": 57,
   "challenger_setup_score": 32
 }
 ```
 
-### GizClaw/flowcraft → pedrohcgs/claude-code-my-workflow
+### EliaAlberti/cpr-compress-preserve-resume → farion1231/cc-switch
 
 - **Source:** automatic (high confidence)
 - **Dominance:** 1.000
@@ -246,37 +246,41 @@ Evidence:
 Reasons:
 
 - covers 100% of capabilities (5/5)
-- 4.35x the stars (1,788 vs 411)
-- 60.00x the star velocity (3.0/day vs 0.0/day)
-- no harder to set up (8 vs 28 friction)
+- 303.67x the stars (161,553 vs 532)
+- 1003.00x the star velocity (200.6/day vs 0.2/day)
+- no harder to set up (23 vs 63 friction)
 
 Evidence:
 
 ```json
 {
   "incumbent_capabilities": [
-    "cross-agent-support",
-    "mcp-support",
+    "auto-failover",
     "memory-context",
+    "session-persistence",
     "skills-plugins",
-    "worktree-isolation"
+    "usage-analytics"
   ],
   "challenger_capabilities": [
+    "api-gateway",
+    "auto-failover",
+    "billing-metering",
     "cross-agent-support",
     "gui-desktop",
     "mcp-support",
     "memory-context",
     "model-routing",
-    "multi-agent-orchestration",
+    "multi-account-switching",
     "parallel-execution",
-    "security-isolation",
+    "provider-aggregation",
+    "session-persistence",
     "skills-plugins",
-    "worktree-isolation"
+    "usage-analytics"
   ],
-  "incumbent_health": 52,
-  "challenger_health": 58,
-  "incumbent_setup_score": 28,
-  "challenger_setup_score": 8
+  "incumbent_health": 39,
+  "challenger_health": 94,
+  "incumbent_setup_score": 63,
+  "challenger_setup_score": 23
 }
 ```
 
@@ -288,8 +292,8 @@ Evidence:
 Reasons:
 
 - covers 100% of capabilities (5/5)
-- 91.24x the stars (34,852 vs 382)
-- 384.00x the star velocity (19.2/day vs 0.0/day)
+- 91.29x the stars (34,874 vs 382)
+- 296.00x the star velocity (14.8/day vs 0.0/day)
 - no harder to set up (2 vs 72 friction)
 
 Evidence:
@@ -318,13 +322,13 @@ Evidence:
     "worktree-isolation"
   ],
   "incumbent_health": 44,
-  "challenger_health": 67,
+  "challenger_health": 66,
   "incumbent_setup_score": 72,
   "challenger_setup_score": 2
 }
 ```
 
-### IvanMurzak/Godot-MCP → cheaper-inference/OmniRoute
+### IvanMurzak/Godot-MCP → nexu-io/open-design
 
 - **Source:** automatic (high confidence)
 - **Dominance:** 1.000
@@ -332,9 +336,9 @@ Evidence:
 Reasons:
 
 - covers 100% of capabilities (4/4)
-- 218.29x the stars (94,084 vs 431)
-- 42.76x the star velocity (179.6/day vs 4.2/day)
-- no harder to set up (32 vs 37 friction)
+- 255.93x the stars (112,352 vs 439)
+- 18.57x the star velocity (78.0/day vs 4.2/day)
+- no harder to set up (29 vs 37 friction)
 
 Evidence:
 
@@ -349,27 +353,20 @@ Evidence:
   "challenger_capabilities": [
     "agent-runtime",
     "api-gateway",
-    "auto-failover",
-    "billing-metering",
     "cross-agent-support",
     "gui-desktop",
     "mcp-support",
-    "memory-context",
     "mobile-access",
     "model-routing",
-    "multi-agent-orchestration",
-    "notifications",
-    "quota-management",
-    "security-isolation",
+    "quota-distribution",
     "self-hosted",
-    "skills-plugins",
-    "usage-analytics",
-    "worktree-isolation"
+    "session-persistence",
+    "skills-plugins"
   ],
   "incumbent_health": 54,
-  "challenger_health": 93,
+  "challenger_health": 87,
   "incumbent_setup_score": 37,
-  "challenger_setup_score": 32
+  "challenger_setup_score": 29
 }
 ```
 
@@ -381,8 +378,8 @@ Evidence:
 Reasons:
 
 - covers 100% of capabilities (4/4)
-- 50.63x the stars (48,709 vs 962)
-- 186.62x the star velocity (298.6/day vs 1.6/day)
+- 50.79x the stars (49,116 vs 967)
+- 101.00x the star velocity (242.4/day vs 2.4/day)
 - no harder to set up (11 vs 36 friction)
 
 Evidence:
@@ -412,17 +409,17 @@ Evidence:
 }
 ```
 
-### Tencent/LoopForge → cheaper-inference/OmniRoute
+### MemTensor/memmy-agent → rohitg00/agentmemory
 
 - **Source:** automatic (high confidence)
 - **Dominance:** 1.000
 
 Reasons:
 
-- covers 100% of capabilities (10/10)
-- 13.98x the stars (94,084 vs 6,728)
-- 5.68x the star velocity (179.6/day vs 31.6/day)
-- no harder to set up (32 vs 55 friction)
+- covers 100% of capabilities (7/7)
+- 12.94x the stars (30,945 vs 2,392)
+- 11.17x the star velocity (13.4/day vs 1.2/day)
+- no harder to set up (41 vs 42 friction)
 
 Evidence:
 
@@ -430,40 +427,84 @@ Evidence:
 {
   "incumbent_capabilities": [
     "agent-runtime",
-    "billing-metering",
     "cross-agent-support",
+    "gui-desktop",
     "mcp-support",
+    "memory-context",
     "model-routing",
-    "multi-agent-orchestration",
-    "notifications",
-    "self-hosted",
-    "usage-analytics",
-    "worktree-isolation"
+    "team-collaboration"
   ],
   "challenger_capabilities": [
     "agent-runtime",
     "api-gateway",
-    "auto-failover",
     "billing-metering",
     "cross-agent-support",
     "gui-desktop",
     "mcp-support",
     "memory-context",
-    "mobile-access",
     "model-routing",
     "multi-agent-orchestration",
     "notifications",
     "quota-management",
     "security-isolation",
     "self-hosted",
+    "session-persistence",
     "skills-plugins",
-    "usage-analytics",
+    "team-collaboration"
+  ],
+  "incumbent_health": 57,
+  "challenger_health": 67,
+  "incumbent_setup_score": 42,
+  "challenger_setup_score": 41
+}
+```
+
+### Pimzino/spec-workflow-mcp → affaan-m/ECC
+
+- **Source:** automatic (high confidence)
+- **Dominance:** 1.000
+
+Reasons:
+
+- covers 100% of capabilities (6/6)
+- 75.18x the stars (323,483 vs 4,303)
+- 3118.57x the star velocity (436.6/day vs 0.1/day)
+- no harder to set up (57 vs 64 friction)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "api-gateway",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "security-isolation",
     "worktree-isolation"
   ],
-  "incumbent_health": 65,
-  "challenger_health": 93,
-  "incumbent_setup_score": 55,
-  "challenger_setup_score": 32
+  "challenger_capabilities": [
+    "agent-runtime",
+    "api-gateway",
+    "auto-failover",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "memory-context",
+    "model-routing",
+    "multi-agent-orchestration",
+    "notifications",
+    "parallel-execution",
+    "security-isolation",
+    "self-hosted",
+    "session-persistence",
+    "skills-plugins",
+    "worktree-isolation"
+  ],
+  "incumbent_health": 45,
+  "challenger_health": 89,
+  "incumbent_setup_score": 64,
+  "challenger_setup_score": 57
 }
 ```
 
@@ -475,8 +516,8 @@ Evidence:
 Reasons:
 
 - covers 100% of capabilities (9/9)
-- 20.27x the stars (67,436 vs 3,327)
-- 15.20x the star velocity (164.2/day vs 10.8/day)
+- 20.33x the stars (67,648 vs 3,327)
+- 41.59x the star velocity (141.4/day vs 3.4/day)
 - no harder to set up (57 vs 73 friction)
 
 Evidence:
@@ -513,10 +554,99 @@ Evidence:
     "usage-analytics",
     "worktree-isolation"
   ],
-  "incumbent_health": 57,
+  "incumbent_health": 55,
   "challenger_health": 89,
   "incumbent_setup_score": 73,
   "challenger_setup_score": 57
+}
+```
+
+### athola/claude-night-market → milind-soni/OpenMausBot
+
+- **Source:** automatic (high confidence)
+- **Dominance:** 1.000
+
+Reasons:
+
+- covers 100% of capabilities (4/4)
+- 90.12x the stars (32,443 vs 360)
+- 267.00x the star velocity (106.8/day vs 0.4/day)
+- no harder to set up (34 vs 42 friction)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "cross-agent-support",
+    "multi-agent-orchestration",
+    "notifications",
+    "skills-plugins"
+  ],
+  "challenger_capabilities": [
+    "api-gateway",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "mobile-access",
+    "model-routing",
+    "multi-agent-orchestration",
+    "notifications",
+    "security-isolation",
+    "self-hosted",
+    "skills-plugins",
+    "voice-input"
+  ],
+  "incumbent_health": 52,
+  "challenger_health": 86,
+  "incumbent_setup_score": 42,
+  "challenger_setup_score": 34
+}
+```
+
+### automagik-si/genie → iOfficeAI/AionUi
+
+- **Source:** automatic (high confidence)
+- **Dominance:** 1.000
+
+Reasons:
+
+- covers 100% of capabilities (7/7)
+- 99.07x the stars (34,874 vs 352)
+- 296.00x the star velocity (14.8/day vs 0.0/day)
+- no harder to set up (2 vs 50 friction)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "agent-runtime",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "multi-agent-orchestration",
+    "skills-plugins",
+    "worktree-isolation"
+  ],
+  "challenger_capabilities": [
+    "agent-runtime",
+    "api-gateway",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "multi-agent-orchestration",
+    "notifications",
+    "parallel-execution",
+    "remote-control",
+    "skills-plugins",
+    "team-collaboration",
+    "worktree-isolation"
+  ],
+  "incumbent_health": 55,
+  "challenger_health": 66,
+  "incumbent_setup_score": 50,
+  "challenger_setup_score": 2
 }
 ```
 
@@ -528,8 +658,8 @@ Evidence:
 Reasons:
 
 - covers 100% of capabilities (9/9)
-- 4.90x the stars (28,052 vs 5,729)
-- 8.51x the star velocity (83.4/day vs 9.8/day)
+- 4.89x the stars (28,150 vs 5,760)
+- 5.30x the star velocity (60.4/day vs 11.4/day)
 - no harder to set up (24 vs 24 friction)
 
 Evidence:
@@ -562,7 +692,7 @@ Evidence:
     "worktree-isolation"
   ],
   "incumbent_health": 64,
-  "challenger_health": 80,
+  "challenger_health": 75,
   "incumbent_setup_score": 24,
   "challenger_setup_score": 24
 }
@@ -576,8 +706,8 @@ Evidence:
 Reasons:
 
 - covers 100% of capabilities (7/7)
-- 122.39x the stars (67,436 vs 551)
-- 164.20x the star velocity (164.2/day vs 1.0/day)
+- 122.33x the stars (67,648 vs 553)
+- 176.75x the star velocity (141.4/day vs 0.8/day)
 - no harder to set up (57 vs 84 friction)
 
 Evidence:
@@ -619,74 +749,28 @@ Evidence:
 }
 ```
 
-### chipfighter/context-attachment-manager → iOfficeAI/AionUi
+### delorenj/mcp-server-trello → cheaper-inference/OmniRoute
 
 - **Source:** automatic (high confidence)
 - **Dominance:** 1.000
 
 Reasons:
 
-- covers 100% of capabilities (4/4)
-- 40.95x the stars (34,852 vs 851)
-- 24.00x the star velocity (19.2/day vs 0.8/day)
-- no harder to set up (2 vs 36 friction)
+- covers 100% of capabilities (5/5)
+- 210.47x the stars (94,291 vs 448)
+- 3012.00x the star velocity (150.6/day vs 0.0/day)
+- no harder to set up (32 vs 34 friction)
 
 Evidence:
 
 ```json
 {
   "incumbent_capabilities": [
-    "agent-runtime",
+    "auto-failover",
     "cross-agent-support",
-    "mcp-support",
-    "parallel-execution"
-  ],
-  "challenger_capabilities": [
-    "agent-runtime",
-    "api-gateway",
-    "cross-agent-support",
-    "gui-desktop",
-    "mcp-support",
-    "multi-agent-orchestration",
-    "notifications",
-    "parallel-execution",
-    "remote-control",
-    "skills-plugins",
-    "team-collaboration",
-    "worktree-isolation"
-  ],
-  "incumbent_health": 52,
-  "challenger_health": 67,
-  "incumbent_setup_score": 36,
-  "challenger_setup_score": 2
-}
-```
-
-### duriantaco/skylos → cheaper-inference/OmniRoute
-
-- **Source:** automatic (high confidence)
-- **Dominance:** 1.000
-
-Reasons:
-
-- covers 100% of capabilities (8/8)
-- 97.50x the stars (94,084 vs 965)
-- 299.33x the star velocity (179.6/day vs 0.6/day)
-- no harder to set up (32 vs 49 friction)
-
-Evidence:
-
-```json
-{
-  "incumbent_capabilities": [
-    "agent-runtime",
-    "billing-metering",
-    "cross-agent-support",
-    "gui-desktop",
     "mcp-support",
     "notifications",
-    "security-isolation",
-    "self-hosted"
+    "skills-plugins"
   ],
   "challenger_capabilities": [
     "agent-runtime",
@@ -708,9 +792,9 @@ Evidence:
     "usage-analytics",
     "worktree-isolation"
   ],
-  "incumbent_health": 56,
+  "incumbent_health": 53,
   "challenger_health": 93,
-  "incumbent_setup_score": 49,
+  "incumbent_setup_score": 34,
   "challenger_setup_score": 32
 }
 ```
@@ -723,8 +807,8 @@ Evidence:
 Reasons:
 
 - covers 100% of capabilities (5/5)
-- 249.70x the stars (322,867 vs 1,293)
-- 2798.00x the star velocity (559.6/day vs 0.2/day)
+- 250.18x the stars (323,483 vs 1,293)
+- 8732.00x the star velocity (436.6/day vs 0.0/day)
 - no harder to set up (57 vs 66 friction)
 
 Evidence:
@@ -763,65 +847,68 @@ Evidence:
 }
 ```
 
-### framerslab/agentos → HKUDS/DeepTutor
+### google/artemis → cheaper-inference/OmniRoute
 
 - **Source:** automatic (high confidence)
 - **Dominance:** 1.000
 
 Reasons:
 
-- covers 100% of capabilities (4/4)
-- 96.89x the stars (67,436 vs 696)
-- 3284.00x the star velocity (164.2/day vs 0.0/day)
-- no harder to set up (57 vs 87 friction)
+- covers 100% of capabilities (6/6)
+- 4.94x the stars (94,291 vs 19,093)
+- 5.23x the star velocity (150.6/day vs 28.8/day)
+- no harder to set up (32 vs 56 friction)
 
 Evidence:
 
 ```json
 {
   "incumbent_capabilities": [
-    "memory-context",
+    "auto-failover",
+    "cross-agent-support",
+    "mcp-support",
+    "mobile-access",
     "multi-agent-orchestration",
-    "session-persistence",
-    "skills-plugins"
+    "notifications"
   ],
   "challenger_capabilities": [
     "agent-runtime",
+    "api-gateway",
     "auto-failover",
     "billing-metering",
     "cross-agent-support",
     "gui-desktop",
     "mcp-support",
     "memory-context",
+    "mobile-access",
     "model-routing",
-    "multi-account-switching",
     "multi-agent-orchestration",
+    "notifications",
+    "quota-management",
     "security-isolation",
     "self-hosted",
-    "session-persistence",
     "skills-plugins",
-    "team-collaboration",
     "usage-analytics",
     "worktree-isolation"
   ],
-  "incumbent_health": 48,
-  "challenger_health": 89,
-  "incumbent_setup_score": 87,
-  "challenger_setup_score": 57
+  "incumbent_health": 61,
+  "challenger_health": 93,
+  "incumbent_setup_score": 56,
+  "challenger_setup_score": 32
 }
 ```
 
-### giuseppe-trisciuoglio/developer-kit → kajisho5/ffmpeg-skill
+### hex/claude-council → rohitg00/agentmemory
 
 - **Source:** automatic (high confidence)
 - **Dominance:** 1.000
 
 Reasons:
 
-- covers 100% of capabilities (5/5)
-- 44.56x the stars (16,711 vs 375)
-- 1311.00x the star velocity (262.2/day vs 0.2/day)
-- no harder to set up (50 vs 66 friction)
+- covers 100% of capabilities (8/8)
+- 31.32x the stars (30,945 vs 988)
+- 11.17x the star velocity (13.4/day vs 1.2/day)
+- no harder to set up (41 vs 53 friction)
 
 Evidence:
 
@@ -830,27 +917,87 @@ Evidence:
   "incumbent_capabilities": [
     "agent-runtime",
     "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
     "memory-context",
+    "model-routing",
     "multi-agent-orchestration",
-    "skills-plugins"
+    "session-persistence"
   ],
   "challenger_capabilities": [
     "agent-runtime",
     "api-gateway",
-    "auto-failover",
+    "billing-metering",
     "cross-agent-support",
+    "gui-desktop",
     "mcp-support",
     "memory-context",
+    "model-routing",
     "multi-agent-orchestration",
     "notifications",
+    "quota-management",
     "security-isolation",
+    "self-hosted",
+    "session-persistence",
     "skills-plugins",
-    "voice-input"
+    "team-collaboration"
   ],
-  "incumbent_health": 39,
-  "challenger_health": 92,
-  "incumbent_setup_score": 66,
-  "challenger_setup_score": 50
+  "incumbent_health": 51,
+  "challenger_health": 67,
+  "incumbent_setup_score": 53,
+  "challenger_setup_score": 41
+}
+```
+
+### huytieu/COG-second-brain → rohitg00/agentmemory
+
+- **Source:** automatic (high confidence)
+- **Dominance:** 1.000
+
+Reasons:
+
+- covers 100% of capabilities (9/9)
+- 19.47x the stars (30,945 vs 1,589)
+- 5.15x the star velocity (13.4/day vs 2.6/day)
+- no harder to set up (41 vs 43 friction)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "agent-runtime",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "memory-context",
+    "model-routing",
+    "multi-agent-orchestration",
+    "skills-plugins",
+    "team-collaboration"
+  ],
+  "challenger_capabilities": [
+    "agent-runtime",
+    "api-gateway",
+    "billing-metering",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "memory-context",
+    "model-routing",
+    "multi-agent-orchestration",
+    "notifications",
+    "quota-management",
+    "security-isolation",
+    "self-hosted",
+    "session-persistence",
+    "skills-plugins",
+    "team-collaboration"
+  ],
+  "incumbent_health": 57,
+  "challenger_health": 67,
+  "incumbent_setup_score": 43,
+  "challenger_setup_score": 41
 }
 ```
 
@@ -862,8 +1009,8 @@ Evidence:
 Reasons:
 
 - covers 100% of capabilities (5/5)
-- 53.84x the stars (28,052 vs 521)
-- 417.00x the star velocity (83.4/day vs 0.2/day)
+- 53.93x the stars (28,150 vs 522)
+- 302.00x the star velocity (60.4/day vs 0.2/day)
 - no harder to set up (24 vs 36 friction)
 
 Evidence:
@@ -892,13 +1039,13 @@ Evidence:
     "worktree-isolation"
   ],
   "incumbent_health": 50,
-  "challenger_health": 80,
+  "challenger_health": 75,
   "incumbent_setup_score": 36,
   "challenger_setup_score": 24
 }
 ```
 
-### kagisearch/kagimcp → nexu-io/opengame
+### josstei/maestro-orchestrate → rohitg00/agentmemory
 
 - **Source:** automatic (high confidence)
 - **Dominance:** 1.000
@@ -906,9 +1053,95 @@ Evidence:
 Reasons:
 
 - covers 100% of capabilities (4/4)
-- 11.76x the stars (6,903 vs 587)
-- 150.33x the star velocity (90.2/day vs 0.6/day)
-- no harder to set up (23 vs 46 friction)
+- 62.77x the stars (30,945 vs 493)
+- 268.00x the star velocity (13.4/day vs 0.0/day)
+- no harder to set up (41 vs 51 friction)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "cross-agent-support",
+    "mcp-support",
+    "multi-agent-orchestration",
+    "session-persistence"
+  ],
+  "challenger_capabilities": [
+    "agent-runtime",
+    "api-gateway",
+    "billing-metering",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "memory-context",
+    "model-routing",
+    "multi-agent-orchestration",
+    "notifications",
+    "quota-management",
+    "security-isolation",
+    "self-hosted",
+    "session-persistence",
+    "skills-plugins",
+    "team-collaboration"
+  ],
+  "incumbent_health": 46,
+  "challenger_health": 67,
+  "incumbent_setup_score": 51,
+  "challenger_setup_score": 41
+}
+```
+
+### jtydhr88/comfyui-custom-node-skills → thedivergentai/Game-Dev-Agentic-Skills
+
+- **Source:** automatic (high confidence)
+- **Dominance:** 1.000
+
+Reasons:
+
+- covers 100% of capabilities (4/4)
+- 3.30x the stars (1,071 vs 325)
+- 68.00x the star velocity (3.4/day vs 0.0/day)
+- no harder to set up (21 vs 50 friction)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "cross-agent-support",
+    "gui-desktop",
+    "multi-agent-orchestration",
+    "skills-plugins"
+  ],
+  "challenger_capabilities": [
+    "agent-runtime",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "memory-context",
+    "multi-agent-orchestration",
+    "parallel-execution",
+    "skills-plugins"
+  ],
+  "incumbent_health": 41,
+  "challenger_health": 54,
+  "incumbent_setup_score": 50,
+  "challenger_setup_score": 21
+}
+```
+
+### kagisearch/kagimcp → nexu-io/open-design
+
+- **Source:** automatic (high confidence)
+- **Dominance:** 1.000
+
+Reasons:
+
+- covers 100% of capabilities (4/4)
+- 191.73x the stars (112,352 vs 586)
+- 195.00x the star velocity (78.0/day vs 0.4/day)
+- no harder to set up (29 vs 46 friction)
 
 Evidence:
 
@@ -922,17 +1155,214 @@ Evidence:
   ],
   "challenger_capabilities": [
     "agent-runtime",
+    "api-gateway",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "mobile-access",
+    "model-routing",
+    "quota-distribution",
+    "self-hosted",
+    "session-persistence",
+    "skills-plugins"
+  ],
+  "incumbent_health": 48,
+  "challenger_health": 87,
+  "incumbent_setup_score": 46,
+  "challenger_setup_score": 29
+}
+```
+
+### maximhq/bifrost → farion1231/cc-switch
+
+- **Source:** automatic (high confidence)
+- **Dominance:** 1.000
+
+Reasons:
+
+- covers 100% of capabilities (7/7)
+- 15.45x the stars (161,553 vs 10,459)
+- 10.23x the star velocity (200.6/day vs 19.6/day)
+- no harder to set up (23 vs 57 friction)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "api-gateway",
+    "auto-failover",
+    "gui-desktop",
+    "mcp-support",
+    "model-routing",
+    "skills-plugins",
+    "usage-analytics"
+  ],
+  "challenger_capabilities": [
+    "api-gateway",
+    "auto-failover",
     "billing-metering",
     "cross-agent-support",
     "gui-desktop",
     "mcp-support",
+    "memory-context",
     "model-routing",
-    "self-hosted"
+    "multi-account-switching",
+    "parallel-execution",
+    "provider-aggregation",
+    "session-persistence",
+    "skills-plugins",
+    "usage-analytics"
   ],
-  "incumbent_health": 48,
-  "challenger_health": 79,
-  "incumbent_setup_score": 46,
+  "incumbent_health": 63,
+  "challenger_health": 94,
+  "incumbent_setup_score": 57,
   "challenger_setup_score": 23
+}
+```
+
+### mcpware/cross-code-organizer → genspark-ai/genoffice
+
+- **Source:** automatic (high confidence)
+- **Dominance:** 1.000
+
+Reasons:
+
+- covers 100% of capabilities (6/6)
+- 37.64x the stars (14,979 vs 398)
+- 270.00x the star velocity (108.0/day vs 0.4/day)
+- no harder to set up (20 vs 20 friction)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "agent-runtime",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "skills-plugins",
+    "usage-analytics"
+  ],
+  "challenger_capabilities": [
+    "agent-runtime",
+    "api-gateway",
+    "billing-metering",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "memory-context",
+    "model-routing",
+    "parallel-execution",
+    "self-hosted",
+    "skills-plugins",
+    "usage-analytics"
+  ],
+  "incumbent_health": 54,
+  "challenger_health": 84,
+  "incumbent_setup_score": 20,
+  "challenger_setup_score": 20
+}
+```
+
+### mdiri-ai/SoduWork → VoltAgent/claude-code-skills
+
+- **Source:** automatic (high confidence)
+- **Dominance:** 1.000
+
+Reasons:
+
+- covers 100% of capabilities (11/11)
+- 3.65x the stars (38,128 vs 10,437)
+- 46.16x the star velocity (92.3/day vs 2.0/day)
+- no harder to set up (23 vs 42 friction)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "agent-runtime",
+    "billing-metering",
+    "cross-agent-support",
+    "gui-desktop",
+    "mobile-access",
+    "multi-agent-orchestration",
+    "parallel-execution",
+    "security-isolation",
+    "self-hosted",
+    "skills-plugins",
+    "team-collaboration"
+  ],
+  "challenger_capabilities": [
+    "agent-runtime",
+    "billing-metering",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "memory-context",
+    "mobile-access",
+    "model-routing",
+    "multi-agent-orchestration",
+    "notifications",
+    "parallel-execution",
+    "security-isolation",
+    "self-hosted",
+    "skills-plugins",
+    "team-collaboration",
+    "usage-analytics",
+    "voice-input",
+    "worktree-isolation"
+  ],
+  "incumbent_health": 63,
+  "challenger_health": 86,
+  "incumbent_setup_score": 42,
+  "challenger_setup_score": 23
+}
+```
+
+### michaelshimeles/rstack → iOfficeAI/AionUi
+
+- **Source:** automatic (high confidence)
+- **Dominance:** 1.000
+
+Reasons:
+
+- covers 100% of capabilities (5/5)
+- 21.36x the stars (34,874 vs 1,633)
+- 8.22x the star velocity (14.8/day vs 1.8/day)
+- no harder to set up (2 vs 25 friction)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "agent-runtime",
+    "cross-agent-support",
+    "multi-agent-orchestration",
+    "skills-plugins",
+    "worktree-isolation"
+  ],
+  "challenger_capabilities": [
+    "agent-runtime",
+    "api-gateway",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "multi-agent-orchestration",
+    "notifications",
+    "parallel-execution",
+    "remote-control",
+    "skills-plugins",
+    "team-collaboration",
+    "worktree-isolation"
+  ],
+  "incumbent_health": 54,
+  "challenger_health": 66,
+  "incumbent_setup_score": 25,
+  "challenger_setup_score": 2
 }
 ```
 
@@ -944,8 +1374,8 @@ Evidence:
 Reasons:
 
 - covers 100% of capabilities (7/7)
-- 30.92x the stars (38,093 vs 1,232)
-- 30.82x the star velocity (92.5/day vs 3.0/day)
+- 30.80x the stars (38,128 vs 1,238)
+- 32.97x the star velocity (92.3/day vs 2.8/day)
 - no harder to set up (23 vs 29 friction)
 
 Evidence:
@@ -988,6 +1418,55 @@ Evidence:
 }
 ```
 
+### mnemon-dev/mnemon → rohitg00/agentmemory
+
+- **Source:** automatic (high confidence)
+- **Dominance:** 1.000
+
+Reasons:
+
+- covers 100% of capabilities (6/6)
+- 39.72x the stars (30,945 vs 779)
+- 11.17x the star velocity (13.4/day vs 1.2/day)
+- no harder to set up (41 vs 64 friction)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "api-gateway",
+    "cross-agent-support",
+    "mcp-support",
+    "memory-context",
+    "multi-agent-orchestration",
+    "skills-plugins"
+  ],
+  "challenger_capabilities": [
+    "agent-runtime",
+    "api-gateway",
+    "billing-metering",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "memory-context",
+    "model-routing",
+    "multi-agent-orchestration",
+    "notifications",
+    "quota-management",
+    "security-isolation",
+    "self-hosted",
+    "session-persistence",
+    "skills-plugins",
+    "team-collaboration"
+  ],
+  "incumbent_health": 51,
+  "challenger_health": 67,
+  "incumbent_setup_score": 64,
+  "challenger_setup_score": 41
+}
+```
+
 ### ndycode/codex-multi-auth → jlcodes99/cockpit-tools
 
 - **Source:** automatic (high confidence)
@@ -996,8 +1475,8 @@ Evidence:
 Reasons:
 
 - covers 100% of capabilities (7/7)
-- 37.14x the stars (21,577 vs 581)
-- 87.00x the star velocity (69.6/day vs 0.8/day)
+- 37.29x the stars (21,668 vs 581)
+- 78.25x the star velocity (62.6/day vs 0.8/day)
 - no harder to set up (32 vs 41 friction)
 
 Evidence:
@@ -1034,13 +1513,13 @@ Evidence:
     "worktree-isolation"
   ],
   "incumbent_health": 54,
-  "challenger_health": 77,
+  "challenger_health": 76,
   "incumbent_setup_score": 41,
   "challenger_setup_score": 32
 }
 ```
 
-### routatic/proxy → farion1231/cc-switch
+### okf-memory/okf-agent-memory → rohitg00/agentmemory
 
 - **Source:** automatic (high confidence)
 - **Dominance:** 1.000
@@ -1048,41 +1527,92 @@ Evidence:
 Reasons:
 
 - covers 100% of capabilities (5/5)
-- 163.85x the stars (161,231 vs 984)
-- 4280.00x the star velocity (214.0/day vs 0.0/day)
-- no harder to set up (23 vs 33 friction)
+- 34.58x the stars (30,945 vs 895)
+- 9.57x the star velocity (13.4/day vs 1.4/day)
+- no harder to set up (41 vs 45 friction)
 
 Evidence:
 
 ```json
 {
   "incumbent_capabilities": [
-    "auto-failover",
+    "agent-runtime",
     "cross-agent-support",
-    "gui-desktop",
-    "model-routing",
-    "provider-aggregation"
+    "mcp-support",
+    "memory-context",
+    "multi-agent-orchestration"
   ],
   "challenger_capabilities": [
+    "agent-runtime",
     "api-gateway",
-    "auto-failover",
     "billing-metering",
     "cross-agent-support",
     "gui-desktop",
     "mcp-support",
     "memory-context",
     "model-routing",
-    "multi-account-switching",
-    "parallel-execution",
-    "provider-aggregation",
+    "multi-agent-orchestration",
+    "notifications",
+    "quota-management",
+    "security-isolation",
+    "self-hosted",
     "session-persistence",
     "skills-plugins",
-    "usage-analytics"
+    "team-collaboration"
   ],
   "incumbent_health": 55,
-  "challenger_health": 94,
-  "incumbent_setup_score": 33,
-  "challenger_setup_score": 23
+  "challenger_health": 67,
+  "incumbent_setup_score": 45,
+  "challenger_setup_score": 41
+}
+```
+
+### ruvnet/metaharness → affaan-m/ECC
+
+- **Source:** automatic (high confidence)
+- **Dominance:** 1.000
+
+Reasons:
+
+- covers 100% of capabilities (6/6)
+- 413.13x the stars (323,483 vs 783)
+- 545.75x the star velocity (436.6/day vs 0.8/day)
+- no harder to set up (57 vs 58 friction)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "agent-runtime",
+    "cross-agent-support",
+    "mcp-support",
+    "model-routing",
+    "multi-agent-orchestration",
+    "skills-plugins"
+  ],
+  "challenger_capabilities": [
+    "agent-runtime",
+    "api-gateway",
+    "auto-failover",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "memory-context",
+    "model-routing",
+    "multi-agent-orchestration",
+    "notifications",
+    "parallel-execution",
+    "security-isolation",
+    "self-hosted",
+    "session-persistence",
+    "skills-plugins",
+    "worktree-isolation"
+  ],
+  "incumbent_health": 52,
+  "challenger_health": 89,
+  "incumbent_setup_score": 58,
+  "challenger_setup_score": 57
 }
 ```
 
@@ -1094,8 +1624,8 @@ Evidence:
 Reasons:
 
 - covers 100% of capabilities (8/8)
-- 56.33x the stars (28,052 vs 498)
-- 34.75x the star velocity (83.4/day vs 2.4/day)
+- 56.53x the stars (28,150 vs 498)
+- 43.14x the star velocity (60.4/day vs 1.4/day)
 - no harder to set up (24 vs 27 friction)
 
 Evidence:
@@ -1127,13 +1657,13 @@ Evidence:
     "worktree-isolation"
   ],
   "incumbent_health": 50,
-  "challenger_health": 80,
+  "challenger_health": 75,
   "incumbent_setup_score": 27,
   "challenger_setup_score": 24
 }
 ```
 
-### tigerless-labs/agent-memory → akitaonrails/ai-memory
+### tigerless-labs/agent-memory → cheaper-inference/OmniRoute
 
 - **Source:** automatic (high confidence)
 - **Dominance:** 1.000
@@ -1141,9 +1671,9 @@ Evidence:
 Reasons:
 
 - covers 100% of capabilities (6/6)
-- 4.56x the stars (17,021 vs 3,732)
-- 50.00x the star velocity (20.0/day vs 0.4/day)
-- no harder to set up (46 vs 49 friction)
+- 30.72x the stars (94,291 vs 3,069)
+- 5.15x the star velocity (150.6/day vs 29.2/day)
+- no harder to set up (32 vs 49 friction)
 
 Evidence:
 
@@ -1160,24 +1690,31 @@ Evidence:
   "challenger_capabilities": [
     "agent-runtime",
     "api-gateway",
+    "auto-failover",
+    "billing-metering",
     "cross-agent-support",
     "gui-desktop",
     "mcp-support",
     "memory-context",
+    "mobile-access",
     "model-routing",
+    "multi-agent-orchestration",
+    "notifications",
+    "quota-management",
     "security-isolation",
+    "self-hosted",
     "skills-plugins",
-    "team-collaboration",
+    "usage-analytics",
     "worktree-isolation"
   ],
-  "incumbent_health": 52,
-  "challenger_health": 66,
+  "incumbent_health": 58,
+  "challenger_health": 93,
   "incumbent_setup_score": 49,
-  "challenger_setup_score": 46
+  "challenger_setup_score": 32
 }
 ```
 
-### vaibhav-space/my-ai-coding-workflow → kajisho5/ffmpeg-skill
+### vaibhav-space/my-ai-coding-workflow → gotalab/cc-sdd
 
 - **Source:** automatic (high confidence)
 - **Dominance:** 1.000
@@ -1185,9 +1722,9 @@ Evidence:
 Reasons:
 
 - covers 100% of capabilities (4/4)
-- 46.29x the stars (16,711 vs 361)
-- 1311.00x the star velocity (262.2/day vs 0.2/day)
-- no harder to set up (50 vs 50 friction)
+- 10.55x the stars (3,810 vs 361)
+- 7.00x the star velocity (1.4/day vs 0.2/day)
+- no harder to set up (25 vs 50 friction)
 
 Evidence:
 
@@ -1201,56 +1738,46 @@ Evidence:
   ],
   "challenger_capabilities": [
     "agent-runtime",
-    "api-gateway",
-    "auto-failover",
     "cross-agent-support",
-    "mcp-support",
-    "memory-context",
     "multi-agent-orchestration",
-    "notifications",
-    "security-isolation",
     "skills-plugins",
-    "voice-input"
+    "team-collaboration"
   ],
   "incumbent_health": 47,
-  "challenger_health": 92,
+  "challenger_health": 55,
   "incumbent_setup_score": 50,
-  "challenger_setup_score": 50
+  "challenger_setup_score": 25
 }
 ```
 
-### yc-software/qm → affaan-m/ECC
+### vercel-labs/personal-agent-template → rohitg00/agentmemory
 
 - **Source:** automatic (high confidence)
 - **Dominance:** 1.000
 
 Reasons:
 
-- covers 100% of capabilities (10/10)
-- 19.42x the stars (322,867 vs 16,626)
-- 41.76x the star velocity (559.6/day vs 13.4/day)
-- no harder to set up (57 vs 57 friction)
+- covers 100% of capabilities (6/6)
+- 60.09x the stars (30,945 vs 515)
+- 33.50x the star velocity (13.4/day vs 0.4/day)
+- no harder to set up (41 vs 78 friction)
 
 Evidence:
 
 ```json
 {
   "incumbent_capabilities": [
-    "agent-runtime",
-    "cross-agent-support",
     "gui-desktop",
     "mcp-support",
-    "model-routing",
+    "memory-context",
     "notifications",
-    "security-isolation",
     "self-hosted",
-    "skills-plugins",
-    "worktree-isolation"
+    "session-persistence"
   ],
   "challenger_capabilities": [
     "agent-runtime",
     "api-gateway",
-    "auto-failover",
+    "billing-metering",
     "cross-agent-support",
     "gui-desktop",
     "mcp-support",
@@ -1258,57 +1785,113 @@ Evidence:
     "model-routing",
     "multi-agent-orchestration",
     "notifications",
-    "parallel-execution",
+    "quota-management",
     "security-isolation",
     "self-hosted",
     "session-persistence",
     "skills-plugins",
-    "worktree-isolation"
+    "team-collaboration"
   ],
-  "incumbent_health": 61,
-  "challenger_health": 89,
-  "incumbent_setup_score": 57,
-  "challenger_setup_score": 57
+  "incumbent_health": 44,
+  "challenger_health": 67,
+  "incumbent_setup_score": 78,
+  "challenger_setup_score": 41
 }
 ```
 
-### basketikun/chatgpt2api → decolua/9router
+### wenfxl/openai-cpa → milind-soni/OpenMausBot
 
-- **Source:** automatic (medium confidence)
-- **Dominance:** 0.991
+- **Source:** automatic (high confidence)
+- **Dominance:** 1.000
 
 Reasons:
 
 - covers 100% of capabilities (4/4)
-- 4.70x the stars (33,445 vs 7,122)
-- 4.83x the star velocity (29.0/day vs 6.0/day)
-- slightly heavier setup (+1 friction, within tolerance)
+- 23.22x the stars (32,443 vs 1,397)
+- 20.42x the star velocity (106.8/day vs 5.2/day)
+- no harder to set up (34 vs 57 friction)
 
 Evidence:
 
 ```json
 {
   "incumbent_capabilities": [
-    "billing-metering",
-    "multi-account-switching",
-    "quota-management",
-    "self-hosted"
+    "multi-agent-orchestration",
+    "notifications",
+    "security-isolation",
+    "skills-plugins"
   ],
   "challenger_capabilities": [
     "api-gateway",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "mobile-access",
+    "model-routing",
+    "multi-agent-orchestration",
+    "notifications",
+    "security-isolation",
+    "self-hosted",
+    "skills-plugins",
+    "voice-input"
+  ],
+  "incumbent_health": 53,
+  "challenger_health": 86,
+  "incumbent_setup_score": 57,
+  "challenger_setup_score": 34
+}
+```
+
+### AMAP-ML/LongHorizon-Harness → cheaper-inference/OmniRoute
+
+- **Source:** automatic (medium confidence)
+- **Dominance:** 0.990
+
+Reasons:
+
+- covers 100% of capabilities (8/8)
+- 48.88x the stars (94,291 vs 1,929)
+- 125.50x the star velocity (150.6/day vs 1.2/day)
+- slightly heavier setup (+2 friction, within tolerance)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "api-gateway",
+    "auto-failover",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "model-routing",
+    "security-isolation",
+    "self-hosted"
+  ],
+  "challenger_capabilities": [
+    "agent-runtime",
+    "api-gateway",
+    "auto-failover",
     "billing-metering",
     "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "memory-context",
+    "mobile-access",
     "model-routing",
-    "multi-account-switching",
+    "multi-agent-orchestration",
+    "notifications",
     "quota-management",
-    "remote-control",
+    "security-isolation",
     "self-hosted",
-    "usage-analytics"
+    "skills-plugins",
+    "usage-analytics",
+    "worktree-isolation"
   ],
-  "incumbent_health": 54,
-  "challenger_health": 66,
-  "incumbent_setup_score": 72,
-  "challenger_setup_score": 73
+  "incumbent_health": 57,
+  "challenger_health": 93,
+  "incumbent_setup_score": 30,
+  "challenger_setup_score": 32
 }
 ```
 
@@ -1320,8 +1903,8 @@ Evidence:
 Reasons:
 
 - covers 100% of capabilities (7/7)
-- 22.10x the stars (67,436 vs 3,052)
-- 28.31x the star velocity (164.2/day vs 5.8/day)
+- 22.11x the stars (67,648 vs 3,060)
+- 39.28x the star velocity (141.4/day vs 3.6/day)
 - slightly heavier setup (+2 friction, within tolerance)
 
 Evidence:
@@ -1363,17 +1946,17 @@ Evidence:
 }
 ```
 
-### RooAGI/Membrick → Gentleman-Programming/engram
+### giuseppe-trisciuoglio/developer-kit → thedivergentai/Game-Dev-Agentic-Skills
 
 - **Source:** automatic (high confidence)
-- **Dominance:** 0.986
+- **Dominance:** 0.988
 
 Reasons:
 
-- covers 100% of capabilities (4/4)
-- 17.96x the stars (8,567 vs 477)
-- 4.47x the star velocity (15.2/day vs 3.4/day)
-- no harder to set up (34 vs 37 friction)
+- covers 100% of capabilities (5/5)
+- 2.85x the stars (1,071 vs 376)
+- 8.50x the star velocity (3.4/day vs 0.4/day)
+- no harder to set up (21 vs 66 friction)
 
 Evidence:
 
@@ -1382,33 +1965,37 @@ Evidence:
   "incumbent_capabilities": [
     "agent-runtime",
     "cross-agent-support",
-    "mcp-support",
-    "memory-context"
+    "memory-context",
+    "multi-agent-orchestration",
+    "skills-plugins"
   ],
   "challenger_capabilities": [
     "agent-runtime",
     "cross-agent-support",
+    "gui-desktop",
     "mcp-support",
     "memory-context",
-    "session-persistence"
+    "multi-agent-orchestration",
+    "parallel-execution",
+    "skills-plugins"
   ],
-  "incumbent_health": 52,
-  "challenger_health": 63,
-  "incumbent_setup_score": 37,
-  "challenger_setup_score": 34
+  "incumbent_health": 39,
+  "challenger_health": 54,
+  "incumbent_setup_score": 66,
+  "challenger_setup_score": 21
 }
 ```
 
-### hex/claude-council → HKUDS/DeepTutor
+### Autoloops/greplica → rohitg00/agentmemory
 
 - **Source:** automatic (medium confidence)
 - **Dominance:** 0.980
 
 Reasons:
 
-- covers 100% of capabilities (8/8)
-- 68.39x the stars (67,436 vs 986)
-- 91.22x the star velocity (164.2/day vs 1.8/day)
+- covers 100% of capabilities (5/5)
+- 69.85x the stars (30,945 vs 443)
+- 268.00x the star velocity (13.4/day vs 0.0/day)
 - slightly heavier setup (+4 friction, within tolerance)
 
 Evidence:
@@ -1418,135 +2005,97 @@ Evidence:
   "incumbent_capabilities": [
     "agent-runtime",
     "cross-agent-support",
-    "gui-desktop",
-    "mcp-support",
     "memory-context",
-    "model-routing",
-    "multi-agent-orchestration",
-    "session-persistence"
-  ],
-  "challenger_capabilities": [
-    "agent-runtime",
-    "auto-failover",
-    "billing-metering",
-    "cross-agent-support",
-    "gui-desktop",
-    "mcp-support",
-    "memory-context",
-    "model-routing",
-    "multi-account-switching",
-    "multi-agent-orchestration",
-    "security-isolation",
     "self-hosted",
-    "session-persistence",
-    "skills-plugins",
-    "team-collaboration",
-    "usage-analytics",
-    "worktree-isolation"
-  ],
-  "incumbent_health": 51,
-  "challenger_health": 89,
-  "incumbent_setup_score": 53,
-  "challenger_setup_score": 57
-}
-```
-
-### josstei/maestro-orchestrate → HKUDS/DeepTutor
-
-- **Source:** automatic (medium confidence)
-- **Dominance:** 0.970
-
-Reasons:
-
-- covers 100% of capabilities (4/4)
-- 136.79x the stars (67,436 vs 493)
-- 3284.00x the star velocity (164.2/day vs 0.0/day)
-- slightly heavier setup (+6 friction, within tolerance)
-
-Evidence:
-
-```json
-{
-  "incumbent_capabilities": [
-    "cross-agent-support",
-    "mcp-support",
-    "multi-agent-orchestration",
-    "session-persistence"
-  ],
-  "challenger_capabilities": [
-    "agent-runtime",
-    "auto-failover",
-    "billing-metering",
-    "cross-agent-support",
-    "gui-desktop",
-    "mcp-support",
-    "memory-context",
-    "model-routing",
-    "multi-account-switching",
-    "multi-agent-orchestration",
-    "security-isolation",
-    "self-hosted",
-    "session-persistence",
-    "skills-plugins",
-    "team-collaboration",
-    "usage-analytics",
-    "worktree-isolation"
-  ],
-  "incumbent_health": 46,
-  "challenger_health": 89,
-  "incumbent_setup_score": 51,
-  "challenger_setup_score": 57
-}
-```
-
-### jtydhr88/comfyui-custom-node-skills → cloudflare/security-audit-skill
-
-- **Source:** automatic (medium confidence)
-- **Dominance:** 0.970
-
-Reasons:
-
-- covers 100% of capabilities (4/4)
-- 269.57x the stars (87,609 vs 325)
-- 10270.60x the star velocity (513.5/day vs 0.0/day)
-- slightly heavier setup (+6 friction, within tolerance)
-
-Evidence:
-
-```json
-{
-  "incumbent_capabilities": [
-    "cross-agent-support",
-    "gui-desktop",
-    "multi-agent-orchestration",
     "skills-plugins"
   ],
   "challenger_capabilities": [
     "agent-runtime",
+    "api-gateway",
+    "billing-metering",
     "cross-agent-support",
     "gui-desktop",
+    "mcp-support",
+    "memory-context",
+    "model-routing",
     "multi-agent-orchestration",
     "notifications",
-    "skills-plugins"
+    "quota-management",
+    "security-isolation",
+    "self-hosted",
+    "session-persistence",
+    "skills-plugins",
+    "team-collaboration"
   ],
   "incumbent_health": 41,
-  "challenger_health": 84,
-  "incumbent_setup_score": 50,
-  "challenger_setup_score": 56
+  "challenger_health": 67,
+  "incumbent_setup_score": 37,
+  "challenger_setup_score": 41
 }
 ```
 
-### vibeeval/vibecosystem → huytieu/COG-second-brain
+### oracle/mcp → cheaper-inference/OmniRoute
 
 - **Source:** automatic (medium confidence)
-- **Dominance:** 0.960
+- **Dominance:** 0.980
+
+Reasons:
+
+- covers 100% of capabilities (6/6)
+- 191.26x the stars (94,291 vs 493)
+- 251.00x the star velocity (150.6/day vs 0.6/day)
+- slightly heavier setup (+4 friction, within tolerance)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "agent-runtime",
+    "cross-agent-support",
+    "mcp-support",
+    "model-routing",
+    "multi-agent-orchestration",
+    "security-isolation"
+  ],
+  "challenger_capabilities": [
+    "agent-runtime",
+    "api-gateway",
+    "auto-failover",
+    "billing-metering",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "memory-context",
+    "mobile-access",
+    "model-routing",
+    "multi-agent-orchestration",
+    "notifications",
+    "quota-management",
+    "security-isolation",
+    "self-hosted",
+    "skills-plugins",
+    "usage-analytics",
+    "worktree-isolation"
+  ],
+  "incumbent_health": 53,
+  "challenger_health": 93,
+  "incumbent_setup_score": 28,
+  "challenger_setup_score": 32
+}
+```
+
+### vibeeval/vibecosystem → rohitg00/agentmemory
+
+- **Source:** automatic (medium confidence)
+- **Dominance:** 0.980
 
 Reasons:
 
 - covers 100% of capabilities (5/5)
-- 2.87x the stars (1,588 vs 554)
-- 68.00x the star velocity (3.4/day vs 0.0/day)
-- slightly heavier setup (+6 friction, within tolerance)
+- 55.86x the stars (30,945 vs 554)
+- 268.00x the star velocity (13.4/day vs 0.0/day)
+- slightly heavier setup (+4 friction, within tolerance)
 
 Evidence:
 
@@ -1561,32 +2110,94 @@ Evidence:
   ],
   "challenger_capabilities": [
     "agent-runtime",
+    "api-gateway",
+    "billing-metering",
     "cross-agent-support",
     "gui-desktop",
     "mcp-support",
     "memory-context",
     "model-routing",
     "multi-agent-orchestration",
+    "notifications",
+    "quota-management",
+    "security-isolation",
+    "self-hosted",
+    "session-persistence",
     "skills-plugins",
     "team-collaboration"
   ],
   "incumbent_health": 49,
-  "challenger_health": 57,
+  "challenger_health": 67,
   "incumbent_setup_score": 37,
-  "challenger_setup_score": 43
+  "challenger_setup_score": 41
+}
+```
+
+### GoogleCloudPlatform/knowledge-compiler → cheaper-inference/OmniRoute
+
+- **Source:** automatic (medium confidence)
+- **Dominance:** 0.975
+
+Reasons:
+
+- covers 100% of capabilities (10/10)
+- 302.21x the stars (94,291 vs 312)
+- 19.79x the star velocity (150.6/day vs 7.6/day)
+- slightly heavier setup (+5 friction, within tolerance)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "agent-runtime",
+    "api-gateway",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "memory-context",
+    "notifications",
+    "self-hosted",
+    "skills-plugins",
+    "worktree-isolation"
+  ],
+  "challenger_capabilities": [
+    "agent-runtime",
+    "api-gateway",
+    "auto-failover",
+    "billing-metering",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "memory-context",
+    "mobile-access",
+    "model-routing",
+    "multi-agent-orchestration",
+    "notifications",
+    "quota-management",
+    "security-isolation",
+    "self-hosted",
+    "skills-plugins",
+    "usage-analytics",
+    "worktree-isolation"
+  ],
+  "incumbent_health": 56,
+  "challenger_health": 93,
+  "incumbent_setup_score": 27,
+  "challenger_setup_score": 32
 }
 ```
 
 ### CopilotKit/OpenBot → affaan-m/ECC
 
 - **Source:** automatic (high confidence)
-- **Dominance:** 0.957
+- **Dominance:** 0.965
 
 Reasons:
 
 - covers 100% of capabilities (10/10)
-- 20.48x the stars (322,867 vs 15,767)
-- 3.53x the star velocity (559.6/day vs 158.6/day)
+- 20.45x the stars (323,483 vs 15,820)
+- 3.78x the star velocity (436.6/day vs 115.4/day)
 - no harder to set up (57 vs 64 friction)
 
 Evidence:
@@ -1623,191 +2234,57 @@ Evidence:
     "skills-plugins",
     "worktree-isolation"
   ],
-  "incumbent_health": 84,
+  "incumbent_health": 83,
   "challenger_health": 89,
   "incumbent_setup_score": 64,
   "challenger_setup_score": 57
 }
 ```
 
-### grpcer/ownmem → Gentleman-Programming/engram
+### Ryze-AI-Adgent/open-seo-mcp-claude-skills → affaan-m/ECC
 
 - **Source:** automatic (medium confidence)
-- **Dominance:** 0.955
-
-Reasons:
-
-- covers 100% of capabilities (4/4)
-- 19.92x the stars (8,567 vs 430)
-- 304.00x the star velocity (15.2/day vs 0.0/day)
-- slightly heavier setup (+9 friction, within tolerance)
-
-Evidence:
-
-```json
-{
-  "incumbent_capabilities": [
-    "agent-runtime",
-    "cross-agent-support",
-    "mcp-support",
-    "memory-context"
-  ],
-  "challenger_capabilities": [
-    "agent-runtime",
-    "cross-agent-support",
-    "mcp-support",
-    "memory-context",
-    "session-persistence"
-  ],
-  "incumbent_health": 55,
-  "challenger_health": 63,
-  "incumbent_setup_score": 25,
-  "challenger_setup_score": 34
-}
-```
-
-### AhmadHassan-BTed/Jantt → VoltAgent/claude-code-skills
-
-- **Source:** automatic (medium confidence)
-- **Dominance:** 0.950
-
-Reasons:
-
-- covers 100% of capabilities (6/6)
-- 6.11x the stars (38,093 vs 6,232)
-- 1849.20x the star velocity (92.5/day vs 0.0/day)
-- slightly heavier setup (+10 friction, within tolerance)
-
-Evidence:
-
-```json
-{
-  "incumbent_capabilities": [
-    "cross-agent-support",
-    "gui-desktop",
-    "mcp-support",
-    "mobile-access",
-    "model-routing",
-    "team-collaboration"
-  ],
-  "challenger_capabilities": [
-    "agent-runtime",
-    "billing-metering",
-    "cross-agent-support",
-    "gui-desktop",
-    "mcp-support",
-    "memory-context",
-    "mobile-access",
-    "model-routing",
-    "multi-agent-orchestration",
-    "notifications",
-    "parallel-execution",
-    "security-isolation",
-    "self-hosted",
-    "skills-plugins",
-    "team-collaboration",
-    "usage-analytics",
-    "voice-input",
-    "worktree-isolation"
-  ],
-  "incumbent_health": 63,
-  "challenger_health": 86,
-  "incumbent_setup_score": 13,
-  "challenger_setup_score": 23
-}
-```
-
-### johannesjo/parallel-code → leepokai/Codync
-
-- **Source:** automatic (high confidence)
-- **Dominance:** 0.949
-
-Reasons:
-
-- covers 100% of capabilities (7/7)
-- 2.40x the stars (2,699 vs 1,124)
-- 8.75x the star velocity (7.0/day vs 0.8/day)
-- no harder to set up (9 vs 33 friction)
-
-Evidence:
-
-```json
-{
-  "incumbent_capabilities": [
-    "agent-runtime",
-    "cross-agent-support",
-    "gui-desktop",
-    "mobile-access",
-    "notifications",
-    "remote-control",
-    "worktree-isolation"
-  ],
-  "challenger_capabilities": [
-    "agent-runtime",
-    "cross-agent-support",
-    "gui-desktop",
-    "mcp-support",
-    "mobile-access",
-    "multi-agent-orchestration",
-    "notifications",
-    "parallel-execution",
-    "remote-control",
-    "security-isolation",
-    "usage-analytics",
-    "worktree-isolation"
-  ],
-  "incumbent_health": 55,
-  "challenger_health": 62,
-  "incumbent_setup_score": 33,
-  "challenger_setup_score": 9
-}
-```
-
-### okf-memory/okf-agent-memory → HKUDS/DeepTutor
-
-- **Source:** automatic (medium confidence)
-- **Dominance:** 0.940
+- **Dominance:** 0.965
 
 Reasons:
 
 - covers 100% of capabilities (5/5)
-- 75.52x the stars (67,436 vs 893)
-- 164.20x the star velocity (164.2/day vs 1.0/day)
-- slightly heavier setup (+12 friction, within tolerance)
+- 27.00x the stars (323,483 vs 11,980)
+- 10.86x the star velocity (436.6/day vs 40.2/day)
+- slightly heavier setup (+7 friction, within tolerance)
 
 Evidence:
 
 ```json
 {
   "incumbent_capabilities": [
-    "agent-runtime",
     "cross-agent-support",
     "mcp-support",
-    "memory-context",
-    "multi-agent-orchestration"
+    "model-routing",
+    "security-isolation",
+    "skills-plugins"
   ],
   "challenger_capabilities": [
     "agent-runtime",
+    "api-gateway",
     "auto-failover",
-    "billing-metering",
     "cross-agent-support",
     "gui-desktop",
     "mcp-support",
     "memory-context",
     "model-routing",
-    "multi-account-switching",
     "multi-agent-orchestration",
+    "notifications",
+    "parallel-execution",
     "security-isolation",
     "self-hosted",
     "session-persistence",
     "skills-plugins",
-    "team-collaboration",
-    "usage-analytics",
     "worktree-isolation"
   ],
-  "incumbent_health": 55,
+  "incumbent_health": 62,
   "challenger_health": 89,
-  "incumbent_setup_score": 45,
+  "incumbent_setup_score": 50,
   "challenger_setup_score": 57
 }
 ```
@@ -1815,13 +2292,13 @@ Evidence:
 ### onehumanbeing/esp32-iphone-agent → VoltAgent/claude-code-skills
 
 - **Source:** automatic (medium confidence)
-- **Dominance:** 0.924
+- **Dominance:** 0.960
 
 Reasons:
 
 - covers 100% of capabilities (5/5)
-- 6.18x the stars (38,093 vs 6,160)
-- 3.73x the star velocity (92.5/day vs 24.8/day)
+- 6.16x the stars (38,128 vs 6,194)
+- 5.92x the star velocity (92.3/day vs 15.6/day)
 - slightly heavier setup (+8 friction, within tolerance)
 
 Evidence:
@@ -1855,23 +2332,437 @@ Evidence:
     "voice-input",
     "worktree-isolation"
   ],
-  "incumbent_health": 69,
+  "incumbent_health": 67,
   "challenger_health": 86,
   "incumbent_setup_score": 15,
   "challenger_setup_score": 23
 }
 ```
 
-### KKKKhazix/agent-autoloop → jlcodes99/cockpit-tools
+### 1llu50ry/Decompile → cheaper-inference/OmniRoute
 
 - **Source:** automatic (medium confidence)
-- **Dominance:** 0.914
+- **Dominance:** 0.955
 
 Reasons:
 
 - covers 100% of capabilities (7/7)
-- 2.91x the stars (21,577 vs 7,410)
-- 3.11x the star velocity (69.6/day vs 22.4/day)
+- 142.87x the stars (94,291 vs 660)
+- 62.75x the star velocity (150.6/day vs 2.4/day)
+- slightly heavier setup (+9 friction, within tolerance)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "auto-failover",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "memory-context",
+    "multi-agent-orchestration",
+    "skills-plugins"
+  ],
+  "challenger_capabilities": [
+    "agent-runtime",
+    "api-gateway",
+    "auto-failover",
+    "billing-metering",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "memory-context",
+    "mobile-access",
+    "model-routing",
+    "multi-agent-orchestration",
+    "notifications",
+    "quota-management",
+    "security-isolation",
+    "self-hosted",
+    "skills-plugins",
+    "usage-analytics",
+    "worktree-isolation"
+  ],
+  "incumbent_health": 57,
+  "challenger_health": 93,
+  "incumbent_setup_score": 23,
+  "challenger_setup_score": 32
+}
+```
+
+### grpcer/ownmem → Gentleman-Programming/engram
+
+- **Source:** automatic (medium confidence)
+- **Dominance:** 0.955
+
+Reasons:
+
+- covers 100% of capabilities (4/4)
+- 19.95x the stars (8,580 vs 430)
+- 220.00x the star velocity (11.0/day vs 0.0/day)
+- slightly heavier setup (+9 friction, within tolerance)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "agent-runtime",
+    "cross-agent-support",
+    "mcp-support",
+    "memory-context"
+  ],
+  "challenger_capabilities": [
+    "agent-runtime",
+    "cross-agent-support",
+    "mcp-support",
+    "memory-context",
+    "session-persistence"
+  ],
+  "incumbent_health": 55,
+  "challenger_health": 62,
+  "incumbent_setup_score": 25,
+  "challenger_setup_score": 34
+}
+```
+
+### hkcanan/katmer-code → affaan-m/ECC
+
+- **Source:** automatic (medium confidence)
+- **Dominance:** 0.955
+
+Reasons:
+
+- covers 100% of capabilities (6/6)
+- 673.92x the stars (323,483 vs 480)
+- 8732.00x the star velocity (436.6/day vs 0.0/day)
+- slightly heavier setup (+9 friction, within tolerance)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "cross-agent-support",
+    "mcp-support",
+    "model-routing",
+    "multi-agent-orchestration",
+    "notifications",
+    "parallel-execution"
+  ],
+  "challenger_capabilities": [
+    "agent-runtime",
+    "api-gateway",
+    "auto-failover",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "memory-context",
+    "model-routing",
+    "multi-agent-orchestration",
+    "notifications",
+    "parallel-execution",
+    "security-isolation",
+    "self-hosted",
+    "session-persistence",
+    "skills-plugins",
+    "worktree-isolation"
+  ],
+  "incumbent_health": 41,
+  "challenger_health": 89,
+  "incumbent_setup_score": 48,
+  "challenger_setup_score": 57
+}
+```
+
+### codecoradev/uteke → rohitg00/agentmemory
+
+- **Source:** automatic (medium confidence)
+- **Dominance:** 0.945
+
+Reasons:
+
+- covers 100% of capabilities (6/6)
+- 92.10x the stars (30,945 vs 336)
+- 16.75x the star velocity (13.4/day vs 0.8/day)
+- slightly heavier setup (+11 friction, within tolerance)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "memory-context",
+    "multi-agent-orchestration",
+    "self-hosted"
+  ],
+  "challenger_capabilities": [
+    "agent-runtime",
+    "api-gateway",
+    "billing-metering",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "memory-context",
+    "model-routing",
+    "multi-agent-orchestration",
+    "notifications",
+    "quota-management",
+    "security-isolation",
+    "self-hosted",
+    "session-persistence",
+    "skills-plugins",
+    "team-collaboration"
+  ],
+  "incumbent_health": 53,
+  "challenger_health": 67,
+  "incumbent_setup_score": 30,
+  "challenger_setup_score": 41
+}
+```
+
+### johannesjo/parallel-code → paperclipai/paperclip
+
+- **Source:** automatic (medium confidence)
+- **Dominance:** 0.940
+
+Reasons:
+
+- covers 100% of capabilities (7/7)
+- 108.51x the stars (122,185 vs 1,126)
+- 210.20x the star velocity (210.2/day vs 1.0/day)
+- slightly heavier setup (+12 friction, within tolerance)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "agent-runtime",
+    "cross-agent-support",
+    "gui-desktop",
+    "mobile-access",
+    "notifications",
+    "remote-control",
+    "worktree-isolation"
+  ],
+  "challenger_capabilities": [
+    "agent-runtime",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "memory-context",
+    "mobile-access",
+    "model-routing",
+    "multi-agent-orchestration",
+    "notifications",
+    "remote-control",
+    "security-isolation",
+    "self-hosted",
+    "session-persistence",
+    "skills-plugins",
+    "team-collaboration",
+    "usage-analytics",
+    "worktree-isolation"
+  ],
+  "incumbent_health": 55,
+  "challenger_health": 89,
+  "incumbent_setup_score": 33,
+  "challenger_setup_score": 45
+}
+```
+
+### riponcm/projectmem → genspark-ai/genoffice
+
+- **Source:** automatic (medium confidence)
+- **Dominance:** 0.940
+
+Reasons:
+
+- covers 100% of capabilities (6/6)
+- 16.72x the stars (14,979 vs 896)
+- 180.00x the star velocity (108.0/day vs 0.6/day)
+- slightly heavier setup (+12 friction, within tolerance)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "agent-runtime",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "memory-context",
+    "usage-analytics"
+  ],
+  "challenger_capabilities": [
+    "agent-runtime",
+    "api-gateway",
+    "billing-metering",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "memory-context",
+    "model-routing",
+    "parallel-execution",
+    "self-hosted",
+    "skills-plugins",
+    "usage-analytics"
+  ],
+  "incumbent_health": 58,
+  "challenger_health": 84,
+  "incumbent_setup_score": 8,
+  "challenger_setup_score": 20
+}
+```
+
+### wainmann/agent-manager → iOfficeAI/AionUi
+
+- **Source:** automatic (high confidence)
+- **Dominance:** 0.939
+
+Reasons:
+
+- covers 100% of capabilities (5/5)
+- 47.25x the stars (34,874 vs 738)
+- 3.07x the star velocity (14.8/day vs 4.8/day)
+- no harder to set up (2 vs 10 friction)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "agent-runtime",
+    "cross-agent-support",
+    "mcp-support",
+    "notifications",
+    "worktree-isolation"
+  ],
+  "challenger_capabilities": [
+    "agent-runtime",
+    "api-gateway",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "multi-agent-orchestration",
+    "notifications",
+    "parallel-execution",
+    "remote-control",
+    "skills-plugins",
+    "team-collaboration",
+    "worktree-isolation"
+  ],
+  "incumbent_health": 56,
+  "challenger_health": 66,
+  "incumbent_setup_score": 10,
+  "challenger_setup_score": 2
+}
+```
+
+### basketikun/chatgpt2api → decolua/9router
+
+- **Source:** automatic (medium confidence)
+- **Dominance:** 0.938
+
+Reasons:
+
+- covers 100% of capabilities (4/4)
+- 4.69x the stars (33,473 vs 7,132)
+- 3.17x the star velocity (18.4/day vs 5.8/day)
+- slightly heavier setup (+1 friction, within tolerance)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "billing-metering",
+    "multi-account-switching",
+    "quota-management",
+    "self-hosted"
+  ],
+  "challenger_capabilities": [
+    "api-gateway",
+    "billing-metering",
+    "cross-agent-support",
+    "model-routing",
+    "multi-account-switching",
+    "quota-management",
+    "remote-control",
+    "self-hosted",
+    "usage-analytics"
+  ],
+  "incumbent_health": 54,
+  "challenger_health": 64,
+  "incumbent_setup_score": 72,
+  "challenger_setup_score": 73
+}
+```
+
+### newsnowlabs/dockside → greenfield-inc/Pane
+
+- **Source:** automatic (high confidence)
+- **Dominance:** 0.935
+
+Reasons:
+
+- covers 100% of capabilities (7/7)
+- 2.26x the stars (731 vs 324)
+- 24.00x the star velocity (1.2/day vs 0.0/day)
+- no harder to set up (29 vs 65 friction)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "agent-runtime",
+    "cross-agent-support",
+    "parallel-execution",
+    "remote-control",
+    "self-hosted",
+    "team-collaboration",
+    "worktree-isolation"
+  ],
+  "challenger_capabilities": [
+    "agent-runtime",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "mobile-access",
+    "model-routing",
+    "multi-agent-orchestration",
+    "notifications",
+    "parallel-execution",
+    "remote-control",
+    "self-hosted",
+    "team-collaboration",
+    "voice-input",
+    "worktree-isolation"
+  ],
+  "incumbent_health": 48,
+  "challenger_health": 56,
+  "incumbent_setup_score": 65,
+  "challenger_setup_score": 29
+}
+```
+
+### KKKKhazix/agent-autoloop → jlcodes99/cockpit-tools
+
+- **Source:** automatic (medium confidence)
+- **Dominance:** 0.928
+
+Reasons:
+
+- covers 100% of capabilities (7/7)
+- 2.91x the stars (21,668 vs 7,438)
+- 3.48x the star velocity (62.6/day vs 18.0/day)
 - slightly heavier setup (+4 friction, within tolerance)
 
 Evidence:
@@ -1907,8 +2798,8 @@ Evidence:
     "voice-input",
     "worktree-isolation"
   ],
-  "incumbent_health": 64,
-  "challenger_health": 77,
+  "incumbent_health": 63,
+  "challenger_health": 76,
   "incumbent_setup_score": 28,
   "challenger_setup_score": 32
 }
@@ -1917,13 +2808,13 @@ Evidence:
 ### langfuse/langfuse → cheaper-inference/OmniRoute
 
 - **Source:** automatic (medium confidence)
-- **Dominance:** 0.908
+- **Dominance:** 0.913
 
 Reasons:
 
 - covers 100% of capabilities (9/9)
-- 2.44x the stars (94,084 vs 38,600)
-- 4.80x the star velocity (179.6/day vs 37.4/day)
+- 2.44x the stars (94,291 vs 38,657)
+- 5.12x the star velocity (150.6/day vs 29.4/day)
 - slightly heavier setup (+8 friction, within tolerance)
 
 Evidence:
@@ -1961,24 +2852,24 @@ Evidence:
     "usage-analytics",
     "worktree-isolation"
   ],
-  "incumbent_health": 76,
+  "incumbent_health": 75,
   "challenger_health": 93,
   "incumbent_setup_score": 24,
   "challenger_setup_score": 32
 }
 ```
 
-### automagik-si/genie → kivio-app/kivio
+### RooAGI/Membrick → rohitg00/agentmemory
 
-- **Source:** automatic (high confidence)
-- **Dominance:** 0.901
+- **Source:** automatic (medium confidence)
+- **Dominance:** 0.898
 
 Reasons:
 
-- covers 100% of capabilities (7/7)
-- 1.94x the stars (682 vs 352)
-- 172.00x the star velocity (8.6/day vs 0.0/day)
-- no harder to set up (17 vs 50 friction)
+- covers 100% of capabilities (4/4)
+- 63.28x the stars (30,945 vs 489)
+- 2.58x the star velocity (13.4/day vs 5.2/day)
+- slightly heavier setup (+4 friction, within tolerance)
 
 Evidence:
 
@@ -1987,9 +2878,54 @@ Evidence:
   "incumbent_capabilities": [
     "agent-runtime",
     "cross-agent-support",
+    "mcp-support",
+    "memory-context"
+  ],
+  "challenger_capabilities": [
+    "agent-runtime",
+    "api-gateway",
+    "billing-metering",
+    "cross-agent-support",
     "gui-desktop",
     "mcp-support",
+    "memory-context",
+    "model-routing",
     "multi-agent-orchestration",
+    "notifications",
+    "quota-management",
+    "security-isolation",
+    "self-hosted",
+    "session-persistence",
+    "skills-plugins",
+    "team-collaboration"
+  ],
+  "incumbent_health": 52,
+  "challenger_health": 67,
+  "incumbent_setup_score": 37,
+  "challenger_setup_score": 41
+}
+```
+
+### GizClaw/flowcraft → kivio-app/kivio
+
+- **Source:** automatic (high confidence)
+- **Dominance:** 0.888
+
+Reasons:
+
+- covers 100% of capabilities (5/5)
+- 1.84x the stars (687 vs 374)
+- 5.23x the star velocity (8.0/day vs 1.5/day)
+- no harder to set up (17 vs 28 friction)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "cross-agent-support",
+    "mcp-support",
+    "memory-context",
     "skills-plugins",
     "worktree-isolation"
   ],
@@ -2006,9 +2942,9 @@ Evidence:
     "skills-plugins",
     "worktree-isolation"
   ],
-  "incumbent_health": 55,
-  "challenger_health": 62,
-  "incumbent_setup_score": 50,
+  "incumbent_health": 52,
+  "challenger_health": 61,
+  "incumbent_setup_score": 28,
   "challenger_setup_score": 17
 }
 ```
@@ -2016,13 +2952,13 @@ Evidence:
 ### rsmdt/the-startup → thedivergentai/Game-Dev-Agentic-Skills
 
 - **Source:** automatic (high confidence)
-- **Dominance:** 0.885
+- **Dominance:** 0.886
 
 Reasons:
 
 - covers 100% of capabilities (4/4)
-- 1.81x the stars (1,067 vs 589)
-- 76.00x the star velocity (3.8/day vs 0.0/day)
+- 1.82x the stars (1,071 vs 588)
+- 68.00x the star velocity (3.4/day vs 0.0/day)
 - no harder to set up (21 vs 25 friction)
 
 Evidence:
@@ -2052,16 +2988,55 @@ Evidence:
 }
 ```
 
+### managedcode/dotnet-skills → data-goblin/power-bi-agentic-development
+
+- **Source:** automatic (medium confidence)
+- **Dominance:** 0.862
+
+Reasons:
+
+- covers 100% of capabilities (6/6)
+- 2.13x the stars (1,133 vs 533)
+- 20.00x the star velocity (1.0/day vs 0.0/day)
+- slightly heavier setup (+12 friction, within tolerance)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "agent-runtime",
+    "auto-failover",
+    "cross-agent-support",
+    "mcp-support",
+    "multi-agent-orchestration",
+    "skills-plugins"
+  ],
+  "challenger_capabilities": [
+    "agent-runtime",
+    "auto-failover",
+    "cross-agent-support",
+    "mcp-support",
+    "multi-agent-orchestration",
+    "skills-plugins"
+  ],
+  "incumbent_health": 56,
+  "challenger_health": 56,
+  "incumbent_setup_score": 22,
+  "challenger_setup_score": 34
+}
+```
+
 ### QuantumNous/new-api → cheaper-inference/OmniRoute
 
 - **Source:** automatic (high confidence)
-- **Dominance:** 0.849
+- **Dominance:** 0.846
 
 Reasons:
 
 - covers 100% of capabilities (7/7)
-- 1.76x the stars (94,084 vs 53,490)
-- 3.96x the star velocity (179.6/day vs 45.4/day)
+- 1.76x the stars (94,291 vs 53,560)
+- 3.84x the star velocity (150.6/day vs 39.2/day)
 - no harder to set up (32 vs 100 friction)
 
 Evidence:
@@ -2097,24 +3072,24 @@ Evidence:
     "usage-analytics",
     "worktree-isolation"
   ],
-  "incumbent_health": 68,
+  "incumbent_health": 66,
   "challenger_health": 93,
   "incumbent_setup_score": 100,
   "challenger_setup_score": 32
 }
 ```
 
-### nexu-io/opengame → cheaper-inference/OmniRoute
+### DeusData/codebase-memory-mcp → HKUDS/DeepTutor
 
 - **Source:** automatic (medium confidence)
-- **Dominance:** 0.841
+- **Dominance:** 0.819
 
 Reasons:
 
-- covers 100% of capabilities (7/7)
-- 13.63x the stars (94,084 vs 6,903)
-- 1.99x the star velocity (179.6/day vs 90.2/day)
-- slightly heavier setup (+9 friction, within tolerance)
+- covers 100% of capabilities (9/9)
+- 1.35x the stars (67,648 vs 50,048)
+- 5.80x the star velocity (141.4/day vs 24.4/day)
+- no harder to set up (57 vs 64 friction)
 
 Evidence:
 
@@ -2122,17 +3097,107 @@ Evidence:
 {
   "incumbent_capabilities": [
     "agent-runtime",
+    "auto-failover",
+    "cross-agent-support",
+    "mcp-support",
+    "memory-context",
+    "multi-account-switching",
+    "multi-agent-orchestration",
+    "skills-plugins",
+    "worktree-isolation"
+  ],
+  "challenger_capabilities": [
+    "agent-runtime",
+    "auto-failover",
     "billing-metering",
     "cross-agent-support",
     "gui-desktop",
     "mcp-support",
+    "memory-context",
     "model-routing",
-    "self-hosted"
+    "multi-account-switching",
+    "multi-agent-orchestration",
+    "security-isolation",
+    "self-hosted",
+    "session-persistence",
+    "skills-plugins",
+    "team-collaboration",
+    "usage-analytics",
+    "worktree-isolation"
+  ],
+  "incumbent_health": 68,
+  "challenger_health": 89,
+  "incumbent_setup_score": 64,
+  "challenger_setup_score": 57
+}
+```
+
+### Archive228/loopkit → thedivergentai/Game-Dev-Agentic-Skills
+
+- **Source:** automatic (medium confidence)
+- **Dominance:** 0.818
+
+Reasons:
+
+- covers 100% of capabilities (5/5)
+- 1.41x the stars (1,071 vs 760)
+- 28.33x the star velocity (3.4/day vs 0.1/day)
+- slightly heavier setup (+2 friction, within tolerance)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "agent-runtime",
+    "cross-agent-support",
+    "mcp-support",
+    "multi-agent-orchestration",
+    "skills-plugins"
   ],
   "challenger_capabilities": [
     "agent-runtime",
-    "api-gateway",
-    "auto-failover",
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "memory-context",
+    "multi-agent-orchestration",
+    "parallel-execution",
+    "skills-plugins"
+  ],
+  "incumbent_health": 46,
+  "challenger_health": 54,
+  "incumbent_setup_score": 19,
+  "challenger_setup_score": 21
+}
+```
+
+### AhmadHassan-BTed/Jantt → VoltAgent/claude-code-skills
+
+- **Source:** automatic (medium confidence)
+- **Dominance:** 0.810
+
+Reasons:
+
+- covers 100% of capabilities (6/6)
+- 6.12x the stars (38,128 vs 6,227)
+- 1.62x the star velocity (92.3/day vs 57.1/day)
+- slightly heavier setup (+10 friction, within tolerance)
+
+Evidence:
+
+```json
+{
+  "incumbent_capabilities": [
+    "cross-agent-support",
+    "gui-desktop",
+    "mcp-support",
+    "mobile-access",
+    "model-routing",
+    "team-collaboration"
+  ],
+  "challenger_capabilities": [
+    "agent-runtime",
     "billing-metering",
     "cross-agent-support",
     "gui-desktop",
@@ -2142,31 +3207,33 @@ Evidence:
     "model-routing",
     "multi-agent-orchestration",
     "notifications",
-    "quota-management",
+    "parallel-execution",
     "security-isolation",
     "self-hosted",
     "skills-plugins",
+    "team-collaboration",
     "usage-analytics",
+    "voice-input",
     "worktree-isolation"
   ],
-  "incumbent_health": 79,
-  "challenger_health": 93,
-  "incumbent_setup_score": 23,
-  "challenger_setup_score": 32
+  "incumbent_health": 74,
+  "challenger_health": 86,
+  "incumbent_setup_score": 13,
+  "challenger_setup_score": 23
 }
 ```
 
-### Archive228/loopkit → numman-ali/n-skills
+### Gentleman-Programming/engram → rohitg00/agentmemory
 
 - **Source:** automatic (medium confidence)
-- **Dominance:** 0.823
+- **Dominance:** 0.790
 
 Reasons:
 
 - covers 100% of capabilities (5/5)
-- 1.38x the stars (1,049 vs 760)
-- 17.82x the star velocity (3.0/day vs 0.2/day)
-- no harder to set up (16 vs 19 friction)
+- 3.61x the stars (30,945 vs 8,580)
+- 1.22x the star velocity (13.4/day vs 11.0/day)
+- slightly heavier setup (+7 friction, within tolerance)
 
 Evidence:
 
@@ -2176,121 +3243,84 @@ Evidence:
     "agent-runtime",
     "cross-agent-support",
     "mcp-support",
-    "multi-agent-orchestration",
-    "skills-plugins"
+    "memory-context",
+    "session-persistence"
   ],
   "challenger_capabilities": [
     "agent-runtime",
-    "cross-agent-support",
-    "mcp-support",
-    "multi-agent-orchestration",
-    "skills-plugins"
-  ],
-  "incumbent_health": 46,
-  "challenger_health": 48,
-  "incumbent_setup_score": 19,
-  "challenger_setup_score": 16
-}
-```
-
-### BennyKok/omg.dev → greenfield-inc/Pane
-
-- **Source:** automatic (medium confidence)
-- **Dominance:** 0.810
-
-Reasons:
-
-- covers 100% of capabilities (8/8)
-- 1.30x the stars (730 vs 561)
-- 6.00x the star velocity (1.2/day vs 0.2/day)
-- no harder to set up (29 vs 31 friction)
-
-Evidence:
-
-```json
-{
-  "incumbent_capabilities": [
-    "agent-runtime",
-    "cross-agent-support",
-    "gui-desktop",
-    "mobile-access",
-    "multi-agent-orchestration",
-    "notifications",
-    "remote-control",
-    "self-hosted"
-  ],
-  "challenger_capabilities": [
-    "agent-runtime",
+    "api-gateway",
+    "billing-metering",
     "cross-agent-support",
     "gui-desktop",
     "mcp-support",
-    "mobile-access",
+    "memory-context",
     "model-routing",
     "multi-agent-orchestration",
     "notifications",
-    "parallel-execution",
-    "remote-control",
+    "quota-management",
+    "security-isolation",
     "self-hosted",
-    "team-collaboration",
-    "voice-input",
-    "worktree-isolation"
+    "session-persistence",
+    "skills-plugins",
+    "team-collaboration"
   ],
-  "incumbent_health": 50,
-  "challenger_health": 56,
-  "incumbent_setup_score": 31,
-  "challenger_setup_score": 29
+  "incumbent_health": 62,
+  "challenger_health": 67,
+  "incumbent_setup_score": 34,
+  "challenger_setup_score": 41
 }
 ```
 
-### managedcode/dotnet-skills → data-goblin/power-bi-agentic-development
+### WenyuChiou/ai-research-skills → thedivergentai/Game-Dev-Agentic-Skills
 
 - **Source:** automatic (medium confidence)
-- **Dominance:** 0.697
+- **Dominance:** 0.783
 
 Reasons:
 
-- covers 100% of capabilities (6/6)
-- 2.12x the stars (1,130 vs 533)
-- 1.33x the star velocity (0.8/day vs 0.6/day)
-- slightly heavier setup (+12 friction, within tolerance)
+- covers 100% of capabilities (5/5)
+- 1.44x the stars (1,071 vs 742)
+- 4.25x the star velocity (3.4/day vs 0.8/day)
+- no harder to set up (21 vs 28 friction)
 
 Evidence:
 
 ```json
 {
   "incumbent_capabilities": [
-    "agent-runtime",
-    "auto-failover",
     "cross-agent-support",
+    "gui-desktop",
     "mcp-support",
     "multi-agent-orchestration",
     "skills-plugins"
   ],
   "challenger_capabilities": [
     "agent-runtime",
-    "auto-failover",
     "cross-agent-support",
+    "gui-desktop",
     "mcp-support",
+    "memory-context",
     "multi-agent-orchestration",
+    "parallel-execution",
     "skills-plugins"
   ],
-  "incumbent_health": 56,
-  "challenger_health": 56,
-  "incumbent_setup_score": 22,
-  "challenger_setup_score": 34
+  "incumbent_health": 55,
+  "challenger_health": 54,
+  "incumbent_setup_score": 28,
+  "challenger_setup_score": 21
 }
 ```
 
 ### LeoYeAI/talewell → tigicion/dao-code
 
 - **Source:** automatic (medium confidence)
-- **Dominance:** 0.665
+- **Dominance:** 0.735
 
 Reasons:
 
 - covers 100% of capabilities (5/5)
-- 1.44x the stars (791 vs 548)
-- 2.00x the star velocity (0.4/day vs 0.2/day)
+- 1.19x the stars (654 vs 548)
+- 17.20x the star velocity (3.4/day vs 0.2/day)
 - slightly heavier setup (+11 friction, within tolerance)
 
 Evidence:
@@ -2320,43 +3350,6 @@ Evidence:
   "challenger_health": 53,
   "incumbent_setup_score": 23,
   "challenger_setup_score": 34
-}
-```
-
-### umutxyp/Seo-Promt-Master → riponcm/projectmem
-
-- **Source:** automatic (medium confidence)
-- **Dominance:** 0.643
-
-Reasons:
-
-- covers 100% of capabilities (4/4)
-- 1.47x the stars (893 vs 609)
-- 1.05x the star velocity (0.4/day vs 0.4/day)
-- no harder to set up (8 vs 28 friction)
-
-Evidence:
-
-```json
-{
-  "incumbent_capabilities": [
-    "agent-runtime",
-    "cross-agent-support",
-    "gui-desktop",
-    "memory-context"
-  ],
-  "challenger_capabilities": [
-    "agent-runtime",
-    "cross-agent-support",
-    "gui-desktop",
-    "mcp-support",
-    "memory-context",
-    "usage-analytics"
-  ],
-  "incumbent_health": 52,
-  "challenger_health": 58,
-  "incumbent_setup_score": 28,
-  "challenger_setup_score": 8
 }
 ```
 

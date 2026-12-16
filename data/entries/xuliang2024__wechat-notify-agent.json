@@ -39,24 +39,24 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 14,
-  "days_since_push": 13,
-  "health_score": 56,
+  "age_days": 15,
+  "days_since_push": 14,
+  "health_score": 49,
   "health_components": {
     "popularity": 53.3,
-    "momentum": 27.4,
+    "momentum": 0.0,
     "maintenance": 92.0,
     "documentation": 57.0,
     "accessibility": 55.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 461,
-    "days_span": 14,
-    "stars_per_day": 32.93,
-    "lifetime_stars_per_day": 32.93,
-    "basis": "lifetime",
-    "is_fast_riser": true
+    "stars_gained": 0,
+    "days_span": 5,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 30.73,
+    "basis": "history",
+    "is_fast_riser": false
   },
   "analysis": {
     "full_name": "xuliang2024/wechat-notify-agent",
@@ -157,11 +157,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:55:13+00:00",
+  "fetched_at": "2026-12-16T00:24:59+00:00",
   "categories": [
-    "billing",
-    "gateways",
-    "sharing"
+    "billing"
   ],
   "primary_category": "billing",
   "lifecycle": {

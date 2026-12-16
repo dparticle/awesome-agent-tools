@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 363 |
-| Star velocity | 5.4/day (history basis, 5d span) |
+| Stars | 374 |
+| Star velocity | 5.6/day (history basis, 5d span) |
 | Health score | 53/100 |
 | Documentation | 76/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | NOASSERTION |
 | Language | Go |
 | Created | 2026-11-07 |
-| Last push | 2026-12-14 (0 days ago) |
-| Analyzed README | 70,869 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-16 (0 days ago) |
+| Analyzed README | 74,624 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -36,7 +36,7 @@
 
 ### Mobile access
 
-> els 245 across 37 providers (24 keyless) 100+ 1,400+ models (~1.62B free tokens/mo)
+> 245 across 37 providers ( 24 keyless) 100+ 304 free models ( ~11.8B free tokens/mo)
 
 ### Workspace isolation
 
@@ -58,7 +58,7 @@
 
 ### Agent runtime
 
-> back to Free-Tier / Keyless models (245 free models across 37 providers, including 24 keyless models) when primary limits are exhausted.
+> back to Free-Tier / Keyless models ( 245 free models across 37 providers, including 24 keyless models) when primary limits are exhausted.
 
 ### MCP support
 
@@ -70,7 +70,7 @@
 
 ### Self-hostable
 
-> put token consumption by 20–40%, automate multi-tier failover (Subscription → Cheap → Free), and route across 399 AI providers and 245 free models with zero Node.js runtime overhead.
+> put token consumption by 20–40%, automate multi-tier failover (Subscription → Cheap → Free), and route across 400 AI providers and 245 free models with zero Node.js runtime overhead.
 
 ### Team collaboration
 
@@ -125,8 +125,8 @@ Score **76/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 51.2 |
-| momentum | 4.5 |
+| popularity | 51.5 |
+| momentum | 4.7 |
 | maintenance | 100.0 |
 | documentation | 76.0 |
 | accessibility | 43.0 |

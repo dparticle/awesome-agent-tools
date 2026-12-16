@@ -6,8 +6,8 @@
   "url": "https://github.com/seanbabalala/SiftGate",
   "description": "Self-hosted AI gateway for enterprise AI governance: scoped keys and policy, metadata-only audit, budgets and chargeback, smart routing and failover for apps, coding agents and MCP tools.",
   "homepage": "https://github.com/seanbabalala/SiftGate/blob/main/docs/enterprise-overview.md",
-  "stars": 680,
-  "forks": 48,
+  "stars": 626,
+  "forks": 46,
   "open_issues": 0,
   "language": "TypeScript",
   "license": "MIT",
@@ -34,28 +34,28 @@
     "typescript"
   ],
   "created_at": "2026-04-30T13:47:56Z",
-  "updated_at": "2026-12-09T22:47:56Z",
+  "updated_at": "2026-12-15T06:56:49Z",
   "pushed_at": "2026-11-23T03:05:55Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 228,
-  "days_since_push": 21,
+  "age_days": 229,
+  "days_since_push": 22,
   "health_score": 48,
   "health_components": {
-    "popularity": 56.7,
-    "momentum": 0.2,
+    "popularity": 55.9,
+    "momentum": 2.3,
     "maintenance": 92.0,
     "documentation": 64.0,
     "accessibility": 28.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
-    "days_span": 5,
-    "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 2.98,
-    "basis": "history",
+    "stars_gained": 626,
+    "days_span": 229,
+    "stars_per_day": 2.73,
+    "lifetime_stars_per_day": 2.73,
+    "basis": "lifetime",
     "is_fast_riser": false
   },
   "analysis": {
@@ -162,13 +162,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:54:57+00:00",
+  "fetched_at": "2026-12-16T00:24:48+00:00",
   "categories": [
     "billing-2",
-    "security",
-    "teams-self-hosting"
+    "gateways-sharing",
+    "security"
   ],
-  "primary_category": "teams-self-hosting",
+  "primary_category": "gateways-sharing",
   "lifecycle": {
     "state": "active",
     "note_en": "",

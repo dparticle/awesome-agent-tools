@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 470 |
-| Star velocity | 0.5/day (history basis, 26d span) |
+| Star velocity | 0.5/day (history basis, 28d span) |
 | Health score | 53/100 |
 | Documentation | 53/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | NOASSERTION |
 | Language | Elixir |
 | Created | 2026-05-19 |
-| Last push | 2026-12-11 (3 days ago) |
+| Last push | 2026-12-15 (0 days ago) |
 | Analyzed README | 10,701 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [getpaseo/paseo](https://github.com/getpaseo/paseo)** — Superseded by getpaseo/paseo: covers 100% of capabilities (5/5).

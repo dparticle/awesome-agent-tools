@@ -6,40 +6,40 @@
   "url": "https://github.com/cloudflare/security-audit-skill",
   "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
   "homepage": "",
-  "stars": 87609,
-  "forks": 6307,
-  "open_issues": 46,
+  "stars": 88002,
+  "forks": 6245,
+  "open_issues": 31,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [],
   "created_at": "2026-06-18T14:08:44Z",
-  "updated_at": "2026-12-14T20:50:58Z",
-  "pushed_at": "2026-12-14T19:24:24Z",
+  "updated_at": "2026-12-16T00:19:17Z",
+  "pushed_at": "2026-12-15T11:14:46Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 179,
+  "age_days": 180,
   "days_since_push": 0,
   "health_score": 84,
   "health_components": {
     "popularity": 98.9,
     "momentum": 100.0,
     "maintenance": 100.0,
-    "documentation": 44.0,
+    "documentation": 47.0,
     "accessibility": 44.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 15406,
-    "days_span": 30,
-    "stars_per_day": 513.53,
-    "lifetime_stars_per_day": 489.44,
+    "stars_gained": 2982,
+    "days_span": 5,
+    "stars_per_day": 596.4,
+    "lifetime_stars_per_day": 488.9,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "cloudflare/security-audit-skill",
-    "readme_chars": 29376,
+    "readme_chars": 29746,
     "capabilities": [
       "multi-agent-orchestration",
       "skills-plugins",
@@ -88,12 +88,13 @@
       "note_en": "Some setup. needs git clone (build from source); configure database dependency, database migration; no-code positioning",
       "note_zh": "需要一些配置。需要 git clone (build from source)；需配置 database dependency、database migration；no-code positioning"
     },
-    "doc_score": 44,
+    "doc_score": 47,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
       "documents installation",
       "documents configuration",
+      "has contribution guidance",
       "mentions licensing",
       "explains architecture",
       "long, detailed README"
@@ -111,7 +112,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.068
+      "external_link_ratio": 0.067
     },
     "highlights": [
       "A full audit of a medium repository takes about 1-2.5 hours and $17-51 at effort medium; a small one 20-40 minutes.",
@@ -128,7 +129,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:53:58+00:00",
+  "fetched_at": "2026-12-16T00:23:54+00:00",
   "categories": [
     "desktop-ui",
     "desktop-ui-2"

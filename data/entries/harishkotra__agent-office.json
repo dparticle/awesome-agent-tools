@@ -7,7 +7,7 @@
   "description": "Watch AI agents walk to desks, think, collaborate, hire interns, assign tasks to each other, execute code, search the web, and grow their team - all rendered in real-time pixel art with persistent memory across sessions.",
   "homepage": "",
   "stars": 447,
-  "forks": 121,
+  "forks": 122,
   "open_issues": 3,
   "language": "TypeScript",
   "license": "MIT",
@@ -18,21 +18,21 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 292,
-  "days_since_push": 80,
+  "age_days": 293,
+  "days_since_push": 81,
   "health_score": 43,
   "health_components": {
     "popularity": 53.0,
-    "momentum": 0.5,
+    "momentum": 0.2,
     "maintenance": 78.0,
     "documentation": 57.0,
     "accessibility": 25.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 3,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.6,
+    "stars_per_day": 0.2,
     "lifetime_stars_per_day": 1.53,
     "basis": "history",
     "is_fast_riser": false
@@ -128,13 +128,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:55:14+00:00",
+  "fetched_at": "2026-12-16T00:25:01+00:00",
   "categories": [
-    "gateways",
-    "parallelism",
+    "desktop-ui",
     "sessions-memory"
   ],
-  "primary_category": "gateways",
+  "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "active",
     "note_en": "",

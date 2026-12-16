@@ -6,9 +6,9 @@
   "url": "https://github.com/Minglink/dsh-infinite-gen-5",
   "description": "无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code, Antigravity & Codex (Ghidra + x64dbg + Unicorn + Built-in xdec + Auto-Unpacker)",
   "homepage": "https://deepseek.stream/plugins/dsh-infinite-gen-5",
-  "stars": 5007,
-  "forks": 740,
-  "open_issues": 36,
+  "stars": 5000,
+  "forks": 746,
+  "open_issues": 35,
   "language": "JavaScript",
   "license": "NOASSERTION",
   "topics": [
@@ -30,33 +30,33 @@
     "x64dbg"
   ],
   "created_at": "2026-08-15T15:47:15Z",
-  "updated_at": "2026-12-14T18:30:22Z",
-  "pushed_at": "2026-12-07T17:38:02Z",
+  "updated_at": "2026-12-15T21:22:04Z",
+  "pushed_at": "2026-12-15T20:38:33Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 121,
-  "days_since_push": 7,
-  "health_score": 66,
+  "age_days": 122,
+  "days_since_push": 0,
+  "health_score": 65,
   "health_components": {
     "popularity": 74.0,
-    "momentum": 11.8,
+    "momentum": 5.2,
     "maintenance": 100.0,
     "documentation": 67.0,
     "accessibility": 100.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 71,
+    "stars_gained": 31,
     "days_span": 5,
-    "stars_per_day": 14.2,
-    "lifetime_stars_per_day": 41.38,
+    "stars_per_day": 6.2,
+    "lifetime_stars_per_day": 40.98,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "Minglink/dsh-infinite-gen-5",
-    "readme_chars": 32475,
+    "readme_chars": 33445,
     "capabilities": [
       "quota-management",
       "mobile-access",
@@ -72,7 +72,7 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "quota-management": "Electron UI/IPC 或多进程链可直接用 ig5appobserve 采集真实进程血缘与输出。",
+      "quota-management": "）；Electron UI/IPC 或多进程链可直接用 ig5appobserve 采集真实进程血缘与输出。",
       "mobile-access": "",
       "multi-agent-orchestration": "ude Code / OpenAI Codex / DSH）",
       "worktree-isolation": "",
@@ -156,13 +156,13 @@
       "signals": [
         "Chinese: directory framing"
       ],
-      "external_link_ratio": 0.277
+      "external_link_ratio": 0.269
     },
     "highlights": [
-      "DeepSeek Harness 版本兼容 — 声明范围为 @deepseek-ai/dsh >=0.2.0-rc.1 <0.3.0-0，已实测 v0.2.2-rc.5 与 0.2.1-alpha.1。",
+      "DeepSeek Harness 0.3.0-rc.2 兼容适配 — engines.dsh 与可选 peerDependencies[\"@deepseek-ai/dsh\"] 更新为 ^0.3.0-rc.2；真实 Agent 后台 ig5_open 保持原生 live-Agent 归属，浏览器工作台（isWorkbenchUi）无模型 turn 改为 IG5 本地作业表跟踪；…",
+      "DeepSeek Harness 版本兼容 — 声明范围为 ^0.3.0-rc.2（同时写入 engines.dsh 与可选 peerDependencies），已适配 v0.3.0-rc.2 的 live-Agent 后台作业归属、工作台本地作业跟踪与 ConversationFocus / ConversationViewDefinition 导航变化；其余 0.3.x…",
       "全链路性能加速 — /ig5-data 引入基于会话修订（dbRevision）的 192 项 LRU 内存读缓存；工作台 /ig5-jobs 轮询实现签名去重与后台自适应降频；runtime_pack.ps1 引入 C# Parallel.ForEach 多核并行 SHA-256 校验，4,718 文件校验提速约 8–10 倍",
-      "多 Agent 宿主生态与去混淆增强 — 一核四端原生适配 DeepSeek Harness / Antigravity / Claude Code / Codex；同步合入上下文敏感 CFF 特化器、Z3 SMT 双级 MBA 规则网关、.ig5trace 轨迹自动提升器与移动端 Unidbg/AVD 双层虚拟机，CI 门禁 144/144 全量通过。",
-      "跨格式/跨层深度审计 — 原生覆盖 Windows PE、Linux ELF、macOS/iOS Mach-O、Android APK/DEX/JNI、Electron ASAR、PyInstaller（PEP-552 .pyc）、.NET BSJB/CIL 与 HTTP/HTTPS TLS 流量解密还原。"
+      "多 Agent 宿主生态与去混淆增强 — 一核四端原生适配 DeepSeek Harness / Antigravity / Claude Code / Codex；同步合入上下文敏感 CFF 特化器、Z3 SMT 双级 MBA 规则网关、.ig5trace 轨迹自动提升器与移动端 Unidbg/AVD 双层虚拟机，CI 门禁 144/144 全量通过。"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -173,13 +173,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:53:44+00:00",
+  "fetched_at": "2026-12-16T00:23:41+00:00",
   "categories": [
-    "isolation",
-    "notifications",
-    "sharing"
+    "billing",
+    "gateways-sharing",
+    "notifications"
   ],
-  "primary_category": "sharing",
+  "primary_category": "billing",
   "lifecycle": {
     "state": "active",
     "note_en": "",

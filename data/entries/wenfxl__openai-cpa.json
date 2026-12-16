@@ -7,7 +7,7 @@
   "description": "Enterprise Distributed Automation Platform for massive concurrent workload execution. Unifies elastic cluster orchestration, multi-channel identity verification messaging, real-time ops telemetry, and multi-warehouse lifecycle control (CPA / Sub2API / Image2API) in one high-throughput control plane.",
   "homepage": "",
   "stars": 1397,
-  "forks": 435,
+  "forks": 434,
   "open_issues": 11,
   "language": "",
   "license": "NOASSERTION",
@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 266,
-  "days_since_push": 27,
+  "age_days": 267,
+  "days_since_push": 28,
   "health_score": 53,
   "health_components": {
     "popularity": 62.9,
@@ -31,9 +31,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 1397,
-    "days_span": 266,
-    "stars_per_day": 5.25,
-    "lifetime_stars_per_day": 5.25,
+    "days_span": 267,
+    "stars_per_day": 5.23,
+    "lifetime_stars_per_day": 5.23,
     "basis": "lifetime",
     "is_fast_riser": false
   },
@@ -131,17 +131,70 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:54:36+00:00",
+  "fetched_at": "2026-12-16T00:24:26+00:00",
   "categories": [
     "desktop-ui",
     "notifications"
   ],
   "primary_category": "notifications",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by milind-soni/OpenMausBot: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 milind-soni/OpenMausBot 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "milind-soni/OpenMausBot",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "wenfxl/openai-cpa",
+      "challenger": "milind-soni/openmausbot",
+      "incumbent_name": "wenfxl/openai-cpa",
+      "challenger_name": "milind-soni/OpenMausBot",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "multi-agent-orchestration",
+        "notifications",
+        "security-isolation",
+        "skills-plugins"
+      ],
+      "star_ratio": 23.223,
+      "momentum_ratio": 20.421,
+      "setup_delta": -23,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "23.22x the stars (32,443 vs 1,397)",
+        "20.42x the star velocity (106.8/day vs 5.2/day)",
+        "no harder to set up (34 vs 57 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "api-gateway",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "voice-input"
+        ],
+        "incumbent_health": 53,
+        "challenger_health": 86,
+        "incumbent_setup_score": 57,
+        "challenger_setup_score": 34
+      }
+    }
   }
 }

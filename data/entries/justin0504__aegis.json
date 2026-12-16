@@ -6,9 +6,9 @@
   "url": "https://github.com/Justin0504/Aegis",
   "description": "Runtime policy enforcement for AI agents. Cryptographic audit trail, human-in-the-loop approvals, kill switch. Zero code changes.                                                                         ",
   "homepage": "https://aegistraces.com",
-  "stars": 524,
-  "forks": 57,
-  "open_issues": 7,
+  "stars": 509,
+  "forks": 56,
+  "open_issues": 6,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -24,28 +24,28 @@
     "policy-engine"
   ],
   "created_at": "2026-03-04T03:24:33Z",
-  "updated_at": "2026-12-14T08:28:42Z",
+  "updated_at": "2026-12-15T06:52:03Z",
   "pushed_at": "2026-10-31T09:04:53Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 285,
-  "days_since_push": 44,
+  "age_days": 286,
+  "days_since_push": 45,
   "health_score": 47,
   "health_components": {
-    "popularity": 54.4,
-    "momentum": 0.3,
+    "popularity": 54.1,
+    "momentum": 1.5,
     "maintenance": 78.0,
     "documentation": 59.0,
     "accessibility": 56.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
-    "days_span": 5,
-    "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 1.84,
-    "basis": "history",
+    "stars_gained": 509,
+    "days_span": 286,
+    "stars_per_day": 1.78,
+    "lifetime_stars_per_day": 1.78,
+    "basis": "lifetime",
     "is_fast_riser": false
   },
   "analysis": {
@@ -161,13 +161,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:55:06+00:00",
+  "fetched_at": "2026-12-16T00:24:55+00:00",
   "categories": [
-    "desktop-ui-2",
-    "security",
-    "teams-self-hosting"
+    "billing-2",
+    "notifications",
+    "security"
   ],
-  "primary_category": "teams-self-hosting",
+  "primary_category": "security",
   "lifecycle": {
     "state": "active",
     "note_en": "",

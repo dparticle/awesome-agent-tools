@@ -6,9 +6,9 @@
   "url": "https://github.com/Nexting-ai/nexting",
   "description": "Not static workflows. Live agent scheduling. Open-source scheduler, MCP server, and skill for Claude Code, Codex, Cursor, Grok & more — route by live quota, guard file scope, cross-review diffs, and approve from your phone.",
   "homepage": "https://nexting.ai",
-  "stars": 2472,
-  "forks": 126,
-  "open_issues": 11,
+  "stars": 2430,
+  "forks": 164,
+  "open_issues": 15,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,27 +34,27 @@
     "windows"
   ],
   "created_at": "2026-03-10T08:15:23Z",
-  "updated_at": "2026-12-14T05:27:20Z",
-  "pushed_at": "2026-12-14T11:50:38Z",
+  "updated_at": "2026-12-15T06:52:51Z",
+  "pushed_at": "2026-12-15T09:59:35Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 279,
+  "age_days": 280,
   "days_since_push": 0,
   "health_score": 57,
   "health_components": {
-    "popularity": 67.9,
-    "momentum": 7.4,
+    "popularity": 67.7,
+    "momentum": 7.2,
     "maintenance": 100.0,
     "documentation": 55.0,
     "accessibility": 63.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2472,
-    "days_span": 279,
-    "stars_per_day": 8.86,
-    "lifetime_stars_per_day": 8.86,
+    "stars_gained": 2430,
+    "days_span": 280,
+    "stars_per_day": 8.68,
+    "lifetime_stars_per_day": 8.68,
     "basis": "lifetime",
     "is_fast_riser": false
   },
@@ -168,9 +168,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:54:26+00:00",
+  "fetched_at": "2026-12-16T00:24:19+00:00",
   "categories": [
     "mobile",
+    "notifications",
     "security"
   ],
   "primary_category": "mobile",

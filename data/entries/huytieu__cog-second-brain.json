@@ -6,9 +6,9 @@
   "url": "https://github.com/huytieu/COG-second-brain",
   "description": "Self-evolving second brain with 35 AI skills, 10 agents, and people CRM. Closed-loop harness: a V-model verification lifecycle where the worker never grades its own homework. Plus paired anti-slop design skills for marketing and product UI. Works with Claude Code, Cursor, Kiro, Gemini CLI, Codex.",
   "homepage": "",
-  "stars": 1588,
+  "stars": 1589,
   "forks": 203,
-  "open_issues": 3,
+  "open_issues": 4,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -34,27 +34,27 @@
     "worker-agents"
   ],
   "created_at": "2025-10-15T03:50:52Z",
-  "updated_at": "2026-12-14T15:06:02Z",
+  "updated_at": "2026-12-15T16:06:43Z",
   "pushed_at": "2026-12-14T10:02:37Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 425,
-  "days_since_push": 0,
+  "age_days": 426,
+  "days_since_push": 1,
   "health_score": 57,
   "health_components": {
     "popularity": 64.0,
-    "momentum": 2.8,
+    "momentum": 2.2,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 57.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 17,
+    "stars_gained": 13,
     "days_span": 5,
-    "stars_per_day": 3.4,
-    "lifetime_stars_per_day": 3.74,
+    "stars_per_day": 2.6,
+    "lifetime_stars_per_day": 3.73,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -170,7 +170,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:54:32+00:00",
+  "fetched_at": "2026-12-16T00:24:23+00:00",
   "categories": [
     "desktop-ui",
     "desktop-ui-2",
@@ -178,10 +178,77 @@
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (9/9).",
+    "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (9/9)。",
+    "superseded_by": "rohitg00/agentmemory",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "huytieu/cog-second-brain",
+      "challenger": "rohitg00/agentmemory",
+      "incumbent_name": "huytieu/COG-second-brain",
+      "challenger_name": "rohitg00/agentmemory",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "memory-context",
+        "model-routing",
+        "multi-agent-orchestration",
+        "skills-plugins",
+        "team-collaboration"
+      ],
+      "star_ratio": 19.475,
+      "momentum_ratio": 5.154,
+      "setup_delta": -2,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (9/9)",
+        "19.47x the stars (30,945 vs 1,589)",
+        "5.15x the star velocity (13.4/day vs 2.6/day)",
+        "no harder to set up (41 vs 43 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "skills-plugins",
+          "team-collaboration"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "team-collaboration"
+        ],
+        "incumbent_health": 57,
+        "challenger_health": 67,
+        "incumbent_setup_score": 43,
+        "challenger_setup_score": 41
+      }
+    }
   }
 }

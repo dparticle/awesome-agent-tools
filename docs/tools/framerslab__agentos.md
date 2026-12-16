@@ -14,17 +14,15 @@
 | --- | --- |
 | Stars | 696 |
 | Star velocity | 0.0/day (history basis, 5d span) |
-| Health score | 48/100 |
+| Health score | 50/100 |
 | Documentation | 64/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2025-10-28 |
-| Last push | 2026-12-14 (0 days ago) |
-| Analyzed README | 23,796 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (4/4).
+| Last push | 2026-12-15 (0 days ago) |
+| Analyzed README | 24,656 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,28 +30,16 @@
 
 > # AgentOS — Open-Source TypeScript Runtime for Persistent AI Agents (GMIs)
 
-### Session persistence
-
-> ersistent AI worlds), Paracosm (agent swarm simulation — live demo), and Wunderland.
-
-### Memory & context
-
-> c, Gemini, Groq, Ollama, OpenRouter, Requesty, Opper, LiteLLM, Together, Mistral, xAI, MiniMax, Claude CLI, Gemini CLI; multi-key pools & default-on prompt caching.
-
-### Skills & plugins
-
 ## Setup reality check
 
-- **Difficulty:** 🔴 Involved (friction score 87/100)
+- **Difficulty:** 🔴 Involved (friction score 69/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `npm install @framers/agentos`
 
 **Signals that add work:** git clone (build from source), pnpm install/build, npm install/build
 
-**Configuration required:** .env file, database dependency, server/reverse-proxy setup
-
-*Involved setup. needs git clone (build from source), pnpm install/build; configure .env file, database dependency*
+*Involved setup. needs git clone (build from source), pnpm install/build*
 
 ## Documentation quality
 
@@ -79,7 +65,7 @@ Score **64/100**, based on these detected signals:
 | momentum | 0.0 |
 | maintenance | 100.0 |
 | documentation | 64.0 |
-| accessibility | 13.0 |
+| accessibility | 31.0 |
 
 ---
 

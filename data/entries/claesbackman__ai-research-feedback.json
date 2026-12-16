@@ -7,8 +7,8 @@
   "description": "A collection of Claude Code skills for academic research review. These tools were developed by Claes Bäckman.",
   "homepage": "",
   "stars": 698,
-  "forks": 130,
-  "open_issues": 0,
+  "forks": 131,
+  "open_issues": 1,
   "language": "Python",
   "license": "MIT",
   "topics": [],
@@ -18,24 +18,24 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 288,
-  "days_since_push": 4,
-  "health_score": 57,
+  "age_days": 289,
+  "days_since_push": 5,
+  "health_score": 55,
   "health_components": {
     "popularity": 56.9,
-    "momentum": 10.3,
+    "momentum": 1.3,
     "maintenance": 100.0,
     "documentation": 44.0,
     "accessibility": 99.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 62,
+    "stars_gained": 8,
     "days_span": 5,
-    "stars_per_day": 12.4,
+    "stars_per_day": 1.6,
     "lifetime_stars_per_day": 2.42,
     "basis": "history",
-    "is_fast_riser": true
+    "is_fast_riser": false
   },
   "analysis": {
     "full_name": "claesbackman/AI-research-feedback",
@@ -105,9 +105,9 @@
     },
     "highlights": [
       "Python 3.8 or later. No extra packages.",
-      "Python 3 and Google Chrome, for the screenshot check.",
       "Claude Code with the general-purpose subagent for the optional review passes.",
-      "pdf-to-markdown: Convert a PDF to readable markdown, trimmed at the references."
+      "pdf-to-markdown: Convert a PDF to readable markdown, trimmed at the references.",
+      "Python 3 and Google Chrome, for the screenshot check."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -118,12 +118,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:54:56+00:00",
+  "fetched_at": "2026-12-16T00:24:45+00:00",
   "categories": [
-    "desktop-ui",
-    "parallelism"
+    "desktop-ui"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

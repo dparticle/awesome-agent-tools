@@ -6,8 +6,8 @@
   "url": "https://github.com/nexu-io/opengame",
   "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
   "homepage": "",
-  "stars": 6903,
-  "forks": 1035,
+  "stars": 6988,
+  "forks": 1041,
   "open_issues": 169,
   "language": "TypeScript",
   "license": "Apache-2.0",
@@ -34,27 +34,27 @@
     "wechat-minigame"
   ],
   "created_at": "2026-11-25T10:35:45Z",
-  "updated_at": "2026-12-14T20:23:23Z",
-  "pushed_at": "2026-12-14T18:57:19Z",
+  "updated_at": "2026-12-16T00:19:24Z",
+  "pushed_at": "2026-12-15T22:11:06Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 19,
+  "age_days": 20,
   "days_since_push": 0,
-  "health_score": 79,
+  "health_score": 72,
   "health_components": {
-    "popularity": 76.8,
-    "momentum": 75.2,
+    "popularity": 76.9,
+    "momentum": 47.7,
     "maintenance": 100.0,
     "documentation": 64.0,
     "accessibility": 77.0
   },
-  "tier": "flagship",
+  "tier": "recommended",
   "momentum": {
-    "stars_gained": 451,
+    "stars_gained": 286,
     "days_span": 5,
-    "stars_per_day": 90.2,
-    "lifetime_stars_per_day": 363.32,
+    "stars_per_day": 57.2,
+    "lifetime_stars_per_day": 349.4,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -166,82 +166,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:53:41+00:00",
+  "fetched_at": "2026-12-16T00:23:38+00:00",
   "categories": [
-    "desktop-ui-2",
-    "teams-self-hosting"
+    "billing-2",
+    "desktop-ui-2"
   ],
-  "primary_category": "teams-self-hosting",
+  "primary_category": "billing-2",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (7/7).",
-    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (7/7)。",
-    "superseded_by": "cheaper-inference/OmniRoute",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "nexu-io/opengame",
-      "challenger": "cheaper-inference/omniroute",
-      "incumbent_name": "nexu-io/opengame",
-      "challenger_name": "cheaper-inference/OmniRoute",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "billing-metering",
-        "cross-agent-support",
-        "gui-desktop",
-        "mcp-support",
-        "model-routing",
-        "self-hosted"
-      ],
-      "star_ratio": 13.629,
-      "momentum_ratio": 1.991,
-      "setup_delta": 9,
-      "dominance": 0.841,
-      "reasons": [
-        "covers 100% of capabilities (7/7)",
-        "13.63x the stars (94,084 vs 6,903)",
-        "1.99x the star velocity (179.6/day vs 90.2/day)",
-        "slightly heavier setup (+9 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "model-routing",
-          "self-hosted"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "quota-management",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "usage-analytics",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 79,
-        "challenger_health": 93,
-        "incumbent_setup_score": 23,
-        "challenger_setup_score": 32
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

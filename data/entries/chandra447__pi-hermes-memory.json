@@ -6,7 +6,7 @@
   "url": "https://github.com/chandra447/pi-hermes-memory",
   "description": "Hermes-style persistent memory and learning loop for Pi coding agent",
   "homepage": "",
-  "stars": 551,
+  "stars": 553,
   "forks": 149,
   "open_issues": 47,
   "language": "TypeScript",
@@ -19,26 +19,26 @@
     "pi"
   ],
   "created_at": "2026-04-23T12:03:56Z",
-  "updated_at": "2026-12-12T12:44:57Z",
+  "updated_at": "2026-12-15T14:44:11Z",
   "pushed_at": "2026-12-12T00:54:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 235,
-  "days_since_push": 2,
+  "age_days": 236,
+  "days_since_push": 3,
   "health_score": 49,
   "health_components": {
-    "popularity": 54.8,
-    "momentum": 0.8,
+    "popularity": 54.9,
+    "momentum": 0.7,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 16.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 5,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 1.0,
+    "stars_per_day": 0.8,
     "lifetime_stars_per_day": 2.34,
     "basis": "history",
     "is_fast_riser": false
@@ -141,10 +141,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:55:03+00:00",
+  "fetched_at": "2026-12-16T00:24:52+00:00",
   "categories": [
-    "failover",
-    "gateways",
+    "desktop-ui",
+    "providers-2",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
@@ -172,14 +172,14 @@
         "session-persistence",
         "skills-plugins"
       ],
-      "star_ratio": 122.388,
-      "momentum_ratio": 164.2,
+      "star_ratio": 122.329,
+      "momentum_ratio": 176.75,
       "setup_delta": -27,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "122.39x the stars (67,436 vs 551)",
-        "164.20x the star velocity (164.2/day vs 1.0/day)",
+        "122.33x the stars (67,648 vs 553)",
+        "176.75x the star velocity (141.4/day vs 0.8/day)",
         "no harder to set up (57 vs 84 friction)"
       ],
       "reasons_zh": [],

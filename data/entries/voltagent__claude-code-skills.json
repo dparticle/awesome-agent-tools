@@ -6,9 +6,9 @@
   "url": "https://github.com/VoltAgent/claude-code-skills",
   "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
   "homepage": "https://getdesign.md/design-md-pro",
-  "stars": 38093,
-  "forks": 4483,
-  "open_issues": 19,
+  "stars": 38128,
+  "forks": 4495,
+  "open_issues": 33,
   "language": "",
   "license": "MIT",
   "topics": [
@@ -26,33 +26,33 @@
     "skills"
   ],
   "created_at": "2025-10-28T08:55:32Z",
-  "updated_at": "2026-12-14T20:10:19Z",
-  "pushed_at": "2026-12-13T03:13:19Z",
+  "updated_at": "2026-12-16T00:05:12Z",
+  "pushed_at": "2026-12-15T13:24:16Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 412,
-  "days_since_push": 1,
+  "age_days": 413,
+  "days_since_push": 0,
   "health_score": 86,
   "health_components": {
     "popularity": 91.6,
-    "momentum": 77.0,
+    "momentum": 76.9,
     "maintenance": 100.0,
     "documentation": 77.0,
     "accessibility": 77.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 38093,
-    "days_span": 412,
-    "stars_per_day": 92.46,
-    "lifetime_stars_per_day": 92.46,
+    "stars_gained": 38128,
+    "days_span": 413,
+    "stars_per_day": 92.32,
+    "lifetime_stars_per_day": 92.32,
     "basis": "lifetime",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "VoltAgent/claude-code-skills",
-    "readme_chars": 266001,
+    "readme_chars": 265443,
     "capabilities": [
       "mobile-access",
       "multi-agent-orchestration",
@@ -82,7 +82,7 @@
       "billing-metering": "ts, and compatibility mappings",
       "usage-analytics": "gleworkspace/gws-gmail** - Send, read, and manage Gmail email",
       "memory-context": "bber-guard - Sanitize PII and secrets in RAM before agent calls",
-      "skills-plugins": "and retriever backed by the Crawling API",
+      "skills-plugins": "nt teams and the community.",
       "agent-runtime": "er creation guide for LLM tool integration",
       "mcp-support": "A collection of official Agent Skills from leading development teams and the community.",
       "security-isolation": "",
@@ -188,7 +188,7 @@
         "bullet list of external links",
         "self-describes as a maintained list"
       ],
-      "external_link_ratio": 3.568
+      "external_link_ratio": 3.575
     },
     "highlights": [
       "postgres-ai/postgres-migrations - Zero-downtime PostgreSQL 17-19 schema migrations, lock-safe DDL, batched backfills, and major upgrades",
@@ -205,11 +205,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:54:07+00:00",
+  "fetched_at": "2026-12-16T00:24:02+00:00",
   "categories": [
+    "billing-2",
     "desktop-ui",
-    "mobile",
-    "teams-self-hosting"
+    "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {

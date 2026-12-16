@@ -6,9 +6,9 @@
   "url": "https://github.com/CopilotKit/OpenBot",
   "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
   "homepage": "https://open.bot",
-  "stars": 15767,
-  "forks": 2114,
-  "open_issues": 380,
+  "stars": 15820,
+  "forks": 2056,
+  "open_issues": 405,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -21,33 +21,33 @@
     "mcp"
   ],
   "created_at": "2026-08-17T00:44:59Z",
-  "updated_at": "2026-12-14T20:50:56Z",
-  "pushed_at": "2026-12-14T20:51:23Z",
+  "updated_at": "2026-12-16T00:06:12Z",
+  "pushed_at": "2026-12-16T00:20:00Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 119,
+  "age_days": 120,
   "days_since_push": 0,
-  "health_score": 84,
+  "health_score": 83,
   "health_components": {
     "popularity": 84.0,
-    "momentum": 100.0,
+    "momentum": 96.2,
     "maintenance": 100.0,
     "documentation": 78.0,
     "accessibility": 36.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 793,
+    "stars_gained": 577,
     "days_span": 5,
-    "stars_per_day": 158.6,
-    "lifetime_stars_per_day": 132.5,
+    "stars_per_day": 115.4,
+    "lifetime_stars_per_day": 131.83,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "CopilotKit/OpenBot",
-    "readme_chars": 59210,
+    "readme_chars": 59228,
     "capabilities": [
       "auto-failover",
       "worktree-isolation",
@@ -166,13 +166,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:53:30+00:00",
+  "fetched_at": "2026-12-16T00:23:29+00:00",
   "categories": [
-    "isolation",
-    "security",
-    "teams-self-hosting"
+    "gateways-sharing",
+    "providers-2",
+    "security"
   ],
-  "primary_category": "teams-self-hosting",
+  "primary_category": "gateways-sharing",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (10/10).",
@@ -200,14 +200,14 @@
         "session-persistence",
         "worktree-isolation"
       ],
-      "star_ratio": 20.477,
-      "momentum_ratio": 3.528,
+      "star_ratio": 20.448,
+      "momentum_ratio": 3.783,
       "setup_delta": -7,
-      "dominance": 0.957,
+      "dominance": 0.965,
       "reasons": [
         "covers 100% of capabilities (10/10)",
-        "20.48x the stars (322,867 vs 15,767)",
-        "3.53x the star velocity (559.6/day vs 158.6/day)",
+        "20.45x the stars (323,483 vs 15,820)",
+        "3.78x the star velocity (436.6/day vs 115.4/day)",
         "no harder to set up (57 vs 64 friction)"
       ],
       "reasons_zh": [],
@@ -242,7 +242,7 @@
           "skills-plugins",
           "worktree-isolation"
         ],
-        "incumbent_health": 84,
+        "incumbent_health": 83,
         "challenger_health": 89,
         "incumbent_setup_score": 64,
         "challenger_setup_score": 57

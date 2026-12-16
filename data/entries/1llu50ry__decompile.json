@@ -6,7 +6,7 @@
   "url": "https://github.com/1llu50ry/Decompile",
   "description": "MCP (Model Context Protocol) server for game hacking & reverse engineering. A structured knowledge base of 6.000+ skills with full source code archives, specialized agents, and workflow tools - designed to be plugged into Claude, Codex, Cursor, or any MCP-compatible client.",
   "homepage": "https://github.com/1llu50ry/Decompile",
-  "stars": 656,
+  "stars": 660,
   "forks": 121,
   "open_issues": 6,
   "language": "TypeScript",
@@ -34,27 +34,27 @@
     "static-analysis"
   ],
   "created_at": "2026-10-05T06:07:53Z",
-  "updated_at": "2026-12-14T18:20:56Z",
+  "updated_at": "2026-12-15T23:35:09Z",
   "pushed_at": "2026-12-13T17:27:41Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 70,
-  "days_since_push": 1,
+  "age_days": 71,
+  "days_since_push": 2,
   "health_score": 57,
   "health_components": {
-    "popularity": 56.3,
-    "momentum": 1.7,
+    "popularity": 56.4,
+    "momentum": 2.0,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 77.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 10,
+    "stars_gained": 12,
     "days_span": 5,
-    "stars_per_day": 2.0,
-    "lifetime_stars_per_day": 9.37,
+    "stars_per_day": 2.4,
+    "lifetime_stars_per_day": 9.3,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -173,17 +173,83 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:54:58+00:00",
+  "fetched_at": "2026-12-16T00:24:46+00:00",
   "categories": [
     "desktop-ui",
-    "failover"
+    "desktop-ui-2",
+    "gateways-sharing"
   ],
-  "primary_category": "failover",
+  "primary_category": "gateways-sharing",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (7/7).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (7/7)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "1llu50ry/decompile",
+      "challenger": "cheaper-inference/omniroute",
+      "incumbent_name": "1llu50ry/Decompile",
+      "challenger_name": "cheaper-inference/OmniRoute",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "auto-failover",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "memory-context",
+        "multi-agent-orchestration",
+        "skills-plugins"
+      ],
+      "star_ratio": 142.865,
+      "momentum_ratio": 62.75,
+      "setup_delta": 9,
+      "dominance": 0.955,
+      "reasons": [
+        "covers 100% of capabilities (7/7)",
+        "142.87x the stars (94,291 vs 660)",
+        "62.75x the star velocity (150.6/day vs 2.4/day)",
+        "slightly heavier setup (+9 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "auto-failover",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "multi-agent-orchestration",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 57,
+        "challenger_health": 93,
+        "incumbent_setup_score": 23,
+        "challenger_setup_score": 32
+      }
+    }
   }
 }

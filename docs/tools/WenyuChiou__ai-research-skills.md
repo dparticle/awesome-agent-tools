@@ -12,23 +12,25 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 740 |
-| Star velocity | 1.2/day (history basis, 5d span) |
+| Stars | 742 |
+| Star velocity | 0.8/day (history basis, 5d span) |
 | Health score | 55/100 |
 | Documentation | 63/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Python |
 | Created | 2026-04-25 |
-| Last push | 2026-12-14 (0 days ago) |
-| Analyzed README | 31,747 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-16 (0 days ago) |
+| Analyzed README | 31,764 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [thedivergentai/Game-Dev-Agentic-Skills](https://github.com/thedivergentai/Game-Dev-Agentic-Skills)** — Superseded by thedivergentai/Game-Dev-Agentic-Skills: covers 100% of capabilities (5/5).
 
 ## What it solves
 
 ### Multi-agent orchestration
 
-> formed handoff — and does, when the schema
+> malformed handoff — and does, when the schema
 
 ### Skills & plugins
 
@@ -36,11 +38,11 @@
 
 ### MCP support
 
-> 10.0+ — adds zh-CN UI localization, Moderate Calm & Distill UI + Reader/Inspector unification, 5 P0 security/contract seals, UX speedups, --platform antigravity ~/.agents/skills, cross-host install --mcp, research-hub-m…
+> hot() speedup, safe dry-run-first research-hub workspace cleanup storage hygiene, strict inputhash task JSON verification, unified DOI/BibTeX quick-add, Windows per-paper full-text linking, install --mcp --workspace-roo…
 
 ### GUI / desktop app
 
-> KILL.md when supported; not release-verified here yet.
+> d when supported; not release-verified here yet.
 
 ### Cross-agent support
 
@@ -51,7 +53,7 @@
 - **Difficulty:** 🟢 Easy (friction score 28/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `pip install research-hub-pipeline    # v1.10.0+ (upgrade with -U if installed)`
+- **Quickest install:** `pip install research-hub-pipeline    # v1.11.0 (upgrade with -U if installed)`
 
 **Signals that make it easy:** pip install, native installer / package
 
@@ -82,7 +84,7 @@ Score **63/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 57.4 |
-| momentum | 1.0 |
+| momentum | 0.7 |
 | maintenance | 100.0 |
 | documentation | 63.0 |
 | accessibility | 72.0 |

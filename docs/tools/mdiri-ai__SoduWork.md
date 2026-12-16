@@ -12,17 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 10,571 |
-| Star velocity | 40.6/day (history basis, 5d span) |
-| Health score | 71/100 |
+| Stars | 10,437 |
+| Star velocity | 2.0/day (history basis, 6d span) |
+| Health score | 63/100 |
 | Documentation | 85/100 |
 | Tier | ✅ Recommended |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-10-29 |
-| Last push | 2026-12-14 (0 days ago) |
+| Last push | 2026-12-15 (0 days ago) |
 | Analyzed README | 25,535 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills)** — Superseded by VoltAgent/claude-code-skills: covers 100% of capabilities (11/11).
 
 ## What it solves
 
@@ -107,8 +109,8 @@ Score **85/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 80.5 |
-| momentum | 33.8 |
+| popularity | 80.4 |
+| momentum | 1.7 |
 | maintenance | 100.0 |
 | documentation | 85.0 |
 | accessibility | 58.0 |

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 411 |
-| Star velocity | 0.0/day (history basis, 5d span) |
+| Stars | 374 |
+| Star velocity | 1.5/day (lifetime basis, 245d span) |
 | Health score | 52/100 |
 | Documentation | 64/100 |
 | Tier | 🔹 Notable |
@@ -21,10 +21,10 @@
 | License | MIT |
 | Language | Go |
 | Created | 2026-04-14 |
-| Last push | 2026-11-26 (18 days ago) |
+| Last push | 2026-11-26 (19 days ago) |
 | Analyzed README | 20,365 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [pedrohcgs/claude-code-my-workflow](https://github.com/pedrohcgs/claude-code-my-workflow)** — Superseded by pedrohcgs/claude-code-my-workflow: covers 100% of capabilities (5/5).
+> ⚠️ **Superseded by [kivio-app/kivio](https://github.com/kivio-app/kivio)** — Superseded by kivio-app/kivio: covers 100% of capabilities (5/5).
 
 ## What it solves
 
@@ -76,8 +76,8 @@ Score **64/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 52.3 |
-| momentum | 0.0 |
+| popularity | 51.5 |
+| momentum | 1.3 |
 | maintenance | 92.0 |
 | documentation | 64.0 |
 | accessibility | 72.0 |

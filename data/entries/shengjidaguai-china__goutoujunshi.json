@@ -6,8 +6,8 @@
   "url": "https://github.com/shengjidaguai-china/goutoujunshi",
   "description": "一个先接住情绪、再分析关系并给出可执行策略的 Codex 恋爱军师，内置心理、法律、社会、人文、哲学、婚姻家庭与性学知识库，支持多元关系。",
   "homepage": "",
-  "stars": 10805,
-  "forks": 1083,
+  "stars": 10829,
+  "forks": 1087,
   "open_issues": 13,
   "language": "Python",
   "license": "MIT",
@@ -21,27 +21,27 @@
     "relationship-advice"
   ],
   "created_at": "2026-07-20T14:58:48Z",
-  "updated_at": "2026-12-14T13:59:26Z",
+  "updated_at": "2026-12-16T00:05:32Z",
   "pushed_at": "2026-09-20T12:23:53Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 147,
-  "days_since_push": 85,
-  "health_score": 58,
+  "age_days": 148,
+  "days_since_push": 86,
+  "health_score": 57,
   "health_components": {
     "popularity": 80.7,
-    "momentum": 21.2,
+    "momentum": 13.7,
     "maintenance": 78.0,
     "documentation": 42.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 127,
+    "stars_gained": 82,
     "days_span": 5,
-    "stars_per_day": 25.4,
-    "lifetime_stars_per_day": 73.5,
+    "stars_per_day": 16.4,
+    "lifetime_stars_per_day": 73.17,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -114,7 +114,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:53:34+00:00",
+  "fetched_at": "2026-12-16T00:23:32+00:00",
   "categories": [
     "sessions-memory"
   ],

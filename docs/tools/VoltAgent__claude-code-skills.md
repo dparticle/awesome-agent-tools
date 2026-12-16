@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 38,093 |
-| Star velocity | 92.5/day (lifetime basis, 412d span) |
+| Stars | 38,128 |
+| Star velocity | 92.3/day (lifetime basis, 413d span) |
 | Health score | 86/100 |
 | Documentation | 77/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | n/a |
 | Created | 2025-10-28 |
-| Last push | 2026-12-13 (1 days ago) |
-| Analyzed README | 266,001 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-15 (0 days ago) |
+| Analyzed README | 265,443 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -60,7 +60,7 @@
 
 ### Skills & plugins
 
-> and retriever backed by the Crawling API
+> nt teams and the community.
 
 ### Agent runtime
 
@@ -131,7 +131,7 @@ Score **77/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 91.6 |
-| momentum | 77.0 |
+| momentum | 76.9 |
 | maintenance | 100.0 |
 | documentation | 77.0 |
 | accessibility | 77.0 |

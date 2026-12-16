@@ -6,9 +6,9 @@
   "url": "https://github.com/KKKKhazix/agent-autoloop",
   "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
   "homepage": "",
-  "stars": 7410,
-  "forks": 1353,
-  "open_issues": 6,
+  "stars": 7438,
+  "forks": 1358,
+  "open_issues": 25,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -25,27 +25,27 @@
     "workflow"
   ],
   "created_at": "2026-11-03T08:02:11Z",
-  "updated_at": "2026-12-14T18:24:21Z",
-  "pushed_at": "2026-12-14T01:24:16Z",
+  "updated_at": "2026-12-16T00:19:45Z",
+  "pushed_at": "2026-12-15T01:43:58Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 41,
+  "age_days": 42,
   "days_since_push": 0,
-  "health_score": 64,
+  "health_score": 63,
   "health_components": {
     "popularity": 77.4,
-    "momentum": 18.7,
+    "momentum": 15.0,
     "maintenance": 100.0,
     "documentation": 59.0,
     "accessibility": 72.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 112,
+    "stars_gained": 90,
     "days_span": 5,
-    "stars_per_day": 22.4,
-    "lifetime_stars_per_day": 180.73,
+    "stars_per_day": 18.0,
+    "lifetime_stars_per_day": 177.1,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -149,11 +149,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-14T20:53:40+00:00",
+  "fetched_at": "2026-12-16T00:23:37+00:00",
   "categories": [
     "billing",
-    "billing-2",
-    "sharing"
+    "gateways-sharing"
   ],
   "primary_category": "billing",
   "lifecycle": {
@@ -180,14 +179,14 @@
         "session-persistence",
         "usage-analytics"
       ],
-      "star_ratio": 2.912,
-      "momentum_ratio": 3.107,
+      "star_ratio": 2.913,
+      "momentum_ratio": 3.478,
       "setup_delta": 4,
-      "dominance": 0.914,
+      "dominance": 0.928,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "2.91x the stars (21,577 vs 7,410)",
-        "3.11x the star velocity (69.6/day vs 22.4/day)",
+        "2.91x the stars (21,668 vs 7,438)",
+        "3.48x the star velocity (62.6/day vs 18.0/day)",
         "slightly heavier setup (+4 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -221,8 +220,8 @@
           "voice-input",
           "worktree-isolation"
         ],
-        "incumbent_health": 64,
-        "challenger_health": 77,
+        "incumbent_health": 63,
+        "challenger_health": 76,
         "incumbent_setup_score": 28,
         "challenger_setup_score": 32
       }
