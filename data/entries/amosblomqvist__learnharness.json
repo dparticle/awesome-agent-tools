@@ -6,44 +6,45 @@
   "url": "https://github.com/amosblomqvist/learnharness",
   "description": "Agent harness for learning difficult things.",
   "homepage": "learnharness.ai",
-  "stars": 18091,
-  "forks": 2114,
-  "open_issues": 917,
+  "stars": 18174,
+  "forks": 2124,
+  "open_issues": 920,
   "language": "TypeScript",
   "license": "AGPL-3.0",
   "topics": [],
   "created_at": "2026-10-16T19:35:33Z",
-  "updated_at": "2026-12-16T00:20:04Z",
-  "pushed_at": "2026-12-16T00:13:17Z",
+  "updated_at": "2026-12-16T15:16:25Z",
+  "pushed_at": "2026-12-16T13:36:20Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
   "age_days": 60,
   "days_since_push": 0,
-  "health_score": 87,
+  "health_score": 88,
   "health_components": {
-    "popularity": 85.1,
-    "momentum": 97.2,
+    "popularity": 85.2,
+    "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 51.0,
     "accessibility": 100.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 583,
+    "stars_gained": 666,
     "days_span": 5,
-    "stars_per_day": 116.6,
-    "lifetime_stars_per_day": 301.52,
+    "stars_per_day": 133.2,
+    "lifetime_stars_per_day": 302.9,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "amosblomqvist/learnharness",
-    "readme_chars": 6721,
+    "readme_chars": 6904,
     "capabilities": [
       "model-routing",
       "api-gateway",
       "memory-context",
+      "skills-plugins",
       "gui-desktop",
       "voice-input"
     ],
@@ -51,6 +52,7 @@
       "model-routing": "ose your models, then start a session with what you want to understand.",
       "api-gateway": "ose your models, then start a session with what you want to understand.",
       "memory-context": "d of just giving you an explanation, it uses your answers and thinking to decide what you need next.",
+      "skills-plugins": "es for the theme file format, and desktop builds and releases.",
       "gui-desktop": "tainties, and reactions in your own words.",
       "voice-input": "let you explain your reasoning, uncertainties, and reactions in your own words."
     },
@@ -58,6 +60,7 @@
       "model-routing": 1,
       "api-gateway": 1,
       "memory-context": 2,
+      "skills-plugins": 1,
       "gui-desktop": 2,
       "voice-input": 4
     },
@@ -105,7 +108,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.446
+      "external_link_ratio": 0.435
     },
     "highlights": [
       "Inspectable behavior. System prompts are visible and editable. The app is open source under the AGPL-3.0 license.",
@@ -120,7 +123,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:23:26+00:00",
+  "fetched_at": "2026-12-16T15:25:32+00:00",
   "categories": [
     "desktop-ui-2",
     "mobile"

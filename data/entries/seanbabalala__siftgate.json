@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 229,
-  "days_since_push": 22,
+  "age_days": 230,
+  "days_since_push": 23,
   "health_score": 48,
   "health_components": {
     "popularity": 55.9,
@@ -52,9 +52,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 626,
-    "days_span": 229,
-    "stars_per_day": 2.73,
-    "lifetime_stars_per_day": 2.73,
+    "days_span": 230,
+    "stars_per_day": 2.72,
+    "lifetime_stars_per_day": 2.72,
     "basis": "lifetime",
     "is_fast_riser": false
   },
@@ -162,11 +162,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:24:48+00:00",
+  "fetched_at": "2026-12-16T15:26:38+00:00",
   "categories": [
     "billing-2",
     "gateways-sharing",
-    "security"
+    "mcp-notifications"
   ],
   "primary_category": "gateways-sharing",
   "lifecycle": {

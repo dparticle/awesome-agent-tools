@@ -12,9 +12,9 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 18,091 |
-| Star velocity | 116.6/day (history basis, 5d span) |
-| Health score | 87/100 |
+| Stars | 18,174 |
+| Star velocity | 133.2/day (history basis, 5d span) |
+| Health score | 88/100 |
 | Documentation | 51/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
@@ -22,7 +22,7 @@
 | Language | TypeScript |
 | Created | 2026-10-16 |
 | Last push | 2026-12-16 (0 days ago) |
-| Analyzed README | 6,721 chars from `raw:HEAD/README.md` |
+| Analyzed README | 6,904 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -37,6 +37,10 @@
 ### Memory & context
 
 > d of just giving you an explanation, it uses your answers and thinking to decide what you need next.
+
+### Skills & plugins
+
+> es for the theme file format, and desktop builds and releases.
 
 ### GUI / desktop app
 
@@ -73,8 +77,8 @@ Score **51/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 85.1 |
-| momentum | 97.2 |
+| popularity | 85.2 |
+| momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 51.0 |
 | accessibility | 100.0 |

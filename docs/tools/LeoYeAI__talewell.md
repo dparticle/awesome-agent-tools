@@ -24,7 +24,7 @@
 | Last push | 2026-10-01 (75 days ago) |
 | Analyzed README | 8,208 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [tigicion/dao-code](https://github.com/tigicion/dao-code)** — Superseded by tigicion/dao-code: covers 100% of capabilities (5/5).
+> ⚠️ **Superseded by [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG)** — Superseded by Marker-Inc-Korea/AutoRAG: covers 100% of capabilities (5/5).
 
 ## What it solves
 

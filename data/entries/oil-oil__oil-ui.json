@@ -6,8 +6,8 @@
   "url": "https://github.com/oil-oil/oil-ui",
   "description": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。",
   "homepage": "https://ui.oiloil.org",
-  "stars": 4627,
-  "forks": 276,
+  "stars": 4654,
+  "forks": 277,
   "open_issues": 3,
   "language": "Python",
   "license": "MIT",
@@ -27,33 +27,33 @@
     "ux-design"
   ],
   "created_at": "2026-09-30T03:55:35Z",
-  "updated_at": "2026-12-15T23:41:37Z",
-  "pushed_at": "2026-12-14T08:08:41Z",
+  "updated_at": "2026-12-16T15:18:10Z",
+  "pushed_at": "2026-12-16T09:01:06Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 76,
-  "days_since_push": 1,
-  "health_score": 63,
+  "age_days": 77,
+  "days_since_push": 0,
+  "health_score": 64,
   "health_components": {
-    "popularity": 73.3,
-    "momentum": 13.3,
+    "popularity": 73.4,
+    "momentum": 17.8,
     "maintenance": 100.0,
     "documentation": 51.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 80,
+    "stars_gained": 107,
     "days_span": 5,
-    "stars_per_day": 16.0,
-    "lifetime_stars_per_day": 60.88,
+    "stars_per_day": 21.4,
+    "lifetime_stars_per_day": 60.44,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "oil-oil/oil-ui",
-    "readme_chars": 18240,
+    "readme_chars": 18709,
     "capabilities": [
       "skills-plugins",
       "agent-runtime",
@@ -120,13 +120,13 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.59
+      "external_link_ratio": 1.604
     },
     "highlights": [
       "Agent & scenario guides: Claude Code · OpenAI Codex · SaaS Landing Pages · Dashboards & Workspaces · Interactive Walkthrough",
       "3-direction comparison (reproduces the hero above):",
-      "Fixing Generic \"AI Slop\" UI: Concrete subtraction checklist for removing eyebrow pills, 4px accent bars, nested card wrappers, and invented metrics.",
-      "Finish with a subtraction pass."
+      "Finish with a subtraction pass.",
+      "Fixing Generic \"AI Slop\" UI: Concrete subtraction checklist for removing eyebrow pills, 4px accent bars, nested card wrappers, and invented metrics."
     ],
     "summary_zh_native": "English · 中文 · 日本語 · 한국어 · Deutsch · Español",
     "highlights_zh": [
@@ -142,17 +142,75 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:23:42+00:00",
+  "fetched_at": "2026-12-16T15:25:45+00:00",
   "categories": [
     "desktop-ui",
     "desktop-ui-2"
   ],
   "primary_category": "desktop-ui",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "sickn33/agentic-awesome-skills",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "oil-oil/oil-ui",
+      "challenger": "sickn33/agentic-awesome-skills",
+      "incumbent_name": "oil-oil/oil-ui",
+      "challenger_name": "sickn33/agentic-awesome-skills",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "gui-desktop",
+        "self-hosted",
+        "skills-plugins"
+      ],
+      "star_ratio": 11.086,
+      "momentum_ratio": 2.798,
+      "setup_delta": 7,
+      "dominance": 0.893,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "11.09x the stars (51,594 vs 4,654)",
+        "2.80x the star velocity (59.9/day vs 21.4/day)",
+        "slightly heavier setup (+7 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "self-hosted",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics"
+        ],
+        "incumbent_health": 64,
+        "challenger_health": 81,
+        "incumbent_setup_score": 16,
+        "challenger_setup_score": 23
+      }
+    }
   }
 }

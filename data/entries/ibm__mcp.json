@@ -6,7 +6,7 @@
   "url": "https://github.com/IBM/mcp",
   "description": "A collection of Model Context Protocol (MCP) servers, clients and developer tools by IBM.",
   "homepage": "https://www.ibm.com/think/topics/model-context-protocol",
-  "stars": 423,
+  "stars": 422,
   "forks": 93,
   "open_issues": 3,
   "language": "",
@@ -20,7 +20,7 @@
     "tools"
   ],
   "created_at": "2025-04-02T23:35:03Z",
-  "updated_at": "2026-12-11T16:55:28Z",
+  "updated_at": "2026-12-16T02:40:40Z",
   "pushed_at": "2026-10-01T16:12:12Z",
   "archived": false,
   "is_fork": false,
@@ -30,16 +30,16 @@
   "health_score": 42,
   "health_components": {
     "popularity": 52.5,
-    "momentum": 0.0,
+    "momentum": 0.1,
     "maintenance": 78.0,
     "documentation": 36.0,
     "accessibility": 52.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 0,
-    "days_span": 5,
-    "stars_per_day": 0.0,
+    "stars_gained": 1,
+    "days_span": 6,
+    "stars_per_day": 0.17,
     "lifetime_stars_per_day": 0.68,
     "basis": "history",
     "is_fast_riser": false
@@ -118,12 +118,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:25:04+00:00",
+  "fetched_at": "2026-12-16T15:26:51+00:00",
   "categories": [
     "desktop-ui",
-    "gateways-sharing"
+    "mcp-notifications"
   ],
-  "primary_category": "gateways-sharing",
+  "primary_category": "mcp-notifications",
   "lifecycle": {
     "state": "active",
     "note_en": "",

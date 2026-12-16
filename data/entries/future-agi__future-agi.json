@@ -6,9 +6,9 @@
   "url": "https://github.com/future-agi/future-agi",
   "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
   "homepage": "https://futureagi.com",
-  "stars": 2862,
-  "forks": 761,
-  "open_issues": 2667,
+  "stars": 2916,
+  "forks": 763,
+  "open_issues": 2412,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,33 +34,33 @@
     "tracing"
   ],
   "created_at": "2026-04-23T14:11:31Z",
-  "updated_at": "2026-12-16T00:07:40Z",
-  "pushed_at": "2026-12-16T00:14:45Z",
+  "updated_at": "2026-12-16T15:15:42Z",
+  "pushed_at": "2026-12-16T15:23:30Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 236,
+  "age_days": 237,
   "days_since_push": 0,
-  "health_score": 78,
+  "health_score": 79,
   "health_components": {
-    "popularity": 69.1,
-    "momentum": 71.2,
+    "popularity": 69.3,
+    "momentum": 80.2,
     "maintenance": 100.0,
     "documentation": 75.0,
-    "accessibility": 77.0
+    "accessibility": 71.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 427,
+    "stars_gained": 481,
     "days_span": 5,
-    "stars_per_day": 85.4,
-    "lifetime_stars_per_day": 12.13,
+    "stars_per_day": 96.2,
+    "lifetime_stars_per_day": 12.3,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "future-agi/future-agi",
-    "readme_chars": 36808,
+    "readme_chars": 37419,
     "capabilities": [
       "auto-failover",
       "model-routing",
@@ -96,13 +96,13 @@
       "agent-runtime": 2,
       "mcp-support": 7,
       "security-isolation": 1,
-      "self-hosted": 7,
+      "self-hosted": 9,
       "team-collaboration": 1,
       "notifications": 1
     },
     "friction": {
       "level": "low",
-      "score": 23,
+      "score": 29,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
@@ -115,6 +115,7 @@
       ],
       "config_signals": [
         "API key configuration",
+        "sign-in required",
         "database dependency"
       ],
       "friendliness_signals": [
@@ -125,8 +126,8 @@
         "Linux",
         "Web"
       ],
-      "note_en": "Easy. install via pip install, native installer / package; needs git clone (build from source), npm install/build; configure API key configuration, database dependency; no-code positioning",
-      "note_zh": "较易上手。可通过 pip install、native installer / package 安装；需要 git clone (build from source)、npm install/build；需配置 API key configuration、database dependency；no-code positioning"
+      "note_en": "Easy. install via pip install, native installer / package; needs git clone (build from source), npm install/build; configure API key configuration, sign-in required; no-code positioning",
+      "note_zh": "较易上手。可通过 pip install、native installer / package 安装；需要 git clone (build from source)、npm install/build；需配置 API key configuration、sign-in required；no-code positioning"
     },
     "doc_score": 75,
     "doc_signals": [
@@ -147,13 +148,13 @@
     "agents": [],
     "summary_en": "Future AGI turns an agent's traces, evaluations and simulations into improvements to the agent, and is open source and self-hostable.",
     "summary_zh": "",
-    "install_hint": "pip install -U fi-instrumentation-otel traceai-openai openai",
+    "install_hint": "pip install -U \"fi-instrumentation-otel>=1.5.0\" traceai-openai openai",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.956
+      "external_link_ratio": 1.924
     },
     "highlights": [
       "Scale. Up to 1,000 scenarios per build, several worlds running in parallel, and up to 20 repeats per scenario.",
@@ -170,11 +171,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:24:18+00:00",
+  "fetched_at": "2026-12-16T15:26:13+00:00",
   "categories": [
     "billing-2",
     "gateways-sharing",
-    "security"
+    "mcp-notifications"
   ],
   "primary_category": "gateways-sharing",
   "lifecycle": {

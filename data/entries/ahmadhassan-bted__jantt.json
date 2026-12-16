@@ -6,9 +6,9 @@
   "url": "https://github.com/AhmadHassan-BTed/Jantt",
   "description": "Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, dependencies, and budgets offline or in free cloud rooms, import/export MS Project and P6, or embed in React, Vue, Svelte, Python, and MCP.",
   "homepage": "https://ahmadhassan-bted.github.io/Jantt/",
-  "stars": 6227,
-  "forks": 32,
-  "open_issues": 3,
+  "stars": 6229,
+  "forks": 33,
+  "open_issues": 4,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,27 +34,27 @@
     "typescript"
   ],
   "created_at": "2026-08-28T07:32:35Z",
-  "updated_at": "2026-12-15T23:02:24Z",
+  "updated_at": "2026-12-16T13:09:31Z",
   "pushed_at": "2026-12-13T23:15:48Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 109,
+  "age_days": 110,
   "days_since_push": 2,
   "health_score": 74,
   "health_components": {
     "popularity": 75.9,
-    "momentum": 47.6,
+    "momentum": 47.2,
     "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 87.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 6227,
-    "days_span": 109,
-    "stars_per_day": 57.13,
-    "lifetime_stars_per_day": 57.13,
+    "stars_gained": 6229,
+    "days_span": 110,
+    "stars_per_day": 56.63,
+    "lifetime_stars_per_day": 56.63,
     "basis": "lifetime",
     "is_fast_riser": true
   },
@@ -164,8 +164,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:23:40+00:00",
+  "fetched_at": "2026-12-16T15:25:43+00:00",
   "categories": [
+    "desktop-ui-2",
     "mobile"
   ],
   "primary_category": "mobile",
@@ -193,13 +194,13 @@
         "team-collaboration"
       ],
       "star_ratio": 6.123,
-      "momentum_ratio": 1.616,
+      "momentum_ratio": 1.627,
       "setup_delta": 10,
       "dominance": 0.81,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "6.12x the stars (38,128 vs 6,227)",
-        "1.62x the star velocity (92.3/day vs 57.1/day)",
+        "6.12x the stars (38,143 vs 6,229)",
+        "1.63x the star velocity (92.1/day vs 56.6/day)",
         "slightly heavier setup (+10 friction, within tolerance)"
       ],
       "reasons_zh": [],

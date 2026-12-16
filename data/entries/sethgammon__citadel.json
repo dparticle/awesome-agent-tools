@@ -27,8 +27,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 270,
-  "days_since_push": 3,
+  "age_days": 271,
+  "days_since_push": 4,
   "health_score": 54,
   "health_components": {
     "popularity": 59.5,
@@ -42,7 +42,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 3.49,
+    "lifetime_stars_per_day": 3.48,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -120,7 +120,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:24:38+00:00",
+  "fetched_at": "2026-12-16T15:26:30+00:00",
   "categories": [
     "parallelism"
   ],

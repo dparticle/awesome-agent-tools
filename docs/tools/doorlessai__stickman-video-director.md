@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 11,950 |
-| Star velocity | 89.2/day (lifetime basis, 134d span) |
+| Stars | 12,090 |
+| Star velocity | 89.6/day (lifetime basis, 135d span) |
 | Health score | 82/100 |
 | Documentation | 73/100 |
 | Tier | 🏆 Flagship |
@@ -21,14 +21,10 @@
 | License | MIT |
 | Language | Python |
 | Created | 2026-08-03 |
-| Last push | 2026-12-15 (0 days ago) |
-| Analyzed README | 68,365 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-16 (0 days ago) |
+| Analyzed README | 68,204 chars from `raw:HEAD/README.md` |
 
 ## What it solves
-
-### Mobile access
-
-> n language—it writes prompts, breaks your idea into shots, and generates videos in batches, keeping the same character or product consistent across shots.
 
 ### Multi-agent orchestration
 
@@ -40,7 +36,7 @@
 
 ### MCP support
 
-> erates videos in batches, keeping the same character or product consistent across shots.
+> roduct ads? Drop in a reference or idea: top AI video models, one subscription, consistent characters.
 
 ### Self-hostable
 
@@ -83,8 +79,8 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 81.5 |
-| momentum | 74.3 |
+| popularity | 81.6 |
+| momentum | 74.6 |
 | maintenance | 100.0 |
 | documentation | 73.0 |
 | accessibility | 79.0 |

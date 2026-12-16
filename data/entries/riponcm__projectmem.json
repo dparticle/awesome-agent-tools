@@ -6,7 +6,7 @@
   "url": "https://github.com/riponcm/projectmem",
   "description": "Open-source persistent memory for AI coding agents. This Coding agents memory will records issues, attempts, fixes and decisions, then warns your agent before it repeats an approach that already failed. Native MCP server for Claude Code, Cursor, Antigravity and Codex. 100% local",
   "homepage": "https://www.projectmem.dev",
-  "stars": 896,
+  "stars": 897,
   "forks": 55,
   "open_issues": 2,
   "language": "Python",
@@ -33,27 +33,27 @@
     "projectmem"
   ],
   "created_at": "2026-05-09T20:28:36Z",
-  "updated_at": "2026-12-15T13:44:20Z",
+  "updated_at": "2026-12-16T02:10:33Z",
   "pushed_at": "2026-11-28T08:12:13Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
   "age_days": 220,
-  "days_since_push": 17,
+  "days_since_push": 18,
   "health_score": 58,
   "health_components": {
-    "popularity": 59.0,
-    "momentum": 0.5,
+    "popularity": 59.1,
+    "momentum": 0.7,
     "maintenance": 92.0,
     "documentation": 68.0,
     "accessibility": 100.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 4.07,
+    "stars_per_day": 0.8,
+    "lifetime_stars_per_day": 4.08,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -153,74 +153,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:24:40+00:00",
+  "fetched_at": "2026-12-16T15:26:31+00:00",
   "categories": [
     "desktop-ui-2",
-    "gateways-sharing"
+    "mcp-notifications"
   ],
-  "primary_category": "gateways-sharing",
+  "primary_category": "mcp-notifications",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by genspark-ai/genoffice: covers 100% of capabilities (6/6).",
-    "note_zh": "已被 genspark-ai/genoffice 取代：covers 100% of capabilities (6/6)。",
-    "superseded_by": "genspark-ai/genoffice",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "riponcm/projectmem",
-      "challenger": "genspark-ai/genoffice",
-      "incumbent_name": "riponcm/projectmem",
-      "challenger_name": "genspark-ai/genoffice",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "gui-desktop",
-        "mcp-support",
-        "memory-context",
-        "usage-analytics"
-      ],
-      "star_ratio": 16.718,
-      "momentum_ratio": 180.0,
-      "setup_delta": 12,
-      "dominance": 0.94,
-      "reasons": [
-        "covers 100% of capabilities (6/6)",
-        "16.72x the stars (14,979 vs 896)",
-        "180.00x the star velocity (108.0/day vs 0.6/day)",
-        "slightly heavier setup (+12 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "usage-analytics"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "parallel-execution",
-          "self-hosted",
-          "skills-plugins",
-          "usage-analytics"
-        ],
-        "incumbent_health": 58,
-        "challenger_health": 84,
-        "incumbent_setup_score": 8,
-        "challenger_setup_score": 20
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

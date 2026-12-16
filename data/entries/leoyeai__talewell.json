@@ -26,7 +26,7 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 262,
+  "age_days": 263,
   "days_since_push": 75,
   "health_score": 47,
   "health_components": {
@@ -41,7 +41,7 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 2.09,
+    "lifetime_stars_per_day": 2.08,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -131,27 +131,26 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:24:52+00:00",
+  "fetched_at": "2026-12-16T15:26:41+00:00",
   "categories": [
     "desktop-ui",
-    "desktop-ui-2",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by tigicion/dao-code: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 tigicion/dao-code 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "tigicion/dao-code",
+    "note_en": "Superseded by Marker-Inc-Korea/AutoRAG: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 Marker-Inc-Korea/AutoRAG 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "Marker-Inc-Korea/AutoRAG",
     "challenger": "",
     "supersede": {
       "incumbent": "leoyeai/talewell",
-      "challenger": "tigicion/dao-code",
+      "challenger": "marker-inc-korea/autorag",
       "incumbent_name": "LeoYeAI/talewell",
-      "challenger_name": "tigicion/dao-code",
+      "challenger_name": "Marker-Inc-Korea/AutoRAG",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "medium",
+      "confidence": "high",
       "coverage": 1.0,
       "covered": [
         "agent-runtime",
@@ -160,15 +159,15 @@
         "memory-context",
         "skills-plugins"
       ],
-      "star_ratio": 1.193,
-      "momentum_ratio": 17.2,
-      "setup_delta": 11,
-      "dominance": 0.735,
+      "star_ratio": 12.819,
+      "momentum_ratio": 32.8,
+      "setup_delta": -17,
+      "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "1.19x the stars (654 vs 548)",
-        "17.20x the star velocity (3.4/day vs 0.2/day)",
-        "slightly heavier setup (+11 friction, within tolerance)"
+        "12.82x the stars (7,025 vs 548)",
+        "32.80x the star velocity (6.6/day vs 0.2/day)",
+        "no harder to set up (6 vs 23 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -185,16 +184,13 @@
           "gui-desktop",
           "mcp-support",
           "memory-context",
-          "multi-account-switching",
-          "multi-agent-orchestration",
-          "skills-plugins",
-          "usage-analytics",
-          "worktree-isolation"
+          "model-routing",
+          "skills-plugins"
         ],
         "incumbent_health": 47,
-        "challenger_health": 53,
+        "challenger_health": 65,
         "incumbent_setup_score": 23,
-        "challenger_setup_score": 34
+        "challenger_setup_score": 6
       }
     }
   }

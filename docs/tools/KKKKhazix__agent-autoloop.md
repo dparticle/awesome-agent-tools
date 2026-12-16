@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 7,438 |
-| Star velocity | 18.0/day (history basis, 5d span) |
+| Stars | 7,459 |
+| Star velocity | 22.2/day (history basis, 5d span) |
 | Health score | 63/100 |
 | Documentation | 59/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-11-03 |
-| Last push | 2026-12-15 (0 days ago) |
-| Analyzed README | 11,930 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-16 (0 days ago) |
+| Analyzed README | 12,069 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [jlcodes99/cockpit-tools](https://github.com/jlcodes99/cockpit-tools)** — Superseded by jlcodes99/cockpit-tools: covers 100% of capabilities (7/7).
 
@@ -56,16 +56,16 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 28/100)
+- **Difficulty:** 🟢 Easy (friction score 34/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `curl -fsSL https://raw.githubusercontent.com/KKKKhazix/agent-autoloop/main/install.sh | sh`
 
 **Signals that make it easy:** curl | sh installer
 
-**Configuration required:** API key configuration, database dependency
+**Configuration required:** API key configuration, config.json/yaml/toml, database dependency
 
-*Easy. install via curl | sh installer; configure API key configuration, database dependency*
+*Easy. install via curl | sh installer; configure API key configuration, config.json/yaml/toml*
 
 ## Documentation quality
 
@@ -87,11 +87,11 @@ Score **59/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 77.4 |
-| momentum | 15.0 |
+| popularity | 77.5 |
+| momentum | 18.5 |
 | maintenance | 100.0 |
 | documentation | 59.0 |
-| accessibility | 72.0 |
+| accessibility | 66.0 |
 
 ---
 

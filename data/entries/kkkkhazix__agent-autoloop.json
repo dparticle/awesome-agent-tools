@@ -6,9 +6,9 @@
   "url": "https://github.com/KKKKhazix/agent-autoloop",
   "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
   "homepage": "",
-  "stars": 7438,
-  "forks": 1358,
-  "open_issues": 25,
+  "stars": 7459,
+  "forks": 1359,
+  "open_issues": 15,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -25,33 +25,33 @@
     "workflow"
   ],
   "created_at": "2026-11-03T08:02:11Z",
-  "updated_at": "2026-12-16T00:19:45Z",
-  "pushed_at": "2026-12-15T01:43:58Z",
+  "updated_at": "2026-12-16T14:39:08Z",
+  "pushed_at": "2026-12-16T02:31:29Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 42,
+  "age_days": 43,
   "days_since_push": 0,
   "health_score": 63,
   "health_components": {
-    "popularity": 77.4,
-    "momentum": 15.0,
+    "popularity": 77.5,
+    "momentum": 18.5,
     "maintenance": 100.0,
     "documentation": 59.0,
-    "accessibility": 72.0
+    "accessibility": 66.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 90,
+    "stars_gained": 111,
     "days_span": 5,
-    "stars_per_day": 18.0,
-    "lifetime_stars_per_day": 177.1,
+    "stars_per_day": 22.2,
+    "lifetime_stars_per_day": 173.47,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "KKKKhazix/agent-autoloop",
-    "readme_chars": 11930,
+    "readme_chars": 12069,
     "capabilities": [
       "quota-management",
       "api-gateway",
@@ -81,7 +81,7 @@
     },
     "friction": {
       "level": "low",
-      "score": 28,
+      "score": 34,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
@@ -90,6 +90,7 @@
       "hard_signals": [],
       "config_signals": [
         "API key configuration",
+        "config.json/yaml/toml",
         "database dependency"
       ],
       "friendliness_signals": [],
@@ -98,8 +99,8 @@
         "Windows",
         "Linux"
       ],
-      "note_en": "Easy. install via curl | sh installer; configure API key configuration, database dependency",
-      "note_zh": "较易上手。可通过 curl | sh installer 安装；需配置 API key configuration、database dependency"
+      "note_en": "Easy. install via curl | sh installer; configure API key configuration, config.json/yaml/toml",
+      "note_zh": "较易上手。可通过 curl | sh installer 安装；需配置 API key configuration、config.json/yaml/toml"
     },
     "doc_score": 59,
     "doc_signals": [
@@ -132,7 +133,7 @@
       "signals": [
         "Chinese: directory framing"
       ],
-      "external_link_ratio": 0.922
+      "external_link_ratio": 0.911
     },
     "highlights": [
       "一台电脑、一条命令就能跑。 装在你的 Windows、Mac 或 Linux 上，不用买云服务器，也不用开放公网端口。",
@@ -149,10 +150,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:23:37+00:00",
+  "fetched_at": "2026-12-16T15:25:41+00:00",
   "categories": [
     "billing",
-    "gateways-sharing"
+    "mcp-notifications"
   ],
   "primary_category": "billing",
   "lifecycle": {
@@ -168,7 +169,7 @@
       "challenger_name": "jlcodes99/cockpit-tools",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "medium",
+      "confidence": "high",
       "coverage": 1.0,
       "covered": [
         "api-gateway",
@@ -179,15 +180,15 @@
         "session-persistence",
         "usage-analytics"
       ],
-      "star_ratio": 2.913,
-      "momentum_ratio": 3.478,
-      "setup_delta": 4,
-      "dominance": 0.928,
+      "star_ratio": 2.919,
+      "momentum_ratio": 3.739,
+      "setup_delta": -2,
+      "dominance": 0.958,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "2.91x the stars (21,668 vs 7,438)",
-        "3.48x the star velocity (62.6/day vs 18.0/day)",
-        "slightly heavier setup (+4 friction, within tolerance)"
+        "2.92x the stars (21,770 vs 7,459)",
+        "3.74x the star velocity (83.0/day vs 22.2/day)",
+        "no harder to set up (32 vs 34 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -221,8 +222,8 @@
           "worktree-isolation"
         ],
         "incumbent_health": 63,
-        "challenger_health": 76,
-        "incumbent_setup_score": 28,
+        "challenger_health": 80,
+        "incumbent_setup_score": 34,
         "challenger_setup_score": 32
       }
     }

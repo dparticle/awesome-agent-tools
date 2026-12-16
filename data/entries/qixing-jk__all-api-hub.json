@@ -6,9 +6,9 @@
   "url": "https://github.com/qixing-jk/all-api-hub",
   "description": "All-in-one New-API/Sub2API account hub: balance/usage dashboard, auto check-in, one-click keys, price comparison, health checks, plus advanced channel management | 一站式 New-API/Sub2API 等中转站账号管理：余额/用量看板、自动签到、密钥一键使用、价格对比、可用性测试，另提供高级渠道管理",
   "homepage": "https://all-api-hub.qixing1217.top/",
-  "stars": 5130,
-  "forks": 361,
-  "open_issues": 105,
+  "stars": 5134,
+  "forks": 362,
+  "open_issues": 107,
   "language": "TypeScript",
   "license": "AGPL-3.0",
   "topics": [
@@ -30,8 +30,8 @@
     "voapi"
   ],
   "created_at": "2025-09-08T15:51:38Z",
-  "updated_at": "2026-12-15T23:37:48Z",
-  "pushed_at": "2026-12-15T23:14:58Z",
+  "updated_at": "2026-12-16T09:37:56Z",
+  "pushed_at": "2026-12-16T15:16:41Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
@@ -40,17 +40,17 @@
   "health_score": 60,
   "health_components": {
     "popularity": 74.2,
-    "momentum": 1.5,
+    "momentum": 2.2,
     "maintenance": 100.0,
     "documentation": 68.0,
     "accessibility": 67.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 9,
+    "stars_gained": 13,
     "days_span": 5,
-    "stars_per_day": 1.8,
-    "lifetime_stars_per_day": 11.08,
+    "stars_per_day": 2.6,
+    "lifetime_stars_per_day": 11.09,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -161,7 +161,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:24:11+00:00",
+  "fetched_at": "2026-12-16T15:26:08+00:00",
   "categories": [
     "billing",
     "billing-2"

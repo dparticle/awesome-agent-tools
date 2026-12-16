@@ -14,15 +14,17 @@
 | --- | --- |
 | Stars | 609 |
 | Star velocity | 0.3/day (history basis, 10d span) |
-| Health score | 52/100 |
-| Documentation | 61/100 |
+| Health score | 54/100 |
+| Documentation | 63/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2022-03-18 |
-| Last push | 2026-11-21 (24 days ago) |
-| Analyzed README | 22,059 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-16 (0 days ago) |
+| Analyzed README | 25,630 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG)** — Superseded by Marker-Inc-Korea/AutoRAG: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -59,7 +61,7 @@
 
 ## Documentation quality
 
-Score **61/100**, based on these detected signals:
+Score **63/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -78,8 +80,8 @@ Score **61/100**, based on these detected signals:
 | --- | ---: |
 | popularity | 55.7 |
 | momentum | 0.2 |
-| maintenance | 92.0 |
-| documentation | 61.0 |
+| maintenance | 100.0 |
+| documentation | 63.0 |
 | accessibility | 72.0 |
 
 ---

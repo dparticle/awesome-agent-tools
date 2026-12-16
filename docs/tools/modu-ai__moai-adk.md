@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,276 |
-| Star velocity | 2.8/day (lifetime basis, 455d span) |
+| Stars | 1,277 |
+| Star velocity | 2.8/day (lifetime basis, 456d span) |
 | Health score | 59/100 |
 | Documentation | 59/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2025-09-16 |
-| Last push | 2026-12-15 (0 days ago) |
+| Last push | 2026-12-16 (0 days ago) |
 | Analyzed README | 14,990 chars from `raw:HEAD/README.md` |
 
 ## What it solves

@@ -40,7 +40,7 @@
   "is_fork": false,
   "default_branch": "master",
   "age_days": 299,
-  "days_since_push": 1,
+  "days_since_push": 2,
   "health_score": 54,
   "health_components": {
     "popularity": 58.2,
@@ -142,8 +142,8 @@
     },
     "highlights": [
       "MCP server for AI agents like Claude Code and Cursor, with a read-only mode and a JSON Lines audit log.",
-      "Your own ssh wrapper for interactive logins, such as kitty's kitten ssh, via one preference or PURPLESSHCOMMAND.",
-      "Short-lived SSH certificates signed via the HashiCorp Vault SSH secrets engine."
+      "Short-lived SSH certificates signed via the HashiCorp Vault SSH secrets engine.",
+      "Your own ssh wrapper for interactive logins, such as kitty's kitten ssh, via one preference or PURPLESSHCOMMAND."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -154,8 +154,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:24:40+00:00",
+  "fetched_at": "2026-12-16T15:26:31+00:00",
   "categories": [
+    "mcp-notifications",
     "providers"
   ],
   "primary_category": "providers",

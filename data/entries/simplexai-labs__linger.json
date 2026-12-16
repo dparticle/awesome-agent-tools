@@ -6,9 +6,9 @@
   "url": "https://github.com/simplexai-labs/linger",
   "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
   "homepage": "https://heylinger.com",
-  "stars": 7039,
-  "forks": 624,
-  "open_issues": 267,
+  "stars": 7072,
+  "forks": 627,
+  "open_issues": 252,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -28,33 +28,33 @@
     "voice-assistant"
   ],
   "created_at": "2026-11-10T03:50:38Z",
-  "updated_at": "2026-12-16T00:22:49Z",
-  "pushed_at": "2026-12-16T00:20:51Z",
+  "updated_at": "2026-12-16T15:15:31Z",
+  "pushed_at": "2026-12-16T14:37:14Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 35,
+  "age_days": 36,
   "days_since_push": 0,
-  "health_score": 80,
+  "health_score": 82,
   "health_components": {
     "popularity": 77.0,
-    "momentum": 77.5,
+    "momentum": 83.0,
     "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 75.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 465,
+    "stars_gained": 498,
     "days_span": 5,
-    "stars_per_day": 93.0,
-    "lifetime_stars_per_day": 201.11,
+    "stars_per_day": 99.6,
+    "lifetime_stars_per_day": 196.44,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "simplexai-labs/linger",
-    "readme_chars": 30037,
+    "readme_chars": 30184,
     "capabilities": [
       "multi-agent-orchestration",
       "model-routing",
@@ -138,7 +138,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.832
+      "external_link_ratio": 0.828
     },
     "highlights": [
       "🚀 2026-11: Added PolyStrata v0.2.20-poly.6 with Inkling 2 Mini support — up to 53 tok/s on an 8 GB laptop GPU, 68 tok/s on a 12 GB RTX 3060, and 196 tok/s on an RTX 5090.",
@@ -155,8 +155,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:23:38+00:00",
+  "fetched_at": "2026-12-16T15:25:42+00:00",
   "categories": [
+    "billing-2",
     "desktop-ui-2"
   ],
   "primary_category": "desktop-ui-2",

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,397 |
-| Star velocity | 5.2/day (lifetime basis, 267d span) |
+| Stars | 1,396 |
+| Star velocity | 5.2/day (lifetime basis, 268d span) |
 | Health score | 53/100 |
 | Documentation | 67/100 |
 | Tier | 🔹 Notable |
@@ -21,10 +21,10 @@
 | License | NOASSERTION |
 | Language | n/a |
 | Created | 2026-03-23 |
-| Last push | 2026-11-17 (28 days ago) |
+| Last push | 2026-11-17 (29 days ago) |
 | Analyzed README | 25,979 chars from `raw:main/README.md` |
 
-> ⚠️ **Superseded by [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)** — Superseded by milind-soni/OpenMausBot: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** — Superseded by kajisho5/ffmpeg-skill: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -78,7 +78,7 @@ Score **67/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 62.9 |
-| momentum | 4.4 |
+| momentum | 4.3 |
 | maintenance | 92.0 |
 | documentation | 67.0 |
 | accessibility | 43.0 |

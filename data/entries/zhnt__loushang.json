@@ -35,7 +35,7 @@
   ],
   "created_at": "2026-05-29T17:25:11Z",
   "updated_at": "2026-12-15T23:32:11Z",
-  "pushed_at": "2026-12-15T10:09:45Z",
+  "pushed_at": "2026-12-16T09:03:25Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
@@ -122,7 +122,9 @@
       "signals": [],
       "external_link_ratio": 0.0
     },
-    "highlights": [],
+    "highlights": [
+      "loushang code: a coding-focused CLI and terminal workbench."
+    ],
     "summary_zh_native": "Loushang 是一个把复杂工作变成可运行流程的智能工作系统。",
     "highlights_zh": [
       "会话：可恢复、可分叉、可导出、可检查的 coding 对话与执行记录。",
@@ -137,7 +139,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:24:21+00:00",
+  "fetched_at": "2026-12-16T15:26:15+00:00",
   "categories": [
     "sessions-memory"
   ],

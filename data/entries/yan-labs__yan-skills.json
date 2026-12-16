@@ -7,7 +7,7 @@
   "description": "Yan's agent skills collection — Google Trends SEO workflows, AI news, autopilot, and more. For Claude Code / Codex / Cursor.",
   "homepage": "",
   "stars": 324,
-  "forks": 122,
+  "forks": 123,
   "open_issues": 1,
   "language": "JavaScript",
   "license": "MIT",
@@ -20,11 +20,11 @@
   ],
   "created_at": "2026-07-05T07:14:39Z",
   "updated_at": "2026-12-15T12:51:40Z",
-  "pushed_at": "2026-12-15T23:52:05Z",
+  "pushed_at": "2026-12-16T12:57:41Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 163,
+  "age_days": 164,
   "days_since_push": 0,
   "health_score": 51,
   "health_components": {
@@ -39,13 +39,13 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 1.99,
+    "lifetime_stars_per_day": 1.98,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "yan-labs/yan-skills",
-    "readme_chars": 28875,
+    "readme_chars": 29098,
     "capabilities": [
       "quota-management",
       "multi-agent-orchestration",
@@ -133,7 +133,7 @@
       "signals": [
         "Chinese: directory framing"
       ],
-      "external_link_ratio": 0.242
+      "external_link_ratio": 0.241
     },
     "highlights": [
       "超标文档拆分（主文件留入口与判据，旧文件名都保留为入口）：lifecycle.md → lifecycle/stage-1…7，另有 provider-capabilities/、demand-sources/、playbooks/research/、playbooks/selection/、integrations/、cloudflare/ 子目录。",
@@ -150,10 +150,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:25:10+00:00",
+  "fetched_at": "2026-12-16T15:26:55+00:00",
   "categories": [
     "billing",
-    "billing-2"
+    "billing-2",
+    "gateways-sharing"
   ],
   "primary_category": "billing",
   "lifecycle": {

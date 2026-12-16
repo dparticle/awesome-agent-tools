@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 88,002 |
-| Star velocity | 596.4/day (history basis, 5d span) |
-| Health score | 84/100 |
-| Documentation | 47/100 |
+| Stars | 88,210 |
+| Star velocity | 638.0/day (history basis, 5d span) |
+| Health score | 85/100 |
+| Documentation | 48/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-06-18 |
-| Last push | 2026-12-15 (0 days ago) |
-| Analyzed README | 29,746 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-16 (0 days ago) |
+| Analyzed README | 30,028 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -48,7 +48,7 @@
 
 ### Cross-agent support
 
-> Mentions Claude Code, Codex, OpenCode
+> Mentions Claude Code, Codex, Copilot, OpenCode
 
 ## Setup reality check
 
@@ -64,7 +64,7 @@
 
 ## Documentation quality
 
-Score **47/100**, based on these detected signals:
+Score **48/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -82,7 +82,7 @@ Score **47/100**, based on these detected signals:
 | popularity | 98.9 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 47.0 |
+| documentation | 48.0 |
 | accessibility | 44.0 |
 
 ---

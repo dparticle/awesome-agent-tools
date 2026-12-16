@@ -8,7 +8,7 @@
   "homepage": "https://parallelcode.app",
   "stars": 1126,
   "forks": 155,
-  "open_issues": 58,
+  "open_issues": 57,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -24,12 +24,12 @@
     "terminal"
   ],
   "created_at": "2026-02-18T09:53:27Z",
-  "updated_at": "2026-12-15T21:55:06Z",
+  "updated_at": "2026-12-16T03:26:04Z",
   "pushed_at": "2026-12-15T19:03:20Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 300,
+  "age_days": 301,
   "days_since_push": 0,
   "health_score": 55,
   "health_components": {
@@ -44,7 +44,7 @@
     "stars_gained": 5,
     "days_span": 5,
     "stars_per_day": 1.0,
-    "lifetime_stars_per_day": 3.75,
+    "lifetime_stars_per_day": 3.74,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -149,27 +149,26 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:24:33+00:00",
+  "fetched_at": "2026-12-16T15:26:26+00:00",
   "categories": [
     "desktop-ui-2",
-    "mobile",
-    "notifications"
+    "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by paperclipai/paperclip: covers 100% of capabilities (7/7).",
-    "note_zh": "已被 paperclipai/paperclip 取代：covers 100% of capabilities (7/7)。",
-    "superseded_by": "paperclipai/paperclip",
+    "note_en": "Superseded by leepokai/Codync: covers 100% of capabilities (7/7).",
+    "note_zh": "已被 leepokai/Codync 取代：covers 100% of capabilities (7/7)。",
+    "superseded_by": "leepokai/Codync",
     "challenger": "",
     "supersede": {
       "incumbent": "johannesjo/parallel-code",
-      "challenger": "paperclipai/paperclip",
+      "challenger": "leepokai/codync",
       "incumbent_name": "johannesjo/parallel-code",
-      "challenger_name": "paperclipai/paperclip",
+      "challenger_name": "leepokai/Codync",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "medium",
+      "confidence": "high",
       "coverage": 1.0,
       "covered": [
         "agent-runtime",
@@ -180,15 +179,15 @@
         "remote-control",
         "worktree-isolation"
       ],
-      "star_ratio": 108.512,
-      "momentum_ratio": 210.2,
-      "setup_delta": 12,
-      "dominance": 0.94,
+      "star_ratio": 2.409,
+      "momentum_ratio": 6.0,
+      "setup_delta": -24,
+      "dominance": 0.95,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "108.51x the stars (122,185 vs 1,126)",
-        "210.20x the star velocity (210.2/day vs 1.0/day)",
-        "slightly heavier setup (+12 friction, within tolerance)"
+        "2.41x the stars (2,713 vs 1,126)",
+        "6.00x the star velocity (6.0/day vs 1.0/day)",
+        "no harder to set up (9 vs 33 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -206,24 +205,19 @@
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
-          "memory-context",
           "mobile-access",
-          "model-routing",
           "multi-agent-orchestration",
           "notifications",
+          "parallel-execution",
           "remote-control",
           "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
-          "team-collaboration",
           "usage-analytics",
           "worktree-isolation"
         ],
         "incumbent_health": 55,
-        "challenger_health": 89,
+        "challenger_health": 62,
         "incumbent_setup_score": 33,
-        "challenger_setup_score": 45
+        "challenger_setup_score": 9
       }
     }
   }

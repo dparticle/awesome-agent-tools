@@ -12,19 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 10,437 |
-| Star velocity | 2.0/day (history basis, 6d span) |
-| Health score | 63/100 |
+| Stars | 10,464 |
+| Star velocity | 6.5/day (history basis, 6d span) |
+| Health score | 64/100 |
 | Documentation | 85/100 |
 | Tier | ✅ Recommended |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-10-29 |
-| Last push | 2026-12-15 (0 days ago) |
-| Analyzed README | 25,535 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills)** — Superseded by VoltAgent/claude-code-skills: covers 100% of capabilities (11/11).
+| Last push | 2026-12-16 (0 days ago) |
+| Analyzed README | 25,822 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -44,7 +42,7 @@
 
 ### Skills & plugins
 
-> n sets the method, process, rules and what counts as done A review plugin tells the agent which checks to run and what evidence to attach
+> it it for review and publish it to the team catalog.
 
 ### Agent runtime
 
@@ -110,7 +108,7 @@ Score **85/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 80.4 |
-| momentum | 1.7 |
+| momentum | 5.4 |
 | maintenance | 100.0 |
 | documentation | 85.0 |
 | accessibility | 58.0 |

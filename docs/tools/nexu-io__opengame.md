@@ -12,23 +12,23 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 6,988 |
-| Star velocity | 57.2/day (history basis, 5d span) |
-| Health score | 72/100 |
+| Stars | 7,039 |
+| Star velocity | 67.4/day (history basis, 5d span) |
+| Health score | 75/100 |
 | Documentation | 64/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-11-25 |
-| Last push | 2026-12-15 (0 days ago) |
-| Analyzed README | 49,427 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-16 (0 days ago) |
+| Analyzed README | 49,630 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Model / provider routing
 
-> eepSeek, or pushing AAA-grade 3D & shader ambition with Claude Fable 5.2, Opus, Codex, and Gemini.
+> AAA-grade 3D & shader ambition with **Claude Fable 5.2**, **Opus**, **Codex**, and **Gemini**.
 
 ### Billing & metering
 
@@ -36,7 +36,7 @@
 
 ### Agent runtime
 
-> or API-key setup required — open https://apps.open-design.ai to create, remix, playtest, and publish games and media directly with the hosted Super Agent in your browser.
+> key setup required — open **https://apps.open-design.ai** to create, remix, playtest, and publish games and media directly with the hosted **Super Agent** in your browser.
 
 ### MCP support
 
@@ -44,7 +44,7 @@
 
 ### Self-hostable
 
-> ttps://apps.open-design.ai to create, remix, playtest, and publish games and media directly with the hosted Super Agent in your browser.
+> /apps.open-design.ai** to create, remix, playtest, and publish games and media directly with the hosted **Super Agent** in your browser.
 
 ### GUI / desktop app
 
@@ -87,8 +87,8 @@ Score **64/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 76.9 |
-| momentum | 47.7 |
+| popularity | 77.0 |
+| momentum | 56.2 |
 | maintenance | 100.0 |
 | documentation | 64.0 |
 | accessibility | 77.0 |

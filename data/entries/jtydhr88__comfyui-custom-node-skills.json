@@ -19,7 +19,7 @@
   "is_fork": false,
   "default_branch": "master",
   "age_days": 285,
-  "days_since_push": 59,
+  "days_since_push": 60,
   "health_score": 41,
   "health_components": {
     "popularity": 50.2,
@@ -117,22 +117,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:25:09+00:00",
+  "fetched_at": "2026-12-16T15:26:55+00:00",
   "categories": [
     "desktop-ui"
   ],
   "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by thedivergentai/Game-Dev-Agentic-Skills: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 thedivergentai/Game-Dev-Agentic-Skills 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "thedivergentai/Game-Dev-Agentic-Skills",
+    "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "sickn33/agentic-awesome-skills",
     "challenger": "",
     "supersede": {
       "incumbent": "jtydhr88/comfyui-custom-node-skills",
-      "challenger": "thedivergentai/game-dev-agentic-skills",
+      "challenger": "sickn33/agentic-awesome-skills",
       "incumbent_name": "jtydhr88/comfyui-custom-node-skills",
-      "challenger_name": "thedivergentai/Game-Dev-Agentic-Skills",
+      "challenger_name": "sickn33/agentic-awesome-skills",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -143,15 +143,15 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 3.295,
-      "momentum_ratio": 68.0,
-      "setup_delta": -29,
+      "star_ratio": 158.751,
+      "momentum_ratio": 1197.6,
+      "setup_delta": -27,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "3.30x the stars (1,071 vs 325)",
-        "68.00x the star velocity (3.4/day vs 0.0/day)",
-        "no harder to set up (21 vs 50 friction)"
+        "158.75x the stars (51,594 vs 325)",
+        "1197.60x the star velocity (59.9/day vs 0.0/day)",
+        "no harder to set up (23 vs 50 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -163,18 +163,25 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
+          "mobile-access",
+          "model-routing",
           "multi-agent-orchestration",
-          "parallel-execution",
-          "skills-plugins"
+          "notifications",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics"
         ],
         "incumbent_health": 41,
-        "challenger_health": 54,
+        "challenger_health": 81,
         "incumbent_setup_score": 50,
-        "challenger_setup_score": 21
+        "challenger_setup_score": 23
       }
     }
   }

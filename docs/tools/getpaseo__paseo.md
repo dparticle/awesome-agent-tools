@@ -12,11 +12,11 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 28,150 |
-| Star velocity | 60.4/day (history basis, 5d span) |
-| Health score | 75/100 |
+| Stars | 28,222 |
+| Star velocity | 74.8/day (history basis, 5d span) |
+| Health score | 78/100 |
 | Documentation | 51/100 |
-| Tier | ✅ Recommended |
+| Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | NOASSERTION |
 | Language | TypeScript |
@@ -105,7 +105,7 @@ Score **51/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 89.0 |
-| momentum | 50.3 |
+| momentum | 62.3 |
 | maintenance | 100.0 |
 | documentation | 51.0 |
 | accessibility | 84.0 |

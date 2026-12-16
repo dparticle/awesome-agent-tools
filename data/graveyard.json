@@ -1,62 +1,72 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T00:25:20+00:00",
-  "count": 70,
+  "generated_at": "2026-12-16T15:27:00+00:00",
+  "count": 71,
   "tools": {
-    "google/artemis": {
-      "full_name": "google/artemis",
+    "yc-software/qm": {
+      "full_name": "yc-software/qm",
       "category": "gateways-sharing",
-      "stars": 19093,
-      "state": "superseded",
-      "superseded_by": "cheaper-inference/OmniRoute",
-      "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (6/6).",
-      "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (6/6)。",
-      "last_push": "2026-10-01T21:37:15Z"
-    },
-    "copilotkit/openbot": {
-      "full_name": "CopilotKit/OpenBot",
-      "category": "gateways-sharing",
-      "stars": 15820,
+      "stars": 16647,
       "state": "superseded",
       "superseded_by": "affaan-m/ECC",
       "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (10/10).",
       "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (10/10)。",
-      "last_push": "2026-12-16T00:20:00Z"
+      "last_push": "2026-12-16T15:13:05Z"
     },
-    "ryze-ai-adgent/open-seo-mcp-claude-skills": {
-      "full_name": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+    "copilotkit/openbot": {
+      "full_name": "CopilotKit/OpenBot",
       "category": "gateways-sharing",
-      "stars": 11980,
+      "stars": 15849,
       "state": "superseded",
       "superseded_by": "affaan-m/ECC",
-      "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (5/5).",
-      "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (5/5)。",
-      "last_push": "2026-12-03T00:16:30Z"
+      "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (10/10).",
+      "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (10/10)。",
+      "last_push": "2026-12-16T15:19:21Z"
     },
-    "mdiri-ai/soduwork": {
-      "full_name": "mdiri-ai/SoduWork",
-      "category": "mobile",
-      "stars": 10437,
+    "miqdadbadjuber/anti-slop": {
+      "full_name": "miqdadbadjuber/anti-slop",
+      "category": "desktop-ui",
+      "stars": 11518,
       "state": "superseded",
-      "superseded_by": "VoltAgent/claude-code-skills",
-      "note_en": "Superseded by VoltAgent/claude-code-skills: covers 100% of capabilities (11/11).",
-      "note_zh": "已被 VoltAgent/claude-code-skills 取代：covers 100% of capabilities (11/11)。",
-      "last_push": "2026-12-15T17:00:19Z"
+      "superseded_by": "sickn33/agentic-awesome-skills",
+      "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
+      "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (4/4)。",
+      "last_push": "2026-12-13T01:38:11Z"
+    },
+    "alchaincyf/huashu-art-motion": {
+      "full_name": "alchaincyf/huashu-art-motion",
+      "category": "desktop-ui",
+      "stars": 8795,
+      "state": "superseded",
+      "superseded_by": "sickn33/agentic-awesome-skills",
+      "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
+      "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (4/4)。",
+      "last_push": "2026-12-11T09:10:16Z"
     },
     "kkkkhazix/agent-autoloop": {
       "full_name": "KKKKhazix/agent-autoloop",
       "category": "billing",
-      "stars": 7438,
+      "stars": 7459,
       "state": "superseded",
       "superseded_by": "jlcodes99/cockpit-tools",
       "note_en": "Superseded by jlcodes99/cockpit-tools: covers 100% of capabilities (7/7).",
       "note_zh": "已被 jlcodes99/cockpit-tools 取代：covers 100% of capabilities (7/7)。",
-      "last_push": "2026-12-15T01:43:58Z"
+      "last_push": "2026-12-16T02:31:29Z"
+    },
+    "leonxlnx/earshot": {
+      "full_name": "Leonxlnx/earshot",
+      "category": "mcp-notifications",
+      "stars": 7308,
+      "state": "superseded",
+      "superseded_by": "kajisho5/ffmpeg-skill",
+      "note_en": "Superseded by kajisho5/ffmpeg-skill: covers 100% of capabilities (4/4).",
+      "note_zh": "已被 kajisho5/ffmpeg-skill 取代：covers 100% of capabilities (4/4)。",
+      "last_push": "2026-11-22T00:30:14Z"
     },
     "ahmadhassan-bted/jantt": {
       "full_name": "AhmadHassan-BTed/Jantt",
       "category": "mobile",
-      "stars": 6227,
+      "stars": 6229,
       "state": "superseded",
       "superseded_by": "VoltAgent/claude-code-skills",
       "note_en": "Superseded by VoltAgent/claude-code-skills: covers 100% of capabilities (6/6).",
@@ -66,57 +76,77 @@
     "onehumanbeing/esp32-iphone-agent": {
       "full_name": "onehumanbeing/esp32-iphone-agent",
       "category": "mobile",
-      "stars": 6194,
+      "stars": 6208,
       "state": "superseded",
       "superseded_by": "VoltAgent/claude-code-skills",
       "note_en": "Superseded by VoltAgent/claude-code-skills: covers 100% of capabilities (5/5).",
       "note_zh": "已被 VoltAgent/claude-code-skills 取代：covers 100% of capabilities (5/5)。",
-      "last_push": "2026-12-15T14:10:07Z"
+      "last_push": "2026-12-16T09:33:51Z"
+    },
+    "oil-oil/oil-ui": {
+      "full_name": "oil-oil/oil-ui",
+      "category": "desktop-ui",
+      "stars": 4654,
+      "state": "superseded",
+      "superseded_by": "sickn33/agentic-awesome-skills",
+      "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).",
+      "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (5/5)。",
+      "last_push": "2026-12-16T09:01:06Z"
+    },
+    "career-ops-hq/career-ops": {
+      "full_name": "career-ops-hq/career-ops",
+      "category": "gateways-sharing",
+      "stars": 88928,
+      "state": "superseded",
+      "superseded_by": "affaan-m/ECC",
+      "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (5/5).",
+      "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (5/5)。",
+      "last_push": "2026-12-16T14:03:24Z"
     },
     "quantumnous/new-api": {
       "full_name": "QuantumNous/new-api",
       "category": "gateways-sharing",
-      "stars": 53560,
+      "stars": 53623,
       "state": "superseded",
       "superseded_by": "cheaper-inference/OmniRoute",
       "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (7/7).",
       "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (7/7)。",
       "last_push": "2026-12-14T08:49:09Z"
     },
-    "deusdata/codebase-memory-mcp": {
-      "full_name": "DeusData/codebase-memory-mcp",
-      "category": "sessions-memory",
-      "stars": 50048,
-      "state": "superseded",
-      "superseded_by": "HKUDS/DeepTutor",
-      "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (9/9).",
-      "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (9/9)。",
-      "last_push": "2026-12-15T17:20:38Z"
-    },
     "langfuse/langfuse": {
       "full_name": "langfuse/langfuse",
       "category": "gateways-sharing",
-      "stars": 38657,
+      "stars": 38701,
       "state": "superseded",
       "superseded_by": "cheaper-inference/OmniRoute",
       "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (9/9).",
       "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (9/9)。",
-      "last_push": "2026-12-15T23:42:56Z"
+      "last_push": "2026-12-16T15:21:21Z"
+    },
+    "phuryn/pm-skills": {
+      "full_name": "phuryn/pm-skills",
+      "category": "desktop-ui",
+      "stars": 28791,
+      "state": "superseded",
+      "superseded_by": "sickn33/agentic-awesome-skills",
+      "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
+      "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (4/4)。",
+      "last_push": "2026-11-08T23:10:04Z"
     },
     "maximhq/bifrost": {
       "full_name": "maximhq/bifrost",
       "category": "providers-2",
-      "stars": 10459,
+      "stars": 10476,
       "state": "superseded",
       "superseded_by": "farion1231/cc-switch",
       "note_en": "Superseded by farion1231/cc-switch: covers 100% of capabilities (7/7).",
       "note_zh": "已被 farion1231/cc-switch 取代：covers 100% of capabilities (7/7)。",
-      "last_push": "2026-12-15T22:46:54Z"
+      "last_push": "2026-12-16T15:17:54Z"
     },
     "gentleman-programming/engram": {
       "full_name": "Gentleman-Programming/engram",
       "category": "sessions-memory",
-      "stars": 8580,
+      "stars": 8587,
       "state": "superseded",
       "superseded_by": "rohitg00/agentmemory",
       "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (5/5).",
@@ -126,7 +156,7 @@
     "basketikun/chatgpt2api": {
       "full_name": "basketikun/chatgpt2api",
       "category": "billing",
-      "stars": 7132,
+      "stars": 7138,
       "state": "superseded",
       "superseded_by": "decolua/9router",
       "note_en": "Superseded by decolua/9router: covers 100% of capabilities (4/4).",
@@ -136,47 +166,47 @@
     "callstack/agent-device": {
       "full_name": "callstack/agent-device",
       "category": "mobile",
-      "stars": 5760,
+      "stars": 5777,
       "state": "superseded",
       "superseded_by": "getpaseo/paseo",
       "note_en": "Superseded by getpaseo/paseo: covers 100% of capabilities (9/9).",
       "note_zh": "已被 getpaseo/paseo 取代：covers 100% of capabilities (9/9)。",
-      "last_push": "2026-12-16T00:13:57Z"
+      "last_push": "2026-12-16T14:50:41Z"
     },
-    "pimzino/spec-workflow-mcp": {
-      "full_name": "Pimzino/spec-workflow-mcp",
-      "category": "gateways-sharing",
-      "stars": 4303,
+    "davepoon/buildwithclaude": {
+      "full_name": "davepoon/buildwithclaude",
+      "category": "desktop-ui",
+      "stars": 3868,
       "state": "superseded",
-      "superseded_by": "affaan-m/ECC",
-      "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (6/6).",
-      "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (6/6)。",
-      "last_push": "2026-07-03T19:19:12Z"
+      "superseded_by": "sickn33/agentic-awesome-skills",
+      "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).",
+      "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (5/5)。",
+      "last_push": "2026-12-16T11:31:42Z"
+    },
+    "gotalab/cc-sdd": {
+      "full_name": "gotalab/cc-sdd",
+      "category": "desktop-ui",
+      "stars": 3811,
+      "state": "superseded",
+      "superseded_by": "sickn33/agentic-awesome-skills",
+      "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).",
+      "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (5/5)。",
+      "last_push": "2026-10-22T03:43:11Z"
     },
     "aoci-spec/aoci-code": {
       "full_name": "aoci-spec/aoci-code",
       "category": "sessions-memory",
-      "stars": 3327,
+      "stars": 3333,
       "state": "superseded",
       "superseded_by": "HKUDS/DeepTutor",
       "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (9/9).",
       "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (9/9)。",
       "last_push": "2026-12-13T18:08:22Z"
     },
-    "tigerless-labs/agent-memory": {
-      "full_name": "tigerless-labs/agent-memory",
-      "category": "gateways-sharing",
-      "stars": 3069,
-      "state": "superseded",
-      "superseded_by": "cheaper-inference/OmniRoute",
-      "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (6/6).",
-      "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (6/6)。",
-      "last_push": "2026-11-12T08:13:46Z"
-    },
     "zilliztech/memsearch": {
       "full_name": "zilliztech/memsearch",
       "category": "sessions-memory",
-      "stars": 3060,
+      "stars": 3070,
       "state": "superseded",
       "superseded_by": "HKUDS/DeepTutor",
       "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (7/7).",
@@ -186,27 +216,37 @@
     "draculabo/antigravitymanager": {
       "full_name": "Draculabo/AntigravityManager",
       "category": "billing",
-      "stars": 2697,
+      "stars": 2705,
       "state": "superseded",
       "superseded_by": "jlcodes99/cockpit-tools",
       "note_en": "Superseded by jlcodes99/cockpit-tools: covers 100% of capabilities (7/7).",
       "note_zh": "已被 jlcodes99/cockpit-tools 取代：covers 100% of capabilities (7/7)。",
-      "last_push": "2026-12-08T06:04:21Z"
+      "last_push": "2026-12-16T02:07:59Z"
+    },
+    "francyjglisboa/agent-skills-platform": {
+      "full_name": "FrancyJGLisboa/agent-skills-platform",
+      "category": "desktop-ui",
+      "stars": 2420,
+      "state": "superseded",
+      "superseded_by": "sickn33/agentic-awesome-skills",
+      "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (6/6).",
+      "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (6/6)。",
+      "last_push": "2026-09-15T17:31:46Z"
     },
     "memtensor/memmy-agent": {
       "full_name": "MemTensor/memmy-agent",
       "category": "sessions-memory",
-      "stars": 2392,
+      "stars": 2400,
       "state": "superseded",
       "superseded_by": "rohitg00/agentmemory",
       "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (7/7).",
       "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (7/7)。",
-      "last_push": "2026-12-15T15:29:12Z"
+      "last_push": "2026-12-16T13:29:06Z"
     },
     "amap-ml/longhorizon-harness": {
       "full_name": "AMAP-ML/LongHorizon-Harness",
       "category": "gateways-sharing",
-      "stars": 1929,
+      "stars": 1930,
       "state": "superseded",
       "superseded_by": "cheaper-inference/OmniRoute",
       "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (8/8).",
@@ -216,7 +256,7 @@
     "michaelshimeles/rstack": {
       "full_name": "michaelshimeles/rstack",
       "category": "parallelism",
-      "stars": 1633,
+      "stars": 1634,
       "state": "superseded",
       "superseded_by": "iOfficeAI/AionUi",
       "note_en": "Superseded by iOfficeAI/AionUi: covers 100% of capabilities (5/5).",
@@ -226,21 +266,21 @@
     "huytieu/cog-second-brain": {
       "full_name": "huytieu/COG-second-brain",
       "category": "sessions-memory",
-      "stars": 1589,
+      "stars": 1590,
       "state": "superseded",
       "superseded_by": "rohitg00/agentmemory",
       "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (9/9).",
       "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (9/9)。",
-      "last_push": "2026-12-14T10:02:37Z"
+      "last_push": "2026-12-16T09:04:33Z"
     },
     "wenfxl/openai-cpa": {
       "full_name": "wenfxl/openai-cpa",
-      "category": "notifications",
-      "stars": 1397,
+      "category": "mcp-notifications",
+      "stars": 1396,
       "state": "superseded",
-      "superseded_by": "milind-soni/OpenMausBot",
-      "note_en": "Superseded by milind-soni/OpenMausBot: covers 100% of capabilities (4/4).",
-      "note_zh": "已被 milind-soni/OpenMausBot 取代：covers 100% of capabilities (4/4)。",
+      "superseded_by": "kajisho5/ffmpeg-skill",
+      "note_en": "Superseded by kajisho5/ffmpeg-skill: covers 100% of capabilities (4/4).",
+      "note_zh": "已被 kajisho5/ffmpeg-skill 取代：covers 100% of capabilities (4/4)。",
       "last_push": "2026-11-17T12:08:56Z"
     },
     "fatwang2/search2ai": {
@@ -256,37 +296,47 @@
     "microsoft/power-platform-skills": {
       "full_name": "microsoft/power-platform-skills",
       "category": "mobile",
-      "stars": 1238,
+      "stars": 1241,
       "state": "superseded",
       "superseded_by": "VoltAgent/claude-code-skills",
       "note_en": "Superseded by VoltAgent/claude-code-skills: covers 100% of capabilities (7/7).",
       "note_zh": "已被 VoltAgent/claude-code-skills 取代：covers 100% of capabilities (7/7)。",
-      "last_push": "2026-12-15T23:04:45Z"
+      "last_push": "2026-12-16T10:30:27Z"
     },
     "johannesjo/parallel-code": {
       "full_name": "johannesjo/parallel-code",
       "category": "mobile",
       "stars": 1126,
       "state": "superseded",
-      "superseded_by": "paperclipai/paperclip",
-      "note_en": "Superseded by paperclipai/paperclip: covers 100% of capabilities (7/7).",
-      "note_zh": "已被 paperclipai/paperclip 取代：covers 100% of capabilities (7/7)。",
+      "superseded_by": "leepokai/Codync",
+      "note_en": "Superseded by leepokai/Codync: covers 100% of capabilities (7/7).",
+      "note_zh": "已被 leepokai/Codync 取代：covers 100% of capabilities (7/7)。",
       "last_push": "2026-12-15T19:03:20Z"
+    },
+    "numman-ali/n-skills": {
+      "full_name": "numman-ali/n-skills",
+      "category": "desktop-ui",
+      "stars": 1050,
+      "state": "superseded",
+      "superseded_by": "sickn33/agentic-awesome-skills",
+      "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).",
+      "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (5/5)。",
+      "last_push": "2026-09-12T00:25:34Z"
     },
     "avids2/memorix": {
       "full_name": "AVIDS2/memorix",
       "category": "sessions-memory",
-      "stars": 989,
+      "stars": 993,
       "state": "superseded",
       "superseded_by": "HKUDS/DeepTutor",
       "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (8/8).",
       "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (8/8)。",
-      "last_push": "2026-12-13T14:14:04Z"
+      "last_push": "2026-12-16T11:30:04Z"
     },
     "hex/claude-council": {
       "full_name": "hex/claude-council",
       "category": "sessions-memory",
-      "stars": 988,
+      "stars": 989,
       "state": "superseded",
       "superseded_by": "rohitg00/agentmemory",
       "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (8/8).",
@@ -296,72 +346,52 @@
     "lampese/codex-switcher": {
       "full_name": "Lampese/codex-switcher",
       "category": "billing",
-      "stars": 967,
+      "stars": 968,
       "state": "superseded",
       "superseded_by": "yetone/magpie",
       "note_en": "Superseded by yetone/magpie: covers 100% of capabilities (4/4).",
       "note_zh": "已被 yetone/magpie 取代：covers 100% of capabilities (4/4)。",
       "last_push": "2026-11-30T13:32:14Z"
     },
-    "riponcm/projectmem": {
-      "full_name": "riponcm/projectmem",
-      "category": "gateways-sharing",
-      "stars": 896,
-      "state": "superseded",
-      "superseded_by": "genspark-ai/genoffice",
-      "note_en": "Superseded by genspark-ai/genoffice: covers 100% of capabilities (6/6).",
-      "note_zh": "已被 genspark-ai/genoffice 取代：covers 100% of capabilities (6/6)。",
-      "last_push": "2026-11-28T08:12:13Z"
-    },
     "okf-memory/okf-agent-memory": {
       "full_name": "okf-memory/okf-agent-memory",
       "category": "sessions-memory",
-      "stars": 895,
+      "stars": 896,
       "state": "superseded",
       "superseded_by": "rohitg00/agentmemory",
       "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (5/5).",
       "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (5/5)。",
       "last_push": "2026-12-10T20:45:29Z"
     },
-    "ruvnet/metaharness": {
-      "full_name": "ruvnet/metaharness",
-      "category": "gateways-sharing",
-      "stars": 783,
-      "state": "superseded",
-      "superseded_by": "affaan-m/ECC",
-      "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (6/6).",
-      "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (6/6)。",
-      "last_push": "2026-12-15T09:31:27Z"
-    },
     "mnemon-dev/mnemon": {
       "full_name": "mnemon-dev/mnemon",
       "category": "sessions-memory",
-      "stars": 779,
+      "stars": 780,
       "state": "superseded",
       "superseded_by": "rohitg00/agentmemory",
       "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (6/6).",
       "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (6/6)。",
-      "last_push": "2026-12-08T20:15:10Z"
+      "last_push": "2026-12-16T14:55:20Z"
     },
     "archive228/loopkit": {
       "full_name": "Archive228/loopkit",
       "category": "desktop-ui",
       "stars": 760,
       "state": "superseded",
-      "superseded_by": "thedivergentai/Game-Dev-Agentic-Skills",
-      "note_en": "Superseded by thedivergentai/Game-Dev-Agentic-Skills: covers 100% of capabilities (5/5).",
-      "note_zh": "已被 thedivergentai/Game-Dev-Agentic-Skills 取代：covers 100% of capabilities (5/5)。",
+      "superseded_by": "sickn33/agentic-awesome-skills",
+      "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).",
+      "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (5/5)。",
       "last_push": "2026-07-14T21:10:06Z"
     },
     "wenyuchiou/ai-research-skills": {
       "full_name": "WenyuChiou/ai-research-skills",
       "category": "desktop-ui",
-      "stars": 742,
+      "stars": 743,
       "state": "superseded",
-      "superseded_by": "thedivergentai/Game-Dev-Agentic-Skills",
-      "note_en": "Superseded by thedivergentai/Game-Dev-Agentic-Skills: covers 100% of capabilities (5/5).",
-      "note_zh": "已被 thedivergentai/Game-Dev-Agentic-Skills 取代：covers 100% of capabilities (5/5)。",
-      "last_push": "2026-12-16T00:11:09Z"
+      "superseded_by": "sickn33/agentic-awesome-skills",
+      "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
+      "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (4/4)。",
+      "last_push": "2026-12-16T08:46:27Z"
     },
     "wainmann/agent-manager": {
       "full_name": "wainmann/agent-manager",
@@ -371,17 +401,37 @@
       "superseded_by": "iOfficeAI/AionUi",
       "note_en": "Superseded by iOfficeAI/AionUi: covers 100% of capabilities (5/5).",
       "note_zh": "已被 iOfficeAI/AionUi 取代：covers 100% of capabilities (5/5)。",
-      "last_push": "2026-12-15T23:55:44Z"
+      "last_push": "2026-12-16T15:16:12Z"
     },
-    "1llu50ry/decompile": {
-      "full_name": "1llu50ry/Decompile",
-      "category": "gateways-sharing",
-      "stars": 660,
+    "arvincreator/project-golem": {
+      "full_name": "Arvincreator/project-golem",
+      "category": "mcp-notifications",
+      "stars": 643,
       "state": "superseded",
-      "superseded_by": "cheaper-inference/OmniRoute",
-      "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (7/7).",
-      "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (7/7)。",
-      "last_push": "2026-12-13T17:27:41Z"
+      "superseded_by": "hoangsonww/Claude-Code-Agent-Monitor",
+      "note_en": "Superseded by hoangsonww/Claude-Code-Agent-Monitor: covers 100% of capabilities (4/4).",
+      "note_zh": "已被 hoangsonww/Claude-Code-Agent-Monitor 取代：covers 100% of capabilities (4/4)。",
+      "last_push": "2026-06-22T05:35:37Z"
+    },
+    "matrixorigin/memoria": {
+      "full_name": "matrixorigin/memoria",
+      "category": "gateways-sharing",
+      "stars": 631,
+      "state": "superseded",
+      "superseded_by": "affaan-m/ECC",
+      "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (6/6).",
+      "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (6/6)。",
+      "last_push": "2026-12-13T06:04:52Z"
+    },
+    "umutxyp/seo-promt-master": {
+      "full_name": "umutxyp/Seo-Promt-Master",
+      "category": "sessions-memory",
+      "stars": 609,
+      "state": "superseded",
+      "superseded_by": "Marker-Inc-Korea/AutoRAG",
+      "note_en": "Superseded by Marker-Inc-Korea/AutoRAG: covers 100% of capabilities (4/4).",
+      "note_zh": "已被 Marker-Inc-Korea/AutoRAG 取代：covers 100% of capabilities (4/4)。",
+      "last_push": "2026-12-16T06:54:36Z"
     },
     "rsmdt/the-startup": {
       "full_name": "rsmdt/the-startup",
@@ -406,7 +456,7 @@
     "ndycode/codex-multi-auth": {
       "full_name": "ndycode/codex-multi-auth",
       "category": "billing",
-      "stars": 581,
+      "stars": 582,
       "state": "superseded",
       "superseded_by": "jlcodes99/cockpit-tools",
       "note_en": "Superseded by jlcodes99/cockpit-tools: covers 100% of capabilities (7/7).",
@@ -438,9 +488,9 @@
       "category": "sessions-memory",
       "stars": 548,
       "state": "superseded",
-      "superseded_by": "tigicion/dao-code",
-      "note_en": "Superseded by tigicion/dao-code: covers 100% of capabilities (5/5).",
-      "note_zh": "已被 tigicion/dao-code 取代：covers 100% of capabilities (5/5)。",
+      "superseded_by": "Marker-Inc-Korea/AutoRAG",
+      "note_en": "Superseded by Marker-Inc-Korea/AutoRAG: covers 100% of capabilities (5/5).",
+      "note_zh": "已被 Marker-Inc-Korea/AutoRAG 取代：covers 100% of capabilities (5/5)。",
       "last_push": "2026-10-01T16:15:03Z"
     },
     "managedcode/dotnet-skills": {
@@ -451,7 +501,7 @@
       "superseded_by": "data-goblin/power-bi-agentic-development",
       "note_en": "Superseded by data-goblin/power-bi-agentic-development: covers 100% of capabilities (6/6).",
       "note_zh": "已被 data-goblin/power-bi-agentic-development 取代：covers 100% of capabilities (6/6)。",
-      "last_push": "2026-12-15T19:37:41Z"
+      "last_push": "2026-12-16T11:47:40Z"
     },
     "eliaalberti/cpr-compress-preserve-resume": {
       "full_name": "EliaAlberti/cpr-compress-preserve-resume",
@@ -471,87 +521,67 @@
       "superseded_by": "getpaseo/paseo",
       "note_en": "Superseded by getpaseo/paseo: covers 100% of capabilities (5/5).",
       "note_zh": "已被 getpaseo/paseo 取代：covers 100% of capabilities (5/5)。",
-      "last_push": "2026-12-15T23:15:56Z"
+      "last_push": "2026-12-16T13:46:43Z"
     },
     "vercel-labs/personal-agent-template": {
       "full_name": "vercel-labs/personal-agent-template",
       "category": "sessions-memory",
-      "stars": 515,
+      "stars": 514,
       "state": "superseded",
       "superseded_by": "rohitg00/agentmemory",
       "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (6/6).",
       "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (6/6)。",
       "last_push": "2026-11-25T02:26:52Z"
     },
+    "appautomaton/latex-arxiv-skill": {
+      "full_name": "appautomaton/latex-arxiv-SKILL",
+      "category": "desktop-ui",
+      "stars": 506,
+      "state": "superseded",
+      "superseded_by": "sickn33/agentic-awesome-skills",
+      "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
+      "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (4/4)。",
+      "last_push": "2026-09-13T16:17:03Z"
+    },
     "savannahfeder/agentbox": {
       "full_name": "savannahfeder/agentbox",
       "category": "mobile",
-      "stars": 498,
+      "stars": 499,
       "state": "superseded",
       "superseded_by": "getpaseo/paseo",
       "note_en": "Superseded by getpaseo/paseo: covers 100% of capabilities (8/8).",
       "note_zh": "已被 getpaseo/paseo 取代：covers 100% of capabilities (8/8)。",
       "last_push": "2026-12-08T15:07:49Z"
     },
-    "josstei/maestro-orchestrate": {
-      "full_name": "josstei/maestro-orchestrate",
-      "category": "sessions-memory",
-      "stars": 493,
-      "state": "superseded",
-      "superseded_by": "rohitg00/agentmemory",
-      "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (4/4).",
-      "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (4/4)。",
-      "last_push": "2026-11-02T04:41:58Z"
-    },
-    "oracle/mcp": {
-      "full_name": "oracle/mcp",
-      "category": "gateways-sharing",
-      "stars": 493,
-      "state": "superseded",
-      "superseded_by": "cheaper-inference/OmniRoute",
-      "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (6/6).",
-      "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (6/6)。",
-      "last_push": "2026-12-11T17:28:49Z"
-    },
     "rooagi/membrick": {
       "full_name": "RooAGI/Membrick",
       "category": "sessions-memory",
-      "stars": 489,
+      "stars": 496,
       "state": "superseded",
       "superseded_by": "rohitg00/agentmemory",
       "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (4/4).",
       "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (4/4)。",
       "last_push": "2026-12-15T17:31:51Z"
     },
-    "hkcanan/katmer-code": {
-      "full_name": "hkcanan/katmer-code",
-      "category": "gateways-sharing",
-      "stars": 480,
+    "josstei/maestro-orchestrate": {
+      "full_name": "josstei/maestro-orchestrate",
+      "category": "sessions-memory",
+      "stars": 493,
       "state": "superseded",
-      "superseded_by": "affaan-m/ECC",
-      "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (6/6).",
-      "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (6/6)。",
-      "last_push": "2026-09-15T05:23:35Z"
+      "superseded_by": "microsoft/TokenEconomizer",
+      "note_en": "Superseded by microsoft/TokenEconomizer: covers 100% of capabilities (4/4).",
+      "note_zh": "已被 microsoft/TokenEconomizer 取代：covers 100% of capabilities (4/4)。",
+      "last_push": "2026-11-02T04:41:58Z"
     },
-    "andrewdryga/emisar": {
-      "full_name": "AndrewDryga/emisar",
-      "category": "mobile",
-      "stars": 470,
-      "state": "superseded",
-      "superseded_by": "getpaseo/paseo",
-      "note_en": "Superseded by getpaseo/paseo: covers 100% of capabilities (5/5).",
-      "note_zh": "已被 getpaseo/paseo 取代：covers 100% of capabilities (5/5)。",
-      "last_push": "2026-12-15T22:25:20Z"
-    },
-    "delorenj/mcp-server-trello": {
-      "full_name": "delorenj/mcp-server-trello",
+    "linxidnju/opentag": {
+      "full_name": "linxidnju/OpenTag",
       "category": "gateways-sharing",
-      "stars": 448,
+      "stars": 450,
       "state": "superseded",
       "superseded_by": "cheaper-inference/OmniRoute",
-      "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (5/5).",
-      "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (5/5)。",
-      "last_push": "2026-12-15T00:20:07Z"
+      "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (4/4).",
+      "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (4/4)。",
+      "last_push": "2026-07-10T06:39:50Z"
     },
     "autoloops/greplica": {
       "full_name": "Autoloops/greplica",
@@ -563,35 +593,15 @@
       "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (5/5)。",
       "last_push": "2026-07-30T06:54:42Z"
     },
-    "ivanmurzak/godot-mcp": {
-      "full_name": "IvanMurzak/Godot-MCP",
-      "category": "gateways-sharing",
-      "stars": 439,
-      "state": "superseded",
-      "superseded_by": "nexu-io/open-design",
-      "note_en": "Superseded by nexu-io/open-design: covers 100% of capabilities (4/4).",
-      "note_zh": "已被 nexu-io/open-design 取代：covers 100% of capabilities (4/4)。",
-      "last_push": "2026-12-15T05:20:40Z"
-    },
     "grpcer/ownmem": {
       "full_name": "grpcer/ownmem",
       "category": "sessions-memory",
       "stars": 430,
       "state": "superseded",
-      "superseded_by": "Gentleman-Programming/engram",
-      "note_en": "Superseded by Gentleman-Programming/engram: covers 100% of capabilities (4/4).",
-      "note_zh": "已被 Gentleman-Programming/engram 取代：covers 100% of capabilities (4/4)。",
+      "superseded_by": "Marker-Inc-Korea/AutoRAG",
+      "note_en": "Superseded by Marker-Inc-Korea/AutoRAG: covers 100% of capabilities (4/4).",
+      "note_zh": "已被 Marker-Inc-Korea/AutoRAG 取代：covers 100% of capabilities (4/4)。",
       "last_push": "2026-12-06T15:31:53Z"
-    },
-    "mcpware/cross-code-organizer": {
-      "full_name": "mcpware/cross-code-organizer",
-      "category": "gateways-sharing",
-      "stars": 398,
-      "state": "superseded",
-      "superseded_by": "genspark-ai/genoffice",
-      "note_en": "Superseded by genspark-ai/genoffice: covers 100% of capabilities (6/6).",
-      "note_zh": "已被 genspark-ai/genoffice 取代：covers 100% of capabilities (6/6)。",
-      "last_push": "2026-12-15T09:17:53Z"
     },
     "ibrahim-3d/orchestrator-supaconductor": {
       "full_name": "Ibrahim-3d/orchestrator-supaconductor",
@@ -606,11 +616,11 @@
     "giuseppe-trisciuoglio/developer-kit": {
       "full_name": "giuseppe-trisciuoglio/developer-kit",
       "category": "desktop-ui",
-      "stars": 376,
+      "stars": 378,
       "state": "superseded",
-      "superseded_by": "thedivergentai/Game-Dev-Agentic-Skills",
-      "note_en": "Superseded by thedivergentai/Game-Dev-Agentic-Skills: covers 100% of capabilities (5/5).",
-      "note_zh": "已被 thedivergentai/Game-Dev-Agentic-Skills 取代：covers 100% of capabilities (5/5)。",
+      "superseded_by": "sickn33/agentic-awesome-skills",
+      "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).",
+      "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (5/5)。",
       "last_push": "2026-09-10T11:05:54Z"
     },
     "gizclaw/flowcraft": {
@@ -621,26 +631,26 @@
       "superseded_by": "kivio-app/kivio",
       "note_en": "Superseded by kivio-app/kivio: covers 100% of capabilities (5/5).",
       "note_zh": "已被 kivio-app/kivio 取代：covers 100% of capabilities (5/5)。",
-      "last_push": "2026-11-26T05:41:17Z"
+      "last_push": "2026-12-16T08:02:23Z"
     },
     "vaibhav-space/my-ai-coding-workflow": {
       "full_name": "vaibhav-space/my-ai-coding-workflow",
       "category": "desktop-ui",
       "stars": 361,
       "state": "superseded",
-      "superseded_by": "gotalab/cc-sdd",
-      "note_en": "Superseded by gotalab/cc-sdd: covers 100% of capabilities (4/4).",
-      "note_zh": "已被 gotalab/cc-sdd 取代：covers 100% of capabilities (4/4)。",
+      "superseded_by": "sickn33/agentic-awesome-skills",
+      "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
+      "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (4/4)。",
       "last_push": "2026-11-18T18:30:28Z"
     },
     "athola/claude-night-market": {
       "full_name": "athola/claude-night-market",
-      "category": "notifications",
+      "category": "desktop-ui",
       "stars": 360,
       "state": "superseded",
-      "superseded_by": "milind-soni/OpenMausBot",
-      "note_en": "Superseded by milind-soni/OpenMausBot: covers 100% of capabilities (4/4).",
-      "note_zh": "已被 milind-soni/OpenMausBot 取代：covers 100% of capabilities (4/4)。",
+      "superseded_by": "sickn33/agentic-awesome-skills",
+      "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
+      "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (4/4)。",
       "last_push": "2026-12-15T23:00:10Z"
     },
     "automagik-si/genie": {
@@ -668,9 +678,9 @@
       "category": "desktop-ui",
       "stars": 325,
       "state": "superseded",
-      "superseded_by": "thedivergentai/Game-Dev-Agentic-Skills",
-      "note_en": "Superseded by thedivergentai/Game-Dev-Agentic-Skills: covers 100% of capabilities (4/4).",
-      "note_zh": "已被 thedivergentai/Game-Dev-Agentic-Skills 取代：covers 100% of capabilities (4/4)。",
+      "superseded_by": "sickn33/agentic-awesome-skills",
+      "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
+      "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (4/4)。",
       "last_push": "2026-10-17T01:10:08Z"
     },
     "newsnowlabs/dockside": {
@@ -693,15 +703,15 @@
       "note_zh": "已被 jlcodes99/cockpit-tools 取代：covers 100% of capabilities (4/4)。",
       "last_push": "2026-09-17T02:38:28Z"
     },
-    "googlecloudplatform/knowledge-compiler": {
-      "full_name": "GoogleCloudPlatform/knowledge-compiler",
-      "category": "gateways-sharing",
-      "stars": 312,
+    "robzilla1738/harness-terminal": {
+      "full_name": "robzilla1738/harness-terminal",
+      "category": "mobile",
+      "stars": 310,
       "state": "superseded",
-      "superseded_by": "cheaper-inference/OmniRoute",
-      "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (10/10).",
-      "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (10/10)。",
-      "last_push": "2026-12-11T21:02:02Z"
+      "superseded_by": "leepokai/Codync",
+      "note_en": "Superseded by leepokai/Codync: covers 100% of capabilities (8/8).",
+      "note_zh": "已被 leepokai/Codync 取代：covers 100% of capabilities (8/8)。",
+      "last_push": "2026-10-14T02:27:54Z"
     }
   },
   "edges": [
@@ -724,14 +734,14 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 68.4,
-      "momentum_ratio": 141.4,
+      "star_ratio": 68.291,
+      "momentum_ratio": 96.889,
       "setup_delta": -16,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "68.40x the stars (67,648 vs 989)",
-        "141.40x the star velocity (141.4/day vs 1.0/day)",
+        "68.29x the stars (67,813 vs 993)",
+        "96.89x the star velocity (174.4/day vs 1.8/day)",
         "no harder to set up (57 vs 73 friction)"
       ],
       "reasons_zh": [],
@@ -786,14 +796,14 @@
         "multi-account-switching",
         "quota-management"
       ],
-      "star_ratio": 67.292,
-      "momentum_ratio": 1252.0,
+      "star_ratio": 67.609,
+      "momentum_ratio": 1660.0,
       "setup_delta": -9,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "67.29x the stars (21,668 vs 322)",
-        "1252.00x the star velocity (62.6/day vs 0.0/day)",
+        "67.61x the stars (21,770 vs 322)",
+        "1660.00x the star velocity (83.0/day vs 0.0/day)",
         "no harder to set up (32 vs 41 friction)"
       ],
       "reasons_zh": [],
@@ -825,64 +835,9 @@
           "worktree-isolation"
         ],
         "incumbent_health": 42,
-        "challenger_health": 76,
+        "challenger_health": 80,
         "incumbent_setup_score": 41,
         "challenger_setup_score": 32
-      }
-    },
-    {
-      "incumbent": "andrewdryga/emisar",
-      "challenger": "getpaseo/paseo",
-      "incumbent_name": "AndrewDryga/emisar",
-      "challenger_name": "getpaseo/paseo",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "mcp-support",
-        "remote-control",
-        "security-isolation"
-      ],
-      "star_ratio": 59.894,
-      "momentum_ratio": 120.8,
-      "setup_delta": -1,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "59.89x the stars (28,150 vs 470)",
-        "120.80x the star velocity (60.4/day vs 0.5/day)",
-        "no harder to set up (24 vs 25 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "mcp-support",
-          "remote-control",
-          "security-isolation"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "mobile-access",
-          "multi-agent-orchestration",
-          "parallel-execution",
-          "remote-control",
-          "security-isolation",
-          "self-hosted",
-          "voice-input",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 53,
-        "challenger_health": 75,
-        "incumbent_setup_score": 25,
-        "challenger_setup_score": 24
       }
     },
     {
@@ -903,14 +858,14 @@
         "notifications",
         "quota-management"
       ],
-      "star_ratio": 8.034,
-      "momentum_ratio": 52.167,
+      "star_ratio": 8.048,
+      "momentum_ratio": 29.643,
       "setup_delta": -25,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "8.03x the stars (21,668 vs 2,697)",
-        "52.17x the star velocity (62.6/day vs 1.2/day)",
+        "8.05x the stars (21,770 vs 2,705)",
+        "29.64x the star velocity (83.0/day vs 2.8/day)",
         "no harder to set up (32 vs 57 friction)"
       ],
       "reasons_zh": [],
@@ -944,8 +899,8 @@
           "voice-input",
           "worktree-isolation"
         ],
-        "incumbent_health": 54,
-        "challenger_health": 76,
+        "incumbent_health": 55,
+        "challenger_health": 80,
         "incumbent_setup_score": 57,
         "challenger_setup_score": 32
       }
@@ -966,14 +921,14 @@
         "skills-plugins",
         "usage-analytics"
       ],
-      "star_ratio": 303.671,
-      "momentum_ratio": 1003.0,
+      "star_ratio": 304.184,
+      "momentum_ratio": 1276.0,
       "setup_delta": -40,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "303.67x the stars (161,553 vs 532)",
-        "1003.00x the star velocity (200.6/day vs 0.2/day)",
+        "304.18x the stars (161,826 vs 532)",
+        "1276.00x the star velocity (255.2/day vs 0.2/day)",
         "no harder to set up (23 vs 63 friction)"
       ],
       "reasons_zh": [],
@@ -1023,14 +978,14 @@
         "parallel-execution",
         "worktree-isolation"
       ],
-      "star_ratio": 91.293,
-      "momentum_ratio": 296.0,
+      "star_ratio": 91.314,
+      "momentum_ratio": 328.0,
       "setup_delta": -70,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "91.29x the stars (34,874 vs 382)",
-        "296.00x the star velocity (14.8/day vs 0.0/day)",
+        "91.31x the stars (34,882 vs 382)",
+        "328.00x the star velocity (16.4/day vs 0.0/day)",
         "no harder to set up (2 vs 72 friction)"
       ],
       "reasons_zh": [],
@@ -1063,58 +1018,6 @@
       }
     },
     {
-      "incumbent": "ivanmurzak/godot-mcp",
-      "challenger": "nexu-io/open-design",
-      "incumbent_name": "IvanMurzak/Godot-MCP",
-      "challenger_name": "nexu-io/open-design",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "cross-agent-support",
-        "mcp-support",
-        "self-hosted",
-        "skills-plugins"
-      ],
-      "star_ratio": 255.927,
-      "momentum_ratio": 18.571,
-      "setup_delta": -8,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (4/4)",
-        "255.93x the stars (112,352 vs 439)",
-        "18.57x the star velocity (78.0/day vs 4.2/day)",
-        "no harder to set up (29 vs 37 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "cross-agent-support",
-          "mcp-support",
-          "self-hosted",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "mobile-access",
-          "model-routing",
-          "quota-distribution",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins"
-        ],
-        "incumbent_health": 54,
-        "challenger_health": 87,
-        "incumbent_setup_score": 37,
-        "challenger_setup_score": 29
-      }
-    },
-    {
       "incumbent": "lampese/codex-switcher",
       "challenger": "yetone/magpie",
       "incumbent_name": "Lampese/codex-switcher",
@@ -1129,14 +1032,14 @@
         "multi-agent-orchestration",
         "quota-management"
       ],
-      "star_ratio": 50.792,
-      "momentum_ratio": 101.0,
+      "star_ratio": 51.096,
+      "momentum_ratio": 119.769,
       "setup_delta": -25,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "50.79x the stars (49,116 vs 967)",
-        "101.00x the star velocity (242.4/day vs 2.4/day)",
+        "51.10x the stars (49,461 vs 968)",
+        "119.77x the star velocity (311.4/day vs 2.6/day)",
         "no harder to set up (11 vs 36 friction)"
       ],
       "reasons_zh": [],
@@ -1164,6 +1067,56 @@
       }
     },
     {
+      "incumbent": "leoyeai/talewell",
+      "challenger": "marker-inc-korea/autorag",
+      "incumbent_name": "LeoYeAI/talewell",
+      "challenger_name": "Marker-Inc-Korea/AutoRAG",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "mcp-support",
+        "memory-context",
+        "skills-plugins"
+      ],
+      "star_ratio": 12.819,
+      "momentum_ratio": 32.8,
+      "setup_delta": -17,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "12.82x the stars (7,025 vs 548)",
+        "32.80x the star velocity (6.6/day vs 0.2/day)",
+        "no harder to set up (6 vs 23 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "memory-context",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "skills-plugins"
+        ],
+        "incumbent_health": 47,
+        "challenger_health": 65,
+        "incumbent_setup_score": 23,
+        "challenger_setup_score": 6
+      }
+    },
+    {
       "incumbent": "memtensor/memmy-agent",
       "challenger": "rohitg00/agentmemory",
       "incumbent_name": "MemTensor/memmy-agent",
@@ -1181,14 +1134,14 @@
         "model-routing",
         "team-collaboration"
       ],
-      "star_ratio": 12.937,
-      "momentum_ratio": 11.167,
+      "star_ratio": 12.898,
+      "momentum_ratio": 5.571,
       "setup_delta": -1,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "12.94x the stars (30,945 vs 2,392)",
-        "11.17x the star velocity (13.4/day vs 1.2/day)",
+        "12.90x the stars (30,956 vs 2,400)",
+        "5.57x the star velocity (15.6/day vs 2.8/day)",
         "no harder to set up (41 vs 42 friction)"
       ],
       "reasons_zh": [],
@@ -1227,64 +1180,59 @@
       }
     },
     {
-      "incumbent": "pimzino/spec-workflow-mcp",
-      "challenger": "affaan-m/ecc",
-      "incumbent_name": "Pimzino/spec-workflow-mcp",
-      "challenger_name": "affaan-m/ECC",
+      "incumbent": "wenyuchiou/ai-research-skills",
+      "challenger": "sickn33/agentic-awesome-skills",
+      "incumbent_name": "WenyuChiou/ai-research-skills",
+      "challenger_name": "sickn33/agentic-awesome-skills",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
       "coverage": 1.0,
       "covered": [
-        "api-gateway",
         "cross-agent-support",
-        "gui-desktop",
         "mcp-support",
-        "security-isolation",
-        "worktree-isolation"
+        "multi-agent-orchestration",
+        "skills-plugins"
       ],
-      "star_ratio": 75.176,
-      "momentum_ratio": 3118.571,
-      "setup_delta": -7,
+      "star_ratio": 69.44,
+      "momentum_ratio": 59.88,
+      "setup_delta": -14,
       "dominance": 1.0,
       "reasons": [
-        "covers 100% of capabilities (6/6)",
-        "75.18x the stars (323,483 vs 4,303)",
-        "3118.57x the star velocity (436.6/day vs 0.1/day)",
-        "no harder to set up (57 vs 64 friction)"
+        "covers 100% of capabilities (4/4)",
+        "69.44x the stars (51,594 vs 743)",
+        "59.88x the star velocity (59.9/day vs 1.0/day)",
+        "no harder to set up (23 vs 37 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
         "incumbent_capabilities": [
-          "api-gateway",
           "cross-agent-support",
-          "gui-desktop",
           "mcp-support",
-          "security-isolation",
-          "worktree-isolation"
+          "multi-agent-orchestration",
+          "skills-plugins"
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "api-gateway",
-          "auto-failover",
+          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
+          "mobile-access",
           "model-routing",
           "multi-agent-orchestration",
           "notifications",
-          "parallel-execution",
           "security-isolation",
           "self-hosted",
-          "session-persistence",
           "skills-plugins",
-          "worktree-isolation"
+          "team-collaboration",
+          "usage-analytics"
         ],
-        "incumbent_health": 45,
-        "challenger_health": 89,
-        "incumbent_setup_score": 64,
-        "challenger_setup_score": 57
+        "incumbent_health": 54,
+        "challenger_health": 81,
+        "incumbent_setup_score": 37,
+        "challenger_setup_score": 23
       }
     },
     {
@@ -1307,14 +1255,14 @@
         "multi-agent-orchestration",
         "session-persistence"
       ],
-      "star_ratio": 20.333,
-      "momentum_ratio": 41.588,
+      "star_ratio": 20.346,
+      "momentum_ratio": 37.913,
       "setup_delta": -16,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (9/9)",
-        "20.33x the stars (67,648 vs 3,327)",
-        "41.59x the star velocity (141.4/day vs 3.4/day)",
+        "20.35x the stars (67,813 vs 3,333)",
+        "37.91x the star velocity (174.4/day vs 4.6/day)",
         "no harder to set up (57 vs 73 friction)"
       ],
       "reasons_zh": [],
@@ -1349,17 +1297,73 @@
           "usage-analytics",
           "worktree-isolation"
         ],
-        "incumbent_health": 55,
+        "incumbent_health": 56,
         "challenger_health": 89,
         "incumbent_setup_score": 73,
         "challenger_setup_score": 57
       }
     },
     {
+      "incumbent": "appautomaton/latex-arxiv-skill",
+      "challenger": "sickn33/agentic-awesome-skills",
+      "incumbent_name": "appautomaton/latex-arxiv-SKILL",
+      "challenger_name": "sickn33/agentic-awesome-skills",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "model-routing",
+        "skills-plugins"
+      ],
+      "star_ratio": 101.964,
+      "momentum_ratio": 1197.6,
+      "setup_delta": -13,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "101.96x the stars (51,594 vs 506)",
+        "1197.60x the star velocity (59.9/day vs 0.0/day)",
+        "no harder to set up (23 vs 36 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "model-routing",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics"
+        ],
+        "incumbent_health": 41,
+        "challenger_health": 81,
+        "incumbent_setup_score": 36,
+        "challenger_setup_score": 23
+      }
+    },
+    {
       "incumbent": "athola/claude-night-market",
-      "challenger": "milind-soni/openmausbot",
+      "challenger": "sickn33/agentic-awesome-skills",
       "incumbent_name": "athola/claude-night-market",
-      "challenger_name": "milind-soni/OpenMausBot",
+      "challenger_name": "sickn33/agentic-awesome-skills",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -1370,15 +1374,15 @@
         "notifications",
         "skills-plugins"
       ],
-      "star_ratio": 90.119,
-      "momentum_ratio": 267.0,
-      "setup_delta": -8,
+      "star_ratio": 143.317,
+      "momentum_ratio": 149.7,
+      "setup_delta": -19,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "90.12x the stars (32,443 vs 360)",
-        "267.00x the star velocity (106.8/day vs 0.4/day)",
-        "no harder to set up (34 vs 42 friction)"
+        "143.32x the stars (51,594 vs 360)",
+        "149.70x the star velocity (59.9/day vs 0.4/day)",
+        "no harder to set up (23 vs 42 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -1389,10 +1393,12 @@
           "skills-plugins"
         ],
         "challenger_capabilities": [
-          "api-gateway",
+          "agent-runtime",
+          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
+          "memory-context",
           "mobile-access",
           "model-routing",
           "multi-agent-orchestration",
@@ -1400,12 +1406,13 @@
           "security-isolation",
           "self-hosted",
           "skills-plugins",
-          "voice-input"
+          "team-collaboration",
+          "usage-analytics"
         ],
         "incumbent_health": 52,
-        "challenger_health": 86,
+        "challenger_health": 81,
         "incumbent_setup_score": 42,
-        "challenger_setup_score": 34
+        "challenger_setup_score": 23
       }
     },
     {
@@ -1426,14 +1433,14 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 99.074,
-      "momentum_ratio": 296.0,
+      "star_ratio": 99.097,
+      "momentum_ratio": 328.0,
       "setup_delta": -48,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "99.07x the stars (34,874 vs 352)",
-        "296.00x the star velocity (14.8/day vs 0.0/day)",
+        "99.10x the stars (34,882 vs 352)",
+        "328.00x the star velocity (16.4/day vs 0.0/day)",
         "no harder to set up (2 vs 50 friction)"
       ],
       "reasons_zh": [],
@@ -1487,14 +1494,14 @@
         "remote-control",
         "worktree-isolation"
       ],
-      "star_ratio": 4.887,
-      "momentum_ratio": 5.298,
+      "star_ratio": 4.885,
+      "momentum_ratio": 5.054,
       "setup_delta": 0,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (9/9)",
-        "4.89x the stars (28,150 vs 5,760)",
-        "5.30x the star velocity (60.4/day vs 11.4/day)",
+        "4.89x the stars (28,222 vs 5,777)",
+        "5.05x the star velocity (74.8/day vs 14.8/day)",
         "no harder to set up (24 vs 24 friction)"
       ],
       "reasons_zh": [],
@@ -1524,8 +1531,8 @@
           "voice-input",
           "worktree-isolation"
         ],
-        "incumbent_health": 64,
-        "challenger_health": 75,
+        "incumbent_health": 65,
+        "challenger_health": 78,
         "incumbent_setup_score": 24,
         "challenger_setup_score": 24
       }
@@ -1548,14 +1555,14 @@
         "session-persistence",
         "skills-plugins"
       ],
-      "star_ratio": 122.329,
-      "momentum_ratio": 176.75,
+      "star_ratio": 122.627,
+      "momentum_ratio": 218.0,
       "setup_delta": -27,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "122.33x the stars (67,648 vs 553)",
-        "176.75x the star velocity (141.4/day vs 0.8/day)",
+        "122.63x the stars (67,813 vs 553)",
+        "218.00x the star velocity (174.4/day vs 0.8/day)",
         "no harder to set up (57 vs 84 friction)"
       ],
       "reasons_zh": [],
@@ -1595,44 +1602,42 @@
       }
     },
     {
-      "incumbent": "delorenj/mcp-server-trello",
-      "challenger": "cheaper-inference/omniroute",
-      "incumbent_name": "delorenj/mcp-server-trello",
-      "challenger_name": "cheaper-inference/OmniRoute",
+      "incumbent": "davepoon/buildwithclaude",
+      "challenger": "sickn33/agentic-awesome-skills",
+      "incumbent_name": "davepoon/buildwithclaude",
+      "challenger_name": "sickn33/agentic-awesome-skills",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
       "coverage": 1.0,
       "covered": [
-        "auto-failover",
-        "cross-agent-support",
+        "gui-desktop",
         "mcp-support",
+        "multi-agent-orchestration",
         "notifications",
         "skills-plugins"
       ],
-      "star_ratio": 210.471,
-      "momentum_ratio": 3012.0,
-      "setup_delta": -2,
+      "star_ratio": 13.339,
+      "momentum_ratio": 19.96,
+      "setup_delta": -27,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "210.47x the stars (94,291 vs 448)",
-        "3012.00x the star velocity (150.6/day vs 0.0/day)",
-        "no harder to set up (32 vs 34 friction)"
+        "13.34x the stars (51,594 vs 3,868)",
+        "19.96x the star velocity (59.9/day vs 3.0/day)",
+        "no harder to set up (23 vs 50 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
         "incumbent_capabilities": [
-          "auto-failover",
-          "cross-agent-support",
+          "gui-desktop",
           "mcp-support",
+          "multi-agent-orchestration",
           "notifications",
           "skills-plugins"
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "api-gateway",
-          "auto-failover",
           "billing-metering",
           "cross-agent-support",
           "gui-desktop",
@@ -1642,17 +1647,16 @@
           "model-routing",
           "multi-agent-orchestration",
           "notifications",
-          "quota-management",
           "security-isolation",
           "self-hosted",
           "skills-plugins",
-          "usage-analytics",
-          "worktree-isolation"
+          "team-collaboration",
+          "usage-analytics"
         ],
-        "incumbent_health": 53,
-        "challenger_health": 93,
-        "incumbent_setup_score": 34,
-        "challenger_setup_score": 32
+        "incumbent_health": 57,
+        "challenger_health": 81,
+        "incumbent_setup_score": 50,
+        "challenger_setup_score": 23
       }
     },
     {
@@ -1671,14 +1675,14 @@
         "parallel-execution",
         "self-hosted"
       ],
-      "star_ratio": 250.18,
-      "momentum_ratio": 8732.0,
+      "star_ratio": 250.42,
+      "momentum_ratio": 9972.0,
       "setup_delta": -9,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "250.18x the stars (323,483 vs 1,293)",
-        "8732.00x the star velocity (436.6/day vs 0.0/day)",
+        "250.42x the stars (323,793 vs 1,293)",
+        "9972.00x the star velocity (498.6/day vs 0.0/day)",
         "no harder to set up (57 vs 66 friction)"
       ],
       "reasons_zh": [],
@@ -1715,46 +1719,42 @@
       }
     },
     {
-      "incumbent": "google/artemis",
-      "challenger": "cheaper-inference/omniroute",
-      "incumbent_name": "google/artemis",
-      "challenger_name": "cheaper-inference/OmniRoute",
+      "incumbent": "giuseppe-trisciuoglio/developer-kit",
+      "challenger": "sickn33/agentic-awesome-skills",
+      "incumbent_name": "giuseppe-trisciuoglio/developer-kit",
+      "challenger_name": "sickn33/agentic-awesome-skills",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
       "coverage": 1.0,
       "covered": [
-        "auto-failover",
+        "agent-runtime",
         "cross-agent-support",
-        "mcp-support",
-        "mobile-access",
+        "memory-context",
         "multi-agent-orchestration",
-        "notifications"
+        "skills-plugins"
       ],
-      "star_ratio": 4.939,
-      "momentum_ratio": 5.229,
-      "setup_delta": -24,
+      "star_ratio": 136.492,
+      "momentum_ratio": 74.85,
+      "setup_delta": -43,
       "dominance": 1.0,
       "reasons": [
-        "covers 100% of capabilities (6/6)",
-        "4.94x the stars (94,291 vs 19,093)",
-        "5.23x the star velocity (150.6/day vs 28.8/day)",
-        "no harder to set up (32 vs 56 friction)"
+        "covers 100% of capabilities (5/5)",
+        "136.49x the stars (51,594 vs 378)",
+        "74.85x the star velocity (59.9/day vs 0.8/day)",
+        "no harder to set up (23 vs 66 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
         "incumbent_capabilities": [
-          "auto-failover",
+          "agent-runtime",
           "cross-agent-support",
-          "mcp-support",
-          "mobile-access",
+          "memory-context",
           "multi-agent-orchestration",
-          "notifications"
+          "skills-plugins"
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "api-gateway",
-          "auto-failover",
           "billing-metering",
           "cross-agent-support",
           "gui-desktop",
@@ -1764,17 +1764,122 @@
           "model-routing",
           "multi-agent-orchestration",
           "notifications",
-          "quota-management",
           "security-isolation",
           "self-hosted",
           "skills-plugins",
-          "usage-analytics",
-          "worktree-isolation"
+          "team-collaboration",
+          "usage-analytics"
         ],
-        "incumbent_health": 61,
-        "challenger_health": 93,
-        "incumbent_setup_score": 56,
-        "challenger_setup_score": 32
+        "incumbent_health": 39,
+        "challenger_health": 81,
+        "incumbent_setup_score": 66,
+        "challenger_setup_score": 23
+      }
+    },
+    {
+      "incumbent": "gotalab/cc-sdd",
+      "challenger": "sickn33/agentic-awesome-skills",
+      "incumbent_name": "gotalab/cc-sdd",
+      "challenger_name": "sickn33/agentic-awesome-skills",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "multi-agent-orchestration",
+        "skills-plugins",
+        "team-collaboration"
+      ],
+      "star_ratio": 13.538,
+      "momentum_ratio": 37.425,
+      "setup_delta": -2,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "13.54x the stars (51,594 vs 3,811)",
+        "37.42x the star velocity (59.9/day vs 1.6/day)",
+        "no harder to set up (23 vs 25 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "multi-agent-orchestration",
+          "skills-plugins",
+          "team-collaboration"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics"
+        ],
+        "incumbent_health": 55,
+        "challenger_health": 81,
+        "incumbent_setup_score": 25,
+        "challenger_setup_score": 23
+      }
+    },
+    {
+      "incumbent": "grpcer/ownmem",
+      "challenger": "marker-inc-korea/autorag",
+      "incumbent_name": "grpcer/ownmem",
+      "challenger_name": "Marker-Inc-Korea/AutoRAG",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "mcp-support",
+        "memory-context"
+      ],
+      "star_ratio": 16.337,
+      "momentum_ratio": 131.2,
+      "setup_delta": -19,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "16.34x the stars (7,025 vs 430)",
+        "131.20x the star velocity (6.6/day vs 0.0/day)",
+        "no harder to set up (6 vs 25 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "memory-context"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "skills-plugins"
+        ],
+        "incumbent_health": 55,
+        "challenger_health": 65,
+        "incumbent_setup_score": 25,
+        "challenger_setup_score": 6
       }
     },
     {
@@ -1796,14 +1901,14 @@
         "multi-agent-orchestration",
         "session-persistence"
       ],
-      "star_ratio": 31.321,
-      "momentum_ratio": 11.167,
+      "star_ratio": 31.3,
+      "momentum_ratio": 11.143,
       "setup_delta": -12,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "31.32x the stars (30,945 vs 988)",
-        "11.17x the star velocity (13.4/day vs 1.2/day)",
+        "31.30x the stars (30,956 vs 989)",
+        "11.14x the star velocity (15.6/day vs 1.4/day)",
         "no harder to set up (41 vs 53 friction)"
       ],
       "reasons_zh": [],
@@ -1862,14 +1967,14 @@
         "skills-plugins",
         "team-collaboration"
       ],
-      "star_ratio": 19.475,
-      "momentum_ratio": 5.154,
+      "star_ratio": 19.469,
+      "momentum_ratio": 5.571,
       "setup_delta": -2,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (9/9)",
-        "19.47x the stars (30,945 vs 1,589)",
-        "5.15x the star velocity (13.4/day vs 2.6/day)",
+        "19.47x the stars (30,956 vs 1,590)",
+        "5.57x the star velocity (15.6/day vs 2.8/day)",
         "no harder to set up (41 vs 43 friction)"
       ],
       "reasons_zh": [],
@@ -1925,14 +2030,14 @@
         "remote-control",
         "self-hosted"
       ],
-      "star_ratio": 53.927,
-      "momentum_ratio": 302.0,
+      "star_ratio": 54.065,
+      "momentum_ratio": 374.0,
       "setup_delta": -12,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "53.93x the stars (28,150 vs 522)",
-        "302.00x the star velocity (60.4/day vs 0.2/day)",
+        "54.07x the stars (28,222 vs 522)",
+        "374.00x the star velocity (74.8/day vs 0.2/day)",
         "no harder to set up (24 vs 36 friction)"
       ],
       "reasons_zh": [],
@@ -1959,16 +2064,16 @@
           "worktree-isolation"
         ],
         "incumbent_health": 50,
-        "challenger_health": 75,
+        "challenger_health": 78,
         "incumbent_setup_score": 36,
         "challenger_setup_score": 24
       }
     },
     {
       "incumbent": "josstei/maestro-orchestrate",
-      "challenger": "rohitg00/agentmemory",
+      "challenger": "microsoft/tokeneconomizer",
       "incumbent_name": "josstei/maestro-orchestrate",
-      "challenger_name": "rohitg00/agentmemory",
+      "challenger_name": "microsoft/TokenEconomizer",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -1979,15 +2084,15 @@
         "multi-agent-orchestration",
         "session-persistence"
       ],
-      "star_ratio": 62.769,
-      "momentum_ratio": 268.0,
-      "setup_delta": -10,
+      "star_ratio": 18.913,
+      "momentum_ratio": 1872.0,
+      "setup_delta": -15,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "62.77x the stars (30,945 vs 493)",
-        "268.00x the star velocity (13.4/day vs 0.0/day)",
-        "no harder to set up (41 vs 51 friction)"
+        "18.91x the stars (9,324 vs 493)",
+        "1872.00x the star velocity (93.6/day vs 0.0/day)",
+        "no harder to set up (36 vs 51 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -1999,33 +2104,25 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "api-gateway",
-          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
-          "memory-context",
-          "model-routing",
           "multi-agent-orchestration",
           "notifications",
-          "quota-management",
           "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
-          "team-collaboration"
+          "session-persistence"
         ],
         "incumbent_health": 46,
-        "challenger_health": 67,
+        "challenger_health": 79,
         "incumbent_setup_score": 51,
-        "challenger_setup_score": 41
+        "challenger_setup_score": 36
       }
     },
     {
       "incumbent": "jtydhr88/comfyui-custom-node-skills",
-      "challenger": "thedivergentai/game-dev-agentic-skills",
+      "challenger": "sickn33/agentic-awesome-skills",
       "incumbent_name": "jtydhr88/comfyui-custom-node-skills",
-      "challenger_name": "thedivergentai/Game-Dev-Agentic-Skills",
+      "challenger_name": "sickn33/agentic-awesome-skills",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -2036,15 +2133,15 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 3.295,
-      "momentum_ratio": 68.0,
-      "setup_delta": -29,
+      "star_ratio": 158.751,
+      "momentum_ratio": 1197.6,
+      "setup_delta": -27,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "3.30x the stars (1,071 vs 325)",
-        "68.00x the star velocity (3.4/day vs 0.0/day)",
-        "no harder to set up (21 vs 50 friction)"
+        "158.75x the stars (51,594 vs 325)",
+        "1197.60x the star velocity (59.9/day vs 0.0/day)",
+        "no harder to set up (23 vs 50 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -2056,18 +2153,25 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
+          "mobile-access",
+          "model-routing",
           "multi-agent-orchestration",
-          "parallel-execution",
-          "skills-plugins"
+          "notifications",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics"
         ],
         "incumbent_health": 41,
-        "challenger_health": 54,
+        "challenger_health": 81,
         "incumbent_setup_score": 50,
-        "challenger_setup_score": 21
+        "challenger_setup_score": 23
       }
     },
     {
@@ -2085,14 +2189,14 @@
         "model-routing",
         "self-hosted"
       ],
-      "star_ratio": 191.727,
-      "momentum_ratio": 195.0,
+      "star_ratio": 191.881,
+      "momentum_ratio": 240.0,
       "setup_delta": -17,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "191.73x the stars (112,352 vs 586)",
-        "195.00x the star velocity (78.0/day vs 0.4/day)",
+        "191.88x the stars (112,442 vs 586)",
+        "240.00x the star velocity (96.0/day vs 0.4/day)",
         "no harder to set up (29 vs 46 friction)"
       ],
       "reasons_zh": [],
@@ -2117,9 +2221,129 @@
           "skills-plugins"
         ],
         "incumbent_health": 48,
-        "challenger_health": 87,
+        "challenger_health": 90,
         "incumbent_setup_score": 46,
         "challenger_setup_score": 29
+      }
+    },
+    {
+      "incumbent": "linxidnju/opentag",
+      "challenger": "cheaper-inference/omniroute",
+      "incumbent_name": "linxidnju/OpenTag",
+      "challenger_name": "cheaper-inference/OmniRoute",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "mcp-support",
+        "security-isolation"
+      ],
+      "star_ratio": 209.822,
+      "momentum_ratio": 67.328,
+      "setup_delta": -13,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "209.82x the stars (94,420 vs 450)",
+        "67.33x the star velocity (176.4/day vs 2.6/day)",
+        "no harder to set up (32 vs 45 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "security-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 41,
+        "challenger_health": 93,
+        "incumbent_setup_score": 45,
+        "challenger_setup_score": 32
+      }
+    },
+    {
+      "incumbent": "matrixorigin/memoria",
+      "challenger": "affaan-m/ecc",
+      "incumbent_name": "matrixorigin/memoria",
+      "challenger_name": "affaan-m/ECC",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "cross-agent-support",
+        "mcp-support",
+        "memory-context",
+        "security-isolation",
+        "self-hosted",
+        "worktree-isolation"
+      ],
+      "star_ratio": 513.143,
+      "momentum_ratio": 9972.0,
+      "setup_delta": -6,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (6/6)",
+        "513.14x the stars (323,793 vs 631)",
+        "9972.00x the star velocity (498.6/day vs 0.0/day)",
+        "no harder to set up (57 vs 63 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "cross-agent-support",
+          "mcp-support",
+          "memory-context",
+          "security-isolation",
+          "self-hosted",
+          "worktree-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "parallel-execution",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 51,
+        "challenger_health": 89,
+        "incumbent_setup_score": 63,
+        "challenger_setup_score": 57
       }
     },
     {
@@ -2140,14 +2364,14 @@
         "skills-plugins",
         "usage-analytics"
       ],
-      "star_ratio": 15.446,
-      "momentum_ratio": 10.235,
+      "star_ratio": 15.447,
+      "momentum_ratio": 11.096,
       "setup_delta": -34,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "15.45x the stars (161,553 vs 10,459)",
-        "10.23x the star velocity (200.6/day vs 19.6/day)",
+        "15.45x the stars (161,826 vs 10,476)",
+        "11.10x the star velocity (255.2/day vs 23.0/day)",
         "no harder to set up (23 vs 57 friction)"
       ],
       "reasons_zh": [],
@@ -2177,139 +2401,9 @@
           "skills-plugins",
           "usage-analytics"
         ],
-        "incumbent_health": 63,
+        "incumbent_health": 64,
         "challenger_health": 94,
         "incumbent_setup_score": 57,
-        "challenger_setup_score": 23
-      }
-    },
-    {
-      "incumbent": "mcpware/cross-code-organizer",
-      "challenger": "genspark-ai/genoffice",
-      "incumbent_name": "mcpware/cross-code-organizer",
-      "challenger_name": "genspark-ai/genoffice",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "gui-desktop",
-        "mcp-support",
-        "skills-plugins",
-        "usage-analytics"
-      ],
-      "star_ratio": 37.636,
-      "momentum_ratio": 270.0,
-      "setup_delta": 0,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (6/6)",
-        "37.64x the stars (14,979 vs 398)",
-        "270.00x the star velocity (108.0/day vs 0.4/day)",
-        "no harder to set up (20 vs 20 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "skills-plugins",
-          "usage-analytics"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "parallel-execution",
-          "self-hosted",
-          "skills-plugins",
-          "usage-analytics"
-        ],
-        "incumbent_health": 54,
-        "challenger_health": 84,
-        "incumbent_setup_score": 20,
-        "challenger_setup_score": 20
-      }
-    },
-    {
-      "incumbent": "mdiri-ai/soduwork",
-      "challenger": "voltagent/claude-code-skills",
-      "incumbent_name": "mdiri-ai/SoduWork",
-      "challenger_name": "VoltAgent/claude-code-skills",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "billing-metering",
-        "cross-agent-support",
-        "gui-desktop",
-        "mobile-access",
-        "multi-agent-orchestration",
-        "parallel-execution",
-        "security-isolation",
-        "self-hosted",
-        "skills-plugins",
-        "team-collaboration"
-      ],
-      "star_ratio": 3.653,
-      "momentum_ratio": 46.16,
-      "setup_delta": -19,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (11/11)",
-        "3.65x the stars (38,128 vs 10,437)",
-        "46.16x the star velocity (92.3/day vs 2.0/day)",
-        "no harder to set up (23 vs 42 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mobile-access",
-          "multi-agent-orchestration",
-          "parallel-execution",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "team-collaboration"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "parallel-execution",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "team-collaboration",
-          "usage-analytics",
-          "voice-input",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 63,
-        "challenger_health": 86,
-        "incumbent_setup_score": 42,
         "challenger_setup_score": 23
       }
     },
@@ -2329,14 +2423,14 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 21.356,
-      "momentum_ratio": 8.222,
+      "star_ratio": 21.348,
+      "momentum_ratio": 8.2,
       "setup_delta": -23,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "21.36x the stars (34,874 vs 1,633)",
-        "8.22x the star velocity (14.8/day vs 1.8/day)",
+        "21.35x the stars (34,882 vs 1,634)",
+        "8.20x the star velocity (16.4/day vs 2.0/day)",
         "no harder to set up (2 vs 25 friction)"
       ],
       "reasons_zh": [],
@@ -2362,7 +2456,7 @@
           "team-collaboration",
           "worktree-isolation"
         ],
-        "incumbent_health": 54,
+        "incumbent_health": 52,
         "challenger_health": 66,
         "incumbent_setup_score": 25,
         "challenger_setup_score": 2
@@ -2386,14 +2480,14 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 30.798,
-      "momentum_ratio": 32.971,
+      "star_ratio": 30.736,
+      "momentum_ratio": 27.097,
       "setup_delta": -6,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "30.80x the stars (38,128 vs 1,238)",
-        "32.97x the star velocity (92.3/day vs 2.8/day)",
+        "30.74x the stars (38,143 vs 1,241)",
+        "27.10x the star velocity (92.1/day vs 3.4/day)",
         "no harder to set up (23 vs 29 friction)"
       ],
       "reasons_zh": [],
@@ -2450,14 +2544,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 39.724,
-      "momentum_ratio": 11.167,
+      "star_ratio": 39.687,
+      "momentum_ratio": 11.143,
       "setup_delta": -23,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "39.72x the stars (30,945 vs 779)",
-        "11.17x the star velocity (13.4/day vs 1.2/day)",
+        "39.69x the stars (30,956 vs 780)",
+        "11.14x the star velocity (15.6/day vs 1.4/day)",
         "no harder to set up (41 vs 64 friction)"
       ],
       "reasons_zh": [],
@@ -2512,14 +2606,14 @@
         "quota-management",
         "voice-input"
       ],
-      "star_ratio": 37.294,
-      "momentum_ratio": 78.25,
+      "star_ratio": 37.405,
+      "momentum_ratio": 83.0,
       "setup_delta": -9,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "37.29x the stars (21,668 vs 581)",
-        "78.25x the star velocity (62.6/day vs 0.8/day)",
+        "37.41x the stars (21,770 vs 582)",
+        "83.00x the star velocity (83.0/day vs 1.0/day)",
         "no harder to set up (32 vs 41 friction)"
       ],
       "reasons_zh": [],
@@ -2554,7 +2648,7 @@
           "worktree-isolation"
         ],
         "incumbent_health": 54,
-        "challenger_health": 76,
+        "challenger_health": 80,
         "incumbent_setup_score": 41,
         "challenger_setup_score": 32
       }
@@ -2575,14 +2669,14 @@
         "memory-context",
         "multi-agent-orchestration"
       ],
-      "star_ratio": 34.575,
-      "momentum_ratio": 9.571,
+      "star_ratio": 34.549,
+      "momentum_ratio": 9.75,
       "setup_delta": -4,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "34.58x the stars (30,945 vs 895)",
-        "9.57x the star velocity (13.4/day vs 1.4/day)",
+        "34.55x the stars (30,956 vs 896)",
+        "9.75x the star velocity (15.6/day vs 1.6/day)",
         "no harder to set up (41 vs 45 friction)"
       ],
       "reasons_zh": [],
@@ -2619,10 +2713,10 @@
       }
     },
     {
-      "incumbent": "ruvnet/metaharness",
-      "challenger": "affaan-m/ecc",
-      "incumbent_name": "ruvnet/metaharness",
-      "challenger_name": "affaan-m/ECC",
+      "incumbent": "robzilla1738/harness-terminal",
+      "challenger": "leepokai/codync",
+      "incumbent_name": "robzilla1738/harness-terminal",
+      "challenger_name": "leepokai/Codync",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -2630,53 +2724,53 @@
       "covered": [
         "agent-runtime",
         "cross-agent-support",
+        "gui-desktop",
         "mcp-support",
-        "model-routing",
-        "multi-agent-orchestration",
-        "skills-plugins"
+        "notifications",
+        "remote-control",
+        "security-isolation",
+        "worktree-isolation"
       ],
-      "star_ratio": 413.133,
-      "momentum_ratio": 545.75,
-      "setup_delta": -1,
+      "star_ratio": 8.752,
+      "momentum_ratio": 120.0,
+      "setup_delta": -21,
       "dominance": 1.0,
       "reasons": [
-        "covers 100% of capabilities (6/6)",
-        "413.13x the stars (323,483 vs 783)",
-        "545.75x the star velocity (436.6/day vs 0.8/day)",
-        "no harder to set up (57 vs 58 friction)"
+        "covers 100% of capabilities (8/8)",
+        "8.75x the stars (2,713 vs 310)",
+        "120.00x the star velocity (6.0/day vs 0.0/day)",
+        "no harder to set up (9 vs 30 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
         "incumbent_capabilities": [
           "agent-runtime",
           "cross-agent-support",
+          "gui-desktop",
           "mcp-support",
-          "model-routing",
-          "multi-agent-orchestration",
-          "skills-plugins"
+          "notifications",
+          "remote-control",
+          "security-isolation",
+          "worktree-isolation"
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "api-gateway",
-          "auto-failover",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
-          "memory-context",
-          "model-routing",
+          "mobile-access",
           "multi-agent-orchestration",
           "notifications",
           "parallel-execution",
+          "remote-control",
           "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
+          "usage-analytics",
           "worktree-isolation"
         ],
-        "incumbent_health": 52,
-        "challenger_health": 89,
-        "incumbent_setup_score": 58,
-        "challenger_setup_score": 57
+        "incumbent_health": 49,
+        "challenger_health": 62,
+        "incumbent_setup_score": 30,
+        "challenger_setup_score": 9
       }
     },
     {
@@ -2698,14 +2792,14 @@
         "remote-control",
         "worktree-isolation"
       ],
-      "star_ratio": 56.526,
-      "momentum_ratio": 43.143,
+      "star_ratio": 56.557,
+      "momentum_ratio": 46.75,
       "setup_delta": -3,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "56.53x the stars (28,150 vs 498)",
-        "43.14x the star velocity (60.4/day vs 1.4/day)",
+        "56.56x the stars (28,222 vs 499)",
+        "46.75x the star velocity (74.8/day vs 1.6/day)",
         "no harder to set up (24 vs 27 friction)"
       ],
       "reasons_zh": [],
@@ -2734,80 +2828,65 @@
           "voice-input",
           "worktree-isolation"
         ],
-        "incumbent_health": 50,
-        "challenger_health": 75,
+        "incumbent_health": 49,
+        "challenger_health": 78,
         "incumbent_setup_score": 27,
         "challenger_setup_score": 24
       }
     },
     {
-      "incumbent": "tigerless-labs/agent-memory",
-      "challenger": "cheaper-inference/omniroute",
-      "incumbent_name": "tigerless-labs/agent-memory",
-      "challenger_name": "cheaper-inference/OmniRoute",
+      "incumbent": "umutxyp/seo-promt-master",
+      "challenger": "marker-inc-korea/autorag",
+      "incumbent_name": "umutxyp/Seo-Promt-Master",
+      "challenger_name": "Marker-Inc-Korea/AutoRAG",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
       "coverage": 1.0,
       "covered": [
-        "api-gateway",
+        "agent-runtime",
         "cross-agent-support",
-        "mcp-support",
-        "memory-context",
-        "model-routing",
-        "worktree-isolation"
+        "gui-desktop",
+        "memory-context"
       ],
-      "star_ratio": 30.724,
-      "momentum_ratio": 5.152,
-      "setup_delta": -17,
+      "star_ratio": 11.535,
+      "momentum_ratio": 21.867,
+      "setup_delta": -22,
       "dominance": 1.0,
       "reasons": [
-        "covers 100% of capabilities (6/6)",
-        "30.72x the stars (94,291 vs 3,069)",
-        "5.15x the star velocity (150.6/day vs 29.2/day)",
-        "no harder to set up (32 vs 49 friction)"
+        "covers 100% of capabilities (4/4)",
+        "11.54x the stars (7,025 vs 609)",
+        "21.87x the star velocity (6.6/day vs 0.3/day)",
+        "no harder to set up (6 vs 28 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
         "incumbent_capabilities": [
-          "api-gateway",
+          "agent-runtime",
           "cross-agent-support",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "worktree-isolation"
+          "gui-desktop",
+          "memory-context"
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
-          "mobile-access",
           "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "quota-management",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "usage-analytics",
-          "worktree-isolation"
+          "skills-plugins"
         ],
-        "incumbent_health": 58,
-        "challenger_health": 93,
-        "incumbent_setup_score": 49,
-        "challenger_setup_score": 32
+        "incumbent_health": 54,
+        "challenger_health": 65,
+        "incumbent_setup_score": 28,
+        "challenger_setup_score": 6
       }
     },
     {
       "incumbent": "vaibhav-space/my-ai-coding-workflow",
-      "challenger": "gotalab/cc-sdd",
+      "challenger": "sickn33/agentic-awesome-skills",
       "incumbent_name": "vaibhav-space/my-ai-coding-workflow",
-      "challenger_name": "gotalab/cc-sdd",
+      "challenger_name": "sickn33/agentic-awesome-skills",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -2818,15 +2897,15 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 10.554,
-      "momentum_ratio": 7.0,
-      "setup_delta": -25,
+      "star_ratio": 142.92,
+      "momentum_ratio": 299.4,
+      "setup_delta": -27,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "10.55x the stars (3,810 vs 361)",
-        "7.00x the star velocity (1.4/day vs 0.2/day)",
-        "no harder to set up (25 vs 50 friction)"
+        "142.92x the stars (51,594 vs 361)",
+        "299.40x the star velocity (59.9/day vs 0.2/day)",
+        "no harder to set up (23 vs 50 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -2838,15 +2917,25 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "billing-metering",
           "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
           "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
+          "self-hosted",
           "skills-plugins",
-          "team-collaboration"
+          "team-collaboration",
+          "usage-analytics"
         ],
         "incumbent_health": 47,
-        "challenger_health": 55,
+        "challenger_health": 81,
         "incumbent_setup_score": 50,
-        "challenger_setup_score": 25
+        "challenger_setup_score": 23
       }
     },
     {
@@ -2866,14 +2955,14 @@
         "self-hosted",
         "session-persistence"
       ],
-      "star_ratio": 60.087,
-      "momentum_ratio": 33.5,
+      "star_ratio": 60.226,
+      "momentum_ratio": 78.0,
       "setup_delta": -37,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "60.09x the stars (30,945 vs 515)",
-        "33.50x the star velocity (13.4/day vs 0.4/day)",
+        "60.23x the stars (30,956 vs 514)",
+        "78.00x the star velocity (15.6/day vs 0.2/day)",
         "no harder to set up (41 vs 78 friction)"
       ],
       "reasons_zh": [],
@@ -2912,9 +3001,9 @@
     },
     {
       "incumbent": "wenfxl/openai-cpa",
-      "challenger": "milind-soni/openmausbot",
+      "challenger": "kajisho5/ffmpeg-skill",
       "incumbent_name": "wenfxl/openai-cpa",
-      "challenger_name": "milind-soni/OpenMausBot",
+      "challenger_name": "kajisho5/ffmpeg-skill",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -2925,15 +3014,15 @@
         "security-isolation",
         "skills-plugins"
       ],
-      "star_ratio": 23.223,
-      "momentum_ratio": 20.421,
-      "setup_delta": -23,
+      "star_ratio": 12.279,
+      "momentum_ratio": 45.182,
+      "setup_delta": -7,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "23.22x the stars (32,443 vs 1,397)",
-        "20.42x the star velocity (106.8/day vs 5.2/day)",
-        "no harder to set up (34 vs 57 friction)"
+        "12.28x the stars (17,142 vs 1,396)",
+        "45.18x the star velocity (235.4/day vs 5.2/day)",
+        "no harder to set up (50 vs 57 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -2944,23 +3033,91 @@
           "skills-plugins"
         ],
         "challenger_capabilities": [
+          "agent-runtime",
           "api-gateway",
+          "auto-failover",
           "cross-agent-support",
-          "gui-desktop",
           "mcp-support",
-          "mobile-access",
-          "model-routing",
+          "memory-context",
           "multi-agent-orchestration",
           "notifications",
           "security-isolation",
-          "self-hosted",
           "skills-plugins",
           "voice-input"
         ],
         "incumbent_health": 53,
-        "challenger_health": 86,
+        "challenger_health": 92,
         "incumbent_setup_score": 57,
-        "challenger_setup_score": 34
+        "challenger_setup_score": 50
+      }
+    },
+    {
+      "incumbent": "yc-software/qm",
+      "challenger": "affaan-m/ecc",
+      "incumbent_name": "yc-software/qm",
+      "challenger_name": "affaan-m/ECC",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "model-routing",
+        "notifications",
+        "security-isolation",
+        "self-hosted",
+        "skills-plugins",
+        "worktree-isolation"
+      ],
+      "star_ratio": 19.451,
+      "momentum_ratio": 50.878,
+      "setup_delta": 0,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (10/10)",
+        "19.45x the stars (323,793 vs 16,647)",
+        "50.88x the star velocity (498.6/day vs 9.8/day)",
+        "no harder to set up (57 vs 57 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "model-routing",
+          "notifications",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "parallel-execution",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 60,
+        "challenger_health": 89,
+        "incumbent_setup_score": 57,
+        "challenger_setup_score": 57
       }
     },
     {
@@ -2982,14 +3139,14 @@
         "security-isolation",
         "self-hosted"
       ],
-      "star_ratio": 48.881,
-      "momentum_ratio": 125.5,
+      "star_ratio": 48.922,
+      "momentum_ratio": 126.0,
       "setup_delta": 2,
       "dominance": 0.99,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "48.88x the stars (94,291 vs 1,929)",
-        "125.50x the star velocity (150.6/day vs 1.2/day)",
+        "48.92x the stars (94,420 vs 1,930)",
+        "126.00x the star velocity (176.4/day vs 1.4/day)",
         "slightly heavier setup (+2 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -3048,14 +3205,14 @@
         "skills-plugins",
         "team-collaboration"
       ],
-      "star_ratio": 22.107,
-      "momentum_ratio": 39.278,
+      "star_ratio": 22.089,
+      "momentum_ratio": 31.143,
       "setup_delta": 2,
       "dominance": 0.99,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "22.11x the stars (67,648 vs 3,060)",
-        "39.28x the star velocity (141.4/day vs 3.6/day)",
+        "22.09x the stars (67,813 vs 3,070)",
+        "31.14x the star velocity (174.4/day vs 5.6/day)",
         "slightly heavier setup (+2 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -3095,54 +3252,61 @@
       }
     },
     {
-      "incumbent": "giuseppe-trisciuoglio/developer-kit",
-      "challenger": "thedivergentai/game-dev-agentic-skills",
-      "incumbent_name": "giuseppe-trisciuoglio/developer-kit",
-      "challenger_name": "thedivergentai/Game-Dev-Agentic-Skills",
+      "incumbent": "archive228/loopkit",
+      "challenger": "sickn33/agentic-awesome-skills",
+      "incumbent_name": "Archive228/loopkit",
+      "challenger_name": "sickn33/agentic-awesome-skills",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "high",
+      "confidence": "medium",
       "coverage": 1.0,
       "covered": [
         "agent-runtime",
         "cross-agent-support",
-        "memory-context",
+        "mcp-support",
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 2.848,
-      "momentum_ratio": 8.5,
-      "setup_delta": -45,
-      "dominance": 0.988,
+      "star_ratio": 67.887,
+      "momentum_ratio": 499.0,
+      "setup_delta": 4,
+      "dominance": 0.98,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "2.85x the stars (1,071 vs 376)",
-        "8.50x the star velocity (3.4/day vs 0.4/day)",
-        "no harder to set up (21 vs 66 friction)"
+        "67.89x the stars (51,594 vs 760)",
+        "499.00x the star velocity (59.9/day vs 0.1/day)",
+        "slightly heavier setup (+4 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
         "incumbent_capabilities": [
           "agent-runtime",
           "cross-agent-support",
-          "memory-context",
+          "mcp-support",
           "multi-agent-orchestration",
           "skills-plugins"
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
+          "mobile-access",
+          "model-routing",
           "multi-agent-orchestration",
-          "parallel-execution",
-          "skills-plugins"
+          "notifications",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics"
         ],
-        "incumbent_health": 39,
-        "challenger_health": 54,
-        "incumbent_setup_score": 66,
-        "challenger_setup_score": 21
+        "incumbent_health": 46,
+        "challenger_health": 81,
+        "incumbent_setup_score": 19,
+        "challenger_setup_score": 23
       }
     },
     {
@@ -3161,14 +3325,14 @@
         "self-hosted",
         "skills-plugins"
       ],
-      "star_ratio": 69.853,
-      "momentum_ratio": 268.0,
+      "star_ratio": 69.878,
+      "momentum_ratio": 312.0,
       "setup_delta": 4,
       "dominance": 0.98,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "69.85x the stars (30,945 vs 443)",
-        "268.00x the star velocity (13.4/day vs 0.0/day)",
+        "69.88x the stars (30,956 vs 443)",
+        "312.00x the star velocity (15.6/day vs 0.0/day)",
         "slightly heavier setup (+4 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -3205,69 +3369,6 @@
       }
     },
     {
-      "incumbent": "oracle/mcp",
-      "challenger": "cheaper-inference/omniroute",
-      "incumbent_name": "oracle/mcp",
-      "challenger_name": "cheaper-inference/OmniRoute",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "mcp-support",
-        "model-routing",
-        "multi-agent-orchestration",
-        "security-isolation"
-      ],
-      "star_ratio": 191.26,
-      "momentum_ratio": 251.0,
-      "setup_delta": 4,
-      "dominance": 0.98,
-      "reasons": [
-        "covers 100% of capabilities (6/6)",
-        "191.26x the stars (94,291 vs 493)",
-        "251.00x the star velocity (150.6/day vs 0.6/day)",
-        "slightly heavier setup (+4 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "mcp-support",
-          "model-routing",
-          "multi-agent-orchestration",
-          "security-isolation"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "quota-management",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "usage-analytics",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 53,
-        "challenger_health": 93,
-        "incumbent_setup_score": 28,
-        "challenger_setup_score": 32
-      }
-    },
-    {
       "incumbent": "vibeeval/vibecosystem",
       "challenger": "rohitg00/agentmemory",
       "incumbent_name": "vibeeval/vibecosystem",
@@ -3283,14 +3384,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 55.857,
-      "momentum_ratio": 268.0,
+      "star_ratio": 55.877,
+      "momentum_ratio": 312.0,
       "setup_delta": 4,
       "dominance": 0.98,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "55.86x the stars (30,945 vs 554)",
-        "268.00x the star velocity (13.4/day vs 0.0/day)",
+        "55.88x the stars (30,956 vs 554)",
+        "312.00x the star velocity (15.6/day vs 0.0/day)",
         "slightly heavier setup (+4 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -3327,77 +3428,6 @@
       }
     },
     {
-      "incumbent": "googlecloudplatform/knowledge-compiler",
-      "challenger": "cheaper-inference/omniroute",
-      "incumbent_name": "GoogleCloudPlatform/knowledge-compiler",
-      "challenger_name": "cheaper-inference/OmniRoute",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "api-gateway",
-        "cross-agent-support",
-        "gui-desktop",
-        "mcp-support",
-        "memory-context",
-        "notifications",
-        "self-hosted",
-        "skills-plugins",
-        "worktree-isolation"
-      ],
-      "star_ratio": 302.215,
-      "momentum_ratio": 19.79,
-      "setup_delta": 5,
-      "dominance": 0.975,
-      "reasons": [
-        "covers 100% of capabilities (10/10)",
-        "302.21x the stars (94,291 vs 312)",
-        "19.79x the star velocity (150.6/day vs 7.6/day)",
-        "slightly heavier setup (+5 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "notifications",
-          "self-hosted",
-          "skills-plugins",
-          "worktree-isolation"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "quota-management",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "usage-analytics",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 56,
-        "challenger_health": 93,
-        "incumbent_setup_score": 27,
-        "challenger_setup_score": 32
-      }
-    },
-    {
       "incumbent": "copilotkit/openbot",
       "challenger": "affaan-m/ecc",
       "incumbent_name": "CopilotKit/OpenBot",
@@ -3418,14 +3448,14 @@
         "session-persistence",
         "worktree-isolation"
       ],
-      "star_ratio": 20.448,
-      "momentum_ratio": 3.783,
+      "star_ratio": 20.43,
+      "momentum_ratio": 4.114,
       "setup_delta": -7,
-      "dominance": 0.965,
+      "dominance": 0.976,
       "reasons": [
         "covers 100% of capabilities (10/10)",
-        "20.45x the stars (323,483 vs 15,820)",
-        "3.78x the star velocity (436.6/day vs 115.4/day)",
+        "20.43x the stars (323,793 vs 15,849)",
+        "4.11x the star velocity (498.6/day vs 121.2/day)",
         "no harder to set up (57 vs 64 friction)"
       ],
       "reasons_zh": [],
@@ -3460,69 +3490,128 @@
           "skills-plugins",
           "worktree-isolation"
         ],
-        "incumbent_health": 83,
+        "incumbent_health": 84,
         "challenger_health": 89,
         "incumbent_setup_score": 64,
         "challenger_setup_score": 57
       }
     },
     {
-      "incumbent": "ryze-ai-adgent/open-seo-mcp-claude-skills",
-      "challenger": "affaan-m/ecc",
-      "incumbent_name": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
-      "challenger_name": "affaan-m/ECC",
+      "incumbent": "numman-ali/n-skills",
+      "challenger": "sickn33/agentic-awesome-skills",
+      "incumbent_name": "numman-ali/n-skills",
+      "challenger_name": "sickn33/agentic-awesome-skills",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "mcp-support",
+        "multi-agent-orchestration",
+        "skills-plugins"
+      ],
+      "star_ratio": 49.137,
+      "momentum_ratio": 1197.6,
+      "setup_delta": 7,
+      "dominance": 0.965,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "49.14x the stars (51,594 vs 1,050)",
+        "1197.60x the star velocity (59.9/day vs 0.0/day)",
+        "slightly heavier setup (+7 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "multi-agent-orchestration",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics"
+        ],
+        "incumbent_health": 47,
+        "challenger_health": 81,
+        "incumbent_setup_score": 16,
+        "challenger_setup_score": 23
+      }
+    },
+    {
+      "incumbent": "francyjglisboa/agent-skills-platform",
+      "challenger": "sickn33/agentic-awesome-skills",
+      "incumbent_name": "FrancyJGLisboa/agent-skills-platform",
+      "challenger_name": "sickn33/agentic-awesome-skills",
       "kind": "supersede",
       "source": "auto",
       "confidence": "medium",
       "coverage": 1.0,
       "covered": [
         "cross-agent-support",
+        "gui-desktop",
         "mcp-support",
-        "model-routing",
-        "security-isolation",
+        "memory-context",
+        "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 27.002,
-      "momentum_ratio": 10.861,
-      "setup_delta": 7,
-      "dominance": 0.965,
+      "star_ratio": 21.32,
+      "momentum_ratio": 299.4,
+      "setup_delta": 8,
+      "dominance": 0.96,
       "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "27.00x the stars (323,483 vs 11,980)",
-        "10.86x the star velocity (436.6/day vs 40.2/day)",
-        "slightly heavier setup (+7 friction, within tolerance)"
+        "covers 100% of capabilities (6/6)",
+        "21.32x the stars (51,594 vs 2,420)",
+        "299.40x the star velocity (59.9/day vs 0.2/day)",
+        "slightly heavier setup (+8 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
         "incumbent_capabilities": [
           "cross-agent-support",
+          "gui-desktop",
           "mcp-support",
-          "model-routing",
-          "security-isolation",
+          "memory-context",
+          "multi-agent-orchestration",
           "skills-plugins"
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "api-gateway",
-          "auto-failover",
+          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
+          "mobile-access",
           "model-routing",
           "multi-agent-orchestration",
           "notifications",
-          "parallel-execution",
           "security-isolation",
           "self-hosted",
-          "session-persistence",
           "skills-plugins",
-          "worktree-isolation"
+          "team-collaboration",
+          "usage-analytics"
         ],
-        "incumbent_health": 62,
-        "challenger_health": 89,
-        "incumbent_setup_score": 50,
-        "challenger_setup_score": 57
+        "incumbent_health": 47,
+        "challenger_health": 81,
+        "incumbent_setup_score": 15,
+        "challenger_setup_score": 23
       }
     },
     {
@@ -3541,14 +3630,14 @@
         "mobile-access",
         "model-routing"
       ],
-      "star_ratio": 6.156,
-      "momentum_ratio": 5.918,
+      "star_ratio": 6.144,
+      "momentum_ratio": 5.007,
       "setup_delta": 8,
       "dominance": 0.96,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "6.16x the stars (38,128 vs 6,194)",
-        "5.92x the star velocity (92.3/day vs 15.6/day)",
+        "6.14x the stars (38,143 vs 6,208)",
+        "5.01x the star velocity (92.1/day vs 18.4/day)",
         "slightly heavier setup (+8 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -3580,182 +3669,189 @@
           "voice-input",
           "worktree-isolation"
         ],
-        "incumbent_health": 67,
+        "incumbent_health": 68,
         "challenger_health": 86,
         "incumbent_setup_score": 15,
         "challenger_setup_score": 23
       }
     },
     {
-      "incumbent": "1llu50ry/decompile",
-      "challenger": "cheaper-inference/omniroute",
-      "incumbent_name": "1llu50ry/Decompile",
-      "challenger_name": "cheaper-inference/OmniRoute",
+      "incumbent": "kkkkhazix/agent-autoloop",
+      "challenger": "jlcodes99/cockpit-tools",
+      "incumbent_name": "KKKKhazix/agent-autoloop",
+      "challenger_name": "jlcodes99/cockpit-tools",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "medium",
+      "confidence": "high",
       "coverage": 1.0,
       "covered": [
-        "auto-failover",
+        "api-gateway",
         "cross-agent-support",
-        "gui-desktop",
         "mcp-support",
-        "memory-context",
-        "multi-agent-orchestration",
-        "skills-plugins"
+        "notifications",
+        "quota-management",
+        "session-persistence",
+        "usage-analytics"
       ],
-      "star_ratio": 142.865,
-      "momentum_ratio": 62.75,
-      "setup_delta": 9,
-      "dominance": 0.955,
+      "star_ratio": 2.919,
+      "momentum_ratio": 3.739,
+      "setup_delta": -2,
+      "dominance": 0.958,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "142.87x the stars (94,291 vs 660)",
-        "62.75x the star velocity (150.6/day vs 2.4/day)",
-        "slightly heavier setup (+9 friction, within tolerance)"
+        "2.92x the stars (21,770 vs 7,459)",
+        "3.74x the star velocity (83.0/day vs 22.2/day)",
+        "no harder to set up (32 vs 34 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
         "incumbent_capabilities": [
-          "auto-failover",
+          "api-gateway",
           "cross-agent-support",
-          "gui-desktop",
           "mcp-support",
-          "memory-context",
-          "multi-agent-orchestration",
-          "skills-plugins"
+          "notifications",
+          "quota-management",
+          "session-persistence",
+          "usage-analytics"
         ],
         "challenger_capabilities": [
-          "agent-runtime",
           "api-gateway",
           "auto-failover",
           "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
-          "memory-context",
-          "mobile-access",
           "model-routing",
+          "multi-account-switching",
           "multi-agent-orchestration",
           "notifications",
+          "parallel-execution",
+          "provider-aggregation",
           "quota-management",
           "security-isolation",
-          "self-hosted",
-          "skills-plugins",
+          "session-persistence",
           "usage-analytics",
+          "voice-input",
           "worktree-isolation"
         ],
-        "incumbent_health": 57,
-        "challenger_health": 93,
-        "incumbent_setup_score": 23,
+        "incumbent_health": 63,
+        "challenger_health": 80,
+        "incumbent_setup_score": 34,
         "challenger_setup_score": 32
       }
     },
     {
-      "incumbent": "grpcer/ownmem",
-      "challenger": "gentleman-programming/engram",
-      "incumbent_name": "grpcer/ownmem",
-      "challenger_name": "Gentleman-Programming/engram",
+      "incumbent": "wainmann/agent-manager",
+      "challenger": "iofficeai/aionui",
+      "incumbent_name": "wainmann/agent-manager",
+      "challenger_name": "iOfficeAI/AionUi",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "medium",
+      "confidence": "high",
       "coverage": 1.0,
       "covered": [
         "agent-runtime",
         "cross-agent-support",
         "mcp-support",
-        "memory-context"
-      ],
-      "star_ratio": 19.953,
-      "momentum_ratio": 220.0,
-      "setup_delta": 9,
-      "dominance": 0.955,
-      "reasons": [
-        "covers 100% of capabilities (4/4)",
-        "19.95x the stars (8,580 vs 430)",
-        "220.00x the star velocity (11.0/day vs 0.0/day)",
-        "slightly heavier setup (+9 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "mcp-support",
-          "memory-context"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "mcp-support",
-          "memory-context",
-          "session-persistence"
-        ],
-        "incumbent_health": 55,
-        "challenger_health": 62,
-        "incumbent_setup_score": 25,
-        "challenger_setup_score": 34
-      }
-    },
-    {
-      "incumbent": "hkcanan/katmer-code",
-      "challenger": "affaan-m/ecc",
-      "incumbent_name": "hkcanan/katmer-code",
-      "challenger_name": "affaan-m/ECC",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "cross-agent-support",
-        "mcp-support",
-        "model-routing",
-        "multi-agent-orchestration",
         "notifications",
-        "parallel-execution"
+        "worktree-isolation"
       ],
-      "star_ratio": 673.923,
-      "momentum_ratio": 8732.0,
-      "setup_delta": 9,
-      "dominance": 0.955,
+      "star_ratio": 47.266,
+      "momentum_ratio": 3.402,
+      "setup_delta": -8,
+      "dominance": 0.952,
       "reasons": [
-        "covers 100% of capabilities (6/6)",
-        "673.92x the stars (323,483 vs 480)",
-        "8732.00x the star velocity (436.6/day vs 0.0/day)",
-        "slightly heavier setup (+9 friction, within tolerance)"
+        "covers 100% of capabilities (5/5)",
+        "47.27x the stars (34,882 vs 738)",
+        "3.40x the star velocity (16.4/day vs 4.8/day)",
+        "no harder to set up (2 vs 10 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
         "incumbent_capabilities": [
+          "agent-runtime",
           "cross-agent-support",
           "mcp-support",
-          "model-routing",
-          "multi-agent-orchestration",
           "notifications",
-          "parallel-execution"
+          "worktree-isolation"
         ],
         "challenger_capabilities": [
           "agent-runtime",
           "api-gateway",
-          "auto-failover",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
-          "memory-context",
-          "model-routing",
           "multi-agent-orchestration",
           "notifications",
           "parallel-execution",
-          "security-isolation",
-          "self-hosted",
-          "session-persistence",
+          "remote-control",
           "skills-plugins",
+          "team-collaboration",
           "worktree-isolation"
         ],
-        "incumbent_health": 41,
-        "challenger_health": 89,
-        "incumbent_setup_score": 48,
-        "challenger_setup_score": 57
+        "incumbent_health": 56,
+        "challenger_health": 66,
+        "incumbent_setup_score": 10,
+        "challenger_setup_score": 2
+      }
+    },
+    {
+      "incumbent": "johannesjo/parallel-code",
+      "challenger": "leepokai/codync",
+      "incumbent_name": "johannesjo/parallel-code",
+      "challenger_name": "leepokai/Codync",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "gui-desktop",
+        "mobile-access",
+        "notifications",
+        "remote-control",
+        "worktree-isolation"
+      ],
+      "star_ratio": 2.409,
+      "momentum_ratio": 6.0,
+      "setup_delta": -24,
+      "dominance": 0.95,
+      "reasons": [
+        "covers 100% of capabilities (7/7)",
+        "2.41x the stars (2,713 vs 1,126)",
+        "6.00x the star velocity (6.0/day vs 1.0/day)",
+        "no harder to set up (9 vs 33 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mobile-access",
+          "notifications",
+          "remote-control",
+          "worktree-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "mobile-access",
+          "multi-agent-orchestration",
+          "notifications",
+          "parallel-execution",
+          "remote-control",
+          "security-isolation",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 55,
+        "challenger_health": 62,
+        "incumbent_setup_score": 33,
+        "challenger_setup_score": 9
       }
     },
     {
@@ -3775,14 +3871,14 @@
         "multi-agent-orchestration",
         "self-hosted"
       ],
-      "star_ratio": 92.098,
-      "momentum_ratio": 16.75,
+      "star_ratio": 92.131,
+      "momentum_ratio": 19.5,
       "setup_delta": 11,
       "dominance": 0.945,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "92.10x the stars (30,945 vs 336)",
-        "16.75x the star velocity (13.4/day vs 0.8/day)",
+        "92.13x the stars (30,956 vs 336)",
+        "19.50x the star velocity (15.6/day vs 0.8/day)",
         "slightly heavier setup (+11 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -3817,232 +3913,6 @@
         "challenger_health": 67,
         "incumbent_setup_score": 30,
         "challenger_setup_score": 41
-      }
-    },
-    {
-      "incumbent": "johannesjo/parallel-code",
-      "challenger": "paperclipai/paperclip",
-      "incumbent_name": "johannesjo/parallel-code",
-      "challenger_name": "paperclipai/paperclip",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "gui-desktop",
-        "mobile-access",
-        "notifications",
-        "remote-control",
-        "worktree-isolation"
-      ],
-      "star_ratio": 108.512,
-      "momentum_ratio": 210.2,
-      "setup_delta": 12,
-      "dominance": 0.94,
-      "reasons": [
-        "covers 100% of capabilities (7/7)",
-        "108.51x the stars (122,185 vs 1,126)",
-        "210.20x the star velocity (210.2/day vs 1.0/day)",
-        "slightly heavier setup (+12 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mobile-access",
-          "notifications",
-          "remote-control",
-          "worktree-isolation"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "remote-control",
-          "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
-          "team-collaboration",
-          "usage-analytics",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 55,
-        "challenger_health": 89,
-        "incumbent_setup_score": 33,
-        "challenger_setup_score": 45
-      }
-    },
-    {
-      "incumbent": "riponcm/projectmem",
-      "challenger": "genspark-ai/genoffice",
-      "incumbent_name": "riponcm/projectmem",
-      "challenger_name": "genspark-ai/genoffice",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "gui-desktop",
-        "mcp-support",
-        "memory-context",
-        "usage-analytics"
-      ],
-      "star_ratio": 16.718,
-      "momentum_ratio": 180.0,
-      "setup_delta": 12,
-      "dominance": 0.94,
-      "reasons": [
-        "covers 100% of capabilities (6/6)",
-        "16.72x the stars (14,979 vs 896)",
-        "180.00x the star velocity (108.0/day vs 0.6/day)",
-        "slightly heavier setup (+12 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "usage-analytics"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "parallel-execution",
-          "self-hosted",
-          "skills-plugins",
-          "usage-analytics"
-        ],
-        "incumbent_health": 58,
-        "challenger_health": 84,
-        "incumbent_setup_score": 8,
-        "challenger_setup_score": 20
-      }
-    },
-    {
-      "incumbent": "wainmann/agent-manager",
-      "challenger": "iofficeai/aionui",
-      "incumbent_name": "wainmann/agent-manager",
-      "challenger_name": "iOfficeAI/AionUi",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "mcp-support",
-        "notifications",
-        "worktree-isolation"
-      ],
-      "star_ratio": 47.255,
-      "momentum_ratio": 3.071,
-      "setup_delta": -8,
-      "dominance": 0.939,
-      "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "47.25x the stars (34,874 vs 738)",
-        "3.07x the star velocity (14.8/day vs 4.8/day)",
-        "no harder to set up (2 vs 10 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "mcp-support",
-          "notifications",
-          "worktree-isolation"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "multi-agent-orchestration",
-          "notifications",
-          "parallel-execution",
-          "remote-control",
-          "skills-plugins",
-          "team-collaboration",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 56,
-        "challenger_health": 66,
-        "incumbent_setup_score": 10,
-        "challenger_setup_score": 2
-      }
-    },
-    {
-      "incumbent": "basketikun/chatgpt2api",
-      "challenger": "decolua/9router",
-      "incumbent_name": "basketikun/chatgpt2api",
-      "challenger_name": "decolua/9router",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "billing-metering",
-        "multi-account-switching",
-        "quota-management",
-        "self-hosted"
-      ],
-      "star_ratio": 4.693,
-      "momentum_ratio": 3.172,
-      "setup_delta": 1,
-      "dominance": 0.938,
-      "reasons": [
-        "covers 100% of capabilities (4/4)",
-        "4.69x the stars (33,473 vs 7,132)",
-        "3.17x the star velocity (18.4/day vs 5.8/day)",
-        "slightly heavier setup (+1 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "billing-metering",
-          "multi-account-switching",
-          "quota-management",
-          "self-hosted"
-        ],
-        "challenger_capabilities": [
-          "api-gateway",
-          "billing-metering",
-          "cross-agent-support",
-          "model-routing",
-          "multi-account-switching",
-          "quota-management",
-          "remote-control",
-          "self-hosted",
-          "usage-analytics"
-        ],
-        "incumbent_health": 54,
-        "challenger_health": 64,
-        "incumbent_setup_score": 72,
-        "challenger_setup_score": 73
       }
     },
     {
@@ -4107,68 +3977,53 @@
       }
     },
     {
-      "incumbent": "kkkkhazix/agent-autoloop",
-      "challenger": "jlcodes99/cockpit-tools",
-      "incumbent_name": "KKKKhazix/agent-autoloop",
-      "challenger_name": "jlcodes99/cockpit-tools",
+      "incumbent": "basketikun/chatgpt2api",
+      "challenger": "decolua/9router",
+      "incumbent_name": "basketikun/chatgpt2api",
+      "challenger_name": "decolua/9router",
       "kind": "supersede",
       "source": "auto",
       "confidence": "medium",
       "coverage": 1.0,
       "covered": [
-        "api-gateway",
-        "cross-agent-support",
-        "mcp-support",
-        "notifications",
+        "billing-metering",
+        "multi-account-switching",
         "quota-management",
-        "session-persistence",
-        "usage-analytics"
+        "self-hosted"
       ],
-      "star_ratio": 2.913,
-      "momentum_ratio": 3.478,
-      "setup_delta": 4,
-      "dominance": 0.928,
+      "star_ratio": 4.69,
+      "momentum_ratio": 2.771,
+      "setup_delta": 1,
+      "dominance": 0.922,
       "reasons": [
-        "covers 100% of capabilities (7/7)",
-        "2.91x the stars (21,668 vs 7,438)",
-        "3.48x the star velocity (62.6/day vs 18.0/day)",
-        "slightly heavier setup (+4 friction, within tolerance)"
+        "covers 100% of capabilities (4/4)",
+        "4.69x the stars (33,478 vs 7,138)",
+        "2.77x the star velocity (19.4/day vs 7.0/day)",
+        "slightly heavier setup (+1 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
         "incumbent_capabilities": [
-          "api-gateway",
-          "cross-agent-support",
-          "mcp-support",
-          "notifications",
+          "billing-metering",
+          "multi-account-switching",
           "quota-management",
-          "session-persistence",
-          "usage-analytics"
+          "self-hosted"
         ],
         "challenger_capabilities": [
           "api-gateway",
-          "auto-failover",
           "billing-metering",
           "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
           "model-routing",
           "multi-account-switching",
-          "multi-agent-orchestration",
-          "notifications",
-          "parallel-execution",
-          "provider-aggregation",
           "quota-management",
-          "security-isolation",
-          "session-persistence",
-          "usage-analytics",
-          "voice-input",
-          "worktree-isolation"
+          "remote-control",
+          "self-hosted",
+          "usage-analytics"
         ],
-        "incumbent_health": 63,
-        "challenger_health": 76,
-        "incumbent_setup_score": 28,
-        "challenger_setup_score": 32
+        "incumbent_health": 52,
+        "challenger_health": 64,
+        "incumbent_setup_score": 72,
+        "challenger_setup_score": 73
       }
     },
     {
@@ -4191,14 +4046,14 @@
         "skills-plugins",
         "usage-analytics"
       ],
-      "star_ratio": 2.439,
-      "momentum_ratio": 5.122,
+      "star_ratio": 2.44,
+      "momentum_ratio": 4.618,
       "setup_delta": 8,
-      "dominance": 0.913,
+      "dominance": 0.903,
       "reasons": [
         "covers 100% of capabilities (9/9)",
-        "2.44x the stars (94,291 vs 38,657)",
-        "5.12x the star velocity (150.6/day vs 29.4/day)",
+        "2.44x the stars (94,420 vs 38,701)",
+        "4.62x the star velocity (176.4/day vs 38.2/day)",
         "slightly heavier setup (+8 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -4234,10 +4089,220 @@
           "usage-analytics",
           "worktree-isolation"
         ],
-        "incumbent_health": 75,
+        "incumbent_health": 76,
         "challenger_health": 93,
         "incumbent_setup_score": 24,
         "challenger_setup_score": 32
+      }
+    },
+    {
+      "incumbent": "arvincreator/project-golem",
+      "challenger": "hoangsonww/claude-code-agent-monitor",
+      "incumbent_name": "Arvincreator/project-golem",
+      "challenger_name": "hoangsonww/Claude-Code-Agent-Monitor",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "gui-desktop",
+        "mcp-support",
+        "multi-agent-orchestration",
+        "skills-plugins"
+      ],
+      "star_ratio": 1.956,
+      "momentum_ratio": 20.0,
+      "setup_delta": -15,
+      "dominance": 0.903,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "1.96x the stars (1,258 vs 643)",
+        "20.00x the star velocity (1.0/day vs 0.0/day)",
+        "no harder to set up (30 vs 45 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "gui-desktop",
+          "mcp-support",
+          "multi-agent-orchestration",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "multi-agent-orchestration",
+          "notifications",
+          "session-persistence",
+          "skills-plugins"
+        ],
+        "incumbent_health": 38,
+        "challenger_health": 55,
+        "incumbent_setup_score": 45,
+        "challenger_setup_score": 30
+      }
+    },
+    {
+      "incumbent": "oil-oil/oil-ui",
+      "challenger": "sickn33/agentic-awesome-skills",
+      "incumbent_name": "oil-oil/oil-ui",
+      "challenger_name": "sickn33/agentic-awesome-skills",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "gui-desktop",
+        "self-hosted",
+        "skills-plugins"
+      ],
+      "star_ratio": 11.086,
+      "momentum_ratio": 2.798,
+      "setup_delta": 7,
+      "dominance": 0.893,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "11.09x the stars (51,594 vs 4,654)",
+        "2.80x the star velocity (59.9/day vs 21.4/day)",
+        "slightly heavier setup (+7 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "self-hosted",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics"
+        ],
+        "incumbent_health": 64,
+        "challenger_health": 81,
+        "incumbent_setup_score": 16,
+        "challenger_setup_score": 23
+      }
+    },
+    {
+      "incumbent": "gizclaw/flowcraft",
+      "challenger": "kivio-app/kivio",
+      "incumbent_name": "GizClaw/flowcraft",
+      "challenger_name": "kivio-app/kivio",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "cross-agent-support",
+        "mcp-support",
+        "memory-context",
+        "skills-plugins",
+        "worktree-isolation"
+      ],
+      "star_ratio": 1.85,
+      "momentum_ratio": 5.921,
+      "setup_delta": -11,
+      "dominance": 0.89,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "1.85x the stars (692 vs 374)",
+        "5.92x the star velocity (9.0/day vs 1.5/day)",
+        "no harder to set up (17 vs 28 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "cross-agent-support",
+          "mcp-support",
+          "memory-context",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "multi-agent-orchestration",
+          "quota-management",
+          "security-isolation",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 54,
+        "challenger_health": 62,
+        "incumbent_setup_score": 28,
+        "challenger_setup_score": 17
+      }
+    },
+    {
+      "incumbent": "rsmdt/the-startup",
+      "challenger": "thedivergentai/game-dev-agentic-skills",
+      "incumbent_name": "rsmdt/the-startup",
+      "challenger_name": "thedivergentai/Game-Dev-Agentic-Skills",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "memory-context",
+        "multi-agent-orchestration",
+        "parallel-execution",
+        "skills-plugins"
+      ],
+      "star_ratio": 1.827,
+      "momentum_ratio": 80.0,
+      "setup_delta": -4,
+      "dominance": 0.887,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "1.83x the stars (1,074 vs 588)",
+        "80.00x the star velocity (4.0/day vs 0.0/day)",
+        "no harder to set up (21 vs 25 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "memory-context",
+          "multi-agent-orchestration",
+          "parallel-execution",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "multi-agent-orchestration",
+          "parallel-execution",
+          "skills-plugins"
+        ],
+        "incumbent_health": 53,
+        "challenger_health": 54,
+        "incumbent_setup_score": 25,
+        "challenger_setup_score": 21
       }
     },
     {
@@ -4255,14 +4320,14 @@
         "mcp-support",
         "memory-context"
       ],
-      "star_ratio": 63.282,
-      "momentum_ratio": 2.577,
+      "star_ratio": 62.411,
+      "momentum_ratio": 2.364,
       "setup_delta": 4,
-      "dominance": 0.898,
+      "dominance": 0.887,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "63.28x the stars (30,945 vs 489)",
-        "2.58x the star velocity (13.4/day vs 5.2/day)",
+        "62.41x the stars (30,956 vs 496)",
+        "2.36x the star velocity (15.6/day vs 6.6/day)",
         "slightly heavier setup (+4 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -4291,113 +4356,62 @@
           "skills-plugins",
           "team-collaboration"
         ],
-        "incumbent_health": 52,
+        "incumbent_health": 53,
         "challenger_health": 67,
         "incumbent_setup_score": 37,
         "challenger_setup_score": 41
       }
     },
     {
-      "incumbent": "gizclaw/flowcraft",
-      "challenger": "kivio-app/kivio",
-      "incumbent_name": "GizClaw/flowcraft",
-      "challenger_name": "kivio-app/kivio",
+      "incumbent": "leonxlnx/earshot",
+      "challenger": "kajisho5/ffmpeg-skill",
+      "incumbent_name": "Leonxlnx/earshot",
+      "challenger_name": "kajisho5/ffmpeg-skill",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "high",
+      "confidence": "medium",
       "coverage": 1.0,
       "covered": [
-        "cross-agent-support",
+        "agent-runtime",
         "mcp-support",
-        "memory-context",
-        "skills-plugins",
-        "worktree-isolation"
+        "notifications",
+        "skills-plugins"
       ],
-      "star_ratio": 1.837,
-      "momentum_ratio": 5.229,
-      "setup_delta": -11,
-      "dominance": 0.888,
+      "star_ratio": 2.346,
+      "momentum_ratio": 3.073,
+      "setup_delta": 1,
+      "dominance": 0.879,
       "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "1.84x the stars (687 vs 374)",
-        "5.23x the star velocity (8.0/day vs 1.5/day)",
-        "no harder to set up (17 vs 28 friction)"
+        "covers 100% of capabilities (4/4)",
+        "2.35x the stars (17,142 vs 7,308)",
+        "3.07x the star velocity (235.4/day vs 76.6/day)",
+        "slightly heavier setup (+1 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
         "incumbent_capabilities": [
-          "cross-agent-support",
+          "agent-runtime",
           "mcp-support",
-          "memory-context",
-          "skills-plugins",
-          "worktree-isolation"
+          "notifications",
+          "skills-plugins"
         ],
         "challenger_capabilities": [
           "agent-runtime",
           "api-gateway",
+          "auto-failover",
           "cross-agent-support",
-          "gui-desktop",
           "mcp-support",
           "memory-context",
           "multi-agent-orchestration",
-          "quota-management",
+          "notifications",
           "security-isolation",
           "skills-plugins",
-          "worktree-isolation"
+          "voice-input"
         ],
-        "incumbent_health": 52,
-        "challenger_health": 61,
-        "incumbent_setup_score": 28,
-        "challenger_setup_score": 17
-      }
-    },
-    {
-      "incumbent": "rsmdt/the-startup",
-      "challenger": "thedivergentai/game-dev-agentic-skills",
-      "incumbent_name": "rsmdt/the-startup",
-      "challenger_name": "thedivergentai/Game-Dev-Agentic-Skills",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "memory-context",
-        "multi-agent-orchestration",
-        "parallel-execution",
-        "skills-plugins"
-      ],
-      "star_ratio": 1.821,
-      "momentum_ratio": 68.0,
-      "setup_delta": -4,
-      "dominance": 0.886,
-      "reasons": [
-        "covers 100% of capabilities (4/4)",
-        "1.82x the stars (1,071 vs 588)",
-        "68.00x the star velocity (3.4/day vs 0.0/day)",
-        "no harder to set up (21 vs 25 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "memory-context",
-          "multi-agent-orchestration",
-          "parallel-execution",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "multi-agent-orchestration",
-          "parallel-execution",
-          "skills-plugins"
-        ],
-        "incumbent_health": 53,
-        "challenger_health": 54,
-        "incumbent_setup_score": 25,
-        "challenger_setup_score": 21
+        "incumbent_health": 71,
+        "challenger_health": 92,
+        "incumbent_setup_score": 49,
+        "challenger_setup_score": 50
       }
     },
     {
@@ -4417,14 +4431,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 2.126,
-      "momentum_ratio": 20.0,
+      "star_ratio": 2.128,
+      "momentum_ratio": 24.0,
       "setup_delta": 12,
       "dominance": 0.862,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "2.13x the stars (1,133 vs 533)",
-        "20.00x the star velocity (1.0/day vs 0.0/day)",
+        "2.13x the stars (1,134 vs 533)",
+        "24.00x the star velocity (1.2/day vs 0.0/day)",
         "slightly heavier setup (+12 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -4452,6 +4466,121 @@
       }
     },
     {
+      "incumbent": "career-ops-hq/career-ops",
+      "challenger": "affaan-m/ecc",
+      "incumbent_name": "career-ops-hq/career-ops",
+      "challenger_name": "affaan-m/ECC",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "api-gateway",
+        "cross-agent-support",
+        "gui-desktop",
+        "model-routing",
+        "skills-plugins"
+      ],
+      "star_ratio": 3.641,
+      "momentum_ratio": 2.616,
+      "setup_delta": 8,
+      "dominance": 0.849,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "3.64x the stars (323,793 vs 88,928)",
+        "2.62x the star velocity (498.6/day vs 190.6/day)",
+        "slightly heavier setup (+8 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "api-gateway",
+          "cross-agent-support",
+          "gui-desktop",
+          "model-routing",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "parallel-execution",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 90,
+        "challenger_health": 89,
+        "incumbent_setup_score": 49,
+        "challenger_setup_score": 57
+      }
+    },
+    {
+      "incumbent": "phuryn/pm-skills",
+      "challenger": "sickn33/agentic-awesome-skills",
+      "incumbent_name": "phuryn/pm-skills",
+      "challenger_name": "sickn33/agentic-awesome-skills",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "cross-agent-support",
+        "notifications",
+        "skills-plugins",
+        "usage-analytics"
+      ],
+      "star_ratio": 1.792,
+      "momentum_ratio": 3.441,
+      "setup_delta": -4,
+      "dominance": 0.836,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "1.79x the stars (51,594 vs 28,791)",
+        "3.44x the star velocity (59.9/day vs 17.4/day)",
+        "no harder to set up (23 vs 27 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "cross-agent-support",
+          "notifications",
+          "skills-plugins",
+          "usage-analytics"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics"
+        ],
+        "incumbent_health": 61,
+        "challenger_health": 81,
+        "incumbent_setup_score": 27,
+        "challenger_setup_score": 23
+      }
+    },
+    {
       "incumbent": "quantumnous/new-api",
       "challenger": "cheaper-inference/omniroute",
       "incumbent_name": "QuantumNous/new-api",
@@ -4469,14 +4598,14 @@
         "skills-plugins",
         "usage-analytics"
       ],
-      "star_ratio": 1.76,
-      "momentum_ratio": 3.842,
+      "star_ratio": 1.761,
+      "momentum_ratio": 3.405,
       "setup_delta": -68,
-      "dominance": 0.846,
+      "dominance": 0.831,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "1.76x the stars (94,291 vs 53,560)",
-        "3.84x the star velocity (150.6/day vs 39.2/day)",
+        "1.76x the stars (94,420 vs 53,623)",
+        "3.41x the star velocity (176.4/day vs 51.8/day)",
         "no harder to set up (32 vs 100 friction)"
       ],
       "reasons_zh": [],
@@ -4510,129 +4639,66 @@
           "usage-analytics",
           "worktree-isolation"
         ],
-        "incumbent_health": 66,
+        "incumbent_health": 69,
         "challenger_health": 93,
         "incumbent_setup_score": 100,
         "challenger_setup_score": 32
       }
     },
     {
-      "incumbent": "deusdata/codebase-memory-mcp",
-      "challenger": "hkuds/deeptutor",
-      "incumbent_name": "DeusData/codebase-memory-mcp",
-      "challenger_name": "HKUDS/DeepTutor",
+      "incumbent": "alchaincyf/huashu-art-motion",
+      "challenger": "sickn33/agentic-awesome-skills",
+      "incumbent_name": "alchaincyf/huashu-art-motion",
+      "challenger_name": "sickn33/agentic-awesome-skills",
       "kind": "supersede",
       "source": "auto",
       "confidence": "medium",
       "coverage": 1.0,
       "covered": [
         "agent-runtime",
-        "auto-failover",
         "cross-agent-support",
         "mcp-support",
-        "memory-context",
-        "multi-account-switching",
-        "multi-agent-orchestration",
-        "skills-plugins",
-        "worktree-isolation"
+        "skills-plugins"
       ],
-      "star_ratio": 1.352,
-      "momentum_ratio": 5.795,
-      "setup_delta": -7,
-      "dominance": 0.819,
+      "star_ratio": 5.866,
+      "momentum_ratio": 1.46,
+      "setup_delta": 7,
+      "dominance": 0.812,
       "reasons": [
-        "covers 100% of capabilities (9/9)",
-        "1.35x the stars (67,648 vs 50,048)",
-        "5.80x the star velocity (141.4/day vs 24.4/day)",
-        "no harder to set up (57 vs 64 friction)"
+        "covers 100% of capabilities (4/4)",
+        "5.87x the stars (51,594 vs 8,795)",
+        "1.46x the star velocity (59.9/day vs 41.0/day)",
+        "slightly heavier setup (+7 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
         "incumbent_capabilities": [
           "agent-runtime",
-          "auto-failover",
           "cross-agent-support",
           "mcp-support",
-          "memory-context",
-          "multi-account-switching",
-          "multi-agent-orchestration",
-          "skills-plugins",
-          "worktree-isolation"
+          "skills-plugins"
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "auto-failover",
           "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
+          "mobile-access",
           "model-routing",
-          "multi-account-switching",
           "multi-agent-orchestration",
+          "notifications",
           "security-isolation",
           "self-hosted",
-          "session-persistence",
           "skills-plugins",
           "team-collaboration",
-          "usage-analytics",
-          "worktree-isolation"
+          "usage-analytics"
         ],
-        "incumbent_health": 68,
-        "challenger_health": 89,
-        "incumbent_setup_score": 64,
-        "challenger_setup_score": 57
-      }
-    },
-    {
-      "incumbent": "archive228/loopkit",
-      "challenger": "thedivergentai/game-dev-agentic-skills",
-      "incumbent_name": "Archive228/loopkit",
-      "challenger_name": "thedivergentai/Game-Dev-Agentic-Skills",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "mcp-support",
-        "multi-agent-orchestration",
-        "skills-plugins"
-      ],
-      "star_ratio": 1.409,
-      "momentum_ratio": 28.333,
-      "setup_delta": 2,
-      "dominance": 0.818,
-      "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "1.41x the stars (1,071 vs 760)",
-        "28.33x the star velocity (3.4/day vs 0.1/day)",
-        "slightly heavier setup (+2 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "mcp-support",
-          "multi-agent-orchestration",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "multi-agent-orchestration",
-          "parallel-execution",
-          "skills-plugins"
-        ],
-        "incumbent_health": 46,
-        "challenger_health": 54,
-        "incumbent_setup_score": 19,
-        "challenger_setup_score": 21
+        "incumbent_health": 72,
+        "challenger_health": 81,
+        "incumbent_setup_score": 16,
+        "challenger_setup_score": 23
       }
     },
     {
@@ -4653,13 +4719,13 @@
         "team-collaboration"
       ],
       "star_ratio": 6.123,
-      "momentum_ratio": 1.616,
+      "momentum_ratio": 1.627,
       "setup_delta": 10,
       "dominance": 0.81,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "6.12x the stars (38,128 vs 6,227)",
-        "1.62x the star velocity (92.3/day vs 57.1/day)",
+        "6.12x the stars (38,143 vs 6,229)",
+        "1.63x the star velocity (92.1/day vs 56.6/day)",
         "slightly heavier setup (+10 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -4714,14 +4780,14 @@
         "memory-context",
         "session-persistence"
       ],
-      "star_ratio": 3.607,
-      "momentum_ratio": 1.218,
+      "star_ratio": 3.605,
+      "momentum_ratio": 1.258,
       "setup_delta": 7,
-      "dominance": 0.79,
+      "dominance": 0.794,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "3.61x the stars (30,945 vs 8,580)",
-        "1.22x the star velocity (13.4/day vs 11.0/day)",
+        "3.60x the stars (30,956 vs 8,587)",
+        "1.26x the star velocity (15.6/day vs 12.4/day)",
         "slightly heavier setup (+7 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -4751,68 +4817,17 @@
           "skills-plugins",
           "team-collaboration"
         ],
-        "incumbent_health": 62,
+        "incumbent_health": 63,
         "challenger_health": 67,
         "incumbent_setup_score": 34,
         "challenger_setup_score": 41
       }
     },
     {
-      "incumbent": "wenyuchiou/ai-research-skills",
-      "challenger": "thedivergentai/game-dev-agentic-skills",
-      "incumbent_name": "WenyuChiou/ai-research-skills",
-      "challenger_name": "thedivergentai/Game-Dev-Agentic-Skills",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "cross-agent-support",
-        "gui-desktop",
-        "mcp-support",
-        "multi-agent-orchestration",
-        "skills-plugins"
-      ],
-      "star_ratio": 1.443,
-      "momentum_ratio": 4.25,
-      "setup_delta": -7,
-      "dominance": 0.783,
-      "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "1.44x the stars (1,071 vs 742)",
-        "4.25x the star velocity (3.4/day vs 0.8/day)",
-        "no harder to set up (21 vs 28 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "multi-agent-orchestration",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "multi-agent-orchestration",
-          "parallel-execution",
-          "skills-plugins"
-        ],
-        "incumbent_health": 55,
-        "challenger_health": 54,
-        "incumbent_setup_score": 28,
-        "challenger_setup_score": 21
-      }
-    },
-    {
-      "incumbent": "leoyeai/talewell",
-      "challenger": "tigicion/dao-code",
-      "incumbent_name": "LeoYeAI/talewell",
-      "challenger_name": "tigicion/dao-code",
+      "incumbent": "miqdadbadjuber/anti-slop",
+      "challenger": "sickn33/agentic-awesome-skills",
+      "incumbent_name": "miqdadbadjuber/anti-slop",
+      "challenger_name": "sickn33/agentic-awesome-skills",
       "kind": "supersede",
       "source": "auto",
       "confidence": "medium",
@@ -4821,18 +4836,17 @@
         "agent-runtime",
         "cross-agent-support",
         "mcp-support",
-        "memory-context",
         "skills-plugins"
       ],
-      "star_ratio": 1.193,
-      "momentum_ratio": 17.2,
-      "setup_delta": 11,
-      "dominance": 0.735,
+      "star_ratio": 4.479,
+      "momentum_ratio": 1.126,
+      "setup_delta": 7,
+      "dominance": 0.78,
       "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "1.19x the stars (654 vs 548)",
-        "17.20x the star velocity (3.4/day vs 0.2/day)",
-        "slightly heavier setup (+11 friction, within tolerance)"
+        "covers 100% of capabilities (4/4)",
+        "4.48x the stars (51,594 vs 11,518)",
+        "1.13x the star velocity (59.9/day vs 53.2/day)",
+        "slightly heavier setup (+7 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -4840,25 +4854,29 @@
           "agent-runtime",
           "cross-agent-support",
           "mcp-support",
-          "memory-context",
           "skills-plugins"
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
-          "multi-account-switching",
+          "mobile-access",
+          "model-routing",
           "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
+          "self-hosted",
           "skills-plugins",
-          "usage-analytics",
-          "worktree-isolation"
+          "team-collaboration",
+          "usage-analytics"
         ],
-        "incumbent_health": 47,
-        "challenger_health": 53,
-        "incumbent_setup_score": 23,
-        "challenger_setup_score": 34
+        "incumbent_health": 71,
+        "challenger_health": 81,
+        "incumbent_setup_score": 16,
+        "challenger_setup_score": 23
       }
     },
     {
@@ -4886,13 +4904,13 @@
         "Both manage multiple accounts and providers for Claude Code and Codex, and magpie additionally routes other models through the same agent loop.",
         "covers 43% of farion1231/cc-switch's capabilities (6/14)",
         "not covered: auto-failover, billing-metering, memory-context, parallel-execution, provider-aggregation, session-persistence, skills-plugins, usage-analytics",
-        "0.30x the stars (49,116 vs 161,553)"
+        "0.31x the stars (49,461 vs 161,826)"
       ],
       "reasons_zh": [
         "两者都为 Claude Code 和 Codex 管理多账号与多供应商，而 magpie 还能让其他模型走同一套 Agent 流程。",
         "覆盖 farion1231/cc-switch 的 43% 能力（6/14）",
         "未覆盖：auto-failover、billing-metering、memory-context、parallel-execution、provider-aggregation、session-persistence、skills-plugins、usage-analytics",
-        "star 数为 0.30 倍（49,116 vs 161,553）"
+        "star 数为 0.31 倍（49,461 vs 161,826）"
       ],
       "evidence": {
         "curated": true,

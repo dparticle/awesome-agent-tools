@@ -6,9 +6,9 @@
   "url": "https://github.com/nexu-io/opengame",
   "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
   "homepage": "",
-  "stars": 6988,
-  "forks": 1041,
-  "open_issues": 169,
+  "stars": 7039,
+  "forks": 1046,
+  "open_issues": 173,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,33 +34,33 @@
     "wechat-minigame"
   ],
   "created_at": "2026-11-25T10:35:45Z",
-  "updated_at": "2026-12-16T00:19:24Z",
-  "pushed_at": "2026-12-15T22:11:06Z",
+  "updated_at": "2026-12-16T15:21:56Z",
+  "pushed_at": "2026-12-16T15:11:49Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 20,
+  "age_days": 21,
   "days_since_push": 0,
-  "health_score": 72,
+  "health_score": 75,
   "health_components": {
-    "popularity": 76.9,
-    "momentum": 47.7,
+    "popularity": 77.0,
+    "momentum": 56.2,
     "maintenance": 100.0,
     "documentation": 64.0,
     "accessibility": 77.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 286,
+    "stars_gained": 337,
     "days_span": 5,
-    "stars_per_day": 57.2,
-    "lifetime_stars_per_day": 349.4,
+    "stars_per_day": 67.4,
+    "lifetime_stars_per_day": 335.19,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "nexu-io/opengame",
-    "readme_chars": 49427,
+    "readme_chars": 49630,
     "capabilities": [
       "model-routing",
       "billing-metering",
@@ -71,11 +71,11 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "model-routing": "eepSeek, or pushing AAA-grade 3D & shader ambition with Claude Fable 5.2, Opus, Codex, and Gemini.",
+      "model-routing": "AAA-grade 3D & shader ambition with **Claude Fable 5.2**, **Opus**, **Codex**, and **Gemini**.",
       "billing-metering": "scrapers to deliver three final parcels in 90 seconds.",
-      "agent-runtime": "or API-key setup required — open https://apps.open-design.ai to create, remix, playtest, and publish games and media directly with the hosted Super Agent in your browser.",
+      "agent-runtime": "key setup required — open **https://apps.open-design.ai** to create, remix, playtest, and publish games and media directly with the hosted **Super Agent** in your browser.",
       "mcp-support": "The First Super Game Agent — Ship Your First $100K Game",
-      "self-hosted": "ttps://apps.open-design.ai to create, remix, playtest, and publish games and media directly with the hosted Super Agent in your browser.",
+      "self-hosted": "/apps.open-design.ai** to create, remix, playtest, and publish games and media directly with the hosted **Super Agent** in your browser.",
       "gui-desktop": "",
       "cross-agent-support": "Mentions Claude Code, Codex, Crush, Cursor"
     },
@@ -144,7 +144,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.425
+      "external_link_ratio": 0.423
     },
     "highlights": [
       "Automated Gameplay Trailer (openmotion_game_trailer) — Records three real 5-second headless gameplay clips at 1280×720 (or 720×1280 for portrait games), composes an editable ~19-second titl…",
@@ -166,7 +166,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:23:38+00:00",
+  "fetched_at": "2026-12-16T15:25:42+00:00",
   "categories": [
     "billing-2",
     "desktop-ui-2"

@@ -6,8 +6,8 @@
   "url": "https://github.com/mdiri-ai/SoduWork",
   "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
   "homepage": "https://www.soduwork.ai",
-  "stars": 10437,
-  "forks": 1044,
+  "stars": 10464,
+  "forks": 1047,
   "open_issues": 92,
   "language": "JavaScript",
   "license": "MIT",
@@ -34,33 +34,33 @@
     "team-collaboration"
   ],
   "created_at": "2026-10-29T02:43:14Z",
-  "updated_at": "2026-12-15T23:19:46Z",
-  "pushed_at": "2026-12-15T17:00:19Z",
+  "updated_at": "2026-12-16T12:55:50Z",
+  "pushed_at": "2026-12-16T15:14:36Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 47,
+  "age_days": 48,
   "days_since_push": 0,
-  "health_score": 63,
+  "health_score": 64,
   "health_components": {
     "popularity": 80.4,
-    "momentum": 1.7,
+    "momentum": 5.4,
     "maintenance": 100.0,
     "documentation": 85.0,
     "accessibility": 58.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 12,
+    "stars_gained": 39,
     "days_span": 6,
-    "stars_per_day": 2.0,
-    "lifetime_stars_per_day": 222.06,
+    "stars_per_day": 6.5,
+    "lifetime_stars_per_day": 218.0,
     "basis": "history",
-    "is_fast_riser": false
+    "is_fast_riser": true
   },
   "analysis": {
     "full_name": "mdiri-ai/SoduWork",
-    "readme_chars": 25535,
+    "readme_chars": 25822,
     "capabilities": [
       "mobile-access",
       "multi-agent-orchestration",
@@ -79,7 +79,7 @@
       "multi-agent-orchestration": "ide a team workspace and adds what they don't have: issues that flow from request to execution to sign-off, independent AI review, plugin review and distribution, and access control with audit.",
       "parallel-execution": "The requester and the assignee or their agent A request goes to a colleague, their agent does the work, the requester signs off",
       "billing-metering": "ose requests to its operator.",
-      "skills-plugins": "n sets the method, process, rules and what counts as done A review plugin tells the agent which checks to run and what evidence to attach",
+      "skills-plugins": "it it for review and publish it to the team catalog.",
       "agent-runtime": "sn't stay in one person's chat history.",
       "security-isolation": "and adds the layer they don't have: one shared issue pool from request to sign-off, acceptance criteria built into every issue, an independent AI review step, plugin review with scoped grants, and an audit trail.",
       "self-hosted": "Runners and skills are not a general-purpose sandbox: actual isolation depends on the harness and your environment.",
@@ -161,15 +161,15 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.253
+      "external_link_ratio": 1.239
     },
     "highlights": [],
     "summary_zh_native": "数字 AI 员工，先有数字方法论：沉淀团队最佳实践，驱动多岗位、多 Agent 接力与协同。",
     "highlights_zh": [
       "常规步骤用经济型或本地模型，关键步骤用能力更强的模型",
       "点「新对话」，选择 Pi 和刚添加的模型。",
-      "企业合作：私有化部署、系统集成与技术支持，请发邮件至 contact@soduwork.ai",
-      "再添加一个对话模型。 在管理端「能力配置 → 模型目录」找到刚接入的服务，点「加模型」，填写服务商给出的准确模型 ID，选择「对话模型」并保存。API Key 是服务凭据，单独保存它不会创建可用模型。"
+      "打开桌面客户端并登录同一个 Hub。",
+      "企业合作：私有化部署、系统集成与技术支持，请发邮件至 contact@soduwork.ai"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -178,91 +178,18 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:23:32+00:00",
+  "fetched_at": "2026-12-16T15:25:37+00:00",
   "categories": [
     "billing-2",
-    "mobile",
-    "security"
+    "desktop-ui",
+    "gateways-sharing"
   ],
-  "primary_category": "mobile",
+  "primary_category": "gateways-sharing",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by VoltAgent/claude-code-skills: covers 100% of capabilities (11/11).",
-    "note_zh": "已被 VoltAgent/claude-code-skills 取代：covers 100% of capabilities (11/11)。",
-    "superseded_by": "VoltAgent/claude-code-skills",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "mdiri-ai/soduwork",
-      "challenger": "voltagent/claude-code-skills",
-      "incumbent_name": "mdiri-ai/SoduWork",
-      "challenger_name": "VoltAgent/claude-code-skills",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "billing-metering",
-        "cross-agent-support",
-        "gui-desktop",
-        "mobile-access",
-        "multi-agent-orchestration",
-        "parallel-execution",
-        "security-isolation",
-        "self-hosted",
-        "skills-plugins",
-        "team-collaboration"
-      ],
-      "star_ratio": 3.653,
-      "momentum_ratio": 46.16,
-      "setup_delta": -19,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (11/11)",
-        "3.65x the stars (38,128 vs 10,437)",
-        "46.16x the star velocity (92.3/day vs 2.0/day)",
-        "no harder to set up (23 vs 42 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mobile-access",
-          "multi-agent-orchestration",
-          "parallel-execution",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "team-collaboration"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "parallel-execution",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "team-collaboration",
-          "usage-analytics",
-          "voice-input",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 63,
-        "challenger_health": 86,
-        "incumbent_setup_score": 42,
-        "challenger_setup_score": 23
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

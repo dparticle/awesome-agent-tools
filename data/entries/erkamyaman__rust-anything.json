@@ -6,9 +6,9 @@
   "url": "https://github.com/erkamyaman/rust-anything",
   "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
   "homepage": "https://rustanything.ai",
-  "stars": 16923,
-  "forks": 1439,
-  "open_issues": 19,
+  "stars": 17037,
+  "forks": 1440,
+  "open_issues": 7,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "typescript"
   ],
   "created_at": "2026-11-16T12:10:36Z",
-  "updated_at": "2026-12-16T00:05:03Z",
-  "pushed_at": "2026-12-15T19:35:51Z",
+  "updated_at": "2026-12-16T15:23:24Z",
+  "pushed_at": "2026-12-16T13:17:05Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 29,
+  "age_days": 30,
   "days_since_push": 0,
   "health_score": 82,
   "health_components": {
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 773,
+    "stars_gained": 887,
     "days_span": 5,
-    "stars_per_day": 154.6,
-    "lifetime_stars_per_day": 583.55,
+    "stars_per_day": 177.4,
+    "lifetime_stars_per_day": 567.9,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -135,11 +135,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:23:28+00:00",
+  "fetched_at": "2026-12-16T15:25:33+00:00",
   "categories": [
-    "notifications"
+    "mcp-notifications"
   ],
-  "primary_category": "notifications",
+  "primary_category": "mcp-notifications",
   "lifecycle": {
     "state": "active",
     "note_en": "",

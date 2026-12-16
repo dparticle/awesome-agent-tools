@@ -12,9 +12,9 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,862 |
-| Star velocity | 85.4/day (history basis, 5d span) |
-| Health score | 78/100 |
+| Stars | 2,916 |
+| Star velocity | 96.2/day (history basis, 5d span) |
+| Health score | 79/100 |
 | Documentation | 75/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
@@ -22,7 +22,7 @@
 | Language | Python |
 | Created | 2026-04-23 |
 | Last push | 2026-12-16 (0 days ago) |
-| Analyzed README | 36,808 chars from `raw:HEAD/README.md` |
+| Analyzed README | 37,419 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -70,18 +70,18 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 23/100)
+- **Difficulty:** 🟢 Easy (friction score 29/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `pip install -U fi-instrumentation-otel traceai-openai openai`
+- **Quickest install:** `pip install -U "fi-instrumentation-otel>=1.5.0" traceai-openai openai`
 
 **Signals that make it easy:** pip install, native installer / package
 
 **Signals that add work:** git clone (build from source), npm install/build
 
-**Configuration required:** API key configuration, database dependency
+**Configuration required:** API key configuration, sign-in required, database dependency
 
-*Easy. install via pip install, native installer / package; needs git clone (build from source), npm install/build; configure API key configuration, database dependency; no-code positioning*
+*Easy. install via pip install, native installer / package; needs git clone (build from source), npm install/build; configure API key configuration, sign-in required; no-code positioning*
 
 ## Documentation quality
 
@@ -105,11 +105,11 @@ Score **75/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 69.1 |
-| momentum | 71.2 |
+| popularity | 69.3 |
+| momentum | 80.2 |
 | maintenance | 100.0 |
 | documentation | 75.0 |
-| accessibility | 77.0 |
+| accessibility | 71.0 |
 
 ---
 

@@ -6,14 +6,14 @@
   "url": "https://github.com/trycompai/crm",
   "description": "Comp AI CRM is an open source, CRM designed for AI agents. Agentic-first CRM.",
   "homepage": "https://trycrm.ai",
-  "stars": 12461,
-  "forks": 1857,
+  "stars": 12462,
+  "forks": 1856,
   "open_issues": 23,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
   "created_at": "2026-07-31T21:38:51Z",
-  "updated_at": "2026-12-15T23:05:22Z",
+  "updated_at": "2026-12-16T11:31:40Z",
   "pushed_at": "2026-11-01T22:51:10Z",
   "archived": false,
   "is_fork": false,
@@ -23,16 +23,16 @@
   "health_score": 49,
   "health_components": {
     "popularity": 81.9,
-    "momentum": 5.8,
+    "momentum": 6.0,
     "maintenance": 78.0,
     "documentation": 49.0,
     "accessibility": 10.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 35,
+    "stars_gained": 36,
     "days_span": 5,
-    "stars_per_day": 7.0,
+    "stars_per_day": 7.2,
     "lifetime_stars_per_day": 90.96,
     "basis": "history",
     "is_fast_riser": true
@@ -121,7 +121,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:23:30+00:00",
+  "fetched_at": "2026-12-16T15:25:35+00:00",
   "categories": [
     "billing-2"
   ],

@@ -2,7 +2,7 @@
 
 # WenyuChiou/ai-research-skills
 
-> Built for graduate students, PhDs, postdocs, research support staff, and agent/harness builders who need inspectable research workflows rather than a black box.
+> English · 繁體中文 · 简体中文 · 日本語 · 한국어
 
 [Repository](https://github.com/WenyuChiou/ai-research-skills) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,82 +12,75 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 742 |
-| Star velocity | 0.8/day (history basis, 5d span) |
-| Health score | 55/100 |
-| Documentation | 63/100 |
+| Stars | 743 |
+| Star velocity | 1.0/day (history basis, 5d span) |
+| Health score | 54/100 |
+| Documentation | 61/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Python |
 | Created | 2026-04-25 |
 | Last push | 2026-12-16 (0 days ago) |
-| Analyzed README | 31,764 chars from `raw:HEAD/README.md` |
+| Analyzed README | 5,872 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [thedivergentai/Game-Dev-Agentic-Skills](https://github.com/thedivergentai/Game-Dev-Agentic-Skills)** — Superseded by thedivergentai/Game-Dev-Agentic-Skills: covers 100% of capabilities (5/5).
+> ⚠️ **Superseded by [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).
 
 ## What it solves
 
 ### Multi-agent orchestration
 
-> malformed handoff — and does, when the schema
+> Orchestrate & delegate research-workflow-orchestrator · research-hub-multi-ai · codex-delegate · antigravity-delegate Checkpoint 8 stages at human gates and route bounded code/edits to Codex or Antigravity C
 
 ### Skills & plugins
 
-> . The pipeline — what each stage delivers to the next
+> heck / -Check to inspect drift or --with-companions / -WithCompanions for slide & diagram companions:
 
 ### MCP support
 
-> hot() speedup, safe dry-run-first research-hub workspace cleanup storage hygiene, strict inputhash task JSON verification, unified DOI/BibTeX quick-add, Windows per-paper full-text linking, install --mcp --workspace-roo…
-
-### GUI / desktop app
-
-> d when supported; not release-verified here yet.
-
 ### Cross-agent support
 
-> Mentions Claude Code, Codex, Cursor, Gemini CLI
+> Mentions Claude Code, Codex, Cursor
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 28/100)
+- **Difficulty:** 🟡 Some setup (friction score 37/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `pip install research-hub-pipeline    # v1.11.0 (upgrade with -U if installed)`
 
-**Signals that make it easy:** pip install, native installer / package
+**Signals that make it easy:** pip install
 
 **Signals that add work:** git clone (build from source)
 
 **Configuration required:** database dependency, server/reverse-proxy setup
 
-*Easy. install via pip install, native installer / package; needs git clone (build from source); configure database dependency, server/reverse-proxy setup*
+*Some setup. install via pip install; needs git clone (build from source); configure database dependency, server/reverse-proxy setup*
 
 ## Documentation quality
 
-Score **63/100**, based on these detected signals:
+Score **61/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
 - has section headings
+- has a quick-start section
 - documents installation
-- has troubleshooting/FAQ
 - has contribution guidance
 - mentions licensing
+- has a Chinese translation
 - documents changes
 - publishes a roadmap
 - explains architecture
-- long, detailed README
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
 | popularity | 57.4 |
-| momentum | 0.7 |
+| momentum | 0.8 |
 | maintenance | 100.0 |
-| documentation | 63.0 |
-| accessibility | 72.0 |
+| documentation | 61.0 |
+| accessibility | 63.0 |
 
 ---
 

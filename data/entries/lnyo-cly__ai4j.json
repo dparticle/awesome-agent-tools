@@ -8,7 +8,7 @@
   "homepage": "https://lnyo-cly.github.io/ai4j/",
   "stars": 444,
   "forks": 59,
-  "open_issues": 2,
+  "open_issues": 3,
   "language": "Java",
   "license": "Apache-2.0",
   "topics": [
@@ -34,19 +34,19 @@
   ],
   "created_at": "2024-08-17T08:59:56Z",
   "updated_at": "2026-12-11T02:44:16Z",
-  "pushed_at": "2026-12-15T17:16:29Z",
+  "pushed_at": "2026-12-16T15:16:10Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 850,
+  "age_days": 851,
   "days_since_push": 0,
   "health_score": 52,
   "health_components": {
     "popularity": 52.9,
     "momentum": 0.0,
     "maintenance": 100.0,
-    "documentation": 35.0,
-    "accessibility": 100.0
+    "documentation": 41.0,
+    "accessibility": 92.0
   },
   "tier": "notable",
   "momentum": {
@@ -59,8 +59,10 @@
   },
   "analysis": {
     "full_name": "LnYo-Cly/ai4j",
-    "readme_chars": 5065,
+    "readme_chars": 7075,
     "capabilities": [
+      "multi-agent-orchestration",
+      "api-gateway",
       "memory-context",
       "skills-plugins",
       "agent-runtime",
@@ -68,13 +70,17 @@
       "gui-desktop"
     ],
     "capability_evidence": {
-      "memory-context": "",
+      "multi-agent-orchestration": "t 协同的独立纯中心控制面（内置 Web 控制台、跨项目权限治理、无状态多副本高可用与毫秒级热路径，支持临时 root 移交、OIDC PKCE / Beyond 零信任网关 SSO 与外置认证插件）：",
+      "api-gateway": "",
+      "memory-context": "bernetes Helm v3 Chart、临时 root 移交、企业 OIDC/Beyond 接入、认证插件目录（/opt/ai4j/plugins）与灾备演练手册见 deploy/harness-hub/README.md 与 官方部署文档。",
       "skills-plugins": "",
-      "agent-runtime": "多插件清单与开发指南见 LnYo-Cly/ai4j-plugins 及 插件文档。",
-      "mcp-support": "",
+      "agent-runtime": "",
+      "mcp-support": "etes Helm v3 Chart、临时 root 移交、企业 OIDC/Beyond 接入、认证插件目录（/opt/ai4j/plugins）与灾备演练手册见 deploy/harness-hub/README.md 与 官方部署文档。",
       "gui-desktop": "前往 GitHub Releases 下载对应系统安装包即可启动（内置精简运行时，支持系统托盘、内置 Harness 任务治理与插件中心）："
     },
     "capability_hits": {
+      "multi-agent-orchestration": 1,
+      "api-gateway": 1,
       "memory-context": 2,
       "skills-plugins": 1,
       "agent-runtime": 1,
@@ -83,16 +89,21 @@
     },
     "friction": {
       "level": "turnkey",
-      "score": 0,
-      "out_of_the_box": true,
-      "non_programmer_friendly": true,
+      "score": 8,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
       "easy_signals": [
         "curl | sh installer",
         "PowerShell irm | iex installer",
         "native installer / package"
       ],
-      "hard_signals": [],
-      "config_signals": [],
+      "hard_signals": [
+        "docker compose up",
+        "docker run"
+      ],
+      "config_signals": [
+        "database dependency"
+      ],
       "friendliness_signals": [
         "GUI application",
         "Chinese: beginner/one-click framing"
@@ -100,19 +111,22 @@
       "platforms": [
         "macOS",
         "Windows",
-        "Linux"
+        "Linux",
+        "Web"
       ],
-      "note_en": "Turnkey. install via curl | sh installer, PowerShell irm | iex installer; GUI application",
-      "note_zh": "开箱即用。可通过 curl | sh installer、PowerShell irm | iex installer 安装；GUI application"
+      "note_en": "Turnkey. install via curl | sh installer, PowerShell irm | iex installer; needs docker compose up, docker run; configure database dependency; GUI application",
+      "note_zh": "开箱即用。可通过 curl | sh installer、PowerShell irm | iex installer 安装；需要 docker compose up、docker run；需配置 database dependency；GUI application"
     },
-    "doc_score": 35,
+    "doc_score": 41,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
       "documents installation",
       "documents configuration",
       "has contribution guidance",
-      "mentions licensing"
+      "mentions licensing",
+      "has a table of contents",
+      "explains architecture"
     ],
     "agents": [],
     "summary_en": "面向 JDK 8+ 的 Java AI 开发框架，与开箱即用的跨平台桌面 / 终端 Agent 工作台",
@@ -125,10 +139,11 @@
       "signals": [
         "Chinese: directory framing"
       ],
-      "external_link_ratio": 1.777
+      "external_link_ratio": 1.555
     },
     "highlights": [
       "在 Java / Spring Boot 项目中，每个插件都是标准的 Java 8 Maven 依赖，遵循 ServiceLoader 发现与显式 enable / allow / expose 安全门禁。",
+      "Harness Hub 部署指南：GHCR 镜像、Docker Compose HA、Helm v3 Chart 与企业 SSO 配置",
       "官方文档站：中英双语完整教程、能力地图与 API 文档",
       "Harness Anything：面向 AI Coding Agent 的任务台账、证据沉淀、独立评审与工程治理系统，也是 AI4J Harness 工程治理实践的重要参考。"
     ],
@@ -141,12 +156,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:25:01+00:00",
+  "fetched_at": "2026-12-16T15:26:49+00:00",
   "categories": [
     "desktop-ui",
-    "desktop-ui-2"
+    "desktop-ui-2",
+    "sessions-memory"
   ],
-  "primary_category": "desktop-ui-2",
+  "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "active",
     "note_en": "",

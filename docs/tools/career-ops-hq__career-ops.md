@@ -12,17 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 88,768 |
-| Star velocity | 158.6/day (history basis, 5d span) |
+| Stars | 88,928 |
+| Star velocity | 190.6/day (history basis, 5d span) |
 | Health score | 90/100 |
 | Documentation | 74/100 |
 | Tier | 🏆 Flagship |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-04-04 |
 | Last push | 2026-12-16 (0 days ago) |
-| Analyzed README | 46,330 chars from `raw:HEAD/README.md` |
+| Analyzed README | 51,772 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (5/5).
 
 ## What it solves
 
@@ -48,7 +50,7 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 43/100)
+- **Difficulty:** 🟡 Some setup (friction score 49/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `npx @santifer/career-ops init`
@@ -57,7 +59,7 @@
 
 **Signals that add work:** git clone (build from source), npm install/build
 
-**Configuration required:** environment variables, config file, sign-in required
+**Configuration required:** environment variables, config file, sign-in required, server/reverse-proxy setup
 
 *Some setup. install via npx one-liner, native installer / package; needs git clone (build from source), npm install/build; configure environment variables, config file*
 
@@ -86,7 +88,7 @@ Score **74/100**, based on these detected signals:
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 74.0 |
-| accessibility | 57.0 |
+| accessibility | 51.0 |
 
 ---
 

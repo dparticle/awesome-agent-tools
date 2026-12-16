@@ -8,7 +8,7 @@
   "homepage": "https://skylos.dev/",
   "stars": 965,
   "forks": 79,
-  "open_issues": 1,
+  "open_issues": 6,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -35,11 +35,11 @@
   ],
   "created_at": "2025-04-28T14:41:35Z",
   "updated_at": "2026-12-14T20:08:28Z",
-  "pushed_at": "2026-12-15T23:47:58Z",
+  "pushed_at": "2026-12-16T03:23:42Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 596,
+  "age_days": 597,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
@@ -166,11 +166,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:24:38+00:00",
+  "fetched_at": "2026-12-16T15:26:29+00:00",
   "categories": [
     "billing-2",
-    "notifications",
-    "security"
+    "desktop-ui-2",
+    "mcp-notifications"
   ],
   "primary_category": "billing-2",
   "lifecycle": {

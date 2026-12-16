@@ -6,9 +6,9 @@
   "url": "https://github.com/openbot-hub/openbot",
   "description": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
   "homepage": "https://status.openbot.run/",
-  "stars": 17189,
-  "forks": 1698,
-  "open_issues": 12209,
+  "stars": 17377,
+  "forks": 1726,
+  "open_issues": 12494,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -22,8 +22,8 @@
     "typescript"
   ],
   "created_at": "2026-08-12T21:32:03Z",
-  "updated_at": "2026-12-16T00:16:32Z",
-  "pushed_at": "2026-12-16T00:21:18Z",
+  "updated_at": "2026-12-16T15:23:44Z",
+  "pushed_at": "2026-12-16T15:24:51Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
@@ -31,7 +31,7 @@
   "days_since_push": 0,
   "health_score": 86,
   "health_components": {
-    "popularity": 84.7,
+    "popularity": 84.8,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 73.0,
@@ -39,16 +39,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 17189,
+    "stars_gained": 17377,
     "days_span": 125,
-    "stars_per_day": 137.51,
-    "lifetime_stars_per_day": 137.51,
+    "stars_per_day": 139.02,
+    "lifetime_stars_per_day": 139.02,
     "basis": "lifetime",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "openbot-hub/openbot",
-    "readme_chars": 80445,
+    "readme_chars": 80707,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -92,7 +92,7 @@
       "billing-metering": 1,
       "session-persistence": 10,
       "skills-plugins": 4,
-      "mcp-support": 1,
+      "mcp-support": 4,
       "self-hosted": 4,
       "team-collaboration": 7,
       "gui-desktop": 14,
@@ -116,6 +116,7 @@
       "config_signals": [
         "API key configuration",
         "config.json/yaml/toml",
+        "OAuth login flow",
         "sign-in required",
         "database dependency",
         "database migration",
@@ -166,7 +167,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.249
+      "external_link_ratio": 0.248
     },
     "highlights": [
       "~/.kimi (or $KIMISHAREDIR) — login and session history managed exclusively by the Kimi Code CLI.",
@@ -183,11 +184,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:23:27+00:00",
+  "fetched_at": "2026-12-16T15:25:32+00:00",
   "categories": [
     "billing-2",
-    "mobile",
-    "sessions-memory"
+    "gateways-sharing",
+    "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {

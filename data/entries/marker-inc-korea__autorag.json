@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "full_name": "Marker-Inc-Korea/AutoRAG",
+  "name": "AutoRAG",
+  "owner": "Marker-Inc-Korea",
+  "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+  "description": "Open-source (Apache-2.0) local-first, no-Docker Personal Librarian agent, CLI & MCP server for local semantic file search across PDFs, Office docs, email, chats, and coding sessions. Powers Dazzi (Mac & Windows)",
+  "homepage": "dazziapp.com",
+  "stars": 7025,
+  "forks": 608,
+  "open_issues": 159,
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "topics": [
+    "agentic-rag",
+    "ai-agents",
+    "claude-code",
+    "document-parser",
+    "embeddings",
+    "file-search",
+    "finder-alternative",
+    "knowledge-base",
+    "local-first",
+    "local-first-ai",
+    "local-rag",
+    "macos",
+    "mcp-server",
+    "memory",
+    "rag",
+    "second-brain",
+    "semantic-search",
+    "semantic-search-ai",
+    "windows"
+  ],
+  "created_at": "2024-01-10T12:25:00Z",
+  "updated_at": "2026-12-16T15:09:23Z",
+  "pushed_at": "2026-12-16T14:43:37Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 1071,
+  "days_since_push": 0,
+  "health_score": 65,
+  "health_components": {
+    "popularity": 76.9,
+    "momentum": 5.5,
+    "maintenance": 100.0,
+    "documentation": 61.0,
+    "accessibility": 100.0
+  },
+  "tier": "recommended",
+  "momentum": {
+    "stars_gained": 7025,
+    "days_span": 1071,
+    "stars_per_day": 6.56,
+    "lifetime_stars_per_day": 6.56,
+    "basis": "lifetime",
+    "is_fast_riser": false
+  },
+  "analysis": {
+    "full_name": "Marker-Inc-Korea/AutoRAG",
+    "readme_chars": 18777,
+    "capabilities": [
+      "model-routing",
+      "memory-context",
+      "skills-plugins",
+      "agent-runtime",
+      "mcp-support",
+      "gui-desktop",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "model-routing": "32 Low Integrity on Windows) with write tools disabled unless you explicitly opt in.",
+      "memory-context": ", paired with a 6-digit code or QR.",
+      "skills-plugins": "Hermes, or your own TypeScript app.",
+      "agent-runtime": "ion (dupey), and offline conversion (filee-cli) from Claude Code, Codex, Cursor, Hermes, or your own TypeScript app.",
+      "mcp-support": "der and File Explorer alternative with built-in local semantic file search powered by the open-source engine in this repository (specs & privacy).",
+      "gui-desktop": "P server that searches local files, PDFs, Office docs, email, chats, and coding-agent sessions in place with cited answers.",
+      "cross-agent-support": "Mentions Claude Code, Codex, Cursor"
+    },
+    "capability_hits": {
+      "model-routing": 1,
+      "memory-context": 4,
+      "skills-plugins": 1,
+      "agent-runtime": 2,
+      "mcp-support": 8,
+      "gui-desktop": 3,
+      "cross-agent-support": 3
+    },
+    "friction": {
+      "level": "turnkey",
+      "score": 6,
+      "out_of_the_box": true,
+      "non_programmer_friendly": true,
+      "easy_signals": [
+        "pip install",
+        "cargo install",
+        "global npm install"
+      ],
+      "hard_signals": [
+        "npm install/build"
+      ],
+      "config_signals": [
+        "sign-in required"
+      ],
+      "friendliness_signals": [
+        "GUI application"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "note_en": "Turnkey. install via pip install, cargo install; needs npm install/build; configure sign-in required; GUI application",
+      "note_zh": "开箱即用。可通过 pip install、cargo install 安装；需要 npm install/build；需配置 sign-in required；GUI application"
+    },
+    "doc_score": 61,
+    "doc_signals": [
+      "contains code blocks",
+      "contains screenshots/diagrams",
+      "has section headings",
+      "documents installation",
+      "documents configuration",
+      "has troubleshooting/FAQ",
+      "has contribution guidance",
+      "mentions licensing",
+      "links to dedicated docs",
+      "explains architecture"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Cursor"
+    ],
+    "summary_en": "Your personal librarian agent: an open-source (Apache-2.0), local-first, no-Docker agentic RAG harness, CLI, and MCP server that searches local files, PDFs, Office docs, email, chats, and coding-agent sessions in place with cited answers.",
+    "summary_zh": "",
+    "install_hint": "",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 1.065
+    },
+    "highlights": [
+      "Model-free Lite & MCP server: Drive hybrid search, parsed-mirror grep/read, duplicate detection (dupey), and offline conversion (filee-cli) from Claude Code, Codex, Cursor, Hermes, or your…",
+      "Keys stay encrypted. Sign-in tokens and API keys live in the system's encrypted store, never in a config file.",
+      "Embedded on your machine. Semantic indexing runs locally via im-not-llm (EmbeddingGemma 2, 768 dimensions), which MinSync provisions and runs; AutoRAG owns no embedding model. File contents…",
+      "Read-only by default. Search runs inside OS kernel sandboxes (sandbox-exec on macOS, bwrap on Linux, Win32 Low Integrity on Windows) with write tools disabled unless you explicitly opt in."
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-16T15:26:05+00:00",
+  "categories": [
+    "desktop-ui",
+    "desktop-ui-2",
+    "sessions-memory"
+  ],
+  "primary_category": "sessions-memory",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

@@ -4,7 +4,7 @@
   "name": "Seo-Promt-Master",
   "owner": "umutxyp",
   "url": "https://github.com/umutxyp/Seo-Promt-Master",
-  "description": "Open-source SEO & GEO audit: a zero-dependency CLI (npx), an agent skill for Claude Code, Cursor, Codex, Gemini & Copilot, 47 SEO prompts and a cited Google/Bing/AI-search knowledge base. Checks robots.txt, sitemaps, canonicals, hreflang, structured data, Core Web Vitals and AI crawlers — then fixes them.",
+  "description": "Open-source SEO & GEO audit: a zero-dependency CLI (npx), an agent skill for Claude Code, Cursor, Codex, Gemini & Copilot, 47 SEO prompts and a cited Google/Bing/AI-search knowledge base. Checks robots.txt, sitemaps, canonicals, hreflang, schema, broken links, real-user Core Web Vitals and what 16 search & AI crawlers are served — then fixes them.",
   "homepage": "https://codeshare.me",
   "stars": 609,
   "forks": 322,
@@ -13,6 +13,7 @@
   "license": "MIT",
   "topics": [
     "ai-agents",
+    "ai-crawlers",
     "ai-search",
     "chatgpt",
     "claude-code",
@@ -24,29 +25,28 @@
     "hreflang",
     "prompt-engineering",
     "robots-txt",
-    "schema-org",
     "seo",
     "seo-audit",
-    "seo-optimization",
+    "seo-checker",
     "seo-tools",
     "sitemap",
     "structured-data",
     "technical-seo"
   ],
   "created_at": "2022-03-18T13:08:50Z",
-  "updated_at": "2026-12-14T20:33:47Z",
-  "pushed_at": "2026-11-21T13:02:37Z",
+  "updated_at": "2026-12-16T06:28:54Z",
+  "pushed_at": "2026-12-16T06:54:36Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1733,
-  "days_since_push": 24,
-  "health_score": 52,
+  "age_days": 1734,
+  "days_since_push": 0,
+  "health_score": 54,
   "health_components": {
     "popularity": 55.7,
     "momentum": 0.2,
-    "maintenance": 92.0,
-    "documentation": 61.0,
+    "maintenance": 100.0,
+    "documentation": 63.0,
     "accessibility": 72.0
   },
   "tier": "notable",
@@ -60,7 +60,7 @@
   },
   "analysis": {
     "full_name": "umutxyp/Seo-Promt-Master",
-    "readme_chars": 22059,
+    "readme_chars": 25630,
     "capabilities": [
       "memory-context",
       "agent-runtime",
@@ -103,7 +103,7 @@
       "note_en": "Easy. install via npx one-liner, native installer / package; needs git clone (build from source); configure API key configuration, database migration",
       "note_zh": "较易上手。可通过 npx one-liner、native installer / package 安装；需要 git clone (build from source)；需配置 API key configuration、database migration"
     },
-    "doc_score": 61,
+    "doc_score": 63,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -131,13 +131,13 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.315
+      "external_link_ratio": 1.131
     },
     "highlights": [
+      "2.4.1 — Bing's new ai-training/ai-grounding controls (from 1 Feb 2027; noarchive/nocache stop counting after 1 Mar 2027) and Google-Extended's grounding role, carried through every doc, pro…",
       "2.2.1 — what Google published since: moving behind a CDN without overloading the origin or blocking Googlebot (docs/16), recognising Google Search traffic in analytics and logs, and the Sea…",
       "2.1.0 — every engine, not just Google: a per-crawler robots.txt matrix for 24 crawlers, a GEO Score, and 47 prompts.",
-      "2.2.0 — every doc re-checked against Google's, Bing's and the AI operators' own pages; a sitemap ramp-up for new sites; robots.txt 429 treated as the server error Google treats it as; 30 cr…",
-      "Soft 404s, template by template — a route that answers 200 for URLs that don't exist."
+      "2.3.0 — what Google changed since the November core update: its new ranking pages and pre-announcements, the training-vs-grounding controls for generative AI, clicks, CTR and impression sha…"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -148,17 +148,65 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:24:48+00:00",
+  "fetched_at": "2026-12-16T15:26:38+00:00",
   "categories": [
     "desktop-ui-2",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by Marker-Inc-Korea/AutoRAG: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 Marker-Inc-Korea/AutoRAG 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "Marker-Inc-Korea/AutoRAG",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "umutxyp/seo-promt-master",
+      "challenger": "marker-inc-korea/autorag",
+      "incumbent_name": "umutxyp/Seo-Promt-Master",
+      "challenger_name": "Marker-Inc-Korea/AutoRAG",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "gui-desktop",
+        "memory-context"
+      ],
+      "star_ratio": 11.535,
+      "momentum_ratio": 21.867,
+      "setup_delta": -22,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "11.54x the stars (7,025 vs 609)",
+        "21.87x the star velocity (6.6/day vs 0.3/day)",
+        "no harder to set up (6 vs 28 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "memory-context"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "skills-plugins"
+        ],
+        "incumbent_health": 54,
+        "challenger_health": 65,
+        "incumbent_setup_score": 28,
+        "challenger_setup_score": 6
+      }
+    }
   }
 }

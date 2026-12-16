@@ -21,8 +21,8 @@
 | License | AGPL-3.0 |
 | Language | Go |
 | Created | 2026-06-29 |
-| Last push | 2026-12-08 (7 days ago) |
-| Analyzed README | 29,237 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-16 (0 days ago) |
+| Analyzed README | 29,251 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -60,7 +60,7 @@
 
 ### GUI / desktop app
 
-> irst account when the library is empty and there is no login yet).
+> in adds an account to the library and only sets it as current if the library is empty and Antigravity is signed out.
 
 ### Cross-agent support
 

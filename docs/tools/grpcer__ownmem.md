@@ -24,7 +24,7 @@
 | Last push | 2026-12-06 (9 days ago) |
 | Analyzed README | 14,672 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram)** — Superseded by Gentleman-Programming/engram: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG)** — Superseded by Marker-Inc-Korea/AutoRAG: covers 100% of capabilities (4/4).
 
 ## What it solves
 

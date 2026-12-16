@@ -19,7 +19,7 @@
   "is_fork": false,
   "default_branch": "main",
   "age_days": 208,
-  "days_since_push": 138,
+  "days_since_push": 139,
   "health_score": 41,
   "health_components": {
     "popularity": 52.9,
@@ -124,10 +124,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:25:01+00:00",
+  "fetched_at": "2026-12-16T15:26:49+00:00",
   "categories": [
     "desktop-ui",
-    "desktop-ui-2",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
@@ -153,14 +152,14 @@
         "self-hosted",
         "skills-plugins"
       ],
-      "star_ratio": 69.853,
-      "momentum_ratio": 268.0,
+      "star_ratio": 69.878,
+      "momentum_ratio": 312.0,
       "setup_delta": 4,
       "dominance": 0.98,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "69.85x the stars (30,945 vs 443)",
-        "268.00x the star velocity (13.4/day vs 0.0/day)",
+        "69.88x the stars (30,956 vs 443)",
+        "312.00x the star velocity (15.6/day vs 0.0/day)",
         "slightly heavier setup (+4 friction, within tolerance)"
       ],
       "reasons_zh": [],

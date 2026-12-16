@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 9,289 |
-| Star velocity | 86.6/day (history basis, 5d span) |
-| Health score | 76/100 |
+| Stars | 9,324 |
+| Star velocity | 93.6/day (history basis, 5d span) |
+| Health score | 79/100 |
 | Documentation | 61/100 |
-| Tier | ✅ Recommended |
+| Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-10-13 |
-| Last push | 2026-12-01 (14 days ago) |
-| Analyzed README | 32,794 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-16 (0 days ago) |
+| Analyzed README | 35,732 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -40,7 +40,7 @@
 
 ### Security & isolation
 
-> is repository; add --global for every repository
+> in did here, only if you choose Share (Feedback)
 
 ### GUI / desktop app
 
@@ -88,8 +88,8 @@ Score **61/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 79.4 |
-| momentum | 72.2 |
-| maintenance | 92.0 |
+| momentum | 78.0 |
+| maintenance | 100.0 |
 | documentation | 61.0 |
 | accessibility | 72.0 |
 

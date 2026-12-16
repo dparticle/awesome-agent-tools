@@ -6,40 +6,40 @@
   "url": "https://github.com/cloudflare/security-audit-skill",
   "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
   "homepage": "",
-  "stars": 88002,
-  "forks": 6245,
-  "open_issues": 31,
+  "stars": 88210,
+  "forks": 6262,
+  "open_issues": 26,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [],
   "created_at": "2026-06-18T14:08:44Z",
-  "updated_at": "2026-12-16T00:19:17Z",
-  "pushed_at": "2026-12-15T11:14:46Z",
+  "updated_at": "2026-12-16T15:20:05Z",
+  "pushed_at": "2026-12-16T14:10:45Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 180,
+  "age_days": 181,
   "days_since_push": 0,
-  "health_score": 84,
+  "health_score": 85,
   "health_components": {
     "popularity": 98.9,
     "momentum": 100.0,
     "maintenance": 100.0,
-    "documentation": 47.0,
+    "documentation": 48.0,
     "accessibility": 44.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 2982,
+    "stars_gained": 3190,
     "days_span": 5,
-    "stars_per_day": 596.4,
-    "lifetime_stars_per_day": 488.9,
+    "stars_per_day": 638.0,
+    "lifetime_stars_per_day": 487.35,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "cloudflare/security-audit-skill",
-    "readme_chars": 29746,
+    "readme_chars": 30028,
     "capabilities": [
       "multi-agent-orchestration",
       "skills-plugins",
@@ -54,7 +54,7 @@
       "agent-runtime": "t proof: the default audit runs no code.",
       "gui-desktop": "tor-spend hunting classes",
       "notifications": "LOUD-AND-DEPLOYMENT.md IAM, infrastructure-as-code, container, serverless, ingress, and runtime-configuration hunting classes",
-      "cross-agent-support": "Mentions Claude Code, Codex, OpenCode"
+      "cross-agent-support": "Mentions Claude Code, Codex, Copilot, OpenCode"
     },
     "capability_hits": {
       "multi-agent-orchestration": 2,
@@ -62,7 +62,7 @@
       "agent-runtime": 4,
       "gui-desktop": 1,
       "notifications": 1,
-      "cross-agent-support": 3
+      "cross-agent-support": 4
     },
     "friction": {
       "level": "moderate",
@@ -88,7 +88,7 @@
       "note_en": "Some setup. needs git clone (build from source); configure database dependency, database migration; no-code positioning",
       "note_zh": "需要一些配置。需要 git clone (build from source)；需配置 database dependency、database migration；no-code positioning"
     },
-    "doc_score": 47,
+    "doc_score": 48,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
@@ -102,7 +102,8 @@
     "agents": [
       "Claude Code",
       "Codex",
-      "OpenCode"
+      "OpenCode",
+      "Copilot"
     ],
     "summary_en": "A coding-agent skill that turns your agent into a security auditor.",
     "summary_zh": "",
@@ -129,7 +130,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:23:54+00:00",
+  "fetched_at": "2026-12-16T15:25:54+00:00",
   "categories": [
     "desktop-ui",
     "desktop-ui-2"

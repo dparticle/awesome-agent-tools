@@ -15,26 +15,34 @@
 | Stars | 444 |
 | Star velocity | 0.0/day (history basis, 5d span) |
 | Health score | 52/100 |
-| Documentation | 35/100 |
+| Documentation | 41/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Java |
 | Created | 2024-08-17 |
-| Last push | 2026-12-15 (0 days ago) |
-| Analyzed README | 5,065 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-16 (0 days ago) |
+| Analyzed README | 7,075 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
+### Multi-agent orchestration
+
+> t 协同的独立纯中心控制面（内置 Web 控制台、跨项目权限治理、无状态多副本高可用与毫秒级热路径，支持临时 root 移交、OIDC PKCE / Beyond 零信任网关 SSO 与外置认证插件）：
+
+### API gateway / proxy
+
 ### Memory & context
+
+> bernetes Helm v3 Chart、临时 root 移交、企业 OIDC/Beyond 接入、认证插件目录（/opt/ai4j/plugins）与灾备演练手册见 deploy/harness-hub/README.md 与 官方部署文档。
 
 ### Skills & plugins
 
 ### Agent runtime
 
-> 多插件清单与开发指南见 LnYo-Cly/ai4j-plugins 及 插件文档。
-
 ### MCP support
+
+> etes Helm v3 Chart、临时 root 移交、企业 OIDC/Beyond 接入、认证插件目录（/opt/ai4j/plugins）与灾备演练手册见 deploy/harness-hub/README.md 与 官方部署文档。
 
 ### GUI / desktop app
 
@@ -42,18 +50,22 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 0/100)
-- **Out of the box:** yes
-- **Non-programmer friendly:** yes
+- **Difficulty:** 🟢 Turnkey (friction score 8/100)
+- **Out of the box:** no
+- **Non-programmer friendly:** no
 - **Quickest install:** `npm i -g @lnyocly/ai4j`
 
 **Signals that make it easy:** curl | sh installer, PowerShell irm | iex installer, native installer / package
 
-*Turnkey. install via curl | sh installer, PowerShell irm | iex installer; GUI application*
+**Signals that add work:** docker compose up, docker run
+
+**Configuration required:** database dependency
+
+*Turnkey. install via curl | sh installer, PowerShell irm | iex installer; needs docker compose up, docker run; configure database dependency; GUI application*
 
 ## Documentation quality
 
-Score **35/100**, based on these detected signals:
+Score **41/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -61,6 +73,8 @@ Score **35/100**, based on these detected signals:
 - documents configuration
 - has contribution guidance
 - mentions licensing
+- has a table of contents
+- explains architecture
 
 ## Score breakdown
 
@@ -69,8 +83,8 @@ Score **35/100**, based on these detected signals:
 | popularity | 52.9 |
 | momentum | 0.0 |
 | maintenance | 100.0 |
-| documentation | 35.0 |
-| accessibility | 100.0 |
+| documentation | 41.0 |
+| accessibility | 92.0 |
 
 ---
 

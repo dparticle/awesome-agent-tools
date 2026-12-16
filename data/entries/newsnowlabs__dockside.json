@@ -7,8 +7,8 @@
   "description": "Create dev containers that mirror your prod environment and sandbox your Claude/Codex CLIs. Develop with VS Code/Jet Brains, via SSH with e.g. Vim or VS Code in your browser. Unlimited staging for co-workers and clients. Dockside is an open source 'Codespaces' that runs on local machine, on prem, or in cloud",
   "homepage": "https://dockside.io/",
   "stars": 324,
-  "forks": 27,
-  "open_issues": 16,
+  "forks": 28,
+  "open_issues": 17,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -27,7 +27,7 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1920,
+  "age_days": 1921,
   "days_since_push": 4,
   "health_score": 48,
   "health_components": {
@@ -148,11 +148,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:25:11+00:00",
+  "fetched_at": "2026-12-16T15:26:57+00:00",
   "categories": [
-    "billing-2",
-    "parallelism",
-    "security"
+    "parallelism"
   ],
   "primary_category": "parallelism",
   "lifecycle": {

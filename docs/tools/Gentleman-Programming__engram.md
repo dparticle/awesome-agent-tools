@@ -12,9 +12,9 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 8,580 |
-| Star velocity | 11.0/day (history basis, 5d span) |
-| Health score | 62/100 |
+| Stars | 8,587 |
+| Star velocity | 12.4/day (history basis, 5d span) |
+| Health score | 63/100 |
 | Documentation | 63/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🔻 Superseded |
@@ -78,7 +78,7 @@ Score **63/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 78.7 |
-| momentum | 9.2 |
+| momentum | 10.3 |
 | maintenance | 100.0 |
 | documentation | 63.0 |
 | accessibility | 66.0 |

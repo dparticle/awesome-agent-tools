@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 989 |
-| Star velocity | 1.0/day (history basis, 5d span) |
+| Stars | 993 |
+| Star velocity | 1.8/day (history basis, 5d span) |
 | Health score | 53/100 |
 | Documentation | 78/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-02-14 |
-| Last push | 2026-12-13 (2 days ago) |
-| Analyzed README | 36,427 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-16 (0 days ago) |
+| Analyzed README | 36,520 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (8/8).
 
@@ -34,7 +34,7 @@
 
 ### Workspace isolation
 
-> runs skip unchanged files and never delete your hand-written notes.
+> Repeat runs skip unchanged files and never delete your hand-written notes.
 
 ### Memory & context
 
@@ -46,7 +46,7 @@
 
 ### Agent runtime
 
-> ryday memory, continuity, media, and session workflows.
+> media, and session workflows.
 
 ### MCP support
 
@@ -99,7 +99,7 @@ Score **78/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 59.9 |
-| momentum | 0.8 |
+| momentum | 1.5 |
 | maintenance | 100.0 |
 | documentation | 78.0 |
 | accessibility | 27.0 |

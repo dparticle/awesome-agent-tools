@@ -18,7 +18,7 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 732,
+  "age_days": 733,
   "days_since_push": 7,
   "health_score": 48,
   "health_components": {
@@ -124,7 +124,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:24:49+00:00",
+  "fetched_at": "2026-12-16T15:26:39+00:00",
   "categories": [
     "gateways-sharing"
   ],
@@ -150,14 +150,14 @@
         "model-routing",
         "self-hosted"
       ],
-      "star_ratio": 191.727,
-      "momentum_ratio": 195.0,
+      "star_ratio": 191.881,
+      "momentum_ratio": 240.0,
       "setup_delta": -17,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "191.73x the stars (112,352 vs 586)",
-        "195.00x the star velocity (78.0/day vs 0.4/day)",
+        "191.88x the stars (112,442 vs 586)",
+        "240.00x the star velocity (96.0/day vs 0.4/day)",
         "no harder to set up (29 vs 46 friction)"
       ],
       "reasons_zh": [],
@@ -182,7 +182,7 @@
           "skills-plugins"
         ],
         "incumbent_health": 48,
-        "challenger_health": 87,
+        "challenger_health": 90,
         "incumbent_setup_score": 46,
         "challenger_setup_score": 29
       }

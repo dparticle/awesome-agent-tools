@@ -6,7 +6,7 @@
   "url": "https://github.com/hex/claude-council",
   "description": "Claude Code plugin that asks several AI coding agents the same question and shows their answers side by side. Gemini, OpenAI, Grok, Perplexity, Kimi and any model OpenRouter routes to over API; codex, antigravity, grok, kimi and cursor CLIs on subscription auth; ollama locally. Codex specialists take coding tasks on their own branch (experimental).",
   "homepage": "",
-  "stars": 988,
+  "stars": 989,
   "forks": 113,
   "open_issues": 0,
   "language": "Shell",
@@ -31,7 +31,7 @@
     "tmux"
   ],
   "created_at": "2025-12-17T20:05:12Z",
-  "updated_at": "2026-12-15T06:41:54Z",
+  "updated_at": "2026-12-16T08:19:26Z",
   "pushed_at": "2026-12-10T15:59:20Z",
   "archived": false,
   "is_fork": false,
@@ -41,16 +41,16 @@
   "health_score": 51,
   "health_components": {
     "popularity": 59.9,
-    "momentum": 1.0,
+    "momentum": 1.2,
     "maintenance": 100.0,
     "documentation": 51.0,
     "accessibility": 47.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 6,
+    "stars_gained": 7,
     "days_span": 5,
-    "stars_per_day": 1.2,
+    "stars_per_day": 1.4,
     "lifetime_stars_per_day": 2.72,
     "basis": "history",
     "is_fast_riser": false
@@ -157,7 +157,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:24:36+00:00",
+  "fetched_at": "2026-12-16T15:26:28+00:00",
   "categories": [
     "desktop-ui",
     "desktop-ui-2",
@@ -189,14 +189,14 @@
         "multi-agent-orchestration",
         "session-persistence"
       ],
-      "star_ratio": 31.321,
-      "momentum_ratio": 11.167,
+      "star_ratio": 31.3,
+      "momentum_ratio": 11.143,
       "setup_delta": -12,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "31.32x the stars (30,945 vs 988)",
-        "11.17x the star velocity (13.4/day vs 1.2/day)",
+        "31.30x the stars (30,956 vs 989)",
+        "11.14x the star velocity (15.6/day vs 1.4/day)",
         "no harder to set up (41 vs 53 friction)"
       ],
       "reasons_zh": [],

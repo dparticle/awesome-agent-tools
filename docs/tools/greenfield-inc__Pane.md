@@ -21,14 +21,14 @@
 | License | NOASSERTION |
 | Language | TypeScript |
 | Created | 2026-02-27 |
-| Last push | 2026-12-15 (0 days ago) |
-| Analyzed README | 57,956 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-16 (0 days ago) |
+| Analyzed README | 58,959 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Remote control
 
-> n its approval; again (or Esc) goes back with your draft kept
+> e available as MCP tools, and Claude can also get them, with Pane's skills, from the Pane Claude plugin.
 
 ### Mobile access
 
@@ -52,11 +52,11 @@
 
 ### Agent runtime
 
-> x · Pane and Conductor · Pane and Paradev · all comparisons
+> ing agent, on any OS, from desktop or phone.
 
 ### MCP support
 
-> ad the diff, then commit, rebase and merge from the keyboard.
+> and your agents' questions on Even G2 and Glassly glasses.
 
 ### Self-hostable
 

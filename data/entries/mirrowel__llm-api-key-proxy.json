@@ -167,11 +167,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:24:51+00:00",
+  "fetched_at": "2026-12-16T15:26:40+00:00",
   "categories": [
+    "desktop-ui-2",
     "gateways-sharing",
-    "providers-2",
-    "security"
+    "providers-2"
   ],
   "primary_category": "providers-2",
   "lifecycle": {

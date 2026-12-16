@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 17,189 |
-| Star velocity | 137.5/day (lifetime basis, 125d span) |
+| Stars | 17,377 |
+| Star velocity | 139.0/day (lifetime basis, 125d span) |
 | Health score | 86/100 |
 | Documentation | 73/100 |
 | Tier | 🏆 Flagship |
@@ -22,7 +22,7 @@
 | Language | TypeScript |
 | Created | 2026-08-12 |
 | Last push | 2026-12-16 (0 days ago) |
-| Analyzed README | 80,445 chars from `raw:HEAD/README.md` |
+| Analyzed README | 80,707 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -91,7 +91,7 @@
 
 **Signals that add work:** docker run, git clone (build from source)
 
-**Configuration required:** API key configuration, config.json/yaml/toml, sign-in required, database dependency, database migration, process manager
+**Configuration required:** API key configuration, config.json/yaml/toml, OAuth login flow, sign-in required, database dependency, database migration, process manager
 
 *Some setup. install via curl | sh installer, native installer / package; needs docker run, git clone (build from source); configure API key configuration, config.json/yaml/toml; GUI application*
 
@@ -117,7 +117,7 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 84.7 |
+| popularity | 84.8 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 73.0 |

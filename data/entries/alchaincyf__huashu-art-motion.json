@@ -6,8 +6,8 @@
   "url": "https://github.com/alchaincyf/huashu-art-motion",
   "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
   "homepage": "https://www.huasheng.ai/skills/huashu-art-motion/",
-  "stars": 8757,
-  "forks": 849,
+  "stars": 8795,
+  "forks": 853,
   "open_issues": 2,
   "language": "JavaScript",
   "license": "MIT",
@@ -26,27 +26,27 @@
     "video"
   ],
   "created_at": "2026-10-06T04:49:37Z",
-  "updated_at": "2026-12-16T00:05:38Z",
+  "updated_at": "2026-12-16T14:47:14Z",
   "pushed_at": "2026-12-11T09:10:16Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 70,
-  "days_since_push": 4,
-  "health_score": 70,
+  "age_days": 71,
+  "days_since_push": 5,
+  "health_score": 72,
   "health_components": {
-    "popularity": 78.8,
-    "momentum": 27.8,
+    "popularity": 78.9,
+    "momentum": 34.2,
     "maintenance": 100.0,
     "documentation": 63.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 167,
+    "stars_gained": 205,
     "days_span": 5,
-    "stars_per_day": 33.4,
-    "lifetime_stars_per_day": 125.1,
+    "stars_per_day": 41.0,
+    "lifetime_stars_per_day": 123.87,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -136,16 +136,72 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:23:35+00:00",
+  "fetched_at": "2026-12-16T15:25:39+00:00",
   "categories": [
     "desktop-ui"
   ],
   "primary_category": "desktop-ui",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "sickn33/agentic-awesome-skills",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "alchaincyf/huashu-art-motion",
+      "challenger": "sickn33/agentic-awesome-skills",
+      "incumbent_name": "alchaincyf/huashu-art-motion",
+      "challenger_name": "sickn33/agentic-awesome-skills",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "mcp-support",
+        "skills-plugins"
+      ],
+      "star_ratio": 5.866,
+      "momentum_ratio": 1.46,
+      "setup_delta": 7,
+      "dominance": 0.812,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "5.87x the stars (51,594 vs 8,795)",
+        "1.46x the star velocity (59.9/day vs 41.0/day)",
+        "slightly heavier setup (+7 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics"
+        ],
+        "incumbent_health": 72,
+        "challenger_health": 81,
+        "incumbent_setup_score": 16,
+        "challenger_setup_score": 23
+      }
+    }
   }
 }

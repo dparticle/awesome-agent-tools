@@ -168,11 +168,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:24:56+00:00",
+  "fetched_at": "2026-12-16T15:26:44+00:00",
   "categories": [
+    "billing-2",
     "gateways-sharing",
-    "notifications",
-    "security"
+    "mcp-notifications"
   ],
   "primary_category": "gateways-sharing",
   "lifecycle": {

@@ -7,7 +7,7 @@
   "description": "Long-term memory for AI agents (MCP). One Rust binary, offline, 98.2% recall@5 on LongMemEval-S. Works with Claude Code, Cursor, Codex. Self-host free or use Uteke Cloud.",
   "homepage": "https://uteke.app",
   "stars": 336,
-  "forks": 33,
+  "forks": 34,
   "open_issues": 17,
   "language": "Rust",
   "license": "Apache-2.0",
@@ -39,7 +39,7 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "develop",
-  "age_days": 200,
+  "age_days": 201,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
@@ -54,7 +54,7 @@
     "stars_gained": 4,
     "days_span": 5,
     "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 1.68,
+    "lifetime_stars_per_day": 1.67,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -160,9 +160,8 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:25:09+00:00",
+  "fetched_at": "2026-12-16T15:26:55+00:00",
   "categories": [
-    "desktop-ui-2",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
@@ -189,14 +188,14 @@
         "multi-agent-orchestration",
         "self-hosted"
       ],
-      "star_ratio": 92.098,
-      "momentum_ratio": 16.75,
+      "star_ratio": 92.131,
+      "momentum_ratio": 19.5,
       "setup_delta": 11,
       "dominance": 0.945,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "92.10x the stars (30,945 vs 336)",
-        "16.75x the star velocity (13.4/day vs 0.8/day)",
+        "92.13x the stars (30,956 vs 336)",
+        "19.50x the star velocity (15.6/day vs 0.8/day)",
         "slightly heavier setup (+11 friction, within tolerance)"
       ],
       "reasons_zh": [],

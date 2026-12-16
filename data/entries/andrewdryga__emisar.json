@@ -30,11 +30,11 @@
   ],
   "created_at": "2026-05-19T01:21:19Z",
   "updated_at": "2026-12-14T13:18:01Z",
-  "pushed_at": "2026-12-15T22:25:20Z",
+  "pushed_at": "2026-12-16T05:55:00Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 210,
+  "age_days": 211,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
@@ -49,7 +49,7 @@
     "stars_gained": 14,
     "days_span": 28,
     "stars_per_day": 0.5,
-    "lifetime_stars_per_day": 2.24,
+    "lifetime_stars_per_day": 2.23,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -140,72 +140,16 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:24:59+00:00",
+  "fetched_at": "2026-12-16T15:26:47+00:00",
   "categories": [
-    "mobile",
-    "notifications"
+    "mcp-notifications"
   ],
-  "primary_category": "mobile",
+  "primary_category": "mcp-notifications",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by getpaseo/paseo: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 getpaseo/paseo 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "getpaseo/paseo",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "andrewdryga/emisar",
-      "challenger": "getpaseo/paseo",
-      "incumbent_name": "AndrewDryga/emisar",
-      "challenger_name": "getpaseo/paseo",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "mcp-support",
-        "remote-control",
-        "security-isolation"
-      ],
-      "star_ratio": 59.894,
-      "momentum_ratio": 120.8,
-      "setup_delta": -1,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "59.89x the stars (28,150 vs 470)",
-        "120.80x the star velocity (60.4/day vs 0.5/day)",
-        "no harder to set up (24 vs 25 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "mcp-support",
-          "remote-control",
-          "security-isolation"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "mobile-access",
-          "multi-agent-orchestration",
-          "parallel-execution",
-          "remote-control",
-          "security-isolation",
-          "self-hosted",
-          "voice-input",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 53,
-        "challenger_health": 75,
-        "incumbent_setup_score": 25,
-        "challenger_setup_score": 24
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

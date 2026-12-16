@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/TokenEconomizer",
   "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
   "homepage": "",
-  "stars": 9289,
-  "forks": 678,
-  "open_issues": 64,
+  "stars": 9324,
+  "forks": 679,
+  "open_issues": 65,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -33,33 +33,33 @@
     "token-optimization"
   ],
   "created_at": "2026-10-13T04:16:50Z",
-  "updated_at": "2026-12-16T00:19:21Z",
-  "pushed_at": "2026-12-01T06:30:32Z",
+  "updated_at": "2026-12-16T15:12:42Z",
+  "pushed_at": "2026-12-16T06:03:30Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 63,
-  "days_since_push": 14,
-  "health_score": 76,
+  "age_days": 64,
+  "days_since_push": 0,
+  "health_score": 79,
   "health_components": {
     "popularity": 79.4,
-    "momentum": 72.2,
-    "maintenance": 92.0,
+    "momentum": 78.0,
+    "maintenance": 100.0,
     "documentation": 61.0,
     "accessibility": 72.0
   },
-  "tier": "recommended",
+  "tier": "flagship",
   "momentum": {
-    "stars_gained": 433,
+    "stars_gained": 468,
     "days_span": 5,
-    "stars_per_day": 86.6,
-    "lifetime_stars_per_day": 147.44,
+    "stars_per_day": 93.6,
+    "lifetime_stars_per_day": 145.69,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "microsoft/TokenEconomizer",
-    "readme_chars": 32794,
+    "readme_chars": 35732,
     "capabilities": [
       "multi-agent-orchestration",
       "session-persistence",
@@ -75,7 +75,7 @@
       "session-persistence": "",
       "agent-runtime": "# TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents",
       "mcp-support": "Agent Tool pruning leaves out Written to --- --- --- Claude Code single tools .claude/settings.local.json Codex capability packages .codex/config.toml Copilot CLI whole MCP servers .github/copilot/settings.local.json Pi…",
-      "security-isolation": "is repository; add --global for every repository",
+      "security-isolation": "in did here, only if you choose Share (Feedback)",
       "gui-desktop": "n the classic CLI and one-shot runs only.",
       "notifications": "s reply Esc in the final reply Ctrl+C",
       "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Cursor"
@@ -147,7 +147,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.03
+      "external_link_ratio": 0.028
     },
     "highlights": [
       "Antigravity CLI support is experimental: it was tested against agy 1.5.1 and 1.5.2 on Windows 11,",
@@ -164,13 +164,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:23:34+00:00",
+  "fetched_at": "2026-12-16T15:25:39+00:00",
   "categories": [
-    "desktop-ui",
     "desktop-ui-2",
-    "notifications"
+    "mcp-notifications",
+    "sessions-memory"
   ],
-  "primary_category": "notifications",
+  "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "active",
     "note_en": "",

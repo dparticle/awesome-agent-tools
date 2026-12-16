@@ -7,8 +7,8 @@
   "description": "Terminal session manager and multiplexer for AI coding agents. Run Claude Code, Codex, OpenCode, Gemini CLI and more side by side on your existing subscriptions. Agents can hand work to each other, with live status, git worktrees and diff review in one tmux TUI.",
   "homepage": "https://agent-manager.dev",
   "stars": 738,
-  "forks": 98,
-  "open_issues": 172,
+  "forks": 100,
+  "open_issues": 180,
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [
@@ -35,7 +35,7 @@
   ],
   "created_at": "2026-07-15T16:27:33Z",
   "updated_at": "2026-12-15T19:39:59Z",
-  "pushed_at": "2026-12-15T23:55:44Z",
+  "pushed_at": "2026-12-16T15:16:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
@@ -60,7 +60,7 @@
   },
   "analysis": {
     "full_name": "wainmann/agent-manager",
-    "readme_chars": 16222,
+    "readme_chars": 16243,
     "capabilities": [
       "worktree-isolation",
       "agent-runtime",
@@ -148,8 +148,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T00:24:44+00:00",
+  "fetched_at": "2026-12-16T15:26:34+00:00",
   "categories": [
+    "mcp-notifications",
     "parallelism"
   ],
   "primary_category": "parallelism",
@@ -175,14 +176,14 @@
         "notifications",
         "worktree-isolation"
       ],
-      "star_ratio": 47.255,
-      "momentum_ratio": 3.071,
+      "star_ratio": 47.266,
+      "momentum_ratio": 3.402,
       "setup_delta": -8,
-      "dominance": 0.939,
+      "dominance": 0.952,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "47.25x the stars (34,874 vs 738)",
-        "3.07x the star velocity (14.8/day vs 4.8/day)",
+        "47.27x the stars (34,882 vs 738)",
+        "3.40x the star velocity (16.4/day vs 4.8/day)",
         "no harder to set up (2 vs 10 friction)"
       ],
       "reasons_zh": [],
