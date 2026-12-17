@@ -6,8 +6,8 @@
   "url": "https://github.com/Vincentwei1021/anything2explainer",
   "description": "Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a black-canvas motion-graphics explainer video with TTS voiceover, subtitles and a chapter progress bar. Chinese or English; every frame drawn in code with Remotion.",
   "homepage": "",
-  "stars": 4128,
-  "forks": 527,
+  "stars": 4137,
+  "forks": 529,
   "open_issues": 2,
   "language": "TypeScript",
   "license": "NOASSERTION",
@@ -32,27 +32,27 @@
     "video-generation"
   ],
   "created_at": "2026-09-08T17:19:54Z",
-  "updated_at": "2026-12-16T15:12:22Z",
+  "updated_at": "2026-12-17T09:47:38Z",
   "pushed_at": "2026-12-14T07:24:38Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 98,
-  "days_since_push": 2,
+  "age_days": 99,
+  "days_since_push": 3,
   "health_score": 66,
   "health_components": {
     "popularity": 72.3,
-    "momentum": 35.1,
+    "momentum": 34.8,
     "maintenance": 100.0,
     "documentation": 55.0,
     "accessibility": 75.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 4128,
-    "days_span": 98,
-    "stars_per_day": 42.12,
-    "lifetime_stars_per_day": 42.12,
+    "stars_gained": 4137,
+    "days_span": 99,
+    "stars_per_day": 41.79,
+    "lifetime_stars_per_day": 41.79,
     "basis": "lifetime",
     "is_fast_riser": true
   },
@@ -143,9 +143,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:25:45+00:00",
+  "fetched_at": "2026-12-17T10:59:42+00:00",
   "categories": [
     "desktop-ui",
+    "parallelism",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",

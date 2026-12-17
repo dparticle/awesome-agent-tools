@@ -13,18 +13,16 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 738 |
-| Star velocity | 4.8/day (lifetime basis, 153d span) |
+| Star velocity | 4.8/day (lifetime basis, 154d span) |
 | Health score | 56/100 |
 | Documentation | 52/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Go |
 | Created | 2026-07-15 |
 | Last push | 2026-12-16 (0 days ago) |
 | Analyzed README | 16,243 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)** — Superseded by iOfficeAI/AionUi: covers 100% of capabilities (5/5).
 
 ## What it solves
 

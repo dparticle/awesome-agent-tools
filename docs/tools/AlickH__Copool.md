@@ -14,17 +14,17 @@
 | --- | --- |
 | Stars | 322 |
 | Star velocity | 0.0/day (history basis, 5d span) |
-| Health score | 42/100 |
+| Health score | 37/100 |
 | Documentation | 31/100 |
 | Tier | 👀 Watchlist |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Swift |
 | Created | 2026-03-12 |
-| Last push | 2026-09-17 (90 days ago) |
+| Last push | 2026-09-17 (91 days ago) |
 | Analyzed README | 3,609 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [jlcodes99/cockpit-tools](https://github.com/jlcodes99/cockpit-tools)** — Superseded by jlcodes99/cockpit-tools: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools)** — Superseded by WhiteBr1ck/agy-powertools: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -67,7 +67,7 @@ Score **31/100**, based on these detected signals:
 | --- | ---: |
 | popularity | 50.2 |
 | momentum | 0.0 |
-| maintenance | 78.0 |
+| maintenance | 55.0 |
 | documentation | 31.0 |
 | accessibility | 59.0 |
 

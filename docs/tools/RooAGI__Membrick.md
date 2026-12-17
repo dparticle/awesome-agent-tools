@@ -12,16 +12,16 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 496 |
-| Star velocity | 6.6/day (history basis, 5d span) |
-| Health score | 53/100 |
+| Stars | 527 |
+| Star velocity | 11.4/day (history basis, 5d span) |
+| Health score | 54/100 |
 | Documentation | 55/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-04-05 |
-| Last push | 2026-12-15 (0 days ago) |
+| Last push | 2026-12-16 (0 days ago) |
 | Analyzed README | 8,054 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory)** — Superseded by rohitg00/agentmemory: covers 100% of capabilities (4/4).
@@ -75,8 +75,8 @@ Score **55/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 53.9 |
-| momentum | 5.5 |
+| popularity | 54.4 |
+| momentum | 9.5 |
 | maintenance | 100.0 |
 | documentation | 55.0 |
 | accessibility | 63.0 |

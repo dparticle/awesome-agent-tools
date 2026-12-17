@@ -12,19 +12,25 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 314 |
-| Star velocity | 7.7/day (lifetime basis, 41d span) |
+| Stars | 336 |
+| Star velocity | 8.0/day (lifetime basis, 42d span) |
 | Health score | 56/100 |
 | Documentation | 72/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2026-11-04 |
 | Last push | 2026-12-16 (0 days ago) |
-| Analyzed README | 37,673 chars from `raw:HEAD/README.md` |
+| Analyzed README | 40,552 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** — Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (11/11).
 
 ## What it solves
+
+### Automatic failover
+
+> ut appending bare updated:, ensuring edited human-reviewed notes surface in staleverificationnotes; updates vaultlint.detectstalesyntheses() to decode RFC 3986 %20-encoded relative Markdown links and fall back to genera…
 
 ### Workspace isolation
 
@@ -60,7 +66,7 @@
 
 ### Notifications
 
-> MCP Apps Bridge & Host Light/Dark Theming (scripts/vault_graph.py, deploy/cloudrun-mcp/mcp_server.py): Upgrades ui://knowledge-compiler/graph-explorer to a two-way SEP-1865 MCP App (ui/initialize, ui/notifications/size-…
+> MCP Apps Bridge & Host Light/Dark Theming (scripts/vaultgraph.py, deploy/cloudrun-mcp/mcpserver.py)**: Upgrades ui://knowledge-compiler/graph-explorer to a two-way SEP-1865 MCP App (ui/initialize, ui/notifications/size-…
 
 ### Cross-agent support
 
@@ -101,8 +107,8 @@ Score **72/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 49.9 |
-| momentum | 6.4 |
+| popularity | 50.5 |
+| momentum | 6.7 |
 | maintenance | 100.0 |
 | documentation | 72.0 |
 | accessibility | 73.0 |

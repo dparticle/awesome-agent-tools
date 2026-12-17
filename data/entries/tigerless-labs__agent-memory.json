@@ -6,9 +6,9 @@
   "url": "https://github.com/tigerless-labs/agent-memory",
   "description": "Long-term memory runtime for AI agents — plain Markdown as the source of truth, local ranked retrieval, and an independent sleep-time Manage layer. Claude Code and Codex share one store. No API key.",
   "homepage": "",
-  "stars": 3069,
-  "forks": 178,
-  "open_issues": 17,
+  "stars": 3068,
+  "forks": 180,
+  "open_issues": 18,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -26,33 +26,33 @@
     "sqlite"
   ],
   "created_at": "2026-09-01T21:52:29Z",
-  "updated_at": "2026-12-15T11:13:18Z",
-  "pushed_at": "2026-11-12T08:13:46Z",
+  "updated_at": "2026-12-17T04:17:38Z",
+  "pushed_at": "2026-12-16T21:12:58Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 105,
-  "days_since_push": 34,
-  "health_score": 58,
+  "age_days": 106,
+  "days_since_push": 0,
+  "health_score": 62,
   "health_components": {
     "popularity": 69.7,
-    "momentum": 24.4,
-    "maintenance": 78.0,
+    "momentum": 24.1,
+    "maintenance": 100.0,
     "documentation": 66.0,
     "accessibility": 51.0
   },
-  "tier": "notable",
+  "tier": "recommended",
   "momentum": {
-    "stars_gained": 3069,
-    "days_span": 105,
-    "stars_per_day": 29.23,
-    "lifetime_stars_per_day": 29.23,
+    "stars_gained": 3068,
+    "days_span": 106,
+    "stars_per_day": 28.94,
+    "lifetime_stars_per_day": 28.94,
     "basis": "lifetime",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "tigerless-labs/agent-memory",
-    "readme_chars": 35007,
+    "readme_chars": 35061,
     "capabilities": [
       "worktree-isolation",
       "model-routing",
@@ -140,16 +140,80 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:26:12+00:00",
+  "fetched_at": "2026-12-17T11:00:13+00:00",
   "categories": [
-    "mcp-notifications"
+    "gateways",
+    "gateways-sharing"
   ],
-  "primary_category": "mcp-notifications",
+  "primary_category": "gateways-sharing",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (6/6).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (6/6)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "tigerless-labs/agent-memory",
+      "challenger": "cheaper-inference/omniroute",
+      "incumbent_name": "tigerless-labs/agent-memory",
+      "challenger_name": "cheaper-inference/OmniRoute",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "api-gateway",
+        "cross-agent-support",
+        "mcp-support",
+        "memory-context",
+        "model-routing",
+        "worktree-isolation"
+      ],
+      "star_ratio": 30.83,
+      "momentum_ratio": 6.199,
+      "setup_delta": -17,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (6/6)",
+        "30.83x the stars (94,586 vs 3,068)",
+        "6.20x the star velocity (179.4/day vs 28.9/day)",
+        "no harder to set up (32 vs 49 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "api-gateway",
+          "cross-agent-support",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "worktree-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 62,
+        "challenger_health": 93,
+        "incumbent_setup_score": 49,
+        "challenger_setup_score": 32
+      }
+    }
   }
 }

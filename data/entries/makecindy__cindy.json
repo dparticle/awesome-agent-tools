@@ -6,9 +6,9 @@
   "url": "https://github.com/makecindy/cindy",
   "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
   "homepage": "https://cindy.app",
-  "stars": 11264,
-  "forks": 1549,
-  "open_issues": 3096,
+  "stars": 11285,
+  "forks": 1557,
+  "open_issues": 3233,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -27,27 +27,27 @@
     "windows"
   ],
   "created_at": "2026-07-22T17:49:34Z",
-  "updated_at": "2026-12-16T15:05:25Z",
-  "pushed_at": "2026-12-16T15:24:35Z",
+  "updated_at": "2026-12-17T10:54:01Z",
+  "pushed_at": "2026-12-17T10:58:36Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 146,
+  "age_days": 147,
   "days_since_push": 0,
   "health_score": 60,
   "health_components": {
-    "popularity": 81.0,
-    "momentum": 13.0,
+    "popularity": 81.1,
+    "momentum": 13.7,
     "maintenance": 100.0,
     "documentation": 60.0,
     "accessibility": 35.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 78,
+    "stars_gained": 82,
     "days_span": 5,
-    "stars_per_day": 15.6,
-    "lifetime_stars_per_day": 77.15,
+    "stars_per_day": 16.4,
+    "lifetime_stars_per_day": 76.77,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -162,7 +162,7 @@
       "活干到一半，从 Claude Code 换到 Codex 或 Pi 接着干。",
       "不只共享画面，也共享模型。 其他电脑上配置好的订阅、API 供应商和本地模型，开启远程访问后也能调用。",
       "移动端已知例外： 企业 SSO 在重启后恢复登录时，可能在用户未明确接受隐私政策的",
-      "不改代码也能关闭： 桌面端在「设置 → 关于 → 使用统计」，移动端在设置里的"
+      "在电脑上开始，在手机上接着干。 接着对话、打开任务文件，需要时用内置远程桌面"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -171,11 +171,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:25:37+00:00",
+  "fetched_at": "2026-12-17T10:59:32+00:00",
   "categories": [
     "billing-2",
     "mobile",
-    "parallelism"
+    "notifications"
   ],
   "primary_category": "mobile",
   "lifecycle": {

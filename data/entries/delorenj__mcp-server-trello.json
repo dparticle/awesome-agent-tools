@@ -19,7 +19,7 @@
   "is_fork": false,
   "default_branch": "main",
   "age_days": 712,
-  "days_since_push": 1,
+  "days_since_push": 2,
   "health_score": 53,
   "health_components": {
     "popularity": 53.0,
@@ -127,16 +127,77 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:26:48+00:00",
+  "fetched_at": "2026-12-17T11:00:51+00:00",
   "categories": [
-    "mcp-notifications"
+    "gateways-sharing"
   ],
-  "primary_category": "mcp-notifications",
+  "primary_category": "gateways-sharing",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "delorenj/mcp-server-trello",
+      "challenger": "cheaper-inference/omniroute",
+      "incumbent_name": "delorenj/mcp-server-trello",
+      "challenger_name": "cheaper-inference/OmniRoute",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "auto-failover",
+        "cross-agent-support",
+        "mcp-support",
+        "notifications",
+        "skills-plugins"
+      ],
+      "star_ratio": 211.129,
+      "momentum_ratio": 3588.0,
+      "setup_delta": -2,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "211.13x the stars (94,586 vs 448)",
+        "3588.00x the star velocity (179.4/day vs 0.0/day)",
+        "no harder to set up (32 vs 34 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "auto-failover",
+          "cross-agent-support",
+          "mcp-support",
+          "notifications",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 53,
+        "challenger_health": 93,
+        "incumbent_setup_score": 34,
+        "challenger_setup_score": 32
+      }
+    }
   }
 }

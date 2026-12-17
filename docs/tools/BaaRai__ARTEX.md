@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 43,636 |
-| Star velocity | 1141.2/day (history basis, 5d span) |
+| Stars | 44,530 |
+| Star velocity | 1116.6/day (history basis, 5d span) |
 | Health score | 85/100 |
 | Documentation | 73/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | AGPL-3.0 |
 | Language | Go |
 | Created | 2026-10-08 |
-| Last push | 2026-12-16 (0 days ago) |
-| Analyzed README | 70,006 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-17 (0 days ago) |
+| Analyzed README | 71,236 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -46,7 +46,7 @@
 
 ### Skills & plugins
 
-> stack without a git checkout:
+> fuse to run without Landlock.
 
 ### MCP support
 
@@ -104,7 +104,7 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 92.8 |
+| popularity | 93.0 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 73.0 |

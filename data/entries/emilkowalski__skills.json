@@ -6,8 +6,8 @@
   "url": "https://github.com/emilkowalski/skills",
   "description": "Skills for Designers and Engineers.",
   "homepage": "https://aiforui.dev/skills",
-  "stars": 65935,
-  "forks": 3999,
+  "stars": 66221,
+  "forks": 4021,
   "open_issues": 6,
   "language": "Markdown",
   "license": "MIT",
@@ -20,13 +20,13 @@
     "design-engineering"
   ],
   "created_at": "2026-03-16T13:52:31Z",
-  "updated_at": "2026-12-16T15:23:12Z",
-  "pushed_at": "2026-12-13T12:40:03Z",
+  "updated_at": "2026-12-17T10:57:00Z",
+  "pushed_at": "2026-12-16T18:13:35Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
   "age_days": 275,
-  "days_since_push": 3,
+  "days_since_push": 0,
   "health_score": 87,
   "health_components": {
     "popularity": 96.4,
@@ -37,10 +37,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1206,
+    "stars_gained": 1278,
     "days_span": 5,
-    "stars_per_day": 241.2,
-    "lifetime_stars_per_day": 239.76,
+    "stars_per_day": 255.6,
+    "lifetime_stars_per_day": 240.8,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -106,7 +106,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:25:58+00:00",
+  "fetched_at": "2026-12-17T10:59:56+00:00",
   "categories": [
     "desktop-ui"
   ],

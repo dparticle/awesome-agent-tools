@@ -6,9 +6,9 @@
   "url": "https://github.com/Lampese/codex-switcher",
   "description": "A Desktop Application for Managing Multiple OpenAI Codex CLI Accounts",
   "homepage": "",
-  "stars": 968,
+  "stars": 969,
   "forks": 168,
-  "open_issues": 72,
+  "open_issues": 74,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -21,12 +21,12 @@
     "vibe-coding"
   ],
   "created_at": "2026-01-14T02:44:13Z",
-  "updated_at": "2026-12-16T07:14:35Z",
+  "updated_at": "2026-12-17T07:13:29Z",
   "pushed_at": "2026-11-30T13:32:14Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 336,
+  "age_days": 337,
   "days_since_push": 16,
   "health_score": 50,
   "health_components": {
@@ -133,7 +133,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:26:29+00:00",
+  "fetched_at": "2026-12-17T11:00:31+00:00",
   "categories": [
     "billing"
   ],
@@ -159,14 +159,14 @@
         "multi-agent-orchestration",
         "quota-management"
       ],
-      "star_ratio": 51.096,
-      "momentum_ratio": 119.769,
+      "star_ratio": 51.364,
+      "momentum_ratio": 126.846,
       "setup_delta": -25,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "51.10x the stars (49,461 vs 968)",
-        "119.77x the star velocity (311.4/day vs 2.6/day)",
+        "51.36x the stars (49,772 vs 969)",
+        "126.85x the star velocity (329.8/day vs 2.6/day)",
         "no harder to set up (11 vs 36 friction)"
       ],
       "reasons_zh": [],

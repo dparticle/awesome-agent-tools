@@ -6,8 +6,8 @@
   "url": "https://github.com/google/artemis",
   "description": "ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code.  It also achieves 99%+ success rate on AndroidWorld Benchmark.",
   "homepage": "",
-  "stars": 19113,
-  "forks": 2178,
+  "stars": 19136,
+  "forks": 2179,
   "open_issues": 202,
   "language": "Python",
   "license": "Apache-2.0",
@@ -19,27 +19,27 @@
     "testing"
   ],
   "created_at": "2026-08-13T17:59:37Z",
-  "updated_at": "2026-12-16T14:56:12Z",
+  "updated_at": "2026-12-17T10:20:04Z",
   "pushed_at": "2026-10-01T21:37:15Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 124,
-  "days_since_push": 75,
+  "age_days": 125,
+  "days_since_push": 76,
   "health_score": 62,
   "health_components": {
     "popularity": 85.6,
-    "momentum": 27.3,
+    "momentum": 24.5,
     "maintenance": 78.0,
     "documentation": 68.0,
     "accessibility": 44.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 164,
+    "stars_gained": 147,
     "days_span": 5,
-    "stars_per_day": 32.8,
-    "lifetime_stars_per_day": 154.14,
+    "stars_per_day": 29.4,
+    "lifetime_stars_per_day": 153.09,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -148,16 +148,79 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:25:32+00:00",
+  "fetched_at": "2026-12-17T10:59:27+00:00",
   "categories": [
-    "mcp-notifications"
+    "gateways-sharing"
   ],
-  "primary_category": "mcp-notifications",
+  "primary_category": "gateways-sharing",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (6/6).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (6/6)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "google/artemis",
+      "challenger": "cheaper-inference/omniroute",
+      "incumbent_name": "google/artemis",
+      "challenger_name": "cheaper-inference/OmniRoute",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "auto-failover",
+        "cross-agent-support",
+        "mcp-support",
+        "mobile-access",
+        "multi-agent-orchestration",
+        "notifications"
+      ],
+      "star_ratio": 4.943,
+      "momentum_ratio": 6.102,
+      "setup_delta": -24,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (6/6)",
+        "4.94x the stars (94,586 vs 19,136)",
+        "6.10x the star velocity (179.4/day vs 29.4/day)",
+        "no harder to set up (32 vs 56 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "auto-failover",
+          "cross-agent-support",
+          "mcp-support",
+          "mobile-access",
+          "multi-agent-orchestration",
+          "notifications"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 62,
+        "challenger_health": 93,
+        "incumbent_setup_score": 56,
+        "challenger_setup_score": 32
+      }
+    }
   }
 }

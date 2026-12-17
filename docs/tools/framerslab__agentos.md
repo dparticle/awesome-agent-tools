@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 696 |
-| Star velocity | 0.0/day (history basis, 5d span) |
+| Stars | 698 |
+| Star velocity | 0.4/day (history basis, 5d span) |
 | Health score | 50/100 |
-| Documentation | 64/100 |
+| Documentation | 65/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2025-10-28 |
-| Last push | 2026-12-16 (0 days ago) |
-| Analyzed README | 24,656 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-17 (0 days ago) |
+| Analyzed README | 25,107 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -43,7 +43,7 @@
 
 ## Documentation quality
 
-Score **64/100**, based on these detected signals:
+Score **65/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -62,9 +62,9 @@ Score **64/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 56.9 |
-| momentum | 0.0 |
+| momentum | 0.3 |
 | maintenance | 100.0 |
-| documentation | 64.0 |
+| documentation | 65.0 |
 | accessibility | 31.0 |
 
 ---

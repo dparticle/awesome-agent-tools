@@ -6,7 +6,7 @@
   "url": "https://github.com/duriantaco/skylos",
   "description": "Free, open-source (Apache-2.0) CLI and PR gate that checks what AI coding agents changed before merge: deleted or skipped tests, packages that don't exist, security bugs, secrets, vulnerable dependencies, quality regressions and dead code. Runs locally, no account. Depth varies by language and check: see the docs.",
   "homepage": "https://skylos.dev/",
-  "stars": 965,
+  "stars": 966,
   "forks": 79,
   "open_issues": 6,
   "language": "Python",
@@ -34,26 +34,26 @@
     "typescript"
   ],
   "created_at": "2025-04-28T14:41:35Z",
-  "updated_at": "2026-12-14T20:08:28Z",
+  "updated_at": "2026-12-16T20:42:19Z",
   "pushed_at": "2026-12-16T03:23:42Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
   "age_days": 597,
-  "days_since_push": 0,
+  "days_since_push": 1,
   "health_score": 56,
   "health_components": {
     "popularity": 59.7,
-    "momentum": 0.2,
+    "momentum": 0.3,
     "maintenance": 100.0,
     "documentation": 83.0,
     "accessibility": 51.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 2,
     "days_span": 5,
-    "stars_per_day": 0.2,
+    "stars_per_day": 0.4,
     "lifetime_stars_per_day": 1.62,
     "basis": "history",
     "is_fast_riser": false
@@ -166,11 +166,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:26:29+00:00",
+  "fetched_at": "2026-12-17T11:00:31+00:00",
   "categories": [
     "billing-2",
     "desktop-ui-2",
-    "mcp-notifications"
+    "gateways-sharing"
   ],
   "primary_category": "billing-2",
   "lifecycle": {

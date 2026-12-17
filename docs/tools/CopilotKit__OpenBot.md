@@ -12,19 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 15,849 |
-| Star velocity | 121.2/day (history basis, 5d span) |
-| Health score | 84/100 |
-| Documentation | 78/100 |
-| Tier | 🏆 Flagship |
+| Stars | 15,884 |
+| Star velocity | 85.8/day (history basis, 5d span) |
+| Health score | 77/100 |
+| Documentation | 74/100 |
+| Tier | ✅ Recommended |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-08-17 |
-| Last push | 2026-12-16 (0 days ago) |
-| Analyzed README | 59,228 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-17 (0 days ago) |
+| Analyzed README | 58,204 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (10/10).
+> ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (9/9).
 
 ## What it solves
 
@@ -42,19 +42,15 @@
 
 ### MCP support
 
-> il closed**: rules are Cedar policies, checked against OpenBot's schema when they are saved, and can inspect tool.name, intent, bot.id, actor.id, page.url, page.host, element.*, key, command, file.*, mcp.*, app.*, windo…
+> , fail closed: rules are Cedar policies, checked against OpenBot's schema when they are saved, and can inspect tool.name, intent, bot.id, actor.id, page.url, page.host, element., key, command, file., mcp., app., window.…
 
 ### Security & isolation
 
-> e who gets in: /admin/people lists everybody who has signed in, promotes and demotes them, and removes access, which ends the session they are using and stops the next sign-in.
+> who gets in**: /admin/people lists everybody who has signed in, promotes and demotes them, and removes access, which ends the session they are using and stops the next sign-in.
 
 ### Self-hostable
 
-> organization, project and key in it.
-
-### GUI / desktop app
-
-> hift: #3 Repository Of The Day
+> ot's organization, project and key in it.
 
 ### Notifications
 
@@ -75,7 +71,7 @@
 
 ## Documentation quality
 
-Score **78/100**, based on these detected signals:
+Score **74/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -87,7 +83,6 @@ Score **78/100**, based on these detected signals:
 - has contribution guidance
 - mentions licensing
 - links to dedicated docs
-- documents changes
 - explains architecture
 - long, detailed README
 
@@ -96,9 +91,9 @@ Score **78/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 84.0 |
-| momentum | 100.0 |
+| momentum | 71.5 |
 | maintenance | 100.0 |
-| documentation | 78.0 |
+| documentation | 74.0 |
 | accessibility | 36.0 |
 
 ---

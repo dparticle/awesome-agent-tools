@@ -7,7 +7,7 @@
   "description": "The world's first Autonomous Product Engine (APE): AI agents research your market, generate features, and ship code as PRs. Convoy mode, crash recovery, cost tracking, 80+ API endpoints. Self-hosted via OpenClaw Gateway.",
   "homepage": "https://autensa.com",
   "stars": 2164,
-  "forks": 434,
+  "forks": 433,
   "open_issues": 20,
   "language": "TypeScript",
   "license": "MIT",
@@ -23,7 +23,7 @@
   "is_fork": false,
   "default_branch": "main",
   "age_days": 319,
-  "days_since_push": 15,
+  "days_since_push": 16,
   "health_score": 53,
   "health_components": {
     "popularity": 66.7,
@@ -149,11 +149,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:26:15+00:00",
+  "fetched_at": "2026-12-17T11:00:16+00:00",
   "categories": [
-    "billing-2",
-    "mcp-notifications",
-    "parallelism"
+    "notifications",
+    "parallelism",
+    "security"
   ],
   "primary_category": "parallelism",
   "lifecycle": {

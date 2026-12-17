@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/TokenEconomizer",
   "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
   "homepage": "",
-  "stars": 9324,
-  "forks": 679,
-  "open_issues": 65,
+  "stars": 9371,
+  "forks": 683,
+  "open_issues": 31,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -33,33 +33,33 @@
     "token-optimization"
   ],
   "created_at": "2026-10-13T04:16:50Z",
-  "updated_at": "2026-12-16T15:12:42Z",
-  "pushed_at": "2026-12-16T06:03:30Z",
+  "updated_at": "2026-12-17T10:51:04Z",
+  "pushed_at": "2026-12-17T09:03:18Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 64,
+  "age_days": 65,
   "days_since_push": 0,
   "health_score": 79,
   "health_components": {
     "popularity": 79.4,
-    "momentum": 78.0,
+    "momentum": 73.0,
     "maintenance": 100.0,
-    "documentation": 61.0,
+    "documentation": 66.0,
     "accessibility": 72.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 468,
+    "stars_gained": 438,
     "days_span": 5,
-    "stars_per_day": 93.6,
-    "lifetime_stars_per_day": 145.69,
+    "stars_per_day": 87.6,
+    "lifetime_stars_per_day": 144.17,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "microsoft/TokenEconomizer",
-    "readme_chars": 35732,
+    "readme_chars": 36814,
     "capabilities": [
       "multi-agent-orchestration",
       "session-persistence",
@@ -71,12 +71,12 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "multi-agent-orchestration": "",
+      "multi-agent-orchestration": "-stuck notice reaching a person is not.",
       "session-persistence": "",
       "agent-runtime": "# TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents",
       "mcp-support": "Agent Tool pruning leaves out Written to --- --- --- Claude Code single tools .claude/settings.local.json Codex capability packages .codex/config.toml Copilot CLI whole MCP servers .github/copilot/settings.local.json Pi…",
       "security-isolation": "in did here, only if you choose Share (Feedback)",
-      "gui-desktop": "n the classic CLI and one-shot runs only.",
+      "gui-desktop": "economizer/config and /tokeneconomizer/repos).",
       "notifications": "s reply Esc in the final reply Ctrl+C",
       "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Cursor"
     },
@@ -118,7 +118,7 @@
       "note_en": "Easy. install via npx one-liner; needs git clone (build from source); configure environment variables, config.json/yaml/toml; GUI application",
       "note_zh": "较易上手。可通过 npx one-liner 安装；需要 git clone (build from source)；需配置 environment variables、config.json/yaml/toml；GUI application"
     },
-    "doc_score": 61,
+    "doc_score": 66,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
@@ -127,6 +127,7 @@
       "documents configuration",
       "has troubleshooting/FAQ",
       "mentions licensing",
+      "links to dedicated docs",
       "reports benchmarks",
       "explains architecture",
       "long, detailed README"
@@ -147,7 +148,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.028
+      "external_link_ratio": 0.081
     },
     "highlights": [
       "Antigravity CLI support is experimental: it was tested against agy 1.5.1 and 1.5.2 on Windows 11,",
@@ -164,13 +165,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:25:39+00:00",
+  "fetched_at": "2026-12-17T10:59:34+00:00",
   "categories": [
+    "desktop-ui",
     "desktop-ui-2",
-    "mcp-notifications",
-    "sessions-memory"
+    "notifications"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "notifications",
   "lifecycle": {
     "state": "active",
     "note_en": "",

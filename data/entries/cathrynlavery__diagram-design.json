@@ -6,8 +6,8 @@
   "url": "https://github.com/cathrynlavery/diagram-design",
   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
   "homepage": "https://diagramdesign.dev",
-  "stars": 82467,
-  "forks": 5692,
+  "stars": 82600,
+  "forks": 5680,
   "open_issues": 33,
   "language": "HTML",
   "license": "MIT",
@@ -22,13 +22,13 @@
     "svg"
   ],
   "created_at": "2026-04-16T18:01:16Z",
-  "updated_at": "2026-12-16T15:17:07Z",
+  "updated_at": "2026-12-17T10:16:37Z",
   "pushed_at": "2026-12-16T00:51:18Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 243,
-  "days_since_push": 0,
+  "age_days": 244,
+  "days_since_push": 1,
   "health_score": 92,
   "health_components": {
     "popularity": 98.3,
@@ -39,10 +39,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 941,
+    "stars_gained": 898,
     "days_span": 5,
-    "stars_per_day": 188.2,
-    "lifetime_stars_per_day": 339.37,
+    "stars_per_day": 179.6,
+    "lifetime_stars_per_day": 338.52,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -153,7 +153,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:25:54+00:00",
+  "fetched_at": "2026-12-17T10:59:53+00:00",
   "categories": [
     "billing-2"
   ],

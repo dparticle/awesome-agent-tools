@@ -6,9 +6,9 @@
   "url": "https://github.com/nejib1/Free-LLM",
   "description": "83 free LLM API providers & 480+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill.",
   "homepage": "https://free-llm.com",
-  "stars": 1350,
-  "forks": 191,
-  "open_issues": 4,
+  "stars": 1355,
+  "forks": 193,
+  "open_issues": 5,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,8 +34,8 @@
     "qwen"
   ],
   "created_at": "2026-02-13T14:11:27Z",
-  "updated_at": "2026-12-16T13:45:50Z",
-  "pushed_at": "2026-12-16T03:00:05Z",
+  "updated_at": "2026-12-17T08:55:42Z",
+  "pushed_at": "2026-12-17T03:00:06Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
@@ -44,17 +44,17 @@
   "health_score": 60,
   "health_components": {
     "popularity": 62.6,
-    "momentum": 7.0,
+    "momentum": 6.8,
     "maintenance": 100.0,
     "documentation": 80.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 42,
+    "stars_gained": 41,
     "days_span": 5,
-    "stars_per_day": 8.4,
-    "lifetime_stars_per_day": 4.41,
+    "stars_per_day": 8.2,
+    "lifetime_stars_per_day": 4.43,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -190,11 +190,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:26:21+00:00",
+  "fetched_at": "2026-12-17T11:00:22+00:00",
   "categories": [
     "billing",
     "billing-2",
-    "desktop-ui-2"
+    "gateways-sharing"
   ],
   "primary_category": "billing",
   "lifecycle": {

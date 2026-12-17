@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 394 |
+| Stars | 393 |
 | Star velocity | 2.2/day (lifetime basis, 176d span) |
 | Health score | 47/100 |
 | Documentation | 49/100 |

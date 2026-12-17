@@ -6,8 +6,8 @@
   "url": "https://github.com/alchaincyf/huashu-art-motion",
   "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
   "homepage": "https://www.huasheng.ai/skills/huashu-art-motion/",
-  "stars": 8795,
-  "forks": 853,
+  "stars": 8833,
+  "forks": 859,
   "open_issues": 2,
   "language": "JavaScript",
   "license": "MIT",
@@ -26,13 +26,13 @@
     "video"
   ],
   "created_at": "2026-10-06T04:49:37Z",
-  "updated_at": "2026-12-16T14:47:14Z",
+  "updated_at": "2026-12-17T10:28:43Z",
   "pushed_at": "2026-12-11T09:10:16Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 71,
-  "days_since_push": 5,
+  "age_days": 72,
+  "days_since_push": 6,
   "health_score": 72,
   "health_components": {
     "popularity": 78.9,
@@ -46,7 +46,7 @@
     "stars_gained": 205,
     "days_span": 5,
     "stars_per_day": 41.0,
-    "lifetime_stars_per_day": 123.87,
+    "lifetime_stars_per_day": 122.68,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -136,7 +136,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:25:39+00:00",
+  "fetched_at": "2026-12-17T10:59:35+00:00",
   "categories": [
     "desktop-ui"
   ],
@@ -162,14 +162,14 @@
         "mcp-support",
         "skills-plugins"
       ],
-      "star_ratio": 5.866,
-      "momentum_ratio": 1.46,
+      "star_ratio": 5.847,
+      "momentum_ratio": 1.431,
       "setup_delta": 7,
-      "dominance": 0.812,
+      "dominance": 0.81,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "5.87x the stars (51,594 vs 8,795)",
-        "1.46x the star velocity (59.9/day vs 41.0/day)",
+        "5.85x the stars (51,643 vs 8,833)",
+        "1.43x the star velocity (58.7/day vs 41.0/day)",
         "slightly heavier setup (+7 friction, within tolerance)"
       ],
       "reasons_zh": [],

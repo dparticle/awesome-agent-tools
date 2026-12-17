@@ -6,8 +6,8 @@
   "url": "https://github.com/rohitg00/agentmemory",
   "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
   "homepage": "https://www.agent-memory.dev",
-  "stars": 30956,
-  "forks": 2768,
+  "stars": 30967,
+  "forks": 2771,
   "open_issues": 324,
   "language": "TypeScript",
   "license": "Apache-2.0",
@@ -31,33 +31,33 @@
     "pi"
   ],
   "created_at": "2026-02-25T07:32:52Z",
-  "updated_at": "2026-12-16T13:44:06Z",
-  "pushed_at": "2026-12-16T15:02:50Z",
+  "updated_at": "2026-12-17T10:31:49Z",
+  "pushed_at": "2026-12-17T10:30:39Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 294,
+  "age_days": 295,
   "days_since_push": 0,
   "health_score": 67,
   "health_components": {
     "popularity": 89.8,
-    "momentum": 13.0,
+    "momentum": 12.3,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 59.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 78,
+    "stars_gained": 74,
     "days_span": 5,
-    "stars_per_day": 15.6,
-    "lifetime_stars_per_day": 105.29,
+    "stars_per_day": 14.8,
+    "lifetime_stars_per_day": 104.97,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "rohitg00/agentmemory",
-    "readme_chars": 116926,
+    "readme_chars": 118137,
     "capabilities": [
       "quota-management",
       "multi-agent-orchestration",
@@ -104,7 +104,7 @@
       "memory-context": 4,
       "skills-plugins": 3,
       "agent-runtime": 1,
-      "mcp-support": 72,
+      "mcp-support": 73,
       "security-isolation": 1,
       "self-hosted": 3,
       "team-collaboration": 1,
@@ -185,7 +185,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.231
+      "external_link_ratio": 0.229
     },
     "highlights": [
       "It uses the bearer secret and the Origin check of the REST API.",
@@ -201,10 +201,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:26:02+00:00",
+  "fetched_at": "2026-12-17T11:00:02+00:00",
   "categories": [
     "billing-2",
-    "mcp-notifications",
+    "gateways-sharing",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",

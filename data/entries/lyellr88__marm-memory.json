@@ -8,7 +8,7 @@
   "homepage": "https://lyellr88.github.io/marm-memory",
   "stars": 440,
   "forks": 93,
-  "open_issues": 18,
+  "open_issues": 19,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -35,24 +35,24 @@
   ],
   "created_at": "2025-06-10T06:36:49Z",
   "updated_at": "2026-12-16T02:40:42Z",
-  "pushed_at": "2026-12-03T04:04:30Z",
+  "pushed_at": "2026-12-16T19:42:30Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "MARM-main",
-  "age_days": 554,
-  "days_since_push": 13,
-  "health_score": 53,
+  "age_days": 555,
+  "days_since_push": 0,
+  "health_score": 54,
   "health_components": {
     "popularity": 52.9,
     "momentum": 0.0,
-    "maintenance": 92.0,
+    "maintenance": 100.0,
     "documentation": 82.0,
     "accessibility": 52.0
   },
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 9,
+    "days_span": 10,
     "stars_per_day": 0.0,
     "lifetime_stars_per_day": 0.79,
     "basis": "history",
@@ -196,10 +196,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:26:50+00:00",
+  "fetched_at": "2026-12-17T11:00:53+00:00",
   "categories": [
     "gateways-sharing",
-    "mcp-notifications",
+    "security",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",

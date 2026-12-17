@@ -39,7 +39,7 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 268,
+  "age_days": 269,
   "days_since_push": 20,
   "health_score": 55,
   "health_components": {
@@ -52,9 +52,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 380,
-    "days_span": 268,
-    "stars_per_day": 1.42,
-    "lifetime_stars_per_day": 1.42,
+    "days_span": 269,
+    "stars_per_day": 1.41,
+    "lifetime_stars_per_day": 1.41,
     "basis": "lifetime",
     "is_fast_riser": false
   },
@@ -173,9 +173,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:26:52+00:00",
+  "fetched_at": "2026-12-17T11:00:56+00:00",
   "categories": [
     "desktop-ui-2",
+    "gateways",
     "parallelism"
   ],
   "primary_category": "parallelism",

@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 380 |
-| Star velocity | 1.4/day (lifetime basis, 268d span) |
+| Star velocity | 1.4/day (lifetime basis, 269d span) |
 | Health score | 55/100 |
 | Documentation | 73/100 |
 | Tier | 🔹 Notable |

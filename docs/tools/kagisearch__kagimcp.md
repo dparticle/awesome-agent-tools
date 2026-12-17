@@ -12,16 +12,16 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 586 |
-| Star velocity | 0.4/day (history basis, 5d span) |
-| Health score | 48/100 |
+| Stars | 587 |
+| Star velocity | 0.6/day (history basis, 5d span) |
+| Health score | 46/100 |
 | Documentation | 35/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Python |
 | Created | 2024-12-13 |
-| Last push | 2026-12-08 (7 days ago) |
+| Last push | 2026-12-08 (8 days ago) |
 | Analyzed README | 7,685 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [nexu-io/open-design](https://github.com/nexu-io/open-design)** — Superseded by nexu-io/open-design: covers 100% of capabilities (4/4).
@@ -74,8 +74,8 @@ Score **35/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 55.4 |
-| momentum | 0.3 |
-| maintenance | 100.0 |
+| momentum | 0.5 |
+| maintenance | 92.0 |
 | documentation | 35.0 |
 | accessibility | 54.0 |
 

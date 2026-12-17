@@ -12,27 +12,23 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 493 |
-| Star velocity | 493.0/day (lifetime basis, 1d span) |
-| Health score | 77/100 |
+| Stars | 522 |
+| Star velocity | 261.0/day (lifetime basis, 2d span) |
+| Health score | 76/100 |
 | Documentation | 58/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Go |
 | Created | 2026-12-15 |
-| Last push | 2026-12-16 (0 days ago) |
-| Analyzed README | 39,298 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-17 (0 days ago) |
+| Analyzed README | 36,127 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
-### Model / provider routing
+### Session persistence
 
-> Onboarding or Settings → Model & Protocol:
-
-### API gateway / proxy
-
-> le / Stop / Quit), and persistent settings.json with sidecar restart.
+> ordinate mapping, mouse / keyboard / scroll / drag input, and URL/app launching.
 
 ### Agent runtime
 
@@ -42,21 +38,13 @@
 
 > Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi inside the same harness loop — same policy, journal and replay Computer-use voice for the screen MCP server for Claude C…
 
-### Security & isolation
-
-> the model receives the task, recent history and the latest frame.
-
 ### GUI / desktop app
 
-> The Go sidecar, native desktop bridges for Windows, Linux X11 and macOS, evaluation harness, Electron UI shell, push-to-talk voice input, managed local whisper.cpp speech-to-text, Live realtime mode with Qwen-Omni-Realt…
+> active-window frames and policy-gated tool calls.
 
 ### Notifications
 
 > e — one voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi in the same harness loop.
-
-### Voice input
-
-> The Go sidecar, native desktop bridges for Windows, Linux X11 and macOS, evaluation harness, Electron UI shell, push-to-talk voice input, managed local whisper.cpp speech-to-text, Live realtime mode with Qwen-Omni-Realt…
 
 ### Cross-agent support
 
@@ -64,18 +52,18 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 39/100)
+- **Difficulty:** 🟢 Easy (friction score 36/100)
 - **Out of the box:** no
-- **Non-programmer friendly:** yes
+- **Non-programmer friendly:** no
 - **Quickest install:** `npm install`
 
 **Signals that make it easy:** download a release binary, native installer / package
 
-**Signals that add work:** npm install/build, cmake build, go build
+**Signals that add work:** npm install/build, go build
 
-**Configuration required:** API key configuration, OAuth login flow
+**Configuration required:** API key configuration, OAuth login flow, server/reverse-proxy setup
 
-*Some setup. install via download a release binary, native installer / package; needs npm install/build, cmake build; configure API key configuration, OAuth login flow; GUI application*
+*Easy. install via download a release binary, native installer / package; needs npm install/build, go build; configure API key configuration, OAuth login flow; GUI application*
 
 ## Documentation quality
 
@@ -97,11 +85,11 @@ Score **58/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 53.9 |
+| popularity | 54.4 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 58.0 |
-| accessibility | 69.0 |
+| accessibility | 64.0 |
 
 ---
 

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 374 |
-| Star velocity | 1.5/day (lifetime basis, 246d span) |
+| Stars | 373 |
+| Star velocity | 1.5/day (lifetime basis, 247d span) |
 | Health score | 54/100 |
 | Documentation | 64/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Go |
 | Created | 2026-04-14 |
-| Last push | 2026-12-16 (0 days ago) |
+| Last push | 2026-12-16 (1 days ago) |
 | Analyzed README | 20,365 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [kivio-app/kivio](https://github.com/kivio-app/kivio)** — Superseded by kivio-app/kivio: covers 100% of capabilities (5/5).
@@ -76,7 +76,7 @@ Score **64/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 51.5 |
+| popularity | 51.4 |
 | momentum | 1.3 |
 | maintenance | 100.0 |
 | documentation | 64.0 |

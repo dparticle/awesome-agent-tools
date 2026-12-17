@@ -6,9 +6,9 @@
   "url": "https://github.com/davila7/claude-code-templates",
   "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
   "homepage": "https://www.aitmpl.com",
-  "stars": 35047,
+  "stars": 35076,
   "forks": 4392,
-  "open_issues": 828,
+  "open_issues": 822,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -24,27 +24,27 @@
     "registry"
   ],
   "created_at": "2025-07-04T01:26:26Z",
-  "updated_at": "2026-12-16T14:33:00Z",
-  "pushed_at": "2026-12-16T03:13:56Z",
+  "updated_at": "2026-12-17T10:44:45Z",
+  "pushed_at": "2026-12-17T06:45:50Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 530,
+  "age_days": 531,
   "days_since_push": 0,
-  "health_score": 67,
+  "health_score": 68,
   "health_components": {
     "popularity": 90.9,
-    "momentum": 12.8,
+    "momentum": 17.2,
     "maintenance": 100.0,
     "documentation": 62.0,
     "accessibility": 72.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 77,
+    "stars_gained": 103,
     "days_span": 5,
-    "stars_per_day": 15.4,
-    "lifetime_stars_per_day": 66.13,
+    "stars_per_day": 20.6,
+    "lifetime_stars_per_day": 66.06,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -138,11 +138,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:26:00+00:00",
+  "fetched_at": "2026-12-17T11:00:00+00:00",
   "categories": [
-    "desktop-ui",
-    "mcp-notifications",
-    "mobile"
+    "mobile",
+    "parallelism",
+    "security"
   ],
   "primary_category": "mobile",
   "lifecycle": {

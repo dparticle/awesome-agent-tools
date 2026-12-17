@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 32,564 |
-| Star velocity | 131.0/day (history basis, 5d span) |
-| Health score | 89/100 |
+| Stars | 32,638 |
+| Star velocity | 114.4/day (history basis, 5d span) |
+| Health score | 87/100 |
 | Documentation | 71/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-08-11 |
-| Last push | 2026-12-16 (0 days ago) |
-| Analyzed README | 36,290 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-17 (0 days ago) |
+| Analyzed README | 36,627 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -56,15 +56,15 @@
 
 ### GUI / desktop app
 
-> lso in the box:** streaming replies with tool-run activity chips · dictation from the
+> Also in the box: streaming replies with tool-run activity chips · dictation from the composer mic (on-device Apple speech recognition on macOS, Fish Audio speech-to-text on Windows and Linux, in the desktop app) · SupaM…
 
 ### Notifications
 
-> reply" and it sets the trigger up in that turn with
+> ly" and it sets the trigger up in that turn with
 
 ### Voice input
 
-> ophone transcription remains unchanged.
+> microphone transcription remains unchanged.
 
 ### Cross-agent support
 
@@ -106,7 +106,7 @@ Score **71/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 90.3 |
-| momentum | 100.0 |
+| momentum | 95.3 |
 | maintenance | 100.0 |
 | documentation | 71.0 |
 | accessibility | 66.0 |

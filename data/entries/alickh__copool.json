@@ -18,13 +18,13 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 279,
-  "days_since_push": 90,
-  "health_score": 42,
+  "age_days": 280,
+  "days_since_push": 91,
+  "health_score": 37,
   "health_components": {
     "popularity": 50.2,
     "momentum": 0.0,
-    "maintenance": 78.0,
+    "maintenance": 55.0,
     "documentation": 31.0,
     "accessibility": 59.0
   },
@@ -118,22 +118,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:26:57+00:00",
+  "fetched_at": "2026-12-17T11:01:00+00:00",
   "categories": [
     "billing"
   ],
   "primary_category": "billing",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by jlcodes99/cockpit-tools: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 jlcodes99/cockpit-tools 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "jlcodes99/cockpit-tools",
+    "note_en": "Superseded by WhiteBr1ck/agy-powertools: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 WhiteBr1ck/agy-powertools 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "WhiteBr1ck/agy-powertools",
     "challenger": "",
     "supersede": {
       "incumbent": "alickh/copool",
-      "challenger": "jlcodes99/cockpit-tools",
+      "challenger": "whitebr1ck/agy-powertools",
       "incumbent_name": "AlickH/Copool",
-      "challenger_name": "jlcodes99/cockpit-tools",
+      "challenger_name": "WhiteBr1ck/agy-powertools",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -144,14 +144,14 @@
         "multi-account-switching",
         "quota-management"
       ],
-      "star_ratio": 67.609,
-      "momentum_ratio": 1660.0,
+      "star_ratio": 20.969,
+      "momentum_ratio": 4501.4,
       "setup_delta": -9,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "67.61x the stars (21,770 vs 322)",
-        "1660.00x the star velocity (83.0/day vs 0.0/day)",
+        "20.97x the stars (6,752 vs 322)",
+        "4501.40x the star velocity (225.1/day vs 0.0/day)",
         "no harder to set up (32 vs 41 friction)"
       ],
       "reasons_zh": [],
@@ -163,7 +163,7 @@
           "quota-management"
         ],
         "challenger_capabilities": [
-          "api-gateway",
+          "agent-runtime",
           "auto-failover",
           "billing-metering",
           "cross-agent-support",
@@ -173,17 +173,14 @@
           "multi-account-switching",
           "multi-agent-orchestration",
           "notifications",
-          "parallel-execution",
-          "provider-aggregation",
+          "quota-distribution",
           "quota-management",
           "security-isolation",
-          "session-persistence",
           "usage-analytics",
-          "voice-input",
           "worktree-isolation"
         ],
-        "incumbent_health": 42,
-        "challenger_health": 80,
+        "incumbent_health": 37,
+        "challenger_health": 84,
         "incumbent_setup_score": 41,
         "challenger_setup_score": 32
       }

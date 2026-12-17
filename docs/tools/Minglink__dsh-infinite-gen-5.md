@@ -12,39 +12,39 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,016 |
-| Star velocity | 9.4/day (history basis, 5d span) |
-| Health score | 65/100 |
+| Stars | 5,065 |
+| Star velocity | 17.0/day (history basis, 5d span) |
+| Health score | 67/100 |
 | Documentation | 67/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | NOASSERTION |
 | Language | JavaScript |
 | Created | 2026-08-15 |
-| Last push | 2026-12-15 (0 days ago) |
-| Analyzed README | 33,445 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-16 (0 days ago) |
+| Analyzed README | 33,772 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Quota & usage management
 
-> ）；Electron UI/IPC 或多进程链可直接用 ig5appobserve 采集真实进程血缘与输出。
+> Electron UI/IPC 或多进程链可直接用 ig5appobserve 采集真实进程血缘与输出。
 
 ### Mobile access
 
 ### Multi-agent orchestration
 
-> ude Code / OpenAI Codex / DSH）
+> 截中指令断点）；Electron UI/IPC 或多进程链可直接用 ig5appobserve 采集真实进程血缘与输出。
 
 ### Workspace isolation
 
 ### API gateway / proxy
 
-> /汇编联动（Split ASM）、ImHex 风格多进制字节检视器、节段熵光谱条（Entropy Ribbon）与 Unpack Studio 交互面板
+> 栏伪代码/汇编联动（Split ASM）、ImHex 风格多进制字节检视器、节段熵光谱条（Entropy Ribbon）与 Unpack Studio 交互面板
 
 ### Quota sharing / splitting
 
-> SHA-256 哈希清单，让 AI 驱动的逆向操作在授权范围内可审计、可控、可回溯——这是 IG5 与"裸工具包"类插件的核心差异。
+> ive、ToolsService.getAll 与 sessionProjections.getProjections。
 
 ### Session persistence
 
@@ -54,13 +54,15 @@
 
 ### Security & isolation
 
-> 自包含 — v1.4.0 压缩包仅约 413 MB（较 v1.3.0 瘦身超 60%），依然完整内置 Ghidra/JDK/Python 与 x64dbg/bridge 及许可清单；解压后双击 install.bat（或执行 & .\plugin\install.ps1）即可自动完成校验、注册与宿主重启，全程不需要商业 IDA。
+> 压缩包仅约 **413 MB**（较 v1.3.0 瘦身超 60%），依然完整内置 Ghidra/JDK/Python 与 x64dbg/bridge 及许可清单；解压后**双击 install.bat**（或执行 & .\plugin\install.ps1）即可自动完成校验、注册与宿主重启，全程不需要商业 IDA。
 
 ### GUI / desktop app
 
-> 向边看界面”的 Pro RE IDE 体验 — 5 阶段 AI 实时进度中心、毫秒级执行轨迹终端、双栏 C 伪代码 + 彩色 x64 汇编 / SVG CFG 控制流图、ImHex 检视与 Antigravity Frost 冰晶毛玻璃主题。
+> 的 Pro RE IDE 体验** — 5 阶段 AI 实时进度中心、毫秒级执行轨迹终端、双栏 C 伪代码 + 彩色 x64 汇编 / SVG CFG 控制流图、ImHex 检视与 Antigravity Frost 冰晶毛玻璃主题。
 
 ### Notifications
+
+> **Claude Code** 原生插件目录（.claude-plugin/plugin.json + .mcp.json）或全局 ~/.claude.json 仓库根目录开箱直载；完整支持 MCP 2025-06-18 / 2025-03-26 / 2024-11-05 协议与 NDJSON / Content-Length 双帧格式；Core 8 ↔ Full 44 切换自动触发 notifications/tools/listc…
 
 ### Cross-agent support
 
@@ -99,8 +101,8 @@ Score **67/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 74.0 |
-| momentum | 7.8 |
+| popularity | 74.1 |
+| momentum | 14.2 |
 | maintenance | 100.0 |
 | documentation | 67.0 |
 | accessibility | 100.0 |

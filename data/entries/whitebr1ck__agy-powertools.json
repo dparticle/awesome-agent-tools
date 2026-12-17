@@ -1,0 +1,182 @@
+{
+  "schema": 1,
+  "full_name": "WhiteBr1ck/agy-powertools",
+  "name": "agy-powertools",
+  "owner": "WhiteBr1ck",
+  "url": "https://github.com/WhiteBr1ck/agy-powertools",
+  "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+  "homepage": "",
+  "stars": 6752,
+  "forks": 381,
+  "open_issues": 33,
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "antigravity",
+    "antigravity-plugin",
+    "codex",
+    "telemetry",
+    "ui-enhancement"
+  ],
+  "created_at": "2026-11-16T21:35:31Z",
+  "updated_at": "2026-12-17T10:51:51Z",
+  "pushed_at": "2026-12-17T10:45:08Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 30,
+  "days_since_push": 0,
+  "health_score": 84,
+  "health_components": {
+    "popularity": 76.6,
+    "momentum": 100.0,
+    "maintenance": 100.0,
+    "documentation": 56.0,
+    "accessibility": 76.0
+  },
+  "tier": "flagship",
+  "momentum": {
+    "stars_gained": 6752,
+    "days_span": 30,
+    "stars_per_day": 225.07,
+    "lifetime_stars_per_day": 225.07,
+    "basis": "lifetime",
+    "is_fast_riser": true
+  },
+  "analysis": {
+    "full_name": "WhiteBr1ck/agy-powertools",
+    "readme_chars": 23324,
+    "capabilities": [
+      "multi-account-switching",
+      "quota-management",
+      "auto-failover",
+      "multi-agent-orchestration",
+      "worktree-isolation",
+      "model-routing",
+      "quota-distribution",
+      "billing-metering",
+      "usage-analytics",
+      "agent-runtime",
+      "mcp-support",
+      "security-isolation",
+      "gui-desktop",
+      "notifications",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "multi-account-switching": "CSS；扩展原生搜索以匹配历史对话正文、代码块和终端命令；右侧概览解析任务步骤、展示进度条、子智能体状态与当前额度，并在后台会话完成时显示任务栏未读计数。",
+      "quota-management": "ertools 管理页（也可从标题栏快捷浮窗打开），汇总桌面端与 agy CLI 用量，支持 16 种显示币种实时汇率与中文 万/亿 单位；可选通过共享目录或 SSH 汇总多台设备的统计数据，不同步聊天正文。",
+      "auto-failover": "），顶部可选显示当前项目与 Git 分支栏（Beta）。",
+      "multi-agent-orchestration": "夹中显示」无法通过 Windows 资源管理器打开对应目录的问题 (#650)",
+      "worktree-isolation": "",
+      "model-routing": "配置 HTTP 或 SOCKS5 代理（无需全局 TUN），支持自动检测本机代理、连通性测试以及 Windows 桌面直启快捷方式。",
+      "quota-distribution": "",
+      "billing-metering": "配置项 默认值 说明 --- --- --- 动画帧率 (Beta) 跟随屏幕 macOS 端可选 15 / 24 / 30 / 45 / 60 FPS 上限以控制状态动效与 3D 小球帧率 工作时输入框流光 关闭 工作时沿输入框边框显示流光，支持 6 套配色与速度调节 输入框额度光环 关闭 沿输入框外框显示当前模型剩余额度，可选周期与配色风格 侧栏运行中会话流光 关闭 运行中侧栏会话显示扫光或脉冲边框，等待审批时切换琥珀色 侧栏标题…",
+      "usage-analytics": "ệt、Português (BR)、Türkçe 与 ไทย，覆盖侧栏、菜单、弹窗、设置与 Swarm 面板，不改动聊天正文与代码块；支持本地 custom-i18n.json 自定义词典热重载。",
+      "agent-runtime": "rcueid77，Releases）：Windows x64 托盘助手，按需将最小化的 Antigravity 窗口隐藏到系统托盘并一键恢复原窗口。",
+      "mcp-support": "托盘助手，按需将最小化的 Antigravity 窗口隐藏到系统托盘并一键恢复原窗口。",
+      "security-isolation": "跟随屏幕 macOS 端可选 15 / 24 / 30 / 45 / 60 FPS 上限以控制状态动效与 3D 小球帧率",
+      "gui-desktop": "arm 面板，不改动聊天正文与代码块；支持本地 custom-i18n.json 自定义词典热重载。",
+      "notifications": "请帮我安装 Agy Powertools：https://github.com/WhiteBr1ck/agy-powertools 。",
+      "cross-agent-support": "Mentions Claude Code, Codex, Gemini CLI, OpenCode"
+    },
+    "capability_hits": {
+      "multi-account-switching": 7,
+      "quota-management": 23,
+      "auto-failover": 1,
+      "multi-agent-orchestration": 7,
+      "worktree-isolation": 1,
+      "model-routing": 6,
+      "quota-distribution": 1,
+      "billing-metering": 1,
+      "usage-analytics": 5,
+      "agent-runtime": 1,
+      "mcp-support": 7,
+      "security-isolation": 1,
+      "gui-desktop": 3,
+      "notifications": 1,
+      "cross-agent-support": 4
+    },
+    "friction": {
+      "level": "low",
+      "score": 32,
+      "out_of_the_box": false,
+      "non_programmer_friendly": true,
+      "easy_signals": [],
+      "hard_signals": [
+        "npm install/build"
+      ],
+      "config_signals": [],
+      "friendliness_signals": [
+        "GUI application"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "note_en": "Easy. needs npm install/build; GUI application",
+      "note_zh": "较易上手。需要 npm install/build；GUI application"
+    },
+    "doc_score": 56,
+    "doc_signals": [
+      "contains code blocks",
+      "has section headings",
+      "documents installation",
+      "documents configuration",
+      "has troubleshooting/FAQ",
+      "mentions licensing",
+      "has a table of contents",
+      "has a Chinese translation",
+      "documents changes",
+      "long, detailed README"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Gemini CLI",
+      "OpenCode"
+    ],
+    "summary_en": "13 种界面语言：支持简体中文、繁體中文、English、Français、日本語、한국어、Deutsch、Español、Русский、Tiếng Việt、Português (BR)、Türkçe 与 ไทย，覆盖侧栏、菜单、弹窗、设置与 Swarm 面板，不改动聊天正文与代码块；支持本地 custom-i18n.json 自定义词典热重载。",
+    "summary_zh": "",
+    "install_hint": "",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 1,
+      "signals": [
+        "Chinese: directory framing"
+      ],
+      "external_link_ratio": 0.643
+    },
+    "highlights": [
+      "v2.20.0-beta.16 - beta.19：新增单会话上下文切换（#417）、伴生子智能体适配器协议（#406）、Orca ACP 来源（PR #413）、模型统计路由变体对照（#392、PR #402）与意图预测行内刷新按钮（PR #404）；加固 Windows 更新器与免 TUN 代理（#399、PR #418），优化侧栏样式、SSH 流量与原生分支菜单 13…",
+      "v2.20.0-beta.14：默认关闭阶段汇报、并行检索与上下文目标上限（不影响老用户配置）；新增本机 Claude Code CLI 子智能体（PR #372）、输入框 Git 分支栏（PR #380）、T3 Code ACP 用量统计（PR #335）、离线额度快照与消耗曲线（#375）、伴生扩展目录、复制路径与导出 Markdown；补齐 Antigravity v2…",
+      "v2.20.0-beta.13：新增 WebDAV 第一阶段非敏感配置同步（基于 PR #331）、统一多列模型与思考级别选择器、可选安全预检用量统计（#332）、自定义标题翻译提示词（PR #329）与首页问候语 13 语本地化（PR #333）；适配 Antigravity v2.38.0 侧栏结构并新增 Sidecar 恢复按钮（#338、#341、#351、#360）。",
+      "v2.20.0-beta.22 - beta.23：适配 Antigravity 2.39.0 兼容与额度同步；补齐 v2.38+ 起始页 13 语翻译（#443）；新增隐藏输入框语音模式按钮开关（#447）；修复新建置顶会话标题未自动翻译（#420、#449）。"
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "rising",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-17T10:59:38+00:00",
+  "categories": [
+    "billing",
+    "desktop-ui-2",
+    "providers-2"
+  ],
+  "primary_category": "billing",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

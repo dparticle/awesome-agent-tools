@@ -8,7 +8,7 @@
   "homepage": "https://www.aidevops.sh",
   "stars": 488,
   "forks": 84,
-  "open_issues": 7,
+  "open_issues": 8,
   "language": "Shell",
   "license": "MIT",
   "topics": [
@@ -34,35 +34,36 @@
   ],
   "created_at": "2025-11-09T05:15:11Z",
   "updated_at": "2026-12-14T13:24:24Z",
-  "pushed_at": "2026-12-16T14:33:59Z",
+  "pushed_at": "2026-12-17T10:06:25Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 402,
+  "age_days": 403,
   "days_since_push": 0,
-  "health_score": 55,
+  "health_score": 54,
   "health_components": {
     "popularity": 53.8,
-    "momentum": 0.7,
+    "momentum": 0.5,
     "maintenance": 100.0,
     "documentation": 76.0,
-    "accessibility": 61.0
+    "accessibility": 54.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 4,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 0.8,
+    "stars_per_day": 0.6,
     "lifetime_stars_per_day": 1.21,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "marcusquinn/aidevops",
-    "readme_chars": 46136,
+    "readme_chars": 54380,
     "capabilities": [
       "multi-account-switching",
       "multi-agent-orchestration",
+      "parallel-execution",
       "worktree-isolation",
       "model-routing",
       "billing-metering",
@@ -70,44 +71,40 @@
       "skills-plugins",
       "mcp-support",
       "security-isolation",
-      "team-collaboration",
-      "gui-desktop",
       "voice-input",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "multi-account-switching": "ing, ecommerce, WordPress (including Rank Math SEO MCP), documents, OCR, browser automation, and creative applications.",
-      "multi-agent-orchestration": "AI DevOps — 17 main agents, 2,250+ sub agents, 2,210+ helper scripts, and 110+ slash commands",
-      "worktree-isolation": "s, rerun with --apply in an attached",
-      "model-routing": "e PRs, dispatches workers, diagnoses failures, and recovers stalled or orphaned activity within API and resource budgets.",
-      "billing-metering": "y sources: user guide, domain index, architecture, configuration",
-      "memory-context": "ed execution surfaces, not the sole",
-      "skills-plugins": "paths, issue authority, signatures, and exact-head merge evidence.",
-      "mcp-support": "logs record security-relevant operations without credential values.",
-      "security-isolation": "e scanned before activation; high-severity findings block normal installation.",
-      "team-collaboration": "content, outreach, and operational checks into scheduled, evidence-bearing workflows.",
-      "gui-desktop": "and platform requirements. The framework is developed primarily on macOS and includes Linux support for documented workflows.",
-      "voice-input": "skills, private agent sources, MCPs, API helpers, OpenAPI exploration, and project bundles",
-      "cross-agent-support": "Mentions Claude Code, Codex, OpenCode"
+      "multi-account-switching": "describe what you want in plain English — no specialist selection needed:",
+      "multi-agent-orchestration": "AI DevOps — 17 main agents, 2,350+ sub agents, 3,150+ helper scripts, and 110+ slash commands",
+      "parallel-execution": "offs; deterministic hooks and helpers enforce worktree isolation, exact-head CI, secret hygiene, and signed releases",
+      "worktree-isolation": "rovider-neutral simple, standard, and thinking tiers",
+      "model-routing": "",
+      "billing-metering": "cles, failing checks, review traps, and repeated friction, then",
+      "memory-context": "urf), Gemini CLI, and 10+ runtimes",
+      "skills-plugins": "g, compositing, grading, animation, source projects, and verified delivery",
+      "mcp-support": "aidevops brings DevOps discipline,",
+      "security-isolation": "",
+      "voice-input": "ption Native providers and authorized extraction first, cost-gated GetAnyAPI fallback, and local-first transcription (python3 .agents/scripts/youtube-transcript.py VIDEOID tries captions then local speech-to-text, with…",
+      "cross-agent-support": "Mentions Aider, Amp, Claude Code, Codex"
     },
     "capability_hits": {
-      "multi-account-switching": 1,
-      "multi-agent-orchestration": 5,
+      "multi-account-switching": 3,
+      "multi-agent-orchestration": 3,
+      "parallel-execution": 1,
       "worktree-isolation": 6,
-      "model-routing": 4,
-      "billing-metering": 2,
+      "model-routing": 2,
+      "billing-metering": 3,
       "memory-context": 1,
-      "skills-plugins": 1,
+      "skills-plugins": 2,
       "mcp-support": 5,
       "security-isolation": 1,
-      "team-collaboration": 1,
-      "gui-desktop": 1,
       "voice-input": 1,
-      "cross-agent-support": 3
+      "cross-agent-support": 10
     },
     "friction": {
       "level": "moderate",
-      "score": 39,
+      "score": 46,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
@@ -122,24 +119,19 @@
       "config_signals": [
         "environment variables",
         "OAuth login flow",
-        "sign-in required",
         "database migration",
         "server/reverse-proxy setup",
         "process manager"
       ],
-      "friendliness_signals": [
-        "GUI application"
-      ],
+      "friendliness_signals": [],
       "platforms": [
         "macOS",
         "Windows",
         "Linux",
-        "iOS",
-        "Android",
         "Web"
       ],
-      "note_en": "Some setup. install via Homebrew install, global npm install; needs git clone (build from source), npm install/build; configure environment variables, OAuth login flow; GUI application",
-      "note_zh": "需要一些配置。可通过 Homebrew install、global npm install 安装；需要 git clone (build from source)、npm install/build；需配置 environment variables、OAuth login flow；GUI application"
+      "note_en": "Some setup. install via Homebrew install, global npm install; needs git clone (build from source), npm install/build; configure environment variables, OAuth login flow",
+      "note_zh": "需要一些配置。可通过 Homebrew install、global npm install 安装；需要 git clone (build from source)、npm install/build；需配置 environment variables、OAuth login flow"
     },
     "doc_score": 76,
     "doc_signals": [
@@ -160,23 +152,28 @@
     "agents": [
       "Claude Code",
       "Codex",
-      "OpenCode"
+      "Gemini CLI",
+      "OpenCode",
+      "Cursor",
+      "Aider",
+      "Qwen Code",
+      "Droid"
     ],
-    "summary_en": "aidevops.sh is an OpenCode plugin and AI DevOps framework for carrying work from intent to a verified outcome.",
+    "summary_en": "aidevops.sh is a free, open-source AI DevOps framework and multi-harness operating layer — shipping a native OpenCode plugin alongside first-class integrations for Google Antigravity, Claude Code, Codex CLI, Grok Build (formerly Cursor), G…",
     "summary_zh": "",
-    "install_hint": "brew install marcusquinn/tap/aidevops && aidevops update   # macOS (Homebrew)",
+    "install_hint": "brew install marcusquinn/tap/aidevops && aidevops update",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.303
+      "external_link_ratio": 0.294
     },
     "highlights": [
-      "Upgrading from OpenCode 1.x to OpenCode 2.x (default runtime):",
-      "2,060+ production helpers and supporting modules, excluding tests",
-      "Design: Google DESIGN.md conventions, brand identity, visual concepts, distinctive UI, component guidance, previews, and accessibility verification.",
-      "Workers run issue-scoped tasks in isolated worktrees with scoped authority, model routing, runtime limits, and traceable Git outcomes."
+      "OpenCode 1.x to 2.x runtime and rollback:",
+      "Workers run issue-scoped tasks in isolated worktrees with scoped authority,",
+      "Credentials live in aidevops secret (gopass or 600-mode private config),",
+      "When auto-update pauses for the source-access broker (deploy_refused / exit 78):"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -187,11 +184,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:26:46+00:00",
+  "fetched_at": "2026-12-17T11:00:49+00:00",
   "categories": [
     "billing",
-    "parallelism",
-    "sessions-memory"
+    "desktop-ui",
+    "parallelism"
   ],
   "primary_category": "parallelism",
   "lifecycle": {

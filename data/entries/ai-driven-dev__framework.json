@@ -7,8 +7,8 @@
   "description": "Marketplace Framework AI-Driven Dev : Context Engineering, Plugins, Agents, Skills, Hooks, Templates, SDLC",
   "homepage": "https://www.ai-driven-development.org",
   "stars": 609,
-  "forks": 68,
-  "open_issues": 107,
+  "forks": 67,
+  "open_issues": 108,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -29,11 +29,11 @@
   ],
   "created_at": "2026-02-06T20:59:32Z",
   "updated_at": "2026-12-15T18:48:46Z",
-  "pushed_at": "2026-12-15T21:09:59Z",
+  "pushed_at": "2026-12-17T10:41:40Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 312,
+  "age_days": 313,
   "days_since_push": 0,
   "health_score": 57,
   "health_components": {
@@ -129,7 +129,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:26:38+00:00",
+  "fetched_at": "2026-12-17T11:00:40+00:00",
   "categories": [
     "desktop-ui",
     "sessions-memory"

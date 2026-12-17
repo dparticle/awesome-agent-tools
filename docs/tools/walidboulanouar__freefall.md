@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 15,200 |
-| Star velocity | 15200.0/day (lifetime basis, 1d span) |
-| Health score | 84/100 |
+| Stars | 22,536 |
+| Star velocity | 11268.0/day (lifetime basis, 2d span) |
+| Health score | 85/100 |
 | Documentation | 61/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-12-15 |
-| Last push | 2026-12-16 (0 days ago) |
-| Analyzed README | 43,192 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-17 (0 days ago) |
+| Analyzed README | 50,201 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -35,6 +35,10 @@
 > 9.5, commit d1be6fde11ac6e0407606b4e42fe72d34add8037):
 
 ### API gateway / proxy
+
+### Agent runtime
+
+> ans steps on your real screen and shows where it would act, and clicks nothing.
 
 ### MCP support
 
@@ -91,7 +95,7 @@ Score **61/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 83.6 |
+| popularity | 87.1 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 61.0 |

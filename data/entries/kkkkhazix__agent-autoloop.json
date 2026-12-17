@@ -6,9 +6,9 @@
   "url": "https://github.com/KKKKhazix/agent-autoloop",
   "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
   "homepage": "",
-  "stars": 7459,
-  "forks": 1359,
-  "open_issues": 15,
+  "stars": 7491,
+  "forks": 1362,
+  "open_issues": 4,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -25,33 +25,33 @@
     "workflow"
   ],
   "created_at": "2026-11-03T08:02:11Z",
-  "updated_at": "2026-12-16T14:39:08Z",
-  "pushed_at": "2026-12-16T02:31:29Z",
+  "updated_at": "2026-12-17T09:23:04Z",
+  "pushed_at": "2026-12-17T02:07:32Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 43,
+  "age_days": 44,
   "days_since_push": 0,
-  "health_score": 63,
+  "health_score": 64,
   "health_components": {
     "popularity": 77.5,
-    "momentum": 18.5,
+    "momentum": 20.8,
     "maintenance": 100.0,
     "documentation": 59.0,
     "accessibility": 66.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 111,
+    "stars_gained": 125,
     "days_span": 5,
-    "stars_per_day": 22.2,
-    "lifetime_stars_per_day": 173.47,
+    "stars_per_day": 25.0,
+    "lifetime_stars_per_day": 170.25,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "KKKKhazix/agent-autoloop",
-    "readme_chars": 12069,
+    "readme_chars": 12391,
     "capabilities": [
       "quota-management",
       "api-gateway",
@@ -133,7 +133,7 @@
       "signals": [
         "Chinese: directory framing"
       ],
-      "external_link_ratio": 0.911
+      "external_link_ratio": 0.888
     },
     "highlights": [
       "一台电脑、一条命令就能跑。 装在你的 Windows、Mac 或 Linux 上，不用买云服务器，也不用开放公网端口。",
@@ -150,10 +150,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:25:41+00:00",
+  "fetched_at": "2026-12-17T10:59:37+00:00",
   "categories": [
     "billing",
-    "mcp-notifications"
+    "gateways",
+    "gateways-sharing"
   ],
   "primary_category": "billing",
   "lifecycle": {
@@ -180,14 +181,14 @@
         "session-persistence",
         "usage-analytics"
       ],
-      "star_ratio": 2.919,
-      "momentum_ratio": 3.739,
+      "star_ratio": 2.917,
+      "momentum_ratio": 3.448,
       "setup_delta": -2,
-      "dominance": 0.958,
+      "dominance": 0.947,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "2.92x the stars (21,770 vs 7,459)",
-        "3.74x the star velocity (83.0/day vs 22.2/day)",
+        "2.92x the stars (21,850 vs 7,491)",
+        "3.45x the star velocity (86.2/day vs 25.0/day)",
         "no harder to set up (32 vs 34 friction)"
       ],
       "reasons_zh": [],
@@ -221,7 +222,7 @@
           "voice-input",
           "worktree-isolation"
         ],
-        "incumbent_health": 63,
+        "incumbent_health": 64,
         "challenger_health": 80,
         "incumbent_setup_score": 34,
         "challenger_setup_score": 32

@@ -25,7 +25,7 @@
   "is_fork": false,
   "default_branch": "main",
   "age_days": 74,
-  "days_since_push": 57,
+  "days_since_push": 58,
   "health_score": 45,
   "health_components": {
     "popularity": 59.8,
@@ -138,7 +138,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:26:29+00:00",
+  "fetched_at": "2026-12-17T11:00:30+00:00",
   "categories": [
     "billing",
     "billing-2"

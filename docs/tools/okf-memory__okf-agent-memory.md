@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 896 |
-| Star velocity | 1.6/day (history basis, 5d span) |
+| Stars | 897 |
+| Star velocity | 1.4/day (history basis, 5d span) |
 | Health score | 55/100 |
 | Documentation | 70/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Go |
 | Created | 2026-09-05 |
-| Last push | 2026-12-10 (5 days ago) |
+| Last push | 2026-12-10 (6 days ago) |
 | Analyzed README | 21,493 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory)** — Superseded by rohitg00/agentmemory: covers 100% of capabilities (5/5).
@@ -78,8 +78,8 @@ Score **70/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 59.0 |
-| momentum | 1.3 |
+| popularity | 59.1 |
+| momentum | 1.2 |
 | maintenance | 100.0 |
 | documentation | 70.0 |
 | accessibility | 55.0 |

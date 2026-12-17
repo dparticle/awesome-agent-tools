@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "full_name": "open-kitty/spec-kitty",
+  "name": "spec-kitty",
+  "owner": "open-kitty",
+  "url": "https://github.com/open-kitty/spec-kitty",
+  "description": "Open-source CLI for spec-driven development with AI coding agents. Keeps specs, plans, work packages, reviews and merge decisions in your Git repository and runs agents in parallel in isolated worktrees. Works with Claude Code, Codex, Cursor, Gemini, Copilot, Windsurf, OpenCode and more. The operational core of Open Kitty.",
+  "homepage": "https://open-kitty.github.io/spec-kitty/",
+  "stars": 1785,
+  "forks": 210,
+  "open_issues": 983,
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "agent-factory",
+    "agentic-coding",
+    "ai-agents",
+    "ai-coding-workflow",
+    "ai-progress-tracking",
+    "ai-workflow",
+    "claude-code",
+    "code-workflow",
+    "coding-agent-orchestration",
+    "collaboration",
+    "cursor-agent",
+    "gemini-cli",
+    "github-copilot",
+    "governance",
+    "kanban-workflow",
+    "spec-driven-development",
+    "spec-workflow-automation",
+    "structured-development",
+    "vibe-coding",
+    "windsurf"
+  ],
+  "created_at": "2025-10-09T12:29:47Z",
+  "updated_at": "2026-12-17T01:59:59Z",
+  "pushed_at": "2026-12-17T09:43:37Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 433,
+  "days_since_push": 0,
+  "health_score": 59,
+  "health_components": {
+    "popularity": 65.0,
+    "momentum": 3.4,
+    "maintenance": 100.0,
+    "documentation": 65.0,
+    "accessibility": 78.0
+  },
+  "tier": "notable",
+  "momentum": {
+    "stars_gained": 1785,
+    "days_span": 433,
+    "stars_per_day": 4.12,
+    "lifetime_stars_per_day": 4.12,
+    "basis": "lifetime",
+    "is_fast_riser": false
+  },
+  "analysis": {
+    "full_name": "open-kitty/spec-kitty",
+    "readme_chars": 11936,
+    "capabilities": [
+      "multi-agent-orchestration",
+      "parallel-execution",
+      "worktree-isolation",
+      "skills-plugins",
+      "agent-runtime",
+      "security-isolation",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "multi-agent-orchestration": "",
+      "parallel-execution": "ents aligned Repository-native mission artifacts under kitty-specs/",
+      "worktree-isolation": "Windsurf, OpenCode, and other AI coding agents.",
+      "skills-plugins": ". Spec Kitty is released on GitHub Releases and installed through the release index https://open-kitty.github.io/spec-kitty/simple/, not PyPI: versions after 4.0.0rc8 are not published to PyPI. Every install command pas…",
+      "agent-runtime": "turning product intent into a repo-native AI coding workflow:",
+      "security-isolation": "eliberately not a lights-out black box by default.",
+      "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Cursor"
+    },
+    "capability_hits": {
+      "multi-agent-orchestration": 3,
+      "parallel-execution": 1,
+      "worktree-isolation": 5,
+      "skills-plugins": 2,
+      "agent-runtime": 6,
+      "security-isolation": 1,
+      "cross-agent-support": 5
+    },
+    "friction": {
+      "level": "low",
+      "score": 22,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
+      "easy_signals": [
+        "pip install",
+        "native installer / package"
+      ],
+      "hard_signals": [
+        "git clone (build from source)"
+      ],
+      "config_signals": [
+        "config.json/yaml/toml"
+      ],
+      "friendliness_signals": [],
+      "platforms": [
+        "Linux"
+      ],
+      "note_en": "Easy. install via pip install, native installer / package; needs git clone (build from source); configure config.json/yaml/toml",
+      "note_zh": "较易上手。可通过 pip install、native installer / package 安装；需要 git clone (build from source)；需配置 config.json/yaml/toml"
+    },
+    "doc_score": 65,
+    "doc_signals": [
+      "contains code blocks",
+      "contains screenshots/diagrams",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "documents configuration",
+      "has troubleshooting/FAQ",
+      "has contribution guidance",
+      "mentions licensing",
+      "documents changes",
+      "explains architecture"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "OpenCode",
+      "Cursor",
+      "Copilot",
+      "Droid"
+    ],
+    "summary_en": "Spec Kitty is an open-source CLI for turning product intent into a repo-native AI coding workflow:",
+    "summary_zh": "",
+    "install_hint": "pipx install --pip-args=\"--pre --extra-index-url https://open-kitty.github.io/spec-kitty/simple/\" spec-kitty-…",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.67
+    },
+    "highlights": [],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-17T11:00:18+00:00",
+  "categories": [
+    "desktop-ui",
+    "parallelism"
+  ],
+  "primary_category": "parallelism",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

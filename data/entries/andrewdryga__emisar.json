@@ -30,11 +30,11 @@
   ],
   "created_at": "2026-05-19T01:21:19Z",
   "updated_at": "2026-12-14T13:18:01Z",
-  "pushed_at": "2026-12-16T05:55:00Z",
+  "pushed_at": "2026-12-16T22:41:54Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 211,
+  "age_days": 212,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
@@ -47,9 +47,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 14,
-    "days_span": 28,
-    "stars_per_day": 0.5,
-    "lifetime_stars_per_day": 2.23,
+    "days_span": 29,
+    "stars_per_day": 0.48,
+    "lifetime_stars_per_day": 2.22,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -140,11 +140,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:26:47+00:00",
+  "fetched_at": "2026-12-17T11:00:50+00:00",
   "categories": [
-    "mcp-notifications"
+    "security"
   ],
-  "primary_category": "mcp-notifications",
+  "primary_category": "security",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,293 |
-| Star velocity | 14.0/day (history basis, 5d span) |
-| Health score | 58/100 |
-| Documentation | 61/100 |
+| Stars | 1,309 |
+| Star velocity | 15.2/day (history basis, 5d span) |
+| Health score | 59/100 |
+| Documentation | 64/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
-| License | Apache-2.0 |
+| License | AGPL-3.0 |
 | Language | TypeScript |
 | Created | 2026-09-25 |
-| Last push | 2026-12-16 (0 days ago) |
-| Analyzed README | 18,908 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-17 (0 days ago) |
+| Analyzed README | 19,104 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -78,7 +78,7 @@
 
 ## Documentation quality
 
-Score **61/100**, based on these detected signals:
+Score **64/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -87,6 +87,7 @@ Score **61/100**, based on these detected signals:
 - documents configuration
 - has troubleshooting/FAQ
 - has contribution guidance
+- mentions licensing
 - has a table of contents
 - has a Chinese translation
 - explains architecture
@@ -95,10 +96,10 @@ Score **61/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 62.2 |
-| momentum | 11.7 |
+| popularity | 62.3 |
+| momentum | 12.7 |
 | maintenance | 100.0 |
-| documentation | 61.0 |
+| documentation | 64.0 |
 | accessibility | 66.0 |
 
 ---

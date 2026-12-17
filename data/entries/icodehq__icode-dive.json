@@ -6,8 +6,8 @@
   "url": "https://github.com/icodehq/icode-dive",
   "description": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
   "homepage": "https://icodehq.github.io/icode-dive/",
-  "stars": 493,
-  "forks": 16,
+  "stars": 522,
+  "forks": 20,
   "open_issues": 2,
   "language": "Go",
   "license": "Apache-2.0",
@@ -34,83 +34,74 @@
     "windows"
   ],
   "created_at": "2026-12-15T07:17:07Z",
-  "updated_at": "2026-12-16T15:12:07Z",
-  "pushed_at": "2026-12-16T15:12:21Z",
+  "updated_at": "2026-12-17T08:38:24Z",
+  "pushed_at": "2026-12-17T09:14:17Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 1,
+  "age_days": 2,
   "days_since_push": 0,
-  "health_score": 77,
+  "health_score": 76,
   "health_components": {
-    "popularity": 53.9,
+    "popularity": 54.4,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 58.0,
-    "accessibility": 69.0
+    "accessibility": 64.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 493,
-    "days_span": 1,
-    "stars_per_day": 493.0,
-    "lifetime_stars_per_day": 493.0,
+    "stars_gained": 522,
+    "days_span": 2,
+    "stars_per_day": 261.0,
+    "lifetime_stars_per_day": 261.0,
     "basis": "lifetime",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "icodehq/icode-dive",
-    "readme_chars": 39298,
+    "readme_chars": 36127,
     "capabilities": [
-      "model-routing",
-      "api-gateway",
+      "session-persistence",
       "agent-runtime",
       "mcp-support",
-      "security-isolation",
       "gui-desktop",
       "notifications",
-      "voice-input",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "model-routing": "Onboarding or Settings → Model & Protocol:",
-      "api-gateway": "le / Stop / Quit), and persistent settings.json with sidecar restart.",
+      "session-persistence": "ordinate mapping, mouse / keyboard / scroll / drag input, and URL/app launching.",
       "agent-runtime": "pilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi into the room — one voice, one task, one result.",
       "mcp-support": "Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi inside the same harness loop — same policy, journal and replay Computer-use voice for the screen MCP server for Claude C…",
-      "security-isolation": "the model receives the task, recent history and the latest frame.",
-      "gui-desktop": "The Go sidecar, native desktop bridges for Windows, Linux X11 and macOS, evaluation harness, Electron UI shell, push-to-talk voice input, managed local whisper.cpp speech-to-text, Live realtime mode with Qwen-Omni-Realt…",
+      "gui-desktop": "active-window frames and policy-gated tool calls.",
       "notifications": "e — one voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi in the same harness loop.",
-      "voice-input": "The Go sidecar, native desktop bridges for Windows, Linux X11 and macOS, evaluation harness, Electron UI shell, push-to-talk voice input, managed local whisper.cpp speech-to-text, Live realtime mode with Qwen-Omni-Realt…",
       "cross-agent-support": "Mentions Amp, Claude Code, Cline, Codex"
     },
     "capability_hits": {
-      "model-routing": 4,
-      "api-gateway": 5,
+      "session-persistence": 1,
       "agent-runtime": 3,
       "mcp-support": 1,
-      "security-isolation": 1,
       "gui-desktop": 7,
       "notifications": 1,
-      "voice-input": 3,
       "cross-agent-support": 10
     },
     "friction": {
-      "level": "moderate",
-      "score": 39,
+      "level": "low",
+      "score": 36,
       "out_of_the_box": false,
-      "non_programmer_friendly": true,
+      "non_programmer_friendly": false,
       "easy_signals": [
         "download a release binary",
         "native installer / package"
       ],
       "hard_signals": [
         "npm install/build",
-        "cmake build",
         "go build"
       ],
       "config_signals": [
         "API key configuration",
-        "OAuth login flow"
+        "OAuth login flow",
+        "server/reverse-proxy setup"
       ],
       "friendliness_signals": [
         "GUI application"
@@ -120,8 +111,8 @@
         "Windows",
         "Linux"
       ],
-      "note_en": "Some setup. install via download a release binary, native installer / package; needs npm install/build, cmake build; configure API key configuration, OAuth login flow; GUI application",
-      "note_zh": "需要一些配置。可通过 download a release binary、native installer / package 安装；需要 npm install/build、cmake build；需配置 API key configuration、OAuth login flow；GUI application"
+      "note_en": "Easy. install via download a release binary, native installer / package; needs npm install/build, go build; configure API key configuration, OAuth login flow; GUI application",
+      "note_zh": "较易上手。可通过 download a release binary、native installer / package 安装；需要 npm install/build、go build；需配置 API key configuration、OAuth login flow；GUI application"
     },
     "doc_score": 58,
     "doc_signals": [
@@ -158,13 +149,13 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.509
+      "external_link_ratio": 0.526
     },
     "highlights": [
       "Agent-native. Electron is a pure UI shell. All runtime logic lives behind a JSON-RPC 2.0 sidecar over NDJSON stdio, so the same core can be driven by a CLI, a test harness or another client.",
       "Architecture — Electron UI shell, Go sidecar, JSON-RPC 2.0 / NDJSON stdio, trust boundaries.",
-      "Cross-platform by design. A native desktop bridge handles active-window capture, window bounds, input and Per-Monitor DPI mapping. The harness, tools, policy, model clients, voice session a…",
-      "Push-to-talk — AudioWorklet capture of 16 kHz mono PCM16, energy-based VAD trimming, WAV encoding and transcription; transcript auto-submit is configurable."
+      "Qwen-Omni-Realtime — WebSocket adapter with session.update, microphone audio, inputimagebuffer JPEG frames, input/output transcription, tool calls and PCM16 24 kHz spoken replies.",
+      "Bypassing quotas, reverse-engineering closed services or reusing private OAuth tokens."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -175,13 +166,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:26:45+00:00",
+  "fetched_at": "2026-12-17T11:00:45+00:00",
   "categories": [
-    "desktop-ui-2",
-    "mcp-notifications",
-    "mobile"
+    "desktop-ui-2"
   ],
-  "primary_category": "mobile",
+  "primary_category": "desktop-ui-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

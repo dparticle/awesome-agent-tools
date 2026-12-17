@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 11,506 |
-| Star velocity | 46.0/day (history basis, 5d span) |
-| Health score | 69/100 |
-| Documentation | 49/100 |
+| Stars | 11,600 |
+| Star velocity | 57.0/day (history basis, 5d span) |
+| Health score | 72/100 |
+| Documentation | 50/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Kotlin |
 | Created | 2026-10-29 |
-| Last push | 2026-12-16 (0 days ago) |
-| Analyzed README | 21,835 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-17 (0 days ago) |
+| Analyzed README | 23,634 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -64,7 +64,7 @@
 
 ## Documentation quality
 
-Score **49/100**, based on these detected signals:
+Score **50/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -80,10 +80,10 @@ Score **49/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 81.2 |
-| momentum | 38.3 |
+| popularity | 81.3 |
+| momentum | 47.5 |
 | maintenance | 100.0 |
-| documentation | 49.0 |
+| documentation | 50.0 |
 | accessibility | 80.0 |
 
 ---

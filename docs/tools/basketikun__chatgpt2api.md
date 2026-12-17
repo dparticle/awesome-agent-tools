@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 7,138 |
-| Star velocity | 7.0/day (history basis, 5d span) |
+| Stars | 7,142 |
+| Star velocity | 6.8/day (history basis, 5d span) |
 | Health score | 52/100 |
 | Documentation | 47/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Go |
 | Created | 2026-04-19 |
-| Last push | 2026-12-08 (8 days ago) |
+| Last push | 2026-12-08 (9 days ago) |
 | Analyzed README | 11,094 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [decolua/9router](https://github.com/decolua/9router)** — Superseded by decolua/9router: covers 100% of capabilities (4/4).
@@ -70,7 +70,7 @@ Score **47/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 77.1 |
-| momentum | 5.8 |
+| momentum | 5.7 |
 | maintenance | 92.0 |
 | documentation | 47.0 |
 | accessibility | 28.0 |

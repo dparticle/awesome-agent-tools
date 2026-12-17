@@ -6,9 +6,9 @@
   "url": "https://github.com/framerslab/agentos",
   "description": "Open-source TypeScript AI agent framework. Agents with long-term cognitive memory, multi-agent orchestration, runtime tool forging, RAG, guardrails and voice, across 14 LLM providers through one API.",
   "homepage": "https://docs.agentos.sh",
-  "stars": 696,
-  "forks": 105,
-  "open_issues": 13,
+  "stars": 698,
+  "forks": 106,
+  "open_issues": 16,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,33 +34,33 @@
     "voice-ai"
   ],
   "created_at": "2025-10-28T04:35:14Z",
-  "updated_at": "2026-12-09T11:02:34Z",
-  "pushed_at": "2026-12-16T14:55:45Z",
+  "updated_at": "2026-12-16T18:01:04Z",
+  "pushed_at": "2026-12-17T10:41:28Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 414,
+  "age_days": 415,
   "days_since_push": 0,
   "health_score": 50,
   "health_components": {
     "popularity": 56.9,
-    "momentum": 0.0,
+    "momentum": 0.3,
     "maintenance": 100.0,
-    "documentation": 64.0,
+    "documentation": 65.0,
     "accessibility": 31.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
+    "stars_gained": 2,
     "days_span": 5,
-    "stars_per_day": 0.0,
+    "stars_per_day": 0.4,
     "lifetime_stars_per_day": 1.68,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "framerslab/agentos",
-    "readme_chars": 24656,
+    "readme_chars": 25107,
     "capabilities": [
       "multi-agent-orchestration"
     ],
@@ -87,7 +87,7 @@
       "note_en": "Involved setup. needs git clone (build from source), pnpm install/build",
       "note_zh": "配置较重。需要 git clone (build from source)、pnpm install/build"
     },
-    "doc_score": 64,
+    "doc_score": 65,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -110,11 +110,10 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 2.433
+      "external_link_ratio": 2.39
     },
     "highlights": [
       "Default-ON Anti-Gaslighting Guardrail (PremiseContradictionGuardrail): 0% → 84.4%–100% false-premise pushback (27/32 = 84.4% Claude blind judge, 29/32 = 90.6% OpenAI blind judge, 16/16 = 10…",
-      "Verified Long-Horizon Memory: 100.0% (20/20) & 93.3% (28/30) on unseen LongMemEval-S vendor head-to-head slices (tying 115K-token Oracle at 1.5x–9.8x faster than Mastra, ElizaOS, and Mem0),…",
       "Generalized Mind Instances (GMIs) & Persistent Personas: 96.9%–99.0% multi-session persona recall (+50 points over keyword FTS5 on paraphrased callbacks) with SOUL.md workspaces, HEXACO per…",
       "Full Production Runtime: 15 LLM providers, 7 multi-agent orchestration strategies, QuickJS WASM runtime tool forging, streaming guardrails, voice/telephony, 100+ extensions, 88 skills, and…"
     ],
@@ -127,11 +126,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:26:35+00:00",
+  "fetched_at": "2026-12-17T11:00:37+00:00",
   "categories": [
-    "desktop-ui"
+    "parallelism"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

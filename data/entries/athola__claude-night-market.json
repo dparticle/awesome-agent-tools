@@ -6,7 +6,7 @@
   "url": "https://github.com/athola/claude-night-market",
   "description": "23 Claude Code plugins: TDD enforcement hooks, git/PR workflows, spec-driven development, code review, documentation and AI-slop detection, project lifecycle, fix-from-error, maintenance automation, context optimization, research, and multi-LLM delegation. 199 skills, 134 commands, 57 agents.",
   "homepage": "https://athola.github.io/claude-night-market",
-  "stars": 360,
+  "stars": 361,
   "forks": 47,
   "open_issues": 8,
   "language": "Python",
@@ -34,26 +34,26 @@
     "test-driven-development"
   ],
   "created_at": "2025-11-23T06:45:40Z",
-  "updated_at": "2026-12-15T17:14:46Z",
+  "updated_at": "2026-12-17T00:14:14Z",
   "pushed_at": "2026-12-15T23:00:10Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 388,
-  "days_since_push": 0,
+  "age_days": 389,
+  "days_since_push": 1,
   "health_score": 52,
   "health_components": {
-    "popularity": 51.1,
-    "momentum": 0.3,
+    "popularity": 51.2,
+    "momentum": 0.5,
     "maintenance": 100.0,
     "documentation": 65.0,
     "accessibility": 58.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 0.4,
+    "stars_per_day": 0.6,
     "lifetime_stars_per_day": 0.93,
     "basis": "history",
     "is_fast_riser": false
@@ -142,72 +142,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:26:54+00:00",
+  "fetched_at": "2026-12-17T11:00:57+00:00",
   "categories": [
-    "desktop-ui"
+    "desktop-ui",
+    "notifications"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "notifications",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "sickn33/agentic-awesome-skills",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "athola/claude-night-market",
-      "challenger": "sickn33/agentic-awesome-skills",
-      "incumbent_name": "athola/claude-night-market",
-      "challenger_name": "sickn33/agentic-awesome-skills",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "cross-agent-support",
-        "multi-agent-orchestration",
-        "notifications",
-        "skills-plugins"
-      ],
-      "star_ratio": 143.317,
-      "momentum_ratio": 149.7,
-      "setup_delta": -19,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (4/4)",
-        "143.32x the stars (51,594 vs 360)",
-        "149.70x the star velocity (59.9/day vs 0.4/day)",
-        "no harder to set up (23 vs 42 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "cross-agent-support",
-          "multi-agent-orchestration",
-          "notifications",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "team-collaboration",
-          "usage-analytics"
-        ],
-        "incumbent_health": 52,
-        "challenger_health": 81,
-        "incumbent_setup_score": 42,
-        "challenger_setup_score": 23
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

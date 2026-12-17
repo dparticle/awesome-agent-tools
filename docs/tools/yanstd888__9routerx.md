@@ -2,7 +2,7 @@
 
 # yanstd888/9routerx
 
-> High-performance local AI gateway and OpenAI/Anthropic-compatible LLM router compiled into a single Go binary.
+> 9RouterX is a self-hosted LLM gateway and token saver in a single Go binary that routes Claude Code, Cursor and Codex across hundreds of providers with automatic failover.
 
 [Repository](https://github.com/yanstd888/9routerx) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 379 |
-| Star velocity | 6.6/day (history basis, 5d span) |
+| Stars | 381 |
+| Star velocity | 6.0/day (history basis, 5d span) |
 | Health score | 53/100 |
 | Documentation | 76/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | NOASSERTION |
 | Language | Go |
 | Created | 2026-11-07 |
-| Last push | 2026-12-16 (0 days ago) |
-| Analyzed README | 74,942 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-17 (0 days ago) |
+| Analyzed README | 75,845 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,7 +32,7 @@
 
 ### Automatic failover
 
-> ublished free tier, or a browser session, and what each one puts on you.
+> Router & Token Saver (Single Binary)
 
 ### Mobile access
 
@@ -46,7 +46,7 @@
 
 ### API gateway / proxy
 
-> 9RouterX — Local AI Router, LLM Gateway, and Token Saver Single Binary
+> ters, and multi-provider failover:
 
 ### Billing & metering
 
@@ -55,6 +55,8 @@
 ### Usage analytics
 
 > Governance & Custom Usage Ranges: Issue client API keys (sk-...) with daily USD cutoffs enforced at request start, request rate limits, IP whitelists, and custom system prompts; inspect Tremor-style usage charts across…
+
+### Session persistence
 
 ### Agent runtime
 
@@ -70,7 +72,7 @@
 
 ### Self-hostable
 
-> put token consumption by 20–40%, automate multi-tier failover (Subscription → Cheap → Free), and route across 400 AI providers and 245 free models with zero Node.js runtime overhead.
+> 9RouterX — Local AI Router, LLM Gateway, and Token Saver Single Binary
 
 ### Team collaboration
 
@@ -126,7 +128,7 @@ Score **76/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 51.6 |
-| momentum | 5.5 |
+| momentum | 5.0 |
 | maintenance | 100.0 |
 | documentation | 76.0 |
 | accessibility | 43.0 |

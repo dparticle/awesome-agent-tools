@@ -2,7 +2,7 @@
 
 # marcusquinn/aidevops
 
-> aidevops.sh is an OpenCode plugin and AI DevOps framework for carrying work from intent to a verified outcome.
+> aidevops.sh is a free, open-source AI DevOps framework and multi-harness operating layer — shipping a native OpenCode plugin alongside first-class integrations for Google Antigravity, Claude Code, Codex CLI, Grok Build (formerly Cursor), G…
 
 [Repository](https://github.com/marcusquinn/aidevops) · [Back to index](../../README.md) · Category: **None**
 
@@ -13,85 +13,77 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 488 |
-| Star velocity | 0.8/day (history basis, 5d span) |
-| Health score | 55/100 |
+| Star velocity | 0.6/day (history basis, 5d span) |
+| Health score | 54/100 |
 | Documentation | 76/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Shell |
 | Created | 2025-11-09 |
-| Last push | 2026-12-16 (0 days ago) |
-| Analyzed README | 46,136 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-17 (0 days ago) |
+| Analyzed README | 54,380 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-account switching
 
-> ing, ecommerce, WordPress (including Rank Math SEO MCP), documents, OCR, browser automation, and creative applications.
+> describe what you want in plain English — no specialist selection needed:
 
 ### Multi-agent orchestration
 
-> AI DevOps — 17 main agents, 2,250+ sub agents, 2,210+ helper scripts, and 110+ slash commands
+> AI DevOps — 17 main agents, 2,350+ sub agents, 3,150+ helper scripts, and 110+ slash commands
+
+### Parallel execution
+
+> offs; deterministic hooks and helpers enforce worktree isolation, exact-head CI, secret hygiene, and signed releases
 
 ### Workspace isolation
 
-> s, rerun with --apply in an attached
+> rovider-neutral simple, standard, and thinking tiers
 
 ### Model / provider routing
 
-> e PRs, dispatches workers, diagnoses failures, and recovers stalled or orphaned activity within API and resource budgets.
-
 ### Billing & metering
 
-> y sources: user guide, domain index, architecture, configuration
+> cles, failing checks, review traps, and repeated friction, then
 
 ### Memory & context
 
-> ed execution surfaces, not the sole
+> urf), Gemini CLI, and 10+ runtimes
 
 ### Skills & plugins
 
-> paths, issue authority, signatures, and exact-head merge evidence.
+> g, compositing, grading, animation, source projects, and verified delivery
 
 ### MCP support
 
-> logs record security-relevant operations without credential values.
+> aidevops brings DevOps discipline,
 
 ### Security & isolation
 
-> e scanned before activation; high-severity findings block normal installation.
-
-### Team collaboration
-
-> content, outreach, and operational checks into scheduled, evidence-bearing workflows.
-
-### GUI / desktop app
-
-> and platform requirements. The framework is developed primarily on macOS and includes Linux support for documented workflows.
-
 ### Voice input
 
-> skills, private agent sources, MCPs, API helpers, OpenAPI exploration, and project bundles
+> ption Native providers and authorized extraction first, cost-gated GetAnyAPI fallback, and local-first transcription (python3 .agents/scripts/youtube-transcript.py VIDEOID tries captions then local speech-to-text, with…
 
 ### Cross-agent support
 
-> Mentions Claude Code, Codex, OpenCode
+> Mentions Aider, Amp, Claude Code, Codex
 
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 39/100)
+- **Difficulty:** 🟡 Some setup (friction score 46/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `brew install marcusquinn/tap/aidevops && aidevops update   # macOS (Homebrew)`
+- **Quickest install:** `brew install marcusquinn/tap/aidevops && aidevops update`
 
 **Signals that make it easy:** Homebrew install, global npm install, native installer / package
 
 **Signals that add work:** git clone (build from source), npm install/build
 
-**Configuration required:** environment variables, OAuth login flow, sign-in required, database migration, server/reverse-proxy setup, process manager
+**Configuration required:** environment variables, OAuth login flow, database migration, server/reverse-proxy setup, process manager
 
-*Some setup. install via Homebrew install, global npm install; needs git clone (build from source), npm install/build; configure environment variables, OAuth login flow; GUI application*
+*Some setup. install via Homebrew install, global npm install; needs git clone (build from source), npm install/build; configure environment variables, OAuth login flow*
 
 ## Documentation quality
 
@@ -116,10 +108,10 @@ Score **76/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 53.8 |
-| momentum | 0.7 |
+| momentum | 0.5 |
 | maintenance | 100.0 |
 | documentation | 76.0 |
-| accessibility | 61.0 |
+| accessibility | 54.0 |
 
 ---
 

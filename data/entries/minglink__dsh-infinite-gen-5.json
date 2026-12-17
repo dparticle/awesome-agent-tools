@@ -6,8 +6,8 @@
   "url": "https://github.com/Minglink/dsh-infinite-gen-5",
   "description": "无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code, Antigravity & Codex (Ghidra + x64dbg + Unicorn + Built-in xdec + Auto-Unpacker)",
   "homepage": "https://deepseek.stream/plugins/dsh-infinite-gen-5",
-  "stars": 5016,
-  "forks": 748,
+  "stars": 5065,
+  "forks": 751,
   "open_issues": 35,
   "language": "JavaScript",
   "license": "NOASSERTION",
@@ -30,33 +30,33 @@
     "x64dbg"
   ],
   "created_at": "2026-08-15T15:47:15Z",
-  "updated_at": "2026-12-16T15:21:40Z",
-  "pushed_at": "2026-12-15T20:38:33Z",
+  "updated_at": "2026-12-17T10:17:53Z",
+  "pushed_at": "2026-12-16T18:11:17Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 122,
+  "age_days": 123,
   "days_since_push": 0,
-  "health_score": 65,
+  "health_score": 67,
   "health_components": {
-    "popularity": 74.0,
-    "momentum": 7.8,
+    "popularity": 74.1,
+    "momentum": 14.2,
     "maintenance": 100.0,
     "documentation": 67.0,
     "accessibility": 100.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 47,
+    "stars_gained": 85,
     "days_span": 5,
-    "stars_per_day": 9.4,
-    "lifetime_stars_per_day": 41.11,
+    "stars_per_day": 17.0,
+    "lifetime_stars_per_day": 41.18,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "Minglink/dsh-infinite-gen-5",
-    "readme_chars": 33445,
+    "readme_chars": 33772,
     "capabilities": [
       "quota-management",
       "mobile-access",
@@ -72,29 +72,29 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "quota-management": "）；Electron UI/IPC 或多进程链可直接用 ig5appobserve 采集真实进程血缘与输出。",
+      "quota-management": "Electron UI/IPC 或多进程链可直接用 ig5appobserve 采集真实进程血缘与输出。",
       "mobile-access": "",
-      "multi-agent-orchestration": "ude Code / OpenAI Codex / DSH）",
+      "multi-agent-orchestration": "截中指令断点）；Electron UI/IPC 或多进程链可直接用 ig5appobserve 采集真实进程血缘与输出。",
       "worktree-isolation": "",
-      "api-gateway": "/汇编联动（Split ASM）、ImHex 风格多进制字节检视器、节段熵光谱条（Entropy Ribbon）与 Unpack Studio 交互面板",
-      "quota-distribution": "SHA-256 哈希清单，让 AI 驱动的逆向操作在授权范围内可审计、可控、可回溯——这是 IG5 与\"裸工具包\"类插件的核心差异。",
+      "api-gateway": "栏伪代码/汇编联动（Split ASM）、ImHex 风格多进制字节检视器、节段熵光谱条（Entropy Ribbon）与 Unpack Studio 交互面板",
+      "quota-distribution": "ive、ToolsService.getAll 与 sessionProjections.getProjections。",
       "session-persistence": "",
       "mcp-support": "无限五代（Infinite Gen 5 / IG5，仓库 dsh-infinite-gen-5） 是一套面向 DeepSeek Harness（DSH）、Claude Code、Google Antigravity（反重力）、OpenAI Codex CLI 及任意标准 MCP 客户端的全栈开源逆向工程插件与专业可视化工作台：44 个分析工具、8+1 个工作流技能、10 标签 Pro RE IDE 工作台，把 Ghidra（静态）+…",
-      "security-isolation": "自包含 — v1.4.0 压缩包仅约 413 MB（较 v1.3.0 瘦身超 60%），依然完整内置 Ghidra/JDK/Python 与 x64dbg/bridge 及许可清单；解压后双击 install.bat（或执行 & .\\plugin\\install.ps1）即可自动完成校验、注册与宿主重启，全程不需要商业 IDA。",
-      "gui-desktop": "向边看界面”的 Pro RE IDE 体验 — 5 阶段 AI 实时进度中心、毫秒级执行轨迹终端、双栏 C 伪代码 + 彩色 x64 汇编 / SVG CFG 控制流图、ImHex 检视与 Antigravity Frost 冰晶毛玻璃主题。",
-      "notifications": "",
+      "security-isolation": "压缩包仅约 **413 MB**（较 v1.3.0 瘦身超 60%），依然完整内置 Ghidra/JDK/Python 与 x64dbg/bridge 及许可清单；解压后**双击 install.bat**（或执行 & .\\plugin\\install.ps1）即可自动完成校验、注册与宿主重启，全程不需要商业 IDA。",
+      "gui-desktop": "的 Pro RE IDE 体验** — 5 阶段 AI 实时进度中心、毫秒级执行轨迹终端、双栏 C 伪代码 + 彩色 x64 汇编 / SVG CFG 控制流图、ImHex 检视与 Antigravity Frost 冰晶毛玻璃主题。",
+      "notifications": "**Claude Code** 原生插件目录（.claude-plugin/plugin.json + .mcp.json）或全局 ~/.claude.json 仓库根目录开箱直载；完整支持 MCP 2025-06-18 / 2025-03-26 / 2024-11-05 协议与 NDJSON / Content-Length 双帧格式；Core 8 ↔ Full 44 切换自动触发 notifications/tools/listc…",
       "cross-agent-support": "Mentions Claude Code, Cline, Codex, Cursor"
     },
     "capability_hits": {
-      "quota-management": 6,
+      "quota-management": 5,
       "mobile-access": 1,
       "multi-agent-orchestration": 10,
       "worktree-isolation": 1,
       "api-gateway": 1,
-      "quota-distribution": 2,
+      "quota-distribution": 1,
       "session-persistence": 1,
-      "mcp-support": 15,
-      "security-isolation": 20,
+      "mcp-support": 18,
+      "security-isolation": 23,
       "gui-desktop": 8,
       "notifications": 1,
       "cross-agent-support": 4
@@ -156,7 +156,7 @@
       "signals": [
         "Chinese: directory framing"
       ],
-      "external_link_ratio": 0.269
+      "external_link_ratio": 0.266
     },
     "highlights": [
       "DeepSeek Harness 0.3.0-rc.2 兼容适配 — engines.dsh 与可选 peerDependencies[\"@deepseek-ai/dsh\"] 更新为 ^0.3.0-rc.2；真实 Agent 后台 ig5_open 保持原生 live-Agent 归属，浏览器工作台（isWorkbenchUi）无模型 turn 改为 IG5 本地作业表跟踪；…",
@@ -173,12 +173,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:25:44+00:00",
+  "fetched_at": "2026-12-17T10:59:40+00:00",
   "categories": [
     "gateways-sharing",
-    "mcp-notifications"
+    "notifications",
+    "security"
   ],
-  "primary_category": "gateways-sharing",
+  "primary_category": "security",
   "lifecycle": {
     "state": "active",
     "note_en": "",

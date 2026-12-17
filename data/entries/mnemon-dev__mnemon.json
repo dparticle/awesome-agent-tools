@@ -6,9 +6,9 @@
   "url": "https://github.com/mnemon-dev/mnemon",
   "description": "LLM-supervised persistent memory for AI agents — graph-based recall, cross-session knowledge, single binary. Works with DeepSeek Harness, Claude Code, OpenClaw, and any agent runtime.",
   "homepage": "https://mnemon.dev",
-  "stars": 780,
+  "stars": 786,
   "forks": 89,
-  "open_issues": 15,
+  "open_issues": 16,
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [
@@ -31,27 +31,27 @@
     "persistent-memory"
   ],
   "created_at": "2026-02-20T02:26:17Z",
-  "updated_at": "2026-12-16T03:00:50Z",
+  "updated_at": "2026-12-17T10:39:28Z",
   "pushed_at": "2026-12-16T14:55:20Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 299,
+  "age_days": 300,
   "days_since_push": 0,
-  "health_score": 51,
+  "health_score": 52,
   "health_components": {
-    "popularity": 57.8,
-    "momentum": 1.2,
+    "popularity": 57.9,
+    "momentum": 1.8,
     "maintenance": 100.0,
     "documentation": 66.0,
     "accessibility": 36.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 7,
+    "stars_gained": 11,
     "days_span": 5,
-    "stars_per_day": 1.4,
-    "lifetime_stars_per_day": 2.61,
+    "stars_per_day": 2.2,
+    "lifetime_stars_per_day": 2.62,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -146,8 +146,8 @@
     "highlights": [
       "Runtime-native integration — runtime-specific SKILL.md, shared guide.md, and supported hooks or extensions",
       "Built-in deduplication — remember and import skip exact content repeats and preserve distinct facts; similarity suggestions guide review",
-      "LLM-supervised — the host LLM decides what to remember, update, and forget; no embedded LLM, no API keys",
-      "Retention lifecycle — importance decay, access-count boosting, and garbage collection"
+      "Retention lifecycle — importance decay, access-count boosting, and garbage collection",
+      "LLM-supervised — the host LLM decides what to remember, update, and forget; no embedded LLM, no API keys"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -158,9 +158,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-16T15:26:33+00:00",
+  "fetched_at": "2026-12-17T11:00:34+00:00",
   "categories": [
     "desktop-ui",
+    "gateways-sharing",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
@@ -187,14 +188,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 39.687,
-      "momentum_ratio": 11.143,
+      "star_ratio": 39.398,
+      "momentum_ratio": 6.727,
       "setup_delta": -23,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "39.69x the stars (30,956 vs 780)",
-        "11.14x the star velocity (15.6/day vs 1.4/day)",
+        "39.40x the stars (30,967 vs 786)",
+        "6.73x the star velocity (14.8/day vs 2.2/day)",
         "no harder to set up (41 vs 64 friction)"
       ],
       "reasons_zh": [],
@@ -225,7 +226,7 @@
           "skills-plugins",
           "team-collaboration"
         ],
-        "incumbent_health": 51,
+        "incumbent_health": 52,
         "challenger_health": 67,
         "incumbent_setup_score": 64,
         "challenger_setup_score": 41
