@@ -6,9 +6,9 @@
   "url": "https://github.com/yc-software/qm",
   "description": "Multiplayer agent harness for teams",
   "homepage": "https://labs.ycombinator.com/qm",
-  "stars": 16656,
-  "forks": 2064,
-  "open_issues": 1417,
+  "stars": 16667,
+  "forks": 2065,
+  "open_issues": 1439,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -18,12 +18,12 @@
     "qm"
   ],
   "created_at": "2026-07-29T20:03:08Z",
-  "updated_at": "2026-12-17T06:38:51Z",
-  "pushed_at": "2026-12-17T10:49:24Z",
+  "updated_at": "2026-12-18T08:59:25Z",
+  "pushed_at": "2026-12-18T10:19:46Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 140,
+  "age_days": 141,
   "days_since_push": 0,
   "health_score": 60,
   "health_components": {
@@ -38,7 +38,7 @@
     "stars_gained": 54,
     "days_span": 5,
     "stars_per_day": 10.8,
-    "lifetime_stars_per_day": 118.97,
+    "lifetime_stars_per_day": 118.21,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -141,7 +141,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T10:59:29+00:00",
+  "fetched_at": "2026-12-18T10:34:13+00:00",
   "categories": [
     "desktop-ui-2",
     "gateways-sharing",
@@ -175,14 +175,14 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 19.459,
-      "momentum_ratio": 43.981,
+      "star_ratio": 19.47,
+      "momentum_ratio": 40.685,
       "setup_delta": 0,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (10/10)",
-        "19.46x the stars (324,113 vs 16,656)",
-        "43.98x the star velocity (475.0/day vs 10.8/day)",
+        "19.47x the stars (324,508 vs 16,667)",
+        "40.69x the star velocity (439.4/day vs 10.8/day)",
         "no harder to set up (57 vs 57 friction)"
       ],
       "reasons_zh": [],

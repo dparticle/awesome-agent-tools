@@ -6,7 +6,7 @@
   "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
   "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
   "homepage": "https://www.get-ryze.ai/how-to-connect-claude-to-google-meta-ads-mcp",
-  "stars": 12357,
+  "stars": 12515,
   "forks": 426,
   "open_issues": 5,
   "language": "Shell",
@@ -34,27 +34,27 @@
     "seo-mcp-server"
   ],
   "created_at": "2026-08-29T23:37:01Z",
-  "updated_at": "2026-12-17T10:53:25Z",
+  "updated_at": "2026-12-18T10:28:58Z",
   "pushed_at": "2026-12-03T00:16:30Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 109,
-  "days_since_push": 14,
-  "health_score": 77,
+  "age_days": 110,
+  "days_since_push": 15,
+  "health_score": 78,
   "health_components": {
-    "popularity": 81.8,
-    "momentum": 96.3,
+    "popularity": 81.9,
+    "momentum": 100.0,
     "maintenance": 92.0,
     "documentation": 42.0,
     "accessibility": 50.0
   },
-  "tier": "recommended",
+  "tier": "flagship",
   "momentum": {
-    "stars_gained": 578,
+    "stars_gained": 732,
     "days_span": 5,
-    "stars_per_day": 115.6,
-    "lifetime_stars_per_day": 113.37,
+    "stars_per_day": 146.4,
+    "lifetime_stars_per_day": 113.77,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -138,7 +138,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T10:59:31+00:00",
+  "fetched_at": "2026-12-18T10:34:14+00:00",
   "categories": [
     "gateways-sharing"
   ],
@@ -165,14 +165,14 @@
         "security-isolation",
         "skills-plugins"
       ],
-      "star_ratio": 26.229,
-      "momentum_ratio": 4.109,
+      "star_ratio": 25.93,
+      "momentum_ratio": 3.001,
       "setup_delta": 7,
-      "dominance": 0.941,
+      "dominance": 0.902,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "26.23x the stars (324,113 vs 12,357)",
-        "4.11x the star velocity (475.0/day vs 115.6/day)",
+        "25.93x the stars (324,508 vs 12,515)",
+        "3.00x the star velocity (439.4/day vs 146.4/day)",
         "slightly heavier setup (+7 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -202,7 +202,7 @@
           "skills-plugins",
           "worktree-isolation"
         ],
-        "incumbent_health": 77,
+        "incumbent_health": 78,
         "challenger_health": 89,
         "incumbent_setup_score": 50,
         "challenger_setup_score": 57

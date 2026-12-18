@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/power-platform-skills",
   "description": "A plugin marketplace for GitHub Copilot and other AI agents that provides Power Platform development plugins, including reusable skills, agents, and commands for building and deploying solutions.",
   "homepage": "https://microsoft.github.io/power-platform-skills/",
-  "stars": 1245,
+  "stars": 1249,
   "forks": 256,
-  "open_issues": 207,
+  "open_issues": 210,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -21,26 +21,26 @@
     "power-platform"
   ],
   "created_at": "2026-01-21T18:25:14Z",
-  "updated_at": "2026-12-17T07:49:38Z",
-  "pushed_at": "2026-12-17T05:21:15Z",
+  "updated_at": "2026-12-18T00:33:41Z",
+  "pushed_at": "2026-12-18T10:30:32Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 329,
+  "age_days": 330,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
     "popularity": 61.9,
-    "momentum": 3.5,
+    "momentum": 3.3,
     "maintenance": 100.0,
     "documentation": 42.0,
     "accessibility": 71.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 21,
+    "stars_gained": 20,
     "days_span": 5,
-    "stars_per_day": 4.2,
+    "stars_per_day": 4.0,
     "lifetime_stars_per_day": 3.78,
     "basis": "history",
     "is_fast_riser": false
@@ -142,9 +142,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T11:00:25+00:00",
+  "fetched_at": "2026-12-18T10:35:17+00:00",
   "categories": [
-    "mobile"
+    "mobile",
+    "notifications"
   ],
   "primary_category": "mobile",
   "lifecycle": {
@@ -171,14 +172,14 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 30.662,
-      "momentum_ratio": 21.902,
+      "star_ratio": 30.587,
+      "momentum_ratio": 7.25,
       "setup_delta": -6,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "30.66x the stars (38,174 vs 1,245)",
-        "21.90x the star velocity (92.0/day vs 4.2/day)",
+        "30.59x the stars (38,203 vs 1,249)",
+        "7.25x the star velocity (29.0/day vs 4.0/day)",
         "no harder to set up (23 vs 29 friction)"
       ],
       "reasons_zh": [],
@@ -213,7 +214,7 @@
           "worktree-isolation"
         ],
         "incumbent_health": 53,
-        "challenger_health": 86,
+        "challenger_health": 73,
         "incumbent_setup_score": 29,
         "challenger_setup_score": 23
       }

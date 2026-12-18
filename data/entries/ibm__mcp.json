@@ -6,7 +6,7 @@
   "url": "https://github.com/IBM/mcp",
   "description": "A collection of Model Context Protocol (MCP) servers, clients and developer tools by IBM.",
   "homepage": "https://www.ibm.com/think/topics/model-context-protocol",
-  "stars": 422,
+  "stars": 423,
   "forks": 93,
   "open_issues": 3,
   "language": "",
@@ -20,26 +20,26 @@
     "tools"
   ],
   "created_at": "2025-04-02T23:35:03Z",
-  "updated_at": "2026-12-16T02:40:40Z",
+  "updated_at": "2026-12-17T20:27:02Z",
   "pushed_at": "2026-10-01T16:12:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 623,
-  "days_since_push": 76,
+  "age_days": 624,
+  "days_since_push": 77,
   "health_score": 42,
   "health_components": {
     "popularity": 52.5,
-    "momentum": 0.1,
+    "momentum": 0.0,
     "maintenance": 78.0,
     "documentation": 36.0,
     "accessibility": 52.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 1,
-    "days_span": 7,
-    "stars_per_day": 0.14,
+    "stars_gained": 0,
+    "days_span": 5,
+    "stars_per_day": 0.0,
     "lifetime_stars_per_day": 0.68,
     "basis": "history",
     "is_fast_riser": false
@@ -118,7 +118,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T11:00:54+00:00",
+  "fetched_at": "2026-12-18T10:35:50+00:00",
   "categories": [
     "desktop-ui",
     "gateways-sharing"

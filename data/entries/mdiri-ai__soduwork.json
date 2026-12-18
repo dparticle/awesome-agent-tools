@@ -6,9 +6,9 @@
   "url": "https://github.com/mdiri-ai/SoduWork",
   "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
   "homepage": "https://www.soduwork.ai",
-  "stars": 10480,
-  "forks": 1053,
-  "open_issues": 96,
+  "stars": 10500,
+  "forks": 1055,
+  "open_issues": 94,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,29 +34,29 @@
     "team-collaboration"
   ],
   "created_at": "2026-10-29T02:43:14Z",
-  "updated_at": "2026-12-17T10:09:54Z",
-  "pushed_at": "2026-12-17T07:37:01Z",
+  "updated_at": "2026-12-18T09:16:49Z",
+  "pushed_at": "2026-12-18T10:12:22Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 49,
+  "age_days": 50,
   "days_since_push": 0,
-  "health_score": 65,
+  "health_score": 63,
   "health_components": {
     "popularity": 80.4,
-    "momentum": 6.5,
+    "momentum": 1.3,
     "maintenance": 100.0,
     "documentation": 85.0,
     "accessibility": 58.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 55,
+    "stars_gained": 11,
     "days_span": 7,
-    "stars_per_day": 7.86,
-    "lifetime_stars_per_day": 213.88,
+    "stars_per_day": 1.57,
+    "lifetime_stars_per_day": 210.0,
     "basis": "history",
-    "is_fast_riser": true
+    "is_fast_riser": false
   },
   "analysis": {
     "full_name": "mdiri-ai/SoduWork",
@@ -168,8 +168,8 @@
     "highlights_zh": [
       "常规步骤用经济型或本地模型，关键步骤用能力更强的模型",
       "点「新对话」，选择 Pi 和刚添加的模型。",
-      "企业合作：私有化部署、系统集成与技术支持，请发邮件至 contact@soduwork.ai",
-      "再添加一个对话模型。 在管理端「能力配置 → 模型目录」找到刚接入的服务，点「加模型」，填写服务商给出的准确模型 ID，选择「对话模型」并保存。API Key 是服务凭据，单独保存它不会创建可用模型。"
+      "打开桌面客户端并登录同一个 Hub。",
+      "企业合作：私有化部署、系统集成与技术支持，请发邮件至 contact@soduwork.ai"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -178,11 +178,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T10:59:33+00:00",
+  "fetched_at": "2026-12-18T10:34:17+00:00",
   "categories": [
-    "billing-2",
     "desktop-ui",
-    "mobile"
+    "mobile",
+    "parallelism"
   ],
   "primary_category": "mobile",
   "lifecycle": {
@@ -213,14 +213,14 @@
         "skills-plugins",
         "team-collaboration"
       ],
-      "star_ratio": 3.643,
-      "momentum_ratio": 11.704,
+      "star_ratio": 3.638,
+      "momentum_ratio": 18.471,
       "setup_delta": -19,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (11/11)",
-        "3.64x the stars (38,174 vs 10,480)",
-        "11.70x the star velocity (92.0/day vs 7.9/day)",
+        "3.64x the stars (38,203 vs 10,500)",
+        "18.47x the star velocity (29.0/day vs 1.6/day)",
         "no harder to set up (23 vs 42 friction)"
       ],
       "reasons_zh": [],
@@ -258,8 +258,8 @@
           "voice-input",
           "worktree-isolation"
         ],
-        "incumbent_health": 65,
-        "challenger_health": 86,
+        "incumbent_health": 63,
+        "challenger_health": 73,
         "incumbent_setup_score": 42,
         "challenger_setup_score": 23
       }

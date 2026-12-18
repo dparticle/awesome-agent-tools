@@ -13,18 +13,16 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 515 |
-| Star velocity | 0.4/day (history basis, 5d span) |
+| Star velocity | 0.2/day (history basis, 5d span) |
 | Health score | 44/100 |
 | Documentation | 50/100 |
 | Tier | 👀 Watchlist |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-06-11 |
-| Last push | 2026-11-25 (22 days ago) |
+| Last push | 2026-11-25 (23 days ago) |
 | Analyzed README | 8,058 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory)** — Superseded by rohitg00/agentmemory: covers 100% of capabilities (6/6).
 
 ## What it solves
 
@@ -78,7 +76,7 @@ Score **50/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 54.2 |
-| momentum | 0.3 |
+| momentum | 0.2 |
 | maintenance | 92.0 |
 | documentation | 50.0 |
 | accessibility | 22.0 |

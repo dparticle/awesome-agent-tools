@@ -12,19 +12,31 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 6,951 |
-| Star velocity | 45.2/day (history basis, 5d span) |
-| Health score | 71/100 |
+| Stars | 6,987 |
+| Star velocity | 34.0/day (history basis, 5d span) |
+| Health score | 68/100 |
 | Documentation | 69/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | NOASSERTION |
 | Language | TypeScript |
 | Created | 2026-11-10 |
-| Last push | 2026-12-17 (0 days ago) |
-| Analyzed README | 30,184 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-18 (0 days ago) |
+| Analyzed README | 32,797 chars from `raw:HEAD/README.md` |
 
 ## What it solves
+
+### Automatic failover
+
+> - Library & files: Browse Meetings, Documents, and Wiki pages, preview PDF/Office files, and share or download attachments.
+
+### Remote control
+
+> -digit code matches on both screens, then click Approve on your computer.
+
+### Mobile access
+
+> gs › Phones › Pair a phone.
 
 ### Multi-agent orchestration
 
@@ -34,6 +46,10 @@
 
 ### Memory & context
 
+### Security & isolation
+
+> Browse Meetings, Documents, and Wiki pages, preview PDF/Office files, and share or download attachments.
+
 ### Self-hostable
 
 ### GUI / desktop app
@@ -41,6 +57,8 @@
 > conversations up to 128K–256K also stay within consumer VRAM limits instead of running out of memory — including Qwen4-35B-A3B with native vision (mmproj-BF16), embedded MTP speculative decoding, and native Apple Silico…
 
 ### Notifications
+
+> d go to Settings › Phones › Pair a phone.
 
 ### Cross-agent support
 
@@ -82,8 +100,8 @@ Score **69/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 76.8 |
-| momentum | 37.7 |
+| popularity | 76.9 |
+| momentum | 28.3 |
 | maintenance | 100.0 |
 | documentation | 69.0 |
 | accessibility | 75.0 |

@@ -6,9 +6,9 @@
   "url": "https://github.com/wainmann/agent-manager",
   "description": "Terminal session manager and multiplexer for AI coding agents. Run Claude Code, Codex, OpenCode, Gemini CLI and more side by side on your existing subscriptions. Agents can hand work to each other, with live status, git worktrees and diff review in one tmux TUI.",
   "homepage": "https://agent-manager.dev",
-  "stars": 738,
-  "forks": 100,
-  "open_issues": 184,
+  "stars": 739,
+  "forks": 99,
+  "open_issues": 186,
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [
@@ -34,12 +34,12 @@
     "tui"
   ],
   "created_at": "2026-07-15T16:27:33Z",
-  "updated_at": "2026-12-15T19:39:59Z",
-  "pushed_at": "2026-12-16T17:23:51Z",
+  "updated_at": "2026-12-17T11:55:21Z",
+  "pushed_at": "2026-12-18T10:08:15Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 154,
+  "age_days": 155,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
@@ -51,10 +51,10 @@
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 738,
-    "days_span": 154,
-    "stars_per_day": 4.79,
-    "lifetime_stars_per_day": 4.79,
+    "stars_gained": 739,
+    "days_span": 155,
+    "stars_per_day": 4.77,
+    "lifetime_stars_per_day": 4.77,
     "basis": "lifetime",
     "is_fast_riser": false
   },
@@ -148,7 +148,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T11:00:36+00:00",
+  "fetched_at": "2026-12-18T10:35:29+00:00",
   "categories": [
     "notifications"
   ],

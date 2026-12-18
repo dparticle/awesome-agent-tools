@@ -6,9 +6,9 @@
   "url": "https://github.com/WhiteBr1ck/agy-powertools",
   "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
   "homepage": "",
-  "stars": 6752,
-  "forks": 381,
-  "open_issues": 33,
+  "stars": 6851,
+  "forks": 395,
+  "open_issues": 36,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -19,16 +19,16 @@
     "ui-enhancement"
   ],
   "created_at": "2026-11-16T21:35:31Z",
-  "updated_at": "2026-12-17T10:51:51Z",
-  "pushed_at": "2026-12-17T10:45:08Z",
+  "updated_at": "2026-12-18T09:57:31Z",
+  "pushed_at": "2026-12-18T09:21:00Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 30,
+  "age_days": 31,
   "days_since_push": 0,
   "health_score": 84,
   "health_components": {
-    "popularity": 76.6,
+    "popularity": 76.7,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 56.0,
@@ -36,16 +36,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 6752,
-    "days_span": 30,
-    "stars_per_day": 225.07,
-    "lifetime_stars_per_day": 225.07,
+    "stars_gained": 6851,
+    "days_span": 31,
+    "stars_per_day": 221.0,
+    "lifetime_stars_per_day": 221.0,
     "basis": "lifetime",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "WhiteBr1ck/agy-powertools",
-    "readme_chars": 23324,
+    "readme_chars": 24189,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -67,7 +67,7 @@
       "multi-account-switching": "CSS；扩展原生搜索以匹配历史对话正文、代码块和终端命令；右侧概览解析任务步骤、展示进度条、子智能体状态与当前额度，并在后台会话完成时显示任务栏未读计数。",
       "quota-management": "ertools 管理页（也可从标题栏快捷浮窗打开），汇总桌面端与 agy CLI 用量，支持 16 种显示币种实时汇率与中文 万/亿 单位；可选通过共享目录或 SSH 汇总多台设备的统计数据，不同步聊天正文。",
       "auto-failover": "），顶部可选显示当前项目与 Git 分支栏（Beta）。",
-      "multi-agent-orchestration": "夹中显示」无法通过 Windows 资源管理器打开对应目录的问题 (#650)",
+      "multi-agent-orchestration": "随 Antigravity 一起加载，不再误报「已升级」（#547）",
       "worktree-isolation": "",
       "model-routing": "配置 HTTP 或 SOCKS5 代理（无需全局 TUN），支持自动检测本机代理、连通性测试以及 Windows 桌面直启快捷方式。",
       "quota-distribution": "",
@@ -82,7 +82,7 @@
     },
     "capability_hits": {
       "multi-account-switching": 7,
-      "quota-management": 23,
+      "quota-management": 24,
       "auto-failover": 1,
       "multi-agent-orchestration": 7,
       "worktree-isolation": 1,
@@ -148,7 +148,7 @@
       "signals": [
         "Chinese: directory framing"
       ],
-      "external_link_ratio": 0.643
+      "external_link_ratio": 0.62
     },
     "highlights": [
       "v2.20.0-beta.16 - beta.19：新增单会话上下文切换（#417）、伴生子智能体适配器协议（#406）、Orca ACP 来源（PR #413）、模型统计路由变体对照（#392、PR #402）与意图预测行内刷新按钮（PR #404）；加固 Windows 更新器与免 TUN 代理（#399、PR #418），优化侧栏样式、SSH 流量与原生分支菜单 13…",
@@ -165,7 +165,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T10:59:38+00:00",
+  "fetched_at": "2026-12-18T10:34:23+00:00",
   "categories": [
     "billing",
     "desktop-ui-2",

@@ -6,9 +6,9 @@
   "url": "https://github.com/CopilotKit/OpenBot",
   "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
   "homepage": "https://open.bot",
-  "stars": 15884,
-  "forks": 2020,
-  "open_issues": 389,
+  "stars": 16157,
+  "forks": 2049,
+  "open_issues": 411,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -21,33 +21,33 @@
     "mcp"
   ],
   "created_at": "2026-08-17T00:44:59Z",
-  "updated_at": "2026-12-17T10:31:46Z",
-  "pushed_at": "2026-12-17T10:58:14Z",
+  "updated_at": "2026-12-18T10:32:43Z",
+  "pushed_at": "2026-12-18T09:56:59Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 122,
+  "age_days": 123,
   "days_since_push": 0,
-  "health_score": 77,
+  "health_score": 78,
   "health_components": {
-    "popularity": 84.0,
-    "momentum": 71.5,
+    "popularity": 84.2,
+    "momentum": 76.2,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 36.0
   },
-  "tier": "recommended",
+  "tier": "flagship",
   "momentum": {
-    "stars_gained": 429,
+    "stars_gained": 457,
     "days_span": 5,
-    "stars_per_day": 85.8,
-    "lifetime_stars_per_day": 130.2,
+    "stars_per_day": 91.4,
+    "lifetime_stars_per_day": 131.36,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "CopilotKit/OpenBot",
-    "readme_chars": 58204,
+    "readme_chars": 58524,
     "capabilities": [
       "auto-failover",
       "worktree-isolation",
@@ -145,7 +145,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.601
+      "external_link_ratio": 0.598
     },
     "highlights": [
       "Loopback by default: computers bind to 127.0.0.1 and require a per-container token, so nothing reaches a logged-in browser by knowing its port.",
@@ -162,10 +162,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T10:59:30+00:00",
+  "fetched_at": "2026-12-18T10:34:14+00:00",
   "categories": [
-    "gateways",
     "gateways-sharing",
+    "notifications",
     "providers-2"
   ],
   "primary_category": "gateways-sharing",
@@ -195,14 +195,14 @@
         "session-persistence",
         "worktree-isolation"
       ],
-      "star_ratio": 20.405,
-      "momentum_ratio": 5.536,
+      "star_ratio": 20.085,
+      "momentum_ratio": 4.807,
       "setup_delta": -7,
-      "dominance": 1.0,
+      "dominance": 0.995,
       "reasons": [
         "covers 100% of capabilities (9/9)",
-        "20.40x the stars (324,113 vs 15,884)",
-        "5.54x the star velocity (475.0/day vs 85.8/day)",
+        "20.08x the stars (324,508 vs 16,157)",
+        "4.81x the star velocity (439.4/day vs 91.4/day)",
         "no harder to set up (57 vs 64 friction)"
       ],
       "reasons_zh": [],
@@ -236,7 +236,7 @@
           "skills-plugins",
           "worktree-isolation"
         ],
-        "incumbent_health": 77,
+        "incumbent_health": 78,
         "challenger_health": 89,
         "incumbent_setup_score": 64,
         "challenger_setup_score": 57

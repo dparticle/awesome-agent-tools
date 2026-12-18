@@ -6,23 +6,23 @@
   "url": "https://github.com/cloudflare/security-audit-skill",
   "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
   "homepage": "",
-  "stars": 88410,
-  "forks": 6074,
-  "open_issues": 28,
+  "stars": 88691,
+  "forks": 6094,
+  "open_issues": 29,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [],
   "created_at": "2026-06-18T14:08:44Z",
-  "updated_at": "2026-12-17T10:50:59Z",
-  "pushed_at": "2026-12-16T14:10:45Z",
+  "updated_at": "2026-12-18T10:31:48Z",
+  "pushed_at": "2026-12-17T12:50:39Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 181,
+  "age_days": 182,
   "days_since_push": 0,
   "health_score": 85,
   "health_components": {
-    "popularity": 98.9,
+    "popularity": 99.0,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 48.0,
@@ -30,16 +30,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 2267,
+    "stars_gained": 1823,
     "days_span": 5,
-    "stars_per_day": 453.4,
-    "lifetime_stars_per_day": 488.45,
+    "stars_per_day": 364.6,
+    "lifetime_stars_per_day": 487.31,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "cloudflare/security-audit-skill",
-    "readme_chars": 30028,
+    "readme_chars": 30176,
     "capabilities": [
       "multi-agent-orchestration",
       "skills-plugins",
@@ -113,7 +113,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.067
+      "external_link_ratio": 0.066
     },
     "highlights": [
       "A full audit of a medium repository takes about 1-2.5 hours and $17-51 at effort medium; a small one 20-40 minutes.",
@@ -130,7 +130,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T10:59:52+00:00",
+  "fetched_at": "2026-12-18T10:34:39+00:00",
   "categories": [
     "desktop-ui",
     "desktop-ui-2"

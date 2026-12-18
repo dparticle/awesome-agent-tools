@@ -15,20 +15,24 @@
 | Stars | 698 |
 | Star velocity | 0.4/day (history basis, 5d span) |
 | Health score | 50/100 |
-| Documentation | 65/100 |
+| Documentation | 67/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2025-10-28 |
-| Last push | 2026-12-17 (0 days ago) |
-| Analyzed README | 25,107 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-18 (0 days ago) |
+| Analyzed README | 32,908 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-agent orchestration
 
 > # AgentOS — Open-Source TypeScript Runtime for Persistent AI Agents (GMIs)
+
+### Memory & context
+
+> run: 28/30 (93.3%, 0 points lost vs.
 
 ## Setup reality check
 
@@ -43,7 +47,7 @@
 
 ## Documentation quality
 
-Score **65/100**, based on these detected signals:
+Score **67/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -64,7 +68,7 @@ Score **65/100**, based on these detected signals:
 | popularity | 56.9 |
 | momentum | 0.3 |
 | maintenance | 100.0 |
-| documentation | 65.0 |
+| documentation | 67.0 |
 | accessibility | 31.0 |
 
 ---

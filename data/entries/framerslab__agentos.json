@@ -8,7 +8,7 @@
   "homepage": "https://docs.agentos.sh",
   "stars": 698,
   "forks": 106,
-  "open_issues": 16,
+  "open_issues": 13,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -35,18 +35,18 @@
   ],
   "created_at": "2025-10-28T04:35:14Z",
   "updated_at": "2026-12-16T18:01:04Z",
-  "pushed_at": "2026-12-17T10:41:28Z",
+  "pushed_at": "2026-12-18T06:42:18Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 415,
+  "age_days": 416,
   "days_since_push": 0,
   "health_score": 50,
   "health_components": {
     "popularity": 56.9,
     "momentum": 0.3,
     "maintenance": 100.0,
-    "documentation": 65.0,
+    "documentation": 67.0,
     "accessibility": 31.0
   },
   "tier": "notable",
@@ -60,15 +60,18 @@
   },
   "analysis": {
     "full_name": "framerslab/agentos",
-    "readme_chars": 25107,
+    "readme_chars": 32908,
     "capabilities": [
-      "multi-agent-orchestration"
+      "multi-agent-orchestration",
+      "memory-context"
     ],
     "capability_evidence": {
-      "multi-agent-orchestration": "# AgentOS — Open-Source TypeScript Runtime for Persistent AI Agents (GMIs)"
+      "multi-agent-orchestration": "# AgentOS — Open-Source TypeScript Runtime for Persistent AI Agents (GMIs)",
+      "memory-context": "run: 28/30 (93.3%, 0 points lost vs."
     },
     "capability_hits": {
-      "multi-agent-orchestration": 1
+      "multi-agent-orchestration": 1,
+      "memory-context": 1
     },
     "friction": {
       "level": "high",
@@ -87,7 +90,7 @@
       "note_en": "Involved setup. needs git clone (build from source), pnpm install/build",
       "note_zh": "配置较重。需要 git clone (build from source)、pnpm install/build"
     },
-    "doc_score": 65,
+    "doc_score": 67,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -110,10 +113,9 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 2.39
+      "external_link_ratio": 2.127
     },
     "highlights": [
-      "Default-ON Anti-Gaslighting Guardrail (PremiseContradictionGuardrail): 0% → 84.4%–100% false-premise pushback (27/32 = 84.4% Claude blind judge, 29/32 = 90.6% OpenAI blind judge, 16/16 = 10…",
       "Generalized Mind Instances (GMIs) & Persistent Personas: 96.9%–99.0% multi-session persona recall (+50 points over keyword FTS5 on paraphrased callbacks) with SOUL.md workspaces, HEXACO per…",
       "Full Production Runtime: 15 LLM providers, 7 multi-agent orchestration strategies, QuickJS WASM runtime tool forging, streaming guardrails, voice/telephony, 100+ extensions, 88 skills, and…"
     ],
@@ -126,11 +128,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T11:00:37+00:00",
+  "fetched_at": "2026-12-18T10:35:30+00:00",
   "categories": [
-    "parallelism"
+    "sessions-memory"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "active",
     "note_en": "",

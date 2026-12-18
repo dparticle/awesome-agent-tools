@@ -35,32 +35,32 @@
   ],
   "created_at": "2026-05-24T12:11:37Z",
   "updated_at": "2026-12-14T23:55:08Z",
-  "pushed_at": "2026-12-17T07:03:06Z",
+  "pushed_at": "2026-12-17T21:59:17Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 206,
+  "age_days": 207,
   "days_since_push": 0,
-  "health_score": 52,
+  "health_score": 51,
   "health_components": {
     "popularity": 53.1,
     "momentum": 0.0,
     "maintenance": 100.0,
     "documentation": 52.0,
-    "accessibility": 72.0
+    "accessibility": 66.0
   },
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 11,
+    "days_span": 12,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 2.19,
+    "lifetime_stars_per_day": 2.18,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "Makson179/Bello",
-    "readme_chars": 20425,
+    "readme_chars": 21108,
     "capabilities": [
       "quota-management",
       "multi-agent-orchestration",
@@ -73,18 +73,18 @@
       "multi-agent-orchestration": ". A separate check confirms its findings before they go back to",
       "session-persistence": "n returns, or as soon as the reviewer accepts, and completion",
       "agent-runtime": "ng agent, add the plugin, which includes the",
-      "cross-agent-support": "Mentions Claude Code, Codex"
+      "cross-agent-support": "Mentions Claude Code, Codex, OpenCode"
     },
     "capability_hits": {
       "quota-management": 1,
       "multi-agent-orchestration": 4,
       "session-persistence": 1,
       "agent-runtime": 2,
-      "cross-agent-support": 2
+      "cross-agent-support": 3
     },
     "friction": {
       "level": "low",
-      "score": 28,
+      "score": 34,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
@@ -92,6 +92,7 @@
       ],
       "hard_signals": [],
       "config_signals": [
+        "config.json/yaml/toml",
         "sign-in required",
         "process manager"
       ],
@@ -101,8 +102,8 @@
         "Windows",
         "Linux"
       ],
-      "note_en": "Easy. install via pip install; configure sign-in required, process manager",
-      "note_zh": "较易上手。可通过 pip install 安装；需配置 sign-in required、process manager"
+      "note_en": "Easy. install via pip install; configure config.json/yaml/toml, sign-in required",
+      "note_zh": "较易上手。可通过 pip install 安装；需配置 config.json/yaml/toml、sign-in required"
     },
     "doc_score": 52,
     "doc_signals": [
@@ -118,7 +119,8 @@
     ],
     "agents": [
       "Claude Code",
-      "Codex"
+      "Codex",
+      "OpenCode"
     ],
     "summary_en": "Codex, Claude Code, OpenAI, Anthropic, OpenRouter, in any mix.",
     "summary_zh": "",
@@ -130,7 +132,7 @@
       "signals": [
         "link-directory table of contents"
       ],
-      "external_link_ratio": 0.343
+      "external_link_ratio": 0.332
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -142,7 +144,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T11:00:50+00:00",
+  "fetched_at": "2026-12-18T10:35:45+00:00",
   "categories": [
     "billing",
     "desktop-ui"

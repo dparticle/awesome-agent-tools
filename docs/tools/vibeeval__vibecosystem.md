@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 553 |
-| Star velocity | 0.0/day (history basis, 13d span) |
+| Star velocity | 0.0/day (history basis, 14d span) |
 | Health score | 49/100 |
 | Documentation | 63/100 |
 | Tier | 🔹 Notable |
@@ -21,10 +21,10 @@
 | License | MIT |
 | Language | C# |
 | Created | 2026-03-14 |
-| Last push | 2026-11-11 (35 days ago) |
+| Last push | 2026-11-11 (36 days ago) |
 | Analyzed README | 12,425 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [pedrohcgs/claude-code-my-workflow](https://github.com/pedrohcgs/claude-code-my-workflow)** — Superseded by pedrohcgs/claude-code-my-workflow: covers 100% of capabilities (5/5).
+> ⚠️ **Superseded by [huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain)** — Superseded by huytieu/COG-second-brain: covers 100% of capabilities (5/5).
 
 ## What it solves
 

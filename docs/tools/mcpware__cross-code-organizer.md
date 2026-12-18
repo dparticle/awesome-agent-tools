@@ -14,15 +14,15 @@
 | --- | --- |
 | Stars | 398 |
 | Star velocity | 0.4/day (history basis, 5d span) |
-| Health score | 54/100 |
+| Health score | 55/100 |
 | Documentation | 64/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-03-18 |
-| Last push | 2026-12-15 (2 days ago) |
-| Analyzed README | 42,102 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-18 (0 days ago) |
+| Analyzed README | 43,257 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)** — Superseded by genspark-ai/genoffice: covers 100% of capabilities (6/6).
 
@@ -34,7 +34,7 @@
 
 ### Skills & plugins
 
-> or inspect its config — without switching tools.
+> the connected client lists with the server you expected.
 
 ### Agent runtime
 
@@ -44,24 +44,24 @@
 
 ### GUI / desktop app
 
-> to-installs a /cco skill for Claude Code.
-
 ### Cross-agent support
 
 > Mentions Aider, Claude Code, Codex, Cursor
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 20/100)
+- **Difficulty:** 🟢 Turnkey (friction score 18/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `npx @mcpware/cross-code-organizer --distill <session.jsonl>`
+- **Quickest install:** `npm install -g @mcpware/cross-code-organizer`
 
-**Signals that make it easy:** npx one-liner
+**Signals that make it easy:** npx one-liner, global npm install, native installer / package
+
+**Signals that add work:** npm install/build
 
 **Configuration required:** config file, database migration, process manager
 
-*Easy. install via npx one-liner; configure config file, database migration; one-click setup*
+*Turnkey. install via npx one-liner, global npm install; needs npm install/build; configure config file, database migration; one-click setup*
 
 ## Documentation quality
 
@@ -87,7 +87,7 @@ Score **64/100**, based on these detected signals:
 | momentum | 0.3 |
 | maintenance | 100.0 |
 | documentation | 64.0 |
-| accessibility | 80.0 |
+| accessibility | 82.0 |
 
 ---
 

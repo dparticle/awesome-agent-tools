@@ -12,79 +12,65 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 381 |
-| Star velocity | 6.0/day (history basis, 5d span) |
-| Health score | 53/100 |
+| Stars | 387 |
+| Star velocity | 5.0/day (history basis, 5d span) |
+| Health score | 54/100 |
 | Documentation | 76/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | NOASSERTION |
 | Language | Go |
 | Created | 2026-11-07 |
-| Last push | 2026-12-17 (0 days ago) |
-| Analyzed README | 75,845 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-18 (0 days ago) |
+| Analyzed README | 42,097 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-account switching
 
-> → Cheap → Free), **Combo Routing** (fallback, round-robin, sticky, capacity, fusion, cache-optimized, auto, quota-weighted, reset-aware via internal/routing, internal/combos & internal/combopresets), multi-account round…
+> uterX continues from: gateway core, provider lanes, CLI
 
 ### Automatic failover
 
-> Router & Token Saver (Single Binary)
-
-### Mobile access
-
-> 245 across 37 providers ( 24 keyless) 100+ 304 free models ( ~11.8B free tokens/mo)
+> way and Token Saver in One Go Binary
 
 ### Workspace isolation
 
 ### Model / provider routing
 
-> vault), and audit logs (internal/securitylog).
+> law and certain Node/Go CLIs) resolve localhost to IPv6 ::1 first and fail to connect.
 
 ### API gateway / proxy
 
-> ters, and multi-provider failover:
-
-### Billing & metering
-
-> 4 keyless, 13 combo strategies, 20-40% token savings, 14 MCP tools
+> 9RouterX: self-hosted LLM gateway and token saver in one Go binary, with provider, free-model, keyless and MCP tool counts
 
 ### Usage analytics
 
-> Governance & Custom Usage Ranges: Issue client API keys (sk-...) with daily USD cutoffs enforced at request start, request rate limits, IP whitelists, and custom system prompts; inspect Tremor-style usage charts across…
-
-### Session persistence
+> r credential forms (API key, OAuth, Kiro JSON import, cookie paste, browser capture), model health and combo building.
 
 ### Agent runtime
 
-> back to Free-Tier / Keyless models ( 245 free models across 37 providers, including 24 keyless models) when primary limits are exhausted.
+> nthropic Messages, the Responses API, embeddings, model catalogs and Ollama-compatible chat on port 20128, plus an MCP server and opt-in A2A routes.
 
 ### MCP support
 
-> ed Svelte 5 + Vite + Tailwind 4 dashboard, listening on loopback port 20128 by default.
-
-### Security & isolation
-
-> , reusable **Plan Templates** (internal/policy, internal/guardrails, internal/keikey), SSRF dispatch protection, PII masking, encrypted credential storage (internal/vault, internal/sessionvault), and audit logs (interna…
+> 9RouterX: self-hosted LLM gateway and token saver in one Go binary, with provider, free-model, keyless and MCP tool counts
 
 ### Self-hostable
 
-> 9RouterX — Local AI Router, LLM Gateway, and Token Saver Single Binary
+> 9RouterX: self-hosted LLM gateway and token saver in one Go binary, with provider, free-model, keyless and MCP tool counts
 
 ### Team collaboration
 
-> system prompt injection, and scoped endpoint permissions (internal/policy, internal/guardrails, internal/keikey) before distributing local gateway keys (sk-...) to autonomous agents, CI pipelines, or team members.
+> tarts, a request rate limit, a CIDR allowlist, a custom system prompt and scoped endpoint permissions.
 
 ### GUI / desktop app
 
-> written to DATADIR/run/gateway.log.
+> epository ships railway.json), Operations.
 
 ### Notifications
 
-> MCPTOKEN to enable it; an empty token keeps the server disabled.
+> Loopback bind by default, credential vault, guardrails, SSRF dispatch guard, opt-in PII masking, security log Security
 
 ### Cross-agent support
 
@@ -92,18 +78,18 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 57/100)
+- **Difficulty:** 🟡 Some setup (friction score 48/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `npm install -g 9routerx`
+- **Quickest install:** `npm install -g 9routerx    # npm ships the native binary for your platform`
 
-**Signals that make it easy:** go install, curl | sh installer, PowerShell irm | iex installer, global npm install, native installer / package
+**Signals that make it easy:** curl | sh installer, PowerShell irm | iex installer, global npm install, native installer / package
 
-**Signals that add work:** docker run, npm install/build, make build, cargo build
+**Signals that add work:** docker run, npm install/build, make build
 
-**Configuration required:** API key configuration, config file, OAuth login flow, sign-in required, API token/secret, database dependency, database migration, process manager
+**Configuration required:** environment variables, API key configuration, OAuth login flow, sign-in required, database dependency, database migration
 
-*Some setup. install via go install, curl | sh installer; needs docker run, npm install/build; configure API key configuration, config file; one-click setup*
+*Some setup. install via curl | sh installer, PowerShell irm | iex installer; needs docker run, npm install/build; configure environment variables, API key configuration; one-click setup*
 
 ## Documentation quality
 
@@ -127,11 +113,11 @@ Score **76/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 51.6 |
-| momentum | 5.0 |
+| popularity | 51.8 |
+| momentum | 4.2 |
 | maintenance | 100.0 |
 | documentation | 76.0 |
-| accessibility | 43.0 |
+| accessibility | 52.0 |
 
 ---
 

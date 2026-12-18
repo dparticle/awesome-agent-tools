@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/TokenEconomizer",
   "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
   "homepage": "",
-  "stars": 9371,
-  "forks": 683,
-  "open_issues": 31,
+  "stars": 9424,
+  "forks": 686,
+  "open_issues": 25,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -33,33 +33,33 @@
     "token-optimization"
   ],
   "created_at": "2026-10-13T04:16:50Z",
-  "updated_at": "2026-12-17T10:51:04Z",
-  "pushed_at": "2026-12-17T09:03:18Z",
+  "updated_at": "2026-12-18T10:32:42Z",
+  "pushed_at": "2026-12-18T07:39:15Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 65,
+  "age_days": 66,
   "days_since_push": 0,
-  "health_score": 79,
+  "health_score": 76,
   "health_components": {
-    "popularity": 79.4,
-    "momentum": 73.0,
+    "popularity": 79.5,
+    "momentum": 61.7,
     "maintenance": 100.0,
     "documentation": 66.0,
     "accessibility": 72.0
   },
-  "tier": "flagship",
+  "tier": "recommended",
   "momentum": {
-    "stars_gained": 438,
+    "stars_gained": 370,
     "days_span": 5,
-    "stars_per_day": 87.6,
-    "lifetime_stars_per_day": 144.17,
+    "stars_per_day": 74.0,
+    "lifetime_stars_per_day": 142.79,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "microsoft/TokenEconomizer",
-    "readme_chars": 36814,
+    "readme_chars": 39321,
     "capabilities": [
       "multi-agent-orchestration",
       "session-persistence",
@@ -76,17 +76,17 @@
       "agent-runtime": "# TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents",
       "mcp-support": "Agent Tool pruning leaves out Written to --- --- --- Claude Code single tools .claude/settings.local.json Codex capability packages .codex/config.toml Copilot CLI whole MCP servers .github/copilot/settings.local.json Pi…",
       "security-isolation": "in did here, only if you choose Share (Feedback)",
-      "gui-desktop": "economizer/config and /tokeneconomizer/repos).",
+      "gui-desktop": "priced from the usage Droid writes beside each log.",
       "notifications": "s reply Esc in the final reply Ctrl+C",
       "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Cursor"
     },
     "capability_hits": {
-      "multi-agent-orchestration": 1,
+      "multi-agent-orchestration": 2,
       "session-persistence": 1,
       "agent-runtime": 3,
       "mcp-support": 1,
       "security-isolation": 1,
-      "gui-desktop": 1,
+      "gui-desktop": 3,
       "notifications": 1,
       "cross-agent-support": 6
     },
@@ -148,13 +148,13 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.081
+      "external_link_ratio": 0.076
     },
     "highlights": [
       "Antigravity CLI support is experimental: it was tested against agy 1.5.1 and 1.5.2 on Windows 11,",
       "opencode support is experimental: it was tested on 1.19.5 and 2.2.0 only, and not in the",
-      "Cursor Agent support is experimental.",
-      "Codex before 0.141.0 does not run plugin hooks at all."
+      "DeepSeek Harness (dsh) support is experimental: it was tested on 0.2.2-rc.5 (macOS and",
+      "Cursor Agent support is experimental."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -165,7 +165,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T10:59:34+00:00",
+  "fetched_at": "2026-12-18T10:34:18+00:00",
   "categories": [
     "desktop-ui",
     "desktop-ui-2",

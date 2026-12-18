@@ -6,9 +6,9 @@
   "url": "https://github.com/affaan-m/ECC",
   "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
   "homepage": "https://ecc.tools",
-  "stars": 324113,
-  "forks": 47402,
-  "open_issues": 278,
+  "stars": 324508,
+  "forks": 47447,
+  "open_issues": 229,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -22,12 +22,12 @@
     "productivity"
   ],
   "created_at": "2026-01-18T00:51:51Z",
-  "updated_at": "2026-12-17T10:56:32Z",
-  "pushed_at": "2026-12-17T10:39:16Z",
+  "updated_at": "2026-12-18T10:24:53Z",
+  "pushed_at": "2026-12-18T10:31:39Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 333,
+  "age_days": 334,
   "days_since_push": 0,
   "health_score": 89,
   "health_components": {
@@ -39,16 +39,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 2375,
+    "stars_gained": 2197,
     "days_span": 5,
-    "stars_per_day": 475.0,
-    "lifetime_stars_per_day": 973.31,
+    "stars_per_day": 439.4,
+    "lifetime_stars_per_day": 971.58,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "affaan-m/ECC",
-    "readme_chars": 118529,
+    "readme_chars": 119372,
     "capabilities": [
       "auto-failover",
       "multi-agent-orchestration",
@@ -76,7 +76,7 @@
       "api-gateway": "eway remaps model names, configure that in Claude Code rather than in ECC.",
       "session-persistence": "ions/ecc/, applyTo: globs)",
       "memory-context": "r debugging, before continuing feature work",
-      "skills-plugins": "tokens use macOS Keychain by default; explicit file fallback must retain owner-only directory/file permissions.",
+      "skills-plugins": "Choose additional skills from the canonical skills/ directory.",
       "agent-runtime": "te ECC, change scope, or change its hook profile.",
       "mcp-support": "Current Codex releases can install ECC as a native repo-marketplace plugin.",
       "security-isolation": "**beforeSubmitPrompt**: Detects secrets (sk-, ghp, AKIA patterns) in prompts",
@@ -94,7 +94,7 @@
       "api-gateway": 1,
       "session-persistence": 1,
       "memory-context": 1,
-      "skills-plugins": 8,
+      "skills-plugins": 9,
       "agent-runtime": 1,
       "mcp-support": 46,
       "security-isolation": 1,
@@ -174,7 +174,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.363
+      "external_link_ratio": 0.36
     },
     "highlights": [
       "Skills format (SKILL.md with YAML frontmatter) works across Claude Code, Codex, OpenCode, and GitHub Copilot CLI",
@@ -196,11 +196,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T10:59:45+00:00",
+  "fetched_at": "2026-12-18T10:34:30+00:00",
   "categories": [
     "desktop-ui",
     "gateways-sharing",
-    "parallelism"
+    "notifications"
   ],
   "primary_category": "gateways-sharing",
   "lifecycle": {

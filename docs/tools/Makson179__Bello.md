@@ -13,8 +13,8 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 451 |
-| Star velocity | 0.0/day (history basis, 11d span) |
-| Health score | 52/100 |
+| Star velocity | 0.0/day (history basis, 12d span) |
+| Health score | 51/100 |
 | Documentation | 52/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
@@ -22,7 +22,7 @@
 | Language | Python |
 | Created | 2026-05-24 |
 | Last push | 2026-12-17 (0 days ago) |
-| Analyzed README | 20,425 chars from `raw:HEAD/README.md` |
+| Analyzed README | 21,108 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -44,20 +44,20 @@
 
 ### Cross-agent support
 
-> Mentions Claude Code, Codex
+> Mentions Claude Code, Codex, OpenCode
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 28/100)
+- **Difficulty:** 🟢 Easy (friction score 34/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `pipx install bello`
 
 **Signals that make it easy:** pip install
 
-**Configuration required:** sign-in required, process manager
+**Configuration required:** config.json/yaml/toml, sign-in required, process manager
 
-*Easy. install via pip install; configure sign-in required, process manager*
+*Easy. install via pip install; configure config.json/yaml/toml, sign-in required*
 
 ## Documentation quality
 
@@ -81,7 +81,7 @@ Score **52/100**, based on these detected signals:
 | momentum | 0.0 |
 | maintenance | 100.0 |
 | documentation | 52.0 |
-| accessibility | 72.0 |
+| accessibility | 66.0 |
 
 ---
 

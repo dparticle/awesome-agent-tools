@@ -6,9 +6,9 @@
   "url": "https://github.com/google/elephant-goldfish-model",
   "description": "Open-source plugin for designing and reviewing software with agents",
   "homepage": "https://egm.dev",
-  "stars": 27445,
-  "forks": 2052,
-  "open_issues": 131,
+  "stars": 27537,
+  "forks": 2055,
+  "open_issues": 133,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -30,27 +30,27 @@
     "spec-driven-development"
   ],
   "created_at": "2026-09-13T16:31:06Z",
-  "updated_at": "2026-12-17T10:37:58Z",
-  "pushed_at": "2026-12-16T14:10:54Z",
+  "updated_at": "2026-12-18T10:10:50Z",
+  "pushed_at": "2026-12-18T04:54:39Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 94,
+  "age_days": 95,
   "days_since_push": 0,
   "health_score": 82,
   "health_components": {
     "popularity": 88.8,
-    "momentum": 87.2,
+    "momentum": 85.3,
     "maintenance": 100.0,
     "documentation": 44.0,
     "accessibility": 76.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 523,
+    "stars_gained": 512,
     "days_span": 5,
-    "stars_per_day": 104.6,
-    "lifetime_stars_per_day": 291.97,
+    "stars_per_day": 102.4,
+    "lifetime_stars_per_day": 289.86,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -131,7 +131,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T10:59:25+00:00",
+  "fetched_at": "2026-12-18T10:34:09+00:00",
   "categories": [
     "desktop-ui",
     "desktop-ui-2",

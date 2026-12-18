@@ -7,8 +7,8 @@
   "description": "Open-source persistent memory for AI coding agents. This Coding agents memory will records issues, attempts, fixes and decisions, then warns your agent before it repeats an approach that already failed. Native MCP server for Claude Code, Cursor, Antigravity and Codex. 100% local",
   "homepage": "https://www.projectmem.dev",
   "stars": 898,
-  "forks": 55,
-  "open_issues": 2,
+  "forks": 56,
+  "open_issues": 3,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -38,22 +38,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 221,
-  "days_since_push": 19,
+  "age_days": 222,
+  "days_since_push": 20,
   "health_score": 58,
   "health_components": {
     "popularity": 59.1,
-    "momentum": 0.8,
+    "momentum": 0.7,
     "maintenance": 92.0,
     "documentation": 68.0,
     "accessibility": 100.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 5,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 1.0,
-    "lifetime_stars_per_day": 4.06,
+    "stars_per_day": 0.8,
+    "lifetime_stars_per_day": 4.05,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -153,7 +153,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T11:00:33+00:00",
+  "fetched_at": "2026-12-18T10:35:26+00:00",
   "categories": [
     "desktop-ui-2",
     "gateways-sharing"
@@ -182,14 +182,14 @@
         "memory-context",
         "usage-analytics"
       ],
-      "star_ratio": 16.962,
-      "momentum_ratio": 126.2,
+      "star_ratio": 17.055,
+      "momentum_ratio": 144.25,
       "setup_delta": 12,
       "dominance": 0.94,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "16.96x the stars (15,232 vs 898)",
-        "126.20x the star velocity (126.2/day vs 1.0/day)",
+        "17.05x the stars (15,315 vs 898)",
+        "144.25x the star velocity (115.4/day vs 0.8/day)",
         "slightly heavier setup (+12 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -217,7 +217,7 @@
           "usage-analytics"
         ],
         "incumbent_health": 58,
-        "challenger_health": 87,
+        "challenger_health": 86,
         "incumbent_setup_score": 8,
         "challenger_setup_score": 20
       }

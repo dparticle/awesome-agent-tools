@@ -8,7 +8,7 @@
   "homepage": "https://www.npmjs.com/package/@mcpware/cross-code-organizer",
   "stars": 398,
   "forks": 35,
-  "open_issues": 9,
+  "open_issues": 2,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -35,32 +35,32 @@
   ],
   "created_at": "2026-03-18T21:50:10Z",
   "updated_at": "2026-12-16T23:30:21Z",
-  "pushed_at": "2026-12-15T09:17:53Z",
+  "pushed_at": "2026-12-18T02:59:30Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 273,
-  "days_since_push": 2,
-  "health_score": 54,
+  "age_days": 274,
+  "days_since_push": 0,
+  "health_score": 55,
   "health_components": {
     "popularity": 52.0,
     "momentum": 0.3,
     "maintenance": 100.0,
     "documentation": 64.0,
-    "accessibility": 80.0
+    "accessibility": 82.0
   },
   "tier": "notable",
   "momentum": {
     "stars_gained": 2,
     "days_span": 5,
     "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 1.46,
+    "lifetime_stars_per_day": 1.45,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "mcpware/cross-code-organizer",
-    "readme_chars": 42102,
+    "readme_chars": 43257,
     "capabilities": [
       "usage-analytics",
       "skills-plugins",
@@ -71,37 +71,40 @@
     ],
     "capability_evidence": {
       "usage-analytics": "es and expanded related work section (Kiji Inspector, Safe-SAIL, CC-Delta, MCP Threat Modeling)",
-      "skills-plugins": "or inspect its config — without switching tools.",
+      "skills-plugins": "the connected client lists with the server you expected.",
       "agent-runtime": "",
       "mcp-support": "nd every module, how they connect, and where to look before making any claim about the code.",
-      "gui-desktop": "to-installs a /cco skill for Claude Code.",
+      "gui-desktop": "",
       "cross-agent-support": "Mentions Aider, Claude Code, Codex, Cursor"
     },
     "capability_hits": {
       "usage-analytics": 1,
       "skills-plugins": 2,
       "agent-runtime": 1,
-      "mcp-support": 65,
+      "mcp-support": 66,
       "gui-desktop": 1,
       "cross-agent-support": 5
     },
     "friction": {
-      "level": "low",
-      "score": 20,
+      "level": "turnkey",
+      "score": 18,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
-        "npx one-liner"
+        "npx one-liner",
+        "global npm install",
+        "native installer / package"
       ],
-      "hard_signals": [],
+      "hard_signals": [
+        "npm install/build"
+      ],
       "config_signals": [
         "config file",
         "database migration",
         "process manager"
       ],
       "friendliness_signals": [
-        "one-click setup",
-        "GUI application"
+        "one-click setup"
       ],
       "platforms": [
         "macOS",
@@ -109,8 +112,8 @@
         "Linux",
         "Web"
       ],
-      "note_en": "Easy. install via npx one-liner; configure config file, database migration; one-click setup",
-      "note_zh": "较易上手。可通过 npx one-liner 安装；需配置 config file、database migration；one-click setup"
+      "note_en": "Turnkey. install via npx one-liner, global npm install; needs npm install/build; configure config file, database migration; one-click setup",
+      "note_zh": "开箱即用。可通过 npx one-liner、global npm install 安装；需要 npm install/build；需配置 config file、database migration；one-click setup"
     },
     "doc_score": 64,
     "doc_signals": [
@@ -135,19 +138,19 @@
     ],
     "summary_en": "English | 简体中文 | 繁體中文 | 廣東話 | 日本語 | 한국어 | Español | Bahasa Indonesia | Italiano | Português | Türkçe | Tiếng Việt | ไทย",
     "summary_zh": "",
-    "install_hint": "npx @mcpware/cross-code-organizer --distill <session.jsonl>",
+    "install_hint": "npm install -g @mcpware/cross-code-organizer",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.499
+      "external_link_ratio": 0.532
     },
     "highlights": [
+      "v0.20.1 pins the CLI in the Claude plugin, MCP configuration and generated /cco skill.",
       "Qwen external-transfer and threshold reports: research/ROUTEGUARDEXTERNALQWENFIXEDLAYERS2026-06-03.md and research/THRESHOLDCALIBRATIONQWENPOOLED_2026-06-03.md",
       "Model lanes: Qwen2.5-0.5B fixed-layer raw activations as the current warn/review candidate, Pythia-70M raw/SAE canary and explanation lane, Gemma 1B/4B optional deep-scan candidates",
-      "v0.14.0: Extracted effective logic into shared module, 30 unit tests for effective rules and move destinations",
-      "Per-item token counts (ai-tokenizer ~99.8% accuracy)"
+      "v0.14.0: Extracted effective logic into shared module, 30 unit tests for effective rules and move destinations"
     ],
     "summary_zh_native": "English | 简体中文 | 繁體中文 | 廣東話 | 日本語 | 한국어 | Español | Bahasa Indonesia | Italiano | Português | Türkçe | Tiếng Việt | ไทย",
     "highlights_zh": [
@@ -163,7 +166,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T11:00:55+00:00",
+  "fetched_at": "2026-12-18T10:35:51+00:00",
   "categories": [
     "desktop-ui",
     "desktop-ui-2",
@@ -183,7 +186,7 @@
       "challenger_name": "genspark-ai/genoffice",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "high",
+      "confidence": "medium",
       "coverage": 1.0,
       "covered": [
         "agent-runtime",
@@ -193,15 +196,15 @@
         "skills-plugins",
         "usage-analytics"
       ],
-      "star_ratio": 38.271,
-      "momentum_ratio": 315.5,
-      "setup_delta": 0,
-      "dominance": 1.0,
+      "star_ratio": 38.48,
+      "momentum_ratio": 288.5,
+      "setup_delta": 2,
+      "dominance": 0.99,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "38.27x the stars (15,232 vs 398)",
-        "315.50x the star velocity (126.2/day vs 0.4/day)",
-        "no harder to set up (20 vs 20 friction)"
+        "38.48x the stars (15,315 vs 398)",
+        "288.50x the star velocity (115.4/day vs 0.4/day)",
+        "slightly heavier setup (+2 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -227,9 +230,9 @@
           "skills-plugins",
           "usage-analytics"
         ],
-        "incumbent_health": 54,
-        "challenger_health": 87,
-        "incumbent_setup_score": 20,
+        "incumbent_health": 55,
+        "challenger_health": 86,
+        "incumbent_setup_score": 18,
         "challenger_setup_score": 20
       }
     }

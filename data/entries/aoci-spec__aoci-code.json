@@ -6,9 +6,9 @@
   "url": "https://github.com/aoci-spec/aoci-code",
   "description": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.",
   "homepage": "www.aoci.ai",
-  "stars": 3334,
+  "stars": 3341,
   "forks": 298,
-  "open_issues": 49,
+  "open_issues": 36,
   "language": "Go",
   "license": "NOASSERTION",
   "topics": [
@@ -34,27 +34,27 @@
     "repo-map"
   ],
   "created_at": "2026-08-08T11:33:08Z",
-  "updated_at": "2026-12-17T06:55:08Z",
-  "pushed_at": "2026-12-13T18:08:22Z",
+  "updated_at": "2026-12-18T09:51:42Z",
+  "pushed_at": "2026-12-18T03:49:45Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 130,
-  "days_since_push": 3,
+  "age_days": 131,
+  "days_since_push": 0,
   "health_score": 56,
   "health_components": {
     "popularity": 70.5,
-    "momentum": 3.0,
+    "momentum": 3.2,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 27.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 18,
+    "stars_gained": 19,
     "days_span": 5,
-    "stars_per_day": 3.6,
-    "lifetime_stars_per_day": 25.65,
+    "stars_per_day": 3.8,
+    "lifetime_stars_per_day": 25.5,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -158,7 +158,7 @@
     "highlights": [
       "Close any pending AOCI work with the 0.1.x binary first.",
       "Upgrade every machine that works on the repository together.",
-      "Fault-injection scenarios — 118 scenarios covering cursor tampering,",
+      "Fault-injection scenarios — 124 scenarios covering cursor tampering,",
       "Protocol conformance — 62 read-only checks of the MCP wire surface,"
     ],
     "summary_zh_native": "AOCI-CODE 是一种为 AI Agent 建立软件项目全局认知的索引方法，可提供持久化、可治理的代码仓库认知地图。",
@@ -175,7 +175,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T11:00:13+00:00",
+  "fetched_at": "2026-12-18T10:35:01+00:00",
   "categories": [
     "desktop-ui-2",
     "providers-2",
@@ -208,14 +208,14 @@
         "multi-agent-orchestration",
         "session-persistence"
       ],
-      "star_ratio": 20.391,
-      "momentum_ratio": 51.389,
+      "star_ratio": 20.384,
+      "momentum_ratio": 46.368,
       "setup_delta": -16,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (9/9)",
-        "20.39x the stars (67,983 vs 3,334)",
-        "51.39x the star velocity (185.0/day vs 3.6/day)",
+        "20.38x the stars (68,102 vs 3,341)",
+        "46.37x the star velocity (176.2/day vs 3.8/day)",
         "no harder to set up (57 vs 73 friction)"
       ],
       "reasons_zh": [],

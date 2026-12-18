@@ -21,7 +21,7 @@
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2021-09-12 |
-| Last push | 2026-12-11 (5 days ago) |
+| Last push | 2026-12-11 (6 days ago) |
 | Analyzed README | 25,556 chars from `raw:HEAD/docs/README.md` |
 
 > ⚠️ **Superseded by [greenfield-inc/Pane](https://github.com/greenfield-inc/Pane)** — Superseded by greenfield-inc/Pane: covers 100% of capabilities (7/7).

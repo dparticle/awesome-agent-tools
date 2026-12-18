@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 12,245 |
-| Star velocity | 90.0/day (lifetime basis, 136d span) |
+| Stars | 12,422 |
+| Star velocity | 90.7/day (lifetime basis, 137d span) |
 | Health score | 82/100 |
 | Documentation | 73/100 |
 | Tier | 🏆 Flagship |
@@ -22,7 +22,7 @@
 | Language | Python |
 | Created | 2026-08-03 |
 | Last push | 2026-12-17 (0 days ago) |
-| Analyzed README | 68,204 chars from `raw:HEAD/README.md` |
+| Analyzed README | 69,079 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -46,7 +46,7 @@
 
 ### Cross-agent support
 
-> Mentions Claude Code, Codex
+> Mentions Claude Code, Codex, Cursor
 
 ## Setup reality check
 
@@ -79,8 +79,8 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 81.8 |
-| momentum | 75.0 |
+| popularity | 81.9 |
+| momentum | 75.6 |
 | maintenance | 100.0 |
 | documentation | 73.0 |
 | accessibility | 79.0 |

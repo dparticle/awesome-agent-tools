@@ -6,9 +6,9 @@
   "url": "https://github.com/career-ops-hq/career-ops",
   "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
   "homepage": "https://career-ops.org",
-  "stars": 89076,
-  "forks": 16170,
-  "open_issues": 778,
+  "stars": 89276,
+  "forks": 16211,
+  "open_issues": 735,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "resume"
   ],
   "created_at": "2026-04-04T18:21:18Z",
-  "updated_at": "2026-12-17T10:44:44Z",
-  "pushed_at": "2026-12-16T22:17:48Z",
+  "updated_at": "2026-12-18T10:25:42Z",
+  "pushed_at": "2026-12-18T10:31:43Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 256,
+  "age_days": 257,
   "days_since_push": 0,
   "health_score": 90,
   "health_components": {
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 985,
+    "stars_gained": 1020,
     "days_span": 5,
-    "stars_per_day": 197.0,
-    "lifetime_stars_per_day": 347.95,
+    "stars_per_day": 204.0,
+    "lifetime_stars_per_day": 347.38,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -158,12 +158,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T10:59:52+00:00",
+  "fetched_at": "2026-12-18T10:34:38+00:00",
   "categories": [
-    "desktop-ui-2",
-    "gateways"
+    "desktop-ui-2"
   ],
-  "primary_category": "gateways",
+  "primary_category": "desktop-ui-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

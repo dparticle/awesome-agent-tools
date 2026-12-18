@@ -2,7 +2,7 @@
 
 # walidboulanouar/freefall
 
-> Freefall is a voice and screen agent for macOS that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine.
+> Freefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine.
 
 [Repository](https://github.com/walidboulanouar/freefall) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 22,536 |
-| Star velocity | 11268.0/day (lifetime basis, 2d span) |
-| Health score | 85/100 |
+| Stars | 28,124 |
+| Star velocity | 9374.7/day (lifetime basis, 3d span) |
+| Health score | 86/100 |
 | Documentation | 61/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-12-15 |
-| Last push | 2026-12-17 (0 days ago) |
-| Analyzed README | 50,201 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-18 (0 days ago) |
+| Analyzed README | 51,337 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -50,7 +50,7 @@
 
 ### GUI / desktop app
 
-> el so the big model only plans.
+> 2026) ships for Mac, Windows and Linux.
 
 ### Voice input
 
@@ -95,7 +95,7 @@ Score **61/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 87.1 |
+| popularity | 89.0 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 61.0 |

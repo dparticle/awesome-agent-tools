@@ -28,22 +28,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 188,
-  "days_since_push": 22,
+  "age_days": 189,
+  "days_since_push": 23,
   "health_score": 44,
   "health_components": {
     "popularity": 54.2,
-    "momentum": 0.3,
+    "momentum": 0.2,
     "maintenance": 92.0,
     "documentation": 50.0,
     "accessibility": 22.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 2.74,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 2.72,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -132,7 +132,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T11:00:46+00:00",
+  "fetched_at": "2026-12-18T10:35:40+00:00",
   "categories": [
     "billing-2",
     "gateways-sharing",
@@ -140,71 +140,10 @@
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (6/6).",
-    "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (6/6)。",
-    "superseded_by": "rohitg00/agentmemory",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "vercel-labs/personal-agent-template",
-      "challenger": "rohitg00/agentmemory",
-      "incumbent_name": "vercel-labs/personal-agent-template",
-      "challenger_name": "rohitg00/agentmemory",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "gui-desktop",
-        "mcp-support",
-        "memory-context",
-        "notifications",
-        "self-hosted",
-        "session-persistence"
-      ],
-      "star_ratio": 60.13,
-      "momentum_ratio": 37.0,
-      "setup_delta": -37,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (6/6)",
-        "60.13x the stars (30,967 vs 515)",
-        "37.00x the star velocity (14.8/day vs 0.4/day)",
-        "no harder to set up (41 vs 78 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "notifications",
-          "self-hosted",
-          "session-persistence"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "quota-management",
-          "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
-          "team-collaboration"
-        ],
-        "incumbent_health": 44,
-        "challenger_health": 67,
-        "incumbent_setup_score": 78,
-        "challenger_setup_score": 41
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

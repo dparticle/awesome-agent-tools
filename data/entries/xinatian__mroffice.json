@@ -6,7 +6,7 @@
   "url": "https://github.com/XinaTian/MROffice",
   "description": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases, calendar. Copilot edits real Word, Excel and PowerPoint files; MCP for Claude, ChatGPT, Codex.",
   "homepage": "https://mr-note.com",
-  "stars": 4477,
+  "stars": 4475,
   "forks": 218,
   "open_issues": 2,
   "language": "TypeScript",
@@ -34,13 +34,13 @@
     "xlsx"
   ],
   "created_at": "2026-11-10T17:54:07Z",
-  "updated_at": "2026-12-17T09:35:52Z",
+  "updated_at": "2026-12-18T00:49:58Z",
   "pushed_at": "2026-12-12T22:50:01Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 36,
-  "days_since_push": 4,
+  "age_days": 37,
+  "days_since_push": 5,
   "health_score": 80,
   "health_components": {
     "popularity": 73.0,
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 4477,
-    "days_span": 36,
-    "stars_per_day": 124.36,
-    "lifetime_stars_per_day": 124.36,
+    "stars_gained": 4475,
+    "days_span": 37,
+    "stars_per_day": 120.95,
+    "lifetime_stars_per_day": 120.95,
     "basis": "lifetime",
     "is_fast_riser": true
   },
@@ -146,12 +146,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T10:59:41+00:00",
+  "fetched_at": "2026-12-18T10:34:27+00:00",
   "categories": [
-    "desktop-ui-2",
     "gateways-sharing"
   ],
-  "primary_category": "desktop-ui-2",
+  "primary_category": "gateways-sharing",
   "lifecycle": {
     "state": "active",
     "note_en": "",

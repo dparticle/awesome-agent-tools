@@ -6,8 +6,8 @@
   "url": "https://github.com/AhmadHassan-BTed/Jantt",
   "description": "Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, dependencies, and budgets offline or in free cloud rooms, import/export MS Project and P6, or embed in React, Vue, Svelte, Python, and MCP.",
   "homepage": "https://ahmadhassan-bted.github.io/Jantt/",
-  "stars": 6230,
-  "forks": 33,
+  "stars": 6227,
+  "forks": 34,
   "open_issues": 0,
   "language": "TypeScript",
   "license": "MIT",
@@ -34,29 +34,29 @@
     "typescript"
   ],
   "created_at": "2026-08-28T07:32:35Z",
-  "updated_at": "2026-12-17T00:33:31Z",
+  "updated_at": "2026-12-18T07:19:10Z",
   "pushed_at": "2026-12-16T19:30:01Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 111,
-  "days_since_push": 0,
-  "health_score": 63,
+  "age_days": 112,
+  "days_since_push": 1,
+  "health_score": 74,
   "health_components": {
     "popularity": 75.9,
-    "momentum": 0.2,
+    "momentum": 46.3,
     "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 87.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 1,
-    "days_span": 5,
-    "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 56.13,
-    "basis": "history",
-    "is_fast_riser": false
+    "stars_gained": 6227,
+    "days_span": 112,
+    "stars_per_day": 55.6,
+    "lifetime_stars_per_day": 55.6,
+    "basis": "lifetime",
+    "is_fast_riser": true
   },
   "analysis": {
     "full_name": "AhmadHassan-BTed/Jantt",
@@ -164,80 +164,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T10:59:39+00:00",
+  "fetched_at": "2026-12-18T10:34:25+00:00",
   "categories": [
     "desktop-ui-2",
     "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by VoltAgent/claude-code-skills: covers 100% of capabilities (6/6).",
-    "note_zh": "已被 VoltAgent/claude-code-skills 取代：covers 100% of capabilities (6/6)。",
-    "superseded_by": "VoltAgent/claude-code-skills",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "ahmadhassan-bted/jantt",
-      "challenger": "voltagent/claude-code-skills",
-      "incumbent_name": "AhmadHassan-BTed/Jantt",
-      "challenger_name": "VoltAgent/claude-code-skills",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "cross-agent-support",
-        "gui-desktop",
-        "mcp-support",
-        "mobile-access",
-        "model-routing",
-        "team-collaboration"
-      ],
-      "star_ratio": 6.127,
-      "momentum_ratio": 459.95,
-      "setup_delta": 10,
-      "dominance": 0.95,
-      "reasons": [
-        "covers 100% of capabilities (6/6)",
-        "6.13x the stars (38,174 vs 6,230)",
-        "459.95x the star velocity (92.0/day vs 0.2/day)",
-        "slightly heavier setup (+10 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "mobile-access",
-          "model-routing",
-          "team-collaboration"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "parallel-execution",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "team-collaboration",
-          "usage-analytics",
-          "voice-input",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 63,
-        "challenger_health": 86,
-        "incumbent_setup_score": 13,
-        "challenger_setup_score": 23
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 311,
-  "days_since_push": 45,
+  "age_days": 312,
+  "days_since_push": 46,
   "health_score": 46,
   "health_components": {
     "popularity": 53.9,
@@ -54,7 +54,7 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 1.59,
+    "lifetime_stars_per_day": 1.58,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -135,25 +135,25 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T11:00:48+00:00",
+  "fetched_at": "2026-12-18T10:35:43+00:00",
   "categories": [
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "rohitg00/agentmemory",
+    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "HKUDS/DeepTutor",
     "challenger": "",
     "supersede": {
       "incumbent": "josstei/maestro-orchestrate",
-      "challenger": "rohitg00/agentmemory",
+      "challenger": "hkuds/deeptutor",
       "incumbent_name": "josstei/maestro-orchestrate",
-      "challenger_name": "rohitg00/agentmemory",
+      "challenger_name": "HKUDS/DeepTutor",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "high",
+      "confidence": "medium",
       "coverage": 1.0,
       "covered": [
         "cross-agent-support",
@@ -161,15 +161,15 @@
         "multi-agent-orchestration",
         "session-persistence"
       ],
-      "star_ratio": 62.686,
-      "momentum_ratio": 74.0,
-      "setup_delta": -10,
-      "dominance": 1.0,
+      "star_ratio": 137.858,
+      "momentum_ratio": 881.0,
+      "setup_delta": 6,
+      "dominance": 0.97,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "62.69x the stars (30,967 vs 494)",
-        "74.00x the star velocity (14.8/day vs 0.2/day)",
-        "no harder to set up (41 vs 51 friction)"
+        "137.86x the stars (68,102 vs 494)",
+        "881.00x the star velocity (176.2/day vs 0.2/day)",
+        "slightly heavier setup (+6 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -181,26 +181,27 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "api-gateway",
+          "auto-failover",
           "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
           "model-routing",
+          "multi-account-switching",
           "multi-agent-orchestration",
-          "notifications",
-          "quota-management",
           "security-isolation",
           "self-hosted",
           "session-persistence",
           "skills-plugins",
-          "team-collaboration"
+          "team-collaboration",
+          "usage-analytics",
+          "worktree-isolation"
         ],
         "incumbent_health": 46,
-        "challenger_health": 67,
+        "challenger_health": 89,
         "incumbent_setup_score": 51,
-        "challenger_setup_score": 41
+        "challenger_setup_score": 57
       }
     }
   }

@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 9,371 |
-| Star velocity | 87.6/day (history basis, 5d span) |
-| Health score | 79/100 |
+| Stars | 9,424 |
+| Star velocity | 74.0/day (history basis, 5d span) |
+| Health score | 76/100 |
 | Documentation | 66/100 |
-| Tier | 🏆 Flagship |
+| Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-10-13 |
-| Last push | 2026-12-17 (0 days ago) |
-| Analyzed README | 36,814 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-18 (0 days ago) |
+| Analyzed README | 39,321 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -46,7 +46,7 @@
 
 ### GUI / desktop app
 
-> economizer/config and /tokeneconomizer/repos).
+> priced from the usage Droid writes beside each log.
 
 ### Notifications
 
@@ -90,8 +90,8 @@ Score **66/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 79.4 |
-| momentum | 73.0 |
+| popularity | 79.5 |
+| momentum | 61.7 |
 | maintenance | 100.0 |
 | documentation | 66.0 |
 | accessibility | 72.0 |

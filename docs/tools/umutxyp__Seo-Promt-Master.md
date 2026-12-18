@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 609 |
-| Star velocity | 0.3/day (history basis, 11d span) |
+| Star velocity | 0.2/day (history basis, 12d span) |
 | Health score | 54/100 |
 | Documentation | 63/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | JavaScript |
 | Created | 2022-03-18 |
-| Last push | 2026-12-16 (1 days ago) |
+| Last push | 2026-12-16 (2 days ago) |
 | Analyzed README | 25,630 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG)** — Superseded by Marker-Inc-Korea/AutoRAG: covers 100% of capabilities (4/4).

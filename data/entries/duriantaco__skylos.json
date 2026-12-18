@@ -8,7 +8,7 @@
   "homepage": "https://skylos.dev/",
   "stars": 966,
   "forks": 79,
-  "open_issues": 6,
+  "open_issues": 0,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -35,32 +35,32 @@
   ],
   "created_at": "2025-04-28T14:41:35Z",
   "updated_at": "2026-12-16T20:42:19Z",
-  "pushed_at": "2026-12-16T03:23:42Z",
+  "pushed_at": "2026-12-18T10:25:02Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 597,
-  "days_since_push": 1,
+  "age_days": 598,
+  "days_since_push": 0,
   "health_score": 56,
   "health_components": {
     "popularity": 59.7,
-    "momentum": 0.3,
+    "momentum": 0.5,
     "maintenance": 100.0,
     "documentation": 83.0,
     "accessibility": 51.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 0.4,
+    "stars_per_day": 0.6,
     "lifetime_stars_per_day": 1.62,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "duriantaco/skylos",
-    "readme_chars": 26059,
+    "readme_chars": 26257,
     "capabilities": [
       "billing-metering",
       "agent-runtime",
@@ -149,7 +149,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.998
+      "external_link_ratio": 0.99
     },
     "highlights": [
       "Go uses the bundled skylos-go engine (included in Linux, macOS 12+, and Windows wheels; elsewhere skylos doctor prints the build command).",
@@ -166,11 +166,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T11:00:31+00:00",
+  "fetched_at": "2026-12-18T10:35:23+00:00",
   "categories": [
     "billing-2",
-    "desktop-ui-2",
-    "gateways-sharing"
+    "gateways-sharing",
+    "notifications"
   ],
   "primary_category": "billing-2",
   "lifecycle": {

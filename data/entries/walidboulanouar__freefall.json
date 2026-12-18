@@ -6,9 +6,9 @@
   "url": "https://github.com/walidboulanouar/freefall",
   "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
   "homepage": "freefall.run",
-  "stars": 22536,
-  "forks": 4063,
-  "open_issues": 1478,
+  "stars": 28124,
+  "forks": 4920,
+  "open_issues": 1733,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -32,16 +32,16 @@
     "windows"
   ],
   "created_at": "2026-12-15T00:03:35Z",
-  "updated_at": "2026-12-17T10:58:29Z",
-  "pushed_at": "2026-12-17T06:28:26Z",
+  "updated_at": "2026-12-18T10:33:16Z",
+  "pushed_at": "2026-12-18T07:10:27Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 2,
+  "age_days": 3,
   "days_since_push": 0,
-  "health_score": 85,
+  "health_score": 86,
   "health_components": {
-    "popularity": 87.1,
+    "popularity": 89.0,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 61.0,
@@ -49,16 +49,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 22536,
-    "days_span": 2,
-    "stars_per_day": 11268.0,
-    "lifetime_stars_per_day": 11268.0,
+    "stars_gained": 28124,
+    "days_span": 3,
+    "stars_per_day": 9374.67,
+    "lifetime_stars_per_day": 9374.67,
     "basis": "lifetime",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "walidboulanouar/freefall",
-    "readme_chars": 50201,
+    "readme_chars": 51337,
     "capabilities": [
       "auto-failover",
       "model-routing",
@@ -77,7 +77,7 @@
       "agent-runtime": "ans steps on your real screen and shows where it would act, and clicks nothing.",
       "mcp-support": "Every action logs observation, transport, inference, dispatch, app response and feedback time to local JSONL.",
       "self-hosted": "deepseek: DeepSeek Chat Completions, streamed with thinking off, e.g.",
-      "gui-desktop": "el so the big model only plans.",
+      "gui-desktop": "2026) ships for Mac, Windows and Linux.",
       "voice-input": "server on 127.0.0.1; other hosts, redirects and proxies are refused.",
       "cross-agent-support": "Mentions Claude Code, Codex, Cursor"
     },
@@ -144,7 +144,7 @@
       "Codex",
       "Cursor"
     ],
-    "summary_en": "Freefall is a voice and screen agent for macOS that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine.",
+    "summary_en": "Freefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine.",
     "summary_zh": "",
     "install_hint": "curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh",
     "source": "raw:HEAD/README.md",
@@ -152,7 +152,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.139
+      "external_link_ratio": 0.136
     },
     "highlights": [
       "MCP stays local. HTTP binds to 127.0.0.1 and requires a bearer token. Anyone with the token can use the same brain and see screen images. Share it only with trusted clients.",
@@ -169,7 +169,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T10:59:26+00:00",
+  "fetched_at": "2026-12-18T10:34:09+00:00",
   "categories": [
     "desktop-ui-2",
     "gateways-sharing",

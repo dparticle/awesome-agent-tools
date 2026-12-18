@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 527 |
-| Star velocity | 11.4/day (history basis, 5d span) |
+| Stars | 541 |
+| Star velocity | 13.2/day (history basis, 5d span) |
 | Health score | 54/100 |
 | Documentation | 55/100 |
 | Tier | 🔹 Notable |
@@ -21,10 +21,10 @@
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-04-05 |
-| Last push | 2026-12-16 (0 days ago) |
+| Last push | 2026-12-18 (0 days ago) |
 | Analyzed README | 8,054 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory)** — Superseded by rohitg00/agentmemory: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory)** — Superseded by akitaonrails/ai-memory: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -75,8 +75,8 @@ Score **55/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 54.4 |
-| momentum | 9.5 |
+| popularity | 54.7 |
+| momentum | 11.0 |
 | maintenance | 100.0 |
 | documentation | 55.0 |
 | accessibility | 63.0 |

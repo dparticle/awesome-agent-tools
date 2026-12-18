@@ -18,21 +18,21 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 734,
-  "days_since_push": 8,
+  "age_days": 735,
+  "days_since_push": 9,
   "health_score": 46,
   "health_components": {
     "popularity": 55.4,
-    "momentum": 0.5,
+    "momentum": 0.3,
     "maintenance": 92.0,
     "documentation": 35.0,
     "accessibility": 54.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
+    "stars_gained": 2,
     "days_span": 5,
-    "stars_per_day": 0.6,
+    "stars_per_day": 0.4,
     "lifetime_stars_per_day": 0.8,
     "basis": "history",
     "is_fast_riser": false
@@ -124,22 +124,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T11:00:41+00:00",
+  "fetched_at": "2026-12-18T10:35:35+00:00",
   "categories": [
     "gateways-sharing"
   ],
   "primary_category": "gateways-sharing",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by nexu-io/open-design: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 nexu-io/open-design 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "nexu-io/open-design",
+    "note_en": "Superseded by langfuse/langfuse: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 langfuse/langfuse 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "langfuse/langfuse",
     "challenger": "",
     "supersede": {
       "incumbent": "kagisearch/kagimcp",
-      "challenger": "nexu-io/open-design",
+      "challenger": "langfuse/langfuse",
       "incumbent_name": "kagisearch/kagimcp",
-      "challenger_name": "nexu-io/open-design",
+      "challenger_name": "langfuse/langfuse",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -150,15 +150,15 @@
         "model-routing",
         "self-hosted"
       ],
-      "star_ratio": 191.738,
-      "momentum_ratio": 165.667,
-      "setup_delta": -17,
+      "star_ratio": 66.092,
+      "momentum_ratio": 122.5,
+      "setup_delta": -22,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "191.74x the stars (112,550 vs 587)",
-        "165.67x the star velocity (99.4/day vs 0.6/day)",
-        "no harder to set up (29 vs 46 friction)"
+        "66.09x the stars (38,796 vs 587)",
+        "122.50x the star velocity (49.0/day vs 0.4/day)",
+        "no harder to set up (24 vs 46 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -170,21 +170,19 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "api-gateway",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
-          "mobile-access",
           "model-routing",
-          "quota-distribution",
+          "multi-agent-orchestration",
           "self-hosted",
-          "session-persistence",
-          "skills-plugins"
+          "skills-plugins",
+          "usage-analytics"
         ],
         "incumbent_health": 46,
-        "challenger_health": 91,
+        "challenger_health": 79,
         "incumbent_setup_score": 46,
-        "challenger_setup_score": 29
+        "challenger_setup_score": 24
       }
     }
   }

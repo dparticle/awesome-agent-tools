@@ -6,8 +6,8 @@
   "url": "https://github.com/patch-gg/pixelfx",
   "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
   "homepage": "https://patch-gg.github.io/pixelfx/",
-  "stars": 13104,
-  "forks": 1630,
+  "stars": 13189,
+  "forks": 1641,
   "open_issues": 26,
   "language": "JavaScript",
   "license": "MIT",
@@ -22,27 +22,27 @@
     "vfx"
   ],
   "created_at": "2026-10-30T06:43:25Z",
-  "updated_at": "2026-12-17T10:48:11Z",
+  "updated_at": "2026-12-18T10:25:43Z",
   "pushed_at": "2026-11-13T08:43:39Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 48,
-  "days_since_push": 34,
-  "health_score": 81,
+  "age_days": 49,
+  "days_since_push": 35,
+  "health_score": 80,
   "health_components": {
-    "popularity": 82.3,
-    "momentum": 100.0,
+    "popularity": 82.4,
+    "momentum": 96.5,
     "maintenance": 78.0,
     "documentation": 42.0,
     "accessibility": 96.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 685,
+    "stars_gained": 579,
     "days_span": 5,
-    "stars_per_day": 137.0,
-    "lifetime_stars_per_day": 273.0,
+    "stars_per_day": 115.8,
+    "lifetime_stars_per_day": 269.16,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -116,7 +116,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T10:59:30+00:00",
+  "fetched_at": "2026-12-18T10:34:14+00:00",
   "categories": [
     "billing-2",
     "desktop-ui"

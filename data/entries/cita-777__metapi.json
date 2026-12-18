@@ -6,40 +6,40 @@
   "url": "https://github.com/cita-777/metapi",
   "description": "把你在各处注册的 New API / One API / OneHub / DoneHub / Veloera / AnyRouter / Sub2API 等站点， 汇聚成 一个 API Key、一个入口，自动发现模型、智能路由、成本最优",
   "homepage": "http://metapi.cita777.me/",
-  "stars": 3350,
-  "forks": 535,
-  "open_issues": 77,
+  "stars": 3351,
+  "forks": 534,
+  "open_issues": 66,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
   "created_at": "2026-02-27T16:37:27Z",
-  "updated_at": "2026-12-16T11:54:43Z",
-  "pushed_at": "2026-12-16T02:39:14Z",
+  "updated_at": "2026-12-18T07:10:11Z",
+  "pushed_at": "2026-12-18T09:18:15Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 292,
-  "days_since_push": 1,
+  "age_days": 293,
+  "days_since_push": 0,
   "health_score": 54,
   "health_components": {
     "popularity": 70.5,
-    "momentum": 0.0,
+    "momentum": 0.1,
     "maintenance": 100.0,
     "documentation": 71.0,
     "accessibility": 22.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
-    "days_span": 6,
-    "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 11.47,
+    "stars_gained": 1,
+    "days_span": 7,
+    "stars_per_day": 0.14,
+    "lifetime_stars_per_day": 11.44,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "cita-777/metapi",
-    "readme_chars": 23733,
+    "readme_chars": 23902,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -135,13 +135,13 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 1.685
+      "external_link_ratio": 1.757
     },
     "highlights": [
       "Multi-channel probabilistic distribution weighted by cost (40%), balance (30%), and usage (30%)",
       "Cron-scheduled automatic check-in (default: daily at 08:00)",
-      "Compatible endpoints: OpenAI / Claude / Gemini APIs, cliproxyapi / CPA, OrcaRouter, and Cheaper Inference.",
-      "Encrypted credential storage: All sensitive credentials are encrypted in the local database"
+      "Encrypted credential storage: All sensitive credentials are encrypted in the local database",
+      "Failed channels auto-cool down (default 10-minute cooldown)"
     ],
     "summary_zh_native": "中转站的中转站 — 将分散的 AI 中转站聚合为一个统一网关",
     "highlights_zh": [
@@ -157,11 +157,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T11:00:12+00:00",
+  "fetched_at": "2026-12-18T10:35:01+00:00",
   "categories": [
     "billing",
     "billing-2",
-    "gateways-sharing"
+    "notifications"
   ],
   "primary_category": "billing",
   "lifecycle": {

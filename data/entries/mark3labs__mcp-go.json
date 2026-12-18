@@ -7,8 +7,8 @@
   "description": "A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.",
   "homepage": "http://mcp-go.dev/",
   "stars": 9293,
-  "forks": 987,
-  "open_issues": 81,
+  "forks": 990,
+  "open_issues": 91,
   "language": "Go",
   "license": "MIT",
   "topics": [],
@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 749,
-  "days_since_push": 1,
+  "age_days": 750,
+  "days_since_push": 2,
   "health_score": 58,
   "health_components": {
     "popularity": 79.4,
@@ -33,7 +33,7 @@
     "stars_gained": 3,
     "days_span": 5,
     "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 12.41,
+    "lifetime_stars_per_day": 12.39,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -115,7 +115,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T11:00:04+00:00",
+  "fetched_at": "2026-12-18T10:34:52+00:00",
   "categories": [
     "gateways-sharing"
   ],

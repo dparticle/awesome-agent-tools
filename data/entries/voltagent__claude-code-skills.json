@@ -6,9 +6,9 @@
   "url": "https://github.com/VoltAgent/claude-code-skills",
   "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
   "homepage": "https://getdesign.md/design-md-pro",
-  "stars": 38174,
-  "forks": 4508,
-  "open_issues": 50,
+  "stars": 38203,
+  "forks": 4519,
+  "open_issues": 64,
   "language": "",
   "license": "MIT",
   "topics": [
@@ -26,29 +26,29 @@
     "skills"
   ],
   "created_at": "2025-10-28T08:55:32Z",
-  "updated_at": "2026-12-17T10:36:23Z",
+  "updated_at": "2026-12-18T10:31:55Z",
   "pushed_at": "2026-12-15T13:24:16Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 415,
-  "days_since_push": 1,
-  "health_score": 86,
+  "age_days": 416,
+  "days_since_push": 2,
+  "health_score": 73,
   "health_components": {
     "popularity": 91.6,
-    "momentum": 76.7,
+    "momentum": 24.2,
     "maintenance": 100.0,
     "documentation": 77.0,
     "accessibility": 77.0
   },
-  "tier": "flagship",
+  "tier": "recommended",
   "momentum": {
-    "stars_gained": 38174,
-    "days_span": 415,
-    "stars_per_day": 91.99,
-    "lifetime_stars_per_day": 91.99,
-    "basis": "lifetime",
-    "is_fast_riser": false
+    "stars_gained": 145,
+    "days_span": 5,
+    "stars_per_day": 29.0,
+    "lifetime_stars_per_day": 91.83,
+    "basis": "history",
+    "is_fast_riser": true
   },
   "analysis": {
     "full_name": "VoltAgent/claude-code-skills",
@@ -205,7 +205,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T11:00:00+00:00",
+  "fetched_at": "2026-12-18T10:34:47+00:00",
   "categories": [
     "desktop-ui",
     "mobile",

@@ -14,26 +14,26 @@
   "topics": [],
   "created_at": "2026-03-05T15:48:21Z",
   "updated_at": "2026-12-01T06:40:10Z",
-  "pushed_at": "2026-10-17T01:10:08Z",
+  "pushed_at": "2026-12-18T01:23:43Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 286,
-  "days_since_push": 61,
-  "health_score": 41,
+  "age_days": 287,
+  "days_since_push": 0,
+  "health_score": 45,
   "health_components": {
     "popularity": 50.2,
     "momentum": 0.0,
-    "maintenance": 78.0,
+    "maintenance": 100.0,
     "documentation": 32.0,
     "accessibility": 50.0
   },
-  "tier": "watchlist",
+  "tier": "notable",
   "momentum": {
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 1.14,
+    "lifetime_stars_per_day": 1.13,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -117,7 +117,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T11:00:59+00:00",
+  "fetched_at": "2026-12-18T10:35:56+00:00",
   "categories": [
     "desktop-ui"
   ],
@@ -143,14 +143,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 158.902,
-      "momentum_ratio": 1173.4,
+      "star_ratio": 159.086,
+      "momentum_ratio": 1176.0,
       "setup_delta": -27,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "158.90x the stars (51,643 vs 325)",
-        "1173.40x the star velocity (58.7/day vs 0.0/day)",
+        "159.09x the stars (51,703 vs 325)",
+        "1176.00x the star velocity (58.8/day vs 0.0/day)",
         "no harder to set up (23 vs 50 friction)"
       ],
       "reasons_zh": [],
@@ -178,7 +178,7 @@
           "team-collaboration",
           "usage-analytics"
         ],
-        "incumbent_health": 41,
+        "incumbent_health": 45,
         "challenger_health": 81,
         "incumbent_setup_score": 50,
         "challenger_setup_score": 23

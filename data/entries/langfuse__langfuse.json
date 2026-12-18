@@ -6,9 +6,9 @@
   "url": "https://github.com/langfuse/langfuse",
   "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
   "homepage": "https://langfuse.com",
-  "stars": 38741,
-  "forks": 4488,
-  "open_issues": 1372,
+  "stars": 38796,
+  "forks": 4492,
+  "open_issues": 1430,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -34,27 +34,27 @@
     "self-hosted"
   ],
   "created_at": "2023-05-18T17:47:09Z",
-  "updated_at": "2026-12-17T10:56:03Z",
-  "pushed_at": "2026-12-17T10:58:32Z",
+  "updated_at": "2026-12-18T09:53:15Z",
+  "pushed_at": "2026-12-18T10:33:14Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1308,
+  "age_days": 1309,
   "days_since_push": 0,
-  "health_score": 77,
+  "health_score": 79,
   "health_components": {
     "popularity": 91.8,
-    "momentum": 36.3,
+    "momentum": 40.8,
     "maintenance": 100.0,
     "documentation": 81.0,
     "accessibility": 84.0
   },
-  "tier": "recommended",
+  "tier": "flagship",
   "momentum": {
-    "stars_gained": 218,
+    "stars_gained": 245,
     "days_span": 5,
-    "stars_per_day": 43.6,
-    "lifetime_stars_per_day": 29.62,
+    "stars_per_day": 49.0,
+    "lifetime_stars_per_day": 29.64,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -161,8 +161,8 @@
     "highlights": [
       "Comprehensive API: Langfuse is frequently used to power bespoke AI engineering workflows while using the building blocks provided by Langfuse via the API.",
       "Topics (beta) continuously clusters production traces into named topics across Intent, Sentiment, Outcome, and Issues, so you can see how your agent is used and where it breaks without read…",
-      "Metrics and Dashboards: Track latency, cost, and quality across any dimension with custom dashboards, the metrics API, and alerts.",
-      "AI Gateway gives your organization one endpoint for calls to your model providers."
+      "AI Gateway gives your organization one endpoint for calls to your model providers.",
+      "Metrics and Dashboards: Track latency, cost, and quality across any dimension with custom dashboards, the metrics API, and alerts."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -173,7 +173,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T10:59:59+00:00",
+  "fetched_at": "2026-12-18T10:34:46+00:00",
   "categories": [
     "desktop-ui",
     "desktop-ui-2",
@@ -181,79 +181,10 @@
   ],
   "primary_category": "gateways-sharing",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (9/9).",
-    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (9/9)。",
-    "superseded_by": "cheaper-inference/OmniRoute",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "langfuse/langfuse",
-      "challenger": "cheaper-inference/omniroute",
-      "incumbent_name": "langfuse/langfuse",
-      "challenger_name": "cheaper-inference/OmniRoute",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "gui-desktop",
-        "mcp-support",
-        "model-routing",
-        "multi-agent-orchestration",
-        "self-hosted",
-        "skills-plugins",
-        "usage-analytics"
-      ],
-      "star_ratio": 2.441,
-      "momentum_ratio": 4.115,
-      "setup_delta": 8,
-      "dominance": 0.889,
-      "reasons": [
-        "covers 100% of capabilities (9/9)",
-        "2.44x the stars (94,586 vs 38,741)",
-        "4.11x the star velocity (179.4/day vs 43.6/day)",
-        "slightly heavier setup (+8 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "model-routing",
-          "multi-agent-orchestration",
-          "self-hosted",
-          "skills-plugins",
-          "usage-analytics"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "quota-management",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "usage-analytics",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 77,
-        "challenger_health": 93,
-        "incumbent_setup_score": 24,
-        "challenger_setup_score": 32
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

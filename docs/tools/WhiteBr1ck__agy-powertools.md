@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 6,752 |
-| Star velocity | 225.1/day (lifetime basis, 30d span) |
+| Stars | 6,851 |
+| Star velocity | 221.0/day (lifetime basis, 31d span) |
 | Health score | 84/100 |
 | Documentation | 56/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-11-16 |
-| Last push | 2026-12-17 (0 days ago) |
-| Analyzed README | 23,324 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-18 (0 days ago) |
+| Analyzed README | 24,189 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -40,7 +40,7 @@
 
 ### Multi-agent orchestration
 
-> 夹中显示」无法通过 Windows 资源管理器打开对应目录的问题 (#650)
+> 随 Antigravity 一起加载，不再误报「已升级」（#547）
 
 ### Workspace isolation
 
@@ -111,7 +111,7 @@ Score **56/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 76.6 |
+| popularity | 76.7 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 56.0 |

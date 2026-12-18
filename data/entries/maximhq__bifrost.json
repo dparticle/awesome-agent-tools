@@ -6,9 +6,9 @@
   "url": "https://github.com/maximhq/bifrost",
   "description": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS.",
   "homepage": "https://www.getmaxim.ai/bifrost",
-  "stars": 10496,
-  "forks": 1784,
-  "open_issues": 1811,
+  "stars": 10525,
+  "forks": 1791,
+  "open_issues": 1819,
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [
@@ -34,27 +34,27 @@
     "semantic-cache"
   ],
   "created_at": "2025-03-19T07:21:26Z",
-  "updated_at": "2026-12-17T10:24:12Z",
-  "pushed_at": "2026-12-17T10:54:06Z",
+  "updated_at": "2026-12-18T09:54:08Z",
+  "pushed_at": "2026-12-18T10:15:11Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "dev",
-  "age_days": 638,
+  "age_days": 639,
   "days_since_push": 0,
   "health_score": 64,
   "health_components": {
     "popularity": 80.4,
-    "momentum": 18.8,
+    "momentum": 20.7,
     "maintenance": 100.0,
     "documentation": 72.0,
     "accessibility": 43.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 113,
+    "stars_gained": 124,
     "days_span": 5,
-    "stars_per_day": 22.6,
-    "lifetime_stars_per_day": 16.45,
+    "stars_per_day": 24.8,
+    "lifetime_stars_per_day": 16.47,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -160,9 +160,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T11:00:04+00:00",
+  "fetched_at": "2026-12-18T10:34:52+00:00",
   "categories": [
-    "gateways",
+    "desktop-ui-2",
     "gateways-sharing",
     "providers-2"
   ],
@@ -191,14 +191,14 @@
         "skills-plugins",
         "usage-analytics"
       ],
-      "star_ratio": 15.437,
-      "momentum_ratio": 11.469,
+      "star_ratio": 15.422,
+      "momentum_ratio": 11.185,
       "setup_delta": -34,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "15.44x the stars (162,031 vs 10,496)",
-        "11.47x the star velocity (259.2/day vs 22.6/day)",
+        "15.42x the stars (162,312 vs 10,525)",
+        "11.19x the star velocity (277.4/day vs 24.8/day)",
         "no harder to set up (23 vs 57 friction)"
       ],
       "reasons_zh": [],

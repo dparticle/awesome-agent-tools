@@ -6,7 +6,7 @@
   "url": "https://github.com/superagent-ai/grok-cli",
   "description": "An open-source coding agent for the Grok API",
   "homepage": "",
-  "stars": 3535,
+  "stars": 3534,
   "forks": 427,
   "open_issues": 37,
   "language": "TypeScript",
@@ -21,27 +21,27 @@
     "xai"
   ],
   "created_at": "2025-07-14T07:57:39Z",
-  "updated_at": "2026-12-16T23:29:56Z",
+  "updated_at": "2026-12-18T01:34:06Z",
   "pushed_at": "2026-07-06T14:05:33Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 521,
-  "days_since_push": 163,
+  "age_days": 522,
+  "days_since_push": 164,
   "health_score": 51,
   "health_components": {
     "popularity": 71.0,
-    "momentum": 1.0,
+    "momentum": 0.5,
     "maintenance": 55.0,
     "documentation": 57.0,
     "accessibility": 90.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 6,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 1.2,
-    "lifetime_stars_per_day": 6.79,
+    "stars_per_day": 0.6,
+    "lifetime_stars_per_day": 6.77,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -144,11 +144,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T11:00:11+00:00",
+  "fetched_at": "2026-12-18T10:35:00+00:00",
   "categories": [
+    "desktop-ui-2",
     "mobile",
-    "notifications",
-    "parallelism"
+    "notifications"
   ],
   "primary_category": "mobile",
   "lifecycle": {

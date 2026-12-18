@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 444 |
-| Star velocity | 4.8/day (history basis, 5d span) |
+| Stars | 450 |
+| Star velocity | 5.0/day (history basis, 5d span) |
 | Health score | 54/100 |
 | Documentation | 65/100 |
 | Tier | 🔹 Notable |
@@ -21,10 +21,10 @@
 | License | Apache-2.0 |
 | Language | C# |
 | Created | 2026-06-04 |
-| Last push | 2026-12-15 (2 days ago) |
+| Last push | 2026-12-15 (3 days ago) |
 | Analyzed README | 22,510 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [nexu-io/open-design](https://github.com/nexu-io/open-design)** — Superseded by nexu-io/open-design: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [langfuse/langfuse](https://github.com/langfuse/langfuse)** — Superseded by langfuse/langfuse: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -77,8 +77,8 @@ Score **65/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 52.9 |
-| momentum | 4.0 |
+| popularity | 53.1 |
+| momentum | 4.2 |
 | maintenance | 100.0 |
 | documentation | 65.0 |
 | accessibility | 63.0 |

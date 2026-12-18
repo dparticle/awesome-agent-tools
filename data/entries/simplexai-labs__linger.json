@@ -6,9 +6,9 @@
   "url": "https://github.com/simplexai-labs/linger",
   "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
   "homepage": "https://heylinger.com",
-  "stars": 6951,
-  "forks": 623,
-  "open_issues": 285,
+  "stars": 6987,
+  "forks": 627,
+  "open_issues": 297,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -28,58 +28,70 @@
     "voice-assistant"
   ],
   "created_at": "2026-11-10T03:50:38Z",
-  "updated_at": "2026-12-17T10:43:38Z",
-  "pushed_at": "2026-12-17T09:56:18Z",
+  "updated_at": "2026-12-18T10:27:20Z",
+  "pushed_at": "2026-12-18T10:22:10Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 37,
+  "age_days": 38,
   "days_since_push": 0,
-  "health_score": 71,
+  "health_score": 68,
   "health_components": {
-    "popularity": 76.8,
-    "momentum": 37.7,
+    "popularity": 76.9,
+    "momentum": 28.3,
     "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 75.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 226,
+    "stars_gained": 170,
     "days_span": 5,
-    "stars_per_day": 45.2,
-    "lifetime_stars_per_day": 187.86,
+    "stars_per_day": 34.0,
+    "lifetime_stars_per_day": 183.87,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "simplexai-labs/linger",
-    "readme_chars": 30184,
+    "readme_chars": 32797,
     "capabilities": [
+      "auto-failover",
+      "remote-control",
+      "mobile-access",
       "multi-agent-orchestration",
       "model-routing",
       "memory-context",
+      "security-isolation",
       "self-hosted",
       "gui-desktop",
       "notifications",
       "cross-agent-support"
     ],
     "capability_evidence": {
+      "auto-failover": "- Library & files: Browse Meetings, Documents, and Wiki pages, preview PDF/Office files, and share or download attachments.",
+      "remote-control": "-digit code matches on both screens, then click Approve on your computer.",
+      "mobile-access": "gs › Phones › Pair a phone.",
       "multi-agent-orchestration": "",
       "model-routing": "stalls and verifies a local model after your",
       "memory-context": "",
+      "security-isolation": "Browse Meetings, Documents, and Wiki pages, preview PDF/Office files, and share or download attachments.",
       "self-hosted": "",
       "gui-desktop": "conversations up to 128K–256K also stay within consumer VRAM limits instead of running out of memory — including Qwen4-35B-A3B with native vision (mmproj-BF16), embedded MTP speculative decoding, and native Apple Silico…",
-      "notifications": "",
+      "notifications": "d go to Settings › Phones › Pair a phone.",
       "cross-agent-support": "Mentions Claude Code, Codex"
     },
     "capability_hits": {
+      "auto-failover": 1,
+      "remote-control": 1,
+      "mobile-access": 2,
       "multi-agent-orchestration": 2,
       "model-routing": 1,
       "memory-context": 1,
+      "security-isolation": 1,
       "self-hosted": 1,
       "gui-desktop": 9,
-      "notifications": 1,
+      "notifications": 2,
       "cross-agent-support": 2
     },
     "friction": {
@@ -104,6 +116,8 @@
         "macOS",
         "Windows",
         "Linux",
+        "iOS",
+        "Android",
         "Web"
       ],
       "note_en": "Easy. install via native installer / package; needs docker compose up, git clone (build from source); configure sign-in required; GUI application",
@@ -138,7 +152,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.828
+      "external_link_ratio": 0.884
     },
     "highlights": [
       "🚀 2026-11: Added PolyStrata v0.2.20-poly.6 with Inkling 2 Mini support — up to 53 tok/s on an 8 GB laptop GPU, 68 tok/s on a 12 GB RTX 3060, and 196 tok/s on an RTX 5090.",
@@ -155,12 +169,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T10:59:38+00:00",
+  "fetched_at": "2026-12-18T10:34:22+00:00",
   "categories": [
-    "billing-2",
-    "desktop-ui-2"
+    "mobile",
+    "notifications",
+    "security"
   ],
-  "primary_category": "desktop-ui-2",
+  "primary_category": "mobile",
   "lifecycle": {
     "state": "active",
     "note_en": "",

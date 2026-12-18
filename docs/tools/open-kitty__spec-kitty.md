@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,785 |
-| Star velocity | 4.1/day (lifetime basis, 433d span) |
+| Stars | 1,787 |
+| Star velocity | 4.1/day (lifetime basis, 434d span) |
 | Health score | 59/100 |
-| Documentation | 65/100 |
+| Documentation | 66/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2025-10-09 |
-| Last push | 2026-12-17 (0 days ago) |
-| Analyzed README | 11,936 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-18 (0 days ago) |
+| Analyzed README | 13,150 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -30,7 +30,7 @@
 
 ### Parallel execution
 
-> ents aligned Repository-native mission artifacts under kitty-specs/
+> gents aligned Repository-native mission artifacts under kitty-specs/
 
 ### Workspace isolation
 
@@ -38,7 +38,7 @@
 
 ### Skills & plugins
 
-> . Spec Kitty is released on GitHub Releases and installed through the release index https://open-kitty.github.io/spec-kitty/simple/, not PyPI: versions after 4.0.0rc8 are not published to PyPI. Every install command pas…
+> Every install command passes that index (--index for uv, --extra-index-url for pip and pipx); the index also serves the CLI's spec-kitty-events dependency, which is released on GitHub only since 12.0.0, and the CLI's ot…
 
 ### Agent runtime
 
@@ -57,7 +57,7 @@
 - **Difficulty:** 🟢 Easy (friction score 22/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `pipx install --pip-args="--pre --extra-index-url https://open-kitty.github.io/spec-kitty/simple/" spec-kitty-…`
+- **Quickest install:** `pipx install --backend pip --pip-args="--pre --extra-index-url https://open-kitty.github.io/spec-kitty/simple…`
 
 **Signals that make it easy:** pip install, native installer / package
 
@@ -69,7 +69,7 @@
 
 ## Documentation quality
 
-Score **65/100**, based on these detected signals:
+Score **66/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -90,7 +90,7 @@ Score **65/100**, based on these detected signals:
 | popularity | 65.0 |
 | momentum | 3.4 |
 | maintenance | 100.0 |
-| documentation | 65.0 |
+| documentation | 66.0 |
 | accessibility | 78.0 |
 
 ---

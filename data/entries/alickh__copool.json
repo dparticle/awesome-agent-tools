@@ -6,33 +6,33 @@
   "url": "https://github.com/AlickH/Copool",
   "description": "Copool is a macOS SwiftUI app for Codex/ChatGPT account switching and API proxy management｜Copool 是一个用于 Codex/ChatGPT 账号切换与 API 代理管理的 macOS SwiftUI 应用",
   "homepage": "",
-  "stars": 322,
+  "stars": 323,
   "forks": 41,
   "open_issues": 5,
   "language": "Swift",
   "license": "MIT",
   "topics": [],
   "created_at": "2026-03-12T10:21:24Z",
-  "updated_at": "2026-12-10T01:43:41Z",
+  "updated_at": "2026-12-18T09:53:08Z",
   "pushed_at": "2026-09-17T02:38:28Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 280,
-  "days_since_push": 91,
+  "age_days": 281,
+  "days_since_push": 92,
   "health_score": 37,
   "health_components": {
     "popularity": 50.2,
-    "momentum": 0.0,
+    "momentum": 0.2,
     "maintenance": 55.0,
     "documentation": 31.0,
     "accessibility": 59.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 0,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.0,
+    "stars_per_day": 0.2,
     "lifetime_stars_per_day": 1.15,
     "basis": "history",
     "is_fast_riser": false
@@ -118,7 +118,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T11:01:00+00:00",
+  "fetched_at": "2026-12-18T10:35:58+00:00",
   "categories": [
     "billing"
   ],
@@ -144,14 +144,14 @@
         "multi-account-switching",
         "quota-management"
       ],
-      "star_ratio": 20.969,
-      "momentum_ratio": 4501.4,
+      "star_ratio": 21.211,
+      "momentum_ratio": 1105.0,
       "setup_delta": -9,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "20.97x the stars (6,752 vs 322)",
-        "4501.40x the star velocity (225.1/day vs 0.0/day)",
+        "21.21x the stars (6,851 vs 323)",
+        "1105.00x the star velocity (221.0/day vs 0.2/day)",
         "no harder to set up (32 vs 41 friction)"
       ],
       "reasons_zh": [],

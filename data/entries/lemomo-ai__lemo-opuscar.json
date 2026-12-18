@@ -6,8 +6,8 @@
   "url": "https://github.com/lemomo-ai/lemo-opuscar",
   "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
   "homepage": "https://lemomo-ai.github.io/lemo-opuscar/",
-  "stars": 30451,
-  "forks": 4056,
+  "stars": 30734,
+  "forks": 4096,
   "open_issues": 4,
   "language": "JavaScript",
   "license": "NOASSERTION",
@@ -34,16 +34,16 @@
     "webgl"
   ],
   "created_at": "2026-09-26T10:10:41Z",
-  "updated_at": "2026-12-17T10:48:56Z",
+  "updated_at": "2026-12-18T10:32:15Z",
   "pushed_at": "2026-11-26T09:48:06Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 82,
-  "days_since_push": 21,
+  "age_days": 83,
+  "days_since_push": 22,
   "health_score": 84,
   "health_components": {
-    "popularity": 89.7,
+    "popularity": 89.8,
     "momentum": 100.0,
     "maintenance": 92.0,
     "documentation": 58.0,
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1566,
+    "stars_gained": 1443,
     "days_span": 5,
-    "stars_per_day": 313.2,
-    "lifetime_stars_per_day": 371.35,
+    "stars_per_day": 288.6,
+    "lifetime_stars_per_day": 370.29,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -148,7 +148,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T10:59:25+00:00",
+  "fetched_at": "2026-12-18T10:34:08+00:00",
   "categories": [
     "desktop-ui-2"
   ],

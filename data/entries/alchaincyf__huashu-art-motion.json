@@ -6,8 +6,8 @@
   "url": "https://github.com/alchaincyf/huashu-art-motion",
   "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
   "homepage": "https://www.huasheng.ai/skills/huashu-art-motion/",
-  "stars": 8833,
-  "forks": 859,
+  "stars": 8866,
+  "forks": 862,
   "open_issues": 2,
   "language": "JavaScript",
   "license": "MIT",
@@ -26,27 +26,27 @@
     "video"
   ],
   "created_at": "2026-10-06T04:49:37Z",
-  "updated_at": "2026-12-17T10:28:43Z",
+  "updated_at": "2026-12-18T09:48:51Z",
   "pushed_at": "2026-12-11T09:10:16Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 72,
-  "days_since_push": 6,
+  "age_days": 73,
+  "days_since_push": 7,
   "health_score": 72,
   "health_components": {
-    "popularity": 78.9,
-    "momentum": 34.2,
+    "popularity": 79.0,
+    "momentum": 34.8,
     "maintenance": 100.0,
     "documentation": 63.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 205,
+    "stars_gained": 209,
     "days_span": 5,
-    "stars_per_day": 41.0,
-    "lifetime_stars_per_day": 122.68,
+    "stars_per_day": 41.8,
+    "lifetime_stars_per_day": 121.45,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -136,7 +136,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T10:59:35+00:00",
+  "fetched_at": "2026-12-18T10:34:19+00:00",
   "categories": [
     "desktop-ui"
   ],
@@ -162,14 +162,14 @@
         "mcp-support",
         "skills-plugins"
       ],
-      "star_ratio": 5.847,
-      "momentum_ratio": 1.431,
+      "star_ratio": 5.832,
+      "momentum_ratio": 1.407,
       "setup_delta": 7,
-      "dominance": 0.81,
+      "dominance": 0.807,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "5.85x the stars (51,643 vs 8,833)",
-        "1.43x the star velocity (58.7/day vs 41.0/day)",
+        "5.83x the stars (51,703 vs 8,866)",
+        "1.41x the star velocity (58.8/day vs 41.8/day)",
         "slightly heavier setup (+7 friction, within tolerance)"
       ],
       "reasons_zh": [],

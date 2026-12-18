@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 18,250 |
-| Star velocity | 123.4/day (history basis, 5d span) |
+| Stars | 18,363 |
+| Star velocity | 117.4/day (history basis, 5d span) |
 | Health score | 88/100 |
 | Documentation | 51/100 |
 | Tier | 🏆 Flagship |
@@ -22,7 +22,7 @@
 | Language | TypeScript |
 | Created | 2026-10-16 |
 | Last push | 2026-12-17 (0 days ago) |
-| Analyzed README | 6,904 chars from `raw:HEAD/README.md` |
+| Analyzed README | 6,973 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -33,6 +33,8 @@
 ### API gateway / proxy
 
 > ose your models, then start a session with what you want to understand.
+
+### Billing & metering
 
 ### Memory & context
 
@@ -77,8 +79,8 @@ Score **51/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 85.2 |
-| momentum | 100.0 |
+| popularity | 85.3 |
+| momentum | 97.8 |
 | maintenance | 100.0 |
 | documentation | 51.0 |
 | accessibility | 100.0 |

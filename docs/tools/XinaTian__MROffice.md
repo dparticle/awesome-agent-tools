@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 4,477 |
-| Star velocity | 124.4/day (lifetime basis, 36d span) |
+| Stars | 4,475 |
+| Star velocity | 121.0/day (lifetime basis, 37d span) |
 | Health score | 80/100 |
 | Documentation | 44/100 |
 | Tier | 🏆 Flagship |
@@ -21,7 +21,7 @@
 | License | AGPL-3.0 |
 | Language | TypeScript |
 | Created | 2026-11-10 |
-| Last push | 2026-12-12 (4 days ago) |
+| Last push | 2026-12-12 (5 days ago) |
 | Analyzed README | 16,714 chars from `raw:HEAD/README.md` |
 
 ## What it solves

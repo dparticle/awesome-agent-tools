@@ -6,7 +6,7 @@
   "url": "https://github.com/miuuyy/codex-chatgpt-web",
   "description": "Use ChatGPT Web (including Pro) as a native model in Codex — with context, tools, streaming and images, without using Codex quota.",
   "homepage": "",
-  "stars": 16210,
+  "stars": 16224,
   "forks": 1254,
   "open_issues": 14,
   "language": "TypeScript",
@@ -24,27 +24,27 @@
     "typescript"
   ],
   "created_at": "2026-07-26T13:04:44Z",
-  "updated_at": "2026-12-17T10:40:09Z",
+  "updated_at": "2026-12-18T09:16:18Z",
   "pushed_at": "2026-12-07T11:43:19Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 143,
-  "days_since_push": 9,
-  "health_score": 60,
+  "age_days": 144,
+  "days_since_push": 10,
+  "health_score": 61,
   "health_components": {
     "popularity": 84.2,
-    "momentum": 9.5,
+    "momentum": 10.0,
     "maintenance": 92.0,
     "documentation": 45.0,
     "accessibility": 75.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 57,
+    "stars_gained": 60,
     "days_span": 5,
-    "stars_per_day": 11.4,
-    "lifetime_stars_per_day": 113.36,
+    "stars_per_day": 12.0,
+    "lifetime_stars_per_day": 112.67,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -136,7 +136,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T10:59:29+00:00",
+  "fetched_at": "2026-12-18T10:34:13+00:00",
   "categories": [
     "gateways-sharing"
   ],

@@ -6,34 +6,34 @@
   "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
   "description": "Towards a More Autonomous Agent System",
   "homepage": "",
-  "stars": 25577,
-  "forks": 3251,
+  "stars": 25603,
+  "forks": 3257,
   "open_issues": 0,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
   "created_at": "2026-10-31T09:32:46Z",
-  "updated_at": "2026-12-17T10:45:26Z",
+  "updated_at": "2026-12-18T09:51:23Z",
   "pushed_at": "2026-11-03T09:29:14Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 47,
-  "days_since_push": 44,
+  "age_days": 48,
+  "days_since_push": 45,
   "health_score": 57,
   "health_components": {
     "popularity": 88.2,
-    "momentum": 21.5,
+    "momentum": 23.3,
     "maintenance": 78.0,
     "documentation": 23.0,
     "accessibility": 64.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 129,
+    "stars_gained": 140,
     "days_span": 5,
-    "stars_per_day": 25.8,
-    "lifetime_stars_per_day": 544.19,
+    "stars_per_day": 28.0,
+    "lifetime_stars_per_day": 533.4,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -96,11 +96,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-17T10:59:25+00:00",
+  "fetched_at": "2026-12-18T10:34:09+00:00",
   "categories": [
-    "desktop-ui"
+    "desktop-ui-2"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "desktop-ui-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",
