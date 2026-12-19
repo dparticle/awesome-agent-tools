@@ -8,7 +8,7 @@
   "homepage": "https://cockpit.jacobmoura.work",
   "stars": 523,
   "forks": 149,
-  "open_issues": 114,
+  "open_issues": 113,
   "language": "Dart",
   "license": "MIT",
   "topics": [
@@ -26,8 +26,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 210,
-  "days_since_push": 0,
+  "age_days": 211,
+  "days_since_push": 1,
   "health_score": 50,
   "health_components": {
     "popularity": 54.4,
@@ -41,7 +41,7 @@
     "stars_gained": 2,
     "days_span": 5,
     "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 2.49,
+    "lifetime_stars_per_day": 2.48,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -119,9 +119,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:40+00:00",
+  "fetched_at": "2026-12-19T10:04:29+00:00",
   "categories": [
-    "desktop-ui",
+    "desktop-ui-2",
     "mobile"
   ],
   "primary_category": "mobile",
@@ -147,14 +147,14 @@
         "remote-control",
         "self-hosted"
       ],
-      "star_ratio": 54.258,
-      "momentum_ratio": 199.5,
+      "star_ratio": 54.335,
+      "momentum_ratio": 182.5,
       "setup_delta": -12,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "54.26x the stars (28,377 vs 523)",
-        "199.50x the star velocity (79.8/day vs 0.4/day)",
+        "54.33x the stars (28,417 vs 523)",
+        "182.50x the star velocity (73.0/day vs 0.4/day)",
         "no harder to set up (24 vs 36 friction)"
       ],
       "reasons_zh": [],
@@ -181,7 +181,7 @@
           "worktree-isolation"
         ],
         "incumbent_health": 50,
-        "challenger_health": 79,
+        "challenger_health": 78,
         "incumbent_setup_score": 36,
         "challenger_setup_score": 24
       }

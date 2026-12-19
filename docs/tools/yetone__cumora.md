@@ -12,23 +12,23 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 4,354 |
-| Star velocity | 4.4/day (history basis, 5d span) |
+| Stars | 4,359 |
+| Star velocity | 3.8/day (history basis, 5d span) |
 | Health score | 55/100 |
-| Documentation | 34/100 |
+| Documentation | 38/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-08-17 |
-| Last push | 2026-12-18 (0 days ago) |
-| Analyzed README | 8,664 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-19 (0 days ago) |
+| Analyzed README | 17,986 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Mobile access
 
-> all-brain triage gate that shields the big model.
+> ocs/BYOA.md says where the file lands, and SECURITY.md how the server keeps the secret.
 
 ### Multi-agent orchestration
 
@@ -40,7 +40,7 @@
 
 ### Self-hostable
 
-> tale reply is HELD and shown the newer messages to re-decide), atomic claims on real units of work, and a small-brain triage gate that shields the big model.
+> n case the download failed.
 
 ### Team collaboration
 
@@ -48,7 +48,7 @@
 
 ### GUI / desktop app
 
-> Then open http://localhost:5180 (PWA mode) or run npm run electron:dev for the desktop window. Database migrations are applied via npm run migrate (run automatically by npm run dev:all and npm run electron:dev).
+> e file lands, and SECURITY.md how the server keeps the secret.
 
 ### Notifications
 
@@ -58,19 +58,19 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 33/100)
+- **Difficulty:** 🟡 Some setup (friction score 39/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 
 **Signals that make it easy:** npx one-liner
 
-**Configuration required:** OAuth login flow, sign-in required, database dependency, database migration
+**Configuration required:** API key configuration, OAuth login flow, sign-in required, database dependency, database migration
 
-*Easy. install via npx one-liner; configure OAuth login flow, sign-in required; GUI application*
+*Some setup. install via npx one-liner; configure API key configuration, OAuth login flow; GUI application*
 
 ## Documentation quality
 
-Score **34/100**, based on these detected signals:
+Score **38/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -84,10 +84,10 @@ Score **34/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 72.8 |
-| momentum | 3.7 |
+| momentum | 3.2 |
 | maintenance | 100.0 |
-| documentation | 34.0 |
-| accessibility | 67.0 |
+| documentation | 38.0 |
+| accessibility | 61.0 |
 
 ---
 

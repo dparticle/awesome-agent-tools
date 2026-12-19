@@ -29,26 +29,26 @@
   ],
   "created_at": "2026-10-28T10:46:22Z",
   "updated_at": "2026-12-17T23:34:02Z",
-  "pushed_at": "2026-12-07T14:45:06Z",
+  "pushed_at": "2026-12-19T08:57:54Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 50,
-  "days_since_push": 10,
-  "health_score": 54,
+  "age_days": 51,
+  "days_since_push": 0,
+  "health_score": 56,
   "health_components": {
     "popularity": 50.7,
-    "momentum": 0.0,
-    "maintenance": 92.0,
+    "momentum": 0.2,
+    "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 88.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
-    "days_span": 6,
-    "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 6.84,
+    "stars_gained": 1,
+    "days_span": 5,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 6.71,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -169,9 +169,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:55+00:00",
+  "fetched_at": "2026-12-19T10:04:40+00:00",
   "categories": [
-    "desktop-ui-2",
+    "desktop-ui",
     "mobile",
     "security"
   ],

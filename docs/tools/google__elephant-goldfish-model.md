@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 27,537 |
-| Star velocity | 102.4/day (history basis, 5d span) |
-| Health score | 82/100 |
+| Stars | 27,602 |
+| Star velocity | 89.8/day (history basis, 5d span) |
+| Health score | 77/100 |
 | Documentation | 44/100 |
-| Tier | 🏆 Flagship |
+| Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2026-09-13 |
-| Last push | 2026-12-18 (0 days ago) |
-| Analyzed README | 13,184 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-19 (0 days ago) |
+| Analyzed README | 13,116 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -34,8 +34,6 @@
 
 > l request review later found that a chart had lost its standard actions and that the code changed a protected stylesheet.
 
-### GUI / desktop app
-
 ### Notifications
 
 > ifference, you decide whether to update the document or the code.
@@ -46,13 +44,13 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 32/100)
+- **Difficulty:** 🟡 Some setup (friction score 39/100)
 - **Out of the box:** no
-- **Non-programmer friendly:** yes
+- **Non-programmer friendly:** no
 
 **Signals that add work:** npm install/build
 
-*Easy. needs npm install/build; GUI application*
+*Some setup. needs npm install/build*
 
 ## Documentation quality
 
@@ -71,10 +69,10 @@ Score **44/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 88.8 |
-| momentum | 85.3 |
+| momentum | 74.8 |
 | maintenance | 100.0 |
 | documentation | 44.0 |
-| accessibility | 76.0 |
+| accessibility | 61.0 |
 
 ---
 

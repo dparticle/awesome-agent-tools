@@ -21,20 +21,24 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-04-23 |
-| Last push | 2026-12-12 (6 days ago) |
-| Analyzed README | 45,514 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-19 (0 days ago) |
+| Analyzed README | 48,889 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (7/7).
+> ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (8/8).
 
 ## What it solves
 
 ### Automatic failover
 
-> d pi -p processes run with --tools memoryadd,memoryreplace,memoryremove and --exclude-tools mcp*, so a background child cannot edit files, run commands, touch skills, or reach MCP tools even when the fallback model is a…
+> g outside the checkout is refused too — before anything is created, so no empty folder is left at the link's target.
 
 ### Multi-agent orchestration
 
 > kipped by content sniffing (first line must be a {"type":"session",...} header) and no longer surface as backfill errors; use this setting to also skip whole directories regardless of content, e.g.
+
+### Workspace isolation
+
+> — the extension does not add that directory to Pi's skill paths.
 
 ### Model / provider routing
 

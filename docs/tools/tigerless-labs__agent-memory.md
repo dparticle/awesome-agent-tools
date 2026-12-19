@@ -12,19 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 3,086 |
-| Star velocity | 28.8/day (lifetime basis, 107d span) |
+| Stars | 2,948 |
+| Star velocity | 27.3/day (lifetime basis, 108d span) |
 | Health score | 62/100 |
 | Documentation | 66/100 |
 | Tier | ✅ Recommended |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-09-01 |
-| Last push | 2026-12-16 (1 days ago) |
+| Last push | 2026-12-16 (2 days ago) |
 | Analyzed README | 35,061 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (6/6).
 
 ## What it solves
 
@@ -83,8 +81,8 @@ Score **66/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 69.8 |
-| momentum | 24.0 |
+| popularity | 69.4 |
+| momentum | 22.7 |
 | maintenance | 100.0 |
 | documentation | 66.0 |
 | accessibility | 51.0 |

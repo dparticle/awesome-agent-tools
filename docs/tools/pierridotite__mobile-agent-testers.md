@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 4,979 |
-| Star velocity | 107.4/day (history basis, 5d span) |
-| Health score | 81/100 |
-| Documentation | 69/100 |
+| Stars | 5,032 |
+| Star velocity | 96.2/day (history basis, 5d span) |
+| Health score | 80/100 |
+| Documentation | 74/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-11-16 |
-| Last push | 2026-12-18 (0 days ago) |
-| Analyzed README | 13,974 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-19 (0 days ago) |
+| Analyzed README | 17,900 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,23 +32,23 @@
 
 ### Skills & plugins
 
+> esters runs persona testers in desktop and phone browsers from Claude Code, and turns each path into a Playwright test.
+
 ### GUI / desktop app
 
 > flow here stays free, open source and complete.
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 36/100)
+- **Difficulty:** 🟢 Easy (friction score 30/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 
-**Configuration required:** API key configuration
-
-*Easy. configure API key configuration*
+*Easy. No setup signals found in the README.*
 
 ## Documentation quality
 
-Score **69/100**, based on these detected signals:
+Score **74/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -61,16 +61,17 @@ Score **69/100**, based on these detected signals:
 - mentions licensing
 - links to dedicated docs
 - has a Chinese translation
+- explains architecture
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
-| popularity | 73.9 |
-| momentum | 89.5 |
+| popularity | 74.0 |
+| momentum | 80.2 |
 | maintenance | 100.0 |
-| documentation | 69.0 |
-| accessibility | 64.0 |
+| documentation | 74.0 |
+| accessibility | 70.0 |
 
 ---
 

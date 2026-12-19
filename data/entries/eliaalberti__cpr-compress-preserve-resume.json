@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 287,
-  "days_since_push": 100,
+  "age_days": 288,
+  "days_since_push": 101,
   "health_score": 39,
   "health_components": {
     "popularity": 54.5,
@@ -118,23 +118,23 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:39+00:00",
+  "fetched_at": "2026-12-19T10:04:29+00:00",
   "categories": [
-    "providers-2",
+    "failover",
     "sessions-memory"
   ],
-  "primary_category": "providers-2",
+  "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by farion1231/cc-switch: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 farion1231/cc-switch 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "farion1231/cc-switch",
+    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "HKUDS/DeepTutor",
     "challenger": "",
     "supersede": {
       "incumbent": "eliaalberti/cpr-compress-preserve-resume",
-      "challenger": "farion1231/cc-switch",
+      "challenger": "hkuds/deeptutor",
       "incumbent_name": "EliaAlberti/cpr-compress-preserve-resume",
-      "challenger_name": "farion1231/cc-switch",
+      "challenger_name": "HKUDS/DeepTutor",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -146,15 +146,15 @@
         "skills-plugins",
         "usage-analytics"
       ],
-      "star_ratio": 305.098,
-      "momentum_ratio": 1387.0,
-      "setup_delta": -40,
+      "star_ratio": 128.22,
+      "momentum_ratio": 777.0,
+      "setup_delta": -6,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "305.10x the stars (162,312 vs 532)",
-        "1387.00x the star velocity (277.4/day vs 0.2/day)",
-        "no harder to set up (23 vs 63 friction)"
+        "128.22x the stars (68,213 vs 532)",
+        "777.00x the star velocity (155.4/day vs 0.2/day)",
+        "no harder to set up (57 vs 63 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -166,7 +166,7 @@
           "usage-analytics"
         ],
         "challenger_capabilities": [
-          "api-gateway",
+          "agent-runtime",
           "auto-failover",
           "billing-metering",
           "cross-agent-support",
@@ -175,16 +175,19 @@
           "memory-context",
           "model-routing",
           "multi-account-switching",
-          "parallel-execution",
-          "provider-aggregation",
+          "multi-agent-orchestration",
+          "security-isolation",
+          "self-hosted",
           "session-persistence",
           "skills-plugins",
-          "usage-analytics"
+          "team-collaboration",
+          "usage-analytics",
+          "worktree-isolation"
         ],
         "incumbent_health": 39,
-        "challenger_health": 94,
+        "challenger_health": 89,
         "incumbent_setup_score": 63,
-        "challenger_setup_score": 23
+        "challenger_setup_score": 57
       }
     }
   }

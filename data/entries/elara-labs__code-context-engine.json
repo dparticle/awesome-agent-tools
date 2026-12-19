@@ -8,7 +8,7 @@
   "homepage": "https://elara-labs.github.io/code-context-engine/",
   "stars": 476,
   "forks": 68,
-  "open_issues": 23,
+  "open_issues": 24,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -35,8 +35,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 234,
-  "days_since_push": 116,
+  "age_days": 235,
+  "days_since_push": 117,
   "health_score": 47,
   "health_components": {
     "popularity": 53.6,
@@ -159,8 +159,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:44+00:00",
+  "fetched_at": "2026-12-19T10:04:33+00:00",
   "categories": [
+    "failover",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",

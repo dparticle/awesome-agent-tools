@@ -39,21 +39,21 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 340,
-  "days_since_push": 1,
+  "age_days": 341,
+  "days_since_push": 2,
   "health_score": 52,
   "health_components": {
     "popularity": 54.0,
-    "momentum": 0.2,
+    "momentum": 0.3,
     "maintenance": 100.0,
     "documentation": 81.0,
     "accessibility": 30.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 2,
     "days_span": 5,
-    "stars_per_day": 0.2,
+    "stars_per_day": 0.4,
     "lifetime_stars_per_day": 1.48,
     "basis": "history",
     "is_fast_riser": false
@@ -168,13 +168,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:42+00:00",
+  "fetched_at": "2026-12-19T10:04:30+00:00",
   "categories": [
-    "gateways-sharing",
-    "notifications",
-    "parallelism"
+    "failover",
+    "parallelism",
+    "self-hosting-gateways"
   ],
-  "primary_category": "gateways-sharing",
+  "primary_category": "self-hosting-gateways",
   "lifecycle": {
     "state": "active",
     "note_en": "",

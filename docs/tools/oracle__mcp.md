@@ -17,14 +17,12 @@
 | Health score | 53/100 |
 | Documentation | 60/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | UPL-1.0 |
 | Language | Python |
 | Created | 2025-07-27 |
-| Last push | 2026-12-17 (0 days ago) |
+| Last push | 2026-12-17 (1 days ago) |
 | Analyzed README | 29,993 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [vstorm-co/agenticos](https://github.com/vstorm-co/agenticos)** — Superseded by vstorm-co/agenticos: covers 100% of capabilities (6/6).
 
 ## What it solves
 

@@ -2,7 +2,7 @@
 
 # openfilm/openfilm
 
-> OpenFilm turns any coding agent into a video agent, with editors to change anything it makes.
+> Give OpenFilm a few clips and tell it what you want to keep.
 
 [Repository](https://github.com/openfilm/openfilm) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,27 +12,29 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 10,899 |
-| Star velocity | 22.5/day (history basis, 6d span) |
+| Stars | 10,906 |
+| Star velocity | 26.0/day (history basis, 5d span) |
 | Health score | 67/100 |
-| Documentation | 47/100 |
+| Documentation | 44/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-10-04 |
 | Last push | 2026-12-18 (0 days ago) |
-| Analyzed README | 8,117 chars from `raw:HEAD/README.md` |
+| Analyzed README | 8,442 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Skills & plugins
 
-> d ffmpeg), then ask for a film:
-
 ### Agent runtime
 
+> lt-in OpenFilm agent, or connect Claude Code or Codex under Settings → Agents.
+
 ### GUI / desktop app
+
+> An open source AI video agent.
 
 ### Cross-agent support
 
@@ -40,18 +42,20 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 9/100)
+- **Difficulty:** 🟢 Turnkey (friction score 15/100)
 - **Out of the box:** yes
 - **Non-programmer friendly:** yes
 - **Quickest install:** `npx skills add openfilm/openfilm`
 
 **Signals that make it easy:** npx one-liner
 
-*Turnkey. install via npx one-liner; GUI application*
+**Configuration required:** sign-in required
+
+*Turnkey. install via npx one-liner; configure sign-in required; GUI application*
 
 ## Documentation quality
 
-Score **47/100**, based on these detected signals:
+Score **44/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -60,16 +64,15 @@ Score **47/100**, based on these detected signals:
 - has contribution guidance
 - mentions licensing
 - has a Chinese translation
-- reports benchmarks
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
-| popularity | 80.7 |
-| momentum | 18.8 |
+| popularity | 80.8 |
+| momentum | 21.7 |
 | maintenance | 100.0 |
-| documentation | 47.0 |
+| documentation | 44.0 |
 | accessibility | 100.0 |
 
 ---

@@ -6,9 +6,9 @@
   "url": "https://github.com/yc-software/qm",
   "description": "Multiplayer agent harness for teams",
   "homepage": "https://labs.ycombinator.com/qm",
-  "stars": 16667,
-  "forks": 2065,
-  "open_issues": 1439,
+  "stars": 16679,
+  "forks": 2068,
+  "open_issues": 1452,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -18,27 +18,27 @@
     "qm"
   ],
   "created_at": "2026-07-29T20:03:08Z",
-  "updated_at": "2026-12-18T08:59:25Z",
-  "pushed_at": "2026-12-18T10:19:46Z",
+  "updated_at": "2026-12-19T08:46:04Z",
+  "pushed_at": "2026-12-19T07:54:00Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 141,
+  "age_days": 142,
   "days_since_push": 0,
   "health_score": 60,
   "health_components": {
     "popularity": 84.4,
-    "momentum": 9.0,
+    "momentum": 8.8,
     "maintenance": 100.0,
     "documentation": 59.0,
     "accessibility": 43.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 54,
+    "stars_gained": 53,
     "days_span": 5,
-    "stars_per_day": 10.8,
-    "lifetime_stars_per_day": 118.21,
+    "stars_per_day": 10.6,
+    "lifetime_stars_per_day": 117.46,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -141,13 +141,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:34:13+00:00",
+  "fetched_at": "2026-12-19T10:03:24+00:00",
   "categories": [
-    "desktop-ui-2",
-    "gateways-sharing",
-    "notifications"
+    "desktop-ui",
+    "security",
+    "self-hosting-gateways"
   ],
-  "primary_category": "gateways-sharing",
+  "primary_category": "self-hosting-gateways",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (10/10).",
@@ -175,14 +175,14 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 19.47,
-      "momentum_ratio": 40.685,
+      "star_ratio": 19.476,
+      "momentum_ratio": 37.302,
       "setup_delta": 0,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (10/10)",
-        "19.47x the stars (324,508 vs 16,667)",
-        "40.69x the star velocity (439.4/day vs 10.8/day)",
+        "19.48x the stars (324,844 vs 16,679)",
+        "37.30x the star velocity (395.4/day vs 10.6/day)",
         "no harder to set up (57 vs 57 friction)"
       ],
       "reasons_zh": [],

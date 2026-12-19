@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/TokenEconomizer",
   "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
   "homepage": "",
-  "stars": 9424,
-  "forks": 686,
-  "open_issues": 25,
+  "stars": 9474,
+  "forks": 689,
+  "open_issues": 26,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -33,33 +33,33 @@
     "token-optimization"
   ],
   "created_at": "2026-10-13T04:16:50Z",
-  "updated_at": "2026-12-18T10:32:42Z",
-  "pushed_at": "2026-12-18T07:39:15Z",
+  "updated_at": "2026-12-19T09:47:36Z",
+  "pushed_at": "2026-12-18T23:52:36Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 66,
+  "age_days": 67,
   "days_since_push": 0,
-  "health_score": 76,
+  "health_score": 75,
   "health_components": {
     "popularity": 79.5,
-    "momentum": 61.7,
+    "momentum": 55.2,
     "maintenance": 100.0,
     "documentation": 66.0,
     "accessibility": 72.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 370,
+    "stars_gained": 331,
     "days_span": 5,
-    "stars_per_day": 74.0,
-    "lifetime_stars_per_day": 142.79,
+    "stars_per_day": 66.2,
+    "lifetime_stars_per_day": 141.4,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "microsoft/TokenEconomizer",
-    "readme_chars": 39321,
+    "readme_chars": 40098,
     "capabilities": [
       "multi-agent-orchestration",
       "session-persistence",
@@ -148,7 +148,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.076
+      "external_link_ratio": 0.075
     },
     "highlights": [
       "Antigravity CLI support is experimental: it was tested against agy 1.5.1 and 1.5.2 on Windows 11,",
@@ -165,13 +165,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:34:18+00:00",
+  "fetched_at": "2026-12-19T10:03:27+00:00",
   "categories": [
     "desktop-ui",
-    "desktop-ui-2",
-    "notifications"
+    "desktop-ui-2"
   ],
-  "primary_category": "notifications",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

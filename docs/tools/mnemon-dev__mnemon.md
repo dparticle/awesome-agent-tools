@@ -21,7 +21,7 @@
 | License | Apache-2.0 |
 | Language | Go |
 | Created | 2026-02-20 |
-| Last push | 2026-12-16 (1 days ago) |
+| Last push | 2026-12-16 (2 days ago) |
 | Analyzed README | 30,181 chars from `raw:HEAD/README.md` |
 
 ## What it solves

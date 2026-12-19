@@ -6,8 +6,8 @@
   "url": "https://github.com/Leonxlnx/earshot",
   "description": "Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source.",
   "homepage": "https://leonxlnx.github.io/earshot-site/",
-  "stars": 7419,
-  "forks": 594,
+  "stars": 7466,
+  "forks": 599,
   "open_issues": 4,
   "language": "Python",
   "license": "MIT",
@@ -21,27 +21,27 @@
     "sound-effects"
   ],
   "created_at": "2026-10-15T06:52:46Z",
-  "updated_at": "2026-12-18T10:23:32Z",
+  "updated_at": "2026-12-19T09:51:48Z",
   "pushed_at": "2026-11-22T00:30:14Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 64,
-  "days_since_push": 26,
-  "health_score": 70,
+  "age_days": 65,
+  "days_since_push": 27,
+  "health_score": 67,
   "health_components": {
-    "popularity": 77.4,
-    "momentum": 62.2,
+    "popularity": 77.5,
+    "momentum": 50.7,
     "maintenance": 92.0,
     "documentation": 57.0,
     "accessibility": 51.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 373,
+    "stars_gained": 304,
     "days_span": 5,
-    "stars_per_day": 74.6,
-    "lifetime_stars_per_day": 115.92,
+    "stars_per_day": 60.8,
+    "lifetime_stars_per_day": 114.86,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -135,17 +135,68 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:34:22+00:00",
+  "fetched_at": "2026-12-19T10:03:30+00:00",
   "categories": [
-    "desktop-ui",
-    "notifications"
+    "desktop-ui-2"
   ],
-  "primary_category": "notifications",
+  "primary_category": "desktop-ui-2",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by kajisho5/ffmpeg-skill: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 kajisho5/ffmpeg-skill 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "kajisho5/ffmpeg-skill",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "leonxlnx/earshot",
+      "challenger": "kajisho5/ffmpeg-skill",
+      "incumbent_name": "Leonxlnx/earshot",
+      "challenger_name": "kajisho5/ffmpeg-skill",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "mcp-support",
+        "notifications",
+        "skills-plugins"
+      ],
+      "star_ratio": 2.382,
+      "momentum_ratio": 3.53,
+      "setup_delta": 1,
+      "dominance": 0.899,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "2.38x the stars (17,784 vs 7,466)",
+        "3.53x the star velocity (214.6/day vs 60.8/day)",
+        "slightly heavier setup (+1 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "mcp-support",
+          "notifications",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "cross-agent-support",
+          "mcp-support",
+          "memory-context",
+          "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
+          "skills-plugins",
+          "voice-input"
+        ],
+        "incumbent_health": 67,
+        "challenger_health": 92,
+        "incumbent_setup_score": 49,
+        "challenger_setup_score": 50
+      }
+    }
   }
 }

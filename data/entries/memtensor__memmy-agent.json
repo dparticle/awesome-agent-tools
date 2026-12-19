@@ -6,8 +6,8 @@
   "url": "https://github.com/MemTensor/memmy-agent",
   "description": "🍙  A personal AI agent & local memory hub for all AI agents, gives every AI one shared, fully controlled memory and persistent context — all AI remember the same you. Now supports Claude Code, Codex, OpenClaw and Hermes Agent etc.",
   "homepage": "https://memmy.bot",
-  "stars": 2412,
-  "forks": 236,
+  "stars": 2414,
+  "forks": 237,
   "open_issues": 39,
   "language": "TypeScript",
   "license": "MIT",
@@ -34,27 +34,27 @@
     "tui"
   ],
   "created_at": "2026-07-16T07:57:45Z",
-  "updated_at": "2026-12-18T09:04:19Z",
-  "pushed_at": "2026-12-18T06:14:05Z",
+  "updated_at": "2026-12-19T07:12:55Z",
+  "pushed_at": "2026-12-18T17:30:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 155,
+  "age_days": 156,
   "days_since_push": 0,
   "health_score": 57,
   "health_components": {
-    "popularity": 67.6,
-    "momentum": 4.0,
+    "popularity": 67.7,
+    "momentum": 4.2,
     "maintenance": 100.0,
     "documentation": 65.0,
     "accessibility": 58.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 24,
+    "stars_gained": 25,
     "days_span": 5,
-    "stars_per_day": 4.8,
-    "lifetime_stars_per_day": 15.56,
+    "stars_per_day": 5.0,
+    "lifetime_stars_per_day": 15.47,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -163,9 +163,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:04+00:00",
+  "fetched_at": "2026-12-19T10:04:03+00:00",
   "categories": [
-    "desktop-ui-2",
+    "desktop-ui",
+    "security",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
@@ -193,14 +194,14 @@
         "model-routing",
         "team-collaboration"
       ],
-      "star_ratio": 7.093,
-      "momentum_ratio": 4.375,
+      "star_ratio": 7.103,
+      "momentum_ratio": 5.0,
       "setup_delta": 4,
-      "dominance": 0.963,
+      "dominance": 0.98,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "7.09x the stars (17,108 vs 2,412)",
-        "4.38x the star velocity (21.0/day vs 4.8/day)",
+        "7.10x the stars (17,146 vs 2,414)",
+        "5.00x the star velocity (25.0/day vs 5.0/day)",
         "slightly heavier setup (+4 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -228,7 +229,7 @@
           "worktree-isolation"
         ],
         "incumbent_health": 57,
-        "challenger_health": 66,
+        "challenger_health": 67,
         "incumbent_setup_score": 42,
         "challenger_setup_score": 46
       }

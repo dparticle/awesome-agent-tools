@@ -6,7 +6,7 @@
   "url": "https://github.com/GoogleCloudPlatform/knowledge-compiler",
   "description": "Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats into an OKF v0.3 Markdown wiki and 3D WebGL graph.",
   "homepage": "https://googlecloudplatform.github.io/knowledge-compiler/",
-  "stars": 410,
+  "stars": 414,
   "forks": 24,
   "open_issues": 0,
   "language": "Python",
@@ -29,35 +29,36 @@
     "wikiskill"
   ],
   "created_at": "2026-11-04T15:45:40Z",
-  "updated_at": "2026-12-18T10:10:26Z",
-  "pushed_at": "2026-12-16T21:16:15Z",
+  "updated_at": "2026-12-19T05:07:50Z",
+  "pushed_at": "2026-12-19T00:36:32Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 43,
-  "days_since_push": 1,
-  "health_score": 57,
+  "age_days": 44,
+  "days_since_push": 0,
+  "health_score": 58,
   "health_components": {
     "popularity": 52.3,
-    "momentum": 7.9,
+    "momentum": 7.8,
     "maintenance": 100.0,
     "documentation": 72.0,
-    "accessibility": 73.0
+    "accessibility": 82.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 410,
-    "days_span": 43,
-    "stars_per_day": 9.53,
-    "lifetime_stars_per_day": 9.53,
+    "stars_gained": 414,
+    "days_span": 44,
+    "stars_per_day": 9.41,
+    "lifetime_stars_per_day": 9.41,
     "basis": "lifetime",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "GoogleCloudPlatform/knowledge-compiler",
-    "readme_chars": 40552,
+    "readme_chars": 45678,
     "capabilities": [
       "auto-failover",
+      "multi-agent-orchestration",
       "worktree-isolation",
       "api-gateway",
       "memory-context",
@@ -71,36 +72,39 @@
     ],
     "capability_evidence": {
       "auto-failover": "ut appending bare updated:, ensuring edited human-reviewed notes surface in staleverificationnotes; updates vaultlint.detectstalesyntheses() to decode RFC 3986 %20-encoded relative Markdown links and fall back to genera…",
+      "multi-agent-orchestration": "- Universal Multi-Agent Packaging & Cross-Agent Installer (gemini-extension.json, scripts/install_plugin.py, skills/*/SKILL.md): Fixes kc-install-plugin to target ~/.gemini/config/plugins/knowledge-compiler (replacing t…",
       "worktree-isolation": "t detection (stalesyntheses, --strict-drift), plain-text unlinked mention scanning (--mentions), two-phase CAS entity/concept deduplication (--dedup-manifest / --apply-manifest), one-command isolated worktree pattern PR…",
       "api-gateway": "torial.md, terraform/outputs.tf, README.md): Bootstraps Artifact Registry via Terraform before regional gcloud builds submit, documents fresh-project Cloud Build SA IAM grants and gcloud run services proxy for zero-toke…",
       "memory-context": "for users who explicitly back their vault with a Git origin remote (with OKF-aware union rebasing for log.md and index.md).",
       "skills-plugins": "ed) and Git on Windows, macOS, or Linux.",
-      "agent-runtime": "ne, and Antigravity can also read PDFs natively.",
+      "agent-runtime": "ty can also read PDFs natively.",
       "mcp-support": "nest lexical abstention caveats (20% lexical vs.",
       "self-hosted": "- **Opt-In Tenant-Isolated Cloud Run MCP Server & Terraform Deployment (deploy/cloudrun-mcp/)**: Adds a self-hosted **Model Context Protocol (2025-06-18)** Streamable HTTP server (POST /mcp, GET /graph, GET /healthz) ba…",
       "gui-desktop": "- Cross-Platform Opt-In Hooks & 1-Command Antigravity Quick Start (hooks.json, README.md, docs/index.html, skills/ingest/SKILL.md): Adds cmd.exe/sh Python fallback chains (python3 py -3 python with -X utf8 -B), promotes…",
       "notifications": "MCP Apps Bridge & Host Light/Dark Theming (scripts/vaultgraph.py, deploy/cloudrun-mcp/mcpserver.py)**: Upgrades ui://knowledge-compiler/graph-explorer to a two-way SEP-1865 MCP App (ui/initialize, ui/notifications/size-…",
-      "cross-agent-support": "Mentions Claude Code, Codex, Cursor, Gemini CLI"
+      "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Cursor"
     },
     "capability_hits": {
       "auto-failover": 1,
+      "multi-agent-orchestration": 2,
       "worktree-isolation": 1,
       "api-gateway": 1,
       "memory-context": 2,
-      "skills-plugins": 2,
+      "skills-plugins": 4,
       "agent-runtime": 4,
       "mcp-support": 47,
       "self-hosted": 2,
       "gui-desktop": 1,
       "notifications": 3,
-      "cross-agent-support": 4
+      "cross-agent-support": 6
     },
     "friction": {
-      "level": "low",
-      "score": 27,
+      "level": "turnkey",
+      "score": 18,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
+        "npx one-liner",
         "pip install",
         "native installer / package"
       ],
@@ -121,8 +125,8 @@
         "Linux",
         "Web"
       ],
-      "note_en": "Easy. install via pip install, native installer / package; needs git clone (build from source); configure OAuth login flow, database migration; one-click setup",
-      "note_zh": "较易上手。可通过 pip install、native installer / package 安装；需要 git clone (build from source)；需配置 OAuth login flow、database migration；one-click setup"
+      "note_en": "Turnkey. install via npx one-liner, pip install; needs git clone (build from source); configure OAuth login flow, database migration; one-click setup",
+      "note_zh": "开箱即用。可通过 npx one-liner、pip install 安装；需要 git clone (build from source)；需配置 OAuth login flow、database migration；one-click setup"
     },
     "doc_score": 72,
     "doc_signals": [
@@ -143,7 +147,9 @@
       "Claude Code",
       "Codex",
       "Gemini CLI",
-      "Cursor"
+      "OpenCode",
+      "Cursor",
+      "Copilot"
     ],
     "summary_en": "Turn slide decks, PDFs, Office docs, and long working sessions into a clean, local-first Markdown library ( OKF v0.3 ) with a built-in 60 FPS 3D WebGL graph viewer.",
     "summary_zh": "",
@@ -153,7 +159,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.148
+      "external_link_ratio": 0.131
     },
     "highlights": [
       "Path Resolution, superseded_by Edges, team: Actors & Attested Computation (§5.4, §6.2, §7, §10.2–§10.3): Supports relative vs leading-/ bundle-root path resolution with automatic v0.2 fallb…",
@@ -170,13 +176,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:50+00:00",
+  "fetched_at": "2026-12-19T10:04:37+00:00",
   "categories": [
-    "desktop-ui",
-    "gateways-sharing",
-    "notifications"
+    "desktop-ui-2",
+    "failover",
+    "self-hosting-gateways"
   ],
-  "primary_category": "gateways-sharing",
+  "primary_category": "self-hosting-gateways",
   "lifecycle": {
     "state": "active",
     "note_en": "",

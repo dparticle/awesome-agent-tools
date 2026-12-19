@@ -34,32 +34,32 @@
   ],
   "created_at": "2025-11-09T05:15:11Z",
   "updated_at": "2026-12-14T13:24:24Z",
-  "pushed_at": "2026-12-18T09:38:21Z",
+  "pushed_at": "2026-12-19T08:16:56Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 404,
+  "age_days": 405,
   "days_since_push": 0,
   "health_score": 54,
   "health_components": {
     "popularity": 53.8,
-    "momentum": 0.5,
+    "momentum": 0.0,
     "maintenance": 100.0,
     "documentation": 76.0,
     "accessibility": 54.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
+    "stars_gained": 0,
     "days_span": 5,
-    "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 1.21,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 1.2,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "marcusquinn/aidevops",
-    "readme_chars": 54380,
+    "readme_chars": 54641,
     "capabilities": [
       "multi-account-switching",
       "multi-agent-orchestration",
@@ -167,7 +167,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.294
+      "external_link_ratio": 0.293
     },
     "highlights": [
       "OpenCode 1.x to 2.x runtime and rollback:",
@@ -184,13 +184,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:44+00:00",
+  "fetched_at": "2026-12-19T10:04:32+00:00",
   "categories": [
-    "billing",
-    "notifications",
-    "parallelism"
+    "billing-2",
+    "isolation",
+    "security"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "isolation",
   "lifecycle": {
     "state": "active",
     "note_en": "",

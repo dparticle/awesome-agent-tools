@@ -27,8 +27,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1922,
-  "days_since_push": 6,
+  "age_days": 1923,
+  "days_since_push": 7,
   "health_score": 48,
   "health_components": {
     "popularity": 50.2,
@@ -148,11 +148,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:58+00:00",
+  "fetched_at": "2026-12-19T10:04:42+00:00",
   "categories": [
+    "isolation",
+    "mobile",
     "parallelism"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "mobile",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by greenfield-inc/Pane: covers 100% of capabilities (7/7).",
@@ -177,13 +179,13 @@
         "team-collaboration",
         "worktree-isolation"
       ],
-      "star_ratio": 2.284,
+      "star_ratio": 2.287,
       "momentum_ratio": 44.0,
       "setup_delta": -36,
       "dominance": 0.938,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "2.28x the stars (740 vs 324)",
+        "2.29x the stars (741 vs 324)",
         "44.00x the star velocity (2.2/day vs 0.0/day)",
         "no harder to set up (29 vs 65 friction)"
       ],

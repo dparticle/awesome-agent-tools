@@ -24,8 +24,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 555,
-  "days_since_push": 16,
+  "age_days": 556,
+  "days_since_push": 17,
   "health_score": 49,
   "health_components": {
     "popularity": 55.1,
@@ -167,13 +167,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:36+00:00",
+  "fetched_at": "2026-12-19T10:04:27+00:00",
   "categories": [
-    "desktop-ui-2",
-    "gateways-sharing",
-    "providers-2"
+    "billing-2",
+    "security",
+    "self-hosting-gateways"
   ],
-  "primary_category": "providers-2",
+  "primary_category": "self-hosting-gateways",
   "lifecycle": {
     "state": "active",
     "note_en": "",

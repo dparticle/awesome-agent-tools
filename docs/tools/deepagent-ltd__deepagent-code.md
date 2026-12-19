@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 393 |
-| Star velocity | 2.2/day (lifetime basis, 177d span) |
+| Star velocity | 2.2/day (lifetime basis, 178d span) |
 | Health score | 47/100 |
 | Documentation | 49/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | NOASSERTION |
 | Language | TypeScript |
 | Created | 2026-06-23 |
-| Last push | 2026-11-05 (42 days ago) |
+| Last push | 2026-11-05 (43 days ago) |
 | Analyzed README | 10,102 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -103,7 +103,7 @@ Score **49/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 51.9 |
-| momentum | 1.9 |
+| momentum | 1.8 |
 | maintenance | 78.0 |
 | documentation | 49.0 |
 | accessibility | 70.0 |

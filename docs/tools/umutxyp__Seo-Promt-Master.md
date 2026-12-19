@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 609 |
-| Star velocity | 0.2/day (history basis, 12d span) |
+| Star velocity | 0.0/day (history basis, 5d span) |
 | Health score | 54/100 |
 | Documentation | 63/100 |
 | Tier | 🔹 Notable |
@@ -21,10 +21,10 @@
 | License | MIT |
 | Language | JavaScript |
 | Created | 2022-03-18 |
-| Last push | 2026-12-16 (2 days ago) |
+| Last push | 2026-12-16 (3 days ago) |
 | Analyzed README | 25,630 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG)** — Superseded by Marker-Inc-Korea/AutoRAG: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [riponcm/projectmem](https://github.com/riponcm/projectmem)** — Superseded by riponcm/projectmem: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -79,7 +79,7 @@ Score **63/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 55.7 |
-| momentum | 0.2 |
+| momentum | 0.0 |
 | maintenance | 100.0 |
 | documentation | 63.0 |
 | accessibility | 72.0 |

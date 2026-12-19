@@ -7,7 +7,7 @@
   "description": "Copool is a macOS SwiftUI app for Codex/ChatGPT account switching and API proxy management｜Copool 是一个用于 Codex/ChatGPT 账号切换与 API 代理管理的 macOS SwiftUI 应用",
   "homepage": "",
   "stars": 323,
-  "forks": 41,
+  "forks": 42,
   "open_issues": 5,
   "language": "Swift",
   "license": "MIT",
@@ -19,7 +19,7 @@
   "is_fork": false,
   "default_branch": "main",
   "age_days": 281,
-  "days_since_push": 92,
+  "days_since_push": 93,
   "health_score": 37,
   "health_components": {
     "popularity": 50.2,
@@ -118,7 +118,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:58+00:00",
+  "fetched_at": "2026-12-19T10:04:42+00:00",
   "categories": [
     "billing"
   ],
@@ -144,14 +144,14 @@
         "multi-account-switching",
         "quota-management"
       ],
-      "star_ratio": 21.211,
-      "momentum_ratio": 1105.0,
+      "star_ratio": 21.415,
+      "momentum_ratio": 1080.8,
       "setup_delta": -9,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "21.21x the stars (6,851 vs 323)",
-        "1105.00x the star velocity (221.0/day vs 0.2/day)",
+        "21.41x the stars (6,917 vs 323)",
+        "1080.80x the star velocity (216.2/day vs 0.2/day)",
         "no harder to set up (32 vs 41 friction)"
       ],
       "reasons_zh": [],

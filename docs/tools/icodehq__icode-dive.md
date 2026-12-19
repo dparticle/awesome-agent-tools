@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 559 |
-| Star velocity | 186.3/day (lifetime basis, 3d span) |
+| Stars | 563 |
+| Star velocity | 140.8/day (lifetime basis, 4d span) |
 | Health score | 78/100 |
 | Documentation | 71/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | Go |
 | Created | 2026-12-15 |
-| Last push | 2026-12-18 (0 days ago) |
-| Analyzed README | 41,765 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-19 (0 days ago) |
+| Analyzed README | 42,714 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -30,7 +30,7 @@
 
 ### Session persistence
 
-> ordinate mapping, mouse / keyboard / scroll / drag input, and URL/app launching.
+> rdinate mapping, mouse / keyboard / scroll / drag input, and URL/app launching.
 
 ### Agent runtime
 
@@ -93,7 +93,7 @@ Score **71/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 54.9 |
+| popularity | 55.0 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 71.0 |

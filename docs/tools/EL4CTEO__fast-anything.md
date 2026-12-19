@@ -12,29 +12,25 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 7,836 |
-| Star velocity | 76.0/day (history basis, 5d span) |
-| Health score | 72/100 |
-| Documentation | 51/100 |
+| Stars | 7,916 |
+| Star velocity | 68.8/day (history basis, 5d span) |
+| Health score | 71/100 |
+| Documentation | 49/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-11-21 |
-| Last push | 2026-12-18 (0 days ago) |
-| Analyzed README | 8,223 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-19 (0 days ago) |
+| Analyzed README | 4,347 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
-### Billing & metering
-
-> ric enums 676.5 ms 396.1 ms 1.71×
-
 ### Agent runtime
 
-### MCP support
+> Anything the command that feels slow.
 
-> n verify a patch and you can review it later with diff --session ID.
+### MCP support
 
 ## Setup reality check
 
@@ -49,7 +45,7 @@
 
 ## Documentation quality
 
-Score **51/100**, based on these detected signals:
+Score **49/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -65,10 +61,10 @@ Score **51/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 77.9 |
-| momentum | 63.3 |
+| popularity | 78.0 |
+| momentum | 57.3 |
 | maintenance | 100.0 |
-| documentation | 51.0 |
+| documentation | 49.0 |
 | accessibility | 61.0 |
 
 ---

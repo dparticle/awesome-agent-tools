@@ -6,9 +6,9 @@
   "url": "https://github.com/cathrynlavery/diagram-design",
   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
   "homepage": "https://diagramdesign.dev",
-  "stars": 82794,
-  "forks": 5692,
-  "open_issues": 41,
+  "stars": 82920,
+  "forks": 5707,
+  "open_issues": 38,
   "language": "HTML",
   "license": "MIT",
   "topics": [
@@ -22,12 +22,12 @@
     "svg"
   ],
   "created_at": "2026-04-16T18:01:16Z",
-  "updated_at": "2026-12-18T10:27:36Z",
-  "pushed_at": "2026-12-18T08:15:12Z",
+  "updated_at": "2026-12-19T09:57:23Z",
+  "pushed_at": "2026-12-18T22:03:23Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 245,
+  "age_days": 246,
   "days_since_push": 0,
   "health_score": 92,
   "health_components": {
@@ -39,16 +39,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 907,
+    "stars_gained": 813,
     "days_span": 5,
-    "stars_per_day": 181.4,
-    "lifetime_stars_per_day": 337.93,
+    "stars_per_day": 162.6,
+    "lifetime_stars_per_day": 337.07,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "cathrynlavery/diagram-design",
-    "readme_chars": 66772,
+    "readme_chars": 66771,
     "capabilities": [
       "parallel-execution",
       "billing-metering",
@@ -153,12 +153,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:34:39+00:00",
+  "fetched_at": "2026-12-19T10:03:44+00:00",
   "categories": [
-    "billing-2",
     "parallelism"
   ],
-  "primary_category": "billing-2",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

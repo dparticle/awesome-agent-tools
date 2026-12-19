@@ -6,9 +6,9 @@
   "url": "https://github.com/Draculabo/AntigravityManager",
   "description": "Antigravity Manager is a desktop application for managing the Google accounts used by Antigravity clients (including Classic, Antigravity IDE and agy CLI). View model quota in real time, switch client accounts seamlessly, and connect AI coding tools like Claude Code, Codex and OpenCode through a high-performance local API gateway.",
   "homepage": "",
-  "stars": 2710,
+  "stars": 2711,
   "forks": 316,
-  "open_issues": 31,
+  "open_issues": 26,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -24,27 +24,27 @@
     "gemini-pro"
   ],
   "created_at": "2025-11-29T15:50:32Z",
-  "updated_at": "2026-12-18T03:37:24Z",
+  "updated_at": "2026-12-19T02:10:02Z",
   "pushed_at": "2026-12-16T02:07:59Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 383,
-  "days_since_push": 2,
+  "age_days": 384,
+  "days_since_push": 3,
   "health_score": 55,
   "health_components": {
     "popularity": 68.7,
-    "momentum": 3.0,
+    "momentum": 3.2,
     "maintenance": 100.0,
     "documentation": 61.0,
     "accessibility": 43.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 18,
+    "stars_gained": 19,
     "days_span": 5,
-    "stars_per_day": 3.6,
-    "lifetime_stars_per_day": 7.08,
+    "stars_per_day": 3.8,
+    "lifetime_stars_per_day": 7.06,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -158,11 +158,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:04+00:00",
+  "fetched_at": "2026-12-19T10:04:03+00:00",
   "categories": [
     "billing",
-    "desktop-ui-2",
-    "providers-2"
+    "desktop-ui"
   ],
   "primary_category": "billing",
   "lifecycle": {
@@ -189,14 +188,14 @@
         "notifications",
         "quota-management"
       ],
-      "star_ratio": 8.104,
-      "momentum_ratio": 27.0,
+      "star_ratio": 8.127,
+      "momentum_ratio": 23.895,
       "setup_delta": -25,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "8.10x the stars (21,963 vs 2,710)",
-        "27.00x the star velocity (97.2/day vs 3.6/day)",
+        "8.13x the stars (22,031 vs 2,711)",
+        "23.89x the star velocity (90.8/day vs 3.8/day)",
         "no harder to set up (32 vs 57 friction)"
       ],
       "reasons_zh": [],
@@ -231,7 +230,7 @@
           "worktree-isolation"
         ],
         "incumbent_health": 55,
-        "challenger_health": 82,
+        "challenger_health": 81,
         "incumbent_setup_score": 57,
         "challenger_setup_score": 32
       }

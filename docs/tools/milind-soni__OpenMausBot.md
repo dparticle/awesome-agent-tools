@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 32,728 |
-| Star velocity | 110.4/day (history basis, 5d span) |
-| Health score | 87/100 |
+| Stars | 32,822 |
+| Star velocity | 97.2/day (history basis, 5d span) |
+| Health score | 84/100 |
 | Documentation | 71/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-08-11 |
-| Last push | 2026-12-18 (0 days ago) |
-| Analyzed README | 36,627 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-19 (0 days ago) |
+| Analyzed README | 37,341 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -42,11 +42,15 @@
 
 > via docs/custom-mcp-servers.md.
 
+### Memory & context
+
+> &nbsp;·&nbsp; Fedora x64: .rpm &nbsp;·&nbsp; all releases
+
 ### Skills & plugins
 
 ### MCP support
 
-> 4 x64: .deb or AppImage beta &nbsp;·&nbsp; Fedora x64: .rpm &nbsp;·&nbsp; all releases
+> ure bots/channels/tasks, send work, wait for completion, switch models, and interrupt turns.
 
 ### Security & isolation
 
@@ -106,7 +110,7 @@ Score **71/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 90.3 |
-| momentum | 92.0 |
+| momentum | 81.0 |
 | maintenance | 100.0 |
 | documentation | 71.0 |
 | accessibility | 66.0 |

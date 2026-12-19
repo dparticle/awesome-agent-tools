@@ -6,9 +6,9 @@
   "url": "https://github.com/affaan-m/ECC",
   "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
   "homepage": "https://ecc.tools",
-  "stars": 324508,
-  "forks": 47447,
-  "open_issues": 229,
+  "stars": 324844,
+  "forks": 47495,
+  "open_issues": 198,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -22,12 +22,12 @@
     "productivity"
   ],
   "created_at": "2026-01-18T00:51:51Z",
-  "updated_at": "2026-12-18T10:24:53Z",
-  "pushed_at": "2026-12-18T10:31:39Z",
+  "updated_at": "2026-12-19T10:00:59Z",
+  "pushed_at": "2026-12-19T09:51:43Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 334,
+  "age_days": 335,
   "days_since_push": 0,
   "health_score": 89,
   "health_components": {
@@ -39,16 +39,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 2197,
+    "stars_gained": 1977,
     "days_span": 5,
-    "stars_per_day": 439.4,
-    "lifetime_stars_per_day": 971.58,
+    "stars_per_day": 395.4,
+    "lifetime_stars_per_day": 969.68,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "affaan-m/ECC",
-    "readme_chars": 119372,
+    "readme_chars": 120620,
     "capabilities": [
       "auto-failover",
       "multi-agent-orchestration",
@@ -69,7 +69,7 @@
     ],
     "capability_evidence": {
       "auto-failover": "",
-      "multi-agent-orchestration": "s and evidence live under docs/releases/.",
+      "multi-agent-orchestration": "the #plugins/devin suffix:",
       "parallel-execution": "",
       "worktree-isolation": "",
       "model-routing": "shims such as /tdd and /eval live in legacy-command-shims/ for explicit opt-in only.",
@@ -87,7 +87,7 @@
     },
     "capability_hits": {
       "auto-failover": 1,
-      "multi-agent-orchestration": 3,
+      "multi-agent-orchestration": 4,
       "parallel-execution": 1,
       "worktree-isolation": 2,
       "model-routing": 2,
@@ -96,7 +96,7 @@
       "memory-context": 1,
       "skills-plugins": 9,
       "agent-runtime": 1,
-      "mcp-support": 46,
+      "mcp-support": 47,
       "security-isolation": 1,
       "self-hosted": 5,
       "gui-desktop": 1,
@@ -174,7 +174,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.36
+      "external_link_ratio": 0.356
     },
     "highlights": [
       "Skills format (SKILL.md with YAML frontmatter) works across Claude Code, Codex, OpenCode, and GitHub Copilot CLI",
@@ -196,13 +196,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:34:30+00:00",
+  "fetched_at": "2026-12-19T10:03:36+00:00",
   "categories": [
-    "desktop-ui",
-    "gateways-sharing",
-    "notifications"
+    "desktop-ui-2",
+    "failover",
+    "self-hosting-gateways"
   ],
-  "primary_category": "gateways-sharing",
+  "primary_category": "self-hosting-gateways",
   "lifecycle": {
     "state": "active",
     "note_en": "",

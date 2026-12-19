@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 373 |
-| Star velocity | 1.5/day (lifetime basis, 248d span) |
+| Star velocity | 1.5/day (lifetime basis, 249d span) |
 | Health score | 54/100 |
 | Documentation | 64/100 |
 | Tier | 🔹 Notable |
@@ -21,10 +21,10 @@
 | License | MIT |
 | Language | Go |
 | Created | 2026-04-14 |
-| Last push | 2026-12-16 (2 days ago) |
+| Last push | 2026-12-16 (3 days ago) |
 | Analyzed README | 20,365 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [tigicion/dao-code](https://github.com/tigicion/dao-code)** — Superseded by tigicion/dao-code: covers 100% of capabilities (5/5).
+> ⚠️ **Superseded by [pedrohcgs/claude-code-my-workflow](https://github.com/pedrohcgs/claude-code-my-workflow)** — Superseded by pedrohcgs/claude-code-my-workflow: covers 100% of capabilities (5/5).
 
 ## What it solves
 
@@ -77,7 +77,7 @@ Score **64/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 51.4 |
-| momentum | 1.3 |
+| momentum | 1.2 |
 | maintenance | 100.0 |
 | documentation | 64.0 |
 | accessibility | 72.0 |

@@ -6,7 +6,7 @@
   "url": "https://github.com/codecoradev/uteke",
   "description": "Long-term memory for AI agents (MCP). One Rust binary, offline, 98.2% recall@5 on LongMemEval-S. Works with Claude Code, Cursor, Codex. Self-host free or use Uteke Cloud.",
   "homepage": "https://uteke.app",
-  "stars": 339,
+  "stars": 340,
   "forks": 34,
   "open_issues": 17,
   "language": "Rust",
@@ -34,26 +34,26 @@
     "vector-database"
   ],
   "created_at": "2026-05-29T00:27:31Z",
-  "updated_at": "2026-12-17T22:16:49Z",
+  "updated_at": "2026-12-18T12:12:56Z",
   "pushed_at": "2026-12-15T18:53:36Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "develop",
-  "age_days": 203,
-  "days_since_push": 2,
+  "age_days": 204,
+  "days_since_push": 3,
   "health_score": 53,
   "health_components": {
     "popularity": 50.6,
-    "momentum": 0.8,
+    "momentum": 0.7,
     "maintenance": 100.0,
     "documentation": 62.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 5,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 1.0,
+    "stars_per_day": 0.8,
     "lifetime_stars_per_day": 1.67,
     "basis": "history",
     "is_fast_riser": false
@@ -160,9 +160,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:55+00:00",
+  "fetched_at": "2026-12-19T10:04:40+00:00",
   "categories": [
-    "gateways-sharing",
+    "failover",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",

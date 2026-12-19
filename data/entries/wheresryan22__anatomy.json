@@ -6,8 +6,8 @@
   "url": "https://github.com/wheresryan22/anatomy",
   "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
   "homepage": "https://skills.wheresryan.sh/anatomy",
-  "stars": 31771,
-  "forks": 2743,
+  "stars": 31848,
+  "forks": 2748,
   "open_issues": 76,
   "language": "JavaScript",
   "license": "MIT",
@@ -18,27 +18,27 @@
     "vizualization"
   ],
   "created_at": "2026-10-08T10:12:49Z",
-  "updated_at": "2026-12-18T10:03:14Z",
+  "updated_at": "2026-12-19T09:50:19Z",
   "pushed_at": "2026-10-18T20:20:24Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
   "age_days": 71,
-  "days_since_push": 60,
+  "days_since_push": 61,
   "health_score": 72,
   "health_components": {
-    "popularity": 90.0,
-    "momentum": 61.3,
+    "popularity": 90.1,
+    "momentum": 59.5,
     "maintenance": 78.0,
     "documentation": 58.0,
     "accessibility": 60.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 368,
+    "stars_gained": 357,
     "days_span": 5,
-    "stars_per_day": 73.6,
-    "lifetime_stars_per_day": 447.48,
+    "stars_per_day": 71.4,
+    "lifetime_stars_per_day": 448.56,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -125,11 +125,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:34:08+00:00",
+  "fetched_at": "2026-12-19T10:03:20+00:00",
   "categories": [
-    "desktop-ui"
+    "desktop-ui-2"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "desktop-ui-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

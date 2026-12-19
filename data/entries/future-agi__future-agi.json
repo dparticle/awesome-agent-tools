@@ -6,9 +6,9 @@
   "url": "https://github.com/future-agi/future-agi",
   "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
   "homepage": "https://futureagi.com",
-  "stars": 3058,
-  "forks": 765,
-  "open_issues": 2534,
+  "stars": 3135,
+  "forks": 766,
+  "open_issues": 2376,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,27 +34,27 @@
     "tracing"
   ],
   "created_at": "2026-04-23T14:11:31Z",
-  "updated_at": "2026-12-18T10:32:59Z",
-  "pushed_at": "2026-12-18T10:31:39Z",
+  "updated_at": "2026-12-19T09:59:07Z",
+  "pushed_at": "2026-12-19T10:01:29Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 238,
+  "age_days": 239,
   "days_since_push": 0,
-  "health_score": 80,
+  "health_score": 77,
   "health_components": {
-    "popularity": 69.7,
-    "momentum": 81.5,
+    "popularity": 69.9,
+    "momentum": 71.2,
     "maintenance": 100.0,
     "documentation": 75.0,
     "accessibility": 71.0
   },
-  "tier": "flagship",
+  "tier": "recommended",
   "momentum": {
-    "stars_gained": 489,
+    "stars_gained": 427,
     "days_span": 5,
-    "stars_per_day": 97.8,
-    "lifetime_stars_per_day": 12.85,
+    "stars_per_day": 85.4,
+    "lifetime_stars_per_day": 13.12,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -171,13 +171,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:02+00:00",
+  "fetched_at": "2026-12-19T10:04:01+00:00",
   "categories": [
     "billing-2",
-    "gateways-sharing",
-    "sessions-memory"
+    "security",
+    "self-hosting-gateways"
   ],
-  "primary_category": "gateways-sharing",
+  "primary_category": "self-hosting-gateways",
   "lifecycle": {
     "state": "active",
     "note_en": "",

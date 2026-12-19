@@ -12,16 +12,16 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 11,668 |
-| Star velocity | 63.4/day (history basis, 5d span) |
-| Health score | 73/100 |
+| Stars | 11,742 |
+| Star velocity | 70.4/day (history basis, 5d span) |
+| Health score | 74/100 |
 | Documentation | 50/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Kotlin |
 | Created | 2026-10-29 |
-| Last push | 2026-12-18 (0 days ago) |
+| Last push | 2026-12-19 (0 days ago) |
 | Analyzed README | 23,634 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -80,8 +80,8 @@ Score **50/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 81.3 |
-| momentum | 52.8 |
+| popularity | 81.4 |
+| momentum | 58.7 |
 | maintenance | 100.0 |
 | documentation | 50.0 |
 | accessibility | 80.0 |

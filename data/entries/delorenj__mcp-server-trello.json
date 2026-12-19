@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 713,
-  "days_since_push": 3,
+  "age_days": 714,
+  "days_since_push": 4,
   "health_score": 53,
   "health_components": {
     "popularity": 53.0,
@@ -127,11 +127,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:46+00:00",
+  "fetched_at": "2026-12-19T10:04:34+00:00",
   "categories": [
-    "gateways-sharing"
+    "failover"
   ],
-  "primary_category": "gateways-sharing",
+  "primary_category": "failover",
   "lifecycle": {
     "state": "active",
     "note_en": "",

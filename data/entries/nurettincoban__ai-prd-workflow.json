@@ -36,13 +36,13 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 648,
-  "days_since_push": 30,
-  "health_score": 51,
+  "age_days": 649,
+  "days_since_push": 31,
+  "health_score": 48,
   "health_components": {
     "popularity": 50.1,
     "momentum": 0.2,
-    "maintenance": 92.0,
+    "maintenance": 78.0,
     "documentation": 61.0,
     "accessibility": 75.0
   },
@@ -141,11 +141,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:58+00:00",
+  "fetched_at": "2026-12-19T10:04:42+00:00",
   "categories": [
-    "desktop-ui"
+    "desktop-ui-2"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "desktop-ui-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

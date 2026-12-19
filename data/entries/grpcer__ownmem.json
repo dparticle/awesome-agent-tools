@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 123,
-  "days_since_push": 11,
+  "age_days": 124,
+  "days_since_push": 12,
   "health_score": 55,
   "health_components": {
     "popularity": 52.7,
@@ -54,7 +54,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 3.5,
+    "lifetime_stars_per_day": 3.47,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -144,25 +144,25 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:48+00:00",
+  "fetched_at": "2026-12-19T10:04:35+00:00",
   "categories": [
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by Marker-Inc-Korea/AutoRAG: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 Marker-Inc-Korea/AutoRAG 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "Marker-Inc-Korea/AutoRAG",
+    "note_en": "Superseded by Gentleman-Programming/engram: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 Gentleman-Programming/engram 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "Gentleman-Programming/engram",
     "challenger": "",
     "supersede": {
       "incumbent": "grpcer/ownmem",
-      "challenger": "marker-inc-korea/autorag",
+      "challenger": "gentleman-programming/engram",
       "incumbent_name": "grpcer/ownmem",
-      "challenger_name": "Marker-Inc-Korea/AutoRAG",
+      "challenger_name": "Gentleman-Programming/engram",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "high",
+      "confidence": "medium",
       "coverage": 1.0,
       "covered": [
         "agent-runtime",
@@ -170,15 +170,15 @@
         "mcp-support",
         "memory-context"
       ],
-      "star_ratio": 14.774,
-      "momentum_ratio": 118.6,
-      "setup_delta": -19,
-      "dominance": 1.0,
+      "star_ratio": 20.047,
+      "momentum_ratio": 212.0,
+      "setup_delta": 9,
+      "dominance": 0.955,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "14.77x the stars (6,353 vs 430)",
-        "118.60x the star velocity (5.9/day vs 0.0/day)",
-        "no harder to set up (6 vs 25 friction)"
+        "20.05x the stars (8,620 vs 430)",
+        "212.00x the star velocity (10.6/day vs 0.0/day)",
+        "slightly heavier setup (+9 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -191,16 +191,14 @@
         "challenger_capabilities": [
           "agent-runtime",
           "cross-agent-support",
-          "gui-desktop",
           "mcp-support",
           "memory-context",
-          "model-routing",
-          "skills-plugins"
+          "session-persistence"
         ],
         "incumbent_health": 55,
-        "challenger_health": 64,
+        "challenger_health": 62,
         "incumbent_setup_score": 25,
-        "challenger_setup_score": 6
+        "challenger_setup_score": 34
       }
     }
   }

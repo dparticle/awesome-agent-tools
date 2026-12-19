@@ -8,7 +8,7 @@
   "homepage": "",
   "stars": 1050,
   "forks": 107,
-  "open_issues": 56,
+  "open_issues": 57,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [],
@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 349,
-  "days_since_push": 97,
+  "age_days": 350,
+  "days_since_push": 98,
   "health_score": 47,
   "health_components": {
     "popularity": 60.4,
@@ -33,7 +33,7 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 3.01,
+    "lifetime_stars_per_day": 3.0,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -122,11 +122,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:21+00:00",
+  "fetched_at": "2026-12-19T10:04:16+00:00",
   "categories": [
-    "desktop-ui"
+    "desktop-ui-2"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "desktop-ui-2",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).",
@@ -149,14 +149,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 49.241,
-      "momentum_ratio": 294.0,
+      "star_ratio": 49.313,
+      "momentum_ratio": 301.8,
       "setup_delta": 7,
       "dominance": 0.965,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "49.24x the stars (51,703 vs 1,050)",
-        "294.00x the star velocity (58.8/day vs 0.2/day)",
+        "49.31x the stars (51,779 vs 1,050)",
+        "301.80x the star velocity (60.4/day vs 0.2/day)",
         "slightly heavier setup (+7 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -186,7 +186,7 @@
           "usage-analytics"
         ],
         "incumbent_health": 47,
-        "challenger_health": 81,
+        "challenger_health": 80,
         "incumbent_setup_score": 16,
         "challenger_setup_score": 23
       }

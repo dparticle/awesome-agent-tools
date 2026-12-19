@@ -6,9 +6,9 @@
   "url": "https://github.com/rohitg00/agentmemory",
   "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
   "homepage": "https://www.agent-memory.dev",
-  "stars": 30982,
+  "stars": 31002,
   "forks": 2772,
-  "open_issues": 324,
+  "open_issues": 320,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -31,33 +31,33 @@
     "pi"
   ],
   "created_at": "2026-02-25T07:32:52Z",
-  "updated_at": "2026-12-18T08:29:27Z",
-  "pushed_at": "2026-12-18T09:57:07Z",
+  "updated_at": "2026-12-19T09:25:53Z",
+  "pushed_at": "2026-12-19T00:08:59Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 296,
+  "age_days": 297,
   "days_since_push": 0,
   "health_score": 67,
   "health_components": {
     "popularity": 89.8,
-    "momentum": 12.0,
+    "momentum": 12.5,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 59.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 72,
+    "stars_gained": 75,
     "days_span": 5,
-    "stars_per_day": 14.4,
-    "lifetime_stars_per_day": 104.67,
+    "stars_per_day": 15.0,
+    "lifetime_stars_per_day": 104.38,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "rohitg00/agentmemory",
-    "readme_chars": 118137,
+    "readme_chars": 119340,
     "capabilities": [
       "quota-management",
       "multi-agent-orchestration",
@@ -104,7 +104,7 @@
       "memory-context": 4,
       "skills-plugins": 3,
       "agent-runtime": 1,
-      "mcp-support": 73,
+      "mcp-support": 77,
       "security-isolation": 1,
       "self-hosted": 3,
       "team-collaboration": 1,
@@ -185,12 +185,13 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.229
+      "external_link_ratio": 0.226
     },
     "highlights": [
+      "Responsive prefix search and clearer MCP errors.",
       "It uses the bearer secret and the Origin check of the REST API.",
       "The path accepts POST and returns 405 for GET and DELETE.",
-      "Auth uses JWT middleware in src/middleware/auth.ts"
+      "Accurate viewer and routine validation."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -201,13 +202,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:34:49+00:00",
+  "fetched_at": "2026-12-19T10:03:52+00:00",
   "categories": [
     "billing-2",
-    "gateways-sharing",
+    "self-hosting-gateways",
     "sessions-memory"
   ],
-  "primary_category": "gateways-sharing",
+  "primary_category": "self-hosting-gateways",
   "lifecycle": {
     "state": "active",
     "note_en": "",

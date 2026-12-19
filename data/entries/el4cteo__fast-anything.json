@@ -4,77 +4,74 @@
   "name": "fast-anything",
   "owner": "EL4CTEO",
   "url": "https://github.com/EL4CTEO/fast-anything",
-  "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+  "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
   "homepage": "https://fastanything.com",
-  "stars": 7836,
-  "forks": 623,
-  "open_issues": 2,
+  "stars": 7916,
+  "forks": 632,
+  "open_issues": 3,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
     "agent-skills",
     "ai-agents",
+    "benchmark",
     "claude-code",
     "claude-code-plugin",
+    "cli",
     "codex",
     "developer-tools",
-    "ffi",
     "mcp",
     "mcp-server",
-    "napi-rs",
-    "nodejs",
+    "memory-leak",
     "optimization",
     "performance",
+    "performance-testing",
     "profiler",
-    "pyo3",
+    "profiling",
     "python",
-    "rewrite-it-in-rust",
-    "ruby",
+    "regression-testing",
     "rust",
     "typescript"
   ],
   "created_at": "2026-11-21T14:40:27Z",
-  "updated_at": "2026-12-18T10:31:24Z",
-  "pushed_at": "2026-12-18T01:22:47Z",
+  "updated_at": "2026-12-19T09:59:52Z",
+  "pushed_at": "2026-12-19T00:08:31Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 26,
+  "age_days": 27,
   "days_since_push": 0,
-  "health_score": 72,
+  "health_score": 71,
   "health_components": {
-    "popularity": 77.9,
-    "momentum": 63.3,
+    "popularity": 78.0,
+    "momentum": 57.3,
     "maintenance": 100.0,
-    "documentation": 51.0,
+    "documentation": 49.0,
     "accessibility": 61.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 380,
+    "stars_gained": 344,
     "days_span": 5,
-    "stars_per_day": 76.0,
-    "lifetime_stars_per_day": 301.38,
+    "stars_per_day": 68.8,
+    "lifetime_stars_per_day": 293.19,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "EL4CTEO/fast-anything",
-    "readme_chars": 8223,
+    "readme_chars": 4347,
     "capabilities": [
-      "billing-metering",
       "agent-runtime",
       "mcp-support"
     ],
     "capability_evidence": {
-      "billing-metering": "ric enums 676.5 ms 396.1 ms 1.71×",
-      "agent-runtime": "",
-      "mcp-support": "n verify a patch and you can review it later with diff --session ID."
+      "agent-runtime": "Anything the command that feels slow.",
+      "mcp-support": ""
     },
     "capability_hits": {
-      "billing-metering": 2,
       "agent-runtime": 1,
-      "mcp-support": 2
+      "mcp-support": 1
     },
     "friction": {
       "level": "moderate",
@@ -95,7 +92,7 @@
       "note_en": "Some setup. needs npm install/build",
       "note_zh": "需要一些配置。需要 npm install/build"
     },
-    "doc_score": 51,
+    "doc_score": 49,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -128,11 +125,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:34:20+00:00",
+  "fetched_at": "2026-12-19T10:03:29+00:00",
   "categories": [
-    "billing-2"
+    "desktop-ui-2"
   ],
-  "primary_category": "billing-2",
+  "primary_category": "desktop-ui-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

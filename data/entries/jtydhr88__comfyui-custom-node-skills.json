@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 287,
-  "days_since_push": 0,
+  "age_days": 288,
+  "days_since_push": 1,
   "health_score": 45,
   "health_components": {
     "popularity": 50.2,
@@ -117,11 +117,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:56+00:00",
+  "fetched_at": "2026-12-19T10:04:41+00:00",
   "categories": [
-    "desktop-ui"
+    "desktop-ui-2"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "desktop-ui-2",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
@@ -143,14 +143,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 159.086,
-      "momentum_ratio": 1176.0,
+      "star_ratio": 159.32,
+      "momentum_ratio": 1207.2,
       "setup_delta": -27,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "159.09x the stars (51,703 vs 325)",
-        "1176.00x the star velocity (58.8/day vs 0.0/day)",
+        "159.32x the stars (51,779 vs 325)",
+        "1207.20x the star velocity (60.4/day vs 0.0/day)",
         "no harder to set up (23 vs 50 friction)"
       ],
       "reasons_zh": [],
@@ -179,7 +179,7 @@
           "usage-analytics"
         ],
         "incumbent_health": 45,
-        "challenger_health": 81,
+        "challenger_health": 80,
         "incumbent_setup_score": 50,
         "challenger_setup_score": 23
       }

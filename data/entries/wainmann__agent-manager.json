@@ -7,8 +7,8 @@
   "description": "Terminal session manager and multiplexer for AI coding agents. Run Claude Code, Codex, OpenCode, Gemini CLI and more side by side on your existing subscriptions. Agents can hand work to each other, with live status, git worktrees and diff review in one tmux TUI.",
   "homepage": "https://agent-manager.dev",
   "stars": 739,
-  "forks": 99,
-  "open_issues": 186,
+  "forks": 100,
+  "open_issues": 188,
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [
@@ -35,16 +35,16 @@
   ],
   "created_at": "2026-07-15T16:27:33Z",
   "updated_at": "2026-12-17T11:55:21Z",
-  "pushed_at": "2026-12-18T10:08:15Z",
+  "pushed_at": "2026-12-19T09:49:44Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 155,
+  "age_days": 156,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
     "popularity": 57.4,
-    "momentum": 4.0,
+    "momentum": 3.9,
     "maintenance": 100.0,
     "documentation": 52.0,
     "accessibility": 90.0
@@ -52,9 +52,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 739,
-    "days_span": 155,
-    "stars_per_day": 4.77,
-    "lifetime_stars_per_day": 4.77,
+    "days_span": 156,
+    "stars_per_day": 4.74,
+    "lifetime_stars_per_day": 4.74,
     "basis": "lifetime",
     "is_fast_riser": false
   },
@@ -148,11 +148,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:29+00:00",
+  "fetched_at": "2026-12-19T10:04:22+00:00",
   "categories": [
-    "notifications"
+    "isolation"
   ],
-  "primary_category": "notifications",
+  "primary_category": "isolation",
   "lifecycle": {
     "state": "active",
     "note_en": "",

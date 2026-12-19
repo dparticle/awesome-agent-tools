@@ -12,23 +12,27 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 410 |
-| Star velocity | 9.5/day (lifetime basis, 43d span) |
-| Health score | 57/100 |
+| Stars | 414 |
+| Star velocity | 9.4/day (lifetime basis, 44d span) |
+| Health score | 58/100 |
 | Documentation | 72/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2026-11-04 |
-| Last push | 2026-12-16 (1 days ago) |
-| Analyzed README | 40,552 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-19 (0 days ago) |
+| Analyzed README | 45,678 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Automatic failover
 
 > ut appending bare updated:, ensuring edited human-reviewed notes surface in staleverificationnotes; updates vaultlint.detectstalesyntheses() to decode RFC 3986 %20-encoded relative Markdown links and fall back to genera…
+
+### Multi-agent orchestration
+
+> - Universal Multi-Agent Packaging & Cross-Agent Installer (gemini-extension.json, scripts/install_plugin.py, skills/*/SKILL.md): Fixes kc-install-plugin to target ~/.gemini/config/plugins/knowledge-compiler (replacing t…
 
 ### Workspace isolation
 
@@ -48,7 +52,7 @@
 
 ### Agent runtime
 
-> ne, and Antigravity can also read PDFs natively.
+> ty can also read PDFs natively.
 
 ### MCP support
 
@@ -68,21 +72,21 @@
 
 ### Cross-agent support
 
-> Mentions Claude Code, Codex, Cursor, Gemini CLI
+> Mentions Claude Code, Codex, Copilot, Cursor
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 27/100)
+- **Difficulty:** 🟢 Turnkey (friction score 18/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 
-**Signals that make it easy:** pip install, native installer / package
+**Signals that make it easy:** npx one-liner, pip install, native installer / package
 
 **Signals that add work:** git clone (build from source)
 
 **Configuration required:** OAuth login flow, database migration, server/reverse-proxy setup
 
-*Easy. install via pip install, native installer / package; needs git clone (build from source); configure OAuth login flow, database migration; one-click setup*
+*Turnkey. install via npx one-liner, pip install; needs git clone (build from source); configure OAuth login flow, database migration; one-click setup*
 
 ## Documentation quality
 
@@ -106,10 +110,10 @@ Score **72/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 52.3 |
-| momentum | 7.9 |
+| momentum | 7.8 |
 | maintenance | 100.0 |
 | documentation | 72.0 |
-| accessibility | 73.0 |
+| accessibility | 82.0 |
 
 ---
 

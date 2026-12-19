@@ -6,9 +6,9 @@
   "url": "https://github.com/google/elephant-goldfish-model",
   "description": "Open-source plugin for designing and reviewing software with agents",
   "homepage": "https://egm.dev",
-  "stars": 27537,
-  "forks": 2055,
-  "open_issues": 133,
+  "stars": 27602,
+  "forks": 2058,
+  "open_issues": 129,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -30,70 +30,67 @@
     "spec-driven-development"
   ],
   "created_at": "2026-09-13T16:31:06Z",
-  "updated_at": "2026-12-18T10:10:50Z",
-  "pushed_at": "2026-12-18T04:54:39Z",
+  "updated_at": "2026-12-19T09:51:22Z",
+  "pushed_at": "2026-12-19T01:41:07Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 95,
+  "age_days": 96,
   "days_since_push": 0,
-  "health_score": 82,
+  "health_score": 77,
   "health_components": {
     "popularity": 88.8,
-    "momentum": 85.3,
+    "momentum": 74.8,
     "maintenance": 100.0,
     "documentation": 44.0,
-    "accessibility": 76.0
+    "accessibility": 61.0
   },
-  "tier": "flagship",
+  "tier": "recommended",
   "momentum": {
-    "stars_gained": 512,
+    "stars_gained": 449,
     "days_span": 5,
-    "stars_per_day": 102.4,
-    "lifetime_stars_per_day": 289.86,
+    "stars_per_day": 89.8,
+    "lifetime_stars_per_day": 287.52,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "google/elephant-goldfish-model",
-    "readme_chars": 13184,
+    "readme_chars": 13116,
     "capabilities": [
       "multi-agent-orchestration",
       "agent-runtime",
-      "gui-desktop",
       "notifications",
       "cross-agent-support"
     ],
     "capability_evidence": {
       "multi-agent-orchestration": "t the corresponding specialist in the skill picker.",
       "agent-runtime": "l request review later found that a chart had lost its standard actions and that the code changed a protected stylesheet.",
-      "gui-desktop": "",
       "notifications": "ifference, you decide whether to update the document or the code.",
       "cross-agent-support": "Mentions Claude Code, Codex"
     },
     "capability_hits": {
       "multi-agent-orchestration": 3,
       "agent-runtime": 3,
-      "gui-desktop": 1,
       "notifications": 1,
       "cross-agent-support": 2
     },
     "friction": {
-      "level": "low",
-      "score": 32,
+      "level": "moderate",
+      "score": 39,
       "out_of_the_box": false,
-      "non_programmer_friendly": true,
+      "non_programmer_friendly": false,
       "easy_signals": [],
       "hard_signals": [
         "npm install/build"
       ],
       "config_signals": [],
-      "friendliness_signals": [
-        "GUI application"
+      "friendliness_signals": [],
+      "platforms": [
+        "Web"
       ],
-      "platforms": [],
-      "note_en": "Easy. needs npm install/build; GUI application",
-      "note_zh": "较易上手。需要 npm install/build；GUI application"
+      "note_en": "Some setup. needs npm install/build",
+      "note_zh": "需要一些配置。需要 npm install/build"
     },
     "doc_score": 44,
     "doc_signals": [
@@ -119,7 +116,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.531
+      "external_link_ratio": 0.534
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -131,13 +128,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:34:09+00:00",
+  "fetched_at": "2026-12-19T10:03:20+00:00",
   "categories": [
-    "desktop-ui",
-    "desktop-ui-2",
-    "notifications"
+    "desktop-ui-2"
   ],
-  "primary_category": "notifications",
+  "primary_category": "desktop-ui-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

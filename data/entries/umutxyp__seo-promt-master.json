@@ -39,21 +39,21 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1735,
-  "days_since_push": 2,
+  "age_days": 1736,
+  "days_since_push": 3,
   "health_score": 54,
   "health_components": {
     "popularity": 55.7,
-    "momentum": 0.2,
+    "momentum": 0.0,
     "maintenance": 100.0,
     "documentation": 63.0,
     "accessibility": 72.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
-    "days_span": 12,
-    "stars_per_day": 0.25,
+    "stars_gained": 0,
+    "days_span": 5,
+    "stars_per_day": 0.0,
     "lifetime_stars_per_day": 0.35,
     "basis": "history",
     "is_fast_riser": false
@@ -148,26 +148,26 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:34+00:00",
+  "fetched_at": "2026-12-19T10:04:25+00:00",
   "categories": [
-    "desktop-ui-2",
+    "desktop-ui",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by Marker-Inc-Korea/AutoRAG: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 Marker-Inc-Korea/AutoRAG 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "Marker-Inc-Korea/AutoRAG",
+    "note_en": "Superseded by riponcm/projectmem: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 riponcm/projectmem 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "riponcm/projectmem",
     "challenger": "",
     "supersede": {
       "incumbent": "umutxyp/seo-promt-master",
-      "challenger": "marker-inc-korea/autorag",
+      "challenger": "riponcm/projectmem",
       "incumbent_name": "umutxyp/Seo-Promt-Master",
-      "challenger_name": "Marker-Inc-Korea/AutoRAG",
+      "challenger_name": "riponcm/projectmem",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "high",
+      "confidence": "medium",
       "coverage": 1.0,
       "covered": [
         "agent-runtime",
@@ -175,15 +175,15 @@
         "gui-desktop",
         "memory-context"
       ],
-      "star_ratio": 10.432,
-      "momentum_ratio": 23.72,
-      "setup_delta": -22,
-      "dominance": 1.0,
+      "star_ratio": 1.476,
+      "momentum_ratio": 24.0,
+      "setup_delta": -20,
+      "dominance": 0.839,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "10.43x the stars (6,353 vs 609)",
-        "23.72x the star velocity (5.9/day vs 0.2/day)",
-        "no harder to set up (6 vs 28 friction)"
+        "1.48x the stars (899 vs 609)",
+        "24.00x the star velocity (1.2/day vs 0.0/day)",
+        "no harder to set up (8 vs 28 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -199,13 +199,12 @@
           "gui-desktop",
           "mcp-support",
           "memory-context",
-          "model-routing",
-          "skills-plugins"
+          "usage-analytics"
         ],
         "incumbent_health": 54,
-        "challenger_health": 64,
+        "challenger_health": 58,
         "incumbent_setup_score": 28,
-        "challenger_setup_score": 6
+        "challenger_setup_score": 8
       }
     }
   }

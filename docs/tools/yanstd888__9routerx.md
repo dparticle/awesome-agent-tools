@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 387 |
-| Star velocity | 5.0/day (history basis, 5d span) |
+| Stars | 391 |
+| Star velocity | 5.6/day (history basis, 5d span) |
 | Health score | 54/100 |
 | Documentation | 76/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | NOASSERTION |
 | Language | Go |
 | Created | 2026-11-07 |
-| Last push | 2026-12-18 (0 days ago) |
-| Analyzed README | 42,097 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-19 (0 days ago) |
+| Analyzed README | 42,330 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -50,7 +50,7 @@
 
 ### Agent runtime
 
-> nthropic Messages, the Responses API, embeddings, model catalogs and Ollama-compatible chat on port 20128, plus an MCP server and opt-in A2A routes.
+> Free Models • Comparison • Deployment • FAQ • Docs • Wiki
 
 ### MCP support
 
@@ -114,7 +114,7 @@ Score **76/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 51.8 |
-| momentum | 4.2 |
+| momentum | 4.7 |
 | maintenance | 100.0 |
 | documentation | 76.0 |
 | accessibility | 52.0 |

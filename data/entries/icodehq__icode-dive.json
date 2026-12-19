@@ -6,8 +6,8 @@
   "url": "https://github.com/icodehq/icode-dive",
   "description": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
   "homepage": "https://icodehq.github.io/icode-dive/",
-  "stars": 559,
-  "forks": 25,
+  "stars": 563,
+  "forks": 24,
   "open_issues": 3,
   "language": "Go",
   "license": "Apache-2.0",
@@ -34,16 +34,16 @@
     "windows"
   ],
   "created_at": "2026-12-15T07:17:07Z",
-  "updated_at": "2026-12-18T08:20:44Z",
-  "pushed_at": "2026-12-18T10:27:21Z",
+  "updated_at": "2026-12-19T09:09:18Z",
+  "pushed_at": "2026-12-19T07:20:02Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 3,
+  "age_days": 4,
   "days_since_push": 0,
   "health_score": 78,
   "health_components": {
-    "popularity": 54.9,
+    "popularity": 55.0,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 71.0,
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 559,
-    "days_span": 3,
-    "stars_per_day": 186.33,
-    "lifetime_stars_per_day": 186.33,
+    "stars_gained": 563,
+    "days_span": 4,
+    "stars_per_day": 140.75,
+    "lifetime_stars_per_day": 140.75,
     "basis": "lifetime",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "icodehq/icode-dive",
-    "readme_chars": 41765,
+    "readme_chars": 42714,
     "capabilities": [
       "worktree-isolation",
       "session-persistence",
@@ -73,7 +73,7 @@
     ],
     "capability_evidence": {
       "worktree-isolation": "",
-      "session-persistence": "ordinate mapping, mouse / keyboard / scroll / drag input, and URL/app launching.",
+      "session-persistence": "rdinate mapping, mouse / keyboard / scroll / drag input, and URL/app launching.",
       "agent-runtime": "pilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi into the room — one voice, one task, one result.",
       "mcp-support": "Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi inside the same harness loop — same policy, journal and replay Computer-use voice for the screen MCP server for Claude C…",
       "gui-desktop": "active-window frames and policy-gated tool calls.",
@@ -157,7 +157,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.503
+      "external_link_ratio": 0.492
     },
     "highlights": [
       "Agent-native. Electron is a pure UI shell. All runtime logic lives behind a JSON-RPC 2.0 sidecar over NDJSON stdio, so the same core can be driven by a CLI, a test harness or another client.",
@@ -170,7 +170,7 @@
       "Agent voice — 一个声音在同一条 harness 循环里指挥 Claude Code、Codex、Gemini CLI、Cursor、GitHub Copilot、Windsurf、Cline、Amp、Qwen Code、Goose、OpenCode、Pi。",
       "Agent voice。 一个声音，一个任务，一个结果：Dive 在同一条 harness 循环里调用 Claude Code、Codex、Gemini CLI、Cursor、GitHub Copilot、Windsurf、Cline、Amp、Qwen Code、Goose、OpenCode、Pi——沿用与桌面操作相同的策略引擎、审批、journal 和 replay。",
       "一个循环，所有能力 — Dive 在同一条 harness 循环里路由工作：点击、输入，或调用 Claude Code、Codex、Gemini CLI、Cursor、GitHub Copilot、Windsurf、Cline、Amp、Qwen Code、Goose、OpenCode、Pi。",
-      "Qwen-Omni-Realtime — WebSocket 适配器，支持 session.update、麦克风音频、inputimagebuffer JPEG 画面帧、输入/输出转写、工具调用和 PCM16 24 kHz 语音回复。"
+      "自动更新 — 打包版本每 6 小时在后台检查 GitHub Releases，并在 设置 → 关于 提供 下载更新 / 重启并安装（有新版本时主界面也会显示提示条）。"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -179,12 +179,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:37+00:00",
+  "fetched_at": "2026-12-19T10:04:27+00:00",
   "categories": [
-    "desktop-ui-2",
-    "notifications"
+    "desktop-ui"
   ],
-  "primary_category": "desktop-ui-2",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -5,9 +5,9 @@
   "owner": "pierridotite",
   "url": "https://github.com/pierridotite/mobile-agent-testers",
   "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
-  "homepage": "",
-  "stars": 4979,
-  "forks": 600,
+  "homepage": "https://pierridotite.github.io/explore-compile-replay/",
+  "stars": 5032,
+  "forks": 613,
   "open_issues": 11,
   "language": "Python",
   "license": "MIT",
@@ -34,33 +34,33 @@
     "ui-testing"
   ],
   "created_at": "2026-11-16T19:11:44Z",
-  "updated_at": "2026-12-18T09:18:09Z",
-  "pushed_at": "2026-12-18T09:04:52Z",
+  "updated_at": "2026-12-19T09:43:06Z",
+  "pushed_at": "2026-12-19T08:39:47Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 31,
+  "age_days": 32,
   "days_since_push": 0,
-  "health_score": 81,
+  "health_score": 80,
   "health_components": {
-    "popularity": 73.9,
-    "momentum": 89.5,
+    "popularity": 74.0,
+    "momentum": 80.2,
     "maintenance": 100.0,
-    "documentation": 69.0,
-    "accessibility": 64.0
+    "documentation": 74.0,
+    "accessibility": 70.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 537,
+    "stars_gained": 481,
     "days_span": 5,
-    "stars_per_day": 107.4,
-    "lifetime_stars_per_day": 160.61,
+    "stars_per_day": 96.2,
+    "lifetime_stars_per_day": 157.25,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "pierridotite/mobile-agent-testers",
-    "readme_chars": 13974,
+    "readme_chars": 17900,
     "capabilities": [
       "api-gateway",
       "skills-plugins",
@@ -68,7 +68,7 @@
     ],
     "capability_evidence": {
       "api-gateway": "en one table of goals, scores and issues (how).",
-      "skills-plugins": "",
+      "skills-plugins": "esters runs persona testers in desktop and phone browsers from Claude Code, and turns each path into a Playwright test.",
       "gui-desktop": "flow here stays free, open source and complete."
     },
     "capability_hits": {
@@ -78,14 +78,12 @@
     },
     "friction": {
       "level": "low",
-      "score": 36,
+      "score": 30,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [],
       "hard_signals": [],
-      "config_signals": [
-        "API key configuration"
-      ],
+      "config_signals": [],
       "friendliness_signals": [],
       "platforms": [
         "macOS",
@@ -94,10 +92,10 @@
         "Android",
         "Web"
       ],
-      "note_en": "Easy. configure API key configuration",
-      "note_zh": "较易上手。需配置 API key configuration"
+      "note_en": "Easy. No setup signals found in the README.",
+      "note_zh": "较易上手。README 中没有找到安装/配置说明。"
     },
-    "doc_score": 69,
+    "doc_score": 74,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -109,7 +107,8 @@
       "has contribution guidance",
       "mentions licensing",
       "links to dedicated docs",
-      "has a Chinese translation"
+      "has a Chinese translation",
+      "explains architecture"
     ],
     "agents": [
       "Claude Code"
@@ -122,9 +121,14 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.574
+      "external_link_ratio": 1.508
     },
-    "highlights": [],
+    "highlights": [
+      "Repeated runs: the same 10 personas run twice cost $2.19 and $2.08; kept paths replayed on an unchanged build gave what they recorded 137 times out of 140; reports that came from the test s…",
+      "Model usage per phone: median $0.27, 90th percentile $0.48, highest $0.56.",
+      "Agent time per phone: median 4 minutes, 90th percentile 8 minutes, plus the build and the boot of each device.",
+      "Stop rules: at most 400 turns per agent, 120 minutes per job, hosts you list in block_hosts dropped inside the phone."
+    ],
     "summary_zh_native": "",
     "highlights_zh": [],
     "chinese_readme": ""
@@ -134,11 +138,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:34:25+00:00",
+  "fetched_at": "2026-12-19T10:03:33+00:00",
   "categories": [
-    "desktop-ui"
+    "self-hosting-gateways"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "self-hosting-gateways",
   "lifecycle": {
     "state": "active",
     "note_en": "",

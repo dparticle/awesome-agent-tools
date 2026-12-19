@@ -6,7 +6,7 @@
   "url": "https://github.com/Dataojitori/nocturne_memory",
   "description": "A lightweight, rollbackable, and visual Long-Term Memory Server for MCP Agents. Say goodbye to Vector RAG and amnesia. Empower your AI with persistent, graph-like structured memory across any model, session, or tool. Drop-in replacement for OpenClaw.",
   "homepage": "https://misaligned.top/memory",
-  "stars": 1453,
+  "stars": 1454,
   "forks": 178,
   "open_issues": 1,
   "language": "Python",
@@ -31,27 +31,27 @@
     "sqlite"
   ],
   "created_at": "2025-12-25T08:45:54Z",
-  "updated_at": "2026-12-18T02:01:05Z",
+  "updated_at": "2026-12-19T08:23:30Z",
   "pushed_at": "2026-12-14T10:59:00Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 358,
-  "days_since_push": 3,
+  "age_days": 359,
+  "days_since_push": 4,
   "health_score": 54,
   "health_components": {
-    "popularity": 63.2,
-    "momentum": 0.3,
+    "popularity": 63.3,
+    "momentum": 0.2,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 34.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 4.06,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 4.05,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -176,83 +176,18 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:10+00:00",
+  "fetched_at": "2026-12-19T10:04:07+00:00",
   "categories": [
-    "desktop-ui-2",
-    "gateways-sharing",
-    "security"
+    "desktop-ui",
+    "security",
+    "sessions-memory"
   ],
-  "primary_category": "gateways-sharing",
+  "primary_category": "sessions-memory",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (8/8).",
-    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (8/8)。",
-    "superseded_by": "affaan-m/ECC",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "dataojitori/nocturne_memory",
-      "challenger": "affaan-m/ecc",
-      "incumbent_name": "Dataojitori/nocturne_memory",
-      "challenger_name": "affaan-m/ECC",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "cross-agent-support",
-        "gui-desktop",
-        "mcp-support",
-        "memory-context",
-        "model-routing",
-        "parallel-execution",
-        "security-isolation",
-        "skills-plugins"
-      ],
-      "star_ratio": 223.337,
-      "momentum_ratio": 1098.5,
-      "setup_delta": -9,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (8/8)",
-        "223.34x the stars (324,508 vs 1,453)",
-        "1098.50x the star velocity (439.4/day vs 0.4/day)",
-        "no harder to set up (57 vs 66 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "parallel-execution",
-          "security-isolation",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "parallel-execution",
-          "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 54,
-        "challenger_health": 89,
-        "incumbent_setup_score": 66,
-        "challenger_setup_score": 57
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

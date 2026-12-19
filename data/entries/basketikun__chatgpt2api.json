@@ -6,34 +6,40 @@
   "url": "https://github.com/basketikun/chatgpt2api",
   "description": "ChatGPT 官网接口纯协议逆向实现，Go 语言编写，高并发、低内存、高性能。指纹级请求还原，支持 GPT-Image-2.6 生图/改图、GIF 动图、文本模型与语音合成/转写，兼容 OpenAI 接口协议，在线批量生图，号池管理，支持导入 CPA、sub2api 号池，可接入 Cherry Studio、New API 等软件",
   "homepage": "https://linux.do",
-  "stars": 7153,
-  "forks": 1819,
-  "open_issues": 11,
+  "stars": 7158,
+  "forks": 1820,
+  "open_issues": 0,
   "language": "Go",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "2api",
+    "ai",
+    "chat2api",
+    "chatgpt2api",
+    "gpt2api"
+  ],
   "created_at": "2026-04-19T14:53:01Z",
-  "updated_at": "2026-12-18T09:41:41Z",
-  "pushed_at": "2026-12-08T08:23:45Z",
+  "updated_at": "2026-12-19T09:48:15Z",
+  "pushed_at": "2026-12-19T06:10:20Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 242,
-  "days_since_push": 10,
-  "health_score": 52,
+  "age_days": 243,
+  "days_since_push": 0,
+  "health_score": 54,
   "health_components": {
     "popularity": 77.1,
-    "momentum": 6.5,
-    "maintenance": 92.0,
+    "momentum": 6.0,
+    "maintenance": 100.0,
     "documentation": 47.0,
     "accessibility": 28.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 39,
+    "stars_gained": 36,
     "days_span": 5,
-    "stars_per_day": 7.8,
-    "lifetime_stars_per_day": 29.56,
+    "stars_per_day": 7.2,
+    "lifetime_stars_per_day": 29.46,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -120,7 +126,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:34:53+00:00",
+  "fetched_at": "2026-12-19T10:03:55+00:00",
   "categories": [
     "billing",
     "billing-2"
@@ -147,14 +153,14 @@
         "quota-management",
         "self-hosted"
       ],
-      "star_ratio": 4.688,
-      "momentum_ratio": 2.974,
+      "star_ratio": 4.687,
+      "momentum_ratio": 2.944,
       "setup_delta": 1,
-      "dominance": 0.93,
+      "dominance": 0.929,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "4.69x the stars (33,530 vs 7,153)",
-        "2.97x the star velocity (23.2/day vs 7.8/day)",
+        "4.69x the stars (33,551 vs 7,158)",
+        "2.94x the star velocity (21.2/day vs 7.2/day)",
         "slightly heavier setup (+1 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -176,8 +182,8 @@
           "self-hosted",
           "usage-analytics"
         ],
-        "incumbent_health": 52,
-        "challenger_health": 65,
+        "incumbent_health": 54,
+        "challenger_health": 64,
         "incumbent_setup_score": 72,
         "challenger_setup_score": 73
       }

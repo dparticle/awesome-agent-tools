@@ -8,7 +8,7 @@
   "homepage": "",
   "stars": 554,
   "forks": 149,
-  "open_issues": 47,
+  "open_issues": 40,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -20,12 +20,12 @@
   ],
   "created_at": "2026-04-23T12:03:56Z",
   "updated_at": "2026-12-16T20:12:34Z",
-  "pushed_at": "2026-12-12T00:54:12Z",
+  "pushed_at": "2026-12-19T02:31:15Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 238,
-  "days_since_push": 6,
+  "age_days": 239,
+  "days_since_push": 0,
   "health_score": 49,
   "health_components": {
     "popularity": 54.9,
@@ -39,16 +39,17 @@
     "stars_gained": 3,
     "days_span": 5,
     "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 2.33,
+    "lifetime_stars_per_day": 2.32,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "chandra447/pi-hermes-memory",
-    "readme_chars": 45514,
+    "readme_chars": 48889,
     "capabilities": [
       "auto-failover",
       "multi-agent-orchestration",
+      "worktree-isolation",
       "model-routing",
       "session-persistence",
       "memory-context",
@@ -56,8 +57,9 @@
       "mcp-support"
     ],
     "capability_evidence": {
-      "auto-failover": "d pi -p processes run with --tools memoryadd,memoryreplace,memoryremove and --exclude-tools mcp*, so a background child cannot edit files, run commands, touch skills, or reach MCP tools even when the fallback model is a…",
+      "auto-failover": "g outside the checkout is refused too — before anything is created, so no empty folder is left at the link's target.",
       "multi-agent-orchestration": "kipped by content sniffing (first line must be a {\"type\":\"session\",...} header) and no longer surface as backfill errors; use this setting to also skip whole directories regardless of content, e.g.",
+      "worktree-isolation": "— the extension does not add that directory to Pi's skill paths.",
       "model-routing": "ages matching the -oauth-adapter/-auth-adapter naming convention (including scoped packages, via their package.json pi.extensions manifest) are detected automatically.",
       "session-persistence": "operators like OR still work when you need them.",
       "memory-context": "n (production install for Pi).",
@@ -67,6 +69,7 @@
     "capability_hits": {
       "auto-failover": 1,
       "multi-agent-orchestration": 1,
+      "worktree-isolation": 3,
       "model-routing": 1,
       "session-persistence": 3,
       "memory-context": 5,
@@ -124,7 +127,7 @@
       "signals": [
         "has an index/catalogue section"
       ],
-      "external_link_ratio": 0.088
+      "external_link_ratio": 0.082
     },
     "highlights": [
       "session-start.persistence-sync and session-start.load",
@@ -141,17 +144,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:37+00:00",
+  "fetched_at": "2026-12-19T10:04:28+00:00",
   "categories": [
-    "desktop-ui",
-    "providers-2",
+    "desktop-ui-2",
+    "failover",
     "sessions-memory"
   ],
   "primary_category": "sessions-memory",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (7/7).",
-    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (7/7)。",
+    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (8/8).",
+    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (8/8)。",
     "superseded_by": "HKUDS/DeepTutor",
     "challenger": "",
     "supersede": {
@@ -170,16 +173,17 @@
         "model-routing",
         "multi-agent-orchestration",
         "session-persistence",
-        "skills-plugins"
+        "skills-plugins",
+        "worktree-isolation"
       ],
-      "star_ratio": 122.928,
-      "momentum_ratio": 293.667,
+      "star_ratio": 123.128,
+      "momentum_ratio": 259.0,
       "setup_delta": -27,
       "dominance": 1.0,
       "reasons": [
-        "covers 100% of capabilities (7/7)",
-        "122.93x the stars (68,102 vs 554)",
-        "293.67x the star velocity (176.2/day vs 0.6/day)",
+        "covers 100% of capabilities (8/8)",
+        "123.13x the stars (68,213 vs 554)",
+        "259.00x the star velocity (155.4/day vs 0.6/day)",
         "no harder to set up (57 vs 84 friction)"
       ],
       "reasons_zh": [],
@@ -191,7 +195,8 @@
           "model-routing",
           "multi-agent-orchestration",
           "session-persistence",
-          "skills-plugins"
+          "skills-plugins",
+          "worktree-isolation"
         ],
         "challenger_capabilities": [
           "agent-runtime",

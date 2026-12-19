@@ -34,8 +34,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 204,
-  "days_since_push": 65,
+  "age_days": 205,
+  "days_since_push": 66,
   "health_score": 49,
   "health_components": {
     "popularity": 49.9,
@@ -160,18 +160,78 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:59+00:00",
+  "fetched_at": "2026-12-19T10:04:43+00:00",
   "categories": [
-    "desktop-ui-2",
-    "notifications",
-    "security"
+    "desktop-ui",
+    "mobile"
   ],
-  "primary_category": "notifications",
+  "primary_category": "mobile",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by leepokai/Codync: covers 100% of capabilities (8/8).",
+    "note_zh": "已被 leepokai/Codync 取代：covers 100% of capabilities (8/8)。",
+    "superseded_by": "leepokai/Codync",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "robzilla1738/harness-terminal",
+      "challenger": "leepokai/codync",
+      "incumbent_name": "robzilla1738/harness-terminal",
+      "challenger_name": "leepokai/Codync",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "notifications",
+        "remote-control",
+        "security-isolation",
+        "worktree-isolation"
+      ],
+      "star_ratio": 8.826,
+      "momentum_ratio": 46.0,
+      "setup_delta": -21,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (8/8)",
+        "8.83x the stars (2,745 vs 311)",
+        "46.00x the star velocity (9.2/day vs 0.2/day)",
+        "no harder to set up (9 vs 30 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "notifications",
+          "remote-control",
+          "security-isolation",
+          "worktree-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "mobile-access",
+          "multi-agent-orchestration",
+          "notifications",
+          "parallel-execution",
+          "remote-control",
+          "security-isolation",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 49,
+        "challenger_health": 62,
+        "incumbent_setup_score": 30,
+        "challenger_setup_score": 9
+      }
+    }
   }
 }

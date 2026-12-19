@@ -6,7 +6,7 @@
   "url": "https://github.com/kivio-app/kivio",
   "description": "Open-source desktop workspace for the coding CLIs you already use (Claude Code, Codex, OpenCode, and more), plus a Rust agent, translation, and screen Q&A.",
   "homepage": "https://kivio-desktop.xyz",
-  "stars": 697,
+  "stars": 693,
   "forks": 46,
   "open_issues": 17,
   "language": "Rust",
@@ -27,29 +27,29 @@
     "windows"
   ],
   "created_at": "2025-12-17T03:04:18Z",
-  "updated_at": "2026-12-17T06:50:40Z",
-  "pushed_at": "2026-12-18T10:27:32Z",
+  "updated_at": "2026-12-19T02:30:11Z",
+  "pushed_at": "2026-12-18T16:53:45Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 366,
+  "age_days": 367,
   "days_since_push": 0,
-  "health_score": 61,
+  "health_score": 60,
   "health_components": {
-    "popularity": 56.9,
-    "momentum": 5.0,
+    "popularity": 56.8,
+    "momentum": 1.8,
     "maintenance": 100.0,
     "documentation": 75.0,
     "accessibility": 100.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 30,
+    "stars_gained": 11,
     "days_span": 5,
-    "stars_per_day": 6.0,
-    "lifetime_stars_per_day": 1.9,
+    "stars_per_day": 2.2,
+    "lifetime_stars_per_day": 1.89,
     "basis": "history",
-    "is_fast_riser": true
+    "is_fast_riser": false
   },
   "analysis": {
     "full_name": "kivio-app/kivio",
@@ -166,13 +166,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:30+00:00",
+  "fetched_at": "2026-12-19T10:04:23+00:00",
   "categories": [
     "desktop-ui",
-    "gateways-sharing",
-    "parallelism"
+    "desktop-ui-2",
+    "isolation"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "isolation",
   "lifecycle": {
     "state": "active",
     "note_en": "",

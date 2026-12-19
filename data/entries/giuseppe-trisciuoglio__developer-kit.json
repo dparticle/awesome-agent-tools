@@ -36,8 +36,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 423,
-  "days_since_push": 98,
+  "age_days": 424,
+  "days_since_push": 99,
   "health_score": 39,
   "health_components": {
     "popularity": 51.7,
@@ -51,7 +51,7 @@
     "stars_gained": 8,
     "days_span": 5,
     "stars_per_day": 1.6,
-    "lifetime_stars_per_day": 0.91,
+    "lifetime_stars_per_day": 0.9,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -147,22 +147,23 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:51+00:00",
+  "fetched_at": "2026-12-19T10:04:38+00:00",
   "categories": [
-    "desktop-ui"
+    "desktop-ui-2",
+    "failover"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "desktop-ui-2",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "sickn33/agentic-awesome-skills",
+    "note_en": "Superseded by kajisho5/ffmpeg-skill: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 kajisho5/ffmpeg-skill 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "kajisho5/ffmpeg-skill",
     "challenger": "",
     "supersede": {
       "incumbent": "giuseppe-trisciuoglio/developer-kit",
-      "challenger": "sickn33/agentic-awesome-skills",
+      "challenger": "kajisho5/ffmpeg-skill",
       "incumbent_name": "giuseppe-trisciuoglio/developer-kit",
-      "challenger_name": "sickn33/agentic-awesome-skills",
+      "challenger_name": "kajisho5/ffmpeg-skill",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -174,15 +175,15 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 134.995,
-      "momentum_ratio": 36.75,
-      "setup_delta": -43,
+      "star_ratio": 46.433,
+      "momentum_ratio": 134.125,
+      "setup_delta": -16,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "134.99x the stars (51,703 vs 383)",
-        "36.75x the star velocity (58.8/day vs 1.6/day)",
-        "no harder to set up (23 vs 66 friction)"
+        "46.43x the stars (17,784 vs 383)",
+        "134.12x the star velocity (214.6/day vs 1.6/day)",
+        "no harder to set up (50 vs 66 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -195,25 +196,21 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "billing-metering",
+          "api-gateway",
+          "auto-failover",
           "cross-agent-support",
-          "gui-desktop",
           "mcp-support",
           "memory-context",
-          "mobile-access",
-          "model-routing",
           "multi-agent-orchestration",
           "notifications",
           "security-isolation",
-          "self-hosted",
           "skills-plugins",
-          "team-collaboration",
-          "usage-analytics"
+          "voice-input"
         ],
         "incumbent_health": 39,
-        "challenger_health": 81,
+        "challenger_health": 92,
         "incumbent_setup_score": 66,
-        "challenger_setup_score": 23
+        "challenger_setup_score": 50
       }
     }
   }

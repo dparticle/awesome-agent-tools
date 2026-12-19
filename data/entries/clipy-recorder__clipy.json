@@ -6,8 +6,8 @@
   "url": "https://github.com/clipy-recorder/clipy",
   "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
   "homepage": "https://clipy.online",
-  "stars": 4072,
-  "forks": 4798,
+  "stars": 4173,
+  "forks": 4824,
   "open_issues": 120,
   "language": "Rust",
   "license": "Apache-2.0",
@@ -34,27 +34,27 @@
     "windows"
   ],
   "created_at": "2026-11-22T16:08:49Z",
-  "updated_at": "2026-12-18T10:13:09Z",
+  "updated_at": "2026-12-19T09:31:16Z",
   "pushed_at": "2026-12-10T23:04:33Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 25,
-  "days_since_push": 7,
-  "health_score": 85,
+  "age_days": 26,
+  "days_since_push": 8,
+  "health_score": 74,
   "health_components": {
-    "popularity": 72.2,
-    "momentum": 100.0,
-    "maintenance": 100.0,
+    "popularity": 72.4,
+    "momentum": 60.2,
+    "maintenance": 92.0,
     "documentation": 64.0,
     "accessibility": 86.0
   },
-  "tier": "flagship",
+  "tier": "recommended",
   "momentum": {
-    "stars_gained": 1391,
+    "stars_gained": 361,
     "days_span": 5,
-    "stars_per_day": 278.2,
-    "lifetime_stars_per_day": 162.88,
+    "stars_per_day": 72.2,
+    "lifetime_stars_per_day": 160.5,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -167,12 +167,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:34:58+00:00",
+  "fetched_at": "2026-12-19T10:03:59+00:00",
   "categories": [
-    "desktop-ui-2",
-    "gateways-sharing"
+    "billing-2",
+    "desktop-ui",
+    "self-hosting-gateways"
   ],
-  "primary_category": "gateways-sharing",
+  "primary_category": "self-hosting-gateways",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 971 |
-| Star velocity | 2.4/day (history basis, 5d span) |
+| Stars | 973 |
+| Star velocity | 2.2/day (history basis, 5d span) |
 | Health score | 50/100 |
 | Documentation | 34/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Rust |
 | Created | 2026-01-14 |
-| Last push | 2026-11-30 (17 days ago) |
+| Last push | 2026-11-30 (18 days ago) |
 | Analyzed README | 11,833 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [yetone/magpie](https://github.com/yetone/magpie)** — Superseded by yetone/magpie: covers 100% of capabilities (4/4).
@@ -71,8 +71,8 @@ Score **34/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 59.7 |
-| momentum | 2.0 |
+| popularity | 59.8 |
+| momentum | 1.8 |
 | maintenance | 92.0 |
 | documentation | 34.0 |
 | accessibility | 72.0 |

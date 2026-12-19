@@ -6,7 +6,7 @@
   "url": "https://github.com/WenyuChiou/ai-research-skills",
   "description": "Universal SKILL.md catalog for research workflows: literature review, research design, project memory, manuscript writing, and cross-agent delegation for Claude Code, Codex, Gemini, Cursor, OpenClaw, and generic AI clients.",
   "homepage": "https://github.com/WenyuChiou/ai-research-skills/blob/main/README.md",
-  "stars": 750,
+  "stars": 752,
   "forks": 55,
   "open_issues": 1,
   "language": "Python",
@@ -34,27 +34,27 @@
     "zotero"
   ],
   "created_at": "2026-04-25T17:46:37Z",
-  "updated_at": "2026-12-18T03:26:41Z",
-  "pushed_at": "2026-12-18T09:33:42Z",
+  "updated_at": "2026-12-19T07:19:47Z",
+  "pushed_at": "2026-12-18T13:09:46Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 236,
+  "age_days": 237,
   "days_since_push": 0,
   "health_score": 54,
   "health_components": {
     "popularity": 57.5,
-    "momentum": 1.8,
+    "momentum": 2.0,
     "maintenance": 100.0,
     "documentation": 61.0,
     "accessibility": 63.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 11,
+    "stars_gained": 12,
     "days_span": 5,
-    "stars_per_day": 2.2,
-    "lifetime_stars_per_day": 3.18,
+    "stars_per_day": 2.4,
+    "lifetime_stars_per_day": 3.17,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -140,11 +140,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:28+00:00",
+  "fetched_at": "2026-12-19T10:04:21+00:00",
   "categories": [
-    "desktop-ui"
+    "desktop-ui-2"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "desktop-ui-2",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
@@ -166,14 +166,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 68.937,
-      "momentum_ratio": 26.727,
+      "star_ratio": 68.855,
+      "momentum_ratio": 25.15,
       "setup_delta": -14,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "68.94x the stars (51,703 vs 750)",
-        "26.73x the star velocity (58.8/day vs 2.2/day)",
+        "68.86x the stars (51,779 vs 752)",
+        "25.15x the star velocity (60.4/day vs 2.4/day)",
         "no harder to set up (23 vs 37 friction)"
       ],
       "reasons_zh": [],
@@ -202,7 +202,7 @@
           "usage-analytics"
         ],
         "incumbent_health": 54,
-        "challenger_health": 81,
+        "challenger_health": 80,
         "incumbent_setup_score": 37,
         "challenger_setup_score": 23
       }

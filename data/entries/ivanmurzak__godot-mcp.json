@@ -7,7 +7,7 @@
   "description": "Godot-MCP — Model Context Protocol (MCP) integration for the Godot Engine. AI tools for the Godot Editor in C#, with cloud connection to ai-game.dev. Apache-2.0.",
   "homepage": "https://ai-game.dev",
   "stars": 450,
-  "forks": 40,
+  "forks": 41,
   "open_issues": 5,
   "language": "C#",
   "license": "Apache-2.0",
@@ -39,24 +39,24 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 197,
-  "days_since_push": 3,
+  "age_days": 198,
+  "days_since_push": 4,
   "health_score": 54,
   "health_components": {
     "popularity": 53.1,
-    "momentum": 4.2,
+    "momentum": 3.2,
     "maintenance": 100.0,
     "documentation": 65.0,
     "accessibility": 63.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 25,
+    "stars_gained": 19,
     "days_span": 5,
-    "stars_per_day": 5.0,
-    "lifetime_stars_per_day": 2.28,
+    "stars_per_day": 3.8,
+    "lifetime_stars_per_day": 2.27,
     "basis": "history",
-    "is_fast_riser": true
+    "is_fast_riser": false
   },
   "analysis": {
     "full_name": "IvanMurzak/Godot-MCP",
@@ -150,22 +150,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:35:46+00:00",
+  "fetched_at": "2026-12-19T10:04:34+00:00",
   "categories": [
-    "gateways-sharing"
+    "self-hosting-gateways"
   ],
-  "primary_category": "gateways-sharing",
+  "primary_category": "self-hosting-gateways",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by langfuse/langfuse: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 langfuse/langfuse 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "langfuse/langfuse",
+    "note_en": "Superseded by nexu-io/open-design: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 nexu-io/open-design 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "nexu-io/open-design",
     "challenger": "",
     "supersede": {
       "incumbent": "ivanmurzak/godot-mcp",
-      "challenger": "langfuse/langfuse",
+      "challenger": "nexu-io/open-design",
       "incumbent_name": "IvanMurzak/Godot-MCP",
-      "challenger_name": "langfuse/langfuse",
+      "challenger_name": "nexu-io/open-design",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -176,15 +176,15 @@
         "self-hosted",
         "skills-plugins"
       ],
-      "star_ratio": 86.213,
-      "momentum_ratio": 9.8,
-      "setup_delta": -13,
+      "star_ratio": 250.582,
+      "momentum_ratio": 27.316,
+      "setup_delta": -8,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "86.21x the stars (38,796 vs 450)",
-        "9.80x the star velocity (49.0/day vs 5.0/day)",
-        "no harder to set up (24 vs 37 friction)"
+        "250.58x the stars (112,762 vs 450)",
+        "27.32x the star velocity (103.8/day vs 3.8/day)",
+        "no harder to set up (29 vs 37 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -196,19 +196,21 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "api-gateway",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
+          "mobile-access",
           "model-routing",
-          "multi-agent-orchestration",
+          "quota-distribution",
           "self-hosted",
-          "skills-plugins",
-          "usage-analytics"
+          "session-persistence",
+          "skills-plugins"
         ],
         "incumbent_health": 54,
-        "challenger_health": 79,
+        "challenger_health": 92,
         "incumbent_setup_score": 37,
-        "challenger_setup_score": 24
+        "challenger_setup_score": 29
       }
     }
   }

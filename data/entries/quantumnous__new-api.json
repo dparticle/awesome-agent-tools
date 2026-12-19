@@ -6,9 +6,9 @@
   "url": "https://github.com/QuantumNous/new-api",
   "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
   "homepage": "https://www.newapi.ai",
-  "stars": 53720,
-  "forks": 13189,
-  "open_issues": 1266,
+  "stars": 53758,
+  "forks": 13196,
+  "open_issues": 1286,
   "language": "Go",
   "license": "AGPL-3.0",
   "topics": [
@@ -25,26 +25,26 @@
     "self-hosted"
   ],
   "created_at": "2023-11-10T19:33:36Z",
-  "updated_at": "2026-12-18T10:10:59Z",
-  "pushed_at": "2026-12-17T19:24:00Z",
+  "updated_at": "2026-12-19T09:54:10Z",
+  "pushed_at": "2026-12-19T05:27:52Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1133,
+  "age_days": 1134,
   "days_since_push": 0,
-  "health_score": 70,
+  "health_score": 69,
   "health_components": {
     "popularity": 94.6,
-    "momentum": 47.7,
+    "momentum": 44.7,
     "maintenance": 100.0,
     "documentation": 75.0,
     "accessibility": 0.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 286,
+    "stars_gained": 268,
     "days_span": 5,
-    "stars_per_day": 57.2,
+    "stars_per_day": 53.6,
     "lifetime_stars_per_day": 47.41,
     "basis": "history",
     "is_fast_riser": true
@@ -147,17 +147,83 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-18T10:34:44+00:00",
+  "fetched_at": "2026-12-19T10:03:47+00:00",
   "categories": [
-    "desktop-ui-2",
-    "gateways-sharing"
+    "desktop-ui",
+    "security",
+    "self-hosting-gateways"
   ],
-  "primary_category": "gateways-sharing",
+  "primary_category": "self-hosting-gateways",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (7/7).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (7/7)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "quantumnous/new-api",
+      "challenger": "cheaper-inference/omniroute",
+      "incumbent_name": "QuantumNous/new-api",
+      "challenger_name": "cheaper-inference/OmniRoute",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "api-gateway",
+        "gui-desktop",
+        "model-routing",
+        "security-isolation",
+        "self-hosted",
+        "skills-plugins",
+        "usage-analytics"
+      ],
+      "star_ratio": 1.766,
+      "momentum_ratio": 3.175,
+      "setup_delta": -68,
+      "dominance": 0.823,
+      "reasons": [
+        "covers 100% of capabilities (7/7)",
+        "1.77x the stars (94,935 vs 53,758)",
+        "3.18x the star velocity (170.2/day vs 53.6/day)",
+        "no harder to set up (32 vs 100 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "api-gateway",
+          "gui-desktop",
+          "model-routing",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 69,
+        "challenger_health": 93,
+        "incumbent_setup_score": 100,
+        "challenger_setup_score": 32
+      }
+    }
   }
 }

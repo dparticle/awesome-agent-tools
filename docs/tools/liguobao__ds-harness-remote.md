@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 4,839 |
-| Star velocity | 49.8/day (history basis, 5d span) |
+| Stars | 4,875 |
+| Star velocity | 47.6/day (history basis, 5d span) |
 | Health score | 70/100 |
 | Documentation | 67/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-08-14 |
-| Last push | 2026-12-18 (0 days ago) |
-| Analyzed README | 22,610 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-19 (0 days ago) |
+| Analyzed README | 22,629 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -56,7 +56,7 @@
 
 ### Team collaboration
 
-> nt keeps its own workspaces and sessions; only session translation for DSH is performed, without writing to Harness storage.
+> writing to Harness storage.
 
 ### GUI / desktop app
 
@@ -99,8 +99,8 @@ Score **67/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 73.7 |
-| momentum | 41.5 |
+| popularity | 73.8 |
+| momentum | 39.7 |
 | maintenance | 100.0 |
 | documentation | 67.0 |
 | accessibility | 72.0 |
