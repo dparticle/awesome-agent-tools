@@ -12,23 +12,33 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 739 |
-| Star velocity | 4.7/day (lifetime basis, 156d span) |
+| Stars | 742 |
+| Star velocity | 4.7/day (lifetime basis, 157d span) |
 | Health score | 56/100 |
-| Documentation | 52/100 |
+| Documentation | 53/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | Apache-2.0 |
 | Language | Go |
 | Created | 2026-07-15 |
-| Last push | 2026-12-19 (0 days ago) |
-| Analyzed README | 16,243 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-20 (0 days ago) |
+| Analyzed README | 18,635 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [chen9965/shift](https://github.com/chen9965/shift)** — Superseded by chen9965/shift: covers 100% of capabilities (7/7).
 
 ## What it solves
 
+### Multi-account switching
+
+> is advisory and blocks nothing.
+
+### Multi-agent orchestration
+
+> ompt, a focused session, spawn --saved, send --saved, or createsession.
+
 ### Workspace isolation
 
-> , list density, mouse, review layout, desktop notifications, editor, keybindings)
+> · Usage · Keys · Diff review · Configuration · Docs site
 
 ### Agent runtime
 
@@ -61,7 +71,7 @@
 
 ## Documentation quality
 
-Score **52/100**, based on these detected signals:
+Score **53/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -79,7 +89,7 @@ Score **52/100**, based on these detected signals:
 | popularity | 57.4 |
 | momentum | 3.9 |
 | maintenance | 100.0 |
-| documentation | 52.0 |
+| documentation | 53.0 |
 | accessibility | 90.0 |
 
 ---

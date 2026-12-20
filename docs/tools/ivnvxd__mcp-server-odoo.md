@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 425 |
-| Star velocity | 0.0/day (history basis, 5d span) |
+| Star velocity | 0.0/day (history basis, 6d span) |
 | Health score | 50/100 |
 | Documentation | 58/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MPL-2.0 |
 | Language | Python |
 | Created | 2025-03-22 |
-| Last push | 2026-12-13 (6 days ago) |
+| Last push | 2026-12-20 (0 days ago) |
 | Analyzed README | 43,173 chars from `raw:HEAD/README.md` |
 
 ## What it solves

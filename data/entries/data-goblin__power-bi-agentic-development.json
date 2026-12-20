@@ -9,7 +9,7 @@
   "stars": 1136,
   "forks": 162,
   "open_issues": 0,
-  "language": "C#",
+  "language": "TypeScript",
   "license": "GPL-3.0",
   "topics": [
     "agentic-development",
@@ -33,39 +33,40 @@
     "tmdl"
   ],
   "created_at": "2026-01-15T09:26:29Z",
-  "updated_at": "2026-12-18T14:40:46Z",
-  "pushed_at": "2026-11-25T15:17:21Z",
+  "updated_at": "2026-12-20T05:56:22Z",
+  "pushed_at": "2026-12-20T04:56:45Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 338,
-  "days_since_push": 23,
-  "health_score": 56,
+  "age_days": 339,
+  "days_since_push": 0,
+  "health_score": 57,
   "health_components": {
     "popularity": 61.1,
-    "momentum": 1.0,
-    "maintenance": 92.0,
+    "momentum": 0.8,
+    "maintenance": 100.0,
     "documentation": 75.0,
     "accessibility": 66.0
   },
   "tier": "notable",
   "momentum": {
     "stars_gained": 6,
-    "days_span": 5,
-    "stars_per_day": 1.2,
-    "lifetime_stars_per_day": 3.36,
+    "days_span": 6,
+    "stars_per_day": 1.0,
+    "lifetime_stars_per_day": 3.35,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "data-goblin/power-bi-agentic-development",
-    "readme_chars": 30108,
+    "readme_chars": 32745,
     "capabilities": [
       "auto-failover",
       "multi-agent-orchestration",
       "skills-plugins",
       "agent-runtime",
       "mcp-support",
+      "gui-desktop",
       "cross-agent-support"
     ],
     "capability_evidence": {
@@ -74,6 +75,7 @@
       "skills-plugins": "run this in the terminal to get the marketplace:",
       "agent-runtime": "reports, and the things around them, like workspaces, deployment pipelines, and also processes.",
       "mcp-support": "Agents use the .agent.md extension required by Copilot CLI's documented convention.",
+      "gui-desktop": "",
       "cross-agent-support": "Mentions Claude Code, Copilot"
     },
     "capability_hits": {
@@ -82,6 +84,7 @@
       "skills-plugins": 6,
       "agent-runtime": 2,
       "mcp-support": 4,
+      "gui-desktop": 1,
       "cross-agent-support": 2
     },
     "friction": {
@@ -134,7 +137,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.664
+      "external_link_ratio": 0.641
     },
     "highlights": [
       "If it still fails, delete the plugin by hand: remove its folder under %USERPROFILE%\\.copilot\\installed-plugins\\ (or %COPILOT_HOME%\\installed-plugins\\) and restart Copilot CLI.",
@@ -151,12 +154,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-19T10:04:14+00:00",
+  "fetched_at": "2026-12-20T10:10:25+00:00",
   "categories": [
-    "desktop-ui-2",
-    "failover"
+    "desktop-ui",
+    "parallelism"
   ],
-  "primary_category": "desktop-ui-2",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

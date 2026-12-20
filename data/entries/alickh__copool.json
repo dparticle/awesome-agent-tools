@@ -6,34 +6,34 @@
   "url": "https://github.com/AlickH/Copool",
   "description": "Copool is a macOS SwiftUI app for Codex/ChatGPT account switching and API proxy management｜Copool 是一个用于 Codex/ChatGPT 账号切换与 API 代理管理的 macOS SwiftUI 应用",
   "homepage": "",
-  "stars": 323,
+  "stars": 322,
   "forks": 42,
   "open_issues": 5,
   "language": "Swift",
   "license": "MIT",
   "topics": [],
   "created_at": "2026-03-12T10:21:24Z",
-  "updated_at": "2026-12-18T09:53:08Z",
+  "updated_at": "2026-12-19T18:31:08Z",
   "pushed_at": "2026-09-17T02:38:28Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 281,
-  "days_since_push": 93,
+  "age_days": 282,
+  "days_since_push": 94,
   "health_score": 37,
   "health_components": {
     "popularity": 50.2,
-    "momentum": 0.2,
+    "momentum": 0.0,
     "maintenance": 55.0,
     "documentation": 31.0,
     "accessibility": 59.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 1,
-    "days_span": 5,
-    "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 1.15,
+    "stars_gained": 0,
+    "days_span": 6,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 1.14,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -118,9 +118,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-19T10:04:42+00:00",
+  "fetched_at": "2026-12-20T10:10:57+00:00",
   "categories": [
-    "billing"
+    "billing",
+    "billing-2"
   ],
   "primary_category": "billing",
   "lifecycle": {
@@ -144,14 +145,14 @@
         "multi-account-switching",
         "quota-management"
       ],
-      "star_ratio": 21.415,
-      "momentum_ratio": 1080.8,
+      "star_ratio": 21.671,
+      "momentum_ratio": 4229.0,
       "setup_delta": -9,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "21.41x the stars (6,917 vs 323)",
-        "1080.80x the star velocity (216.2/day vs 0.2/day)",
+        "21.67x the stars (6,978 vs 322)",
+        "4229.00x the star velocity (211.4/day vs 0.0/day)",
         "no harder to set up (32 vs 41 friction)"
       ],
       "reasons_zh": [],

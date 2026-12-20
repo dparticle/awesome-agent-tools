@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 494 |
-| Star velocity | 0.2/day (history basis, 5d span) |
+| Star velocity | 0.2/day (history basis, 6d span) |
 | Health score | 46/100 |
 | Documentation | 61/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | Apache-2.0 |
 | Language | JavaScript |
 | Created | 2026-02-09 |
-| Last push | 2026-11-02 (47 days ago) |
+| Last push | 2026-11-02 (48 days ago) |
 | Analyzed README | 12,297 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (4/4).
@@ -72,7 +72,7 @@ Score **61/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 53.9 |
-| momentum | 0.2 |
+| momentum | 0.1 |
 | maintenance | 78.0 |
 | documentation | 61.0 |
 | accessibility | 49.0 |

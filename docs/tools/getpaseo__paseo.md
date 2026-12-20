@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 28,417 |
-| Star velocity | 73.0/day (history basis, 5d span) |
-| Health score | 78/100 |
+| Stars | 28,476 |
+| Star velocity | 70.7/day (history basis, 6d span) |
+| Health score | 77/100 |
 | Documentation | 51/100 |
-| Tier | 🏆 Flagship |
+| Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | NOASSERTION |
 | Language | TypeScript |
 | Created | 2025-10-13 |
-| Last push | 2026-12-19 (0 days ago) |
-| Analyzed README | 9,318 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-20 (0 days ago) |
+| Analyzed README | 9,409 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -62,11 +62,11 @@
 
 ### GUI / desktop app
 
-> e for Claude Code, Codex, Copilot, OpenCode, Pi, Antigravity, and Muse Code agents.
+> ode, Codex, Copilot, OpenCode, Pi, Antigravity, Mistral Vibe, and Muse Code agents.
 
 ### Voice input
 
-> Use your tools, your configs, and your skills.
+> , your configs, and your skills.
 
 ### Cross-agent support
 
@@ -105,7 +105,7 @@ Score **51/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 89.1 |
-| momentum | 60.8 |
+| momentum | 58.9 |
 | maintenance | 100.0 |
 | documentation | 51.0 |
 | accessibility | 84.0 |

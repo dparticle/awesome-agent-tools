@@ -6,7 +6,7 @@
   "url": "https://github.com/icodehq/icode-dive",
   "description": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
   "homepage": "https://icodehq.github.io/icode-dive/",
-  "stars": 563,
+  "stars": 568,
   "forks": 24,
   "open_issues": 3,
   "language": "Go",
@@ -34,33 +34,33 @@
     "windows"
   ],
   "created_at": "2026-12-15T07:17:07Z",
-  "updated_at": "2026-12-19T09:09:18Z",
-  "pushed_at": "2026-12-19T07:20:02Z",
+  "updated_at": "2026-12-20T10:00:17Z",
+  "pushed_at": "2026-12-20T09:06:45Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 4,
+  "age_days": 5,
   "days_since_push": 0,
-  "health_score": 78,
+  "health_score": 77,
   "health_components": {
-    "popularity": 55.0,
-    "momentum": 100.0,
+    "popularity": 55.1,
+    "momentum": 94.7,
     "maintenance": 100.0,
     "documentation": 71.0,
     "accessibility": 64.0
   },
-  "tier": "flagship",
+  "tier": "recommended",
   "momentum": {
-    "stars_gained": 563,
-    "days_span": 4,
-    "stars_per_day": 140.75,
-    "lifetime_stars_per_day": 140.75,
+    "stars_gained": 568,
+    "days_span": 5,
+    "stars_per_day": 113.6,
+    "lifetime_stars_per_day": 113.6,
     "basis": "lifetime",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "icodehq/icode-dive",
-    "readme_chars": 42714,
+    "readme_chars": 42834,
     "capabilities": [
       "worktree-isolation",
       "session-persistence",
@@ -157,13 +157,13 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.492
+      "external_link_ratio": 0.49
     },
     "highlights": [
       "Agent-native. Electron is a pure UI shell. All runtime logic lives behind a JSON-RPC 2.0 sidecar over NDJSON stdio, so the same core can be driven by a CLI, a test harness or another client.",
       "Architecture — Electron UI shell, Go sidecar, JSON-RPC 2.0 / NDJSON stdio, trust boundaries.",
       "Qwen-Omni-Realtime — WebSocket adapter with session.update, microphone audio, inputimagebuffer JPEG frames, input/output transcription, tool calls and PCM16 24 kHz spoken replies.",
-      "Bypassing quotas, reverse-engineering closed services or reusing private OAuth tokens."
+      "One-orb interaction — click the orb to start listening, click again to stop, or click while Dive is working to interrupt."
     ],
     "summary_zh_native": "OpenAI Skydive 的开源替代 —— 语音优先、跨平台的 computer-use harness。",
     "highlights_zh": [
@@ -179,7 +179,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-19T10:04:27+00:00",
+  "fetched_at": "2026-12-20T10:10:39+00:00",
   "categories": [
     "desktop-ui"
   ],

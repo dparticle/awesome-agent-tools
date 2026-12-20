@@ -29,12 +29,12 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 426,
-  "days_since_push": 94,
+  "age_days": 427,
+  "days_since_push": 95,
   "health_score": 47,
   "health_components": {
     "popularity": 67.7,
-    "momentum": 0.2,
+    "momentum": 0.1,
     "maintenance": 55.0,
     "documentation": 42.0,
     "accessibility": 85.0
@@ -42,9 +42,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 1,
-    "days_span": 5,
-    "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 5.68,
+    "days_span": 6,
+    "stars_per_day": 0.17,
+    "lifetime_stars_per_day": 5.67,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -131,12 +131,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-19T10:04:03+00:00",
+  "fetched_at": "2026-12-20T10:10:13+00:00",
   "categories": [
-    "desktop-ui-2",
-    "failover"
+    "memory-sessions",
+    "parallelism"
   ],
-  "primary_category": "desktop-ui-2",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (6/6).",
@@ -160,14 +160,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 21.387,
-      "momentum_ratio": 301.8,
+      "star_ratio": 21.637,
+      "momentum_ratio": 621.588,
       "setup_delta": 8,
       "dominance": 0.96,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "21.39x the stars (51,779 vs 2,421)",
-        "301.80x the star velocity (60.4/day vs 0.2/day)",
+        "21.64x the stars (52,383 vs 2,421)",
+        "621.59x the star velocity (105.7/day vs 0.2/day)",
         "slightly heavier setup (+8 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -198,7 +198,7 @@
           "usage-analytics"
         ],
         "incumbent_health": 47,
-        "challenger_health": 80,
+        "challenger_health": 89,
         "incumbent_setup_score": 15,
         "challenger_setup_score": 23
       }

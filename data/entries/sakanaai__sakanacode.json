@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "full_name": "SakanaAI/SakanaCode",
+  "name": "SakanaCode",
+  "owner": "SakanaAI",
+  "url": "https://github.com/SakanaAI/SakanaCode",
+  "description": "Sakana Code: An open-source, extensible coding agent from Sakana AI. It includes Sakana Code CLI, a frontend-agnostic Rust core, and plugin SDKs.",
+  "homepage": "https://sakana.ai/code",
+  "stars": 312,
+  "forks": 34,
+  "open_issues": 27,
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "topics": [
+    "ai-agents",
+    "artifical-intelligence",
+    "cli",
+    "coding-agents",
+    "developer-tools",
+    "devtools",
+    "rust",
+    "tui"
+  ],
+  "created_at": "2026-12-10T03:59:47Z",
+  "updated_at": "2026-12-20T06:40:21Z",
+  "pushed_at": "2026-12-20T07:04:04Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 10,
+  "days_since_push": 0,
+  "health_score": 58,
+  "health_components": {
+    "popularity": 49.9,
+    "momentum": 26.0,
+    "maintenance": 100.0,
+    "documentation": 34.0,
+    "accessibility": 100.0
+  },
+  "tier": "notable",
+  "momentum": {
+    "stars_gained": 312,
+    "days_span": 10,
+    "stars_per_day": 31.2,
+    "lifetime_stars_per_day": 31.2,
+    "basis": "lifetime",
+    "is_fast_riser": true
+  },
+  "analysis": {
+    "full_name": "SakanaAI/SakanaCode",
+    "readme_chars": 3985,
+    "capabilities": [
+      "agent-runtime",
+      "gui-desktop"
+    ],
+    "capability_evidence": {
+      "agent-runtime": "",
+      "gui-desktop": ""
+    },
+    "capability_hits": {
+      "agent-runtime": 1,
+      "gui-desktop": 2
+    },
+    "friction": {
+      "level": "turnkey",
+      "score": 3,
+      "out_of_the_box": false,
+      "non_programmer_friendly": true,
+      "easy_signals": [
+        "cargo install",
+        "curl | sh installer",
+        "native installer / package"
+      ],
+      "hard_signals": [],
+      "config_signals": [
+        "API key configuration",
+        "sign-in required"
+      ],
+      "friendliness_signals": [
+        "GUI application"
+      ],
+      "platforms": [
+        "macOS",
+        "Linux"
+      ],
+      "note_en": "Turnkey. install via cargo install, curl | sh installer; configure API key configuration, sign-in required; GUI application",
+      "note_zh": "开箱即用。可通过 cargo install、curl | sh installer 安装；需配置 API key configuration、sign-in required；GUI application"
+    },
+    "doc_score": 34,
+    "doc_signals": [
+      "contains code blocks",
+      "has section headings",
+      "documents installation",
+      "documents configuration",
+      "has contribution guidance",
+      "mentions licensing"
+    ],
+    "agents": [],
+    "summary_en": "An open-source coding agent built for extensibility.",
+    "summary_zh": "",
+    "install_hint": "curl -fsSL https://dl.code.sakana.ai/cli/install.sh | sh",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.0
+    },
+    "highlights": [],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-20T10:10:58+00:00",
+  "categories": [
+    "desktop-ui"
+  ],
+  "primary_category": "desktop-ui",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

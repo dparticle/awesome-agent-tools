@@ -6,9 +6,9 @@
   "url": "https://github.com/IvanMurzak/Godot-MCP",
   "description": "Godot-MCP — Model Context Protocol (MCP) integration for the Godot Engine. AI tools for the Godot Editor in C#, with cloud connection to ai-game.dev. Apache-2.0.",
   "homepage": "https://ai-game.dev",
-  "stars": 450,
-  "forks": 41,
-  "open_issues": 5,
+  "stars": 452,
+  "forks": 40,
+  "open_issues": 6,
   "language": "C#",
   "license": "Apache-2.0",
   "topics": [
@@ -34,26 +34,26 @@
     "openai"
   ],
   "created_at": "2026-06-04T05:09:26Z",
-  "updated_at": "2026-12-18T08:04:38Z",
-  "pushed_at": "2026-12-15T05:20:40Z",
+  "updated_at": "2026-12-20T02:13:23Z",
+  "pushed_at": "2026-12-20T09:19:03Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 198,
-  "days_since_push": 4,
+  "age_days": 199,
+  "days_since_push": 0,
   "health_score": 54,
   "health_components": {
     "popularity": 53.1,
-    "momentum": 3.2,
+    "momentum": 2.9,
     "maintenance": 100.0,
     "documentation": 65.0,
     "accessibility": 63.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 19,
-    "days_span": 5,
-    "stars_per_day": 3.8,
+    "stars_gained": 21,
+    "days_span": 6,
+    "stars_per_day": 3.5,
     "lifetime_stars_per_day": 2.27,
     "basis": "history",
     "is_fast_riser": false
@@ -150,7 +150,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-19T10:04:34+00:00",
+  "fetched_at": "2026-12-20T10:10:47+00:00",
   "categories": [
     "self-hosting-gateways"
   ],
@@ -176,14 +176,14 @@
         "self-hosted",
         "skills-plugins"
       ],
-      "star_ratio": 250.582,
-      "momentum_ratio": 27.316,
+      "star_ratio": 249.684,
+      "momentum_ratio": 29.237,
       "setup_delta": -8,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "250.58x the stars (112,762 vs 450)",
-        "27.32x the star velocity (103.8/day vs 3.8/day)",
+        "249.68x the stars (112,857 vs 452)",
+        "29.24x the star velocity (102.3/day vs 3.5/day)",
         "no harder to set up (29 vs 37 friction)"
       ],
       "reasons_zh": [],

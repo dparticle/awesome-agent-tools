@@ -2,7 +2,7 @@
 
 # chandra447/pi-hermes-memory
 
-> Persistent memory + session search + secret scanning for Pi
+> Persistent memory, session search and reusable skills for the Pi coding agent
 
 [Repository](https://github.com/chandra447/pi-hermes-memory) · [Back to index](../../README.md) · Category: **None**
 
@@ -13,69 +13,41 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 554 |
-| Star velocity | 0.6/day (history basis, 5d span) |
+| Star velocity | 0.5/day (history basis, 6d span) |
 | Health score | 49/100 |
-| Documentation | 74/100 |
+| Documentation | 60/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
-| License | MIT |
+| Lifecycle | 🟢 Active |
+| License | NOASSERTION |
 | Language | TypeScript |
 | Created | 2026-04-23 |
-| Last push | 2026-12-19 (0 days ago) |
-| Analyzed README | 48,889 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (8/8).
+| Last push | 2026-12-20 (0 days ago) |
+| Analyzed README | 4,230 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
-### Automatic failover
-
-> g outside the checkout is refused too — before anything is created, so no empty folder is left at the link's target.
-
-### Multi-agent orchestration
-
-> kipped by content sniffing (first line must be a {"type":"session",...} header) and no longer surface as backfill errors; use this setting to also skip whole directories regardless of content, e.g.
-
-### Workspace isolation
-
-> — the extension does not add that directory to Pi's skill paths.
-
-### Model / provider routing
-
-> ages matching the -oauth-adapter/-auth-adapter naming convention (including scoped packages, via their package.json pi.extensions manifest) are detected automatically.
-
-### Session persistence
-
-> operators like OR still work when you need them.
-
 ### Memory & context
-
-> n (production install for Pi).
 
 ### Skills & plugins
 
-> killmanage tool for saving reusable procedures.
-
-### MCP support
-
-> hout extension-runtime access.
+### Agent runtime
 
 ## Setup reality check
 
-- **Difficulty:** 🔴 Involved (friction score 84/100)
+- **Difficulty:** 🔴 Involved (friction score 66/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `npm install`
 
 **Signals that add work:** git clone (build from source), npm install/build
 
-**Configuration required:** config.json/yaml/toml, OAuth login flow, database dependency, database migration
+**Configuration required:** database dependency
 
-*Involved setup. needs git clone (build from source), npm install/build; configure config.json/yaml/toml, OAuth login flow*
+*Involved setup. needs git clone (build from source), npm install/build; configure database dependency*
 
 ## Documentation quality
 
-Score **74/100**, based on these detected signals:
+Score **60/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -86,20 +58,18 @@ Score **74/100**, based on these detected signals:
 - has contribution guidance
 - mentions licensing
 - documents changes
-- publishes a roadmap
 - reports benchmarks
 - explains architecture
-- long, detailed README
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
 | popularity | 54.9 |
-| momentum | 0.5 |
+| momentum | 0.4 |
 | maintenance | 100.0 |
-| documentation | 74.0 |
-| accessibility | 16.0 |
+| documentation | 60.0 |
+| accessibility | 34.0 |
 
 ---
 

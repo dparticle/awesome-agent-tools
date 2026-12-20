@@ -6,9 +6,9 @@
   "url": "https://github.com/yetone/magpie",
   "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
   "homepage": "https://usemagpie.ai",
-  "stars": 50340,
-  "forks": 4758,
-  "open_issues": 7299,
+  "stars": 50602,
+  "forks": 4799,
+  "open_issues": 7332,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -29,16 +29,16 @@
     "windows"
   ],
   "created_at": "2026-09-23T16:22:35Z",
-  "updated_at": "2026-12-19T10:00:22Z",
-  "pushed_at": "2026-12-19T10:01:31Z",
+  "updated_at": "2026-12-20T10:09:00Z",
+  "pushed_at": "2026-12-20T10:01:36Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 86,
+  "age_days": 87,
   "days_since_push": 0,
   "health_score": 92,
   "health_components": {
-    "popularity": 94.0,
+    "popularity": 94.1,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 64.0,
@@ -46,10 +46,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1631,
-    "days_span": 5,
-    "stars_per_day": 326.2,
-    "lifetime_stars_per_day": 585.35,
+    "stars_gained": 1893,
+    "days_span": 6,
+    "stars_per_day": 315.5,
+    "lifetime_stars_per_day": 581.63,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -157,9 +157,9 @@
     "summary_zh_native": "Claude Code 用你的 ChatGPT Pro，Codex 用你的 Claude Max，Claude Desktop 用你的 GLM Coding Plan。",
     "highlights_zh": [
       "任何模型都能联网搜索：不能搜索的模型由 magpie 代为搜索，用能搜索的 provider 或搜索 API（Tavily、Brave、Exa、Firecrawl、You.com、DeepSeek、Ollama、火山引擎豆包搜索、腾讯云元宝搜索、TinyFish、Jina、Context.dev、Keenable、SearXNG），按你拖好的顺序调用，每个都能单独关闭而不删除…",
-      "买过的套餐汇成一池：你登录着的 Claude、ChatGPT、Copilot、Gemini、Grok 订阅，按 key 卖的 Coding Plan（GLM、Kimi Code、火山方舟、百炼、阶跃星辰），按量付费的 key 和本地模型。",
       "GitHub Copilot、Gemini（Code Assist）、Antigravity（经你自己的 agy CLI）、Grok（SuperGrok） 等等",
-      "WSL：在 Windows 上，WSL 发行版里的 Agent 一样能配置，会话也一样统计。"
+      "WSL：在 Windows 上，WSL 发行版里的 Agent 一样能配置，会话也一样统计。",
+      "买过的套餐汇成一池：你登录着的 Claude、ChatGPT、Copilot、Gemini、Grok 订阅，按 key 卖的 Coding Plan（GLM、Kimi Code、火山方舟、百炼、阶跃星辰），按量付费的 key 和本地模型。"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -168,7 +168,7 @@
     "seed_reason": "One place for every agent's model; pools accounts and reroutes models.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-19T10:03:15+00:00",
+  "fetched_at": "2026-12-20T10:09:22+00:00",
   "categories": [
     "billing",
     "desktop-ui"

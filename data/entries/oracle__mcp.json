@@ -7,7 +7,7 @@
   "description": "Repository containing MCP (Model Context Protocol) servers that provides a suite of tools for managing and interacting with Oracle products.",
   "homepage": "",
   "stars": 494,
-  "forks": 163,
+  "forks": 164,
   "open_issues": 48,
   "language": "Python",
   "license": "UPL-1.0",
@@ -18,12 +18,12 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 510,
-  "days_since_push": 1,
+  "age_days": 511,
+  "days_since_push": 2,
   "health_score": 53,
   "health_components": {
     "popularity": 53.9,
-    "momentum": 0.2,
+    "momentum": 0.1,
     "maintenance": 100.0,
     "documentation": 60.0,
     "accessibility": 72.0
@@ -31,8 +31,8 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 1,
-    "days_span": 5,
-    "stars_per_day": 0.2,
+    "days_span": 6,
+    "stars_per_day": 0.17,
     "lifetime_stars_per_day": 0.97,
     "basis": "history",
     "is_fast_riser": false
@@ -139,18 +139,81 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-19T10:04:32+00:00",
+  "fetched_at": "2026-12-20T10:10:45+00:00",
   "categories": [
     "desktop-ui",
-    "desktop-ui-2",
-    "security"
+    "parallelism",
+    "self-hosting-gateways"
   ],
-  "primary_category": "security",
+  "primary_category": "self-hosting-gateways",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (6/6).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (6/6)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "oracle/mcp",
+      "challenger": "cheaper-inference/omniroute",
+      "incumbent_name": "oracle/mcp",
+      "challenger_name": "cheaper-inference/OmniRoute",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "mcp-support",
+        "model-routing",
+        "multi-agent-orchestration",
+        "security-isolation"
+      ],
+      "star_ratio": 192.579,
+      "momentum_ratio": 1029.412,
+      "setup_delta": 4,
+      "dominance": 0.98,
+      "reasons": [
+        "covers 100% of capabilities (6/6)",
+        "192.58x the stars (95,134 vs 494)",
+        "1029.41x the star velocity (175.0/day vs 0.2/day)",
+        "slightly heavier setup (+4 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "model-routing",
+          "multi-agent-orchestration",
+          "security-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 53,
+        "challenger_health": 93,
+        "incumbent_setup_score": 28,
+        "challenger_setup_score": 32
+      }
+    }
   }
 }

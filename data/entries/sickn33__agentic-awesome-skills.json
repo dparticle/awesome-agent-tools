@@ -6,9 +6,9 @@
   "url": "https://github.com/sickn33/agentic-awesome-skills",
   "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
   "homepage": "https://aaskills.tech/",
-  "stars": 51779,
-  "forks": 7569,
-  "open_issues": 14,
+  "stars": 52383,
+  "forks": 7613,
+  "open_issues": 15,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "skill-library"
   ],
   "created_at": "2026-01-14T17:48:09Z",
-  "updated_at": "2026-12-19T09:36:02Z",
-  "pushed_at": "2026-12-19T09:35:00Z",
+  "updated_at": "2026-12-20T10:07:12Z",
+  "pushed_at": "2026-12-20T09:56:16Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 338,
+  "age_days": 339,
   "days_since_push": 0,
-  "health_score": 80,
+  "health_score": 89,
   "health_components": {
-    "popularity": 94.3,
-    "momentum": 50.3,
+    "popularity": 94.4,
+    "momentum": 88.1,
     "maintenance": 100.0,
     "documentation": 76.0,
     "accessibility": 77.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 664,
-    "days_span": 11,
-    "stars_per_day": 60.36,
-    "lifetime_stars_per_day": 153.19,
+    "stars_gained": 1268,
+    "days_span": 12,
+    "stars_per_day": 105.67,
+    "lifetime_stars_per_day": 154.52,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "sickn33/agentic-awesome-skills",
-    "readme_chars": 180585,
+    "readme_chars": 183474,
     "capabilities": [
       "mobile-access",
       "multi-agent-orchestration",
@@ -82,12 +82,12 @@
       "mobile-access": "digest-pinned 0.1.7 archive byte-identical to commit a8818c3 with self-update disabled before first use (MIT-0).",
       "multi-agent-orchestration": "ity, and mobile attack surfaces (MIT, docs-only — helper scripts, commands, engine, and research assets not bundled).",
       "model-routing": "ommerce, travel, jobs, local business, and structured web data workflows.",
-      "billing-metering": "light/shapers-mcp**: Source for shapers-x402.",
+      "billing-metering": "ludditenoti-maker/nameio-plugin**: Source for nameio-ai-visibility.",
       "usage-analytics": "-focused Claude agent skills (MIT).",
       "memory-context": "tomic, interlinked knowledge stores with explicit hygiene, provenance, expiry, and secret-handling boundaries (MIT).",
       "skills-plugins": "# Agentic Awesome Skills AI Skills & AAS Core",
       "agent-runtime": "# Agentic Awesome Skills AI Skills & AAS Core",
-      "mcp-support": "se: V22.7.0.** AAS Core supports local catalog inspection, agent-owned selection, stack validation, and plan preview.",
+      "mcp-support": "se: V22.8.0.** AAS Core supports local catalog inspection, agent-owned selection, stack validation, and plan preview.",
       "security-isolation": "-AI/aident-skill: MIT official source for the aident-loadout skill - search actions across apps the user connected in Aident Loadout, read live schemas, check connections and cost before running, and require approval fo…",
       "self-hosted": "stors, or a jury) that stress-tests an idea.",
       "team-collaboration": "— local-first memory lifecycle guidance for recall, evidence, audit, forgetting, consolidation, and privacy-safe agent memory operations (MIT).",
@@ -102,9 +102,9 @@
       "billing-metering": 2,
       "usage-analytics": 1,
       "memory-context": 5,
-      "skills-plugins": 257,
+      "skills-plugins": 259,
       "agent-runtime": 10,
-      "mcp-support": 113,
+      "mcp-support": 116,
       "security-isolation": 1,
       "self-hosted": 1,
       "team-collaboration": 1,
@@ -175,7 +175,7 @@
       "Cline / Roo",
       "Goose"
     ],
-    "summary_en": "Agentic Awesome Skills is a library of 3,858+ installable skills for AI coding agents.",
+    "summary_en": "Agentic Awesome Skills is a library of 3,873+ installable skills for AI coding agents.",
     "summary_zh": "",
     "install_hint": "",
     "source": "raw:HEAD/README.md",
@@ -186,7 +186,7 @@
         "bullet list of external links",
         "link-directory table of contents"
       ],
-      "external_link_ratio": 3.849
+      "external_link_ratio": 3.837
     },
     "highlights": [
       "sandbaseai/cli: Official source for the sandbase-mcp skill - discover, inspect, and invoke 2,000+ AI models and APIs through a local MCP bridge with explicit schema and cost checks (Apache-…",
@@ -203,13 +203,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-19T10:03:48+00:00",
+  "fetched_at": "2026-12-20T10:09:58+00:00",
   "categories": [
-    "billing-2",
     "desktop-ui",
-    "desktop-ui-2"
+    "parallelism",
+    "self-hosting-gateways"
   ],
-  "primary_category": "desktop-ui-2",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

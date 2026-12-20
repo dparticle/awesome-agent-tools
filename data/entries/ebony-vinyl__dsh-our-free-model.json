@@ -1,0 +1,195 @@
+{
+  "schema": 1,
+  "full_name": "Ebony-Vinyl/dsh-our-free-model",
+  "name": "dsh-our-free-model",
+  "owner": "Ebony-Vinyl",
+  "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+  "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
+  "homepage": "",
+  "stars": 100136,
+  "forks": 2912,
+  "open_issues": 94,
+  "language": "JavaScript",
+  "license": "NOASSERTION",
+  "topics": [
+    "ai-agents",
+    "ai-gateway",
+    "deepseek",
+    "deepseek-harness",
+    "desktop-app",
+    "dsh",
+    "dsh-plugin",
+    "extension-marketplace",
+    "llm",
+    "llm-gateway",
+    "local-ai",
+    "local-studio",
+    "macos",
+    "model-provider",
+    "model-router",
+    "openai-compatible",
+    "self-hosted",
+    "self-update",
+    "trae",
+    "windows-desktop"
+  ],
+  "created_at": "2026-09-24T16:17:19Z",
+  "updated_at": "2026-12-20T10:04:30Z",
+  "pushed_at": "2026-12-20T06:33:16Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 86,
+  "days_since_push": 0,
+  "health_score": 94,
+  "health_components": {
+    "popularity": 100.0,
+    "momentum": 100.0,
+    "maintenance": 100.0,
+    "documentation": 60.0,
+    "accessibility": 100.0
+  },
+  "tier": "flagship",
+  "momentum": {
+    "stars_gained": 100136,
+    "days_span": 86,
+    "stars_per_day": 1164.37,
+    "lifetime_stars_per_day": 1164.37,
+    "basis": "lifetime",
+    "is_fast_riser": true
+  },
+  "analysis": {
+    "full_name": "Ebony-Vinyl/dsh-our-free-model",
+    "readme_chars": 20126,
+    "capabilities": [
+      "multi-account-switching",
+      "quota-management",
+      "auto-failover",
+      "multi-agent-orchestration",
+      "worktree-isolation",
+      "model-routing",
+      "provider-aggregation",
+      "api-gateway",
+      "usage-analytics",
+      "skills-plugins",
+      "self-hosted",
+      "gui-desktop",
+      "notifications",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "multi-account-switching": "ms 短动效，prefers-reduced-motion 下整体关闭。",
+      "quota-management": "AC 项目维护者部署的网关 GitHub 登录并给本仓库点 Star",
+      "auto-failover": "Chat Completions、Responses 与 Anthropic Messages 三种线协议",
+      "multi-agent-orchestration": "",
+      "worktree-isolation": "压缩整段上下文 可选接入本机 headroom 代理（默认 http://localhost:8787）重编码整段对话，默认关闭",
+      "model-routing": "开关（含 Headroom）、两族提示词档位、五个本地应答（建议模式只检查最后一条用户消息）、节省统计",
+      "provider-aggregation": "",
+      "api-gateway": "里的「视觉特效」开关默认关闭，鱼缸与业务功能不受影响。",
+      "usage-analytics": "",
+      "skills-plugins": "",
+      "self-hosted": "用需要显式开启局域网中继，它绑定可路由地址，每个请求都要带独立的局域网 Key，且只放行五条模型接口路径。",
+      "gui-desktop": "- 账号渠道与 EAC：含两个可选的「限流打散」开关（请求前延迟 50–100ms、多账号轮转分摊），默认关闭，在「渠道」页顶部打开。",
+      "notifications": "50–100ms、多账号轮转分摊），默认关闭，在「渠道」页顶部打开。",
+      "cross-agent-support": "Mentions Cline, OpenCode"
+    },
+    "capability_hits": {
+      "multi-account-switching": 1,
+      "quota-management": 5,
+      "auto-failover": 1,
+      "multi-agent-orchestration": 1,
+      "worktree-isolation": 1,
+      "model-routing": 1,
+      "provider-aggregation": 1,
+      "api-gateway": 12,
+      "usage-analytics": 1,
+      "skills-plugins": 4,
+      "self-hosted": 1,
+      "gui-desktop": 3,
+      "notifications": 2,
+      "cross-agent-support": 2
+    },
+    "friction": {
+      "level": "turnkey",
+      "score": 8,
+      "out_of_the_box": true,
+      "non_programmer_friendly": true,
+      "easy_signals": [
+        "native installer / package"
+      ],
+      "hard_signals": [],
+      "config_signals": [
+        "API key configuration"
+      ],
+      "friendliness_signals": [
+        "GUI application",
+        "Chinese: beginner/one-click framing"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "note_en": "Turnkey. install via native installer / package; configure API key configuration; GUI application",
+      "note_zh": "开箱即用。可通过 native installer / package 安装；需配置 API key configuration；GUI application"
+    },
+    "doc_score": 60,
+    "doc_signals": [
+      "contains code blocks",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "documents configuration",
+      "has contribution guidance",
+      "mentions licensing",
+      "has a table of contents",
+      "has a Chinese translation",
+      "explains architecture",
+      "long, detailed README"
+    ],
+    "agents": [
+      "OpenCode",
+      "Cline / Roo"
+    ],
+    "summary_en": "用一个本地网关接入免费模型，也可以使用自己的账号或 API Key。",
+    "summary_zh": "",
+    "install_hint": "",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 1,
+      "signals": [
+        "Chinese: directory framing"
+      ],
+      "external_link_ratio": 0.248
+    },
+    "highlights": [
+      "ZCode 需要匹配官方 4.0 客户端契约。",
+      "账号渠道与 EAC：含两个可选的「限流打散」开关（请求前延迟 50–100ms、多账号轮转分摊），默认关闭，在「渠道」页顶部打开。",
+      "公告与升级：自管安装默认每 6 小时检查更新一次；公告只在版本更新后展示对应 GitHub 发布产物的介绍。",
+      "思考与正文共享输出预算。 部分模型思考阶段静默可达 60–70 秒且不发送任何思考帧，此类回合会以 stop 收尾而正文为空。把单次输出上限提到 16K 以上，或改用模型卡标注 reasoning: false 的模型。"
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "rising",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-20T10:09:26+00:00",
+  "categories": [
+    "billing",
+    "failover",
+    "providers"
+  ],
+  "primary_category": "billing",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

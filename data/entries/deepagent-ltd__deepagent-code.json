@@ -23,8 +23,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "dev",
-  "age_days": 178,
-  "days_since_push": 43,
+  "age_days": 179,
+  "days_since_push": 44,
   "health_score": 47,
   "health_components": {
     "popularity": 51.9,
@@ -36,9 +36,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 393,
-    "days_span": 178,
-    "stars_per_day": 2.21,
-    "lifetime_stars_per_day": 2.21,
+    "days_span": 179,
+    "stars_per_day": 2.2,
+    "lifetime_stars_per_day": 2.2,
     "basis": "lifetime",
     "is_fast_riser": false
   },
@@ -149,13 +149,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-19T10:04:38+00:00",
+  "fetched_at": "2026-12-20T10:10:51+00:00",
   "categories": [
     "desktop-ui",
-    "security",
-    "sessions-memory"
+    "memory-sessions",
+    "parallelism"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "memory-sessions",
   "lifecycle": {
     "state": "active",
     "note_en": "",

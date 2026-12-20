@@ -2,7 +2,7 @@
 
 # kivio-app/kivio
 
-> macOS / Windows 本地多 CLI 编排工作台 · 纯 Rust Agent 引擎 · 屏幕级 AI 助手
+> macOS / Windows 本地多 CLI 编排工作台 · 纯 Rust Agent 引擎 · 数字员工与自动化
 
 [Repository](https://github.com/kivio-app/kivio) · [Back to index](../../README.md) · Category: **None**
 
@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 693 |
-| Star velocity | 2.2/day (history basis, 5d span) |
+| Star velocity | 1.8/day (history basis, 6d span) |
 | Health score | 60/100 |
 | Documentation | 75/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | GPL-3.0 |
 | Language | Rust |
 | Created | 2025-12-17 |
-| Last push | 2026-12-18 (0 days ago) |
-| Analyzed README | 9,630 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-19 (1 days ago) |
+| Analyzed README | 9,240 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -30,17 +30,25 @@
 
 > l:generate && npm run protocol:check；模型资料库由 kivio-models 维护。
 
+### Mobile access
+
+> 侧栏「任务」同时提供类 n8n 的可视化 自动化 画布（串联触发器、Bot / Agent 节点、HTTP、命令与条件分支）与按日历 / Cron / 文件变更 / 本机 Webhook 向绑定对话投递消息的 定时任务。
+
 ### Multi-agent orchestration
 
-> 的 Claude Code、Codex 或 Antigravity——Kivio 用一个 ~33 MiB 的原生桌面应用，把 10+ 本地编码 CLI 调度与跨代理派工、纯 Rust 内置 Agent 循环，以及常驻托盘的 翻译 / 截图 OCR / Lens 视觉问答 收进同一个工作区。
+> （亦支持无头服务端 kivio up），把 10+ 本地编码 CLI 调度与跨代理派工、纯 Rust 内置 Agent 循环、数字员工（Bots）与 13 平台消息渠道、定时与可视化自动化工作流 收进同一个工作区，并附带可选的 翻译 / 截图 OCR / Lens 视觉问答 桌面辅助工具。
 
 ### Workspace isolation
 
-> 导入或单独指定第三方供应商与环境变量，仅对 Kivio 拉起的进程生效，不修改本机原有的 ~/.claude、~/.codex 等配置文件。
+> tch 导入或单独指定第三方供应商与环境变量，仅对 Kivio 拉起的进程生效，不修改本机原有的 ~/.claude、~/.codex 等配置文件。
+
+### Multi-provider aggregation
+
+> 「任务」同时提供类 n8n 的可视化 自动化 画布（串联触发器、Bot / Agent 节点、HTTP、命令与条件分支）与按日历 / Cron / 文件变更 / 本机 Webhook 向绑定对话投递消息的 定时任务。
 
 ### API gateway / proxy
 
-> t Worktree 隔离与右侧审查 Dock — 支持按项目与独立 Git Worktree 隔离多代理并行修改，每轮回复自动生成变更文件卡片，一键联动右侧文件树、行级 Diff、分支提交与内置终端。
+> 段气泡、本地文转图、语音转文字、群聊上下文与 IM 侧远程审批（详见 消息渠道说明）。
 
 ### Memory & context
 
@@ -48,15 +56,13 @@
 
 ### Skills & plugins
 
-> nt、HTTP、命令与条件分支）与按日历/Cron 向绑定对话投递消息的 定时任务。
-
 ### Agent runtime
 
 > - 同负载对比主流开源编码 Agent（热态常驻 + 冷启动双场景） — 在 Apple M4（16 GB）同一本机回环 OpenAI SSE + 4 工具 Schema + 磁盘文件读取负载下，对比 Pi Agent v1.7.0（TypeScript · Node.js v24）与 OpenCode v1.18.34（TypeScript · Bun）：即便排除冷启动、全部采用各自原生常驻热态（Kivio 进程内 Tokio vs
 
 ### MCP support
 
-> 、Kimi CLI、Pi、Hermes、DeepSeek Harness；支持导入既有原生会话，绑定原工作目录无缝续聊。
+> Kimi CLI、Pi、Hermes、DeepSeek Harness；支持导入既有原生会话，绑定原工作目录无缝续聊。
 
 ### Security & isolation
 
@@ -65,6 +71,10 @@
 ### GUI / desktop app
 
 > zmair.kivio 数据（请勿在两个版本同时续聊同一条外部 CLI 原生会话）。
+
+### Notifications
+
+> termost / Matrix / macOS iMessage），支持扫码接入、智能私聊/群聊路由、实时分段气泡、本地文转图、语音转文字、群聊上下文与 IM 侧远程审批（详见 消息渠道说明）。
 
 ### Cross-agent support
 
@@ -109,7 +119,7 @@ Score **75/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 56.8 |
-| momentum | 1.8 |
+| momentum | 1.5 |
 | maintenance | 100.0 |
 | documentation | 75.0 |
 | accessibility | 100.0 |

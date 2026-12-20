@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,711 |
-| Star velocity | 3.8/day (history basis, 5d span) |
+| Stars | 2,714 |
+| Star velocity | 3.7/day (history basis, 6d span) |
 | Health score | 55/100 |
 | Documentation | 61/100 |
 | Tier | 🔹 Notable |
@@ -21,10 +21,10 @@
 | License | NOASSERTION |
 | Language | TypeScript |
 | Created | 2025-11-29 |
-| Last push | 2026-12-16 (3 days ago) |
-| Analyzed README | 20,123 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-20 (0 days ago) |
+| Analyzed README | 20,318 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [jlcodes99/cockpit-tools](https://github.com/jlcodes99/cockpit-tools)** — Superseded by jlcodes99/cockpit-tools: covers 100% of capabilities (7/7).
+> ⚠️ **Superseded by [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)** — Superseded by Ebony-Vinyl/dsh-our-free-model: covers 100% of capabilities (7/7).
 
 ## What it solves
 
@@ -88,7 +88,7 @@ Score **61/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 68.7 |
-| momentum | 3.2 |
+| momentum | 3.1 |
 | maintenance | 100.0 |
 | documentation | 61.0 |
 | accessibility | 43.0 |

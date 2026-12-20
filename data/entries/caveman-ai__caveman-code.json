@@ -6,20 +6,20 @@
   "url": "https://github.com/caveman-ai/caveman-code",
   "description": "Caveman Code: Desktop, CLI (@caveman-ai/code), Web, and Mobile coding agent built on Harness.",
   "homepage": "https://caveman.so",
-  "stars": 977,
-  "forks": 114,
+  "stars": 978,
+  "forks": 115,
   "open_issues": 29,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [],
   "created_at": "2026-04-08T13:20:38Z",
-  "updated_at": "2026-12-19T03:38:05Z",
+  "updated_at": "2026-12-20T10:01:37Z",
   "pushed_at": "2026-12-16T15:02:55Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 254,
-  "days_since_push": 2,
+  "age_days": 255,
+  "days_since_push": 3,
   "health_score": 47,
   "health_components": {
     "popularity": 59.8,
@@ -30,10 +30,10 @@
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 5,
-    "days_span": 5,
+    "stars_gained": 6,
+    "days_span": 6,
     "stars_per_day": 1.0,
-    "lifetime_stars_per_day": 3.85,
+    "lifetime_stars_per_day": 3.84,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -124,11 +124,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-19T10:04:17+00:00",
+  "fetched_at": "2026-12-20T10:10:28+00:00",
   "categories": [
-    "isolation"
+    "isolation-parallelism"
   ],
-  "primary_category": "isolation",
+  "primary_category": "isolation-parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

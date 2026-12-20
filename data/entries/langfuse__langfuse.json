@@ -6,9 +6,9 @@
   "url": "https://github.com/langfuse/langfuse",
   "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
   "homepage": "https://langfuse.com",
-  "stars": 38814,
-  "forks": 4500,
-  "open_issues": 1425,
+  "stars": 38847,
+  "forks": 4504,
+  "open_issues": 1446,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -34,26 +34,26 @@
     "self-hosted"
   ],
   "created_at": "2023-05-18T17:47:09Z",
-  "updated_at": "2026-12-19T09:53:56Z",
-  "pushed_at": "2026-12-19T09:43:06Z",
+  "updated_at": "2026-12-20T09:34:22Z",
+  "pushed_at": "2026-12-20T06:50:56Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1310,
+  "age_days": 1311,
   "days_since_push": 0,
   "health_score": 77,
   "health_components": {
     "popularity": 91.8,
-    "momentum": 35.7,
+    "momentum": 34.3,
     "maintenance": 100.0,
     "documentation": 81.0,
     "accessibility": 84.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 214,
-    "days_span": 5,
-    "stars_per_day": 42.8,
+    "stars_gained": 247,
+    "days_span": 6,
+    "stars_per_day": 41.17,
     "lifetime_stars_per_day": 29.63,
     "basis": "history",
     "is_fast_riser": true
@@ -173,10 +173,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-19T10:03:49+00:00",
+  "fetched_at": "2026-12-20T10:09:59+00:00",
   "categories": [
     "desktop-ui",
-    "desktop-ui-2",
+    "parallelism",
     "self-hosting-gateways"
   ],
   "primary_category": "self-hosting-gateways",
@@ -206,14 +206,14 @@
         "skills-plugins",
         "usage-analytics"
       ],
-      "star_ratio": 2.446,
-      "momentum_ratio": 3.977,
+      "star_ratio": 2.449,
+      "momentum_ratio": 4.251,
       "setup_delta": 8,
-      "dominance": 0.885,
+      "dominance": 0.894,
       "reasons": [
         "covers 100% of capabilities (9/9)",
-        "2.45x the stars (94,935 vs 38,814)",
-        "3.98x the star velocity (170.2/day vs 42.8/day)",
+        "2.45x the stars (95,134 vs 38,847)",
+        "4.25x the star velocity (175.0/day vs 41.2/day)",
         "slightly heavier setup (+8 friction, within tolerance)"
       ],
       "reasons_zh": [],

@@ -6,9 +6,9 @@
   "url": "https://github.com/slopus/happy",
   "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
   "homepage": "https://happy.engineering/",
-  "stars": 25125,
-  "forks": 2178,
-  "open_issues": 1149,
+  "stars": 25137,
+  "forks": 2181,
+  "open_issues": 1151,
   "language": "Swift",
   "license": "MIT",
   "topics": [
@@ -23,27 +23,27 @@
     "hacktoberfest"
   ],
   "created_at": "2025-07-18T05:53:18Z",
-  "updated_at": "2026-12-19T09:10:38Z",
-  "pushed_at": "2026-12-19T09:53:42Z",
+  "updated_at": "2026-12-20T08:46:58Z",
+  "pushed_at": "2026-12-20T09:07:35Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 519,
+  "age_days": 520,
   "days_since_push": 0,
   "health_score": 63,
   "health_components": {
     "popularity": 88.0,
-    "momentum": 8.3,
+    "momentum": 8.6,
     "maintenance": 100.0,
     "documentation": 29.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 50,
-    "days_span": 5,
-    "stars_per_day": 10.0,
-    "lifetime_stars_per_day": 48.41,
+    "stars_gained": 62,
+    "days_span": 6,
+    "stars_per_day": 10.33,
+    "lifetime_stars_per_day": 48.34,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -130,8 +130,8 @@
     },
     "highlights": [
       "End-to-end encrypted mobile app.",
-      "Reuse your subscriptions. Sign in with the Claude, Codex, and Grok",
       "Natively multiplayer. Invite a colleague or a friend into the session.",
+      "Reuse your subscriptions. Sign in with the Claude, Codex, and Grok",
       "happy-android: native Kotlin/Jetpack Compose Android app"
     ],
     "summary_zh_native": "",
@@ -143,9 +143,11 @@
     "seed_reason": "Drive Claude Code / Codex from a phone with end-to-end encryption.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-19T10:03:14+00:00",
+  "fetched_at": "2026-12-20T10:09:21+00:00",
   "categories": [
-    "mobile"
+    "mobile",
+    "notifications",
+    "security"
   ],
   "primary_category": "mobile",
   "lifecycle": {

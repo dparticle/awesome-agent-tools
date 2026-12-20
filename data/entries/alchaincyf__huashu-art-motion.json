@@ -6,7 +6,7 @@
   "url": "https://github.com/alchaincyf/huashu-art-motion",
   "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
   "homepage": "https://www.huasheng.ai/skills/huashu-art-motion/",
-  "stars": 8886,
+  "stars": 8925,
   "forks": 864,
   "open_issues": 2,
   "language": "JavaScript",
@@ -26,27 +26,27 @@
     "video"
   ],
   "created_at": "2026-10-06T04:49:37Z",
-  "updated_at": "2026-12-19T09:32:33Z",
+  "updated_at": "2026-12-20T09:52:31Z",
   "pushed_at": "2026-12-11T09:10:16Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 74,
-  "days_since_push": 8,
-  "health_score": 69,
+  "age_days": 75,
+  "days_since_push": 9,
+  "health_score": 70,
   "health_components": {
     "popularity": 79.0,
-    "momentum": 30.5,
+    "momentum": 30.8,
     "maintenance": 92.0,
     "documentation": 63.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 183,
-    "days_span": 5,
-    "stars_per_day": 36.6,
-    "lifetime_stars_per_day": 120.08,
+    "stars_gained": 222,
+    "days_span": 6,
+    "stars_per_day": 37.0,
+    "lifetime_stars_per_day": 119.0,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -136,11 +136,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-19T10:03:28+00:00",
+  "fetched_at": "2026-12-20T10:09:37+00:00",
   "categories": [
-    "desktop-ui-2"
+    "parallelism"
   ],
-  "primary_category": "desktop-ui-2",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
@@ -162,14 +162,14 @@
         "mcp-support",
         "skills-plugins"
       ],
-      "star_ratio": 5.827,
-      "momentum_ratio": 1.649,
+      "star_ratio": 5.869,
+      "momentum_ratio": 2.856,
       "setup_delta": 7,
-      "dominance": 0.827,
+      "dominance": 0.895,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "5.83x the stars (51,779 vs 8,886)",
-        "1.65x the star velocity (60.4/day vs 36.6/day)",
+        "5.87x the stars (52,383 vs 8,925)",
+        "2.86x the star velocity (105.7/day vs 37.0/day)",
         "slightly heavier setup (+7 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -197,8 +197,8 @@
           "team-collaboration",
           "usage-analytics"
         ],
-        "incumbent_health": 69,
-        "challenger_health": 80,
+        "incumbent_health": 70,
+        "challenger_health": 89,
         "incumbent_setup_score": 16,
         "challenger_setup_score": 23
       }

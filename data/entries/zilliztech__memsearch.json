@@ -6,9 +6,9 @@
   "url": "https://github.com/zilliztech/memsearch",
   "description": "A persistent, unified memory layer for all your AI agents (e.g. Claude Code, Codex, DSH), backed by Markdown and Milvus.",
   "homepage": "https://zilliztech.github.io/memsearch/",
-  "stars": 3087,
-  "forks": 322,
-  "open_issues": 264,
+  "stars": 3088,
+  "forks": 325,
+  "open_issues": 268,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -33,27 +33,27 @@
     "skills"
   ],
   "created_at": "2026-02-09T02:29:16Z",
-  "updated_at": "2026-12-19T08:42:17Z",
+  "updated_at": "2026-12-20T07:52:49Z",
   "pushed_at": "2026-12-18T10:23:16Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 313,
-  "days_since_push": 0,
+  "age_days": 314,
+  "days_since_push": 1,
   "health_score": 57,
   "health_components": {
     "popularity": 69.8,
-    "momentum": 5.8,
+    "momentum": 5.0,
     "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 45.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 35,
-    "days_span": 5,
-    "stars_per_day": 7.0,
-    "lifetime_stars_per_day": 9.86,
+    "stars_gained": 36,
+    "days_span": 6,
+    "stars_per_day": 6.0,
+    "lifetime_stars_per_day": 9.83,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -155,13 +155,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-19T10:04:02+00:00",
+  "fetched_at": "2026-12-20T10:10:12+00:00",
   "categories": [
-    "desktop-ui-2",
-    "security",
-    "sessions-memory"
+    "memory-sessions",
+    "parallelism",
+    "self-hosting-gateways"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "memory-sessions",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (7/7).",
@@ -186,14 +186,14 @@
         "skills-plugins",
         "team-collaboration"
       ],
-      "star_ratio": 22.097,
-      "momentum_ratio": 22.2,
+      "star_ratio": 22.132,
+      "momentum_ratio": 25.25,
       "setup_delta": 2,
       "dominance": 0.99,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "22.10x the stars (68,213 vs 3,087)",
-        "22.20x the star velocity (155.4/day vs 7.0/day)",
+        "22.13x the stars (68,345 vs 3,088)",
+        "25.25x the star velocity (151.5/day vs 6.0/day)",
         "slightly heavier setup (+2 friction, within tolerance)"
       ],
       "reasons_zh": [],

@@ -6,7 +6,7 @@
   "url": "https://github.com/fatwang2/search2ai",
   "description": "Self-hosted search gateway for AI agents. Unified search, news and page extraction with provider fallback. REST API, MCP server and TypeScript library.",
   "homepage": "https://s1.dev/open-source/search2ai",
-  "stars": 1294,
+  "stars": 1295,
   "forks": 205,
   "open_issues": 15,
   "language": "TypeScript",
@@ -28,26 +28,26 @@
     "web-search"
   ],
   "created_at": "2023-12-18T02:02:46Z",
-  "updated_at": "2026-12-16T20:14:00Z",
+  "updated_at": "2026-12-19T10:37:43Z",
   "pushed_at": "2026-12-17T08:54:07Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1097,
-  "days_since_push": 2,
+  "age_days": 1098,
+  "days_since_push": 3,
   "health_score": 53,
   "health_components": {
     "popularity": 62.2,
-    "momentum": 0.2,
+    "momentum": 0.3,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 34.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
-    "days_span": 5,
-    "stars_per_day": 0.2,
+    "stars_gained": 2,
+    "days_span": 6,
+    "stars_per_day": 0.33,
     "lifetime_stars_per_day": 1.18,
     "basis": "history",
     "is_fast_riser": false
@@ -149,9 +149,8 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-19T10:04:12+00:00",
+  "fetched_at": "2026-12-20T10:10:22+00:00",
   "categories": [
-    "billing-2",
     "self-hosting-gateways"
   ],
   "primary_category": "self-hosting-gateways",
@@ -177,14 +176,14 @@
         "parallel-execution",
         "self-hosted"
       ],
-      "star_ratio": 251.039,
-      "momentum_ratio": 1977.0,
+      "star_ratio": 251.249,
+      "momentum_ratio": 1263.121,
       "setup_delta": -9,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "251.04x the stars (324,844 vs 1,294)",
-        "1977.00x the star velocity (395.4/day vs 0.2/day)",
+        "251.25x the stars (325,368 vs 1,295)",
+        "1263.12x the star velocity (416.8/day vs 0.3/day)",
         "no harder to set up (57 vs 66 friction)"
       ],
       "reasons_zh": [],

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 18,026 |
-| Star velocity | 140.8/day (lifetime basis, 128d span) |
+| Stars | 18,266 |
+| Star velocity | 141.6/day (lifetime basis, 129d span) |
 | Health score | 86/100 |
 | Documentation | 73/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | NOASSERTION |
 | Language | TypeScript |
 | Created | 2026-08-12 |
-| Last push | 2026-12-19 (0 days ago) |
-| Analyzed README | 81,647 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-20 (0 days ago) |
+| Analyzed README | 82,297 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -56,7 +56,7 @@
 
 ### MCP support
 
-> carries the Vite server and the source maps as well.
+> link by itself also starts a join request.
 
 ### Self-hostable
 
@@ -117,7 +117,7 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 85.1 |
+| popularity | 85.2 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 73.0 |

@@ -34,13 +34,13 @@
     "video-processing"
   ],
   "created_at": "2025-05-27T16:01:08Z",
-  "updated_at": "2026-12-19T07:30:36Z",
+  "updated_at": "2026-12-19T16:18:09Z",
   "pushed_at": "2026-07-14T14:39:07Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 570,
-  "days_since_push": 157,
+  "age_days": 571,
+  "days_since_push": 158,
   "health_score": 52,
   "health_components": {
     "popularity": 84.8,
@@ -52,9 +52,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 5,
+    "days_span": 6,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 30.63,
+    "lifetime_stars_per_day": 30.58,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -130,12 +130,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-19T10:03:53+00:00",
+  "fetched_at": "2026-12-20T10:10:02+00:00",
   "categories": [
-    "security",
-    "sessions-memory"
+    "memory-sessions"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "memory-sessions",
   "lifecycle": {
     "state": "active",
     "note_en": "",

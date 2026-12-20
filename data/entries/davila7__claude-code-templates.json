@@ -6,9 +6,9 @@
   "url": "https://github.com/davila7/claude-code-templates",
   "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
   "homepage": "https://www.aitmpl.com",
-  "stars": 35122,
-  "forks": 4416,
-  "open_issues": 841,
+  "stars": 35136,
+  "forks": 4427,
+  "open_issues": 854,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -24,33 +24,33 @@
     "registry"
   ],
   "created_at": "2025-07-04T01:26:26Z",
-  "updated_at": "2026-12-19T09:28:20Z",
-  "pushed_at": "2026-12-19T03:12:28Z",
+  "updated_at": "2026-12-20T09:51:44Z",
+  "pushed_at": "2026-12-20T04:51:34Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 533,
+  "age_days": 534,
   "days_since_push": 0,
   "health_score": 69,
   "health_components": {
     "popularity": 90.9,
-    "momentum": 19.2,
+    "momentum": 17.9,
     "maintenance": 100.0,
-    "documentation": 62.0,
+    "documentation": 67.0,
     "accessibility": 72.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 115,
-    "days_span": 5,
-    "stars_per_day": 23.0,
-    "lifetime_stars_per_day": 65.89,
+    "stars_gained": 129,
+    "days_span": 6,
+    "stars_per_day": 21.5,
+    "lifetime_stars_per_day": 65.8,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "davila7/claude-code-templates",
-    "readme_chars": 11401,
+    "readme_chars": 11548,
     "capabilities": [
       "multi-account-switching",
       "remote-control",
@@ -102,7 +102,7 @@
       "note_en": "Easy. install via npx one-liner; configure database dependency, server/reverse-proxy setup",
       "note_zh": "较易上手。可通过 npx one-liner 安装；需配置 database dependency、server/reverse-proxy setup"
     },
-    "doc_score": 62,
+    "doc_score": 67,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -113,6 +113,7 @@
       "has contribution guidance",
       "mentions licensing",
       "links to dedicated docs",
+      "has a Chinese translation",
       "documents changes"
     ],
     "agents": [
@@ -126,25 +127,25 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.14
+      "external_link_ratio": 1.126
     },
     "highlights": [],
     "summary_zh_native": "",
     "highlights_zh": [],
-    "chinese_readme": ""
+    "chinese_readme": "README.zh.md"
   },
   "discovery": {
     "source": "search",
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-19T10:03:50+00:00",
+  "fetched_at": "2026-12-20T10:10:00+00:00",
   "categories": [
-    "desktop-ui-2",
-    "isolation",
-    "providers"
+    "isolation-parallelism",
+    "memory-sessions",
+    "security"
   ],
-  "primary_category": "isolation",
+  "primary_category": "isolation-parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

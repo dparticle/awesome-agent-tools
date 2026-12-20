@@ -12,23 +12,23 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 4,359 |
-| Star velocity | 3.8/day (history basis, 5d span) |
+| Stars | 4,382 |
+| Star velocity | 7.0/day (history basis, 6d span) |
 | Health score | 55/100 |
-| Documentation | 38/100 |
+| Documentation | 36/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-08-17 |
-| Last push | 2026-12-19 (0 days ago) |
-| Analyzed README | 17,986 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-20 (0 days ago) |
+| Analyzed README | 14,941 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Mobile access
 
-> ocs/BYOA.md says where the file lands, and SECURITY.md how the server keeps the secret.
+> unsandboxed compatibility opt-in.
 
 ### Multi-agent orchestration
 
@@ -38,9 +38,11 @@
 
 > DELSUPPORT big-brain / support-brain models
 
-### Self-hostable
+### Usage analytics
 
-> n case the download failed.
+> t through verification squares, releases, and readbacks (docs/SHIPPING.md).
+
+### Self-hostable
 
 ### Team collaboration
 
@@ -48,7 +50,7 @@
 
 ### GUI / desktop app
 
-> e file lands, and SECURITY.md how the server keeps the secret.
+> es require an explicit unsandboxed compatibility opt-in.
 
 ### Notifications
 
@@ -70,7 +72,7 @@
 
 ## Documentation quality
 
-Score **38/100**, based on these detected signals:
+Score **36/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -84,9 +86,9 @@ Score **38/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 72.8 |
-| momentum | 3.2 |
+| momentum | 5.8 |
 | maintenance | 100.0 |
-| documentation | 38.0 |
+| documentation | 36.0 |
 | accessibility | 61.0 |
 
 ---

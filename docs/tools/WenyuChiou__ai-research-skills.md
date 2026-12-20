@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 752 |
-| Star velocity | 2.4/day (history basis, 5d span) |
+| Stars | 756 |
+| Star velocity | 2.7/day (history basis, 6d span) |
 | Health score | 54/100 |
 | Documentation | 61/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Python |
 | Created | 2026-04-25 |
-| Last push | 2026-12-18 (0 days ago) |
-| Analyzed README | 5,937 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-20 (0 days ago) |
+| Analyzed README | 7,480 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).
 
@@ -34,9 +34,11 @@
 
 ### Skills & plugins
 
-> heck / -Check to inspect drift or --with-companions / -WithCompanions for slide & diagram companions:
+> English · 繁體中文 · 简体中文 · 日本語 · 한국어
 
 ### MCP support
+
+> t research files in a fresh project.
 
 ### Cross-agent support
 
@@ -76,8 +78,8 @@ Score **61/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 57.5 |
-| momentum | 2.0 |
+| popularity | 57.6 |
+| momentum | 2.2 |
 | maintenance | 100.0 |
 | documentation | 61.0 |
 | accessibility | 63.0 |

@@ -39,12 +39,12 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 313,
-  "days_since_push": 47,
+  "age_days": 314,
+  "days_since_push": 48,
   "health_score": 46,
   "health_components": {
     "popularity": 53.9,
-    "momentum": 0.2,
+    "momentum": 0.1,
     "maintenance": 78.0,
     "documentation": 61.0,
     "accessibility": 49.0
@@ -52,9 +52,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 1,
-    "days_span": 5,
-    "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 1.58,
+    "days_span": 6,
+    "stars_per_day": 0.17,
+    "lifetime_stars_per_day": 1.57,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -135,11 +135,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-19T10:04:31+00:00",
+  "fetched_at": "2026-12-20T10:10:44+00:00",
   "categories": [
-    "sessions-memory"
+    "memory-sessions"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "memory-sessions",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (4/4).",
@@ -161,14 +161,14 @@
         "multi-agent-orchestration",
         "session-persistence"
       ],
-      "star_ratio": 138.083,
-      "momentum_ratio": 777.0,
+      "star_ratio": 138.35,
+      "momentum_ratio": 891.176,
       "setup_delta": 6,
       "dominance": 0.97,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "138.08x the stars (68,213 vs 494)",
-        "777.00x the star velocity (155.4/day vs 0.2/day)",
+        "138.35x the stars (68,345 vs 494)",
+        "891.18x the star velocity (151.5/day vs 0.2/day)",
         "slightly heavier setup (+6 friction, within tolerance)"
       ],
       "reasons_zh": [],

@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "full_name": "chen9965/shift",
+  "name": "shift",
+  "owner": "chen9965",
+  "url": "https://github.com/chen9965/shift",
+  "description": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
+  "homepage": "",
+  "stars": 968,
+  "forks": 0,
+  "open_issues": 0,
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "agent-harness",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "coding-agent",
+    "deepseek",
+    "developer-tools",
+    "git-worktree",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "multi-agent",
+    "opencode",
+    "parallel-processing",
+    "swe-bench",
+    "typescript"
+  ],
+  "created_at": "2026-11-30T17:27:36Z",
+  "updated_at": "2026-12-20T10:04:39Z",
+  "pushed_at": "2026-12-20T10:07:12Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 19,
+  "days_since_push": 0,
+  "health_score": 69,
+  "health_components": {
+    "popularity": 59.7,
+    "momentum": 42.5,
+    "maintenance": 100.0,
+    "documentation": 70.0,
+    "accessibility": 90.0
+  },
+  "tier": "recommended",
+  "momentum": {
+    "stars_gained": 968,
+    "days_span": 19,
+    "stars_per_day": 50.95,
+    "lifetime_stars_per_day": 50.95,
+    "basis": "lifetime",
+    "is_fast_riser": true
+  },
+  "analysis": {
+    "full_name": "chen9965/shift",
+    "readme_chars": 14913,
+    "capabilities": [
+      "multi-account-switching",
+      "auto-failover",
+      "multi-agent-orchestration",
+      "worktree-isolation",
+      "usage-analytics",
+      "skills-plugins",
+      "agent-runtime",
+      "mcp-support",
+      "security-isolation",
+      "self-hosted",
+      "gui-desktop",
+      "notifications",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "multi-account-switching": "age (DPAPI / Keychain), web mode reads env vars — never plaintext config.",
+      "auto-failover": "in OS encrypted storage (DPAPI / Keychain), web mode reads env vars — never plaintext config.",
+      "multi-agent-orchestration": "t setup), local web launcher & OS integrations",
+      "worktree-isolation": "isses and recount the costs.",
+      "usage-analytics": "",
+      "skills-plugins": "e HTML diagnostics rendered directly in chat",
+      "agent-runtime": "Shift · One bug, competing patches, independent tests.",
+      "mcp-support": "ift · One bug, competing patches, independent tests.",
+      "security-isolation": "",
+      "self-hosted": "",
+      "gui-desktop": "ste into Claude Code, Codex, or OpenCode):",
+      "notifications": "HA256SUMS from GitHub Releases.",
+      "cross-agent-support": "Mentions Claude Code, Codex, OpenCode"
+    },
+    "capability_hits": {
+      "multi-account-switching": 1,
+      "auto-failover": 1,
+      "multi-agent-orchestration": 1,
+      "worktree-isolation": 3,
+      "usage-analytics": 1,
+      "skills-plugins": 1,
+      "agent-runtime": 3,
+      "mcp-support": 4,
+      "security-isolation": 1,
+      "self-hosted": 1,
+      "gui-desktop": 1,
+      "notifications": 1,
+      "cross-agent-support": 3
+    },
+    "friction": {
+      "level": "turnkey",
+      "score": 18,
+      "out_of_the_box": false,
+      "non_programmer_friendly": true,
+      "easy_signals": [
+        "npx one-liner",
+        "native installer / package"
+      ],
+      "hard_signals": [
+        "git clone (build from source)",
+        "npm install/build"
+      ],
+      "config_signals": [],
+      "friendliness_signals": [
+        "GUI application"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "note_en": "Turnkey. install via npx one-liner, native installer / package; needs git clone (build from source), npm install/build; GUI application",
+      "note_zh": "开箱即用。可通过 npx one-liner、native installer / package 安装；需要 git clone (build from source)、npm install/build；GUI application"
+    },
+    "doc_score": 70,
+    "doc_signals": [
+      "contains code blocks",
+      "contains screenshots/diagrams",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "documents configuration",
+      "has contribution guidance",
+      "mentions licensing",
+      "links to dedicated docs",
+      "has a Chinese translation",
+      "reports benchmarks",
+      "explains architecture"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "OpenCode"
+    ],
+    "summary_en": "An open-source coding agent harness for Claude Code, Codex, your terminal or a local workspace.",
+    "summary_zh": "",
+    "install_hint": "npx skills add chen9965/shift",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.335
+    },
+    "highlights": [
+      "Built-in Skill Market: Discover, search, and 1-click Hire skills directly from skills.sh, any GitHub repository, or your local folders — pinned by commit or content hash so updates stay exp…"
+    ],
+    "summary_zh_native": "开源编程 Agent Harness，可从 Claude Code、Codex、终端或本地工作台使用。",
+    "highlights_zh": [
+      "严格 拦截 > 询问 > 允许 规则引擎：支持命令前缀与路径通配符，内置安全包装器剥离与复合命令（&& / |）逐段校验；拒绝时可附纠偏说明直接回传模型。",
+      "内置 Skill 市场一键发现与录用：直接在 Shift 内浏览、搜索并一键录用来自 skills.sh、任意 GitHub 技能仓库 或 本地目录 的专家 Skill，自动锁定 Commit / 内容哈希，更新清晰可控。",
+      "只读零打扰 + 前缀一键「始终允许」：git status / git diff / rg / docker ps 等只读检查在所有模式下静默放行；审批弹窗自动提取安全命令前缀（如 run_command(npm run dev *)）记住到项目或全局规则。",
+      "把多名“专家员工”编进同一个并行团队：可以直接把产品评审、TDD 专家、业务开发等多名录用员工编入同一张并行 DAG 里协同作战，也可以随时单独委派任意专家。"
+    ],
+    "chinese_readme": "README.zh-CN.md"
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-20T10:10:29+00:00",
+  "categories": [
+    "isolation-parallelism",
+    "parallelism",
+    "self-hosting-gateways"
+  ],
+  "primary_category": "isolation-parallelism",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

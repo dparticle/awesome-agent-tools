@@ -25,16 +25,16 @@
   ],
   "created_at": "2026-06-17T07:33:04Z",
   "updated_at": "2026-12-15T07:05:18Z",
-  "pushed_at": "2026-12-18T20:04:55Z",
+  "pushed_at": "2026-12-19T20:03:38Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 185,
+  "age_days": 186,
   "days_since_push": 0,
   "health_score": 50,
   "health_components": {
     "popularity": 55.0,
-    "momentum": 0.2,
+    "momentum": 0.1,
     "maintenance": 100.0,
     "documentation": 42.0,
     "accessibility": 69.0
@@ -42,9 +42,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 1,
-    "days_span": 5,
-    "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 3.04,
+    "days_span": 6,
+    "stars_per_day": 0.17,
+    "lifetime_stars_per_day": 3.02,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -146,81 +146,18 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-19T10:04:27+00:00",
+  "fetched_at": "2026-12-20T10:10:40+00:00",
   "categories": [
     "desktop-ui",
-    "desktop-ui-2",
-    "mobile"
+    "mobile",
+    "notifications"
   ],
   "primary_category": "mobile",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by greenfield-inc/Pane: covers 100% of capabilities (8/8).",
-    "note_zh": "已被 greenfield-inc/Pane 取代：covers 100% of capabilities (8/8)。",
-    "superseded_by": "greenfield-inc/Pane",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "bennykok/omg.dev",
-      "challenger": "greenfield-inc/pane",
-      "incumbent_name": "BennyKok/omg.dev",
-      "challenger_name": "greenfield-inc/Pane",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "gui-desktop",
-        "mobile-access",
-        "multi-agent-orchestration",
-        "notifications",
-        "remote-control",
-        "self-hosted"
-      ],
-      "star_ratio": 1.319,
-      "momentum_ratio": 11.0,
-      "setup_delta": -2,
-      "dominance": 0.813,
-      "reasons": [
-        "covers 100% of capabilities (8/8)",
-        "1.32x the stars (741 vs 562)",
-        "11.00x the star velocity (2.2/day vs 0.2/day)",
-        "no harder to set up (29 vs 31 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mobile-access",
-          "multi-agent-orchestration",
-          "notifications",
-          "remote-control",
-          "self-hosted"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "parallel-execution",
-          "remote-control",
-          "self-hosted",
-          "team-collaboration",
-          "voice-input",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 50,
-        "challenger_health": 56,
-        "incumbent_setup_score": 31,
-        "challenger_setup_score": 29
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

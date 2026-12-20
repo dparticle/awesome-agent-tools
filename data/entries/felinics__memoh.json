@@ -6,9 +6,9 @@
   "url": "https://github.com/felinics/Memoh",
   "description": "✨ The open-source multi-agent platform. Every agent gets its own computer, desktop, network, and long-term memory.  You can bring your own key, or host your coding agent like Claude Code, Codex and so on.",
   "homepage": "https://memoh.ai",
-  "stars": 2847,
+  "stars": 2848,
   "forks": 274,
-  "open_issues": 53,
+  "open_issues": 55,
   "language": "Go",
   "license": "AGPL-3.0",
   "topics": [
@@ -19,27 +19,27 @@
     "personal-assistant"
   ],
   "created_at": "2026-01-12T09:27:39Z",
-  "updated_at": "2026-12-17T02:10:36Z",
-  "pushed_at": "2026-12-19T09:24:21Z",
+  "updated_at": "2026-12-19T19:15:22Z",
+  "pushed_at": "2026-12-19T23:35:24Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 341,
+  "age_days": 342,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
     "popularity": 69.1,
-    "momentum": 0.5,
+    "momentum": 0.6,
     "maintenance": 100.0,
     "documentation": 53.0,
     "accessibility": 63.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
-    "days_span": 5,
-    "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 8.35,
+    "stars_gained": 4,
+    "days_span": 6,
+    "stars_per_day": 0.67,
+    "lifetime_stars_per_day": 8.33,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -149,11 +149,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-19T10:04:03+00:00",
+  "fetched_at": "2026-12-20T10:10:13+00:00",
   "categories": [
-    "parallelism",
-    "self-hosting-gateways",
-    "sessions-memory"
+    "isolation-parallelism",
+    "memory-sessions",
+    "self-hosting-gateways"
   ],
   "primary_category": "self-hosting-gateways",
   "lifecycle": {

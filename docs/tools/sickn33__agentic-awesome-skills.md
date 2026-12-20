@@ -2,7 +2,7 @@
 
 # sickn33/agentic-awesome-skills
 
-> Agentic Awesome Skills is a library of 3,858+ installable skills for AI coding agents.
+> Agentic Awesome Skills is a library of 3,873+ installable skills for AI coding agents.
 
 [Repository](https://github.com/sickn33/agentic-awesome-skills) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 51,779 |
-| Star velocity | 60.4/day (history basis, 11d span) |
-| Health score | 80/100 |
+| Stars | 52,383 |
+| Star velocity | 105.7/day (history basis, 12d span) |
+| Health score | 89/100 |
 | Documentation | 76/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-01-14 |
-| Last push | 2026-12-19 (0 days ago) |
-| Analyzed README | 180,585 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-20 (0 days ago) |
+| Analyzed README | 183,474 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -40,7 +40,7 @@
 
 ### Billing & metering
 
-> light/shapers-mcp**: Source for shapers-x402.
+> ludditenoti-maker/nameio-plugin**: Source for nameio-ai-visibility.
 
 ### Usage analytics
 
@@ -60,7 +60,7 @@
 
 ### MCP support
 
-> se: V22.7.0.** AAS Core supports local catalog inspection, agent-owned selection, stack validation, and plan preview.
+> se: V22.8.0.** AAS Core supports local catalog inspection, agent-owned selection, stack validation, and plan preview.
 
 ### Security & isolation
 
@@ -123,8 +123,8 @@ Score **76/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 94.3 |
-| momentum | 50.3 |
+| popularity | 94.4 |
+| momentum | 88.1 |
 | maintenance | 100.0 |
 | documentation | 76.0 |
 | accessibility | 77.0 |

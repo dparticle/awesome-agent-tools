@@ -5,12 +5,12 @@
   "owner": "chandra447",
   "url": "https://github.com/chandra447/pi-hermes-memory",
   "description": "Hermes-style persistent memory and learning loop for Pi coding agent",
-  "homepage": "",
+  "homepage": "https://chandra447.github.io/pi-hermes-memory/",
   "stars": 554,
   "forks": 149,
-  "open_issues": 40,
+  "open_issues": 22,
   "language": "TypeScript",
-  "license": "MIT",
+  "license": "NOASSERTION",
   "topics": [
     "context-engineering",
     "harness",
@@ -19,66 +19,51 @@
     "pi"
   ],
   "created_at": "2026-04-23T12:03:56Z",
-  "updated_at": "2026-12-16T20:12:34Z",
-  "pushed_at": "2026-12-19T02:31:15Z",
+  "updated_at": "2026-12-20T05:45:52Z",
+  "pushed_at": "2026-12-20T09:09:36Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 239,
+  "age_days": 240,
   "days_since_push": 0,
   "health_score": 49,
   "health_components": {
     "popularity": 54.9,
-    "momentum": 0.5,
+    "momentum": 0.4,
     "maintenance": 100.0,
-    "documentation": 74.0,
-    "accessibility": 16.0
+    "documentation": 60.0,
+    "accessibility": 34.0
   },
   "tier": "notable",
   "momentum": {
     "stars_gained": 3,
-    "days_span": 5,
-    "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 2.32,
+    "days_span": 6,
+    "stars_per_day": 0.5,
+    "lifetime_stars_per_day": 2.31,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "chandra447/pi-hermes-memory",
-    "readme_chars": 48889,
+    "readme_chars": 4230,
     "capabilities": [
-      "auto-failover",
-      "multi-agent-orchestration",
-      "worktree-isolation",
-      "model-routing",
-      "session-persistence",
       "memory-context",
       "skills-plugins",
-      "mcp-support"
+      "agent-runtime"
     ],
     "capability_evidence": {
-      "auto-failover": "g outside the checkout is refused too — before anything is created, so no empty folder is left at the link's target.",
-      "multi-agent-orchestration": "kipped by content sniffing (first line must be a {\"type\":\"session\",...} header) and no longer surface as backfill errors; use this setting to also skip whole directories regardless of content, e.g.",
-      "worktree-isolation": "— the extension does not add that directory to Pi's skill paths.",
-      "model-routing": "ages matching the -oauth-adapter/-auth-adapter naming convention (including scoped packages, via their package.json pi.extensions manifest) are detected automatically.",
-      "session-persistence": "operators like OR still work when you need them.",
-      "memory-context": "n (production install for Pi).",
-      "skills-plugins": "killmanage tool for saving reusable procedures.",
-      "mcp-support": "hout extension-runtime access."
+      "memory-context": "",
+      "skills-plugins": "",
+      "agent-runtime": ""
     },
     "capability_hits": {
-      "auto-failover": 1,
-      "multi-agent-orchestration": 1,
-      "worktree-isolation": 3,
-      "model-routing": 1,
-      "session-persistence": 3,
-      "memory-context": 5,
-      "skills-plugins": 2,
-      "mcp-support": 2
+      "memory-context": 1,
+      "skills-plugins": 1,
+      "agent-runtime": 1
     },
     "friction": {
       "level": "high",
-      "score": 84,
+      "score": 66,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [],
@@ -87,20 +72,17 @@
         "npm install/build"
       ],
       "config_signals": [
-        "config.json/yaml/toml",
-        "OAuth login flow",
-        "database dependency",
-        "database migration"
+        "database dependency"
       ],
       "friendliness_signals": [],
       "platforms": [
-        "Linux",
-        "Web"
+        "Windows",
+        "Linux"
       ],
-      "note_en": "Involved setup. needs git clone (build from source), npm install/build; configure config.json/yaml/toml, OAuth login flow",
-      "note_zh": "配置较重。需要 git clone (build from source)、npm install/build；需配置 config.json/yaml/toml、OAuth login flow"
+      "note_en": "Involved setup. needs git clone (build from source), npm install/build; configure database dependency",
+      "note_zh": "配置较重。需要 git clone (build from source)、npm install/build；需配置 database dependency"
     },
-    "doc_score": 74,
+    "doc_score": 60,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -111,30 +93,21 @@
       "has contribution guidance",
       "mentions licensing",
       "documents changes",
-      "publishes a roadmap",
       "reports benchmarks",
-      "explains architecture",
-      "long, detailed README"
+      "explains architecture"
     ],
     "agents": [],
-    "summary_en": "Persistent memory + session search + secret scanning for Pi",
+    "summary_en": "Persistent memory, session search and reusable skills for the Pi coding agent",
     "summary_zh": "",
     "install_hint": "npm install",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 1,
-      "signals": [
-        "has an index/catalogue section"
-      ],
-      "external_link_ratio": 0.082
+      "signals": [],
+      "external_link_ratio": 4.728
     },
-    "highlights": [
-      "session-start.persistence-sync and session-start.load",
-      "Search guidance: The memory policy tells the agent when to search failures instead of injecting them by default",
-      "🛡️ Secret scanning — API keys and tokens are blocked from being saved",
-      "OR every 15 tool calls — catches complex tasks that involve many reads/edits/bash calls"
-    ],
+    "highlights": [],
     "summary_zh_native": "",
     "highlights_zh": [],
     "chinese_readme": ""
@@ -144,84 +117,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-19T10:04:28+00:00",
+  "fetched_at": "2026-12-20T10:10:40+00:00",
   "categories": [
-    "desktop-ui-2",
-    "failover",
-    "sessions-memory"
+    "memory-sessions",
+    "parallelism"
   ],
-  "primary_category": "sessions-memory",
+  "primary_category": "memory-sessions",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (8/8).",
-    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (8/8)。",
-    "superseded_by": "HKUDS/DeepTutor",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "chandra447/pi-hermes-memory",
-      "challenger": "hkuds/deeptutor",
-      "incumbent_name": "chandra447/pi-hermes-memory",
-      "challenger_name": "HKUDS/DeepTutor",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "auto-failover",
-        "mcp-support",
-        "memory-context",
-        "model-routing",
-        "multi-agent-orchestration",
-        "session-persistence",
-        "skills-plugins",
-        "worktree-isolation"
-      ],
-      "star_ratio": 123.128,
-      "momentum_ratio": 259.0,
-      "setup_delta": -27,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (8/8)",
-        "123.13x the stars (68,213 vs 554)",
-        "259.00x the star velocity (155.4/day vs 0.6/day)",
-        "no harder to set up (57 vs 84 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "auto-failover",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-agent-orchestration",
-          "session-persistence",
-          "skills-plugins",
-          "worktree-isolation"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "auto-failover",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-account-switching",
-          "multi-agent-orchestration",
-          "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
-          "team-collaboration",
-          "usage-analytics",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 49,
-        "challenger_health": 89,
-        "incumbent_setup_score": 84,
-        "challenger_setup_score": 57
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

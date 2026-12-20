@@ -6,9 +6,9 @@
   "url": "https://github.com/Tencent/LoopForge",
   "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
   "homepage": "https://loopforge.cn",
-  "stars": 6933,
-  "forks": 985,
-  "open_issues": 684,
+  "stars": 6964,
+  "forks": 991,
+  "open_issues": 687,
   "language": "Go",
   "license": "NOASSERTION",
   "topics": [
@@ -34,27 +34,27 @@
     "workflow-engine"
   ],
   "created_at": "2026-07-28T03:51:01Z",
-  "updated_at": "2026-12-19T09:06:25Z",
-  "pushed_at": "2026-12-18T12:07:43Z",
+  "updated_at": "2026-12-20T09:16:48Z",
+  "pushed_at": "2026-12-20T09:57:02Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 144,
+  "age_days": 145,
   "days_since_push": 0,
   "health_score": 66,
   "health_components": {
-    "popularity": 76.8,
-    "momentum": 34.2,
+    "popularity": 76.9,
+    "momentum": 32.8,
     "maintenance": 100.0,
     "documentation": 71.0,
     "accessibility": 45.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 205,
-    "days_span": 5,
-    "stars_per_day": 41.0,
-    "lifetime_stars_per_day": 48.15,
+    "stars_gained": 236,
+    "days_span": 6,
+    "stars_per_day": 39.33,
+    "lifetime_stars_per_day": 48.03,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -176,10 +176,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-19T10:03:31+00:00",
+  "fetched_at": "2026-12-20T10:09:40+00:00",
   "categories": [
     "billing-2",
-    "desktop-ui-2",
+    "desktop-ui",
     "self-hosting-gateways"
   ],
   "primary_category": "self-hosting-gateways",
@@ -210,14 +210,14 @@
         "usage-analytics",
         "worktree-isolation"
       ],
-      "star_ratio": 13.693,
-      "momentum_ratio": 4.151,
+      "star_ratio": 13.661,
+      "momentum_ratio": 4.45,
       "setup_delta": -23,
-      "dominance": 0.977,
+      "dominance": 0.986,
       "reasons": [
         "covers 100% of capabilities (10/10)",
-        "13.69x the stars (94,935 vs 6,933)",
-        "4.15x the star velocity (170.2/day vs 41.0/day)",
+        "13.66x the stars (95,134 vs 6,964)",
+        "4.45x the star velocity (175.0/day vs 39.3/day)",
         "no harder to set up (32 vs 55 friction)"
       ],
       "reasons_zh": [],

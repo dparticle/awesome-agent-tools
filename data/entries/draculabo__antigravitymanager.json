@@ -6,9 +6,9 @@
   "url": "https://github.com/Draculabo/AntigravityManager",
   "description": "Antigravity Manager is a desktop application for managing the Google accounts used by Antigravity clients (including Classic, Antigravity IDE and agy CLI). View model quota in real time, switch client accounts seamlessly, and connect AI coding tools like Claude Code, Codex and OpenCode through a high-performance local API gateway.",
   "homepage": "",
-  "stars": 2711,
+  "stars": 2714,
   "forks": 316,
-  "open_issues": 26,
+  "open_issues": 22,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -24,33 +24,33 @@
     "gemini-pro"
   ],
   "created_at": "2025-11-29T15:50:32Z",
-  "updated_at": "2026-12-19T02:10:02Z",
-  "pushed_at": "2026-12-16T02:07:59Z",
+  "updated_at": "2026-12-20T09:52:13Z",
+  "pushed_at": "2026-12-20T08:58:50Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 384,
-  "days_since_push": 3,
+  "age_days": 385,
+  "days_since_push": 0,
   "health_score": 55,
   "health_components": {
     "popularity": 68.7,
-    "momentum": 3.2,
+    "momentum": 3.1,
     "maintenance": 100.0,
     "documentation": 61.0,
     "accessibility": 43.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 19,
-    "days_span": 5,
-    "stars_per_day": 3.8,
-    "lifetime_stars_per_day": 7.06,
+    "stars_gained": 22,
+    "days_span": 6,
+    "stars_per_day": 3.67,
+    "lifetime_stars_per_day": 7.05,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "Draculabo/AntigravityManager",
-    "readme_chars": 20123,
+    "readme_chars": 20318,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -136,7 +136,7 @@
       "signals": [
         "link-directory table of contents"
       ],
-      "external_link_ratio": 0.149
+      "external_link_ratio": 0.148
     },
     "highlights": [
       "Choose your client on the API Proxy page, select an available model and review the settings before applying them.",
@@ -158,23 +158,24 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-19T10:04:03+00:00",
+  "fetched_at": "2026-12-20T10:10:13+00:00",
   "categories": [
     "billing",
-    "desktop-ui"
+    "desktop-ui",
+    "failover"
   ],
   "primary_category": "billing",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by jlcodes99/cockpit-tools: covers 100% of capabilities (7/7).",
-    "note_zh": "已被 jlcodes99/cockpit-tools 取代：covers 100% of capabilities (7/7)。",
-    "superseded_by": "jlcodes99/cockpit-tools",
+    "note_en": "Superseded by Ebony-Vinyl/dsh-our-free-model: covers 100% of capabilities (7/7).",
+    "note_zh": "已被 Ebony-Vinyl/dsh-our-free-model 取代：covers 100% of capabilities (7/7)。",
+    "superseded_by": "Ebony-Vinyl/dsh-our-free-model",
     "challenger": "",
     "supersede": {
       "incumbent": "draculabo/antigravitymanager",
-      "challenger": "jlcodes99/cockpit-tools",
+      "challenger": "ebony-vinyl/dsh-our-free-model",
       "incumbent_name": "Draculabo/AntigravityManager",
-      "challenger_name": "jlcodes99/cockpit-tools",
+      "challenger_name": "Ebony-Vinyl/dsh-our-free-model",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -188,15 +189,15 @@
         "notifications",
         "quota-management"
       ],
-      "star_ratio": 8.127,
-      "momentum_ratio": 23.895,
-      "setup_delta": -25,
+      "star_ratio": 36.896,
+      "momentum_ratio": 317.267,
+      "setup_delta": -49,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "8.13x the stars (22,031 vs 2,711)",
-        "23.89x the star velocity (90.8/day vs 3.8/day)",
-        "no harder to set up (32 vs 57 friction)"
+        "36.90x the stars (100,136 vs 2,714)",
+        "317.27x the star velocity (1164.4/day vs 3.7/day)",
+        "no harder to set up (8 vs 57 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -212,27 +213,23 @@
         "challenger_capabilities": [
           "api-gateway",
           "auto-failover",
-          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
-          "mcp-support",
           "model-routing",
           "multi-account-switching",
           "multi-agent-orchestration",
           "notifications",
-          "parallel-execution",
           "provider-aggregation",
           "quota-management",
-          "security-isolation",
-          "session-persistence",
+          "self-hosted",
+          "skills-plugins",
           "usage-analytics",
-          "voice-input",
           "worktree-isolation"
         ],
         "incumbent_health": 55,
-        "challenger_health": 81,
+        "challenger_health": 94,
         "incumbent_setup_score": 57,
-        "challenger_setup_score": 32
+        "challenger_setup_score": 8
       }
     }
   }

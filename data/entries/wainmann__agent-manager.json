@@ -6,9 +6,9 @@
   "url": "https://github.com/wainmann/agent-manager",
   "description": "Terminal session manager and multiplexer for AI coding agents. Run Claude Code, Codex, OpenCode, Gemini CLI and more side by side on your existing subscriptions. Agents can hand work to each other, with live status, git worktrees and diff review in one tmux TUI.",
   "homepage": "https://agent-manager.dev",
-  "stars": 739,
+  "stars": 742,
   "forks": 100,
-  "open_issues": 188,
+  "open_issues": 193,
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [
@@ -34,34 +34,36 @@
     "tui"
   ],
   "created_at": "2026-07-15T16:27:33Z",
-  "updated_at": "2026-12-17T11:55:21Z",
-  "pushed_at": "2026-12-19T09:49:44Z",
+  "updated_at": "2026-12-20T03:06:16Z",
+  "pushed_at": "2026-12-20T09:54:10Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 156,
+  "age_days": 157,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
     "popularity": 57.4,
     "momentum": 3.9,
     "maintenance": 100.0,
-    "documentation": 52.0,
+    "documentation": 53.0,
     "accessibility": 90.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 739,
-    "days_span": 156,
-    "stars_per_day": 4.74,
-    "lifetime_stars_per_day": 4.74,
+    "stars_gained": 742,
+    "days_span": 157,
+    "stars_per_day": 4.73,
+    "lifetime_stars_per_day": 4.73,
     "basis": "lifetime",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "wainmann/agent-manager",
-    "readme_chars": 16243,
+    "readme_chars": 18635,
     "capabilities": [
+      "multi-account-switching",
+      "multi-agent-orchestration",
       "worktree-isolation",
       "agent-runtime",
       "mcp-support",
@@ -69,14 +71,18 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "worktree-isolation": ", list density, mouse, review layout, desktop notifications, editor, keybindings)",
+      "multi-account-switching": "is advisory and blocks nothing.",
+      "multi-agent-orchestration": "ompt, a focused session, spawn --saved, send --saved, or createsession.",
+      "worktree-isolation": "· Usage · Keys · Diff review · Configuration · Docs site",
       "agent-runtime": "The fastest developer workflow for every AI coding agent.",
       "mcp-support": "own persistent tmux session.",
       "notifications": "art a session on an empty context: same name, group, directory and tool, fresh conversation",
       "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Cursor"
     },
     "capability_hits": {
-      "worktree-isolation": 2,
+      "multi-account-switching": 1,
+      "multi-agent-orchestration": 1,
+      "worktree-isolation": 3,
       "agent-runtime": 2,
       "mcp-support": 2,
       "notifications": 1,
@@ -109,7 +115,7 @@
       "note_en": "Turnkey. install via Homebrew install, scoop install; configure environment variables, sign-in required",
       "note_zh": "开箱即用。可通过 Homebrew install、scoop install 安装；需配置 environment variables、sign-in required"
     },
-    "doc_score": 52,
+    "doc_score": 53,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -136,11 +142,16 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.493
+      "external_link_ratio": 0.483
     },
     "highlights": [],
     "summary_zh_native": "Claude Code、Codex、OpenCode、Grok、Gemini CLI、Antigravity CLI、Pi、Command Code、Hermes Agent、Muse Code、Oh My Pi 和 Cursor CLI 可以并排运行。每个工具都运行在自己的持久 tmux 会话中。",
-    "highlights_zh": [],
+    "highlights_zh": [
+      "共享任务列表。 智能体通过 agent-manager task 创建、认领和完成任务。任务可以依赖其他任务，并且只能由一个智能体认领。",
+      "共用同一个检出目录。 agent-manager reserve 会登记智能体即将编辑的文件，并报告与其他智能体登记的冲突。它仅供参考，不会阻止任何编辑。参见 File reservations。",
+      "交接任务。 spawn 启动另一个智能体 处理它自己的任务。send 会把消息排队，等对方空闲后再输入，因此不会落在审批提示上。",
+      "等待结果。 wait 在对方停止工作、需要回答或等待超时时返回。"
+    ],
     "chinese_readme": "README.zh-CN.md"
   },
   "discovery": {
@@ -148,16 +159,77 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-19T10:04:22+00:00",
+  "fetched_at": "2026-12-20T10:10:34+00:00",
   "categories": [
-    "isolation"
+    "isolation-parallelism",
+    "parallelism"
   ],
-  "primary_category": "isolation",
+  "primary_category": "isolation-parallelism",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by chen9965/shift: covers 100% of capabilities (7/7).",
+    "note_zh": "已被 chen9965/shift 取代：covers 100% of capabilities (7/7)。",
+    "superseded_by": "chen9965/shift",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "wainmann/agent-manager",
+      "challenger": "chen9965/shift",
+      "incumbent_name": "wainmann/agent-manager",
+      "challenger_name": "chen9965/shift",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "mcp-support",
+        "multi-account-switching",
+        "multi-agent-orchestration",
+        "notifications",
+        "worktree-isolation"
+      ],
+      "star_ratio": 1.305,
+      "momentum_ratio": 10.772,
+      "setup_delta": 8,
+      "dominance": 0.771,
+      "reasons": [
+        "covers 100% of capabilities (7/7)",
+        "1.30x the stars (968 vs 742)",
+        "10.77x the star velocity (51.0/day vs 4.7/day)",
+        "slightly heavier setup (+8 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "multi-account-switching",
+          "multi-agent-orchestration",
+          "notifications",
+          "worktree-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "auto-failover",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "multi-account-switching",
+          "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 56,
+        "challenger_health": 69,
+        "incumbent_setup_score": 10,
+        "challenger_setup_score": 18
+      }
+    }
   }
 }

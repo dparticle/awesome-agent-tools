@@ -7,8 +7,8 @@
   "description": "A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to extend Claude Code, Claude Desktop, Agent SDK and OpenClaw",
   "homepage": "https://www.buildwithclaude.com",
   "stars": 3876,
-  "forks": 913,
-  "open_issues": 8,
+  "forks": 922,
+  "open_issues": 18,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -31,12 +31,12 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 512,
-  "days_since_push": 0,
+  "age_days": 513,
+  "days_since_push": 1,
   "health_score": 57,
   "health_components": {
     "popularity": 71.8,
-    "momentum": 2.0,
+    "momentum": 1.7,
     "maintenance": 100.0,
     "documentation": 63.0,
     "accessibility": 50.0
@@ -44,9 +44,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 12,
-    "days_span": 5,
-    "stars_per_day": 2.4,
-    "lifetime_stars_per_day": 7.57,
+    "days_span": 6,
+    "stars_per_day": 2.0,
+    "lifetime_stars_per_day": 7.56,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -136,11 +136,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-19T10:03:59+00:00",
+  "fetched_at": "2026-12-20T10:10:09+00:00",
   "categories": [
-    "desktop-ui-2"
+    "parallelism"
   ],
-  "primary_category": "desktop-ui-2",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).",
@@ -163,14 +163,14 @@
         "notifications",
         "skills-plugins"
       ],
-      "star_ratio": 13.359,
-      "momentum_ratio": 25.15,
+      "star_ratio": 13.515,
+      "momentum_ratio": 52.835,
       "setup_delta": -27,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "13.36x the stars (51,779 vs 3,876)",
-        "25.15x the star velocity (60.4/day vs 2.4/day)",
+        "13.51x the stars (52,383 vs 3,876)",
+        "52.84x the star velocity (105.7/day vs 2.0/day)",
         "no harder to set up (23 vs 50 friction)"
       ],
       "reasons_zh": [],
@@ -200,7 +200,7 @@
           "usage-analytics"
         ],
         "incumbent_health": 57,
-        "challenger_health": 80,
+        "challenger_health": 89,
         "incumbent_setup_score": 50,
         "challenger_setup_score": 23
       }

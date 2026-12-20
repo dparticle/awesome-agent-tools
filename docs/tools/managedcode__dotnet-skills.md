@@ -13,16 +13,16 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 535 |
-| Star velocity | 0.4/day (history basis, 5d span) |
+| Star velocity | 0.3/day (history basis, 6d span) |
 | Health score | 56/100 |
 | Documentation | 64/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
-| Language | C# |
+| Language | Python |
 | Created | 2026-03-15 |
-| Last push | 2026-12-17 (2 days ago) |
-| Analyzed README | 32,440 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-20 (0 days ago) |
+| Analyzed README | 33,506 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [data-goblin/power-bi-agentic-development](https://github.com/data-goblin/power-bi-agentic-development)** — Superseded by data-goblin/power-bi-agentic-development: covers 100% of capabilities (6/6).
 

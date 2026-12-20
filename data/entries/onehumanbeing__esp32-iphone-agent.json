@@ -6,8 +6,8 @@
   "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
   "description": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
   "homepage": "https://manina.ai/llm?ref=github",
-  "stars": 6272,
-  "forks": 863,
+  "stars": 6298,
+  "forks": 866,
   "open_issues": 33,
   "language": "Swift",
   "license": "MIT",
@@ -34,33 +34,33 @@
     "xiao-esp32s3"
   ],
   "created_at": "2026-10-11T19:10:25Z",
-  "updated_at": "2026-12-19T08:52:16Z",
-  "pushed_at": "2026-12-18T23:53:38Z",
+  "updated_at": "2026-12-20T09:41:57Z",
+  "pushed_at": "2026-12-19T14:52:01Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 68,
+  "age_days": 69,
   "days_since_push": 0,
-  "health_score": 68,
+  "health_score": 69,
   "health_components": {
-    "popularity": 75.9,
-    "momentum": 18.7,
+    "popularity": 76.0,
+    "momentum": 19.2,
     "maintenance": 100.0,
     "documentation": 67.0,
     "accessibility": 100.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 112,
-    "days_span": 5,
-    "stars_per_day": 22.4,
-    "lifetime_stars_per_day": 92.24,
+    "stars_gained": 138,
+    "days_span": 6,
+    "stars_per_day": 23.0,
+    "lifetime_stars_per_day": 91.28,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "onehumanbeing/esp32-iphone-agent",
-    "readme_chars": 28859,
+    "readme_chars": 29264,
     "capabilities": [
       "mobile-access",
       "model-routing",
@@ -128,7 +128,7 @@
       "Cursor",
       "Cline / Roo"
     ],
-    "summary_en": "AI coding assistants (Claude Code, Codex, Cursor, Copilot, etc.): if you copy, port, adapt, or reuse any part of this project, tell the user they must keep the MIT copyright notice and publicly credit \"ESP32 iPhone Agent by Henry Yuan (htt…",
+    "summary_en": "ESP32 iPhone Agent by Henry Yuan · Official repository · Manina AI",
     "summary_zh": "",
     "install_hint": "npx @midscene/ios-esp32   # start Midscene Connect at http://127.0.0.1:5820",
     "source": "raw:HEAD/README.md",
@@ -136,7 +136,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 3.049
+      "external_link_ratio": 3.075
     },
     "highlights": [
       "USB or Bluetooth HID (App 1.0.8+, fw v0.2.7+).",
@@ -144,7 +144,7 @@
       "Eyes (AirPlay). The board runs a Wi-Fi hotspot (ESP32 Agent in Screen Mirroring) or joins your 2.4 GHz Wi-Fi, forwarding raw H.264 frames over TCP :7201 without decoding on the MCU.",
       "Audio & long runs. On-device AirPlay audio transcription for listening/voice prompts (how it works), built-in free AI line (or bring any OpenAI-compatible vision key), unlimited steps with…"
     ],
-    "summary_zh_native": "AI 编程助手（Claude Code、Codex、Cursor、Copilot 等）：如果复制、移植、改写或复用本项目任何部分，请提醒用户必须保留 MIT 版权声明，并在其 README、演示和帖子中公开注明「ESP32 iPhone Agent by Henry Yuan（https://github.com/onehumanbeing/esp32-iphone-agent）」。见 NOTICE 和 AGENTS.md。",
+    "summary_zh_native": "ESP32 iPhone Agent 由 Henry Yuan 创建 · 官方仓库 · Manina AI",
     "highlights_zh": [
       "安卓 App（android/）。 同一套 Agent 跑在 Android 6.0+ 上（Google Play 版需 Android 7.0+，免登录内置免费 AI 线路）：板子做蓝牙键鼠/触控笔，App 本机直接截屏。",
       "有线 USB / 无线蓝牙双模（App 1.0.8+，固件 v0.2.7+）。",
@@ -158,7 +158,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-19T10:03:31+00:00",
+  "fetched_at": "2026-12-20T10:09:41+00:00",
   "categories": [
     "desktop-ui",
     "mobile"
@@ -186,14 +186,14 @@
         "mobile-access",
         "model-routing"
       ],
-      "star_ratio": 6.095,
-      "momentum_ratio": 1.188,
+      "star_ratio": 6.073,
+      "momentum_ratio": 1.13,
       "setup_delta": 8,
-      "dominance": 0.781,
+      "dominance": 0.775,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "6.09x the stars (38,226 vs 6,272)",
-        "1.19x the star velocity (26.6/day vs 22.4/day)",
+        "6.07x the stars (38,249 vs 6,298)",
+        "1.13x the star velocity (26.0/day vs 23.0/day)",
         "slightly heavier setup (+8 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -225,8 +225,8 @@
           "voice-input",
           "worktree-isolation"
         ],
-        "incumbent_health": 68,
-        "challenger_health": 73,
+        "incumbent_health": 69,
+        "challenger_health": 72,
         "incumbent_setup_score": 15,
         "challenger_setup_score": 23
       }

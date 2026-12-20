@@ -27,20 +27,20 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1923,
-  "days_since_push": 7,
-  "health_score": 48,
+  "age_days": 1924,
+  "days_since_push": 8,
+  "health_score": 47,
   "health_components": {
     "popularity": 50.2,
     "momentum": 0.0,
-    "maintenance": 100.0,
+    "maintenance": 92.0,
     "documentation": 62.0,
     "accessibility": 35.0
   },
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 5,
+    "days_span": 6,
     "stars_per_day": 0.0,
     "lifetime_stars_per_day": 0.17,
     "basis": "history",
@@ -148,13 +148,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-19T10:04:42+00:00",
+  "fetched_at": "2026-12-20T10:10:57+00:00",
   "categories": [
-    "isolation",
-    "mobile",
-    "parallelism"
+    "isolation-parallelism",
+    "self-hosting-gateways"
   ],
-  "primary_category": "mobile",
+  "primary_category": "isolation-parallelism",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by greenfield-inc/Pane: covers 100% of capabilities (7/7).",
@@ -179,14 +178,14 @@
         "team-collaboration",
         "worktree-isolation"
       ],
-      "star_ratio": 2.287,
-      "momentum_ratio": 44.0,
+      "star_ratio": 2.293,
+      "momentum_ratio": 43.4,
       "setup_delta": -36,
-      "dominance": 0.938,
+      "dominance": 0.939,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "2.29x the stars (741 vs 324)",
-        "44.00x the star velocity (2.2/day vs 0.0/day)",
+        "2.29x the stars (743 vs 324)",
+        "43.40x the star velocity (2.2/day vs 0.0/day)",
         "no harder to set up (29 vs 65 friction)"
       ],
       "reasons_zh": [],
@@ -216,7 +215,7 @@
           "voice-input",
           "worktree-isolation"
         ],
-        "incumbent_health": 48,
+        "incumbent_health": 47,
         "challenger_health": 56,
         "incumbent_setup_score": 65,
         "challenger_setup_score": 29

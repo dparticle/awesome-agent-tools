@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 32,822 |
-| Star velocity | 97.2/day (history basis, 5d span) |
+| Stars | 32,914 |
+| Star velocity | 96.3/day (history basis, 6d span) |
 | Health score | 84/100 |
 | Documentation | 71/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-08-11 |
-| Last push | 2026-12-19 (0 days ago) |
-| Analyzed README | 37,341 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-20 (0 days ago) |
+| Analyzed README | 37,817 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -57,6 +57,8 @@
 > MCP header values in plaintext (a key a bot set from a secret card is kept
 
 ### Self-hostable
+
+> a reminder, a stock update triggers review and approval creates one callback task.
 
 ### GUI / desktop app
 
@@ -110,7 +112,7 @@ Score **71/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 90.3 |
-| momentum | 81.0 |
+| momentum | 80.3 |
 | maintenance | 100.0 |
 | documentation | 71.0 |
 | accessibility | 66.0 |
