@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 326 |
-| Star velocity | 0.5/day (history basis, 6d span) |
+| Star velocity | 0.4/day (history basis, 5d span) |
 | Health score | 51/100 |
 | Documentation | 55/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-07-05 |
-| Last push | 2026-12-20 (0 days ago) |
-| Analyzed README | 29,098 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-21 (0 days ago) |
+| Analyzed README | 28,579 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,7 +32,7 @@
 
 ### Multi-agent orchestration
 
-> ### skillsmp — 在 160 万份 SKILL.md 里搜技能
+> 目录、缺失链接、重复副本（含 Codex 侧副本和遮住全局版本的项目副本）、断链、错误目标、缺 SKILL.md 和名字不一致，并给出修复命令；--scan 可一次扫整个项目目录。
 
 ### Workspace isolation
 
@@ -93,7 +93,7 @@ Score **55/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 50.3 |
-| momentum | 0.4 |
+| momentum | 0.3 |
 | maintenance | 100.0 |
 | documentation | 55.0 |
 | accessibility | 64.0 |

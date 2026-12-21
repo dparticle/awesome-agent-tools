@@ -2,7 +2,7 @@
 
 # mnemon-dev/mnemon
 
-> LLM agents forget everything between sessions.
+> Mnemon helps agents remember decisions across sessions, find the conversation behind a decision and follow how it changed.
 
 [Repository](https://github.com/mnemon-dev/mnemon) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 799 |
-| Star velocity | 3.8/day (history basis, 6d span) |
+| Stars | 801 |
+| Star velocity | 4.2/day (history basis, 5d span) |
 | Health score | 52/100 |
-| Documentation | 66/100 |
+| Documentation | 65/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Go |
 | Created | 2026-02-20 |
-| Last push | 2026-12-16 (3 days ago) |
-| Analyzed README | 30,181 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-20 (0 days ago) |
+| Analyzed README | 29,821 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -36,13 +36,21 @@
 
 ### Memory & context
 
-> so this target is user-global
+> ate constantly, skill files cost nearly nothing to write, but memory is a private asset that grows with the user.
 
 ### Skills & plugins
 
 > e extensions; MiniMax Code and Nanobot integrate via skill files; NanoClaw integrates
 
 ### MCP support
+
+### Self-hostable
+
+> and resolve results to their source text brew install --cask mnemon-dev/tap/mnemon-index
+
+### GUI / desktop app
+
+> loyment for Docker, Compose, Ollama embedding, and release setup.
 
 ### Cross-agent support
 
@@ -65,7 +73,7 @@
 
 ## Documentation quality
 
-Score **66/100**, based on these detected signals:
+Score **65/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -84,9 +92,9 @@ Score **66/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 58.1 |
-| momentum | 3.2 |
+| momentum | 3.5 |
 | maintenance | 100.0 |
-| documentation | 66.0 |
+| documentation | 65.0 |
 | accessibility | 36.0 |
 
 ---

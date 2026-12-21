@@ -6,9 +6,9 @@
   "url": "https://github.com/callstack/agent-device",
   "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, wearables, and desktop apps on devices and simulators, locally or in the cloud.",
   "homepage": "https://agent-device.dev",
-  "stars": 5817,
-  "forks": 470,
-  "open_issues": 190,
+  "stars": 5834,
+  "forks": 473,
+  "open_issues": 186,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -31,26 +31,26 @@
     "xcuitest"
   ],
   "created_at": "2026-01-30T18:41:54Z",
-  "updated_at": "2026-12-20T09:08:09Z",
-  "pushed_at": "2026-12-20T09:53:01Z",
+  "updated_at": "2026-12-21T10:33:39Z",
+  "pushed_at": "2026-12-21T11:43:02Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 323,
+  "age_days": 324,
   "days_since_push": 0,
-  "health_score": 65,
+  "health_score": 64,
   "health_components": {
     "popularity": 75.3,
-    "momentum": 12.2,
+    "momentum": 9.5,
     "maintenance": 100.0,
     "documentation": 60.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 88,
-    "days_span": 6,
-    "stars_per_day": 14.67,
+    "stars_gained": 57,
+    "days_span": 5,
+    "stars_per_day": 11.4,
     "lifetime_stars_per_day": 18.01,
     "basis": "history",
     "is_fast_riser": true
@@ -162,7 +162,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:10:06+00:00",
+  "fetched_at": "2026-12-21T11:50:23+00:00",
   "categories": [
     "desktop-ui",
     "isolation-parallelism",
@@ -195,14 +195,14 @@
         "remote-control",
         "worktree-isolation"
       ],
-      "star_ratio": 4.895,
-      "momentum_ratio": 4.817,
+      "star_ratio": 4.893,
+      "momentum_ratio": 5.719,
       "setup_delta": 0,
-      "dominance": 0.995,
+      "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (9/9)",
-        "4.90x the stars (28,476 vs 5,817)",
-        "4.82x the star velocity (70.7/day vs 14.7/day)",
+        "4.89x the stars (28,548 vs 5,834)",
+        "5.72x the star velocity (65.2/day vs 11.4/day)",
         "no harder to set up (24 vs 24 friction)"
       ],
       "reasons_zh": [],
@@ -232,8 +232,8 @@
           "voice-input",
           "worktree-isolation"
         ],
-        "incumbent_health": 65,
-        "challenger_health": 77,
+        "incumbent_health": 64,
+        "challenger_health": 76,
         "incumbent_setup_score": 24,
         "challenger_setup_score": 24
       }

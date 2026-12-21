@@ -6,9 +6,9 @@
   "url": "https://github.com/ruvnet/metaharness",
   "description": "🛠️ The meta-harness for AI agents — scaffold your own focused, branded agent harness with its own npx CLI, MCP server, memory, learning loop, and witness-signed releases. Works with Claude Code, Codex, pi.dev, Hermes, OpenClaw, and RVM (hardware-isolated sandbox).",
   "homepage": "https://ruv.io",
-  "stars": 786,
+  "stars": 788,
   "forks": 105,
-  "open_issues": 248,
+  "open_issues": 250,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,17 +34,17 @@
     "sandboxing"
   ],
   "created_at": "2026-06-13T18:29:11Z",
-  "updated_at": "2026-12-20T02:26:54Z",
-  "pushed_at": "2026-12-20T09:35:46Z",
+  "updated_at": "2026-12-21T05:51:39Z",
+  "pushed_at": "2026-12-21T10:23:53Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 189,
+  "age_days": 190,
   "days_since_push": 0,
   "health_score": 52,
   "health_components": {
     "popularity": 57.9,
-    "momentum": 0.6,
+    "momentum": 0.7,
     "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 42.0
@@ -52,9 +52,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 4,
-    "days_span": 6,
-    "stars_per_day": 0.67,
-    "lifetime_stars_per_day": 4.16,
+    "days_span": 5,
+    "stars_per_day": 0.8,
+    "lifetime_stars_per_day": 4.15,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -160,7 +160,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:10:32+00:00",
+  "fetched_at": "2026-12-21T11:50:45+00:00",
   "categories": [
     "desktop-ui",
     "parallelism",
@@ -190,14 +190,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 413.954,
-      "momentum_ratio": 622.134,
+      "star_ratio": 413.692,
+      "momentum_ratio": 549.0,
       "setup_delta": -1,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "413.95x the stars (325,368 vs 786)",
-        "622.13x the star velocity (416.8/day vs 0.7/day)",
+        "413.69x the stars (325,989 vs 788)",
+        "549.00x the star velocity (439.2/day vs 0.8/day)",
         "no harder to set up (57 vs 58 friction)"
       ],
       "reasons_zh": [],

@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 33,499 |
-| Star velocity | 1248.8/day (history basis, 6d span) |
-| Health score | 86/100 |
-| Documentation | 62/100 |
+| Stars | 34,741 |
+| Star velocity | 1042.0/day (history basis, 5d span) |
+| Health score | 87/100 |
+| Documentation | 63/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | GPL-3.0 |
 | Language | Rust |
 | Created | 2026-12-02 |
-| Last push | 2026-12-14 (5 days ago) |
-| Analyzed README | 23,315 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-21 (0 days ago) |
+| Analyzed README | 27,010 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -55,7 +55,7 @@
 
 ## Documentation quality
 
-Score **62/100**, based on these detected signals:
+Score **63/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -73,10 +73,10 @@ Score **62/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 90.5 |
+| popularity | 90.8 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 62.0 |
+| documentation | 63.0 |
 | accessibility | 60.0 |
 
 ---

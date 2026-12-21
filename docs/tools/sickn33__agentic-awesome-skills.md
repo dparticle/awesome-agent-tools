@@ -2,7 +2,7 @@
 
 # sickn33/agentic-awesome-skills
 
-> Agentic Awesome Skills is a library of 3,873+ installable skills for AI coding agents.
+> Agentic Awesome Skills is a library of 3,882+ installable skills for AI coding agents.
 
 [Repository](https://github.com/sickn33/agentic-awesome-skills) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 52,383 |
-| Star velocity | 105.7/day (history basis, 12d span) |
-| Health score | 89/100 |
+| Stars | 53,169 |
+| Star velocity | 315.0/day (history basis, 5d span) |
+| Health score | 92/100 |
 | Documentation | 76/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-01-14 |
-| Last push | 2026-12-20 (0 days ago) |
-| Analyzed README | 183,474 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-21 (0 days ago) |
+| Analyzed README | 185,528 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -60,7 +60,7 @@
 
 ### MCP support
 
-> se: V22.8.0.** AAS Core supports local catalog inspection, agent-owned selection, stack validation, and plan preview.
+> se: V22.9.0.** AAS Core supports local catalog inspection, agent-owned selection, stack validation, and plan preview.
 
 ### Security & isolation
 
@@ -123,8 +123,8 @@ Score **76/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 94.4 |
-| momentum | 88.1 |
+| popularity | 94.5 |
+| momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 76.0 |
 | accessibility | 77.0 |

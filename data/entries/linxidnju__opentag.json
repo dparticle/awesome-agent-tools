@@ -33,23 +33,23 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 176,
-  "days_since_push": 163,
+  "age_days": 177,
+  "days_since_push": 164,
   "health_score": 41,
   "health_components": {
     "popularity": 53.1,
-    "momentum": 2.1,
+    "momentum": 0.0,
     "maintenance": 55.0,
     "documentation": 53.0,
     "accessibility": 55.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 450,
-    "days_span": 176,
-    "stars_per_day": 2.56,
-    "lifetime_stars_per_day": 2.56,
-    "basis": "lifetime",
+    "stars_gained": 0,
+    "days_span": 5,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 2.54,
+    "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
@@ -134,16 +134,73 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:10:47+00:00",
+  "fetched_at": "2026-12-21T11:50:58+00:00",
   "categories": [
-    "security"
+    "self-hosting-gateways"
   ],
-  "primary_category": "security",
+  "primary_category": "self-hosting-gateways",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "rohitg00/agentmemory",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "linxidnju/opentag",
+      "challenger": "rohitg00/agentmemory",
+      "incumbent_name": "linxidnju/OpenTag",
+      "challenger_name": "rohitg00/agentmemory",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "mcp-support",
+        "security-isolation"
+      ],
+      "star_ratio": 68.973,
+      "momentum_ratio": 328.0,
+      "setup_delta": -4,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "68.97x the stars (31,038 vs 450)",
+        "328.00x the star velocity (16.4/day vs 0.0/day)",
+        "no harder to set up (41 vs 45 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "security-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "team-collaboration"
+        ],
+        "incumbent_health": 41,
+        "challenger_health": 67,
+        "incumbent_setup_score": 45,
+        "challenger_setup_score": 41
+      }
+    }
   }
 }

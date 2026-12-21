@@ -6,9 +6,9 @@
   "url": "https://github.com/EL4CTEO/fast-anything",
   "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
   "homepage": "https://fastanything.com",
-  "stars": 7991,
-  "forks": 637,
-  "open_issues": 6,
+  "stars": 8118,
+  "forks": 649,
+  "open_issues": 2,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -34,27 +34,27 @@
     "typescript"
   ],
   "created_at": "2026-11-21T14:40:27Z",
-  "updated_at": "2026-12-20T10:07:24Z",
-  "pushed_at": "2026-12-19T00:08:31Z",
+  "updated_at": "2026-12-21T11:36:00Z",
+  "pushed_at": "2026-12-21T00:30:13Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 28,
-  "days_since_push": 1,
-  "health_score": 71,
+  "age_days": 29,
+  "days_since_push": 0,
+  "health_score": 75,
   "health_components": {
-    "popularity": 78.1,
-    "momentum": 58.2,
+    "popularity": 78.2,
+    "momentum": 74.8,
     "maintenance": 100.0,
     "documentation": 49.0,
     "accessibility": 61.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 419,
-    "days_span": 6,
-    "stars_per_day": 69.83,
-    "lifetime_stars_per_day": 285.39,
+    "stars_gained": 449,
+    "days_span": 5,
+    "stars_per_day": 89.8,
+    "lifetime_stars_per_day": 279.93,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -125,7 +125,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:09:38+00:00",
+  "fetched_at": "2026-12-21T11:49:58+00:00",
   "categories": [
     "self-hosting-gateways"
   ],

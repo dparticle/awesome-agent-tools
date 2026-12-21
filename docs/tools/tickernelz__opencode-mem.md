@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,954 |
-| Star velocity | 1.7/day (history basis, 6d span) |
+| Stars | 1,960 |
+| Star velocity | 3.0/day (history basis, 5d span) |
 | Health score | 55/100 |
-| Documentation | 69/100 |
+| Documentation | 64/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-01-10 |
-| Last push | 2026-12-16 (3 days ago) |
-| Analyzed README | 69,574 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-21 (0 days ago) |
+| Analyzed README | 34,879 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -30,25 +30,15 @@
 
 > ed to 8 KiB UTF-8, with at most eight 64-byte tags.
 
-### Multi-agent orchestration
-
-> tured in the current session are excluded, and an optional age cutoff in days.
-
 ### Parallel execution
 
 > s with a stale WAL index, after verifying a copy of the main database.
-
-### Model / provider routing
-
-> d, confirm the provider name with opencode providers list and configure that provider in opencode first.
 
 ### Session persistence
 
 > fall back to adding the bounded draft.
 
 ### Memory & context
-
-> authored user turn so recall stays
 
 ### Skills & plugins
 
@@ -66,27 +56,19 @@
 
 > r a manual API: OpenAI Chat Completions, OpenAI Responses, Anthropic, MiniMax.
 
-### Notifications
-
-> and an optional age cutoff in days.
-
-### Cross-agent support
-
-> Mentions Claude Code, Copilot, OpenCode
-
 ## Setup reality check
 
-- **Difficulty:** 🔴 Involved (friction score 60/100)
+- **Difficulty:** 🟡 Some setup (friction score 54/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 
-**Configuration required:** environment variables, API key configuration, config file, OAuth login flow, database dependency, database migration
+**Configuration required:** API key configuration, config file, database dependency, database migration
 
-*Involved setup. configure environment variables, API key configuration*
+*Some setup. configure API key configuration, config file*
 
 ## Documentation quality
 
-Score **69/100**, based on these detected signals:
+Score **64/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -94,7 +76,6 @@ Score **69/100**, based on these detected signals:
 - has a quick-start section
 - documents installation
 - documents configuration
-- has troubleshooting/FAQ
 - has contribution guidance
 - mentions licensing
 - explains architecture
@@ -105,10 +86,10 @@ Score **69/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 65.8 |
-| momentum | 1.4 |
+| momentum | 2.5 |
 | maintenance | 100.0 |
-| documentation | 69.0 |
-| accessibility | 40.0 |
+| documentation | 64.0 |
+| accessibility | 46.0 |
 
 ---
 

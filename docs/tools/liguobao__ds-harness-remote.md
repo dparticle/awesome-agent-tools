@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 4,902 |
-| Star velocity | 44.2/day (history basis, 6d span) |
-| Health score | 69/100 |
+| Stars | 4,939 |
+| Star velocity | 40.2/day (history basis, 5d span) |
+| Health score | 68/100 |
 | Documentation | 67/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-08-14 |
-| Last push | 2026-12-20 (0 days ago) |
-| Analyzed README | 22,629 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-21 (0 days ago) |
+| Analyzed README | 22,757 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,7 +32,7 @@
 
 ### Remote control
 
-> while preserving messages and tool status.
+> ith compact mode only shorten tool details.
 
 ### Mobile access
 
@@ -99,8 +99,8 @@ Score **67/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 73.8 |
-| momentum | 36.8 |
+| popularity | 73.9 |
+| momentum | 33.5 |
 | maintenance | 100.0 |
 | documentation | 67.0 |
 | accessibility | 72.0 |

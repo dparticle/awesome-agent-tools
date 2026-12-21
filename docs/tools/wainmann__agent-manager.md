@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 742 |
-| Star velocity | 4.7/day (lifetime basis, 157d span) |
+| Stars | 743 |
+| Star velocity | 1.0/day (history basis, 5d span) |
 | Health score | 56/100 |
 | Documentation | 53/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | Apache-2.0 |
 | Language | Go |
 | Created | 2026-07-15 |
-| Last push | 2026-12-20 (0 days ago) |
+| Last push | 2026-12-21 (0 days ago) |
 | Analyzed README | 18,635 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [chen9965/shift](https://github.com/chen9965/shift)** — Superseded by chen9965/shift: covers 100% of capabilities (7/7).
@@ -87,7 +87,7 @@ Score **53/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 57.4 |
-| momentum | 3.9 |
+| momentum | 0.8 |
 | maintenance | 100.0 |
 | documentation | 53.0 |
 | accessibility | 90.0 |

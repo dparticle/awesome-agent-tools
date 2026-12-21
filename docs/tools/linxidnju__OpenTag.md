@@ -13,16 +13,18 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 450 |
-| Star velocity | 2.6/day (lifetime basis, 176d span) |
+| Star velocity | 0.0/day (history basis, 5d span) |
 | Health score | 41/100 |
 | Documentation | 53/100 |
 | Tier | 👀 Watchlist |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | NOASSERTION |
 | Language | JavaScript |
 | Created | 2026-06-27 |
-| Last push | 2026-07-10 (163 days ago) |
+| Last push | 2026-07-10 (164 days ago) |
 | Analyzed README | 7,017 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory)** — Superseded by rohitg00/agentmemory: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -74,7 +76,7 @@ Score **53/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 53.1 |
-| momentum | 2.1 |
+| momentum | 0.0 |
 | maintenance | 55.0 |
 | documentation | 53.0 |
 | accessibility | 55.0 |

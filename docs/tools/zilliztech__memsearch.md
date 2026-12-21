@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 3,088 |
-| Star velocity | 6.0/day (history basis, 6d span) |
+| Stars | 3,093 |
+| Star velocity | 4.6/day (history basis, 5d span) |
 | Health score | 57/100 |
 | Documentation | 69/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Python |
 | Created | 2026-02-09 |
-| Last push | 2026-12-18 (1 days ago) |
+| Last push | 2026-12-18 (3 days ago) |
 | Analyzed README | 32,220 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (7/7).
@@ -90,7 +90,7 @@ Score **69/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 69.8 |
-| momentum | 5.0 |
+| momentum | 3.8 |
 | maintenance | 100.0 |
 | documentation | 69.0 |
 | accessibility | 45.0 |

@@ -6,8 +6,8 @@
   "url": "https://github.com/johannesjo/parallel-code",
   "description": "Run Claude Code, Codex, Copilot and other agent CLIs in parallel worktrees, then check what each one did before you merge.",
   "homepage": "https://parallelcode.app",
-  "stars": 1131,
-  "forks": 155,
+  "stars": 1137,
+  "forks": 156,
   "open_issues": 54,
   "language": "TypeScript",
   "license": "MIT",
@@ -24,27 +24,27 @@
     "terminal"
   ],
   "created_at": "2026-02-18T09:53:27Z",
-  "updated_at": "2026-12-20T06:25:23Z",
-  "pushed_at": "2026-12-19T18:47:07Z",
+  "updated_at": "2026-12-21T10:15:34Z",
+  "pushed_at": "2026-12-20T21:28:26Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 305,
+  "age_days": 306,
   "days_since_push": 0,
-  "health_score": 55,
+  "health_score": 56,
   "health_components": {
     "popularity": 61.1,
-    "momentum": 1.0,
+    "momentum": 1.8,
     "maintenance": 100.0,
     "documentation": 57.0,
     "accessibility": 75.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 7,
-    "days_span": 6,
-    "stars_per_day": 1.17,
-    "lifetime_stars_per_day": 3.71,
+    "stars_gained": 11,
+    "days_span": 5,
+    "stars_per_day": 2.2,
+    "lifetime_stars_per_day": 3.72,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -149,7 +149,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:10:25+00:00",
+  "fetched_at": "2026-12-21T11:50:39+00:00",
   "categories": [
     "desktop-ui",
     "mobile",
@@ -180,14 +180,14 @@
         "remote-control",
         "worktree-isolation"
       ],
-      "star_ratio": 2.433,
-      "momentum_ratio": 7.547,
+      "star_ratio": 2.43,
+      "momentum_ratio": 4.545,
       "setup_delta": -24,
-      "dominance": 0.952,
+      "dominance": 0.94,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "2.43x the stars (2,752 vs 1,131)",
-        "7.55x the star velocity (8.8/day vs 1.2/day)",
+        "2.43x the stars (2,763 vs 1,137)",
+        "4.55x the star velocity (10.0/day vs 2.2/day)",
         "no harder to set up (9 vs 33 friction)"
       ],
       "reasons_zh": [],
@@ -215,7 +215,7 @@
           "usage-analytics",
           "worktree-isolation"
         ],
-        "incumbent_health": 55,
+        "incumbent_health": 56,
         "challenger_health": 62,
         "incumbent_setup_score": 33,
         "challenger_setup_score": 9

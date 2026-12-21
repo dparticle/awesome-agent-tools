@@ -6,9 +6,9 @@
   "url": "https://github.com/open-kitty/spec-kitty",
   "description": "Open-source CLI for spec-driven development with AI coding agents. Keeps specs, plans, work packages, reviews and merge decisions in your Git repository and runs agents in parallel in isolated worktrees. Works with Claude Code, Codex, Cursor, Gemini, Copilot, Windsurf, OpenCode and more. The operational core of Open Kitty.",
   "homepage": "https://open-kitty.github.io/spec-kitty/",
-  "stars": 1790,
+  "stars": 1791,
   "forks": 212,
-  "open_issues": 742,
+  "open_issues": 748,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "windsurf"
   ],
   "created_at": "2025-10-09T12:29:47Z",
-  "updated_at": "2026-12-20T09:58:24Z",
-  "pushed_at": "2026-12-20T10:05:49Z",
+  "updated_at": "2026-12-21T01:54:37Z",
+  "pushed_at": "2026-12-21T11:45:00Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 436,
+  "age_days": 437,
   "days_since_push": 0,
   "health_score": 59,
   "health_components": {
@@ -51,10 +51,10 @@
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1790,
-    "days_span": 436,
-    "stars_per_day": 4.11,
-    "lifetime_stars_per_day": 4.11,
+    "stars_gained": 1791,
+    "days_span": 437,
+    "stars_per_day": 4.1,
+    "lifetime_stars_per_day": 4.1,
     "basis": "lifetime",
     "is_fast_riser": false
   },
@@ -152,7 +152,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:10:17+00:00",
+  "fetched_at": "2026-12-21T11:50:31+00:00",
   "categories": [
     "isolation-parallelism",
     "parallelism"

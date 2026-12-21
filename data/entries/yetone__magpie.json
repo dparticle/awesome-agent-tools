@@ -6,9 +6,9 @@
   "url": "https://github.com/yetone/magpie",
   "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
   "homepage": "https://usemagpie.ai",
-  "stars": 50602,
-  "forks": 4799,
-  "open_issues": 7332,
+  "stars": 50944,
+  "forks": 4836,
+  "open_issues": 7405,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -29,12 +29,12 @@
     "windows"
   ],
   "created_at": "2026-09-23T16:22:35Z",
-  "updated_at": "2026-12-20T10:09:00Z",
-  "pushed_at": "2026-12-20T10:01:36Z",
+  "updated_at": "2026-12-21T11:49:06Z",
+  "pushed_at": "2026-12-21T10:31:29Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 87,
+  "age_days": 88,
   "days_since_push": 0,
   "health_score": 92,
   "health_components": {
@@ -46,10 +46,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1893,
-    "days_span": 6,
-    "stars_per_day": 315.5,
-    "lifetime_stars_per_day": 581.63,
+    "stars_gained": 1483,
+    "days_span": 5,
+    "stars_per_day": 296.6,
+    "lifetime_stars_per_day": 578.91,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -157,9 +157,9 @@
     "summary_zh_native": "Claude Code 用你的 ChatGPT Pro，Codex 用你的 Claude Max，Claude Desktop 用你的 GLM Coding Plan。",
     "highlights_zh": [
       "任何模型都能联网搜索：不能搜索的模型由 magpie 代为搜索，用能搜索的 provider 或搜索 API（Tavily、Brave、Exa、Firecrawl、You.com、DeepSeek、Ollama、火山引擎豆包搜索、腾讯云元宝搜索、TinyFish、Jina、Context.dev、Keenable、SearXNG），按你拖好的顺序调用，每个都能单独关闭而不删除…",
+      "买过的套餐汇成一池：你登录着的 Claude、ChatGPT、Copilot、Gemini、Grok 订阅，按 key 卖的 Coding Plan（GLM、Kimi Code、火山方舟、百炼、阶跃星辰），按量付费的 key 和本地模型。",
       "GitHub Copilot、Gemini（Code Assist）、Antigravity（经你自己的 agy CLI）、Grok（SuperGrok） 等等",
-      "WSL：在 Windows 上，WSL 发行版里的 Agent 一样能配置，会话也一样统计。",
-      "买过的套餐汇成一池：你登录着的 Claude、ChatGPT、Copilot、Gemini、Grok 订阅，按 key 卖的 Coding Plan（GLM、Kimi Code、火山方舟、百炼、阶跃星辰），按量付费的 key 和本地模型。"
+      "WSL：在 Windows 上，WSL 发行版里的 Agent 一样能配置，会话也一样统计。"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -168,7 +168,7 @@
     "seed_reason": "One place for every agent's model; pools accounts and reroutes models.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-20T10:09:22+00:00",
+  "fetched_at": "2026-12-21T11:49:46+00:00",
   "categories": [
     "billing",
     "desktop-ui"

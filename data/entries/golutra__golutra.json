@@ -6,7 +6,7 @@
   "url": "https://github.com/golutra/golutra",
   "description": "Multi-agent AI orchestration platform for automation, workflows, and developer tools. Golutra transforms Codex, Claude Code, and OpenClaw into a unified agent system with parallel execution, task orchestration, long-running workflows, and AI productivity workspace.",
   "homepage": "https://www.golutra.com",
-  "stars": 3892,
+  "stars": 3891,
   "forks": 439,
   "open_issues": 47,
   "language": "Rust",
@@ -34,27 +34,27 @@
     "workflows"
   ],
   "created_at": "2026-02-15T11:49:39Z",
-  "updated_at": "2026-12-19T11:09:56Z",
-  "pushed_at": "2026-11-19T11:42:19Z",
+  "updated_at": "2026-12-21T08:20:46Z",
+  "pushed_at": "2026-12-20T15:31:57Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 307,
-  "days_since_push": 30,
-  "health_score": 54,
+  "age_days": 309,
+  "days_since_push": 0,
+  "health_score": 55,
   "health_components": {
     "popularity": 71.8,
-    "momentum": 0.4,
-    "maintenance": 92.0,
+    "momentum": 0.3,
+    "maintenance": 100.0,
     "documentation": 29.0,
     "accessibility": 86.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
-    "days_span": 6,
-    "stars_per_day": 0.5,
-    "lifetime_stars_per_day": 12.68,
+    "stars_gained": 2,
+    "days_span": 5,
+    "stars_per_day": 0.4,
+    "lifetime_stars_per_day": 12.59,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -160,11 +160,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:10:09+00:00",
+  "fetched_at": "2026-12-21T11:50:25+00:00",
   "categories": [
     "memory-sessions",
-    "mobile",
-    "security"
+    "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {
@@ -193,14 +192,14 @@
         "remote-control",
         "session-persistence"
       ],
-      "star_ratio": 70.577,
-      "momentum_ratio": 1066.74,
+      "star_ratio": 70.691,
+      "momentum_ratio": 1332.65,
       "setup_delta": -7,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (9/9)",
-        "70.58x the stars (274,686 vs 3,892)",
-        "1066.74x the star velocity (533.4/day vs 0.5/day)",
+        "70.69x the stars (275,059 vs 3,891)",
+        "1332.65x the star velocity (533.1/day vs 0.4/day)",
         "no harder to set up (15 vs 22 friction)"
       ],
       "reasons_zh": [],
@@ -229,7 +228,7 @@
           "session-persistence",
           "skills-plugins"
         ],
-        "incumbent_health": 54,
+        "incumbent_health": 55,
         "challenger_health": 93,
         "incumbent_setup_score": 22,
         "challenger_setup_score": 15

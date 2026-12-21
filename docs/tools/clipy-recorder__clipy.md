@@ -12,16 +12,16 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 4,307 |
-| Star velocity | 82.5/day (history basis, 6d span) |
-| Health score | 76/100 |
+| Stars | 4,661 |
+| Star velocity | 134.0/day (history basis, 5d span) |
+| Health score | 84/100 |
 | Documentation | 64/100 |
-| Tier | ✅ Recommended |
+| Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-11-22 |
-| Last push | 2026-12-10 (9 days ago) |
+| Last push | 2026-12-10 (10 days ago) |
 | Analyzed README | 28,796 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -85,8 +85,8 @@ Score **64/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 72.7 |
-| momentum | 68.8 |
+| popularity | 73.4 |
+| momentum | 100.0 |
 | maintenance | 92.0 |
 | documentation | 64.0 |
 | accessibility | 86.0 |

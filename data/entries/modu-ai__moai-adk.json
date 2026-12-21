@@ -6,9 +6,9 @@
   "url": "https://github.com/modu-ai/moai-adk",
   "description": "Agentic development kit for Claude Code — one moai skill runs plan → implement → verify → independent review → land. NeXT-Flow card ledger, parallel lanes in git worktrees, safety hooks, Claude×GLM. Single Rust binary for macOS, Linux and Windows.",
   "homepage": "https://adk.mo.ai.kr",
-  "stars": 1281,
-  "forks": 223,
-  "open_issues": 4,
+  "stars": 1282,
+  "forks": 225,
+  "open_issues": 5,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -34,17 +34,17 @@
     "workflow-automation"
   ],
   "created_at": "2025-09-16T13:07:11Z",
-  "updated_at": "2026-12-19T15:38:30Z",
-  "pushed_at": "2026-12-20T08:32:13Z",
+  "updated_at": "2026-12-21T00:22:12Z",
+  "pushed_at": "2026-12-21T10:01:41Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 459,
+  "age_days": 460,
   "days_since_push": 0,
   "health_score": 59,
   "health_components": {
     "popularity": 62.2,
-    "momentum": 0.7,
+    "momentum": 0.8,
     "maintenance": 100.0,
     "documentation": 60.0,
     "accessibility": 100.0
@@ -52,8 +52,8 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 5,
-    "days_span": 6,
-    "stars_per_day": 0.83,
+    "days_span": 5,
+    "stars_per_day": 1.0,
     "lifetime_stars_per_day": 2.79,
     "basis": "history",
     "is_fast_riser": false
@@ -133,8 +133,8 @@
     "summary_zh_native": "English · 한국어 · 日本語 · 中文",
     "highlights_zh": [
       "版本号形式：4. . （HeadVer）；同一周的发行版从 .0 开始编号",
-      "宿主：Claude Code，以及通过同一个启动器使用的 z.ai GLM",
       "就 NeXT-Flow 本身而言，GitHub 只用于发布。",
+      "宿主：Claude Code，以及通过同一个启动器使用的 z.ai GLM",
       "上一世代：Go 版 moai 3.x，以 v3.* 发行标签提供"
     ],
     "chinese_readme": "README.zh.md"
@@ -144,7 +144,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:10:23+00:00",
+  "fetched_at": "2026-12-21T11:50:37+00:00",
   "categories": [
     "isolation-parallelism"
   ],

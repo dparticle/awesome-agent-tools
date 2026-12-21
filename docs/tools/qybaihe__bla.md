@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 9,019 |
-| Star velocity | 28.3/day (history basis, 6d span) |
+| Stars | 9,058 |
+| Star velocity | 28.0/day (history basis, 5d span) |
 | Health score | 69/100 |
 | Documentation | 81/100 |
 | Tier | ✅ Recommended |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-10-25 |
-| Last push | 2026-12-19 (0 days ago) |
+| Last push | 2026-12-20 (0 days ago) |
 | Analyzed README | 37,450 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -49,7 +49,7 @@
 - **Difficulty:** 🟢 Easy (friction score 35/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `npx -y bla-agents@3.10.16 harden . --dry-run`
+- **Quickest install:** `npx -y bla-agents@3.10.17 harden . --dry-run`
 
 **Signals that make it easy:** npx one-liner
 
@@ -83,7 +83,7 @@ Score **81/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 79.1 |
-| momentum | 23.6 |
+| momentum | 23.3 |
 | maintenance | 100.0 |
 | documentation | 81.0 |
 | accessibility | 65.0 |

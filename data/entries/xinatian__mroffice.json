@@ -6,8 +6,8 @@
   "url": "https://github.com/XinaTian/MROffice",
   "description": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases, calendar. Copilot edits real Word, Excel and PowerPoint files; MCP for Claude, ChatGPT, Codex.",
   "homepage": "https://mr-note.com",
-  "stars": 4403,
-  "forks": 206,
+  "stars": 4407,
+  "forks": 209,
   "open_issues": 2,
   "language": "TypeScript",
   "license": "AGPL-3.0",
@@ -34,27 +34,27 @@
     "xlsx"
   ],
   "created_at": "2026-11-10T17:54:07Z",
-  "updated_at": "2026-12-20T08:08:22Z",
-  "pushed_at": "2026-12-12T22:50:01Z",
+  "updated_at": "2026-12-21T08:58:39Z",
+  "pushed_at": "2026-12-20T16:27:28Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 39,
-  "days_since_push": 7,
-  "health_score": 79,
+  "age_days": 40,
+  "days_since_push": 0,
+  "health_score": 78,
   "health_components": {
     "popularity": 72.9,
-    "momentum": 94.1,
+    "momentum": 91.8,
     "maintenance": 100.0,
     "documentation": 44.0,
     "accessibility": 72.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 4403,
-    "days_span": 39,
-    "stars_per_day": 112.9,
-    "lifetime_stars_per_day": 112.9,
+    "stars_gained": 4407,
+    "days_span": 40,
+    "stars_per_day": 110.17,
+    "lifetime_stars_per_day": 110.17,
     "basis": "lifetime",
     "is_fast_riser": true
   },
@@ -146,77 +146,16 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:09:43+00:00",
+  "fetched_at": "2026-12-21T11:50:03+00:00",
   "categories": [
     "self-hosting-gateways"
   ],
   "primary_category": "self-hosting-gateways",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "cheaper-inference/OmniRoute",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "xinatian/mroffice",
-      "challenger": "cheaper-inference/omniroute",
-      "incumbent_name": "XinaTian/MROffice",
-      "challenger_name": "cheaper-inference/OmniRoute",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "cross-agent-support",
-        "gui-desktop",
-        "mcp-support",
-        "memory-context",
-        "self-hosted"
-      ],
-      "star_ratio": 21.607,
-      "momentum_ratio": 1.55,
-      "setup_delta": -4,
-      "dominance": 0.854,
-      "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "21.61x the stars (95,134 vs 4,403)",
-        "1.55x the star velocity (175.0/day vs 112.9/day)",
-        "no harder to set up (32 vs 36 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "self-hosted"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "quota-management",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "usage-analytics",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 79,
-        "challenger_health": 93,
-        "incumbent_setup_score": 36,
-        "challenger_setup_score": 32
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

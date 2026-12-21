@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 6,978 |
-| Star velocity | 211.4/day (lifetime basis, 33d span) |
+| Stars | 7,057 |
+| Star velocity | 207.6/day (lifetime basis, 34d span) |
 | Health score | 84/100 |
 | Documentation | 57/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-11-16 |
-| Last push | 2026-12-20 (0 days ago) |
-| Analyzed README | 25,538 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-21 (0 days ago) |
+| Analyzed README | 26,382 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -38,9 +38,13 @@
 
 > ），顶部可选显示当前项目与 Git 分支栏（Beta）。
 
+### Remote control
+
+> lugins/registry.json 提交收录申请。
+
 ### Multi-agent orchestration
 
-> 随 Antigravity 一起加载，不再误报「已升级」（#547）
+> 外部子智能体修改文件时面板显示 (+0 -0) 的问题，改为从本地会话记录还原真实增删行数与改动差异；无法获取行数时显示操作类型，不再误报 (+0 -0)
 
 ### Workspace isolation
 
@@ -111,7 +115,7 @@ Score **57/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 76.9 |
+| popularity | 77.0 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 57.0 |

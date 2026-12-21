@@ -6,8 +6,8 @@
   "url": "https://github.com/Loongphy/codex-auth",
   "description": "A CLI tool to switch and manage Codex accounts",
   "homepage": "",
-  "stars": 2934,
-  "forks": 173,
+  "stars": 2938,
+  "forks": 172,
   "open_issues": 15,
   "language": "Zig",
   "license": "MIT",
@@ -16,17 +16,17 @@
     "zig"
   ],
   "created_at": "2026-02-10T06:53:56Z",
-  "updated_at": "2026-12-19T19:59:25Z",
+  "updated_at": "2026-12-21T10:39:21Z",
   "pushed_at": "2026-12-03T01:34:39Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 313,
-  "days_since_push": 17,
+  "age_days": 314,
+  "days_since_push": 18,
   "health_score": 55,
   "health_components": {
-    "popularity": 69.3,
-    "momentum": 1.9,
+    "popularity": 69.4,
+    "momentum": 2.3,
     "maintenance": 92.0,
     "documentation": 38.0,
     "accessibility": 87.0
@@ -34,9 +34,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 14,
-    "days_span": 6,
-    "stars_per_day": 2.33,
-    "lifetime_stars_per_day": 9.37,
+    "days_span": 5,
+    "stars_per_day": 2.8,
+    "lifetime_stars_per_day": 9.36,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -112,7 +112,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:10:12+00:00",
+  "fetched_at": "2026-12-21T11:50:28+00:00",
   "categories": [
     "billing"
   ],

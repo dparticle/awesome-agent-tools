@@ -20,21 +20,21 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 407,
-  "days_since_push": 46,
+  "age_days": 408,
+  "days_since_push": 47,
   "health_score": 48,
   "health_components": {
     "popularity": 59.6,
-    "momentum": 0.4,
+    "momentum": 0.3,
     "maintenance": 78.0,
     "documentation": 32.0,
     "accessibility": 90.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
-    "days_span": 6,
-    "stars_per_day": 0.5,
+    "stars_gained": 2,
+    "days_span": 5,
+    "stars_per_day": 0.4,
     "lifetime_stars_per_day": 2.35,
     "basis": "history",
     "is_fast_riser": false
@@ -112,7 +112,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:10:29+00:00",
+  "fetched_at": "2026-12-21T11:50:42+00:00",
   "categories": [
     "parallelism"
   ],

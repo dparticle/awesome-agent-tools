@@ -6,9 +6,9 @@
   "url": "https://github.com/openfilm/openfilm",
   "description": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
   "homepage": "https://openfilm.dev",
-  "stars": 10959,
-  "forks": 1134,
-  "open_issues": 31,
+  "stars": 11025,
+  "forks": 1138,
+  "open_issues": 34,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -22,33 +22,33 @@
     "video-editor"
   ],
   "created_at": "2026-10-04T09:29:07Z",
-  "updated_at": "2026-12-20T10:03:36Z",
-  "pushed_at": "2026-12-18T11:46:40Z",
+  "updated_at": "2026-12-21T11:45:06Z",
+  "pushed_at": "2026-12-21T10:14:07Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 77,
-  "days_since_push": 1,
-  "health_score": 68,
+  "age_days": 78,
+  "days_since_push": 0,
+  "health_score": 70,
   "health_components": {
     "popularity": 80.8,
-    "momentum": 25.4,
+    "momentum": 34.0,
     "maintenance": 100.0,
-    "documentation": 44.0,
+    "documentation": 47.0,
     "accessibility": 100.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 183,
-    "days_span": 6,
-    "stars_per_day": 30.5,
-    "lifetime_stars_per_day": 142.32,
+    "stars_gained": 204,
+    "days_span": 5,
+    "stars_per_day": 40.8,
+    "lifetime_stars_per_day": 141.35,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "openfilm/openfilm",
-    "readme_chars": 8442,
+    "readme_chars": 8117,
     "capabilities": [
       "skills-plugins",
       "agent-runtime",
@@ -56,41 +56,39 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "skills-plugins": "",
-      "agent-runtime": "lt-in OpenFilm agent, or connect Claude Code or Codex under Settings → Agents.",
-      "gui-desktop": "An open source AI video agent.",
+      "skills-plugins": "d ffmpeg), then ask for a film:",
+      "agent-runtime": "",
+      "gui-desktop": "",
       "cross-agent-support": "Mentions Claude Code, Codex"
     },
     "capability_hits": {
       "skills-plugins": 1,
-      "agent-runtime": 1,
-      "gui-desktop": 2,
+      "agent-runtime": 3,
+      "gui-desktop": 1,
       "cross-agent-support": 2
     },
     "friction": {
       "level": "turnkey",
-      "score": 15,
+      "score": 9,
       "out_of_the_box": true,
       "non_programmer_friendly": true,
       "easy_signals": [
         "npx one-liner"
       ],
       "hard_signals": [],
-      "config_signals": [
-        "sign-in required"
-      ],
+      "config_signals": [],
       "friendliness_signals": [
         "GUI application"
       ],
       "platforms": [
+        "macOS",
         "Windows",
-        "Linux",
         "Web"
       ],
-      "note_en": "Turnkey. install via npx one-liner; configure sign-in required; GUI application",
-      "note_zh": "开箱即用。可通过 npx one-liner 安装；需配置 sign-in required；GUI application"
+      "note_en": "Turnkey. install via npx one-liner; GUI application",
+      "note_zh": "开箱即用。可通过 npx one-liner 安装；GUI application"
     },
-    "doc_score": 44,
+    "doc_score": 47,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -98,13 +96,14 @@
       "documents installation",
       "has contribution guidance",
       "mentions licensing",
-      "has a Chinese translation"
+      "has a Chinese translation",
+      "reports benchmarks"
     ],
     "agents": [
       "Claude Code",
       "Codex"
     ],
-    "summary_en": "Give OpenFilm a few clips and tell it what you want to keep.",
+    "summary_en": "OpenFilm turns any coding agent into a video agent, with editors to change anything it makes.",
     "summary_zh": "",
     "install_hint": "npx skills add openfilm/openfilm",
     "source": "raw:HEAD/README.md",
@@ -112,17 +111,17 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.066
+      "external_link_ratio": 0.493
     },
     "highlights": [
-      "Cut lets you trim and reorder clips across tracks, adjust speed and fades, edit titles and captions, mix"
+      "Canvas: a board for planning, with notes, images, clips and voices side by side."
     ],
-    "summary_zh_native": "把几段素材交给 OpenFilm，告诉它想留下哪些瞬间。智能体剪出第一版后，你可以指着画面说哪里要改，也可以自己动手。",
+    "summary_zh_native": "OpenFilm 让任何编程智能体都能做视频，再配上编辑器，它做出的一切你都能改。",
     "highlights_zh": [
-      "剪辑支持多轨修剪和排序、变速、淡入淡出、标题和字幕编辑、混音与调色。",
-      "切到 Studio 精剪。 在侧栏顶部切换，让最后一个镜头正好落在鼓点上，或单独改一句字幕。项目、时间线和对话都保留着。切回 Chat 就能接着看刚才改好的版本。",
-      "在 Chat 里开始。 新建项目，把视频拖进输入框，发出上面这句话。也可以只发素材。",
-      "画布可以把笔记、参考图、视频和声音放在一起排分镜。"
+      "智能体来做。 用 Claude Code、Codex、其他编程智能体，或桌面版自带的智能体。它找素材、音乐和配音，写好每个镜头再剪到一起，你在旁边看着片子成形。",
+      "调色：用示波器、色轮和曲线给每个片段调色，支持相机 Log 素材和 .cube LUT。",
+      "剪辑：完整的时间线，放片段、文字、字幕、配音和声音。",
+      "指着说。 一个片段、某一刻、时间线上的一段、画面里的一块、一句字幕、画布上的一张卡片。指给它，说你想怎么改，智能体就知道你说的是哪里。"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -131,7 +130,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:09:35+00:00",
+  "fetched_at": "2026-12-21T11:49:56+00:00",
   "categories": [
     "desktop-ui",
     "parallelism"

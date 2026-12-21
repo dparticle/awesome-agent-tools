@@ -2,7 +2,7 @@
 
 # openfilm/openfilm
 
-> Give OpenFilm a few clips and tell it what you want to keep.
+> OpenFilm turns any coding agent into a video agent, with editors to change anything it makes.
 
 [Repository](https://github.com/openfilm/openfilm) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,29 +12,27 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 10,959 |
-| Star velocity | 30.5/day (history basis, 6d span) |
-| Health score | 68/100 |
-| Documentation | 44/100 |
+| Stars | 11,025 |
+| Star velocity | 40.8/day (history basis, 5d span) |
+| Health score | 70/100 |
+| Documentation | 47/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-10-04 |
-| Last push | 2026-12-18 (1 days ago) |
-| Analyzed README | 8,442 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-21 (0 days ago) |
+| Analyzed README | 8,117 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Skills & plugins
 
+> d ffmpeg), then ask for a film:
+
 ### Agent runtime
 
-> lt-in OpenFilm agent, or connect Claude Code or Codex under Settings → Agents.
-
 ### GUI / desktop app
-
-> An open source AI video agent.
 
 ### Cross-agent support
 
@@ -42,20 +40,18 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 15/100)
+- **Difficulty:** 🟢 Turnkey (friction score 9/100)
 - **Out of the box:** yes
 - **Non-programmer friendly:** yes
 - **Quickest install:** `npx skills add openfilm/openfilm`
 
 **Signals that make it easy:** npx one-liner
 
-**Configuration required:** sign-in required
-
-*Turnkey. install via npx one-liner; configure sign-in required; GUI application*
+*Turnkey. install via npx one-liner; GUI application*
 
 ## Documentation quality
 
-Score **44/100**, based on these detected signals:
+Score **47/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -64,15 +60,16 @@ Score **44/100**, based on these detected signals:
 - has contribution guidance
 - mentions licensing
 - has a Chinese translation
+- reports benchmarks
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
 | popularity | 80.8 |
-| momentum | 25.4 |
+| momentum | 34.0 |
 | maintenance | 100.0 |
-| documentation | 44.0 |
+| documentation | 47.0 |
 | accessibility | 100.0 |
 
 ---

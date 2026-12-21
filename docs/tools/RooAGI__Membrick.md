@@ -12,17 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 586 |
-| Star velocity | 18.2/day (history basis, 6d span) |
-| Health score | 55/100 |
+| Stars | 594 |
+| Star velocity | 19.6/day (history basis, 5d span) |
+| Health score | 56/100 |
 | Documentation | 55/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-04-05 |
-| Last push | 2026-12-18 (1 days ago) |
+| Last push | 2026-12-18 (2 days ago) |
 | Analyzed README | 8,101 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory)** — Superseded by akitaonrails/ai-memory: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -73,8 +75,8 @@ Score **55/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 55.4 |
-| momentum | 15.1 |
+| popularity | 55.5 |
+| momentum | 16.3 |
 | maintenance | 100.0 |
 | documentation | 55.0 |
 | accessibility | 63.0 |

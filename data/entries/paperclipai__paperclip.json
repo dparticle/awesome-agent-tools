@@ -6,9 +6,9 @@
   "url": "https://github.com/paperclipai/paperclip",
   "description": "The open-source app everyone uses to manage agents at work",
   "homepage": "https://paperclip.ing",
-  "stars": 123185,
-  "forks": 20582,
-  "open_issues": 6947,
+  "stars": 123436,
+  "forks": 20612,
+  "open_issues": 6970,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "workflow-automation"
   ],
   "created_at": "2026-03-02T15:01:51Z",
-  "updated_at": "2026-12-20T09:53:52Z",
-  "pushed_at": "2026-12-20T10:05:28Z",
+  "updated_at": "2026-12-21T11:35:20Z",
+  "pushed_at": "2026-12-21T11:47:02Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 292,
+  "age_days": 293,
   "days_since_push": 0,
   "health_score": 89,
   "health_components": {
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1276,
-    "days_span": 6,
-    "stars_per_day": 212.67,
-    "lifetime_stars_per_day": 421.87,
+    "stars_gained": 1099,
+    "days_span": 5,
+    "stars_per_day": 219.8,
+    "lifetime_stars_per_day": 421.28,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -193,7 +193,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:09:49+00:00",
+  "fetched_at": "2026-12-21T11:50:07+00:00",
   "categories": [
     "mobile",
     "notifications",

@@ -31,8 +31,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 191,
-  "days_since_push": 98,
+  "age_days": 192,
+  "days_since_push": 99,
   "health_score": 40,
   "health_components": {
     "popularity": 55.4,
@@ -44,9 +44,9 @@
   "tier": "watchlist",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 62,
+    "days_span": 63,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 3.09,
+    "lifetime_stars_per_day": 3.08,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -133,7 +133,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:10:38+00:00",
+  "fetched_at": "2026-12-21T11:50:50+00:00",
   "categories": [
     "memory-sessions",
     "parallelism",

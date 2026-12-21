@@ -12,19 +12,23 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 568 |
-| Star velocity | 113.6/day (lifetime basis, 5d span) |
-| Health score | 77/100 |
+| Stars | 575 |
+| Star velocity | 16.4/day (history basis, 5d span) |
+| Health score | 58/100 |
 | Documentation | 71/100 |
-| Tier | ✅ Recommended |
+| Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Go |
 | Created | 2026-12-15 |
-| Last push | 2026-12-20 (0 days ago) |
-| Analyzed README | 42,834 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-21 (0 days ago) |
+| Analyzed README | 44,302 chars from `raw:HEAD/README.md` |
 
 ## What it solves
+
+### Automatic failover
+
+> D, approval box and result marks) plus model mark labels.
 
 ### Workspace isolation
 
@@ -93,8 +97,8 @@ Score **71/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 55.1 |
-| momentum | 94.7 |
+| popularity | 55.2 |
+| momentum | 13.7 |
 | maintenance | 100.0 |
 | documentation | 71.0 |
 | accessibility | 64.0 |

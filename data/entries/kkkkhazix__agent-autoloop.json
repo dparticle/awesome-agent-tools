@@ -6,8 +6,8 @@
   "url": "https://github.com/KKKKhazix/agent-autoloop",
   "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
   "homepage": "",
-  "stars": 7536,
-  "forks": 1373,
+  "stars": 7556,
+  "forks": 1372,
   "open_issues": 4,
   "language": "TypeScript",
   "license": "MIT",
@@ -25,27 +25,27 @@
     "workflow"
   ],
   "created_at": "2026-11-03T08:02:11Z",
-  "updated_at": "2026-12-20T09:45:16Z",
-  "pushed_at": "2026-12-20T02:10:56Z",
+  "updated_at": "2026-12-21T10:41:49Z",
+  "pushed_at": "2026-12-21T01:40:02Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 47,
+  "age_days": 48,
   "days_since_push": 0,
   "health_score": 63,
   "health_components": {
-    "popularity": 77.5,
-    "momentum": 17.5,
+    "popularity": 77.6,
+    "momentum": 16.2,
     "maintenance": 100.0,
     "documentation": 59.0,
     "accessibility": 66.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 126,
-    "days_span": 6,
-    "stars_per_day": 21.0,
-    "lifetime_stars_per_day": 160.34,
+    "stars_gained": 97,
+    "days_span": 5,
+    "stars_per_day": 19.4,
+    "lifetime_stars_per_day": 157.42,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -150,7 +150,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:09:39+00:00",
+  "fetched_at": "2026-12-21T11:50:00+00:00",
   "categories": [
     "billing"
   ],
@@ -179,14 +179,14 @@
         "session-persistence",
         "usage-analytics"
       ],
-      "star_ratio": 2.937,
-      "momentum_ratio": 4.405,
+      "star_ratio": 2.943,
+      "momentum_ratio": 4.804,
       "setup_delta": -2,
-      "dominance": 0.979,
+      "dominance": 0.991,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "2.94x the stars (22,132 vs 7,536)",
-        "4.40x the star velocity (92.5/day vs 21.0/day)",
+        "2.94x the stars (22,236 vs 7,556)",
+        "4.80x the star velocity (93.2/day vs 19.4/day)",
         "no harder to set up (32 vs 34 friction)"
       ],
       "reasons_zh": [],

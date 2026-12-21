@@ -6,8 +6,8 @@
   "url": "https://github.com/slopus/happy",
   "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
   "homepage": "https://happy.engineering/",
-  "stars": 25137,
-  "forks": 2181,
+  "stars": 25156,
+  "forks": 2180,
   "open_issues": 1151,
   "language": "Swift",
   "license": "MIT",
@@ -23,33 +23,33 @@
     "hacktoberfest"
   ],
   "created_at": "2025-07-18T05:53:18Z",
-  "updated_at": "2026-12-20T08:46:58Z",
-  "pushed_at": "2026-12-20T09:07:35Z",
+  "updated_at": "2026-12-21T08:55:06Z",
+  "pushed_at": "2026-12-21T11:36:59Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 520,
+  "age_days": 521,
   "days_since_push": 0,
   "health_score": 63,
   "health_components": {
     "popularity": 88.0,
-    "momentum": 8.6,
+    "momentum": 10.2,
     "maintenance": 100.0,
     "documentation": 29.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 62,
-    "days_span": 6,
-    "stars_per_day": 10.33,
-    "lifetime_stars_per_day": 48.34,
+    "stars_gained": 61,
+    "days_span": 5,
+    "stars_per_day": 12.2,
+    "lifetime_stars_per_day": 48.28,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "slopus/happy",
-    "readme_chars": 4713,
+    "readme_chars": 4789,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -126,12 +126,12 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.061
+      "external_link_ratio": 1.044
     },
     "highlights": [
       "End-to-end encrypted mobile app.",
-      "Natively multiplayer. Invite a colleague or a friend into the session.",
       "Reuse your subscriptions. Sign in with the Claude, Codex, and Grok",
+      "Natively multiplayer. Invite a colleague or a friend into the session.",
       "happy-android: native Kotlin/Jetpack Compose Android app"
     ],
     "summary_zh_native": "",
@@ -143,11 +143,10 @@
     "seed_reason": "Drive Claude Code / Codex from a phone with end-to-end encryption.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-20T10:09:21+00:00",
+  "fetched_at": "2026-12-21T11:49:45+00:00",
   "categories": [
     "mobile",
-    "notifications",
-    "security"
+    "notifications"
   ],
   "primary_category": "mobile",
   "lifecycle": {

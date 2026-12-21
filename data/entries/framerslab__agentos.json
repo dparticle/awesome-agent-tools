@@ -6,9 +6,9 @@
   "url": "https://github.com/framerslab/agentos",
   "description": "Open-source TypeScript AI agent framework. Agents with long-term cognitive memory, multi-agent orchestration, runtime tool forging, RAG, guardrails and voice, across 14 LLM providers through one API.",
   "homepage": "https://docs.agentos.sh",
-  "stars": 698,
-  "forks": 106,
-  "open_issues": 13,
+  "stars": 699,
+  "forks": 107,
+  "open_issues": 14,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,26 +34,26 @@
     "voice-ai"
   ],
   "created_at": "2025-10-28T04:35:14Z",
-  "updated_at": "2026-12-16T18:01:04Z",
-  "pushed_at": "2026-12-19T22:46:27Z",
+  "updated_at": "2026-12-21T08:09:16Z",
+  "pushed_at": "2026-12-20T10:41:17Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 418,
-  "days_since_push": 0,
+  "age_days": 419,
+  "days_since_push": 1,
   "health_score": 50,
   "health_components": {
     "popularity": 56.9,
-    "momentum": 0.3,
+    "momentum": 0.5,
     "maintenance": 100.0,
     "documentation": 67.0,
     "accessibility": 31.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
-    "days_span": 6,
-    "stars_per_day": 0.33,
+    "stars_gained": 3,
+    "days_span": 5,
+    "stars_per_day": 0.6,
     "lifetime_stars_per_day": 1.67,
     "basis": "history",
     "is_fast_riser": false
@@ -128,7 +128,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:10:35+00:00",
+  "fetched_at": "2026-12-21T11:50:48+00:00",
   "categories": [
     "memory-sessions"
   ],

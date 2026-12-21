@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 1,395 |
-| Star velocity | 5.1/day (lifetime basis, 272d span) |
+| Star velocity | 5.1/day (lifetime basis, 273d span) |
 | Health score | 50/100 |
 | Documentation | 67/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | NOASSERTION |
 | Language | n/a |
 | Created | 2026-03-23 |
-| Last push | 2026-11-17 (32 days ago) |
+| Last push | 2026-11-17 (33 days ago) |
 | Analyzed README | 25,979 chars from `raw:main/README.md` |
 
 ## What it solves

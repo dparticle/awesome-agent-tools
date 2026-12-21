@@ -4,11 +4,11 @@
   "name": "agentic-awesome-skills",
   "owner": "sickn33",
   "url": "https://github.com/sickn33/agentic-awesome-skills",
-  "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "description": "3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
   "homepage": "https://aaskills.tech/",
-  "stars": 52383,
-  "forks": 7613,
-  "open_issues": 15,
+  "stars": 53169,
+  "forks": 7667,
+  "open_issues": 16,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "skill-library"
   ],
   "created_at": "2026-01-14T17:48:09Z",
-  "updated_at": "2026-12-20T10:07:12Z",
-  "pushed_at": "2026-12-20T09:56:16Z",
+  "updated_at": "2026-12-21T11:47:24Z",
+  "pushed_at": "2026-12-21T11:45:57Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 339,
+  "age_days": 340,
   "days_since_push": 0,
-  "health_score": 89,
+  "health_score": 92,
   "health_components": {
-    "popularity": 94.4,
-    "momentum": 88.1,
+    "popularity": 94.5,
+    "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 76.0,
     "accessibility": 77.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1268,
-    "days_span": 12,
-    "stars_per_day": 105.67,
-    "lifetime_stars_per_day": 154.52,
+    "stars_gained": 1575,
+    "days_span": 5,
+    "stars_per_day": 315.0,
+    "lifetime_stars_per_day": 156.38,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "sickn33/agentic-awesome-skills",
-    "readme_chars": 183474,
+    "readme_chars": 185528,
     "capabilities": [
       "mobile-access",
       "multi-agent-orchestration",
@@ -87,7 +87,7 @@
       "memory-context": "tomic, interlinked knowledge stores with explicit hygiene, provenance, expiry, and secret-handling boundaries (MIT).",
       "skills-plugins": "# Agentic Awesome Skills AI Skills & AAS Core",
       "agent-runtime": "# Agentic Awesome Skills AI Skills & AAS Core",
-      "mcp-support": "se: V22.8.0.** AAS Core supports local catalog inspection, agent-owned selection, stack validation, and plan preview.",
+      "mcp-support": "se: V22.9.0.** AAS Core supports local catalog inspection, agent-owned selection, stack validation, and plan preview.",
       "security-isolation": "-AI/aident-skill: MIT official source for the aident-loadout skill - search actions across apps the user connected in Aident Loadout, read live schemas, check connections and cost before running, and require approval fo…",
       "self-hosted": "stors, or a jury) that stress-tests an idea.",
       "team-collaboration": "— local-first memory lifecycle guidance for recall, evidence, audit, forgetting, consolidation, and privacy-safe agent memory operations (MIT).",
@@ -102,9 +102,9 @@
       "billing-metering": 2,
       "usage-analytics": 1,
       "memory-context": 5,
-      "skills-plugins": 259,
+      "skills-plugins": 264,
       "agent-runtime": 10,
-      "mcp-support": 116,
+      "mcp-support": 117,
       "security-isolation": 1,
       "self-hosted": 1,
       "team-collaboration": 1,
@@ -175,7 +175,7 @@
       "Cline / Roo",
       "Goose"
     ],
-    "summary_en": "Agentic Awesome Skills is a library of 3,873+ installable skills for AI coding agents.",
+    "summary_en": "Agentic Awesome Skills is a library of 3,882+ installable skills for AI coding agents.",
     "summary_zh": "",
     "install_hint": "",
     "source": "raw:HEAD/README.md",
@@ -186,7 +186,7 @@
         "bullet list of external links",
         "link-directory table of contents"
       ],
-      "external_link_ratio": 3.837
+      "external_link_ratio": 3.854
     },
     "highlights": [
       "sandbaseai/cli: Official source for the sandbase-mcp skill - discover, inspect, and invoke 2,000+ AI models and APIs through a local MCP bridge with explicit schema and cost checks (Apache-…",
@@ -203,9 +203,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:09:58+00:00",
+  "fetched_at": "2026-12-21T11:50:15+00:00",
   "categories": [
-    "desktop-ui",
+    "billing-2",
     "parallelism",
     "self-hosting-gateways"
   ],

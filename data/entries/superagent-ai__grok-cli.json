@@ -6,9 +6,9 @@
   "url": "https://github.com/superagent-ai/grok-cli",
   "description": "An open-source coding agent for the Grok API",
   "homepage": "",
-  "stars": 3535,
+  "stars": 3534,
   "forks": 427,
-  "open_issues": 37,
+  "open_issues": 36,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -21,27 +21,27 @@
     "xai"
   ],
   "created_at": "2025-07-14T07:57:39Z",
-  "updated_at": "2026-12-20T02:16:10Z",
+  "updated_at": "2026-12-20T13:04:57Z",
   "pushed_at": "2026-07-06T14:05:33Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 524,
-  "days_since_push": 166,
+  "age_days": 525,
+  "days_since_push": 167,
   "health_score": 51,
   "health_components": {
     "popularity": 71.0,
-    "momentum": 0.4,
+    "momentum": 0.2,
     "maintenance": 55.0,
     "documentation": 57.0,
     "accessibility": 90.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
-    "days_span": 6,
-    "stars_per_day": 0.5,
-    "lifetime_stars_per_day": 6.75,
+    "stars_gained": 1,
+    "days_span": 5,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 6.73,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -144,11 +144,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:10:10+00:00",
+  "fetched_at": "2026-12-21T11:50:26+00:00",
   "categories": [
-    "memory-sessions",
     "mobile",
-    "notifications"
+    "notifications",
+    "parallelism"
   ],
   "primary_category": "mobile",
   "lifecycle": {

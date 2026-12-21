@@ -6,8 +6,8 @@
   "url": "https://github.com/darrenhinde/OpenAgentsControl",
   "description": "AI agent framework for plan-first development workflows with approval-based execution. Multi-language support (TypeScript, Python, Go, Rust) with automatic testing, code review, and validation built for OpenCode",
   "homepage": "",
-  "stars": 5001,
-  "forks": 395,
+  "stars": 5004,
+  "forks": 394,
   "open_issues": 69,
   "language": "TypeScript",
   "license": "MIT",
@@ -23,27 +23,27 @@
     "prompt-engineering"
   ],
   "created_at": "2025-08-14T21:44:01Z",
-  "updated_at": "2026-12-19T20:16:24Z",
+  "updated_at": "2026-12-21T01:33:03Z",
   "pushed_at": "2026-11-24T23:27:35Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 492,
-  "days_since_push": 25,
+  "age_days": 493,
+  "days_since_push": 26,
   "health_score": 63,
   "health_components": {
     "popularity": 74.0,
-    "momentum": 0.1,
+    "momentum": 0.7,
     "maintenance": 92.0,
     "documentation": 72.0,
     "accessibility": 100.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 1,
-    "days_span": 6,
-    "stars_per_day": 0.17,
-    "lifetime_stars_per_day": 10.16,
+    "stars_gained": 4,
+    "days_span": 5,
+    "stars_per_day": 0.8,
+    "lifetime_stars_per_day": 10.15,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -130,74 +130,16 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:10:07+00:00",
+  "fetched_at": "2026-12-21T11:50:24+00:00",
   "categories": [
-    "memory-sessions"
+    "isolation-parallelism"
   ],
-  "primary_category": "memory-sessions",
+  "primary_category": "isolation-parallelism",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "HKUDS/DeepTutor",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "darrenhinde/openagentscontrol",
-      "challenger": "hkuds/deeptutor",
-      "incumbent_name": "darrenhinde/OpenAgentsControl",
-      "challenger_name": "HKUDS/DeepTutor",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "cross-agent-support",
-        "memory-context",
-        "multi-agent-orchestration",
-        "worktree-isolation"
-      ],
-      "star_ratio": 13.666,
-      "momentum_ratio": 891.176,
-      "setup_delta": 7,
-      "dominance": 0.965,
-      "reasons": [
-        "covers 100% of capabilities (4/4)",
-        "13.67x the stars (68,345 vs 5,001)",
-        "891.18x the star velocity (151.5/day vs 0.2/day)",
-        "slightly heavier setup (+7 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "cross-agent-support",
-          "memory-context",
-          "multi-agent-orchestration",
-          "worktree-isolation"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "auto-failover",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-account-switching",
-          "multi-agent-orchestration",
-          "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
-          "team-collaboration",
-          "usage-analytics",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 63,
-        "challenger_health": 89,
-        "incumbent_setup_score": 50,
-        "challenger_setup_score": 57
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

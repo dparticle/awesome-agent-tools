@@ -12,19 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 17,669 |
-| Star velocity | 155.0/day (history basis, 6d span) |
-| Health score | 84/100 |
-| Documentation | 48/100 |
+| Stars | 17,813 |
+| Star velocity | 155.2/day (history basis, 5d span) |
+| Health score | 83/100 |
+| Documentation | 40/100 |
 | Tier | 🏆 Flagship |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Rust |
 | Created | 2026-11-16 |
-| Last push | 2026-12-20 (0 days ago) |
-| Analyzed README | 23,389 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** — Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (4/4).
+| Last push | 2026-12-21 (0 days ago) |
+| Analyzed README | 23,386 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -57,10 +55,9 @@
 
 ## Documentation quality
 
-Score **48/100**, based on these detected signals:
+Score **40/100**, based on these detected signals:
 
 - contains code blocks
-- contains screenshots/diagrams
 - has section headings
 - documents installation
 - has contribution guidance
@@ -72,10 +69,10 @@ Score **48/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 84.9 |
+| popularity | 85.0 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 48.0 |
+| documentation | 40.0 |
 | accessibility | 72.0 |
 
 ---

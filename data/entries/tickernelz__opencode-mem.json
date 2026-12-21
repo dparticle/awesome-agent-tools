@@ -6,9 +6,9 @@
   "url": "https://github.com/tickernelz/opencode-mem",
   "description": "OpenCode plugin that gives coding agents persistent memory using local vector database",
   "homepage": "https://opencode-mem.zhafron.my.id",
-  "stars": 1954,
+  "stars": 1960,
   "forks": 216,
-  "open_issues": 4,
+  "open_issues": 3,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -21,87 +21,73 @@
     "vector-database"
   ],
   "created_at": "2026-01-10T08:13:56Z",
-  "updated_at": "2026-12-20T04:32:07Z",
-  "pushed_at": "2026-12-16T10:42:07Z",
+  "updated_at": "2026-12-21T04:59:38Z",
+  "pushed_at": "2026-12-21T10:24:03Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 344,
-  "days_since_push": 3,
+  "age_days": 345,
+  "days_since_push": 0,
   "health_score": 55,
   "health_components": {
     "popularity": 65.8,
-    "momentum": 1.4,
+    "momentum": 2.5,
     "maintenance": 100.0,
-    "documentation": 69.0,
-    "accessibility": 40.0
+    "documentation": 64.0,
+    "accessibility": 46.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 10,
-    "days_span": 6,
-    "stars_per_day": 1.67,
+    "stars_gained": 15,
+    "days_span": 5,
+    "stars_per_day": 3.0,
     "lifetime_stars_per_day": 5.68,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "tickernelz/opencode-mem",
-    "readme_chars": 69574,
+    "readme_chars": 34879,
     "capabilities": [
       "auto-failover",
-      "multi-agent-orchestration",
       "parallel-execution",
-      "model-routing",
       "session-persistence",
       "memory-context",
       "skills-plugins",
       "agent-runtime",
       "security-isolation",
-      "gui-desktop",
-      "notifications",
-      "cross-agent-support"
+      "gui-desktop"
     ],
     "capability_evidence": {
       "auto-failover": "ed to 8 KiB UTF-8, with at most eight 64-byte tags.",
-      "multi-agent-orchestration": "tured in the current session are excluded, and an optional age cutoff in days.",
       "parallel-execution": "s with a stale WAL index, after verifying a copy of the main database.",
-      "model-routing": "d, confirm the provider name with opencode providers list and configure that provider in opencode first.",
       "session-persistence": "fall back to adding the bounded draft.",
-      "memory-context": "authored user turn so recall stays",
+      "memory-context": "",
       "skills-plugins": "f thumb: lasting always-on project instructions → AGENTS.md; growing work context → memory; reusable on-demand procedures → Skills.",
       "agent-runtime": "otherwise the site build fails.",
       "security-isolation": ", chmod 600) and migrates existing plaintext shards.",
-      "gui-desktop": "r a manual API: OpenAI Chat Completions, OpenAI Responses, Anthropic, MiniMax.",
-      "notifications": "and an optional age cutoff in days.",
-      "cross-agent-support": "Mentions Claude Code, Copilot, OpenCode"
+      "gui-desktop": "r a manual API: OpenAI Chat Completions, OpenAI Responses, Anthropic, MiniMax."
     },
     "capability_hits": {
-      "auto-failover": 3,
-      "multi-agent-orchestration": 1,
+      "auto-failover": 1,
       "parallel-execution": 1,
-      "model-routing": 2,
       "session-persistence": 1,
-      "memory-context": 4,
+      "memory-context": 3,
       "skills-plugins": 4,
       "agent-runtime": 2,
       "security-isolation": 1,
-      "gui-desktop": 15,
-      "notifications": 1,
-      "cross-agent-support": 3
+      "gui-desktop": 10
     },
     "friction": {
-      "level": "high",
-      "score": 60,
+      "level": "moderate",
+      "score": 54,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [],
       "hard_signals": [],
       "config_signals": [
-        "environment variables",
         "API key configuration",
         "config file",
-        "OAuth login flow",
         "database dependency",
         "database migration"
       ],
@@ -112,10 +98,10 @@
         "Linux",
         "Web"
       ],
-      "note_en": "Involved setup. configure environment variables, API key configuration",
-      "note_zh": "配置较重。需配置 environment variables、API key configuration"
+      "note_en": "Some setup. configure API key configuration, config file",
+      "note_zh": "需要一些配置。需配置 API key configuration、config file"
     },
-    "doc_score": 69,
+    "doc_score": 64,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -123,16 +109,13 @@
       "has a quick-start section",
       "documents installation",
       "documents configuration",
-      "has troubleshooting/FAQ",
       "has contribution guidance",
       "mentions licensing",
       "explains architecture",
       "long, detailed README"
     ],
     "agents": [
-      "Claude Code",
-      "OpenCode",
-      "Copilot"
+      "OpenCode"
     ],
     "summary_en": "Languages: 🇬🇧 | 🇩🇪 | 🇨🇳 | 🇸🇦 | 🇹🇷 | 🇳🇱 | 🇫🇷",
     "summary_zh": "",
@@ -142,7 +125,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.23
+      "external_link_ratio": 0.287
     },
     "highlights": [
       "In later sessions, relevant memories are injected into context (see chatMessage / compaction settings).",
@@ -159,13 +142,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:10:15+00:00",
+  "fetched_at": "2026-12-21T11:50:30+00:00",
   "categories": [
     "desktop-ui",
     "memory-sessions",
     "parallelism"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "memory-sessions",
   "lifecycle": {
     "state": "active",
     "note_en": "",

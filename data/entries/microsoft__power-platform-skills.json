@@ -6,8 +6,8 @@
   "url": "https://github.com/microsoft/power-platform-skills",
   "description": "A plugin marketplace for GitHub Copilot and other AI agents that provides Power Platform development plugins, including reusable skills, agents, and commands for building and deploying solutions.",
   "homepage": "https://microsoft.github.io/power-platform-skills/",
-  "stars": 1251,
-  "forks": 256,
+  "stars": 1253,
+  "forks": 257,
   "open_issues": 213,
   "language": "JavaScript",
   "license": "MIT",
@@ -21,27 +21,27 @@
     "power-platform"
   ],
   "created_at": "2026-01-21T18:25:14Z",
-  "updated_at": "2026-12-19T05:04:52Z",
-  "pushed_at": "2026-12-19T23:03:17Z",
+  "updated_at": "2026-12-21T10:29:44Z",
+  "pushed_at": "2026-12-21T04:09:08Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 332,
+  "age_days": 333,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
-    "popularity": 61.9,
-    "momentum": 2.6,
+    "popularity": 62.0,
+    "momentum": 2.0,
     "maintenance": 100.0,
     "documentation": 42.0,
     "accessibility": 71.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 19,
-    "days_span": 6,
-    "stars_per_day": 3.17,
-    "lifetime_stars_per_day": 3.77,
+    "stars_gained": 12,
+    "days_span": 5,
+    "stars_per_day": 2.4,
+    "lifetime_stars_per_day": 3.76,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -142,25 +142,26 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:10:23+00:00",
+  "fetched_at": "2026-12-21T11:50:37+00:00",
   "categories": [
-    "mobile"
+    "mobile",
+    "self-hosting-gateways"
   ],
   "primary_category": "mobile",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by VoltAgent/claude-code-skills: covers 100% of capabilities (7/7).",
-    "note_zh": "已被 VoltAgent/claude-code-skills 取代：covers 100% of capabilities (7/7)。",
-    "superseded_by": "VoltAgent/claude-code-skills",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (7/7).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (7/7)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
     "challenger": "",
     "supersede": {
       "incumbent": "microsoft/power-platform-skills",
-      "challenger": "voltagent/claude-code-skills",
+      "challenger": "cheaper-inference/omniroute",
       "incumbent_name": "microsoft/power-platform-skills",
-      "challenger_name": "VoltAgent/claude-code-skills",
+      "challenger_name": "cheaper-inference/OmniRoute",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "high",
+      "confidence": "medium",
       "coverage": 1.0,
       "covered": [
         "cross-agent-support",
@@ -171,15 +172,15 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 30.575,
-      "momentum_ratio": 8.202,
-      "setup_delta": -6,
-      "dominance": 1.0,
+      "star_ratio": 76.098,
+      "momentum_ratio": 77.583,
+      "setup_delta": 3,
+      "dominance": 0.985,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "30.57x the stars (38,249 vs 1,251)",
-        "8.20x the star velocity (26.0/day vs 3.2/day)",
-        "no harder to set up (23 vs 29 friction)"
+        "76.10x the stars (95,351 vs 1,253)",
+        "77.58x the star velocity (186.2/day vs 2.4/day)",
+        "slightly heavier setup (+3 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -194,6 +195,8 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "api-gateway",
+          "auto-failover",
           "billing-metering",
           "cross-agent-support",
           "gui-desktop",
@@ -203,19 +206,17 @@
           "model-routing",
           "multi-agent-orchestration",
           "notifications",
-          "parallel-execution",
+          "quota-management",
           "security-isolation",
           "self-hosted",
           "skills-plugins",
-          "team-collaboration",
           "usage-analytics",
-          "voice-input",
           "worktree-isolation"
         ],
         "incumbent_health": 53,
-        "challenger_health": 72,
+        "challenger_health": 93,
         "incumbent_setup_score": 29,
-        "challenger_setup_score": 23
+        "challenger_setup_score": 32
       }
     }
   }

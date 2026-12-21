@@ -39,12 +39,12 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1737,
-  "days_since_push": 4,
+  "age_days": 1738,
+  "days_since_push": 5,
   "health_score": 54,
   "health_components": {
     "popularity": 55.7,
-    "momentum": 0.1,
+    "momentum": 0.2,
     "maintenance": 100.0,
     "documentation": 63.0,
     "accessibility": 72.0
@@ -52,8 +52,8 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 1,
-    "days_span": 6,
-    "stars_per_day": 0.17,
+    "days_span": 5,
+    "stars_per_day": 0.2,
     "lifetime_stars_per_day": 0.35,
     "basis": "history",
     "is_fast_riser": false
@@ -148,7 +148,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:10:37+00:00",
+  "fetched_at": "2026-12-21T11:50:49+00:00",
   "categories": [
     "desktop-ui",
     "memory-sessions"
@@ -156,15 +156,15 @@
   "primary_category": "memory-sessions",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by riponcm/projectmem: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 riponcm/projectmem 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "riponcm/projectmem",
+    "note_en": "Superseded by mindmuxai/brain.md: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 mindmuxai/brain.md 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "mindmuxai/brain.md",
     "challenger": "",
     "supersede": {
       "incumbent": "umutxyp/seo-promt-master",
-      "challenger": "riponcm/projectmem",
+      "challenger": "mindmuxai/brain.md",
       "incumbent_name": "umutxyp/Seo-Promt-Master",
-      "challenger_name": "riponcm/projectmem",
+      "challenger_name": "mindmuxai/brain.md",
       "kind": "supersede",
       "source": "auto",
       "confidence": "medium",
@@ -175,15 +175,15 @@
         "gui-desktop",
         "memory-context"
       ],
-      "star_ratio": 1.474,
-      "momentum_ratio": 5.882,
-      "setup_delta": -20,
-      "dominance": 0.838,
+      "star_ratio": 1.23,
+      "momentum_ratio": 3.0,
+      "setup_delta": -22,
+      "dominance": 0.704,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "1.47x the stars (899 vs 610)",
-        "5.88x the star velocity (1.0/day vs 0.2/day)",
-        "no harder to set up (8 vs 28 friction)"
+        "1.23x the stars (750 vs 610)",
+        "3.00x the star velocity (0.6/day vs 0.2/day)",
+        "no harder to set up (6 vs 28 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -199,12 +199,13 @@
           "gui-desktop",
           "mcp-support",
           "memory-context",
-          "usage-analytics"
+          "skills-plugins",
+          "worktree-isolation"
         ],
         "incumbent_health": 54,
-        "challenger_health": 58,
+        "challenger_health": 52,
         "incumbent_setup_score": 28,
-        "challenger_setup_score": 8
+        "challenger_setup_score": 6
       }
     }
   }

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 100,136 |
-| Star velocity | 1164.4/day (lifetime basis, 86d span) |
+| Stars | 100,467 |
+| Star velocity | 1154.8/day (lifetime basis, 87d span) |
 | Health score | 94/100 |
 | Documentation | 60/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | NOASSERTION |
 | Language | JavaScript |
 | Created | 2026-09-24 |
-| Last push | 2026-12-20 (0 days ago) |
-| Analyzed README | 20,126 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-21 (0 days ago) |
+| Analyzed README | 20,263 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,7 +32,7 @@
 
 ### Quota & usage management
 
-> AC 项目维护者部署的网关 GitHub 登录并给本仓库点 Star
+> 网关 受支持的宿主，并通过 GitHub 登录与本仓库的 Star 核验
 
 ### Automatic failover
 
@@ -46,7 +46,7 @@
 
 ### Model / provider routing
 
-> 开关（含 Headroom）、两族提示词档位、五个本地应答（建议模式只检查最后一条用户消息）、节省统计
+> oom）、两族提示词档位、五个本地应答（建议模式只检查最后一条用户消息）、节省统计
 
 ### Multi-provider aggregation
 

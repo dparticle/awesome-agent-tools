@@ -6,9 +6,9 @@
   "url": "https://github.com/Wei-Shaw/sub2api",
   "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
   "homepage": "",
-  "stars": 47800,
-  "forks": 10425,
-  "open_issues": 4102,
+  "stars": 47860,
+  "forks": 10440,
+  "open_issues": 4105,
   "language": "Go",
   "license": "LGPL-3.0",
   "topics": [
@@ -23,33 +23,33 @@
     "gemini"
   ],
   "created_at": "2025-12-18T02:26:18Z",
-  "updated_at": "2026-12-20T10:00:47Z",
-  "pushed_at": "2026-12-19T10:43:44Z",
+  "updated_at": "2026-12-21T11:49:46Z",
+  "pushed_at": "2026-12-21T10:33:40Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 367,
+  "age_days": 368,
   "days_since_push": 0,
-  "health_score": 73,
+  "health_score": 72,
   "health_components": {
     "popularity": 93.6,
-    "momentum": 50.3,
+    "momentum": 43.3,
     "maintenance": 100.0,
     "documentation": 61.0,
     "accessibility": 43.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 362,
-    "days_span": 6,
-    "stars_per_day": 60.33,
-    "lifetime_stars_per_day": 130.25,
+    "stars_gained": 260,
+    "days_span": 5,
+    "stars_per_day": 52.0,
+    "lifetime_stars_per_day": 130.05,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "Wei-Shaw/sub2api",
-    "readme_chars": 34917,
+    "readme_chars": 35975,
     "capabilities": [
       "multi-account-switching",
       "auto-failover",
@@ -153,13 +153,13 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.229
+      "external_link_ratio": 0.222
     },
     "highlights": [
+      "Models: for TypeSafe accounts, public models are the keys of credentials.model_mapping (an empty mapping defaults to jev-latest, which /v1/models also returns for TypeSafe groups).",
       "Public Responses targets: /v1/responses, /responses, and /backend-api/codex/responses, forwarded to the Grok subscription proxy for OAuth accounts or https://api.x.ai/v1/responses for API-k…",
       "Rate Limiting - Configurable request and token rate limits",
-      "Multi-Account Management - Support multiple upstream account types (OAuth, API Key)",
-      "API Key Distribution - Generate and manage API Keys for users"
+      "Multi-Account Management - Support multiple upstream account types (OAuth, API Key)"
     ],
     "summary_zh_native": "AI API 网关平台 - 订阅配额分发管理",
     "highlights_zh": [
@@ -175,9 +175,9 @@
     "seed_reason": "Turn upstream AI subscriptions into a metered, rate-limited, billable relay.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-20T10:09:24+00:00",
+  "fetched_at": "2026-12-21T11:49:47+00:00",
   "categories": [
-    "billing",
+    "analytics",
     "billing-2",
     "failover"
   ],

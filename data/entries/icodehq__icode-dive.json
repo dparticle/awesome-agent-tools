@@ -6,8 +6,8 @@
   "url": "https://github.com/icodehq/icode-dive",
   "description": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
   "homepage": "https://icodehq.github.io/icode-dive/",
-  "stars": 568,
-  "forks": 24,
+  "stars": 575,
+  "forks": 25,
   "open_issues": 3,
   "language": "Go",
   "license": "Apache-2.0",
@@ -34,34 +34,35 @@
     "windows"
   ],
   "created_at": "2026-12-15T07:17:07Z",
-  "updated_at": "2026-12-20T10:00:17Z",
-  "pushed_at": "2026-12-20T09:06:45Z",
+  "updated_at": "2026-12-21T11:24:39Z",
+  "pushed_at": "2026-12-21T05:34:27Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 5,
+  "age_days": 6,
   "days_since_push": 0,
-  "health_score": 77,
+  "health_score": 58,
   "health_components": {
-    "popularity": 55.1,
-    "momentum": 94.7,
+    "popularity": 55.2,
+    "momentum": 13.7,
     "maintenance": 100.0,
     "documentation": 71.0,
     "accessibility": 64.0
   },
-  "tier": "recommended",
+  "tier": "notable",
   "momentum": {
-    "stars_gained": 568,
+    "stars_gained": 82,
     "days_span": 5,
-    "stars_per_day": 113.6,
-    "lifetime_stars_per_day": 113.6,
-    "basis": "lifetime",
+    "stars_per_day": 16.4,
+    "lifetime_stars_per_day": 95.83,
+    "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "icodehq/icode-dive",
-    "readme_chars": 42834,
+    "readme_chars": 44302,
     "capabilities": [
+      "auto-failover",
       "worktree-isolation",
       "session-persistence",
       "agent-runtime",
@@ -72,6 +73,7 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
+      "auto-failover": "D, approval box and result marks) plus model mark labels.",
       "worktree-isolation": "",
       "session-persistence": "rdinate mapping, mouse / keyboard / scroll / drag input, and URL/app launching.",
       "agent-runtime": "pilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi into the room — one voice, one task, one result.",
@@ -82,6 +84,7 @@
       "cross-agent-support": "Mentions Amp, Claude Code, Cline, Codex"
     },
     "capability_hits": {
+      "auto-failover": 1,
       "worktree-isolation": 1,
       "session-persistence": 1,
       "agent-runtime": 3,
@@ -157,7 +160,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.49
+      "external_link_ratio": 0.474
     },
     "highlights": [
       "Agent-native. Electron is a pure UI shell. All runtime logic lives behind a JSON-RPC 2.0 sidecar over NDJSON stdio, so the same core can be driven by a CLI, a test harness or another client.",
@@ -179,11 +182,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:10:39+00:00",
+  "fetched_at": "2026-12-21T11:50:51+00:00",
   "categories": [
-    "desktop-ui"
+    "desktop-ui",
+    "mobile"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "mobile",
   "lifecycle": {
     "state": "active",
     "note_en": "",

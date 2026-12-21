@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 38,249 |
-| Star velocity | 26.0/day (history basis, 6d span) |
-| Health score | 72/100 |
+| Stars | 38,386 |
+| Star velocity | 48.6/day (history basis, 5d span) |
+| Health score | 76/100 |
 | Documentation | 77/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | n/a |
 | Created | 2025-10-28 |
-| Last push | 2026-12-15 (4 days ago) |
-| Analyzed README | 265,443 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-21 (0 days ago) |
+| Analyzed README | 271,239 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -96,15 +96,15 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 23/100)
+- **Difficulty:** 🟢 Easy (friction score 32/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 
-**Signals that make it easy:** npx one-liner, native installer / package
+**Signals that make it easy:** native installer / package
 
 **Configuration required:** environment variables, API key configuration, OAuth login flow, database dependency, database migration, server/reverse-proxy setup, process manager
 
-*Easy. install via npx one-liner, native installer / package; configure environment variables, API key configuration; no-code positioning*
+*Easy. install via native installer / package; configure environment variables, API key configuration; no-code positioning*
 
 ## Documentation quality
 
@@ -131,10 +131,10 @@ Score **77/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 91.7 |
-| momentum | 21.7 |
+| momentum | 40.5 |
 | maintenance | 100.0 |
 | documentation | 77.0 |
-| accessibility | 77.0 |
+| accessibility | 68.0 |
 
 ---
 

@@ -7,8 +7,8 @@
   "description": "A collection of Model Context Protocol (MCP) servers, clients and developer tools by IBM.",
   "homepage": "https://www.ibm.com/think/topics/model-context-protocol",
   "stars": 423,
-  "forks": 93,
-  "open_issues": 3,
+  "forks": 94,
+  "open_issues": 4,
   "language": "",
   "license": "Apache-2.0",
   "topics": [
@@ -25,22 +25,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 626,
-  "days_since_push": 79,
+  "age_days": 627,
+  "days_since_push": 80,
   "health_score": 42,
   "health_components": {
     "popularity": 52.5,
-    "momentum": 0.0,
+    "momentum": 0.2,
     "maintenance": 78.0,
     "documentation": 36.0,
     "accessibility": 52.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 0,
-    "days_span": 6,
-    "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 0.68,
+    "stars_gained": 1,
+    "days_span": 5,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 0.67,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -118,7 +118,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:10:50+00:00",
+  "fetched_at": "2026-12-21T11:51:00+00:00",
   "categories": [
     "parallelism",
     "self-hosting-gateways"

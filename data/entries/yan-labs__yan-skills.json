@@ -8,7 +8,7 @@
   "homepage": "",
   "stars": 326,
   "forks": 123,
-  "open_issues": 1,
+  "open_issues": 0,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -20,32 +20,32 @@
   ],
   "created_at": "2026-07-05T07:14:39Z",
   "updated_at": "2026-12-19T01:49:47Z",
-  "pushed_at": "2026-12-20T06:04:19Z",
+  "pushed_at": "2026-12-21T07:13:50Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 168,
+  "age_days": 169,
   "days_since_push": 0,
   "health_score": 51,
   "health_components": {
     "popularity": 50.3,
-    "momentum": 0.4,
+    "momentum": 0.3,
     "maintenance": 100.0,
     "documentation": 55.0,
     "accessibility": 64.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
-    "days_span": 6,
-    "stars_per_day": 0.5,
-    "lifetime_stars_per_day": 1.94,
+    "stars_gained": 2,
+    "days_span": 5,
+    "stars_per_day": 0.4,
+    "lifetime_stars_per_day": 1.93,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "yan-labs/yan-skills",
-    "readme_chars": 29098,
+    "readme_chars": 28579,
     "capabilities": [
       "quota-management",
       "multi-agent-orchestration",
@@ -59,7 +59,7 @@
     ],
     "capability_evidence": {
       "quota-management": "域名接入移到上线前最后一步（段 5），定稿前加黑历史裁决闸门；平台接入拆成「域名无关 / 域名相关」两批。",
-      "multi-agent-orchestration": "### skillsmp — 在 160 万份 SKILL.md 里搜技能",
+      "multi-agent-orchestration": "目录、缺失链接、重复副本（含 Codex 侧副本和遮住全局版本的项目副本）、断链、错误目标、缺 SKILL.md 和名字不一致，并给出修复命令；--scan 可一次扫整个项目目录。",
       "worktree-isolation": "的浏览器动作全部落在这一层，规则集中在这里，那两个 Skill 只留判据和指针。",
       "api-gateway": "",
       "billing-metering": "ycle.md → lifecycle/stage-1…7，另有 provider-capabilities/、demand-sources/、playbooks/research/、playbooks/selection/、integrations/、cloudflare/ 子目录。",
@@ -133,7 +133,7 @@
       "signals": [
         "Chinese: directory framing"
       ],
-      "external_link_ratio": 0.241
+      "external_link_ratio": 0.245
     },
     "highlights": [
       "超标文档拆分（主文件留入口与判据，旧文件名都保留为入口）：lifecycle.md → lifecycle/stage-1…7，另有 provider-capabilities/、demand-sources/、playbooks/research/、playbooks/selection/、integrations/、cloudflare/ 子目录。",
@@ -150,11 +150,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:10:55+00:00",
+  "fetched_at": "2026-12-21T11:51:05+00:00",
   "categories": [
+    "analytics",
     "billing",
-    "billing-2",
-    "memory-sessions"
+    "billing-2"
   ],
   "primary_category": "billing",
   "lifecycle": {

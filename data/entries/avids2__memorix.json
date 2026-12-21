@@ -6,9 +6,9 @@
   "url": "https://github.com/AVIDS2/memorix",
   "description": "Open-source cross-agent memory layer for coding agents via MCP. Compatible with Claude Code, Codex, Cursor, Windsurf, Gemini CLI, Antigravity, OpenClaw, Hermes Agent, Oh-my-Pi, Pi, Copilot, Kiro, OpenCode, and Trae.",
   "homepage": "https://mem.rglens.com",
-  "stars": 1001,
-  "forks": 94,
-  "open_issues": 8,
+  "stars": 1002,
+  "forks": 96,
+  "open_issues": 12,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,27 +34,27 @@
     "windsurf"
   ],
   "created_at": "2026-02-14T06:53:17Z",
-  "updated_at": "2026-12-20T07:17:13Z",
+  "updated_at": "2026-12-20T11:40:59Z",
   "pushed_at": "2026-12-19T12:14:46Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 309,
-  "days_since_push": 0,
+  "age_days": 310,
+  "days_since_push": 1,
   "health_score": 53,
   "health_components": {
     "popularity": 60.0,
-    "momentum": 2.1,
+    "momentum": 1.5,
     "maintenance": 100.0,
     "documentation": 78.0,
     "accessibility": 27.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 15,
-    "days_span": 6,
-    "stars_per_day": 2.5,
-    "lifetime_stars_per_day": 3.24,
+    "stars_gained": 9,
+    "days_span": 5,
+    "stars_per_day": 1.8,
+    "lifetime_stars_per_day": 3.23,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -172,7 +172,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:10:28+00:00",
+  "fetched_at": "2026-12-21T11:50:41+00:00",
   "categories": [
     "desktop-ui",
     "memory-sessions",
@@ -204,14 +204,14 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 68.277,
-      "momentum_ratio": 60.6,
+      "star_ratio": 68.39,
+      "momentum_ratio": 79.333,
       "setup_delta": -16,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "68.28x the stars (68,345 vs 1,001)",
-        "60.60x the star velocity (151.5/day vs 2.5/day)",
+        "68.39x the stars (68,527 vs 1,002)",
+        "79.33x the star velocity (142.8/day vs 1.8/day)",
         "no harder to set up (57 vs 73 friction)"
       ],
       "reasons_zh": [],

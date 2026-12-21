@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 12,977 |
-| Star velocity | 198.8/day (history basis, 6d span) |
+| Stars | 13,084 |
+| Star velocity | 178.2/day (history basis, 5d span) |
 | Health score | 78/100 |
 | Documentation | 42/100 |
 | Tier | 🏆 Flagship |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Shell |
 | Created | 2026-08-29 |
-| Last push | 2026-12-03 (17 days ago) |
+| Last push | 2026-12-03 (18 days ago) |
 | Analyzed README | 10,163 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (5/5).

@@ -6,8 +6,8 @@
   "url": "https://github.com/automazeio/ccpm",
   "description": "Project management skill system for Agents that uses GitHub Issues and Git worktrees for parallel agent execution.",
   "homepage": "https://automaze.io",
-  "stars": 8518,
-  "forks": 838,
+  "stars": 8519,
+  "forks": 839,
   "open_issues": 2,
   "language": "Shell",
   "license": "MIT",
@@ -20,27 +20,27 @@
     "vibe-coding"
   ],
   "created_at": "2025-08-18T23:20:08Z",
-  "updated_at": "2026-12-20T02:19:49Z",
+  "updated_at": "2026-12-20T22:19:30Z",
   "pushed_at": "2026-11-04T13:13:23Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 488,
-  "days_since_push": 45,
+  "age_days": 489,
+  "days_since_push": 46,
   "health_score": 50,
   "health_components": {
     "popularity": 78.6,
-    "momentum": 3.1,
+    "momentum": 2.7,
     "maintenance": 78.0,
     "documentation": 48.0,
     "accessibility": 37.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 22,
-    "days_span": 6,
-    "stars_per_day": 3.67,
-    "lifetime_stars_per_day": 17.45,
+    "stars_gained": 16,
+    "days_span": 5,
+    "stars_per_day": 3.2,
+    "lifetime_stars_per_day": 17.42,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -142,7 +142,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:10:04+00:00",
+  "fetched_at": "2026-12-21T11:50:21+00:00",
   "categories": [
     "isolation-parallelism",
     "notifications"

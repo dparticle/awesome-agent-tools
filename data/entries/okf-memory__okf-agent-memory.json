@@ -6,7 +6,7 @@
   "url": "https://github.com/okf-memory/okf-agent-memory",
   "description": "Git-native persistent memory for AI coding agents. Implements Google OKF v0.3 with sub-300µs in-memory BM25 search, embedded MCP server, and progressive disclosure. Slashes token bloat by 80% with zero external databases or dependencies. Built in pure Go.",
   "homepage": "https://okf-memory.dev",
-  "stars": 902,
+  "stars": 903,
   "forks": 73,
   "open_issues": 3,
   "language": "Go",
@@ -32,13 +32,13 @@
     "persistent-memory"
   ],
   "created_at": "2026-09-05T21:26:04Z",
-  "updated_at": "2026-12-19T15:03:16Z",
+  "updated_at": "2026-12-21T00:54:13Z",
   "pushed_at": "2026-12-10T20:45:29Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "develop",
-  "age_days": 105,
-  "days_since_push": 9,
+  "age_days": 106,
+  "days_since_push": 10,
   "health_score": 53,
   "health_components": {
     "popularity": 59.1,
@@ -49,10 +49,10 @@
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 9,
-    "days_span": 6,
-    "stars_per_day": 1.5,
-    "lifetime_stars_per_day": 8.59,
+    "stars_gained": 7,
+    "days_span": 5,
+    "stars_per_day": 1.4,
+    "lifetime_stars_per_day": 8.52,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -146,7 +146,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-20T10:10:30+00:00",
+  "fetched_at": "2026-12-21T11:50:44+00:00",
   "categories": [
     "memory-sessions",
     "parallelism"
@@ -174,14 +174,14 @@
         "memory-context",
         "multi-agent-orchestration"
       ],
-      "star_ratio": 75.771,
-      "momentum_ratio": 101.0,
+      "star_ratio": 75.888,
+      "momentum_ratio": 102.0,
       "setup_delta": 12,
       "dominance": 0.94,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "75.77x the stars (68,345 vs 902)",
-        "101.00x the star velocity (151.5/day vs 1.5/day)",
+        "75.89x the stars (68,527 vs 903)",
+        "102.00x the star velocity (142.8/day vs 1.4/day)",
         "slightly heavier setup (+12 friction, within tolerance)"
       ],
       "reasons_zh": [],
