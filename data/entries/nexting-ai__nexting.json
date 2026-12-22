@@ -7,8 +7,8 @@
   "description": "Not static workflows. Live agent scheduling. Open-source scheduler, MCP server, and skill for Claude Code, Codex, Cursor, Grok & more — route by live quota, guard file scope, cross-review diffs, and approve from your phone.",
   "homepage": "https://nexting.ai",
   "stars": 2321,
-  "forks": 286,
-  "open_issues": 6,
+  "forks": 324,
+  "open_issues": 7,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -39,12 +39,12 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 286,
-  "days_since_push": 0,
+  "age_days": 287,
+  "days_since_push": 1,
   "health_score": 57,
   "health_components": {
     "popularity": 67.3,
-    "momentum": 6.8,
+    "momentum": 6.7,
     "maintenance": 100.0,
     "documentation": 55.0,
     "accessibility": 63.0
@@ -52,9 +52,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 2321,
-    "days_span": 286,
-    "stars_per_day": 8.12,
-    "lifetime_stars_per_day": 8.12,
+    "days_span": 287,
+    "stars_per_day": 8.09,
+    "lifetime_stars_per_day": 8.09,
     "basis": "lifetime",
     "is_fast_riser": false
   },
@@ -168,10 +168,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:29+00:00",
+  "fetched_at": "2026-12-22T11:37:47+00:00",
   "categories": [
     "mobile",
-    "notifications",
+    "security",
     "self-hosting-gateways"
   ],
   "primary_category": "mobile",

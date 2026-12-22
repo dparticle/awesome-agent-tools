@@ -6,9 +6,9 @@
   "url": "https://github.com/miuuyy/codex-chatgpt-web",
   "description": "Use ChatGPT Web (including Pro) as a native model in Codex — with context, tools, streaming and images, without using Codex quota.",
   "homepage": "",
-  "stars": 16263,
+  "stars": 16274,
   "forks": 1250,
-  "open_issues": 14,
+  "open_issues": 15,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -24,12 +24,12 @@
     "typescript"
   ],
   "created_at": "2026-07-26T13:04:44Z",
-  "updated_at": "2026-12-21T11:10:03Z",
+  "updated_at": "2026-12-22T10:17:39Z",
   "pushed_at": "2026-12-07T11:43:19Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 147,
+  "age_days": 148,
   "days_since_push": 14,
   "health_score": 61,
   "health_components": {
@@ -44,7 +44,7 @@
     "stars_gained": 64,
     "days_span": 5,
     "stars_per_day": 12.8,
-    "lifetime_stars_per_day": 110.63,
+    "lifetime_stars_per_day": 109.96,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -136,7 +136,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:49:54+00:00",
+  "fetched_at": "2026-12-22T11:37:09+00:00",
   "categories": [
     "self-hosting-gateways"
   ],

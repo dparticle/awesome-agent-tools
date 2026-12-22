@@ -6,9 +6,9 @@
   "url": "https://github.com/Leonxlnx/earshot",
   "description": "Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source.",
   "homepage": "https://leonxlnx.github.io/earshot-site/",
-  "stars": 7589,
-  "forks": 620,
-  "open_issues": 5,
+  "stars": 7637,
+  "forks": 627,
+  "open_issues": 8,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -21,27 +21,27 @@
     "sound-effects"
   ],
   "created_at": "2026-10-15T06:52:46Z",
-  "updated_at": "2026-12-21T11:12:05Z",
+  "updated_at": "2026-12-22T10:26:42Z",
   "pushed_at": "2026-12-19T21:49:33Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 67,
-  "days_since_push": 1,
+  "age_days": 68,
+  "days_since_push": 2,
   "health_score": 68,
   "health_components": {
-    "popularity": 77.6,
-    "momentum": 46.8,
+    "popularity": 77.7,
+    "momentum": 46.7,
     "maintenance": 100.0,
     "documentation": 57.0,
     "accessibility": 51.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 281,
+    "stars_gained": 280,
     "days_span": 5,
-    "stars_per_day": 56.2,
-    "lifetime_stars_per_day": 113.27,
+    "stars_per_day": 56.0,
+    "lifetime_stars_per_day": 112.31,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -135,17 +135,74 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:00+00:00",
+  "fetched_at": "2026-12-22T11:37:16+00:00",
   "categories": [
-    "notifications",
-    "parallelism"
+    "parallelism",
+    "self-hosting-gateways"
   ],
-  "primary_category": "notifications",
+  "primary_category": "self-hosting-gateways",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "affaan-m/ECC",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "leonxlnx/earshot",
+      "challenger": "affaan-m/ecc",
+      "incumbent_name": "Leonxlnx/earshot",
+      "challenger_name": "affaan-m/ECC",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "mcp-support",
+        "notifications",
+        "skills-plugins"
+      ],
+      "star_ratio": 42.763,
+      "momentum_ratio": 8.807,
+      "setup_delta": 8,
+      "dominance": 0.96,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "42.76x the stars (326,579 vs 7,637)",
+        "8.81x the star velocity (493.2/day vs 56.0/day)",
+        "slightly heavier setup (+8 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "mcp-support",
+          "notifications",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "parallel-execution",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 68,
+        "challenger_health": 89,
+        "incumbent_setup_score": 49,
+        "challenger_setup_score": 57
+      }
+    }
   }
 }

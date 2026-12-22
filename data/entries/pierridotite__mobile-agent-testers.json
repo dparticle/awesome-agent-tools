@@ -6,9 +6,9 @@
   "url": "https://github.com/pierridotite/mobile-agent-testers",
   "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
   "homepage": "https://pierridotite.github.io/explore-compile-replay/",
-  "stars": 5125,
-  "forks": 628,
-  "open_issues": 13,
+  "stars": 5210,
+  "forks": 635,
+  "open_issues": 12,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "ui-testing"
   ],
   "created_at": "2026-11-16T19:11:44Z",
-  "updated_at": "2026-12-21T10:42:13Z",
-  "pushed_at": "2026-12-21T09:05:00Z",
+  "updated_at": "2026-12-22T11:22:54Z",
+  "pushed_at": "2026-12-22T11:15:49Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 34,
+  "age_days": 35,
   "days_since_push": 0,
   "health_score": 73,
   "health_components": {
-    "popularity": 74.2,
-    "momentum": 51.5,
+    "popularity": 74.3,
+    "momentum": 49.5,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 70.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 309,
+    "stars_gained": 297,
     "days_span": 5,
-    "stars_per_day": 61.8,
-    "lifetime_stars_per_day": 150.74,
+    "stars_per_day": 59.4,
+    "lifetime_stars_per_day": 148.86,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "pierridotite/mobile-agent-testers",
-    "readme_chars": 17990,
+    "readme_chars": 18135,
     "capabilities": [
       "api-gateway",
       "skills-plugins",
@@ -121,13 +121,13 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.501
+      "external_link_ratio": 1.489
     },
     "highlights": [
       "Repeated runs: the same 10 personas run twice cost $2.19 and $2.08; kept paths replayed on an unchanged build gave what they recorded 137 times out of 140; reports that came from the test s…",
       "Model usage per phone: median $0.27, 90th percentile $0.48, highest $0.56.",
-      "Agent time per phone: median 4 minutes, 90th percentile 8 minutes, plus the build and the boot of each device.",
-      "Stop rules: at most 400 turns per agent, 120 minutes per job, hosts you list in block_hosts dropped inside the phone."
+      "Stop rules: at most $3 and 400 turns per agent, no more screenshots after 12 in a row with nothing new, 120 minutes per job, hosts you list in block_hosts dropped inside the phone.",
+      "Agent time per phone: median 4 minutes, 90th percentile 8 minutes, plus the build and the boot of each device."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -138,11 +138,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:02+00:00",
+  "fetched_at": "2026-12-22T11:37:19+00:00",
   "categories": [
-    "parallelism"
+    "desktop-ui"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

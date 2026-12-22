@@ -1,0 +1,276 @@
+{
+  "schema": 1,
+  "full_name": "mirabase/mirabase",
+  "name": "mirabase",
+  "owner": "mirabase",
+  "url": "https://github.com/mirabase/mirabase",
+  "description": "Give your agents precise context. Mirabase is an open-source context system for AI agents, the Agentic Dropbox: files in, context out. The Context Compiler turns versioned files, searchable knowledge and long-term memory into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
+  "homepage": "https://mirabase.io",
+  "stars": 1177,
+  "forks": 64,
+  "open_issues": 96,
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "topics": [
+    "agent-context",
+    "agent-memory",
+    "agentic-rag",
+    "ai-agents",
+    "ai-memory",
+    "claude-code",
+    "codex",
+    "context-database",
+    "context-engineering",
+    "knowledge-base",
+    "langchain",
+    "llm",
+    "long-term-memory",
+    "mcp",
+    "mcp-server",
+    "memory-management",
+    "multi-agent",
+    "rag",
+    "self-hosted",
+    "versioning"
+  ],
+  "created_at": "2026-12-07T09:34:39Z",
+  "updated_at": "2026-12-22T11:30:13Z",
+  "pushed_at": "2026-12-22T11:33:09Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 15,
+  "days_since_push": 0,
+  "health_score": 71,
+  "health_components": {
+    "popularity": 61.4,
+    "momentum": 65.4,
+    "maintenance": 100.0,
+    "documentation": 81.0,
+    "accessibility": 43.0
+  },
+  "tier": "recommended",
+  "momentum": {
+    "stars_gained": 1177,
+    "days_span": 15,
+    "stars_per_day": 78.47,
+    "lifetime_stars_per_day": 78.47,
+    "basis": "lifetime",
+    "is_fast_riser": true
+  },
+  "analysis": {
+    "full_name": "mirabase/mirabase",
+    "readme_chars": 91512,
+    "capabilities": [
+      "model-routing",
+      "api-gateway",
+      "memory-context",
+      "skills-plugins",
+      "agent-runtime",
+      "mcp-support",
+      "self-hosted",
+      "notifications",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "model-routing": "r memories with its own models (what moves).",
+      "api-gateway": "r memories with its own models (what moves).",
+      "memory-context": "Mirabase is an open-source context system for AI agents: everything you need to give your agents better context.",
+      "skills-plugins": "",
+      "agent-runtime": "from them cites the file version and sentence it came from and follows the file when it changes.",
+      "mcp-support": "ns versioned files, searchable knowledge and long-term memory into one cited context pack per task, within a token budget, coherent across your agent network.",
+      "self-hosted": "sor and any other MCP client share a Space, and applications reach it through the REST API or the TypeScript, Python and Go SDKs, each with its own permissions.",
+      "notifications": "GET /llms.txt), the MCP server (/mcp, with toolsets and a smaller surface at /mcp/lean), skills stored in a Space, the Claude Code plugin (mirabase/skills, set up in docs/mcp.md), the change feed and webhooks, model pro…",
+      "cross-agent-support": "Mentions Claude Code, Codex, Cursor, Gemini CLI"
+    },
+    "capability_hits": {
+      "model-routing": 1,
+      "api-gateway": 1,
+      "memory-context": 8,
+      "skills-plugins": 2,
+      "agent-runtime": 4,
+      "mcp-support": 44,
+      "self-hosted": 24,
+      "notifications": 2,
+      "cross-agent-support": 4
+    },
+    "friction": {
+      "level": "moderate",
+      "score": 57,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
+      "easy_signals": [
+        "npx one-liner",
+        "pip install",
+        "Homebrew install",
+        "curl | sh installer",
+        "global npm install",
+        "native installer / package"
+      ],
+      "hard_signals": [
+        "docker compose up",
+        "docker run",
+        "helm install",
+        "git clone (build from source)",
+        "npm install/build"
+      ],
+      "config_signals": [
+        "environment variables",
+        "API key configuration",
+        ".env file",
+        "OAuth login flow",
+        "sign-in required",
+        "database dependency",
+        "database migration",
+        "server/reverse-proxy setup"
+      ],
+      "friendliness_signals": [
+        "one-click setup"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "note_en": "Some setup. install via npx one-liner, pip install; needs docker compose up, docker run; configure environment variables, API key configuration; one-click setup",
+      "note_zh": "需要一些配置。可通过 npx one-liner、pip install 安装；需要 docker compose up、docker run；需配置 environment variables、API key configuration；one-click setup"
+    },
+    "doc_score": 81,
+    "doc_signals": [
+      "contains code blocks",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "documents configuration",
+      "has troubleshooting/FAQ",
+      "has contribution guidance",
+      "mentions licensing",
+      "links to dedicated docs",
+      "has a Chinese translation",
+      "documents changes",
+      "publishes a roadmap",
+      "reports benchmarks",
+      "explains architecture",
+      "long, detailed README"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Gemini CLI",
+      "Cursor"
+    ],
+    "summary_en": "Mirabase is an open-source context system for AI agents: everything you need to give your agents better context.",
+    "summary_zh": "",
+    "install_hint": "npx @mirabase/migrate mem0 memories.json            # prints the plan; nothing is sent",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 1,
+      "signals": [
+        "link-directory table of contents"
+      ],
+      "external_link_ratio": 0.557
+    },
+    "highlights": [
+      "Docker Engine 20.10 or later with Compose 2.24 or later (Docker Desktop, OrbStack or Colima on macOS; docker-ce with docker-compose-plugin on Linux), with 6 GiB of memory and 12 GB of free…",
+      "A Bash-compatible shell (on Windows, use WSL 2 with Docker Desktop integration, and clone inside WSL with WSL's own git: What you need).",
+      "Context Compiler. One call returns the cited passages and memories a task needs within its token budget: on 1,540 LoCoMo questions, 82% fewer input tokens than full context, at 96% of its a…",
+      "The same data for every client."
+    ],
+    "summary_zh_native": "Mirabase 是面向 AI Agent 的开源上下文系统，提供让 Agent 获得更好 Context 所需的一切。",
+    "highlights_zh": [
+      "Docker Engine 20.10 及以上、Compose 2.24 及以上（macOS 可用 Docker Desktop、OrbStack 或 Colima，Linux 请安装 docker-ce 和 docker-compose-plugin），为 Docker 分配 6 GiB 内存，并留出 12 GB 可用磁盘",
+      "兼容 Bash 的 shell（Windows 请使用集成 Docker Desktop 的 WSL 2，并在 WSL 内用 WSL 自带的 git 克隆，见需要准备什么）。",
+      "Context Compiler。 一次调用即可在任务的 token 预算内返回带引用的段落和记忆：在 1,540 道 LoCoMo 题目上，输入 token 比全量上下文减少 82%，准确率达到全量上下文的 96%（基准评测）。",
+      "运行时无需模型 API 密钥，也无需在本地安装 Node.js：入门环境在 Docker 中运行，自带一个本地小型嵌入模型，因此文件、版本和检索立即可用。"
+    ],
+    "chinese_readme": "README.zh-CN.md"
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-22T11:37:58+00:00",
+  "categories": [
+    "desktop-ui",
+    "parallelism",
+    "self-hosting-gateways"
+  ],
+  "primary_category": "self-hosting-gateways",
+  "lifecycle": {
+    "state": "superseded",
+    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (9/9).",
+    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (9/9)。",
+    "superseded_by": "affaan-m/ECC",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "mirabase/mirabase",
+      "challenger": "affaan-m/ecc",
+      "incumbent_name": "mirabase/mirabase",
+      "challenger_name": "affaan-m/ECC",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "api-gateway",
+        "cross-agent-support",
+        "mcp-support",
+        "memory-context",
+        "model-routing",
+        "notifications",
+        "self-hosted",
+        "skills-plugins"
+      ],
+      "star_ratio": 277.467,
+      "momentum_ratio": 6.285,
+      "setup_delta": 0,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (9/9)",
+        "277.47x the stars (326,579 vs 1,177)",
+        "6.29x the star velocity (493.2/day vs 78.5/day)",
+        "no harder to set up (57 vs 57 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "cross-agent-support",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "notifications",
+          "self-hosted",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "parallel-execution",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 71,
+        "challenger_health": 89,
+        "incumbent_setup_score": 57,
+        "challenger_setup_score": 57
+      }
+    }
+  }
+}

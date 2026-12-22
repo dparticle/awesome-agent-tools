@@ -6,8 +6,8 @@
   "url": "https://github.com/flyhero/antumi",
   "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
   "homepage": "",
-  "stars": 1354,
-  "forks": 205,
+  "stars": 1371,
+  "forks": 209,
   "open_issues": 50,
   "language": "TypeScript",
   "license": "AGPL-3.0",
@@ -27,74 +27,59 @@
     "multi-agent"
   ],
   "created_at": "2026-09-25T08:18:28Z",
-  "updated_at": "2026-12-21T10:07:52Z",
-  "pushed_at": "2026-12-21T11:42:53Z",
+  "updated_at": "2026-12-22T09:59:42Z",
+  "pushed_at": "2026-12-22T09:54:32Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 87,
+  "age_days": 88,
   "days_since_push": 0,
-  "health_score": 58,
+  "health_score": 56,
   "health_components": {
-    "popularity": 62.6,
-    "momentum": 10.2,
+    "popularity": 62.7,
+    "momentum": 10.3,
     "maintenance": 100.0,
-    "documentation": 64.0,
+    "documentation": 51.0,
     "accessibility": 66.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 61,
+    "stars_gained": 62,
     "days_span": 5,
-    "stars_per_day": 12.2,
-    "lifetime_stars_per_day": 15.56,
+    "stars_per_day": 12.4,
+    "lifetime_stars_per_day": 15.58,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "flyhero/antumi",
-    "readme_chars": 19345,
+    "readme_chars": 9314,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
       "mobile-access",
+      "multi-agent-orchestration",
       "worktree-isolation",
-      "billing-metering",
-      "usage-analytics",
-      "memory-context",
-      "mcp-support",
-      "security-isolation",
       "gui-desktop",
-      "notifications",
       "cross-agent-support"
     ],
     "capability_evidence": {
       "multi-account-switching": "",
-      "quota-management": "或鸿蒙手机上看会话、回答确认、发消息和文件、新建和开始任务；Android 还能在「智能体」页处理派出去的活。",
-      "mobile-access": "x64 windows-x64.exe SmartScreen 拦一下，点「更多信息 → 仍要运行」",
-      "worktree-isolation": "、查根因 一件要拆开做的事 动手之前，先把方案聊清楚",
-      "billing-metering": "",
-      "usage-analytics": "### 几个智能体一起干 打 @ 把一块活交给另一个智能体，结果自动回到主会话；成员拿不准时先问主会话。",
-      "memory-context": "",
-      "mcp-support": "",
-      "security-isolation": "",
-      "gui-desktop": "macOS · Apple Silicon macos-arm64.dmg 拖进「应用程序」，再去掉隔离属性（见下）",
-      "notifications": "id android-arm64-v8a.apk 在手机端的版本里，装好后和电脑配对",
-      "cross-agent-support": "Mentions Claude Code, Codex, Cursor, Gemini CLI"
+      "quota-management": "插件把 GitHub、Jira、Linear 或禅道接入收件箱。",
+      "mobile-access": "",
+      "multi-agent-orchestration": "",
+      "worktree-isolation": "",
+      "gui-desktop": "下载 · 无缝衔接 · 团队 · 手机端 · 使用指南 · English 桌面分屏 · Claude Code 正在跑测试，Codex 等你批准升级 React。",
+      "cross-agent-support": "Mentions Claude Code, Codex"
     },
     "capability_hits": {
-      "multi-account-switching": 2,
-      "quota-management": 2,
-      "mobile-access": 2,
+      "multi-account-switching": 1,
+      "quota-management": 3,
+      "mobile-access": 1,
+      "multi-agent-orchestration": 1,
       "worktree-isolation": 1,
-      "billing-metering": 3,
-      "usage-analytics": 1,
-      "memory-context": 1,
-      "mcp-support": 1,
-      "security-isolation": 1,
       "gui-desktop": 1,
-      "notifications": 6,
-      "cross-agent-support": 5
+      "cross-agent-support": 2
     },
     "friction": {
       "level": "low",
@@ -114,49 +99,43 @@
         "macOS",
         "Windows",
         "Linux",
+        "iOS",
         "Android"
       ],
       "note_en": "Easy. install via native installer / package; needs git clone (build from source), pnpm install/build",
       "note_zh": "较易上手。可通过 native installer / package 安装；需要 git clone (build from source)、pnpm install/build"
     },
-    "doc_score": 64,
+    "doc_score": 51,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
       "has section headings",
       "documents installation",
-      "documents configuration",
       "has troubleshooting/FAQ",
       "has contribution guidance",
-      "mentions licensing",
       "has a table of contents",
-      "has a Chinese translation",
+      "documents changes",
       "explains architecture"
     ],
     "agents": [
       "Claude Code",
-      "Codex",
-      "Gemini CLI",
-      "OpenCode",
-      "Cursor"
+      "Codex"
     ],
-    "summary_en": "给 Claude Code、Codex 起个名字，交代好职责、记忆和权限，它就是一个能独立干活的智能体： 有自己的常驻会话，接 Bug、做任务、按点巡视、在群里答同事的问题，把要你点头的事收到一处。",
+    "summary_en": "让 Claude Code、Codex 分头写代码，在电脑或手机上验收。",
     "summary_zh": "",
     "install_hint": "",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
-      "score": 1,
-      "signals": [
-        "Chinese: directory framing"
-      ],
-      "external_link_ratio": 0.982
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 1.718
     },
     "highlights": [
-      "都在你的电脑上。 任务、会话和设置存在 ~/.antumi/。后端只监听 127.0.0.1，连它要带本机的 token；打开手机连接后，才另开一个给已配对手机用的端口。",
-      "密钥单独放。 任务来源的 token 存在权限 600 的文件里，只交给对应的来源，不会返回给界面，也不会交给 Agent。",
-      "ZCode 用桌面版（装在默认位置即可，不需要命令行）或 zcode-app-cli；Antigravity 在设置 → 外部智能体里下载。",
-      "交一个小任务。 侧栏「任务」点 +，选项目，执行者选刚建的智能体，写一句要改什么，点「开始执行」。Antumi 建好独立的 worktree，先出计划，你批准后它才改代码。"
+      "Agent 自动检测。 启动后识别电脑上已装、已登录的 Claude Code、Codex 等，沿用原来的账号，无需注册 Antumi 账号。",
+      "额度用完，接着跑。 支持多账号的 Agent 检测到额度耗尽后，可以自动切到有额度的账号。也可以把当前会话移交给其他 Agent。",
+      "会话接着聊。 终端里聊到一半的会话，一键接着聊，也可以在「设置 → 会话」导入全部历史会话。",
+      "在群里回答项目问题。 接入飞书、Lark、钉钉、企业微信或 Slack，同事在群里 @ 智能体，它默认只读你指定的项目，在原处回答。"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -167,11 +146,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:35+00:00",
+  "fetched_at": "2026-12-22T11:37:53+00:00",
   "categories": [
-    "analytics",
-    "billing",
-    "notifications"
+    "billing"
   ],
   "primary_category": "billing",
   "lifecycle": {

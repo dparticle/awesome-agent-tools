@@ -6,9 +6,9 @@
   "url": "https://github.com/KKKKhazix/agent-autoloop",
   "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
   "homepage": "",
-  "stars": 7556,
+  "stars": 7569,
   "forks": 1372,
-  "open_issues": 4,
+  "open_issues": 10,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -25,27 +25,27 @@
     "workflow"
   ],
   "created_at": "2026-11-03T08:02:11Z",
-  "updated_at": "2026-12-21T10:41:49Z",
-  "pushed_at": "2026-12-21T01:40:02Z",
+  "updated_at": "2026-12-22T10:49:47Z",
+  "pushed_at": "2026-12-22T01:43:59Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 48,
+  "age_days": 49,
   "days_since_push": 0,
-  "health_score": 63,
+  "health_score": 62,
   "health_components": {
     "popularity": 77.6,
-    "momentum": 16.2,
+    "momentum": 13.0,
     "maintenance": 100.0,
     "documentation": 59.0,
     "accessibility": 66.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 97,
+    "stars_gained": 78,
     "days_span": 5,
-    "stars_per_day": 19.4,
-    "lifetime_stars_per_day": 157.42,
+    "stars_per_day": 15.6,
+    "lifetime_stars_per_day": 154.47,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -150,7 +150,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:00+00:00",
+  "fetched_at": "2026-12-22T11:37:16+00:00",
   "categories": [
     "billing"
   ],
@@ -179,14 +179,14 @@
         "session-persistence",
         "usage-analytics"
       ],
-      "star_ratio": 2.943,
-      "momentum_ratio": 4.804,
+      "star_ratio": 2.955,
+      "momentum_ratio": 6.59,
       "setup_delta": -2,
-      "dominance": 0.991,
+      "dominance": 0.997,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "2.94x the stars (22,236 vs 7,556)",
-        "4.80x the star velocity (93.2/day vs 19.4/day)",
+        "2.95x the stars (22,364 vs 7,569)",
+        "6.59x the star velocity (102.8/day vs 15.6/day)",
         "no harder to set up (32 vs 34 friction)"
       ],
       "reasons_zh": [],
@@ -220,8 +220,8 @@
           "voice-input",
           "worktree-isolation"
         ],
-        "incumbent_health": 63,
-        "challenger_health": 82,
+        "incumbent_health": 62,
+        "challenger_health": 84,
         "incumbent_setup_score": 34,
         "challenger_setup_score": 32
       }

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 13,965 |
-| Star velocity | 290.8/day (history basis, 5d span) |
+| Stars | 14,150 |
+| Star velocity | 279.0/day (history basis, 5d span) |
 | Health score | 87/100 |
 | Documentation | 65/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Python |
 | Created | 2026-11-17 |
-| Last push | 2026-12-21 (0 days ago) |
-| Analyzed README | 18,524 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-22 (0 days ago) |
+| Analyzed README | 19,751 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -36,7 +36,7 @@
 
 ### GUI / desktop app
 
-> des the uv tool installation.
+> ades a uv installation there.
 
 ### Cross-agent support
 
@@ -77,7 +77,7 @@ Score **65/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 82.9 |
+| popularity | 83.0 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 65.0 |

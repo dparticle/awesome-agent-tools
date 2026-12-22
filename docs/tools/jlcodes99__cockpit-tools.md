@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 22,236 |
-| Star velocity | 93.2/day (history basis, 5d span) |
-| Health score | 82/100 |
+| Stars | 22,364 |
+| Star velocity | 102.8/day (history basis, 5d span) |
+| Health score | 84/100 |
 | Documentation | 67/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | not declared |
 | Language | Rust |
 | Created | 2026-01-16 |
-| Last push | 2026-12-21 (0 days ago) |
-| Analyzed README | 25,426 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-22 (0 days ago) |
+| Analyzed README | 26,087 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -45,8 +45,6 @@
 > E 账号管理工具，目前支持 Antigravity IDE、Codex、GitHub Copilot、Windsurf、Kiro、Cursor、Grok CLI、CodeBuddy、CodeBuddy CN、Qoder、Qoder CN、Trae、TraeWork、Trae CN、TraeWork CN、Zed、ZCode、T3 Code、Orca 和 WorkBuddy AI，并支持多账号多实例并行运行。
 
 ### Workspace isolation
-
-> ns/Cockpit Tools.app'），请先删除旧版本再安装：
 
 ### Model / provider routing
 
@@ -78,7 +76,7 @@
 
 ### GUI / desktop app
 
-> WebSocket 关闭 + 不共享用户目录 + 定期清理不再使用的账号。
+> gravity IDE 或官方 CLI（agy）。
 
 ### Notifications
 
@@ -128,8 +126,8 @@ Score **67/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 86.9 |
-| momentum | 77.7 |
+| popularity | 87.0 |
+| momentum | 85.7 |
 | maintenance | 100.0 |
 | documentation | 67.0 |
 | accessibility | 68.0 |

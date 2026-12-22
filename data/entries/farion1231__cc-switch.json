@@ -6,9 +6,9 @@
   "url": "https://github.com/farion1231/cc-switch",
   "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
   "homepage": "https://ccswitch.io",
-  "stars": 162917,
-  "forks": 10573,
-  "open_issues": 808,
+  "stars": 163156,
+  "forks": 10585,
+  "open_issues": 819,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -33,12 +33,12 @@
     "wsl-support"
   ],
   "created_at": "2025-08-04T14:16:16Z",
-  "updated_at": "2026-12-21T11:48:32Z",
-  "pushed_at": "2026-12-21T07:25:51Z",
+  "updated_at": "2026-12-22T11:28:59Z",
+  "pushed_at": "2026-12-22T09:31:34Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 503,
+  "age_days": 504,
   "days_since_push": 0,
   "health_score": 94,
   "health_components": {
@@ -50,16 +50,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1091,
+    "stars_gained": 1125,
     "days_span": 5,
-    "stars_per_day": 218.2,
-    "lifetime_stars_per_day": 323.89,
+    "stars_per_day": 225.0,
+    "lifetime_stars_per_day": 323.72,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "farion1231/cc-switch",
-    "readme_chars": 41185,
+    "readme_chars": 41800,
     "capabilities": [
       "multi-account-switching",
       "auto-failover",
@@ -77,7 +77,7 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "multi-account-switching": "For Codex, you can also sign in to multiple ChatGPT accounts inside CC Switch via \"Sign in with ChatGPT\" and choose an \"Account to use\" for each OpenAI Official card, so switching between multiple Plus, Pro, or Team acc…",
+      "multi-account-switching": "- **Accounts (Beta)** — Sign in to multiple accounts across Claude, GitHub Copilot, ChatGPT, xAI (Grok), Kimi Code, Antigravity, WorkBuddy, CodeBuddy, and Qoder — as well as official sign-in for DeepSeek Harness (single…",
       "auto-failover": "ools and Claude Desktop, so nothing you had configured is lost.",
       "parallel-execution": "",
       "model-routing": "- **Third-party providers for Claude Desktop** — Connect directly to Anthropic-compatible endpoints; for non-Claude models, choose \"Model Mapping\" to map tiers like Sonnet, Opus, and Haiku to the provider's actual model…",
@@ -93,7 +93,7 @@
       "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Gemini CLI"
     },
     "capability_hits": {
-      "multi-account-switching": 1,
+      "multi-account-switching": 2,
       "auto-failover": 6,
       "parallel-execution": 1,
       "model-routing": 6,
@@ -170,13 +170,13 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.219
+      "external_link_ratio": 0.215
     },
     "highlights": [
       "Notes — Aggregation doesn't provide failover; Claude Code requires version 2.1.243 or later; Codex, Claude Desktop, and Antigravity need a restart after the aggregated list changes, while C…",
+      "API format conversion — Local routing converts requests between Anthropic Messages, OpenAI Chat Completions, OpenAI Responses, and Gemini Native: Claude Code and Claude Desktop can use Open…",
       "Local Routing: CC Switch forwards requests on your machine and converts API formats; see Local Routing & Failover below.",
-      "Sessions: Browse and search conversation history, open the reading view, and copy a resume command to continue a conversation (resuming OpenClaw, Hermes, DeepSeek Harness, WorkBuddy, and ZC…",
-      "API format conversion — Local routing converts requests between Anthropic Messages, OpenAI Chat Completions, OpenAI Responses, and Gemini Native: Claude Code and Claude Desktop can use Open…"
+      "Sessions: Browse and search conversation history, open the reading view, and copy a resume command to continue a conversation (resuming OpenClaw, Hermes, DeepSeek Harness, WorkBuddy, and ZC…"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -187,13 +187,13 @@
     "seed_reason": "The incumbent all-in-one provider/account switcher for Claude Code, Codex and friends.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-21T11:49:47+00:00",
+  "fetched_at": "2026-12-22T11:37:01+00:00",
   "categories": [
-    "billing",
-    "failover",
-    "providers"
+    "billing-2",
+    "desktop-ui",
+    "failover"
   ],
-  "primary_category": "failover",
+  "primary_category": "billing-2",
   "lifecycle": {
     "state": "active",
     "note_en": "Still the most widely used tool in this space and actively maintained.",
@@ -225,13 +225,13 @@
         "Both manage multiple accounts and providers for Claude Code and Codex, and magpie additionally routes other models through the same agent loop.",
         "covers 43% of farion1231/cc-switch's capabilities (6/14)",
         "not covered: auto-failover, billing-metering, memory-context, parallel-execution, provider-aggregation, session-persistence, skills-plugins, usage-analytics",
-        "0.31x the stars (50,944 vs 162,917)"
+        "0.31x the stars (51,263 vs 163,156)"
       ],
       "reasons_zh": [
         "两者都为 Claude Code 和 Codex 管理多账号与多供应商，而 magpie 还能让其他模型走同一套 Agent 流程。",
         "覆盖 farion1231/cc-switch 的 43% 能力（6/14）",
         "未覆盖：auto-failover、billing-metering、memory-context、parallel-execution、provider-aggregation、session-persistence、skills-plugins、usage-analytics",
-        "star 数为 0.31 倍（50,944 vs 162,917）"
+        "star 数为 0.31 倍（51,263 vs 163,156）"
       ],
       "evidence": {
         "curated": true,

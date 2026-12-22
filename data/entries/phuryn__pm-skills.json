@@ -6,8 +6,8 @@
   "url": "https://github.com/phuryn/pm-skills",
   "description": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.",
   "homepage": "https://www.productcompass.pm/p/pm-skills-2-red-team-ship",
-  "stars": 28879,
-  "forks": 2899,
+  "stars": 28902,
+  "forks": 2895,
   "open_issues": 54,
   "language": "",
   "license": "MIT",
@@ -21,27 +21,27 @@
     "product-management"
   ],
   "created_at": "2026-03-01T23:33:44Z",
-  "updated_at": "2026-12-21T11:36:28Z",
+  "updated_at": "2026-12-22T11:24:19Z",
   "pushed_at": "2026-11-08T23:10:04Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 294,
-  "days_since_push": 42,
+  "age_days": 295,
+  "days_since_push": 43,
   "health_score": 61,
   "health_components": {
     "popularity": 89.2,
-    "momentum": 14.7,
+    "momentum": 14.8,
     "maintenance": 78.0,
     "documentation": 53.0,
     "accessibility": 73.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 88,
+    "stars_gained": 89,
     "days_span": 5,
-    "stars_per_day": 17.6,
-    "lifetime_stars_per_day": 98.23,
+    "stars_per_day": 17.8,
+    "lifetime_stars_per_day": 97.97,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -134,7 +134,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:19+00:00",
+  "fetched_at": "2026-12-22T11:37:36+00:00",
   "categories": [
     "parallelism"
   ],
@@ -160,14 +160,14 @@
         "skills-plugins",
         "usage-analytics"
       ],
-      "star_ratio": 1.841,
-      "momentum_ratio": 17.898,
+      "star_ratio": 1.867,
+      "momentum_ratio": 26.034,
       "setup_delta": -4,
-      "dominance": 0.889,
+      "dominance": 0.892,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "1.84x the stars (53,169 vs 28,879)",
-        "17.90x the star velocity (315.0/day vs 17.6/day)",
+        "1.87x the stars (53,960 vs 28,902)",
+        "26.03x the star velocity (463.4/day vs 17.8/day)",
         "no harder to set up (23 vs 27 friction)"
       ],
       "reasons_zh": [],

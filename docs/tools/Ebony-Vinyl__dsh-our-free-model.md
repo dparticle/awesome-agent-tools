@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 100,467 |
-| Star velocity | 1154.8/day (lifetime basis, 87d span) |
+| Stars | 100,794 |
+| Star velocity | 1145.4/day (lifetime basis, 88d span) |
 | Health score | 94/100 |
 | Documentation | 60/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | NOASSERTION |
 | Language | JavaScript |
 | Created | 2026-09-24 |
-| Last push | 2026-12-21 (0 days ago) |
-| Analyzed README | 20,263 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-22 (0 days ago) |
+| Analyzed README | 20,346 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -52,7 +52,7 @@
 
 ### API gateway / proxy
 
-> 里的「视觉特效」开关默认关闭，鱼缸与业务功能不受影响。
+> 客户端协议下验证（实测场景含 Start Plan 的 GLM-5.4 等模型）。
 
 ### Usage analytics
 
@@ -64,11 +64,7 @@
 
 ### GUI / desktop app
 
-> - 账号渠道与 EAC：含两个可选的「限流打散」开关（请求前延迟 50–100ms、多账号轮转分摊），默认关闭，在「渠道」页顶部打开。
-
 ### Notifications
-
-> 50–100ms、多账号轮转分摊），默认关闭，在「渠道」页顶部打开。
 
 ### Cross-agent support
 

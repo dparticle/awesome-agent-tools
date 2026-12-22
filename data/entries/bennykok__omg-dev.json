@@ -7,7 +7,7 @@
   "description": "omg.dev — Remote control for claude, codex, cursor, opencode, pi, grok, jcode with mobile client",
   "homepage": "https://omg.dev",
   "stars": 563,
-  "forks": 43,
+  "forks": 42,
   "open_issues": 1,
   "language": "TypeScript",
   "license": "MIT",
@@ -25,11 +25,11 @@
   ],
   "created_at": "2026-06-17T07:33:04Z",
   "updated_at": "2026-12-21T06:29:58Z",
-  "pushed_at": "2026-12-20T20:04:03Z",
+  "pushed_at": "2026-12-21T20:03:16Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 187,
+  "age_days": 188,
   "days_since_push": 0,
   "health_score": 50,
   "health_components": {
@@ -44,7 +44,7 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 3.01,
+    "lifetime_stars_per_day": 2.99,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -146,81 +146,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:52+00:00",
+  "fetched_at": "2026-12-22T11:38:12+00:00",
   "categories": [
-    "desktop-ui",
     "mobile",
-    "notifications"
+    "parallelism"
   ],
   "primary_category": "mobile",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by greenfield-inc/Pane: covers 100% of capabilities (8/8).",
-    "note_zh": "已被 greenfield-inc/Pane 取代：covers 100% of capabilities (8/8)。",
-    "superseded_by": "greenfield-inc/Pane",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "bennykok/omg.dev",
-      "challenger": "greenfield-inc/pane",
-      "incumbent_name": "BennyKok/omg.dev",
-      "challenger_name": "greenfield-inc/Pane",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "gui-desktop",
-        "mobile-access",
-        "multi-agent-orchestration",
-        "notifications",
-        "remote-control",
-        "self-hosted"
-      ],
-      "star_ratio": 1.329,
-      "momentum_ratio": 17.0,
-      "setup_delta": -2,
-      "dominance": 0.815,
-      "reasons": [
-        "covers 100% of capabilities (8/8)",
-        "1.33x the stars (748 vs 563)",
-        "17.00x the star velocity (3.4/day vs 0.2/day)",
-        "no harder to set up (29 vs 31 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mobile-access",
-          "multi-agent-orchestration",
-          "notifications",
-          "remote-control",
-          "self-hosted"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "parallel-execution",
-          "remote-control",
-          "self-hosted",
-          "team-collaboration",
-          "voice-input",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 50,
-        "challenger_health": 56,
-        "incumbent_setup_score": 31,
-        "challenger_setup_score": 29
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

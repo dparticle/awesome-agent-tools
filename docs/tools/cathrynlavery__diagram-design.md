@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 83,325 |
-| Star velocity | 171.6/day (history basis, 5d span) |
+| Stars | 83,501 |
+| Star velocity | 180.2/day (history basis, 5d span) |
 | Health score | 92/100 |
 | Documentation | 73/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | HTML |
 | Created | 2026-04-16 |
-| Last push | 2026-12-19 (1 days ago) |
-| Analyzed README | 66,771 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-22 (0 days ago) |
+| Analyzed README | 66,800 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 

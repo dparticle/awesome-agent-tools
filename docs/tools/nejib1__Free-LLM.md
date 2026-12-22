@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,402 |
-| Star velocity | 10.4/day (history basis, 5d span) |
+| Stars | 1,420 |
+| Star velocity | 13.0/day (history basis, 5d span) |
 | Health score | 61/100 |
 | Documentation | 80/100 |
 | Tier | 🔹 Notable |
@@ -21,14 +21,14 @@
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-02-13 |
-| Last push | 2026-12-21 (0 days ago) |
-| Analyzed README | 84,216 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-22 (0 days ago) |
+| Analyzed README | 87,546 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-account switching
 
-> on request: sealion@aisingapore.org) Qwen SEA-LION v4.5 27B Instruct, Llama SEA-LION v3.5 70B Reasoning, SEA-Guard (safety), SEA-LION Embedding 600M
+> request: sealion@aisingapore.org) Qwen SEA-LION v4.5 27B Instruct, Llama SEA-LION v3.5 70B Reasoning, SEA-Guard (safety), SEA-LION Embedding 600M
 
 ### Quota & usage management
 
@@ -111,8 +111,8 @@ Score **80/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 62.9 |
-| momentum | 8.7 |
+| popularity | 63.0 |
+| momentum | 10.8 |
 | maintenance | 100.0 |
 | documentation | 80.0 |
 | accessibility | 70.0 |

@@ -39,7 +39,7 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 210,
+  "age_days": 211,
   "days_since_push": 0,
   "health_score": 51,
   "health_components": {
@@ -52,9 +52,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 15,
-    "days_span": 30,
-    "stars_per_day": 0.5,
-    "lifetime_stars_per_day": 2.14,
+    "days_span": 31,
+    "stars_per_day": 0.48,
+    "lifetime_stars_per_day": 2.13,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -144,7 +144,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:58+00:00",
+  "fetched_at": "2026-12-22T11:38:19+00:00",
   "categories": [
     "billing",
     "parallelism"

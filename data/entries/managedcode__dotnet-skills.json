@@ -6,7 +6,7 @@
   "url": "https://github.com/managedcode/dotnet-skills",
   "description": "One of the largest .NET-focused skill collections for AI coding assistants, with a catalog, CLI, and orchestration agents for Codex, Claude Code, GitHub Copilot, Gemini, and Junie.",
   "homepage": "https://skills.managed-code.com",
-  "stars": 536,
+  "stars": 537,
   "forks": 40,
   "open_issues": 0,
   "language": "Python",
@@ -21,27 +21,27 @@
     "skills"
   ],
   "created_at": "2026-03-15T10:43:01Z",
-  "updated_at": "2026-12-20T20:51:29Z",
-  "pushed_at": "2026-12-20T09:50:49Z",
+  "updated_at": "2026-12-21T21:10:37Z",
+  "pushed_at": "2026-12-22T10:56:24Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 281,
-  "days_since_push": 1,
+  "age_days": 282,
+  "days_since_push": 0,
   "health_score": 56,
   "health_components": {
     "popularity": 54.6,
-    "momentum": 0.5,
+    "momentum": 0.7,
     "maintenance": 100.0,
     "documentation": 64.0,
     "accessibility": 90.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 1.91,
+    "stars_per_day": 0.8,
+    "lifetime_stars_per_day": 1.9,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -133,7 +133,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:53+00:00",
+  "fetched_at": "2026-12-22T11:38:14+00:00",
   "categories": [
     "parallelism"
   ],
@@ -161,14 +161,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 2.123,
-      "momentum_ratio": 1.333,
+      "star_ratio": 2.121,
+      "momentum_ratio": 1.0,
       "setup_delta": 12,
-      "dominance": 0.697,
+      "dominance": 0.661,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "2.12x the stars (1,138 vs 536)",
-        "1.33x the star velocity (0.8/day vs 0.6/day)",
+        "2.12x the stars (1,139 vs 537)",
+        "1.00x the star velocity (0.8/day vs 0.8/day)",
         "slightly heavier setup (+12 friction, within tolerance)"
       ],
       "reasons_zh": [],

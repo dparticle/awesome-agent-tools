@@ -6,9 +6,9 @@
   "url": "https://github.com/ruvnet/metaharness",
   "description": "🛠️ The meta-harness for AI agents — scaffold your own focused, branded agent harness with its own npx CLI, MCP server, memory, learning loop, and witness-signed releases. Works with Claude Code, Codex, pi.dev, Hermes, OpenClaw, and RVM (hardware-isolated sandbox).",
   "homepage": "https://ruv.io",
-  "stars": 788,
+  "stars": 790,
   "forks": 105,
-  "open_issues": 250,
+  "open_issues": 252,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,27 +34,27 @@
     "sandboxing"
   ],
   "created_at": "2026-06-13T18:29:11Z",
-  "updated_at": "2026-12-21T05:51:39Z",
-  "pushed_at": "2026-12-21T10:23:53Z",
+  "updated_at": "2026-12-22T07:28:40Z",
+  "pushed_at": "2026-12-22T09:27:52Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 190,
+  "age_days": 191,
   "days_since_push": 0,
-  "health_score": 52,
+  "health_score": 53,
   "health_components": {
-    "popularity": 57.9,
-    "momentum": 0.7,
+    "popularity": 58.0,
+    "momentum": 1.0,
     "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 42.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 4,
+    "stars_gained": 6,
     "days_span": 5,
-    "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 4.15,
+    "stars_per_day": 1.2,
+    "lifetime_stars_per_day": 4.14,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -160,9 +160,8 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:45+00:00",
+  "fetched_at": "2026-12-22T11:38:05+00:00",
   "categories": [
-    "desktop-ui",
     "parallelism",
     "self-hosting-gateways"
   ],
@@ -190,14 +189,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 413.692,
-      "momentum_ratio": 549.0,
+      "star_ratio": 413.391,
+      "momentum_ratio": 411.0,
       "setup_delta": -1,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "413.69x the stars (325,989 vs 788)",
-        "549.00x the star velocity (439.2/day vs 0.8/day)",
+        "413.39x the stars (326,579 vs 790)",
+        "411.00x the star velocity (493.2/day vs 1.2/day)",
         "no harder to set up (57 vs 58 friction)"
       ],
       "reasons_zh": [],
@@ -228,7 +227,7 @@
           "skills-plugins",
           "worktree-isolation"
         ],
-        "incumbent_health": 52,
+        "incumbent_health": 53,
         "challenger_health": 89,
         "incumbent_setup_score": 58,
         "challenger_setup_score": 57

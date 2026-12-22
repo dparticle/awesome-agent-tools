@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 903 |
+| Stars | 904 |
 | Star velocity | 1.4/day (history basis, 5d span) |
 | Health score | 53/100 |
 | Documentation | 70/100 |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Go |
 | Created | 2026-09-05 |
-| Last push | 2026-12-10 (10 days ago) |
+| Last push | 2026-12-10 (11 days ago) |
 | Analyzed README | 21,493 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (5/5).

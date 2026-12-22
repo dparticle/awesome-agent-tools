@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Swift |
 | Created | 2026-03-12 |
-| Last push | 2026-09-17 (95 days ago) |
+| Last push | 2026-09-17 (96 days ago) |
 | Analyzed README | 3,609 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools)** — Superseded by WhiteBr1ck/agy-powertools: covers 100% of capabilities (4/4).

@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 343,
-  "days_since_push": 1,
+  "age_days": 344,
+  "days_since_push": 2,
   "health_score": 52,
   "health_components": {
     "popularity": 54.0,
@@ -168,9 +168,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:54+00:00",
+  "fetched_at": "2026-12-22T11:38:15+00:00",
   "categories": [
-    "notifications",
+    "isolation-parallelism",
     "self-hosting-gateways"
   ],
   "primary_category": "self-hosting-gateways",

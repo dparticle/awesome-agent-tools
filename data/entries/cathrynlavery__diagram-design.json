@@ -6,9 +6,9 @@
   "url": "https://github.com/cathrynlavery/diagram-design",
   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
   "homepage": "https://diagramdesign.dev",
-  "stars": 83325,
-  "forks": 5734,
-  "open_issues": 39,
+  "stars": 83501,
+  "forks": 5642,
+  "open_issues": 34,
   "language": "HTML",
   "license": "MIT",
   "topics": [
@@ -22,13 +22,13 @@
     "svg"
   ],
   "created_at": "2026-04-16T18:01:16Z",
-  "updated_at": "2026-12-21T11:41:16Z",
-  "pushed_at": "2026-12-19T23:24:47Z",
+  "updated_at": "2026-12-22T10:49:45Z",
+  "pushed_at": "2026-12-22T04:30:02Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 248,
-  "days_since_push": 1,
+  "age_days": 249,
+  "days_since_push": 0,
   "health_score": 92,
   "health_components": {
     "popularity": 98.4,
@@ -39,16 +39,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 858,
+    "stars_gained": 901,
     "days_span": 5,
-    "stars_per_day": 171.6,
-    "lifetime_stars_per_day": 335.99,
+    "stars_per_day": 180.2,
+    "lifetime_stars_per_day": 335.35,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "cathrynlavery/diagram-design",
-    "readme_chars": 66771,
+    "readme_chars": 66800,
     "capabilities": [
       "parallel-execution",
       "billing-metering",
@@ -137,7 +137,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.27
+      "external_link_ratio": 0.269
     },
     "highlights": [
       "python3 skills/diagram-design/scripts/verify_geometry.py reports 0 findings.",
@@ -153,9 +153,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:12+00:00",
+  "fetched_at": "2026-12-22T11:37:29+00:00",
   "categories": [
-    "billing-2"
+    "billing-2",
+    "isolation-parallelism"
   ],
   "primary_category": "billing-2",
   "lifecycle": {

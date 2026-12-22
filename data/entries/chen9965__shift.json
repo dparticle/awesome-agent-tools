@@ -6,9 +6,9 @@
   "url": "https://github.com/chen9965/shift",
   "description": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
   "homepage": "",
-  "stars": 1391,
+  "stars": 1392,
   "forks": 98,
-  "open_issues": 3,
+  "open_issues": 4,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -30,27 +30,27 @@
     "typescript"
   ],
   "created_at": "2026-11-30T17:27:36Z",
-  "updated_at": "2026-12-21T09:20:54Z",
+  "updated_at": "2026-12-22T09:40:34Z",
   "pushed_at": "2026-12-20T10:08:34Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 20,
-  "days_since_push": 1,
-  "health_score": 74,
+  "age_days": 21,
+  "days_since_push": 2,
+  "health_score": 73,
   "health_components": {
     "popularity": 62.9,
-    "momentum": 58.0,
+    "momentum": 55.2,
     "maintenance": 100.0,
     "documentation": 70.0,
     "accessibility": 90.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 1391,
-    "days_span": 20,
-    "stars_per_day": 69.55,
-    "lifetime_stars_per_day": 69.55,
+    "stars_gained": 1392,
+    "days_span": 21,
+    "stars_per_day": 66.29,
+    "lifetime_stars_per_day": 66.29,
     "basis": "lifetime",
     "is_fast_riser": true
   },
@@ -175,7 +175,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:34+00:00",
+  "fetched_at": "2026-12-22T11:37:53+00:00",
   "categories": [
     "isolation-parallelism",
     "parallelism",

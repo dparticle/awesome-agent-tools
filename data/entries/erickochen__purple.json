@@ -6,9 +6,9 @@
   "url": "https://github.com/erickochen/purple",
   "description": "Free, open-source terminal SSH manager and SSH config editor in Rust for macOS and Linux that keeps ~/.ssh/config in sync with 18 cloud providers, monitors live SSH tunnels and manages Docker and Podman containers fleet-wide. Plus scp, Vault SSH certs and an MCP server for AI agents.",
   "homepage": "https://getpurple.sh",
-  "stars": 822,
-  "forks": 45,
-  "open_issues": 5,
+  "stars": 825,
+  "forks": 46,
+  "open_issues": 4,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -34,26 +34,26 @@
     "tui"
   ],
   "created_at": "2026-02-19T16:30:18Z",
-  "updated_at": "2026-12-21T03:39:28Z",
-  "pushed_at": "2026-12-20T14:51:54Z",
+  "updated_at": "2026-12-22T07:37:46Z",
+  "pushed_at": "2026-12-22T09:08:52Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 304,
+  "age_days": 305,
   "days_since_push": 0,
   "health_score": 54,
   "health_components": {
     "popularity": 58.3,
-    "momentum": 0.8,
+    "momentum": 1.3,
     "maintenance": 100.0,
     "documentation": 46.0,
     "accessibility": 85.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 5,
+    "stars_gained": 8,
     "days_span": 5,
-    "stars_per_day": 1.0,
+    "stars_per_day": 1.6,
     "lifetime_stars_per_day": 2.7,
     "basis": "history",
     "is_fast_riser": false
@@ -154,11 +154,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:44+00:00",
+  "fetched_at": "2026-12-22T11:38:04+00:00",
   "categories": [
     "billing",
-    "providers",
-    "self-hosting-gateways"
+    "providers"
   ],
   "primary_category": "providers",
   "lifecycle": {

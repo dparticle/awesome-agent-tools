@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 454 |
-| Star velocity | 2.4/day (history basis, 5d span) |
+| Star velocity | 2.0/day (history basis, 5d span) |
 | Health score | 53/100 |
 | Documentation | 65/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | Apache-2.0 |
 | Language | C# |
 | Created | 2026-06-04 |
-| Last push | 2026-12-20 (0 days ago) |
+| Last push | 2026-12-22 (0 days ago) |
 | Analyzed README | 22,510 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [nexu-io/open-design](https://github.com/nexu-io/open-design)** — Superseded by nexu-io/open-design: covers 100% of capabilities (4/4).
@@ -78,7 +78,7 @@ Score **65/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 53.1 |
-| momentum | 2.0 |
+| momentum | 1.7 |
 | maintenance | 100.0 |
 | documentation | 65.0 |
 | accessibility | 63.0 |

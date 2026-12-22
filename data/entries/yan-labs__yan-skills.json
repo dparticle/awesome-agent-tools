@@ -20,26 +20,26 @@
   ],
   "created_at": "2026-07-05T07:14:39Z",
   "updated_at": "2026-12-19T01:49:47Z",
-  "pushed_at": "2026-12-21T07:13:50Z",
+  "pushed_at": "2026-12-22T04:36:11Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 169,
+  "age_days": 170,
   "days_since_push": 0,
   "health_score": 51,
   "health_components": {
     "popularity": 50.3,
-    "momentum": 0.3,
+    "momentum": 0.2,
     "maintenance": 100.0,
     "documentation": 55.0,
     "accessibility": 64.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 1.93,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 1.92,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -150,11 +150,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:51:05+00:00",
+  "fetched_at": "2026-12-22T11:38:26+00:00",
   "categories": [
     "analytics",
-    "billing",
-    "billing-2"
+    "billing"
   ],
   "primary_category": "billing",
   "lifecycle": {

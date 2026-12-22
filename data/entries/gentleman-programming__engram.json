@@ -6,22 +6,22 @@
   "url": "https://github.com/Gentleman-Programming/engram",
   "description": "Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI.",
   "homepage": "https://gentlemanprogramming.com/engram/",
-  "stars": 8636,
-  "forks": 853,
-  "open_issues": 93,
+  "stars": 8645,
+  "forks": 854,
+  "open_issues": 97,
   "language": "Go",
   "license": "MIT",
   "topics": [
     "gentle-shell-package"
   ],
   "created_at": "2026-02-16T13:38:41Z",
-  "updated_at": "2026-12-21T04:39:30Z",
+  "updated_at": "2026-12-22T08:13:23Z",
   "pushed_at": "2026-12-16T21:27:56Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 307,
-  "days_since_push": 4,
+  "age_days": 308,
+  "days_since_push": 5,
   "health_score": 62,
   "health_components": {
     "popularity": 78.7,
@@ -35,7 +35,7 @@
     "stars_gained": 49,
     "days_span": 5,
     "stars_per_day": 9.8,
-    "lifetime_stars_per_day": 28.13,
+    "lifetime_stars_per_day": 28.07,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -130,7 +130,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:20+00:00",
+  "fetched_at": "2026-12-22T11:37:38+00:00",
   "categories": [
     "memory-sessions"
   ],

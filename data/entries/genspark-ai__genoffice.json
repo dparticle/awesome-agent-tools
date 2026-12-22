@@ -6,9 +6,9 @@
   "url": "https://github.com/genspark-ai/genoffice",
   "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
   "homepage": "https://genoffice.ai/",
-  "stars": 15564,
-  "forks": 2067,
-  "open_issues": 117,
+  "stars": 15664,
+  "forks": 2076,
+  "open_issues": 122,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,33 +34,33 @@
     "xlsx"
   ],
   "created_at": "2026-07-31T09:40:58Z",
-  "updated_at": "2026-12-21T11:10:44Z",
-  "pushed_at": "2026-12-21T07:43:49Z",
+  "updated_at": "2026-12-22T11:31:04Z",
+  "pushed_at": "2026-12-22T06:16:09Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 143,
+  "age_days": 144,
   "days_since_push": 0,
-  "health_score": 81,
+  "health_score": 80,
   "health_components": {
-    "popularity": 83.8,
-    "momentum": 77.5,
+    "popularity": 83.9,
+    "momentum": 72.0,
     "maintenance": 100.0,
     "documentation": 61.0,
     "accessibility": 80.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 465,
+    "stars_gained": 432,
     "days_span": 5,
-    "stars_per_day": 93.0,
-    "lifetime_stars_per_day": 108.84,
+    "stars_per_day": 86.4,
+    "lifetime_stars_per_day": 108.78,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "genspark-ai/genoffice",
-    "readme_chars": 56184,
+    "readme_chars": 59998,
     "capabilities": [
       "parallel-execution",
       "model-routing",
@@ -73,6 +73,7 @@
       "mcp-support",
       "self-hosted",
       "gui-desktop",
+      "voice-input",
       "cross-agent-support"
     ],
     "capability_evidence": {
@@ -82,11 +83,12 @@
       "billing-metering": "export as PDF or a native editable Word document.",
       "usage-analytics": "ub Copilot, OpenCode and Windsurf",
       "memory-context": "he top hits leave the device; the index itself never does.",
-      "skills-plugins": "l, OpenRouter, Requesty, Opper, Cheaper Inference, Atlas Cloud, or any OpenAI-compatible endpoint, local",
-      "agent-runtime": "ails and requirements in Download.",
-      "mcp-support": "文 · 한국어 · 日本語 · العربية · Русский · Italiano · Nederlands · Polski · Čeština · Bahasa Indonesia · Bahasa Melayu · ไทย · हिन्दी · עברית · Tiếng Việt · Türkçe · Magyar",
+      "skills-plugins": "\"make a three-slide deck from this\" or \"undo that\" and",
+      "agent-runtime": ", through the provider you chose.",
+      "mcp-support": "لعربية · Русский · Italiano · Nederlands · Polski · Čeština · Bahasa Indonesia · Bahasa Melayu · ไทย · हिन्दी · עברית · Tiếng Việt · Türkçe · Magyar",
       "self-hosted": "he same entry exists in every app.",
       "gui-desktop": "MIT) — font parsing for metrics",
+      "voice-input": "çais · 简体中文 · 繁體中文 · 한국어 · 日本語 · العربية · Русский · Italiano · Nederlands · Polski · Čeština · Bahasa Indonesia · Bahasa Melayu · ไทย · हिन्दी · עברית · Tiếng Việt · Türkçe · Magyar",
       "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Cursor"
     },
     "capability_hits": {
@@ -101,6 +103,7 @@
       "mcp-support": 17,
       "self-hosted": 2,
       "gui-desktop": 3,
+      "voice-input": 7,
       "cross-agent-support": 6
     },
     "friction": {
@@ -164,7 +167,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.748
+      "external_link_ratio": 0.7
     },
     "highlights": [
       "Yours to run. Native apps for macOS, Windows and Linux; files stay on your",
@@ -179,13 +182,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:20+00:00",
+  "fetched_at": "2026-12-22T11:37:37+00:00",
   "categories": [
     "billing-2",
     "desktop-ui",
-    "self-hosting-gateways"
+    "mobile"
   ],
-  "primary_category": "self-hosting-gateways",
+  "primary_category": "mobile",
   "lifecycle": {
     "state": "active",
     "note_en": "",

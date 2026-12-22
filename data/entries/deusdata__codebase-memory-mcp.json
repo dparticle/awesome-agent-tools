@@ -6,9 +6,9 @@
   "url": "https://github.com/DeusData/codebase-memory-mcp",
   "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
   "homepage": "https://deusdata.github.io/codebase-memory-mcp/",
-  "stars": 50222,
-  "forks": 4184,
-  "open_issues": 557,
+  "stars": 50263,
+  "forks": 4180,
+  "open_issues": 541,
   "language": "C",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "windsurf"
   ],
   "created_at": "2026-02-24T22:01:00Z",
-  "updated_at": "2026-12-21T09:51:45Z",
-  "pushed_at": "2026-12-21T09:08:16Z",
+  "updated_at": "2026-12-22T11:28:06Z",
+  "pushed_at": "2026-12-22T06:30:28Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 299,
+  "age_days": 300,
   "days_since_push": 0,
-  "health_score": 68,
+  "health_score": 69,
   "health_components": {
     "popularity": 94.0,
-    "momentum": 23.7,
+    "momentum": 26.8,
     "maintenance": 100.0,
     "documentation": 76.0,
     "accessibility": 36.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 142,
+    "stars_gained": 161,
     "days_span": 5,
-    "stars_per_day": 28.4,
-    "lifetime_stars_per_day": 167.97,
+    "stars_per_day": 32.2,
+    "lifetime_stars_per_day": 167.54,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "DeusData/codebase-memory-mcp",
-    "readme_chars": 125906,
+    "readme_chars": 126369,
     "capabilities": [
       "multi-account-switching",
       "auto-failover",
@@ -171,7 +171,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.27
+      "external_link_ratio": 0.269
     },
     "highlights": [
       "Choose a local model. The default Qwen2.5 Coder 0.5B downloads about 567 MB; Qwen3 0.6B, LFM2.5 1.2B and Qwen3.5 2B are larger options. All need WebGPU with shader-f16 support.",
@@ -188,7 +188,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:16+00:00",
+  "fetched_at": "2026-12-22T11:37:33+00:00",
   "categories": [
     "memory-sessions",
     "parallelism"
@@ -220,14 +220,14 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 1.364,
-      "momentum_ratio": 5.028,
+      "star_ratio": 1.367,
+      "momentum_ratio": 4.41,
       "setup_delta": -7,
-      "dominance": 0.821,
+      "dominance": 0.805,
       "reasons": [
         "covers 100% of capabilities (9/9)",
-        "1.36x the stars (68,527 vs 50,222)",
-        "5.03x the star velocity (142.8/day vs 28.4/day)",
+        "1.37x the stars (68,693 vs 50,263)",
+        "4.41x the star velocity (142.0/day vs 32.2/day)",
         "no harder to set up (57 vs 64 friction)"
       ],
       "reasons_zh": [],
@@ -262,7 +262,7 @@
           "usage-analytics",
           "worktree-isolation"
         ],
-        "incumbent_health": 68,
+        "incumbent_health": 69,
         "challenger_health": 89,
         "incumbent_setup_score": 64,
         "challenger_setup_score": 57

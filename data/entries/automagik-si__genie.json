@@ -6,9 +6,9 @@
   "url": "https://github.com/automagik-si/genie",
   "description": "Wishes in, PRs out. CLI agent that interviews you, plans the work, dispatches parallel agents in isolated worktrees, and reviews code before you see it.",
   "homepage": "https://docs.automagik.dev/genie",
-  "stars": 353,
+  "stars": 352,
   "forks": 59,
-  "open_issues": 15,
+  "open_issues": 13,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,27 +34,27 @@
     "worktrees"
   ],
   "created_at": "2025-08-01T02:00:02Z",
-  "updated_at": "2026-12-18T04:47:44Z",
-  "pushed_at": "2026-12-14T14:50:36Z",
+  "updated_at": "2026-12-22T03:43:08Z",
+  "pushed_at": "2026-12-22T04:38:48Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 507,
-  "days_since_push": 6,
+  "age_days": 508,
+  "days_since_push": 0,
   "health_score": 55,
   "health_components": {
-    "popularity": 51.0,
-    "momentum": 0.2,
+    "popularity": 50.9,
+    "momentum": 0.0,
     "maintenance": 100.0,
     "documentation": 55.0,
     "accessibility": 100.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 0,
     "days_span": 5,
-    "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 0.7,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 0.69,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -153,24 +153,23 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:51:03+00:00",
+  "fetched_at": "2026-12-22T11:38:25+00:00",
   "categories": [
-    "desktop-ui",
     "isolation-parallelism",
     "parallelism"
   ],
   "primary_category": "isolation-parallelism",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by chen9965/shift: covers 100% of capabilities (7/7).",
-    "note_zh": "已被 chen9965/shift 取代：covers 100% of capabilities (7/7)。",
-    "superseded_by": "chen9965/shift",
+    "note_en": "Superseded by iOfficeAI/AionUi: covers 100% of capabilities (7/7).",
+    "note_zh": "已被 iOfficeAI/AionUi 取代：covers 100% of capabilities (7/7)。",
+    "superseded_by": "iOfficeAI/AionUi",
     "challenger": "",
     "supersede": {
       "incumbent": "automagik-si/genie",
-      "challenger": "chen9965/shift",
+      "challenger": "iofficeai/aionui",
       "incumbent_name": "automagik-si/genie",
-      "challenger_name": "chen9965/shift",
+      "challenger_name": "iOfficeAI/AionUi",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -184,15 +183,15 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 3.941,
-      "momentum_ratio": 347.75,
-      "setup_delta": -32,
+      "star_ratio": 99.352,
+      "momentum_ratio": 296.0,
+      "setup_delta": -48,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "3.94x the stars (1,391 vs 353)",
-        "347.75x the star velocity (69.5/day vs 0.2/day)",
-        "no harder to set up (18 vs 50 friction)"
+        "99.35x the stars (34,972 vs 352)",
+        "296.00x the star velocity (14.8/day vs 0.0/day)",
+        "no harder to set up (2 vs 50 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -207,23 +206,22 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "auto-failover",
+          "api-gateway",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
-          "multi-account-switching",
           "multi-agent-orchestration",
           "notifications",
-          "security-isolation",
-          "self-hosted",
+          "parallel-execution",
+          "remote-control",
           "skills-plugins",
-          "usage-analytics",
+          "team-collaboration",
           "worktree-isolation"
         ],
         "incumbent_health": 55,
-        "challenger_health": 74,
+        "challenger_health": 66,
         "incumbent_setup_score": 50,
-        "challenger_setup_score": 18
+        "challenger_setup_score": 2
       }
     }
   }

@@ -6,7 +6,7 @@
   "url": "https://github.com/mindmuxai/brain.md",
   "description": "A persistent, file-based memory layer for coding agents — give Claude Code, Codex & others a project brain (durable decisions, requirements, constraints) via a zero-dependency CLI.",
   "homepage": "https://projectbrain.md",
-  "stars": 750,
+  "stars": 751,
   "forks": 76,
   "open_issues": 0,
   "language": "JavaScript",
@@ -27,13 +27,13 @@
     "project-memory"
   ],
   "created_at": "2026-06-18T06:45:01Z",
-  "updated_at": "2026-12-21T05:22:53Z",
+  "updated_at": "2026-12-22T07:44:39Z",
   "pushed_at": "2026-11-13T08:45:22Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 186,
-  "days_since_push": 38,
+  "age_days": 187,
+  "days_since_push": 39,
   "health_score": 52,
   "health_components": {
     "popularity": 57.5,
@@ -47,7 +47,7 @@
     "stars_gained": 3,
     "days_span": 5,
     "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 4.03,
+    "lifetime_stars_per_day": 4.02,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -144,9 +144,8 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:46+00:00",
+  "fetched_at": "2026-12-22T11:38:07+00:00",
   "categories": [
-    "desktop-ui",
     "memory-sessions",
     "parallelism"
   ],

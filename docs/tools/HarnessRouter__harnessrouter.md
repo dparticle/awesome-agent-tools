@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 4,712 |
-| Star velocity | 5.0/day (history basis, 5d span) |
-| Health score | 57/100 |
+| Stars | 4,788 |
+| Star velocity | 19.0/day (history basis, 5d span) |
+| Health score | 60/100 |
 | Documentation | 64/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2026-08-09 |
-| Last push | 2026-12-21 (0 days ago) |
-| Analyzed README | 24,396 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-22 (0 days ago) |
+| Analyzed README | 24,667 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -36,13 +36,9 @@
 
 > s, retrieve results, and switch harnesses through one API.
 
-### Skills & plugins
-
-> a recorded run and the image it made
-
 ### MCP support
 
-> ing that leaves the sandbox, the response, the stream, the trace and the stored record, even when the agent prints it.
+> , and you can tap an answer or reply in your own words.
 
 ### Self-hostable
 
@@ -85,8 +81,8 @@ Score **64/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 73.5 |
-| momentum | 4.2 |
+| popularity | 73.6 |
+| momentum | 15.8 |
 | maintenance | 100.0 |
 | documentation | 64.0 |
 | accessibility | 43.0 |

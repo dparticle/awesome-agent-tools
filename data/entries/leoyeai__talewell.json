@@ -26,8 +26,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 268,
-  "days_since_push": 80,
+  "age_days": 269,
+  "days_since_push": 81,
   "health_score": 47,
   "health_components": {
     "popularity": 54.8,
@@ -131,7 +131,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:52+00:00",
+  "fetched_at": "2026-12-22T11:38:13+00:00",
   "categories": [
     "memory-sessions",
     "parallelism"
@@ -159,13 +159,13 @@
         "memory-context",
         "skills-plugins"
       ],
-      "star_ratio": 1.369,
+      "star_ratio": 1.37,
       "momentum_ratio": 12.0,
       "setup_delta": -17,
-      "dominance": 0.821,
+      "dominance": 0.822,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "1.37x the stars (750 vs 548)",
+        "1.37x the stars (751 vs 548)",
         "12.00x the star velocity (0.6/day vs 0.0/day)",
         "no harder to set up (6 vs 23 friction)"
       ],

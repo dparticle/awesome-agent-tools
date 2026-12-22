@@ -6,8 +6,8 @@
   "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
   "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
   "homepage": "https://www.get-ryze.ai/how-to-connect-claude-to-google-meta-ads-mcp",
-  "stars": 13084,
-  "forks": 431,
+  "stars": 13092,
+  "forks": 432,
   "open_issues": 5,
   "language": "Shell",
   "license": "MIT",
@@ -34,13 +34,13 @@
     "seo-mcp-server"
   ],
   "created_at": "2026-08-29T23:37:01Z",
-  "updated_at": "2026-12-21T11:21:37Z",
+  "updated_at": "2026-12-22T11:18:32Z",
   "pushed_at": "2026-12-03T00:16:30Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 113,
-  "days_since_push": 18,
+  "age_days": 114,
+  "days_since_push": 19,
   "health_score": 78,
   "health_components": {
     "popularity": 82.3,
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 891,
+    "stars_gained": 735,
     "days_span": 5,
-    "stars_per_day": 178.2,
-    "lifetime_stars_per_day": 115.79,
+    "stars_per_day": 147.0,
+    "lifetime_stars_per_day": 114.84,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -138,7 +138,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:49:55+00:00",
+  "fetched_at": "2026-12-22T11:37:10+00:00",
   "categories": [
     "self-hosting-gateways"
   ],
@@ -165,14 +165,14 @@
         "security-isolation",
         "skills-plugins"
       ],
-      "star_ratio": 24.915,
-      "momentum_ratio": 2.465,
+      "star_ratio": 24.945,
+      "momentum_ratio": 3.355,
       "setup_delta": 7,
-      "dominance": 0.877,
+      "dominance": 0.915,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "24.92x the stars (325,989 vs 13,084)",
-        "2.46x the star velocity (439.2/day vs 178.2/day)",
+        "24.94x the stars (326,579 vs 13,092)",
+        "3.36x the star velocity (493.2/day vs 147.0/day)",
         "slightly heavier setup (+7 friction, within tolerance)"
       ],
       "reasons_zh": [],

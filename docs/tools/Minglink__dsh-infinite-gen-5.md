@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,192 |
-| Star velocity | 35.2/day (history basis, 5d span) |
-| Health score | 71/100 |
+| Stars | 5,216 |
+| Star velocity | 30.2/day (history basis, 5d span) |
+| Health score | 68/100 |
 | Documentation | 67/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | NOASSERTION |
 | Language | JavaScript |
 | Created | 2026-08-15 |
-| Last push | 2026-12-16 (4 days ago) |
-| Analyzed README | 33,772 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-22 (0 days ago) |
+| Analyzed README | 36,203 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -38,13 +38,15 @@
 
 ### Workspace isolation
 
+> - **支柱 4 · OS 级 Unicorn 沙箱 + 桌面 Frida + Windows PE-sieve** — ig5emulate(mode="osemulate") 构建真实 Windows TEB/PEB/LDR + 导出表与 45+ Win32 API 沙箱及 Linux ELF64 系统调用沙箱；ig5dbg(backend="frida") 支持桌面级 Frida 实时 API 监控（防重入护栏）；ig5dbg(…
+
 ### API gateway / proxy
 
-> 栏伪代码/汇编联动（Split ASM）、ImHex 风格多进制字节检视器、节段熵光谱条（Entropy Ribbon）与 Unpack Studio 交互面板
+> /汇编联动（Split ASM）、ImHex 风格多进制字节检视器、节段熵光谱条（Entropy Ribbon）与 Unpack Studio 交互面板
 
 ### Quota sharing / splitting
 
-> ive、ToolsService.getAll 与 sessionProjections.getProjections。
+> 、dsh-tool-registry-native、ToolsService.getAll 与 sessionProjections.getProjections。
 
 ### Session persistence
 
@@ -70,15 +72,15 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 8/100)
-- **Out of the box:** yes
-- **Non-programmer friendly:** yes
+- **Difficulty:** 🟢 Turnkey (friction score 14/100)
+- **Out of the box:** no
+- **Non-programmer friendly:** no
 
 **Signals that make it easy:** native installer / package
 
-**Configuration required:** config.json/yaml/toml
+**Configuration required:** config.json/yaml/toml, database dependency
 
-*Turnkey. install via native installer / package; configure config.json/yaml/toml; GUI application*
+*Turnkey. install via native installer / package; configure config.json/yaml/toml, database dependency; GUI application*
 
 ## Documentation quality
 
@@ -102,10 +104,10 @@ Score **67/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 74.3 |
-| momentum | 29.3 |
+| momentum | 25.2 |
 | maintenance | 100.0 |
 | documentation | 67.0 |
-| accessibility | 100.0 |
+| accessibility | 86.0 |
 
 ---
 

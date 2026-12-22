@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 15,564 |
-| Star velocity | 93.0/day (history basis, 5d span) |
-| Health score | 81/100 |
+| Stars | 15,664 |
+| Star velocity | 86.4/day (history basis, 5d span) |
+| Health score | 80/100 |
 | Documentation | 61/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-07-31 |
-| Last push | 2026-12-21 (0 days ago) |
-| Analyzed README | 56,184 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-22 (0 days ago) |
+| Analyzed README | 59,998 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -50,15 +50,15 @@
 
 ### Skills & plugins
 
-> l, OpenRouter, Requesty, Opper, Cheaper Inference, Atlas Cloud, or any OpenAI-compatible endpoint, local
+> "make a three-slide deck from this" or "undo that" and
 
 ### Agent runtime
 
-> ails and requirements in Download.
+> , through the provider you chose.
 
 ### MCP support
 
-> 文 · 한국어 · 日本語 · العربية · Русский · Italiano · Nederlands · Polski · Čeština · Bahasa Indonesia · Bahasa Melayu · ไทย · हिन्दी · עברית · Tiếng Việt · Türkçe · Magyar
+> لعربية · Русский · Italiano · Nederlands · Polski · Čeština · Bahasa Indonesia · Bahasa Melayu · ไทย · हिन्दी · עברית · Tiếng Việt · Türkçe · Magyar
 
 ### Self-hostable
 
@@ -67,6 +67,10 @@
 ### GUI / desktop app
 
 > MIT) — font parsing for metrics
+
+### Voice input
+
+> çais · 简体中文 · 繁體中文 · 한국어 · 日本語 · العربية · Русский · Italiano · Nederlands · Polski · Čeština · Bahasa Indonesia · Bahasa Melayu · ไทย · हिन्दी · עברית · Tiếng Việt · Türkçe · Magyar
 
 ### Cross-agent support
 
@@ -106,8 +110,8 @@ Score **61/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 83.8 |
-| momentum | 77.5 |
+| popularity | 83.9 |
+| momentum | 72.0 |
 | maintenance | 100.0 |
 | documentation | 61.0 |
 | accessibility | 80.0 |

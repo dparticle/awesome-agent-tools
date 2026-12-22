@@ -8,7 +8,7 @@
   "homepage": "",
   "stars": 384,
   "forks": 44,
-  "open_issues": 17,
+  "open_issues": 18,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -36,21 +36,21 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 426,
-  "days_since_push": 102,
+  "age_days": 427,
+  "days_since_push": 103,
   "health_score": 39,
   "health_components": {
     "popularity": 51.7,
-    "momentum": 1.0,
+    "momentum": 0.5,
     "maintenance": 55.0,
     "documentation": 59.0,
     "accessibility": 34.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 6,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 1.2,
+    "stars_per_day": 0.6,
     "lifetime_stars_per_day": 0.9,
     "basis": "history",
     "is_fast_riser": false
@@ -147,7 +147,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:51:02+00:00",
+  "fetched_at": "2026-12-22T11:38:23+00:00",
   "categories": [
     "parallelism"
   ],
@@ -174,14 +174,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 47.557,
-      "momentum_ratio": 186.667,
+      "star_ratio": 48.122,
+      "momentum_ratio": 373.667,
       "setup_delta": -16,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "47.56x the stars (18,262 vs 384)",
-        "186.67x the star velocity (224.0/day vs 1.2/day)",
+        "48.12x the stars (18,479 vs 384)",
+        "373.67x the star velocity (224.2/day vs 0.6/day)",
         "no harder to set up (50 vs 66 friction)"
       ],
       "reasons_zh": [],

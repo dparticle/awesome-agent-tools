@@ -6,7 +6,7 @@
   "url": "https://github.com/johannesjo/parallel-code",
   "description": "Run Claude Code, Codex, Copilot and other agent CLIs in parallel worktrees, then check what each one did before you merge.",
   "homepage": "https://parallelcode.app",
-  "stars": 1137,
+  "stars": 1140,
   "forks": 156,
   "open_issues": 54,
   "language": "TypeScript",
@@ -24,33 +24,33 @@
     "terminal"
   ],
   "created_at": "2026-02-18T09:53:27Z",
-  "updated_at": "2026-12-21T10:15:34Z",
-  "pushed_at": "2026-12-20T21:28:26Z",
+  "updated_at": "2026-12-22T01:45:54Z",
+  "pushed_at": "2026-12-22T09:34:16Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 306,
+  "age_days": 307,
   "days_since_push": 0,
-  "health_score": 56,
+  "health_score": 57,
   "health_components": {
     "popularity": 61.1,
-    "momentum": 1.8,
+    "momentum": 2.2,
     "maintenance": 100.0,
     "documentation": 57.0,
-    "accessibility": 75.0
+    "accessibility": 84.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 11,
+    "stars_gained": 13,
     "days_span": 5,
-    "stars_per_day": 2.2,
-    "lifetime_stars_per_day": 3.72,
+    "stars_per_day": 2.6,
+    "lifetime_stars_per_day": 3.71,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "johannesjo/parallel-code",
-    "readme_chars": 8964,
+    "readme_chars": 9185,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -62,8 +62,8 @@
     ],
     "capability_evidence": {
       "remote-control": "",
-      "mobile-access": "our local app, per-project Docker sandboxes (not for Antigravity), direct mode without a worktree, folders without git, and importing existing worktrees",
-      "worktree-isolation": "n git worktree · Free, open source, no extra platform fee",
+      "mobile-access": "run and to the models you choose in Settings.",
+      "worktree-isolation": "tigravity CLI side by side, each in its own git worktree.",
       "agent-runtime": "l, or read the shortcut list.",
       "gui-desktop": "s that keep working in the cloud while your laptop is off.",
       "notifications": "r-project Docker sandboxes (not for Antigravity), direct mode without a worktree, folders without git, and importing existing worktrees",
@@ -71,7 +71,7 @@
     },
     "capability_hits": {
       "remote-control": 1,
-      "mobile-access": 1,
+      "mobile-access": 2,
       "worktree-isolation": 5,
       "agent-runtime": 2,
       "gui-desktop": 4,
@@ -80,10 +80,11 @@
     },
     "friction": {
       "level": "low",
-      "score": 33,
+      "score": 24,
       "out_of_the_box": false,
       "non_programmer_friendly": true,
       "easy_signals": [
+        "Homebrew install",
         "native installer / package"
       ],
       "hard_signals": [
@@ -103,8 +104,8 @@
         "Android",
         "Web"
       ],
-      "note_en": "Easy. install via native installer / package; needs git clone (build from source), npm install/build; configure sign-in required; GUI application",
-      "note_zh": "较易上手。可通过 native installer / package 安装；需要 git clone (build from source)、npm install/build；需配置 sign-in required；GUI application"
+      "note_en": "Easy. install via Homebrew install, native installer / package; needs git clone (build from source), npm install/build; configure sign-in required; GUI application",
+      "note_zh": "较易上手。可通过 Homebrew install、native installer / package 安装；需要 git clone (build from source)、npm install/build；需配置 sign-in required；GUI application"
     },
     "doc_score": 57,
     "doc_signals": [
@@ -132,7 +133,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.227
+      "external_link_ratio": 1.306
     },
     "highlights": [
       "Mix the agents you already use — Claude Code, Codex CLI, OpenCode, Copilot CLI, Antigravity CLI, or any other terminal agent, side by side on one board.",
@@ -149,11 +150,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:39+00:00",
+  "fetched_at": "2026-12-22T11:37:59+00:00",
   "categories": [
-    "desktop-ui",
-    "mobile",
-    "notifications"
+    "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {
@@ -180,15 +179,15 @@
         "remote-control",
         "worktree-isolation"
       ],
-      "star_ratio": 2.43,
-      "momentum_ratio": 4.545,
-      "setup_delta": -24,
-      "dominance": 0.94,
+      "star_ratio": 2.433,
+      "momentum_ratio": 4.0,
+      "setup_delta": -15,
+      "dominance": 0.925,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "2.43x the stars (2,763 vs 1,137)",
-        "4.55x the star velocity (10.0/day vs 2.2/day)",
-        "no harder to set up (9 vs 33 friction)"
+        "2.43x the stars (2,774 vs 1,140)",
+        "4.00x the star velocity (10.4/day vs 2.6/day)",
+        "no harder to set up (9 vs 24 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -215,9 +214,9 @@
           "usage-analytics",
           "worktree-isolation"
         ],
-        "incumbent_health": 56,
-        "challenger_health": 62,
-        "incumbent_setup_score": 33,
+        "incumbent_health": 57,
+        "challenger_health": 63,
+        "incumbent_setup_score": 24,
         "challenger_setup_score": 9
       }
     }

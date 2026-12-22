@@ -6,9 +6,9 @@
   "url": "https://github.com/Louis-CFM/coucou",
   "description": "A tiny friend in your Mac's notch and on your iPhone that keeps an eye on your AI coding agents: Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more. Approve from the notch or your Lock Screen. Remembers your Claude sessions, and Mochis, small agents, work on your repos.",
   "homepage": "https://louis-cfm.github.io/coucou/",
-  "stars": 7731,
-  "forks": 1284,
-  "open_issues": 484,
+  "stars": 7738,
+  "forks": 1282,
+  "open_issues": 486,
   "language": "Swift",
   "license": "MIT",
   "topics": [
@@ -34,27 +34,27 @@
     "windows"
   ],
   "created_at": "2026-09-27T21:54:12Z",
-  "updated_at": "2026-12-21T04:24:05Z",
+  "updated_at": "2026-12-22T11:23:36Z",
   "pushed_at": "2026-12-19T11:31:40Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 84,
-  "days_since_push": 2,
+  "age_days": 85,
+  "days_since_push": 3,
   "health_score": 64,
   "health_components": {
     "popularity": 77.8,
-    "momentum": 6.3,
+    "momentum": 6.7,
     "maintenance": 100.0,
     "documentation": 67.0,
     "accessibility": 80.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 38,
+    "stars_gained": 40,
     "days_span": 5,
-    "stars_per_day": 7.6,
-    "lifetime_stars_per_day": 92.04,
+    "stars_per_day": 8.0,
+    "lifetime_stars_per_day": 91.04,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -181,11 +181,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:49:59+00:00",
+  "fetched_at": "2026-12-22T11:37:15+00:00",
   "categories": [
     "desktop-ui",
     "mobile",
-    "notifications"
+    "security"
   ],
   "primary_category": "mobile",
   "lifecycle": {

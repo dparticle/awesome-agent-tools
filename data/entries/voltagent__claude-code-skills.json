@@ -6,9 +6,9 @@
   "url": "https://github.com/VoltAgent/claude-code-skills",
   "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
   "homepage": "https://getdesign.md/design-md-pro",
-  "stars": 38386,
-  "forks": 4549,
-  "open_issues": 6,
+  "stars": 38460,
+  "forks": 4559,
+  "open_issues": 22,
   "language": "",
   "license": "MIT",
   "topics": [
@@ -26,33 +26,33 @@
     "skills"
   ],
   "created_at": "2025-10-28T08:55:32Z",
-  "updated_at": "2026-12-21T11:44:56Z",
-  "pushed_at": "2026-12-21T08:00:51Z",
+  "updated_at": "2026-12-22T10:58:31Z",
+  "pushed_at": "2026-12-21T15:06:08Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 419,
+  "age_days": 420,
   "days_since_push": 0,
-  "health_score": 76,
+  "health_score": 78,
   "health_components": {
     "popularity": 91.7,
-    "momentum": 40.5,
+    "momentum": 47.7,
     "maintenance": 100.0,
     "documentation": 77.0,
     "accessibility": 68.0
   },
-  "tier": "recommended",
+  "tier": "flagship",
   "momentum": {
-    "stars_gained": 243,
+    "stars_gained": 286,
     "days_span": 5,
-    "stars_per_day": 48.6,
-    "lifetime_stars_per_day": 91.61,
+    "stars_per_day": 57.2,
+    "lifetime_stars_per_day": 91.57,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "VoltAgent/claude-code-skills",
-    "readme_chars": 271239,
+    "readme_chars": 271280,
     "capabilities": [
       "mobile-access",
       "multi-agent-orchestration",
@@ -82,7 +82,7 @@
       "billing-metering": "ts, and compatibility mappings",
       "usage-analytics": "gleworkspace/gws-gmail** - Send, read, and manage Gmail email",
       "memory-context": "bber-guard - Sanitize PII and secrets in RAM before agent calls",
-      "skills-plugins": "nt teams and the community.",
+      "skills-plugins": "and retriever backed by the Crawling API",
       "agent-runtime": "er creation guide for LLM tool integration",
       "mcp-support": "A collection of official Agent Skills from leading development teams and the community.",
       "security-isolation": "",
@@ -203,11 +203,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:17+00:00",
+  "fetched_at": "2026-12-22T11:37:34+00:00",
   "categories": [
+    "isolation-parallelism",
     "mobile",
-    "parallelism",
-    "self-hosting-gateways"
+    "parallelism"
   ],
   "primary_category": "mobile",
   "lifecycle": {

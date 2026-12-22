@@ -6,9 +6,9 @@
   "url": "https://github.com/google/elephant-goldfish-model",
   "description": "Open-source plugin for designing and reviewing software with agents",
   "homepage": "https://egm.dev",
-  "stars": 27798,
-  "forks": 2070,
-  "open_issues": 137,
+  "stars": 27888,
+  "forks": 2076,
+  "open_issues": 140,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -30,27 +30,27 @@
     "spec-driven-development"
   ],
   "created_at": "2026-09-13T16:31:06Z",
-  "updated_at": "2026-12-21T11:48:12Z",
-  "pushed_at": "2026-12-20T13:32:47Z",
+  "updated_at": "2026-12-22T11:23:51Z",
+  "pushed_at": "2026-12-21T19:08:20Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 98,
+  "age_days": 99,
   "days_since_push": 0,
   "health_score": 77,
   "health_components": {
     "popularity": 88.9,
-    "momentum": 72.7,
+    "momentum": 73.8,
     "maintenance": 100.0,
     "documentation": 44.0,
     "accessibility": 61.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 436,
+    "stars_gained": 443,
     "days_span": 5,
-    "stars_per_day": 87.2,
-    "lifetime_stars_per_day": 283.65,
+    "stars_per_day": 88.6,
+    "lifetime_stars_per_day": 281.7,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -128,17 +128,72 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:49:51+00:00",
+  "fetched_at": "2026-12-22T11:37:06+00:00",
   "categories": [
-    "notifications",
     "parallelism"
   ],
-  "primary_category": "notifications",
+  "primary_category": "parallelism",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "sickn33/agentic-awesome-skills",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "google/elephant-goldfish-model",
+      "challenger": "sickn33/agentic-awesome-skills",
+      "incumbent_name": "google/elephant-goldfish-model",
+      "challenger_name": "sickn33/agentic-awesome-skills",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "multi-agent-orchestration",
+        "notifications"
+      ],
+      "star_ratio": 1.935,
+      "momentum_ratio": 5.23,
+      "setup_delta": -16,
+      "dominance": 0.9,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "1.93x the stars (53,960 vs 27,888)",
+        "5.23x the star velocity (463.4/day vs 88.6/day)",
+        "no harder to set up (23 vs 39 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "multi-agent-orchestration",
+          "notifications"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics"
+        ],
+        "incumbent_health": 77,
+        "challenger_health": 92,
+        "incumbent_setup_score": 39,
+        "challenger_setup_score": 23
+      }
+    }
   }
 }

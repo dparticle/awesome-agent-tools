@@ -12,27 +12,27 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 34,741 |
-| Star velocity | 1042.0/day (history basis, 5d span) |
-| Health score | 87/100 |
-| Documentation | 63/100 |
+| Stars | 35,676 |
+| Star velocity | 999.2/day (history basis, 5d span) |
+| Health score | 88/100 |
+| Documentation | 64/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | GPL-3.0 |
 | Language | Rust |
 | Created | 2026-12-02 |
-| Last push | 2026-12-21 (0 days ago) |
-| Analyzed README | 27,010 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-22 (0 days ago) |
+| Analyzed README | 28,945 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Agent runtime
 
-> -p sculta-server, compact static binary,
+> go build --release -p sculta-server, compact static binary,
 
 ### MCP support
 
-> , z) loop/area queries, deterministic features(part) geometric fact extraction (planes, bores/bosses, symmetry, min/p01/med wall thickness — cached lazily per part and available via sculta inspect or MCP inspect(part=..…
+> ea, volume / sizex/y/z, deterministic features(part) geometric fact extraction (planes, bores/bosses, symmetry, min/p01/med wall thickness — cached lazily per part and available via sculta inspect or MCP inspect(part=..…
 
 ### Cross-agent support
 
@@ -40,22 +40,22 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 40/100)
+- **Difficulty:** 🟢 Easy (friction score 31/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `npx -y sculta-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'`
 
-**Signals that make it easy:** curl | sh installer, PowerShell irm | iex installer
+**Signals that make it easy:** npx one-liner, curl | sh installer, PowerShell irm | iex installer
 
 **Signals that add work:** git clone (build from source), npm install/build, cargo build
 
 **Configuration required:** API token/secret
 
-*Some setup. install via curl | sh installer, PowerShell irm | iex installer; needs git clone (build from source), npm install/build; configure API token/secret*
+*Easy. install via npx one-liner, curl | sh installer; needs git clone (build from source), npm install/build; configure API token/secret*
 
 ## Documentation quality
 
-Score **63/100**, based on these detected signals:
+Score **64/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -73,11 +73,11 @@ Score **63/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 90.8 |
+| popularity | 91.0 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 63.0 |
-| accessibility | 60.0 |
+| documentation | 64.0 |
+| accessibility | 69.0 |
 
 ---
 

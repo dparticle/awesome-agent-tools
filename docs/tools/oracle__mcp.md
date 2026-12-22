@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 495 |
-| Star velocity | 0.4/day (history basis, 5d span) |
+| Stars | 496 |
+| Star velocity | 0.6/day (history basis, 5d span) |
 | Health score | 53/100 |
 | Documentation | 60/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | UPL-1.0 |
 | Language | Python |
 | Created | 2025-07-27 |
-| Last push | 2026-12-17 (3 days ago) |
+| Last push | 2026-12-22 (0 days ago) |
 | Analyzed README | 29,993 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [vstorm-co/agenticos](https://github.com/vstorm-co/agenticos)** — Superseded by vstorm-co/agenticos: covers 100% of capabilities (6/6).
@@ -81,7 +81,7 @@ Score **60/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 53.9 |
-| momentum | 0.3 |
+| momentum | 0.5 |
 | maintenance | 100.0 |
 | documentation | 60.0 |
 | accessibility | 72.0 |

@@ -6,9 +6,9 @@
   "url": "https://github.com/callstack/agent-device",
   "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, wearables, and desktop apps on devices and simulators, locally or in the cloud.",
   "homepage": "https://agent-device.dev",
-  "stars": 5834,
-  "forks": 473,
-  "open_issues": 186,
+  "stars": 5848,
+  "forks": 479,
+  "open_issues": 185,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -31,33 +31,33 @@
     "xcuitest"
   ],
   "created_at": "2026-01-30T18:41:54Z",
-  "updated_at": "2026-12-21T10:33:39Z",
-  "pushed_at": "2026-12-21T11:43:02Z",
+  "updated_at": "2026-12-22T11:24:20Z",
+  "pushed_at": "2026-12-22T11:34:55Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 324,
+  "age_days": 325,
   "days_since_push": 0,
-  "health_score": 64,
+  "health_score": 65,
   "health_components": {
     "popularity": 75.3,
-    "momentum": 9.5,
+    "momentum": 10.0,
     "maintenance": 100.0,
     "documentation": 60.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 57,
+    "stars_gained": 60,
     "days_span": 5,
-    "stars_per_day": 11.4,
-    "lifetime_stars_per_day": 18.01,
+    "stars_per_day": 12.0,
+    "lifetime_stars_per_day": 17.99,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "callstack/agent-device",
-    "readme_chars": 16852,
+    "readme_chars": 16952,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -147,7 +147,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 2.67
+      "external_link_ratio": 2.655
     },
     "highlights": [
       "\"Implement the onboarding screen, run it on the iOS simulator and Android emulator, and attach screenshots.\"",
@@ -162,11 +162,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:23+00:00",
+  "fetched_at": "2026-12-22T11:37:40+00:00",
   "categories": [
-    "desktop-ui",
     "isolation-parallelism",
-    "mobile"
+    "mobile",
+    "parallelism"
   ],
   "primary_category": "mobile",
   "lifecycle": {
@@ -195,14 +195,14 @@
         "remote-control",
         "worktree-isolation"
       ],
-      "star_ratio": 4.893,
-      "momentum_ratio": 5.719,
+      "star_ratio": 4.895,
+      "momentum_ratio": 5.533,
       "setup_delta": 0,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (9/9)",
-        "4.89x the stars (28,548 vs 5,834)",
-        "5.72x the star velocity (65.2/day vs 11.4/day)",
+        "4.89x the stars (28,624 vs 5,848)",
+        "5.53x the star velocity (66.4/day vs 12.0/day)",
         "no harder to set up (24 vs 24 friction)"
       ],
       "reasons_zh": [],
@@ -232,7 +232,7 @@
           "voice-input",
           "worktree-isolation"
         ],
-        "incumbent_health": 64,
+        "incumbent_health": 65,
         "challenger_health": 76,
         "incumbent_setup_score": 24,
         "challenger_setup_score": 24

@@ -2,7 +2,7 @@
 
 # icodehq/icode-dive
 
-> The open-source alternative to OpenAI Skydive — the voice-first, cross-platform computer-use harness.
+> iCode Dive is an open-source alternative to OpenAI Skydive: a voice-first computer-use harness that sees the active window, asks a realtime model what to do, checks every action against your policy, and hands confirmed prompts plus visuals…
 
 [Repository](https://github.com/icodehq/icode-dive) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 575 |
-| Star velocity | 16.4/day (history basis, 5d span) |
-| Health score | 58/100 |
-| Documentation | 71/100 |
+| Stars | 602 |
+| Star velocity | 16.0/day (history basis, 5d span) |
+| Health score | 60/100 |
+| Documentation | 84/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Go |
 | Created | 2026-12-15 |
-| Last push | 2026-12-21 (0 days ago) |
-| Analyzed README | 44,302 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-22 (0 days ago) |
+| Analyzed README | 54,448 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -30,31 +30,35 @@
 
 > D, approval box and result marks) plus model mark labels.
 
+### Multi-agent orchestration
+
+> ptional active-window frames and policy-gated tool calls.
+
 ### Workspace isolation
 
 ### Session persistence
 
-> rdinate mapping, mouse / keyboard / scroll / drag input, and URL/app launching.
+> dinate mapping, mouse / keyboard / scroll / drag input, and URL/app launching.
+
+### Skills & plugins
+
+> , and approve or deny the target-anchored Confirm Pill.
 
 ### Agent runtime
 
-> pilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi into the room — one voice, one task, one result.
+> s that sees the active window, asks a realtime model what to do, checks every action against your policy, and hands confirmed prompts plus visuals to Claude Code, Codex, Gemini CLI, Cursor, and other coding agents.
 
 ### MCP support
 
-> Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi inside the same harness loop — same policy, journal and replay Computer-use voice for the screen MCP server for Claude C…
+> ce-confirms a grounded prompt with captured visuals; your coding agent keeps its own loop in a structured headless session.
 
 ### GUI / desktop app
 
-> active-window frames and policy-gated tool calls.
+> cy, approvals, journal and replay cover desktop actions and handoffs to 12 coding agents.
 
 ### Notifications
 
-> e — one voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi in the same harness loop.
-
 ### Voice input
-
-> lash did not qualify (video mode lacks Function Calling) and is kept as a non-qualifying report.
 
 ### Cross-agent support
 
@@ -77,13 +81,15 @@
 
 ## Documentation quality
 
-Score **71/100**, based on these detected signals:
+Score **84/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
 - has section headings
+- has a quick-start section
 - documents installation
 - documents configuration
+- has troubleshooting/FAQ
 - has contribution guidance
 - mentions licensing
 - has a Chinese translation
@@ -97,10 +103,10 @@ Score **71/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 55.2 |
-| momentum | 13.7 |
+| popularity | 55.6 |
+| momentum | 13.3 |
 | maintenance | 100.0 |
-| documentation | 71.0 |
+| documentation | 84.0 |
 | accessibility | 64.0 |
 
 ---

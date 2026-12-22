@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 290,
-  "days_since_push": 103,
+  "age_days": 291,
+  "days_since_push": 104,
   "health_score": 39,
   "health_components": {
     "popularity": 54.5,
@@ -118,74 +118,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:53+00:00",
+  "fetched_at": "2026-12-22T11:38:14+00:00",
   "categories": [
     "failover",
     "memory-sessions"
   ],
   "primary_category": "failover",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by farion1231/cc-switch: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 farion1231/cc-switch 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "farion1231/cc-switch",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "eliaalberti/cpr-compress-preserve-resume",
-      "challenger": "farion1231/cc-switch",
-      "incumbent_name": "EliaAlberti/cpr-compress-preserve-resume",
-      "challenger_name": "farion1231/cc-switch",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "auto-failover",
-        "memory-context",
-        "session-persistence",
-        "skills-plugins",
-        "usage-analytics"
-      ],
-      "star_ratio": 306.235,
-      "momentum_ratio": 4364.0,
-      "setup_delta": -40,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "306.23x the stars (162,917 vs 532)",
-        "4364.00x the star velocity (218.2/day vs 0.0/day)",
-        "no harder to set up (23 vs 63 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "auto-failover",
-          "memory-context",
-          "session-persistence",
-          "skills-plugins",
-          "usage-analytics"
-        ],
-        "challenger_capabilities": [
-          "api-gateway",
-          "auto-failover",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-account-switching",
-          "parallel-execution",
-          "provider-aggregation",
-          "session-persistence",
-          "skills-plugins",
-          "usage-analytics"
-        ],
-        "incumbent_health": 39,
-        "challenger_health": 94,
-        "incumbent_setup_score": 63,
-        "challenger_setup_score": 23
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

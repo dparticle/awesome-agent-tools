@@ -6,9 +6,9 @@
   "url": "https://github.com/Minglink/dsh-infinite-gen-5",
   "description": "无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code, Antigravity & Codex (Ghidra + x64dbg + Unicorn + Built-in xdec + Auto-Unpacker)",
   "homepage": "https://deepseek.stream/plugins/dsh-infinite-gen-5",
-  "stars": 5192,
-  "forks": 770,
-  "open_issues": 34,
+  "stars": 5216,
+  "forks": 776,
+  "open_issues": 2,
   "language": "JavaScript",
   "license": "NOASSERTION",
   "topics": [
@@ -30,33 +30,33 @@
     "x64dbg"
   ],
   "created_at": "2026-08-15T15:47:15Z",
-  "updated_at": "2026-12-21T11:36:53Z",
-  "pushed_at": "2026-12-16T18:11:17Z",
+  "updated_at": "2026-12-22T11:17:45Z",
+  "pushed_at": "2026-12-22T08:12:46Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 127,
-  "days_since_push": 4,
-  "health_score": 71,
+  "age_days": 128,
+  "days_since_push": 0,
+  "health_score": 68,
   "health_components": {
     "popularity": 74.3,
-    "momentum": 29.3,
+    "momentum": 25.2,
     "maintenance": 100.0,
     "documentation": 67.0,
-    "accessibility": 100.0
+    "accessibility": 86.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 176,
+    "stars_gained": 151,
     "days_span": 5,
-    "stars_per_day": 35.2,
-    "lifetime_stars_per_day": 40.88,
+    "stars_per_day": 30.2,
+    "lifetime_stars_per_day": 40.75,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "Minglink/dsh-infinite-gen-5",
-    "readme_chars": 33772,
+    "readme_chars": 36203,
     "capabilities": [
       "quota-management",
       "mobile-access",
@@ -75,9 +75,9 @@
       "quota-management": "Electron UI/IPC 或多进程链可直接用 ig5appobserve 采集真实进程血缘与输出。",
       "mobile-access": "",
       "multi-agent-orchestration": "截中指令断点）；Electron UI/IPC 或多进程链可直接用 ig5appobserve 采集真实进程血缘与输出。",
-      "worktree-isolation": "",
-      "api-gateway": "栏伪代码/汇编联动（Split ASM）、ImHex 风格多进制字节检视器、节段熵光谱条（Entropy Ribbon）与 Unpack Studio 交互面板",
-      "quota-distribution": "ive、ToolsService.getAll 与 sessionProjections.getProjections。",
+      "worktree-isolation": "- **支柱 4 · OS 级 Unicorn 沙箱 + 桌面 Frida + Windows PE-sieve** — ig5emulate(mode=\"osemulate\") 构建真实 Windows TEB/PEB/LDR + 导出表与 45+ Win32 API 沙箱及 Linux ELF64 系统调用沙箱；ig5dbg(backend=\"frida\") 支持桌面级 Frida 实时 API 监控（防重入护栏）；ig5dbg(…",
+      "api-gateway": "/汇编联动（Split ASM）、ImHex 风格多进制字节检视器、节段熵光谱条（Entropy Ribbon）与 Unpack Studio 交互面板",
+      "quota-distribution": "、dsh-tool-registry-native、ToolsService.getAll 与 sessionProjections.getProjections。",
       "session-persistence": "",
       "mcp-support": "无限五代（Infinite Gen 5 / IG5，仓库 dsh-infinite-gen-5） 是一套面向 DeepSeek Harness（DSH）、Claude Code、Google Antigravity（反重力）、OpenAI Codex CLI 及任意标准 MCP 客户端的全栈开源逆向工程插件与专业可视化工作台：44 个分析工具、8+1 个工作流技能、10 标签 Pro RE IDE 工作台，把 Ghidra（静态）+…",
       "security-isolation": "压缩包仅约 **413 MB**（较 v1.3.0 瘦身超 60%），依然完整内置 Ghidra/JDK/Python 与 x64dbg/bridge 及许可清单；解压后**双击 install.bat**（或执行 & .\\plugin\\install.ps1）即可自动完成校验、注册与宿主重启，全程不需要商业 IDA。",
@@ -89,27 +89,28 @@
       "quota-management": 5,
       "mobile-access": 1,
       "multi-agent-orchestration": 10,
-      "worktree-isolation": 1,
+      "worktree-isolation": 3,
       "api-gateway": 1,
       "quota-distribution": 1,
       "session-persistence": 1,
       "mcp-support": 18,
-      "security-isolation": 23,
+      "security-isolation": 22,
       "gui-desktop": 8,
       "notifications": 1,
       "cross-agent-support": 4
     },
     "friction": {
       "level": "turnkey",
-      "score": 8,
-      "out_of_the_box": true,
-      "non_programmer_friendly": true,
+      "score": 14,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
       "easy_signals": [
         "native installer / package"
       ],
       "hard_signals": [],
       "config_signals": [
-        "config.json/yaml/toml"
+        "config.json/yaml/toml",
+        "database dependency"
       ],
       "friendliness_signals": [
         "GUI application",
@@ -122,8 +123,8 @@
         "iOS",
         "Android"
       ],
-      "note_en": "Turnkey. install via native installer / package; configure config.json/yaml/toml; GUI application",
-      "note_zh": "开箱即用。可通过 native installer / package 安装；需配置 config.json/yaml/toml；GUI application"
+      "note_en": "Turnkey. install via native installer / package; configure config.json/yaml/toml, database dependency; GUI application",
+      "note_zh": "开箱即用。可通过 native installer / package 安装；需配置 config.json/yaml/toml、database dependency；GUI application"
     },
     "doc_score": 67,
     "doc_signals": [
@@ -156,13 +157,13 @@
       "signals": [
         "Chinese: directory framing"
       ],
-      "external_link_ratio": 0.266
+      "external_link_ratio": 0.249
     },
     "highlights": [
       "DeepSeek Harness 0.3.0-rc.2 兼容适配 — engines.dsh 与可选 peerDependencies[\"@deepseek-ai/dsh\"] 更新为 ^0.3.0-rc.2；真实 Agent 后台 ig5_open 保持原生 live-Agent 归属，浏览器工作台（isWorkbenchUi）无模型 turn 改为 IG5 本地作业表跟踪；…",
       "DeepSeek Harness 版本兼容 — 声明范围为 ^0.3.0-rc.2（同时写入 engines.dsh 与可选 peerDependencies），已适配 v0.3.0-rc.2 的 live-Agent 后台作业归属、工作台本地作业跟踪与 ConversationFocus / ConversationViewDefinition 导航变化；其余 0.3.x…",
-      "全链路性能加速 — /ig5-data 引入基于会话修订（dbRevision）的 192 项 LRU 内存读缓存；工作台 /ig5-jobs 轮询实现签名去重与后台自适应降频；runtime_pack.ps1 引入 C# Parallel.ForEach 多核并行 SHA-256 校验，4,718 文件校验提速约 8–10 倍",
-      "多 Agent 宿主生态与去混淆增强 — 一核四端原生适配 DeepSeek Harness / Antigravity / Claude Code / Codex；同步合入上下文敏感 CFF 特化器、Z3 SMT 双级 MBA 规则网关、.ig5trace 轨迹自动提升器与移动端 Unidbg/AVD 双层虚拟机，CI 门禁 144/144 全量通过。"
+      "支柱 6 · Unicorn 等价性验真 + 4 层联动 IR + ImHex .hexpat + Tenet 时间轴 — 新增 ig5emulate(mode=\"verifyequiv\") 自动化反编译-验证-反例生成、ig5decompile(style=\"irsync\") 四层地址联动（ASM ↔ Raw P-code ↔ High P-code ↔ C）、ImHex…",
+      "支柱 3 · 现代语言 / APK 资源 / 固件提取深化 — 新增 ig5package(action=\"langre\") 一体化解析 Go .gopclntab 无符号恢复（支持 Go 1.16–1.26+）、.NET ECMA-335/CIL 伪 C#、Python PEP-552 .pyc 反编译、Flutter/Dart AOT、React Native Herme…"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -173,10 +174,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:02+00:00",
+  "fetched_at": "2026-12-22T11:37:18+00:00",
   "categories": [
     "billing",
-    "notifications",
+    "desktop-ui",
     "self-hosting-gateways"
   ],
   "primary_category": "billing",

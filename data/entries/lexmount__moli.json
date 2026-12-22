@@ -6,9 +6,9 @@
   "url": "https://github.com/lexmount/moli",
   "description": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
   "homepage": "https://browser.lexmount.com",
-  "stars": 25327,
-  "forks": 751,
-  "open_issues": 1359,
+  "stars": 25382,
+  "forks": 755,
+  "open_issues": 1384,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -30,27 +30,27 @@
     "web-scraping"
   ],
   "created_at": "2026-08-10T13:20:30Z",
-  "updated_at": "2026-12-21T11:14:16Z",
-  "pushed_at": "2026-12-21T11:36:46Z",
+  "updated_at": "2026-12-22T11:18:04Z",
+  "pushed_at": "2026-12-22T11:26:56Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 132,
+  "age_days": 133,
   "days_since_push": 0,
-  "health_score": 70,
+  "health_score": 71,
   "health_components": {
     "popularity": 88.1,
-    "momentum": 22.7,
+    "momentum": 26.8,
     "maintenance": 100.0,
     "documentation": 49.0,
     "accessibility": 100.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 136,
+    "stars_gained": 161,
     "days_span": 5,
-    "stars_per_day": 27.2,
-    "lifetime_stars_per_day": 191.87,
+    "stars_per_day": 32.2,
+    "lifetime_stars_per_day": 190.84,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -128,7 +128,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:49:51+00:00",
+  "fetched_at": "2026-12-22T11:37:06+00:00",
   "categories": [
     "self-hosting-gateways"
   ],

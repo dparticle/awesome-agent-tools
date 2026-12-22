@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,137 |
-| Star velocity | 2.2/day (history basis, 5d span) |
-| Health score | 56/100 |
+| Stars | 1,140 |
+| Star velocity | 2.6/day (history basis, 5d span) |
+| Health score | 57/100 |
 | Documentation | 57/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-02-18 |
-| Last push | 2026-12-20 (0 days ago) |
-| Analyzed README | 8,964 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-22 (0 days ago) |
+| Analyzed README | 9,185 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [leepokai/Codync](https://github.com/leepokai/Codync)** — Superseded by leepokai/Codync: covers 100% of capabilities (7/7).
 
@@ -32,11 +32,11 @@
 
 ### Mobile access
 
-> our local app, per-project Docker sandboxes (not for Antigravity), direct mode without a worktree, folders without git, and importing existing worktrees
+> run and to the models you choose in Settings.
 
 ### Workspace isolation
 
-> n git worktree · Free, open source, no extra platform fee
+> tigravity CLI side by side, each in its own git worktree.
 
 ### Agent runtime
 
@@ -56,18 +56,18 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 33/100)
+- **Difficulty:** 🟢 Easy (friction score 24/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** yes
 - **Quickest install:** `npm install`
 
-**Signals that make it easy:** native installer / package
+**Signals that make it easy:** Homebrew install, native installer / package
 
 **Signals that add work:** git clone (build from source), npm install/build
 
 **Configuration required:** sign-in required
 
-*Easy. install via native installer / package; needs git clone (build from source), npm install/build; configure sign-in required; GUI application*
+*Easy. install via Homebrew install, native installer / package; needs git clone (build from source), npm install/build; configure sign-in required; GUI application*
 
 ## Documentation quality
 
@@ -88,10 +88,10 @@ Score **57/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 61.1 |
-| momentum | 1.8 |
+| momentum | 2.2 |
 | maintenance | 100.0 |
 | documentation | 57.0 |
-| accessibility | 75.0 |
+| accessibility | 84.0 |
 
 ---
 

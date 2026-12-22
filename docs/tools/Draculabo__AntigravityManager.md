@@ -12,16 +12,16 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,715 |
-| Star velocity | 2.0/day (history basis, 5d span) |
-| Health score | 55/100 |
+| Stars | 2,718 |
+| Star velocity | 1.6/day (history basis, 5d span) |
+| Health score | 54/100 |
 | Documentation | 61/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | NOASSERTION |
 | Language | TypeScript |
 | Created | 2025-11-29 |
-| Last push | 2026-12-20 (1 days ago) |
+| Last push | 2026-12-20 (2 days ago) |
 | Analyzed README | 20,318 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)** — Superseded by Ebony-Vinyl/dsh-our-free-model: covers 100% of capabilities (7/7).
@@ -88,7 +88,7 @@ Score **61/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 68.7 |
-| momentum | 1.7 |
+| momentum | 1.3 |
 | maintenance | 100.0 |
 | documentation | 61.0 |
 | accessibility | 43.0 |

@@ -6,9 +6,9 @@
   "url": "https://github.com/qybaihe/bla",
   "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
   "homepage": "https://bla.tools",
-  "stars": 9058,
-  "forks": 1094,
-  "open_issues": 5,
+  "stars": 9086,
+  "forks": 1096,
+  "open_issues": 1,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -33,27 +33,27 @@
     "webassembly"
   ],
   "created_at": "2026-10-25T05:25:45Z",
-  "updated_at": "2026-12-21T11:03:13Z",
-  "pushed_at": "2026-12-20T14:14:26Z",
+  "updated_at": "2026-12-22T09:27:27Z",
+  "pushed_at": "2026-12-22T05:42:15Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 57,
+  "age_days": 58,
   "days_since_push": 0,
-  "health_score": 69,
+  "health_score": 68,
   "health_components": {
-    "popularity": 79.1,
-    "momentum": 23.3,
+    "popularity": 79.2,
+    "momentum": 22.7,
     "maintenance": 100.0,
     "documentation": 81.0,
     "accessibility": 65.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 140,
+    "stars_gained": 136,
     "days_span": 5,
-    "stars_per_day": 28.0,
-    "lifetime_stars_per_day": 158.91,
+    "stars_per_day": 27.2,
+    "lifetime_stars_per_day": 156.66,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -131,7 +131,7 @@
     "agents": [],
     "summary_en": "English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Türkçe · Русский · Tiếng Việt · ไทย · Deutsch · Español · Français · Українська · Polski · Português (Brasil) · العربية · فارسی · Bahasa Indonesia · Italiano · Ελληνικά · മലയാളം · Roman Urdu · Română",
     "summary_zh": "",
-    "install_hint": "npx -y bla-agents@3.10.17 harden . --dry-run",
+    "install_hint": "npx -y bla-agents@3.10.19 harden . --dry-run",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
@@ -153,12 +153,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:49:58+00:00",
+  "fetched_at": "2026-12-22T11:37:13+00:00",
   "categories": [
-    "desktop-ui",
-    "parallelism"
+    "parallelism",
+    "self-hosting-gateways"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "self-hosting-gateways",
   "lifecycle": {
     "state": "active",
     "note_en": "",

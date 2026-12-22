@@ -12,19 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 982 |
-| Star velocity | 2.8/day (history basis, 5d span) |
-| Health score | 50/100 |
-| Documentation | 34/100 |
+| Stars | 987 |
+| Star velocity | 3.6/day (history basis, 5d span) |
+| Health score | 52/100 |
+| Documentation | 36/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Rust |
 | Created | 2026-01-14 |
-| Last push | 2026-11-30 (20 days ago) |
-| Analyzed README | 11,833 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-22 (0 days ago) |
+| Analyzed README | 15,658 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [yetone/magpie](https://github.com/yetone/magpie)** — Superseded by yetone/magpie: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)** — Superseded by Ebony-Vinyl/dsh-our-free-model: covers 100% of capabilities (5/5).
 
 ## What it solves
 
@@ -36,9 +36,13 @@
 
 > nnel when you expose the chosen port safely.
 
+### Automatic failover
+
+> Closing is graceful unless Force close was explicitly selected in
+
 ### Multi-agent orchestration
 
-> ble *Auto-resume interrupted conversations after switching* in Settings or the close-and-switch confirmation dialog.
+> nable Auto-resume interrupted conversations after switching in Settings or the close-and-switch confirmation dialog.
 
 ### GUI / desktop app
 
@@ -60,7 +64,7 @@
 
 ## Documentation quality
 
-Score **34/100**, based on these detected signals:
+Score **36/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -71,10 +75,10 @@ Score **34/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 59.8 |
-| momentum | 2.3 |
-| maintenance | 92.0 |
-| documentation | 34.0 |
+| popularity | 59.9 |
+| momentum | 3.0 |
+| maintenance | 100.0 |
+| documentation | 36.0 |
 | accessibility | 72.0 |
 
 ---

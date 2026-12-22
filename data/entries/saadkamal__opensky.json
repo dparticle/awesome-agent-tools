@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "full_name": "saadkamal/opensky",
+  "name": "opensky",
+  "owner": "saadkamal",
+  "url": "https://github.com/saadkamal/opensky",
+  "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+  "homepage": "https://saadkamal.github.io/opensky/",
+  "stars": 7255,
+  "forks": 1045,
+  "open_issues": 23,
+  "language": "JavaScript",
+  "license": "MIT",
+  "topics": [
+    "ai-agent",
+    "chatgpt",
+    "codex",
+    "computer-use",
+    "desktop-agent",
+    "desktop-automation",
+    "electron",
+    "gemini-live",
+    "hyprland",
+    "linux",
+    "macos",
+    "ollama",
+    "omarchy",
+    "openai-skydive",
+    "openrouter",
+    "skydive",
+    "skydive-alternative",
+    "voice-assistant",
+    "voice-control",
+    "windows"
+  ],
+  "created_at": "2026-12-14T22:23:08Z",
+  "updated_at": "2026-12-22T11:34:46Z",
+  "pushed_at": "2026-12-22T11:28:21Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 7,
+  "days_since_push": 0,
+  "health_score": 86,
+  "health_components": {
+    "popularity": 77.2,
+    "momentum": 100.0,
+    "maintenance": 100.0,
+    "documentation": 72.0,
+    "accessibility": 78.0
+  },
+  "tier": "flagship",
+  "momentum": {
+    "stars_gained": 7255,
+    "days_span": 7,
+    "stars_per_day": 1036.43,
+    "lifetime_stars_per_day": 1036.43,
+    "basis": "lifetime",
+    "is_fast_riser": true
+  },
+  "analysis": {
+    "full_name": "saadkamal/opensky",
+    "readme_chars": 39053,
+    "capabilities": [
+      "model-routing",
+      "self-hosted",
+      "gui-desktop",
+      "voice-input"
+    ],
+    "capability_evidence": {
+      "model-routing": "ws apps understands many languages.",
+      "self-hosted": "orks for both ways of using it.",
+      "gui-desktop": "",
+      "voice-input": "e language does not change built-in command syntax or which languages a model understands."
+    },
+    "capability_hits": {
+      "model-routing": 2,
+      "self-hosted": 3,
+      "gui-desktop": 1,
+      "voice-input": 5
+    },
+    "friction": {
+      "level": "low",
+      "score": 30,
+      "out_of_the_box": false,
+      "non_programmer_friendly": true,
+      "easy_signals": [
+        "native installer / package"
+      ],
+      "hard_signals": [
+        "git clone (build from source)"
+      ],
+      "config_signals": [
+        "API key configuration",
+        "sign-in required"
+      ],
+      "friendliness_signals": [
+        "GUI application"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "note_en": "Easy. install via native installer / package; needs git clone (build from source); configure API key configuration, sign-in required; GUI application",
+      "note_zh": "较易上手。可通过 native installer / package 安装；需要 git clone (build from source)；需配置 API key configuration、sign-in required；GUI application"
+    },
+    "doc_score": 72,
+    "doc_signals": [
+      "contains code blocks",
+      "contains screenshots/diagrams",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "has troubleshooting/FAQ",
+      "has contribution guidance",
+      "mentions licensing",
+      "has a Chinese translation",
+      "publishes a roadmap",
+      "reports benchmarks",
+      "long, detailed README"
+    ],
+    "agents": [
+      "Codex"
+    ],
+    "summary_en": "Opensky is a free AI desktop agent for macOS, Windows and Linux.",
+    "summary_zh": "",
+    "install_hint": "",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.896
+    },
+    "highlights": [
+      "ChatGPT. Press Use ChatGPT and sign in. If you already use Codex, Opensky uses that sign-in. On supported models such as GPT-6.3 Astra, Settings → Your AI → Speed → Fast shortens the pause…",
+      "Ollama, MonstarX Studio and MiniCPM from 0.8.0.",
+      "API keys. Paste your key in setup, or set GEMINIAPIKEY, OPENROUTERAPIKEY, TRUSTEDROUTERAPIKEY, AIGATEWAYAPIKEY, DEEPSEEKAPIKEY or OPENAIAPI_KEY before you open Opensky. One OpenRouter key w…",
+      "OpenRouter on Linux. If the model you picked understands speech, OpenRouter and that model’s provider get a voice clip of each request. On Mac and Windows they get the text."
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "rising",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-22T11:37:16+00:00",
+  "categories": [
+    "desktop-ui",
+    "mobile"
+  ],
+  "primary_category": "mobile",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

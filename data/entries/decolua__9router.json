@@ -6,9 +6,9 @@
   "url": "https://github.com/decolua/9router",
   "description": "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.",
   "homepage": "https://9router.com",
-  "stars": 33592,
-  "forks": 6548,
-  "open_issues": 3087,
+  "stars": 33615,
+  "forks": 6552,
+  "open_issues": 3096,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "token-saver"
   ],
   "created_at": "2026-01-05T02:59:30Z",
-  "updated_at": "2026-12-21T11:44:19Z",
-  "pushed_at": "2026-12-15T09:39:01Z",
+  "updated_at": "2026-12-22T10:49:59Z",
+  "pushed_at": "2026-12-22T04:16:15Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 350,
-  "days_since_push": 6,
-  "health_score": 65,
+  "age_days": 351,
+  "days_since_push": 0,
+  "health_score": 64,
   "health_components": {
     "popularity": 90.5,
-    "momentum": 19.0,
+    "momentum": 18.8,
     "maintenance": 100.0,
     "documentation": 71.0,
     "accessibility": 27.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 114,
+    "stars_gained": 113,
     "days_span": 5,
-    "stars_per_day": 22.8,
-    "lifetime_stars_per_day": 95.98,
+    "stars_per_day": 22.6,
+    "lifetime_stars_per_day": 95.77,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "decolua/9router",
-    "readme_chars": 58005,
+    "readme_chars": 58077,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -158,7 +158,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.569
+      "external_link_ratio": 0.568
     },
     "highlights": [
       "glm/glm-4.7 (cheap backup, $0.6/1M)",
@@ -180,7 +180,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:18+00:00",
+  "fetched_at": "2026-12-22T11:37:35+00:00",
   "categories": [
     "analytics",
     "billing",

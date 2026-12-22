@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,791 |
-| Star velocity | 4.1/day (lifetime basis, 437d span) |
-| Health score | 59/100 |
-| Documentation | 66/100 |
+| Stars | 1,794 |
+| Star velocity | 1.8/day (history basis, 5d span) |
+| Health score | 58/100 |
+| Documentation | 61/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2025-10-09 |
-| Last push | 2026-12-21 (0 days ago) |
-| Analyzed README | 13,150 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-22 (0 days ago) |
+| Analyzed README | 13,782 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -54,7 +54,7 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 22/100)
+- **Difficulty:** 🟢 Turnkey (friction score 16/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `pipx install --backend pip --pip-args="--pre --extra-index-url https://open-kitty.github.io/spec-kitty/simple…`
@@ -63,20 +63,17 @@
 
 **Signals that add work:** git clone (build from source)
 
-**Configuration required:** config.json/yaml/toml
-
-*Easy. install via pip install, native installer / package; needs git clone (build from source); configure config.json/yaml/toml*
+*Turnkey. install via pip install, native installer / package; needs git clone (build from source)*
 
 ## Documentation quality
 
-Score **66/100**, based on these detected signals:
+Score **61/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
 - has section headings
 - has a quick-start section
 - documents installation
-- documents configuration
 - has troubleshooting/FAQ
 - has contribution guidance
 - mentions licensing
@@ -88,10 +85,10 @@ Score **66/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 65.1 |
-| momentum | 3.4 |
+| momentum | 1.5 |
 | maintenance | 100.0 |
-| documentation | 66.0 |
-| accessibility | 78.0 |
+| documentation | 61.0 |
+| accessibility | 84.0 |
 
 ---
 

@@ -6,9 +6,9 @@
   "url": "https://github.com/miqdadbadjuber/anti-slop",
   "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
   "homepage": "https://antislop.ai.id",
-  "stars": 11715,
-  "forks": 775,
-  "open_issues": 4,
+  "stars": 11742,
+  "forks": 778,
+  "open_issues": 2,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -24,33 +24,33 @@
     "ui-design"
   ],
   "created_at": "2026-08-07T10:29:56Z",
-  "updated_at": "2026-12-21T11:43:01Z",
-  "pushed_at": "2026-12-21T07:32:16Z",
+  "updated_at": "2026-12-22T11:03:29Z",
+  "pushed_at": "2026-12-21T12:10:01Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 136,
+  "age_days": 137,
   "days_since_push": 0,
-  "health_score": 69,
+  "health_score": 68,
   "health_components": {
     "popularity": 81.4,
-    "momentum": 32.8,
+    "momentum": 30.7,
     "maintenance": 100.0,
     "documentation": 50.0,
     "accessibility": 84.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 197,
+    "stars_gained": 184,
     "days_span": 5,
-    "stars_per_day": 39.4,
-    "lifetime_stars_per_day": 86.14,
+    "stars_per_day": 36.8,
+    "lifetime_stars_per_day": 85.71,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "miqdadbadjuber/anti-slop",
-    "readme_chars": 16599,
+    "readme_chars": 16517,
     "capabilities": [
       "skills-plugins",
       "agent-runtime",
@@ -64,9 +64,9 @@
       "cross-agent-support": "Mentions Amp, Claude Code, Cline, Codex"
     },
     "capability_hits": {
-      "skills-plugins": 2,
+      "skills-plugins": 3,
       "agent-runtime": 2,
-      "mcp-support": 4,
+      "mcp-support": 1,
       "cross-agent-support": 10
     },
     "friction": {
@@ -121,7 +121,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.843
+      "external_link_ratio": 0.848
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -133,7 +133,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:49:56+00:00",
+  "fetched_at": "2026-12-22T11:37:11+00:00",
   "categories": [
     "parallelism"
   ],
@@ -159,14 +159,14 @@
         "mcp-support",
         "skills-plugins"
       ],
-      "star_ratio": 4.539,
-      "momentum_ratio": 7.995,
+      "star_ratio": 4.595,
+      "momentum_ratio": 12.592,
       "setup_delta": 7,
       "dominance": 0.965,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "4.54x the stars (53,169 vs 11,715)",
-        "7.99x the star velocity (315.0/day vs 39.4/day)",
+        "4.60x the stars (53,960 vs 11,742)",
+        "12.59x the star velocity (463.4/day vs 36.8/day)",
         "slightly heavier setup (+7 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -194,7 +194,7 @@
           "team-collaboration",
           "usage-analytics"
         ],
-        "incumbent_health": 69,
+        "incumbent_health": 68,
         "challenger_health": 92,
         "incumbent_setup_score": 16,
         "challenger_setup_score": 23

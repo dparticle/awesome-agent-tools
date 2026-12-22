@@ -12,19 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,617 |
-| Star velocity | 2.6/day (history basis, 5d span) |
+| Stars | 5,616 |
+| Star velocity | 2.0/day (history basis, 5d span) |
 | Health score | 55/100 |
 | Documentation | 81/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-02-28 |
-| Last push | 2026-10-17 (64 days ago) |
+| Last push | 2026-10-17 (65 days ago) |
 | Analyzed README | 51,182 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** — Superseded by kajisho5/ffmpeg-skill: covers 100% of capabilities (7/7).
 
 ## What it solves
 
@@ -93,7 +91,7 @@ Score **81/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 75.0 |
-| momentum | 2.2 |
+| momentum | 1.7 |
 | maintenance | 78.0 |
 | documentation | 81.0 |
 | accessibility | 42.0 |

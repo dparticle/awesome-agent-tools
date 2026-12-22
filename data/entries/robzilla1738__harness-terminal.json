@@ -34,8 +34,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 207,
-  "days_since_push": 68,
+  "age_days": 208,
+  "days_since_push": 69,
   "health_score": 49,
   "health_components": {
     "popularity": 49.9,
@@ -49,7 +49,7 @@
     "stars_gained": 2,
     "days_span": 5,
     "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 1.51,
+    "lifetime_stars_per_day": 1.5,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -160,18 +160,78 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:51:07+00:00",
+  "fetched_at": "2026-12-22T11:38:29+00:00",
   "categories": [
-    "desktop-ui",
-    "notifications",
-    "self-hosting-gateways"
+    "mobile",
+    "security"
   ],
-  "primary_category": "notifications",
+  "primary_category": "mobile",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by leepokai/Codync: covers 100% of capabilities (8/8).",
+    "note_zh": "已被 leepokai/Codync 取代：covers 100% of capabilities (8/8)。",
+    "superseded_by": "leepokai/Codync",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "robzilla1738/harness-terminal",
+      "challenger": "leepokai/codync",
+      "incumbent_name": "robzilla1738/harness-terminal",
+      "challenger_name": "leepokai/Codync",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "notifications",
+        "remote-control",
+        "security-isolation",
+        "worktree-isolation"
+      ],
+      "star_ratio": 8.891,
+      "momentum_ratio": 26.0,
+      "setup_delta": -21,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (8/8)",
+        "8.89x the stars (2,774 vs 312)",
+        "26.00x the star velocity (10.4/day vs 0.4/day)",
+        "no harder to set up (9 vs 30 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "notifications",
+          "remote-control",
+          "security-isolation",
+          "worktree-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "mobile-access",
+          "multi-agent-orchestration",
+          "notifications",
+          "parallel-execution",
+          "remote-control",
+          "security-isolation",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 49,
+        "challenger_health": 63,
+        "incumbent_setup_score": 30,
+        "challenger_setup_score": 9
+      }
+    }
   }
 }

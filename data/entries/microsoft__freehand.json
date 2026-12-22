@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/FreeHand",
   "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
   "homepage": "https://microsoft.github.io/FreeHand/",
-  "stars": 13965,
-  "forks": 1169,
-  "open_issues": 577,
+  "stars": 14150,
+  "forks": 1189,
+  "open_issues": 599,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -21,16 +21,16 @@
     "terminal-agent"
   ],
   "created_at": "2026-11-17T09:07:41Z",
-  "updated_at": "2026-12-21T11:43:05Z",
-  "pushed_at": "2026-12-21T06:49:36Z",
+  "updated_at": "2026-12-22T11:23:24Z",
+  "pushed_at": "2026-12-22T02:04:54Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 34,
+  "age_days": 35,
   "days_since_push": 0,
   "health_score": 87,
   "health_components": {
-    "popularity": 82.9,
+    "popularity": 83.0,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 65.0,
@@ -38,16 +38,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1454,
+    "stars_gained": 1395,
     "days_span": 5,
-    "stars_per_day": 290.8,
-    "lifetime_stars_per_day": 410.74,
+    "stars_per_day": 279.0,
+    "lifetime_stars_per_day": 404.29,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "microsoft/FreeHand",
-    "readme_chars": 18524,
+    "readme_chars": 19751,
     "capabilities": [
       "model-routing",
       "skills-plugins",
@@ -59,14 +59,14 @@
       "model-routing": "",
       "skills-plugins": "",
       "mcp-support": "ner or VM: docs/container.md.",
-      "gui-desktop": "des the uv tool installation.",
+      "gui-desktop": "ades a uv installation there.",
       "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Gemini CLI"
     },
     "capability_hits": {
       "model-routing": 1,
       "skills-plugins": 1,
       "mcp-support": 1,
-      "gui-desktop": 4,
+      "gui-desktop": 5,
       "cross-agent-support": 5
     },
     "friction": {
@@ -130,7 +130,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.835
+      "external_link_ratio": 1.975
     },
     "highlights": [],
     "summary_zh_native": "一个把决定权交给模型的智能体运行框架（agent harness）。",
@@ -147,7 +147,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:49:54+00:00",
+  "fetched_at": "2026-12-22T11:37:10+00:00",
   "categories": [
     "desktop-ui"
   ],

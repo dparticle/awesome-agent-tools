@@ -6,20 +6,20 @@
   "url": "https://github.com/Autoloops/greplica",
   "description": "Persistent, searchable engineering memory for AI coding agents. Saves ~50% tokens and ~30% time while planning",
   "homepage": "https://autoloops.ai/greplica",
-  "stars": 443,
+  "stars": 442,
   "forks": 73,
   "open_issues": 48,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
   "created_at": "2026-05-21T17:34:38Z",
-  "updated_at": "2026-12-13T18:09:30Z",
+  "updated_at": "2026-12-21T17:25:42Z",
   "pushed_at": "2026-07-30T06:54:42Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 213,
-  "days_since_push": 144,
+  "age_days": 214,
+  "days_since_push": 145,
   "health_score": 41,
   "health_components": {
     "popularity": 52.9,
@@ -31,9 +31,9 @@
   "tier": "watchlist",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 5,
+    "days_span": 36,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 2.08,
+    "lifetime_stars_per_day": 2.07,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -124,7 +124,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:59+00:00",
+  "fetched_at": "2026-12-22T11:38:20+00:00",
   "categories": [
     "memory-sessions",
     "parallelism"

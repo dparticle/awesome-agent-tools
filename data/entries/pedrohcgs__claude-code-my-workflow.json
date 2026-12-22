@@ -7,7 +7,7 @@
   "description": "A ready-to-fork Claude Code template for academic research — papers, data analysis (R, Stata, Python), slides and teaching — with multi-agent review, enforced quality gates and replication protocols. Codex and Antigravity can use it too.",
   "homepage": "https://psantanna.com/claude-code-my-workflow/",
   "stars": 1803,
-  "forks": 3173,
+  "forks": 3174,
   "open_issues": 1,
   "language": "HTML",
   "license": "MIT",
@@ -32,22 +32,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 317,
-  "days_since_push": 43,
+  "age_days": 318,
+  "days_since_push": 44,
   "health_score": 57,
   "health_components": {
     "popularity": 65.1,
-    "momentum": 1.7,
+    "momentum": 1.5,
     "maintenance": 78.0,
     "documentation": 76.0,
     "accessibility": 92.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 10,
+    "stars_gained": 9,
     "days_span": 5,
-    "stars_per_day": 2.0,
-    "lifetime_stars_per_day": 5.69,
+    "stars_per_day": 1.8,
+    "lifetime_stars_per_day": 5.67,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -165,11 +165,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:31+00:00",
+  "fetched_at": "2026-12-22T11:37:50+00:00",
   "categories": [
     "isolation-parallelism",
     "parallelism",
-    "self-hosting-gateways"
+    "security"
   ],
   "primary_category": "isolation-parallelism",
   "lifecycle": {

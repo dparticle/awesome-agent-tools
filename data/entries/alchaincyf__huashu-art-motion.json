@@ -6,8 +6,8 @@
   "url": "https://github.com/alchaincyf/huashu-art-motion",
   "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
   "homepage": "https://www.huasheng.ai/skills/huashu-art-motion/",
-  "stars": 8959,
-  "forks": 870,
+  "stars": 8989,
+  "forks": 873,
   "open_issues": 2,
   "language": "JavaScript",
   "license": "MIT",
@@ -26,33 +26,33 @@
     "video"
   ],
   "created_at": "2026-10-06T04:49:37Z",
-  "updated_at": "2026-12-21T11:17:07Z",
-  "pushed_at": "2026-12-11T09:10:16Z",
+  "updated_at": "2026-12-22T10:55:11Z",
+  "pushed_at": "2026-12-22T09:36:14Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 76,
-  "days_since_push": 10,
-  "health_score": 69,
+  "age_days": 77,
+  "days_since_push": 0,
+  "health_score": 70,
   "health_components": {
-    "popularity": 79.0,
-    "momentum": 27.3,
-    "maintenance": 92.0,
-    "documentation": 63.0,
+    "popularity": 79.1,
+    "momentum": 26.0,
+    "maintenance": 100.0,
+    "documentation": 64.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 164,
+    "stars_gained": 156,
     "days_span": 5,
-    "stars_per_day": 32.8,
-    "lifetime_stars_per_day": 117.88,
+    "stars_per_day": 31.2,
+    "lifetime_stars_per_day": 116.74,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "alchaincyf/huashu-art-motion",
-    "readme_chars": 19907,
+    "readme_chars": 20088,
     "capabilities": [
       "skills-plugins",
       "agent-runtime",
@@ -90,7 +90,7 @@
       "note_en": "Turnkey. install via npx one-liner",
       "note_zh": "开箱即用。可通过 npx one-liner 安装"
     },
-    "doc_score": 63,
+    "doc_score": 64,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -101,7 +101,8 @@
       "has contribution guidance",
       "mentions licensing",
       "links to dedicated docs",
-      "has a Chinese translation"
+      "has a Chinese translation",
+      "long, detailed README"
     ],
     "agents": [
       "Claude Code",
@@ -115,7 +116,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.457
+      "external_link_ratio": 1.444
     },
     "highlights": [
       "Voice and private configuration: configure only when needed, or skip it; the legacy koubo entry point remains compatible.",
@@ -136,7 +137,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:49:58+00:00",
+  "fetched_at": "2026-12-22T11:37:14+00:00",
   "categories": [
     "parallelism"
   ],
@@ -162,14 +163,14 @@
         "mcp-support",
         "skills-plugins"
       ],
-      "star_ratio": 5.935,
-      "momentum_ratio": 9.604,
+      "star_ratio": 6.003,
+      "momentum_ratio": 14.853,
       "setup_delta": 7,
       "dominance": 0.965,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "5.93x the stars (53,169 vs 8,959)",
-        "9.60x the star velocity (315.0/day vs 32.8/day)",
+        "6.00x the stars (53,960 vs 8,989)",
+        "14.85x the star velocity (463.4/day vs 31.2/day)",
         "slightly heavier setup (+7 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -197,7 +198,7 @@
           "team-collaboration",
           "usage-analytics"
         ],
-        "incumbent_health": 69,
+        "incumbent_health": 70,
         "challenger_health": 92,
         "incumbent_setup_score": 16,
         "challenger_setup_score": 23

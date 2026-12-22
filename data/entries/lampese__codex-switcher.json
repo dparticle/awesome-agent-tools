@@ -6,9 +6,9 @@
   "url": "https://github.com/Lampese/codex-switcher",
   "description": "A Desktop Application for Managing Multiple OpenAI Codex CLI Accounts",
   "homepage": "",
-  "stars": 982,
-  "forks": 170,
-  "open_issues": 75,
+  "stars": 987,
+  "forks": 171,
+  "open_issues": 70,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -21,48 +21,51 @@
     "vibe-coding"
   ],
   "created_at": "2026-01-14T02:44:13Z",
-  "updated_at": "2026-12-21T03:59:45Z",
-  "pushed_at": "2026-11-30T13:32:14Z",
+  "updated_at": "2026-12-22T11:16:57Z",
+  "pushed_at": "2026-12-22T00:10:19Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 341,
-  "days_since_push": 20,
-  "health_score": 50,
+  "age_days": 342,
+  "days_since_push": 0,
+  "health_score": 52,
   "health_components": {
-    "popularity": 59.8,
-    "momentum": 2.3,
-    "maintenance": 92.0,
-    "documentation": 34.0,
+    "popularity": 59.9,
+    "momentum": 3.0,
+    "maintenance": 100.0,
+    "documentation": 36.0,
     "accessibility": 72.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 14,
+    "stars_gained": 18,
     "days_span": 5,
-    "stars_per_day": 2.8,
-    "lifetime_stars_per_day": 2.88,
+    "stars_per_day": 3.6,
+    "lifetime_stars_per_day": 2.89,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "Lampese/codex-switcher",
-    "readme_chars": 11833,
+    "readme_chars": 15658,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
+      "auto-failover",
       "multi-agent-orchestration",
       "gui-desktop"
     ],
     "capability_evidence": {
       "multi-account-switching": "ew real-time 5-hour session and weekly usage, reset timing, credits, and subscription expiry",
       "quota-management": "nnel when you expose the chosen port safely.",
-      "multi-agent-orchestration": "ble *Auto-resume interrupted conversations after switching* in Settings or the close-and-switch confirmation dialog.",
+      "auto-failover": "Closing is graceful unless Force close was explicitly selected in",
+      "multi-agent-orchestration": "nable Auto-resume interrupted conversations after switching in Settings or the close-and-switch confirmation dialog.",
       "gui-desktop": "update package is available, the app shows an update prompt and can install it from inside the app. ### Build from Source #### Prerequisites - Node.js (v18+) - pnpm - Rust > Windows: the pnpm tauri script runs through a…"
     },
     "capability_hits": {
-      "multi-account-switching": 4,
+      "multi-account-switching": 5,
       "quota-management": 3,
+      "auto-failover": 3,
       "multi-agent-orchestration": 1,
       "gui-desktop": 8
     },
@@ -96,7 +99,7 @@
       "note_en": "Easy. install via download a release binary, native installer / package; needs git clone (build from source), pnpm install/build; configure environment variables, OAuth login flow; GUI application",
       "note_zh": "较易上手。可通过 download a release binary、native installer / package 安装；需要 git clone (build from source)、pnpm install/build；需配置 environment variables、OAuth login flow；GUI application"
     },
-    "doc_score": 34,
+    "doc_score": 36,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -116,12 +119,12 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.423
+      "external_link_ratio": 0.319
     },
     "highlights": [
       "Timed – pick specific times of day (e.g.",
+      "Conversation Recovery – Optionally continue quota-stopped chats and running macOS and Windows chats interrupted by account switching",
       "Rate-Limit Monitoring – View real-time 5-hour session and weekly usage, reset timing, credits, and subscription expiry",
-      "Conversation Recovery – Optionally continue quota-stopped chats and running macOS chats interrupted by account switching",
       "macOS Dock Control – Keep Codex Switcher in the Dock or run it as a menu bar only app, with a first-close prompt and a tray fallback"
     ],
     "summary_zh_native": "",
@@ -133,45 +136,47 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:50:42+00:00",
+  "fetched_at": "2026-12-22T11:38:01+00:00",
   "categories": [
     "billing"
   ],
   "primary_category": "billing",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by yetone/magpie: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 yetone/magpie 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "yetone/magpie",
+    "note_en": "Superseded by Ebony-Vinyl/dsh-our-free-model: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 Ebony-Vinyl/dsh-our-free-model 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "Ebony-Vinyl/dsh-our-free-model",
     "challenger": "",
     "supersede": {
       "incumbent": "lampese/codex-switcher",
-      "challenger": "yetone/magpie",
+      "challenger": "ebony-vinyl/dsh-our-free-model",
       "incumbent_name": "Lampese/codex-switcher",
-      "challenger_name": "yetone/magpie",
+      "challenger_name": "Ebony-Vinyl/dsh-our-free-model",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
       "coverage": 1.0,
       "covered": [
+        "auto-failover",
         "gui-desktop",
         "multi-account-switching",
         "multi-agent-orchestration",
         "quota-management"
       ],
-      "star_ratio": 51.878,
-      "momentum_ratio": 105.929,
-      "setup_delta": -25,
+      "star_ratio": 102.122,
+      "momentum_ratio": 318.164,
+      "setup_delta": -28,
       "dominance": 1.0,
       "reasons": [
-        "covers 100% of capabilities (4/4)",
-        "51.88x the stars (50,944 vs 982)",
-        "105.93x the star velocity (296.6/day vs 2.8/day)",
-        "no harder to set up (11 vs 36 friction)"
+        "covers 100% of capabilities (5/5)",
+        "102.12x the stars (100,794 vs 987)",
+        "318.16x the star velocity (1145.4/day vs 3.6/day)",
+        "no harder to set up (8 vs 36 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
         "incumbent_capabilities": [
+          "auto-failover",
           "gui-desktop",
           "multi-account-switching",
           "multi-agent-orchestration",
@@ -179,18 +184,24 @@
         ],
         "challenger_capabilities": [
           "api-gateway",
+          "auto-failover",
           "cross-agent-support",
           "gui-desktop",
-          "mcp-support",
           "model-routing",
           "multi-account-switching",
           "multi-agent-orchestration",
-          "quota-management"
+          "notifications",
+          "provider-aggregation",
+          "quota-management",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics",
+          "worktree-isolation"
         ],
-        "incumbent_health": 50,
-        "challenger_health": 92,
+        "incumbent_health": 52,
+        "challenger_health": 94,
         "incumbent_setup_score": 36,
-        "challenger_setup_score": 11
+        "challenger_setup_score": 8
       }
     }
   }

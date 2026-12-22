@@ -6,9 +6,9 @@
   "url": "https://github.com/erkamyaman/rust-anything",
   "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
   "homepage": "https://rustanything.ai",
-  "stars": 17813,
-  "forks": 1503,
-  "open_issues": 63,
+  "stars": 17970,
+  "forks": 1514,
+  "open_issues": 11,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -34,16 +34,16 @@
     "typescript"
   ],
   "created_at": "2026-11-16T12:10:36Z",
-  "updated_at": "2026-12-21T11:31:28Z",
-  "pushed_at": "2026-12-21T10:16:34Z",
+  "updated_at": "2026-12-22T11:35:40Z",
+  "pushed_at": "2026-12-22T10:05:35Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 34,
+  "age_days": 35,
   "days_since_push": 0,
   "health_score": 83,
   "health_components": {
-    "popularity": 85.0,
+    "popularity": 85.1,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 40.0,
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 776,
-    "days_span": 5,
-    "stars_per_day": 155.2,
-    "lifetime_stars_per_day": 523.91,
+    "stars_gained": 933,
+    "days_span": 6,
+    "stars_per_day": 155.5,
+    "lifetime_stars_per_day": 513.43,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "erkamyaman/rust-anything",
-    "readme_chars": 23386,
+    "readme_chars": 23473,
     "capabilities": [
       "agent-runtime",
       "mcp-support",
@@ -122,7 +122,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.855
+      "external_link_ratio": 0.895
     },
     "highlights": [
       "Rough agent cost per function: 0.3M to 3.9M tokens (middle 1.1M); 21 of 32",
@@ -139,7 +139,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-21T11:49:54+00:00",
+  "fetched_at": "2026-12-22T11:37:09+00:00",
   "categories": [
     "self-hosting-gateways"
   ],

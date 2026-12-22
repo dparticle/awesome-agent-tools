@@ -2,7 +2,7 @@
 
 # flyhero/antumi
 
-> 给 Claude Code、Codex 起个名字，交代好职责、记忆和权限，它就是一个能独立干活的智能体： 有自己的常驻会话，接 Bug、做任务、按点巡视、在群里答同事的问题，把要你点头的事收到一处。
+> 让 Claude Code、Codex 分头写代码，在电脑或手机上验收。
 
 [Repository](https://github.com/flyhero/antumi) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,354 |
-| Star velocity | 12.2/day (history basis, 5d span) |
-| Health score | 58/100 |
-| Documentation | 64/100 |
+| Stars | 1,371 |
+| Star velocity | 12.4/day (history basis, 5d span) |
+| Health score | 56/100 |
+| Documentation | 51/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | AGPL-3.0 |
 | Language | TypeScript |
 | Created | 2026-09-25 |
-| Last push | 2026-12-21 (0 days ago) |
-| Analyzed README | 19,345 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-22 (0 days ago) |
+| Analyzed README | 9,314 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -30,39 +30,21 @@
 
 ### Quota & usage management
 
-> 或鸿蒙手机上看会话、回答确认、发消息和文件、新建和开始任务；Android 还能在「智能体」页处理派出去的活。
+> 插件把 GitHub、Jira、Linear 或禅道接入收件箱。
 
 ### Mobile access
 
-> x64 windows-x64.exe SmartScreen 拦一下，点「更多信息 → 仍要运行」
+### Multi-agent orchestration
 
 ### Workspace isolation
 
-> 、查根因 一件要拆开做的事 动手之前，先把方案聊清楚
-
-### Billing & metering
-
-### Usage analytics
-
-> ### 几个智能体一起干 打 @ 把一块活交给另一个智能体，结果自动回到主会话；成员拿不准时先问主会话。
-
-### Memory & context
-
-### MCP support
-
-### Security & isolation
-
 ### GUI / desktop app
 
-> macOS · Apple Silicon macos-arm64.dmg 拖进「应用程序」，再去掉隔离属性（见下）
-
-### Notifications
-
-> id android-arm64-v8a.apk 在手机端的版本里，装好后和电脑配对
+> 下载 · 无缝衔接 · 团队 · 手机端 · 使用指南 · English 桌面分屏 · Claude Code 正在跑测试，Codex 等你批准升级 React。
 
 ### Cross-agent support
 
-> Mentions Claude Code, Codex, Cursor, Gemini CLI
+> Mentions Claude Code, Codex
 
 ## Setup reality check
 
@@ -78,28 +60,26 @@
 
 ## Documentation quality
 
-Score **64/100**, based on these detected signals:
+Score **51/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
 - has section headings
 - documents installation
-- documents configuration
 - has troubleshooting/FAQ
 - has contribution guidance
-- mentions licensing
 - has a table of contents
-- has a Chinese translation
+- documents changes
 - explains architecture
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
-| popularity | 62.6 |
-| momentum | 10.2 |
+| popularity | 62.7 |
+| momentum | 10.3 |
 | maintenance | 100.0 |
-| documentation | 64.0 |
+| documentation | 51.0 |
 | accessibility | 66.0 |
 
 ---

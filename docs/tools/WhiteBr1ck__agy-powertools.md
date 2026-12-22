@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 7,057 |
-| Star velocity | 207.6/day (lifetime basis, 34d span) |
-| Health score | 84/100 |
+| Stars | 7,126 |
+| Star velocity | 74.8/day (history basis, 5d span) |
+| Health score | 74/100 |
 | Documentation | 57/100 |
-| Tier | 🏆 Flagship |
+| Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-11-16 |
-| Last push | 2026-12-21 (0 days ago) |
-| Analyzed README | 26,382 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-22 (0 days ago) |
+| Analyzed README | 27,198 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -40,11 +40,9 @@
 
 ### Remote control
 
-> lugins/registry.json 提交收录申请。
-
 ### Multi-agent orchestration
 
-> 外部子智能体修改文件时面板显示 (+0 -0) 的问题，改为从本地会话记录还原真实增删行数与改动差异；无法获取行数时显示操作类型，不再误报 (+0 -0)
+> 的问题，改为从本地会话记录还原真实增删行数与改动差异；无法获取行数时显示操作类型，不再误报 (+0 -0)
 
 ### Workspace isolation
 
@@ -80,7 +78,7 @@
 
 ### Notifications
 
-> 请帮我安装 Agy Powertools：https://github.com/WhiteBr1ck/agy-powertools 。
+> --- ## 更新日志 ### v2.20.17 问题修复 - overview 修复刷新账号额度时概览页「本轮周限额内用量」短暂闪动、在当天统计与整周统计之间来回切换的问题 ### v2.20.16 新功能 - plugins 社区伴生扩展目录新增 Project Style（按项目自定义渐变色、图标与未读徽标，PR #791）与 Command Hang Guard（收紧后台命令通知超时防止长时间静默卡死，PR #808） 问题修…
 
 ### Cross-agent support
 
@@ -88,13 +86,15 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 32/100)
+- **Difficulty:** 🟡 Some setup (friction score 38/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** yes
 
 **Signals that add work:** npm install/build
 
-*Easy. needs npm install/build; GUI application*
+**Configuration required:** API key configuration
+
+*Some setup. needs npm install/build; configure API key configuration; GUI application*
 
 ## Documentation quality
 
@@ -115,11 +115,11 @@ Score **57/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 77.0 |
-| momentum | 100.0 |
+| popularity | 77.1 |
+| momentum | 62.3 |
 | maintenance | 100.0 |
 | documentation | 57.0 |
-| accessibility | 76.0 |
+| accessibility | 70.0 |
 
 ---
 
