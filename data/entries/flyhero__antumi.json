@@ -6,9 +6,9 @@
   "url": "https://github.com/flyhero/antumi",
   "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
   "homepage": "",
-  "stars": 1371,
-  "forks": 209,
-  "open_issues": 50,
+  "stars": 1383,
+  "forks": 210,
+  "open_issues": 53,
   "language": "TypeScript",
   "license": "AGPL-3.0",
   "topics": [
@@ -27,33 +27,33 @@
     "multi-agent"
   ],
   "created_at": "2026-09-25T08:18:28Z",
-  "updated_at": "2026-12-22T09:59:42Z",
-  "pushed_at": "2026-12-22T09:54:32Z",
+  "updated_at": "2026-12-23T07:55:19Z",
+  "pushed_at": "2026-12-23T11:18:36Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 88,
+  "age_days": 89,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
-    "popularity": 62.7,
-    "momentum": 10.3,
+    "popularity": 62.8,
+    "momentum": 9.7,
     "maintenance": 100.0,
     "documentation": 51.0,
     "accessibility": 66.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 62,
+    "stars_gained": 58,
     "days_span": 5,
-    "stars_per_day": 12.4,
-    "lifetime_stars_per_day": 15.58,
+    "stars_per_day": 11.6,
+    "lifetime_stars_per_day": 15.54,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "flyhero/antumi",
-    "readme_chars": 9314,
+    "readme_chars": 9327,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -129,7 +129,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.718
+      "external_link_ratio": 1.715
     },
     "highlights": [
       "Agent 自动检测。 启动后识别电脑上已装、已登录的 Claude Code、Codex 等，沿用原来的账号，无需注册 Antumi 账号。",
@@ -146,9 +146,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:37:53+00:00",
+  "fetched_at": "2026-12-23T11:30:54+00:00",
   "categories": [
-    "billing"
+    "billing",
+    "isolation-parallelism"
   ],
   "primary_category": "billing",
   "lifecycle": {

@@ -13,20 +13,22 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 352 |
-| Star velocity | 0.0/day (history basis, 5d span) |
-| Health score | 55/100 |
-| Documentation | 55/100 |
+| Star velocity | 0.0/day (history basis, 6d span) |
+| Health score | 56/100 |
+| Documentation | 59/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2025-08-01 |
-| Last push | 2026-12-22 (0 days ago) |
-| Analyzed README | 17,488 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)** — Superseded by iOfficeAI/AionUi: covers 100% of capabilities (7/7).
+| Last push | 2026-12-23 (0 days ago) |
+| Analyzed README | 19,438 chars from `raw:HEAD/README.md` |
 
 ## What it solves
+
+### Mobile access
+
+> tomagik — open building blocks that put your own agents to work.
 
 ### Multi-agent orchestration
 
@@ -38,7 +40,7 @@
 
 ### Skills & plugins
 
-> th Genie: this repository's own designs and plans are in .genie/brainstorms and .genie/wishes.
+> is built with Genie: this repository's own designs and plans are in .genie/brainstorms and .genie/wishes.
 
 ### Agent runtime
 
@@ -46,7 +48,15 @@
 
 ### MCP support
 
+> build runners, and PostgreSQL on your own machines
+
+### Self-hostable
+
+> desktop opens your Genie wishes in the Automagik Desktop app
+
 ### GUI / desktop app
+
+> ir it with the rest of the family:
 
 ### Cross-agent support
 
@@ -67,7 +77,7 @@
 
 ## Documentation quality
 
-Score **55/100**, based on these detected signals:
+Score **59/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -77,6 +87,7 @@ Score **55/100**, based on these detected signals:
 - mentions licensing
 - links to dedicated docs
 - publishes a roadmap
+- reports benchmarks
 - explains architecture
 
 ## Score breakdown
@@ -86,7 +97,7 @@ Score **55/100**, based on these detected signals:
 | popularity | 50.9 |
 | momentum | 0.0 |
 | maintenance | 100.0 |
-| documentation | 55.0 |
+| documentation | 59.0 |
 | accessibility | 100.0 |
 
 ---

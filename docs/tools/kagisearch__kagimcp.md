@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Python |
 | Created | 2024-12-13 |
-| Last push | 2026-12-08 (13 days ago) |
+| Last push | 2026-12-08 (14 days ago) |
 | Analyzed README | 7,685 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [nexu-io/open-design](https://github.com/nexu-io/open-design)** — Superseded by nexu-io/open-design: covers 100% of capabilities (4/4).

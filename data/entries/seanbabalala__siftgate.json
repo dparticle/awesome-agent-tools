@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 235,
-  "days_since_push": 29,
+  "age_days": 236,
+  "days_since_push": 30,
   "health_score": 48,
   "health_components": {
     "popularity": 55.5,
@@ -52,9 +52,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 596,
-    "days_span": 235,
-    "stars_per_day": 2.54,
-    "lifetime_stars_per_day": 2.54,
+    "days_span": 236,
+    "stars_per_day": 2.53,
+    "lifetime_stars_per_day": 2.53,
     "basis": "lifetime",
     "is_fast_riser": false
   },
@@ -162,10 +162,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:38:11+00:00",
+  "fetched_at": "2026-12-23T11:31:12+00:00",
   "categories": [
-    "analytics",
     "failover",
+    "security",
     "self-hosting-gateways"
   ],
   "primary_category": "self-hosting-gateways",

@@ -6,9 +6,9 @@
   "url": "https://github.com/mdiri-ai/SoduWork",
   "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
   "homepage": "https://www.soduwork.ai",
-  "stars": 10437,
-  "forks": 1054,
-  "open_issues": 96,
+  "stars": 10434,
+  "forks": 1053,
+  "open_issues": 93,
   "language": "JavaScript",
   "license": "NOASSERTION",
   "topics": [
@@ -34,27 +34,27 @@
     "team-collaboration"
   ],
   "created_at": "2026-10-29T02:43:14Z",
-  "updated_at": "2026-12-22T10:38:18Z",
-  "pushed_at": "2026-12-22T08:15:39Z",
+  "updated_at": "2026-12-22T20:47:59Z",
+  "pushed_at": "2026-12-23T11:16:00Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 54,
+  "age_days": 55,
   "days_since_push": 0,
   "health_score": 63,
   "health_components": {
     "popularity": 80.4,
-    "momentum": 0.8,
+    "momentum": 0.6,
     "maintenance": 100.0,
     "documentation": 85.0,
     "accessibility": 58.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 12,
-    "days_span": 12,
-    "stars_per_day": 1.0,
-    "lifetime_stars_per_day": 193.28,
+    "stars_gained": 9,
+    "days_span": 13,
+    "stars_per_day": 0.69,
+    "lifetime_stars_per_day": 189.71,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -168,8 +168,8 @@
     "highlights_zh": [
       "常规步骤用经济型或本地模型，关键步骤用能力更强的模型",
       "点「新对话」，选择 Pi 和刚添加的模型。",
-      "打开桌面客户端并登录同一个 Hub。",
-      "企业合作：私有化部署、系统集成与技术支持，请发邮件至 contact@soduwork.ai"
+      "企业合作：私有化部署、系统集成与技术支持，请发邮件至 contact@soduwork.ai",
+      "再添加一个对话模型。 在管理端「能力配置 → 模型目录」找到刚接入的服务，点「加模型」，填写服务商给出的准确模型 ID，选择「对话模型」并保存。API Key 是服务凭据，单独保存它不会创建可用模型。"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -178,91 +178,18 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:37:12+00:00",
+  "fetched_at": "2026-12-23T11:30:11+00:00",
   "categories": [
-    "mobile",
+    "isolation-parallelism",
     "parallelism",
-    "self-hosting-gateways"
+    "security"
   ],
-  "primary_category": "mobile",
+  "primary_category": "security",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by VoltAgent/claude-code-skills: covers 100% of capabilities (11/11).",
-    "note_zh": "已被 VoltAgent/claude-code-skills 取代：covers 100% of capabilities (11/11)。",
-    "superseded_by": "VoltAgent/claude-code-skills",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "mdiri-ai/soduwork",
-      "challenger": "voltagent/claude-code-skills",
-      "incumbent_name": "mdiri-ai/SoduWork",
-      "challenger_name": "VoltAgent/claude-code-skills",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "billing-metering",
-        "cross-agent-support",
-        "gui-desktop",
-        "mobile-access",
-        "multi-agent-orchestration",
-        "parallel-execution",
-        "security-isolation",
-        "self-hosted",
-        "skills-plugins",
-        "team-collaboration"
-      ],
-      "star_ratio": 3.685,
-      "momentum_ratio": 57.2,
-      "setup_delta": -10,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (11/11)",
-        "3.68x the stars (38,460 vs 10,437)",
-        "57.20x the star velocity (57.2/day vs 1.0/day)",
-        "no harder to set up (32 vs 42 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mobile-access",
-          "multi-agent-orchestration",
-          "parallel-execution",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "team-collaboration"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "parallel-execution",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "team-collaboration",
-          "usage-analytics",
-          "voice-input",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 63,
-        "challenger_health": 78,
-        "incumbent_setup_score": 42,
-        "challenger_setup_score": 32
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

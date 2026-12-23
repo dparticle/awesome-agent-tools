@@ -12,41 +12,43 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 761 |
-| Star velocity | 2.8/day (history basis, 5d span) |
+| Stars | 762 |
+| Star velocity | 2.4/day (history basis, 5d span) |
 | Health score | 54/100 |
-| Documentation | 61/100 |
+| Documentation | 58/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Python |
 | Created | 2026-04-25 |
-| Last push | 2026-12-20 (2 days ago) |
-| Analyzed README | 7,480 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-23 (0 days ago) |
+| Analyzed README | 6,572 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).
 
 ## What it solves
 
 ### Multi-agent orchestration
 
-> Orchestrate & delegate research-workflow-orchestrator · research-hub-multi-ai · codex-delegate · antigravity-delegate Checkpoint 8 stages at human gates and route bounded code/edits to Codex or Antigravity C
+> Persist & orchestrate research-context-compressor · research-project-orienter · research-workflow-orchestrator · research-hub-multi-ai · codex-delegate · antigravity-delegate .research/ state manifests, 8-stage human
 
 ### Skills & plugins
 
-> English · 繁體中文 · 简体中文 · 日本語 · 한국어
+> AI Research Skills — 8-Stage Research Workflow
+
+### Agent runtime
 
 ### MCP support
 
-> t research files in a fresh project.
+> against the original passages yourself.
 
 ### Cross-agent support
 
-> Mentions Claude Code, Codex, Cursor
+> Mentions Claude Code, Codex
 
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 37/100)
+- **Difficulty:** 🟢 Easy (friction score 31/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 
@@ -54,20 +56,19 @@
 
 **Signals that add work:** git clone (build from source)
 
-**Configuration required:** database dependency, server/reverse-proxy setup
+**Configuration required:** database dependency
 
-*Some setup. install via pip install; needs git clone (build from source); configure database dependency, server/reverse-proxy setup*
+*Easy. install via pip install; needs git clone (build from source); configure database dependency*
 
 ## Documentation quality
 
-Score **61/100**, based on these detected signals:
+Score **58/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
 - has section headings
 - has a quick-start section
 - documents installation
-- has contribution guidance
 - mentions licensing
 - has a Chinese translation
 - documents changes
@@ -79,10 +80,10 @@ Score **61/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 57.6 |
-| momentum | 2.3 |
+| momentum | 2.0 |
 | maintenance | 100.0 |
-| documentation | 61.0 |
-| accessibility | 63.0 |
+| documentation | 58.0 |
+| accessibility | 69.0 |
 
 ---
 

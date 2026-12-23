@@ -6,9 +6,9 @@
   "url": "https://github.com/kivio-app/kivio",
   "description": "Open-source desktop workspace for the coding CLIs you already use (Claude Code, Codex, OpenCode, and more), plus a Rust agent, translation, and screen Q&A.",
   "homepage": "https://kivio-desktop.xyz",
-  "stars": 692,
-  "forks": 47,
-  "open_issues": 26,
+  "stars": 693,
+  "forks": 48,
+  "open_issues": 27,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -27,26 +27,26 @@
     "windows"
   ],
   "created_at": "2025-12-17T03:04:18Z",
-  "updated_at": "2026-12-22T06:38:05Z",
+  "updated_at": "2026-12-23T06:57:58Z",
   "pushed_at": "2026-12-22T09:46:29Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 370,
-  "days_since_push": 0,
+  "age_days": 371,
+  "days_since_push": 1,
   "health_score": 60,
   "health_components": {
     "popularity": 56.8,
-    "momentum": 0.0,
+    "momentum": 0.1,
     "maintenance": 100.0,
     "documentation": 75.0,
     "accessibility": 100.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
-    "days_span": 6,
-    "stars_per_day": 0.0,
+    "stars_gained": 1,
+    "days_span": 7,
+    "stars_per_day": 0.14,
     "lifetime_stars_per_day": 1.87,
     "basis": "history",
     "is_fast_riser": false
@@ -175,11 +175,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:38:08+00:00",
+  "fetched_at": "2026-12-23T11:31:10+00:00",
   "categories": [
-    "billing",
     "isolation-parallelism",
-    "parallelism"
+    "parallelism",
+    "self-hosting-gateways"
   ],
   "primary_category": "isolation-parallelism",
   "lifecycle": {

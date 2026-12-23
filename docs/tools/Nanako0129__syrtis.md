@@ -2,7 +2,7 @@
 
 # Nanako0129/syrtis
 
-> Syrtis is a free, open-source macOS menu-bar app that reads the session logs your AI coding tools already write to disk and displays your tokens, costs, and subscription quotas.
+> Syrtis is a free, open-source app for the macOS menu bar and the Windows system tray that reads the session logs your AI coding tools already write to disk and displays your tokens, costs, and subscription quotas.
 
 [Repository](https://github.com/Nanako0129/syrtis) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 535 |
-| Star velocity | 0.8/day (history basis, 5d span) |
-| Health score | 52/100 |
+| Stars | 536 |
+| Star velocity | 1.0/day (history basis, 5d span) |
+| Health score | 54/100 |
 | Documentation | 47/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
-| Language | Swift |
+| Language | Rust |
 | Created | 2026-06-10 |
-| Last push | 2026-12-22 (0 days ago) |
-| Analyzed README | 8,164 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-23 (0 days ago) |
+| Analyzed README | 9,191 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,11 +32,9 @@
 
 ### Memory & context
 
-> rsing, aggregation, and pricing; the app-owned crates/tbcoreffi adds quota fetching and exposes the C ABI.
-
 ### GUI / desktop app
 
-> pple Silicon Mac on macOS 14+ (Liquid Glass needs macOS 26 and the glass panel macOS 27; earlier systems get a vibrancy fallback).
+> macOS 11–13? The final Tauri build stays as tokenbar@legacy.
 
 ### Cross-agent support
 
@@ -44,18 +42,18 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 36/100)
+- **Difficulty:** 🟢 Turnkey (friction score 18/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** yes
 - **Quickest install:** `brew install --cask nanako0129/tap/syrtis`
 
-**Signals that make it easy:** Homebrew install
+**Signals that make it easy:** Homebrew install, scoop install, download a release binary, native installer / package
 
 **Signals that add work:** cargo build
 
 **Configuration required:** OAuth login flow, sign-in required, database migration
 
-*Easy. install via Homebrew install; needs cargo build; configure OAuth login flow, sign-in required; GUI application*
+*Turnkey. install via Homebrew install, scoop install; needs cargo build; configure OAuth login flow, sign-in required; GUI application*
 
 ## Documentation quality
 
@@ -75,10 +73,10 @@ Score **47/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 54.6 |
-| momentum | 0.7 |
+| momentum | 0.8 |
 | maintenance | 100.0 |
 | documentation | 47.0 |
-| accessibility | 72.0 |
+| accessibility | 90.0 |
 
 ---
 

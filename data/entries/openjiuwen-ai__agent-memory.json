@@ -1,0 +1,213 @@
+{
+  "schema": 1,
+  "full_name": "openJiuwen-ai/agent-memory",
+  "name": "agent-memory",
+  "owner": "openJiuwen-ai",
+  "url": "https://github.com/openJiuwen-ai/agent-memory",
+  "description": "Memory is a long-term memory module for AI agents, providing capabilities for memory extraction, storage, retrieval, and migration for agents running on the openJiuwen framework.",
+  "homepage": "",
+  "stars": 326,
+  "forks": 39,
+  "open_issues": 175,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [],
+  "created_at": "2026-06-18T02:33:51Z",
+  "updated_at": "2026-12-23T09:48:25Z",
+  "pushed_at": "2026-12-23T11:16:55Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "mem2.0",
+  "age_days": 188,
+  "days_since_push": 0,
+  "health_score": 52,
+  "health_components": {
+    "popularity": 50.3,
+    "momentum": 1.4,
+    "maintenance": 100.0,
+    "documentation": 71.0,
+    "accessibility": 52.0
+  },
+  "tier": "notable",
+  "momentum": {
+    "stars_gained": 326,
+    "days_span": 188,
+    "stars_per_day": 1.73,
+    "lifetime_stars_per_day": 1.73,
+    "basis": "lifetime",
+    "is_fast_riser": false
+  },
+  "analysis": {
+    "full_name": "openJiuwen-ai/agent-memory",
+    "readme_chars": 16323,
+    "capabilities": [
+      "memory-context",
+      "agent-runtime",
+      "mcp-support",
+      "security-isolation",
+      "gui-desktop",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "memory-context": "",
+      "agent-runtime": "nt-memory** (also known as Jiuwen Memory) is an open-source long-term memory system for AI agents, delivering persistent, searchable, and self-evolving memory across sessions.",
+      "mcp-support": "wen agents and WorkSwarm Work and Code sessions.",
+      "security-isolation": "rch, PostgreSQL, or Neo4j) via YAML configuration without changing application code.",
+      "gui-desktop": "ne path; dev mode is enabled here for local testing):",
+      "cross-agent-support": "Mentions Codex, Cursor"
+    },
+    "capability_hits": {
+      "memory-context": 2,
+      "agent-runtime": 1,
+      "mcp-support": 11,
+      "security-isolation": 1,
+      "gui-desktop": 1,
+      "cross-agent-support": 2
+    },
+    "friction": {
+      "level": "moderate",
+      "score": 48,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
+      "easy_signals": [
+        "pip install",
+        "native installer / package"
+      ],
+      "hard_signals": [
+        "git clone (build from source)",
+        "create a Python venv"
+      ],
+      "config_signals": [
+        "environment variables",
+        "API key configuration",
+        "config file",
+        "config.json/yaml/toml",
+        "config file",
+        "database dependency"
+      ],
+      "friendliness_signals": [
+        "one-click setup"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "note_en": "Some setup. install via pip install, native installer / package; needs git clone (build from source), create a Python venv; configure environment variables, API key configuration; one-click setup",
+      "note_zh": "需要一些配置。可通过 pip install、native installer / package 安装；需要 git clone (build from source)、create a Python venv；需配置 environment variables、API key configuration；one-click setup"
+    },
+    "doc_score": 71,
+    "doc_signals": [
+      "contains code blocks",
+      "contains screenshots/diagrams",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "documents configuration",
+      "has troubleshooting/FAQ",
+      "has contribution guidance",
+      "mentions licensing",
+      "has a Chinese translation",
+      "reports benchmarks",
+      "explains architecture"
+    ],
+    "agents": [
+      "Codex",
+      "Cursor"
+    ],
+    "summary_en": "openJiuwen agent-memory (also known as Jiuwen Memory) is an open-source long-term memory system for AI agents, delivering persistent, searchable, and self-evolving memory across sessions.",
+    "summary_zh": "",
+    "install_hint": "curl -X POST http://127.0.0.1:8137/v1/add \\",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.735
+    },
+    "highlights": [
+      "Multiple Integration Surfaces: Offers a local CLI and Web Portal, standard MCP integration, an in-process Python SDK, and an HTTP API — all backed by a unified MemoryAPI.",
+      "Local HTTP Server (Linux / macOS / Git Bash): Exposes every MemoryAPI method at POST /v1/ (with GET /healthz for health checks):",
+      "Multi-Tenant Isolation & Governance: Enforces org + space scope isolation, retrieval trajectory tracing, and audit logs, with memoryVault available for sensitive-memory use and egress contr…",
+      "Standalone HTTP endpoint (local development, Linux / macOS / Git Bash)"
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-23T11:31:30+00:00",
+  "categories": [
+    "desktop-ui",
+    "memory-sessions"
+  ],
+  "primary_category": "memory-sessions",
+  "lifecycle": {
+    "state": "superseded",
+    "note_en": "Superseded by akitaonrails/ai-memory: covers 100% of capabilities (6/6).",
+    "note_zh": "已被 akitaonrails/ai-memory 取代：covers 100% of capabilities (6/6)。",
+    "superseded_by": "akitaonrails/ai-memory",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "openjiuwen-ai/agent-memory",
+      "challenger": "akitaonrails/ai-memory",
+      "incumbent_name": "openJiuwen-ai/agent-memory",
+      "challenger_name": "akitaonrails/ai-memory",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "memory-context",
+        "security-isolation"
+      ],
+      "star_ratio": 52.969,
+      "momentum_ratio": 18.497,
+      "setup_delta": -2,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (6/6)",
+        "52.97x the stars (17,268 vs 326)",
+        "18.50x the star velocity (32.0/day vs 1.7/day)",
+        "no harder to set up (46 vs 48 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "security-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "security-isolation",
+          "skills-plugins",
+          "team-collaboration",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 52,
+        "challenger_health": 68,
+        "incumbent_setup_score": 48,
+        "challenger_setup_score": 46
+      }
+    }
+  }
+}

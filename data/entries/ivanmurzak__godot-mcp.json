@@ -6,9 +6,9 @@
   "url": "https://github.com/IvanMurzak/Godot-MCP",
   "description": "Godot-MCP — Model Context Protocol (MCP) integration for the Godot Engine. AI tools for the Godot Editor in C#, with cloud connection to ai-game.dev. Apache-2.0.",
   "homepage": "https://ai-game.dev",
-  "stars": 454,
+  "stars": 457,
   "forks": 42,
-  "open_issues": 6,
+  "open_issues": 8,
   "language": "C#",
   "license": "Apache-2.0",
   "topics": [
@@ -34,26 +34,26 @@
     "openai"
   ],
   "created_at": "2026-06-04T05:09:26Z",
-  "updated_at": "2026-12-21T03:39:23Z",
-  "pushed_at": "2026-12-22T09:40:54Z",
+  "updated_at": "2026-12-23T08:31:16Z",
+  "pushed_at": "2026-12-22T19:10:55Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 201,
+  "age_days": 202,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
-    "popularity": 53.1,
-    "momentum": 1.7,
+    "popularity": 53.2,
+    "momentum": 1.2,
     "maintenance": 100.0,
     "documentation": 65.0,
     "accessibility": 63.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 10,
+    "stars_gained": 7,
     "days_span": 5,
-    "stars_per_day": 2.0,
+    "stars_per_day": 1.4,
     "lifetime_stars_per_day": 2.26,
     "basis": "history",
     "is_fast_riser": false
@@ -150,7 +150,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:38:19+00:00",
+  "fetched_at": "2026-12-23T11:31:21+00:00",
   "categories": [
     "self-hosting-gateways"
   ],
@@ -176,14 +176,14 @@
         "self-hosted",
         "skills-plugins"
       ],
-      "star_ratio": 249.09,
-      "momentum_ratio": 53.7,
+      "star_ratio": 247.661,
+      "momentum_ratio": 72.714,
       "setup_delta": -8,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "249.09x the stars (113,087 vs 454)",
-        "53.70x the star velocity (107.4/day vs 2.0/day)",
+        "247.66x the stars (113,181 vs 457)",
+        "72.71x the star velocity (101.8/day vs 1.4/day)",
         "no harder to set up (29 vs 37 friction)"
       ],
       "reasons_zh": [],
@@ -208,7 +208,7 @@
           "skills-plugins"
         ],
         "incumbent_health": 53,
-        "challenger_health": 93,
+        "challenger_health": 92,
         "incumbent_setup_score": 37,
         "challenger_setup_score": 29
       }

@@ -7,8 +7,8 @@
   "description": "Local-first 3-in-1 AI memory layer & MCP server for Claude Code, Codex, Grok, Gemini, VS Code and Cursor. Fuses session history, codebase indexing & concept graphs in SQLite. Enables zero-cloud, privacy-first context & instant recall, supports multi-agent swarms.",
   "homepage": "https://lyellr88.github.io/marm-memory",
   "stars": 441,
-  "forks": 93,
-  "open_issues": 19,
+  "forks": 92,
+  "open_issues": 21,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -35,12 +35,12 @@
   ],
   "created_at": "2025-06-10T06:36:49Z",
   "updated_at": "2026-12-20T06:11:26Z",
-  "pushed_at": "2026-12-16T19:42:30Z",
+  "pushed_at": "2026-12-23T05:45:16Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "MARM-main",
-  "age_days": 560,
-  "days_since_push": 5,
+  "age_days": 561,
+  "days_since_push": 0,
   "health_score": 54,
   "health_components": {
     "popularity": 52.9,
@@ -196,7 +196,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:38:21+00:00",
+  "fetched_at": "2026-12-23T11:31:23+00:00",
   "categories": [
     "memory-sessions",
     "security",

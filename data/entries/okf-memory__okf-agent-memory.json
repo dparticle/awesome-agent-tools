@@ -7,8 +7,8 @@
   "description": "Git-native persistent memory for AI coding agents. Implements Google OKF v0.3 with sub-300µs in-memory BM25 search, embedded MCP server, and progressive disclosure. Slashes token bloat by 80% with zero external databases or dependencies. Built in pure Go.",
   "homepage": "https://okf-memory.dev",
   "stars": 904,
-  "forks": 73,
-  "open_issues": 3,
+  "forks": 74,
+  "open_issues": 4,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -37,22 +37,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "develop",
-  "age_days": 107,
-  "days_since_push": 11,
+  "age_days": 108,
+  "days_since_push": 12,
   "health_score": 53,
   "health_components": {
     "popularity": 59.1,
-    "momentum": 1.2,
+    "momentum": 0.7,
     "maintenance": 92.0,
     "documentation": 70.0,
     "accessibility": 55.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 7,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 1.4,
-    "lifetime_stars_per_day": 8.45,
+    "stars_per_day": 0.8,
+    "lifetime_stars_per_day": 8.37,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -146,7 +146,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:38:03+00:00",
+  "fetched_at": "2026-12-23T11:31:04+00:00",
   "categories": [
     "memory-sessions",
     "parallelism"
@@ -174,14 +174,14 @@
         "memory-context",
         "multi-agent-orchestration"
       ],
-      "star_ratio": 75.988,
-      "momentum_ratio": 101.429,
+      "star_ratio": 76.185,
+      "momentum_ratio": 192.25,
       "setup_delta": 12,
       "dominance": 0.94,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "75.99x the stars (68,693 vs 904)",
-        "101.43x the star velocity (142.0/day vs 1.4/day)",
+        "76.18x the stars (68,871 vs 904)",
+        "192.25x the star velocity (153.8/day vs 0.8/day)",
         "slightly heavier setup (+12 friction, within tolerance)"
       ],
       "reasons_zh": [],

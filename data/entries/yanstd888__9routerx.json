@@ -4,11 +4,11 @@
   "name": "9routerx",
   "owner": "yanstd888",
   "url": "https://github.com/yanstd888/9routerx",
-  "description": "Self-hosted LLM gateway in one Go binary: 416 providers, 245 free models. Use Claude Code, Cursor, Codex & Cline: auto-failover, token saver, reversible compaction, per-key budgets. 9Router / LiteLLM alternative.",
+  "description": "Self-hosted LLM gateway in one Go binary: 416 providers, 248 free models. Use Claude Code, Cursor, Codex & Cline: auto-failover, token saver, reversible compaction, per-key budgets. 9Router / LiteLLM alternative.",
   "homepage": "https://9routerx.yanstd.dev/",
-  "stars": 402,
-  "forks": 205,
-  "open_issues": 1,
+  "stars": 408,
+  "forks": 206,
+  "open_issues": 4,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -34,16 +34,16 @@
     "token-saver"
   ],
   "created_at": "2026-11-07T11:54:33Z",
-  "updated_at": "2026-12-22T09:46:13Z",
-  "pushed_at": "2026-12-22T11:20:10Z",
+  "updated_at": "2026-12-23T07:02:32Z",
+  "pushed_at": "2026-12-23T11:22:23Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 44,
+  "age_days": 45,
   "days_since_push": 0,
   "health_score": 54,
   "health_components": {
-    "popularity": 52.1,
+    "popularity": 52.2,
     "momentum": 3.5,
     "maintenance": 100.0,
     "documentation": 76.0,
@@ -54,13 +54,13 @@
     "stars_gained": 21,
     "days_span": 5,
     "stars_per_day": 4.2,
-    "lifetime_stars_per_day": 9.14,
+    "lifetime_stars_per_day": 9.07,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "yanstd888/9routerx",
-    "readme_chars": 41877,
+    "readme_chars": 41876,
     "capabilities": [
       "multi-account-switching",
       "auto-failover",
@@ -195,7 +195,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:38:22+00:00",
+  "fetched_at": "2026-12-23T11:31:25+00:00",
   "categories": [
     "desktop-ui",
     "failover",

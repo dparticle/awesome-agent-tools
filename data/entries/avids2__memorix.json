@@ -4,96 +4,87 @@
   "name": "memorix",
   "owner": "AVIDS2",
   "url": "https://github.com/AVIDS2/memorix",
-  "description": "Open-source cross-agent memory layer for coding agents via MCP. Compatible with Claude Code, Codex, Cursor, Windsurf, Gemini CLI, Antigravity, OpenClaw, Hermes Agent, Oh-my-Pi, Pi, Copilot, Kiro, OpenCode, and Trae.",
+  "description": "Local-first memory for AI coding agents. Use MCP to share project decisions, code context and lessons across 20+ coding tools, including Claude Code, Codex and Cursor.",
   "homepage": "https://mem.rglens.com",
-  "stars": 1004,
-  "forks": 96,
-  "open_issues": 13,
+  "stars": 1008,
+  "forks": 98,
+  "open_issues": 5,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
     "agent-memory",
     "ai-coding",
-    "antigravity",
     "claude-code",
     "codex",
     "coding-agents",
     "copilot",
     "cross-agent-memory",
     "cursor",
+    "developer-tools",
     "gemini-cli",
-    "hermes-agent",
+    "knowledge-graph",
     "local-first",
+    "long-term-memory",
     "mcp",
     "mcp-server",
     "model-context-protocol",
-    "oh-my-pi",
     "openclaw",
     "opencode",
-    "typescript",
-    "windsurf"
+    "semantic-search",
+    "typescript"
   ],
   "created_at": "2026-02-14T06:53:17Z",
-  "updated_at": "2026-12-22T06:13:12Z",
-  "pushed_at": "2026-12-19T12:14:46Z",
+  "updated_at": "2026-12-23T08:16:04Z",
+  "pushed_at": "2026-12-23T08:52:23Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 311,
-  "days_since_push": 2,
+  "age_days": 312,
+  "days_since_push": 0,
   "health_score": 53,
   "health_components": {
-    "popularity": 60.0,
-    "momentum": 1.7,
+    "popularity": 60.1,
+    "momentum": 1.8,
     "maintenance": 100.0,
-    "documentation": 78.0,
-    "accessibility": 27.0
+    "documentation": 76.0,
+    "accessibility": 34.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 10,
+    "stars_gained": 11,
     "days_span": 5,
-    "stars_per_day": 2.0,
+    "stars_per_day": 2.2,
     "lifetime_stars_per_day": 3.23,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "AVIDS2/memorix",
-    "readme_chars": 36659,
+    "readme_chars": 26994,
     "capabilities": [
-      "multi-agent-orchestration",
-      "worktree-isolation",
       "memory-context",
-      "skills-plugins",
       "agent-runtime",
       "mcp-support",
       "gui-desktop",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "multi-agent-orchestration": "to --mode micro (8 tools) to keep agent tool schemas tiny.",
-      "worktree-isolation": "Repeat runs skip unchanged files and never delete your hand-written notes.",
-      "memory-context": "under your Git project — never trapped inside a single chat window or vendor silo.",
-      "skills-plugins": "nfig or sandbox settings.",
-      "agent-runtime": "media, and session workflows.",
-      "mcp-support": "ss Claude Code, Codex, CodeBuddy Code, Cursor, Windsurf, Copilot, Gemini CLI, OpenCode, Grok Build, OpenClaw, Hermes Agent, Oh-my-Pi, Pi, Kiro, Antigravity, Trae, DeepSeek Harness, WorkBuddy, and any MCP client.",
-      "gui-desktop": "e Code entries, include \"alwaysLoad\": true so tools load in print mode (memorix doctor agents --agent claude checks and repairs this automatically).",
-      "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Cursor"
+      "memory-context": "retrieval on this fixture.",
+      "agent-runtime": "MCP ecosystem and pioneering memory systems including mcp-memory-service, MemCP, claude-mem, Mem0, Zep/Graphiti, Letta, OpenViking, and Basic Memory.",
+      "mcp-support": "Git identifies the project.",
+      "gui-desktop": "ame key and the new value.",
+      "cross-agent-support": "Mentions Claude Code, Cline, Codex, Copilot"
     },
     "capability_hits": {
-      "multi-agent-orchestration": 1,
-      "worktree-isolation": 1,
-      "memory-context": 2,
-      "skills-plugins": 1,
-      "agent-runtime": 5,
-      "mcp-support": 45,
+      "memory-context": 1,
+      "agent-runtime": 3,
+      "mcp-support": 33,
       "gui-desktop": 1,
-      "cross-agent-support": 6
+      "cross-agent-support": 8
     },
     "friction": {
       "level": "high",
-      "score": 73,
+      "score": 66,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
@@ -106,21 +97,24 @@
       ],
       "config_signals": [
         "environment variables",
+        "config file",
         "config.json/yaml/toml",
         "config file",
         "database dependency",
         "database migration"
       ],
-      "friendliness_signals": [],
+      "friendliness_signals": [
+        "GUI application"
+      ],
       "platforms": [
         "Windows",
         "Linux",
         "Web"
       ],
-      "note_en": "Involved setup. install via global npm install; needs docker compose up, git clone (build from source); configure environment variables, config.json/yaml/toml",
-      "note_zh": "配置较重。可通过 global npm install 安装；需要 docker compose up、git clone (build from source)；需配置 environment variables、config.json/yaml/toml"
+      "note_en": "Involved setup. install via global npm install; needs docker compose up, git clone (build from source); configure environment variables, config file; GUI application",
+      "note_zh": "配置较重。可通过 global npm install 安装；需要 docker compose up、git clone (build from source)；需配置 environment variables、config file；GUI application"
     },
-    "doc_score": 78,
+    "doc_score": 76,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
@@ -143,9 +137,11 @@
       "Gemini CLI",
       "OpenCode",
       "Cursor",
-      "Copilot"
+      "Copilot",
+      "Cline / Roo",
+      "Qwen Code"
     ],
-    "summary_en": "One Git-anchored, evidence-backed memory layer shared across Claude Code, Codex, CodeBuddy Code, Cursor, Windsurf, Copilot, Gemini CLI, OpenCode, Grok Build, OpenClaw, Hermes Agent, Oh-my-Pi, Pi, Kiro, Antigravity, Trae, DeepSeek Harness,…",
+    "summary_en": "Save a decision in Claude Code.",
     "summary_zh": "",
     "install_hint": "npm install -g memorix",
     "source": "raw:HEAD/README.md",
@@ -155,15 +151,12 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.191
+      "external_link_ratio": 0.111
     },
     "highlights": [],
-    "summary_zh_native": "让 Claude Code、Codex、CodeBuddy Code、Cursor、Windsurf、Copilot、Gemini CLI、OpenCode、Grok Build、OpenClaw、Hermes Agent、Oh-my-Pi、Pi、Kiro、Antigravity、Trae、DeepSeek Harness、WorkBuddy 和任何 MCP 客户端共用同一套项目记忆。",
+    "summary_zh_native": "在 Claude Code 记下项目决策，换到 Codex 或 WorkBuddy 也能查回来。记忆默认保存在本机。",
     "highlights_zh": [
-      "Cursor / Windsurf / Kiro / Trae：写入各 IDE 支持的 MCP、rules、steering 与 hooks 配置。",
-      "Codex：安装用户级 Memorix 插件（含 stdio MCP、skills 和生命周期 hooks），不改动项目级 .codex 或模型/权限设置；首次提示时在 /hooks 确认一次即可。",
-      "Claude Code：安装官方 Memorix 插件包、追加 CLAUDE.md 使用规范，未加 --noHooks 时启用自动捕获。",
-      "Hermes Agent：安装至 Hermes home（%LOCALAPPDATA%\\hermes、~/.hermes 或 HERMES_HOME），启用插件、注册 hooks/命令/skills 并写入 MCP 配置。"
+      "DSH Memorix Panel 支持在 DSH 网页界面里浏览、新建、归档和恢复记忆。"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -172,23 +165,23 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:38:01+00:00",
+  "fetched_at": "2026-12-23T11:31:01+00:00",
   "categories": [
-    "memory-sessions",
-    "parallelism"
+    "desktop-ui",
+    "self-hosting-gateways"
   ],
-  "primary_category": "memory-sessions",
+  "primary_category": "self-hosting-gateways",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (8/8).",
-    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (8/8)。",
-    "superseded_by": "HKUDS/DeepTutor",
+    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "affaan-m/ECC",
     "challenger": "",
     "supersede": {
       "incumbent": "avids2/memorix",
-      "challenger": "hkuds/deeptutor",
+      "challenger": "affaan-m/ecc",
       "incumbent_name": "AVIDS2/memorix",
-      "challenger_name": "HKUDS/DeepTutor",
+      "challenger_name": "affaan-m/ECC",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -198,20 +191,17 @@
         "cross-agent-support",
         "gui-desktop",
         "mcp-support",
-        "memory-context",
-        "multi-agent-orchestration",
-        "skills-plugins",
-        "worktree-isolation"
+        "memory-context"
       ],
-      "star_ratio": 68.419,
-      "momentum_ratio": 71.0,
-      "setup_delta": -16,
+      "star_ratio": 324.559,
+      "momentum_ratio": 240.636,
+      "setup_delta": -9,
       "dominance": 1.0,
       "reasons": [
-        "covers 100% of capabilities (8/8)",
-        "68.42x the stars (68,693 vs 1,004)",
-        "71.00x the star velocity (142.0/day vs 2.0/day)",
-        "no harder to set up (57 vs 73 friction)"
+        "covers 100% of capabilities (5/5)",
+        "324.56x the stars (327,155 vs 1,008)",
+        "240.64x the star velocity (529.4/day vs 2.2/day)",
+        "no harder to set up (57 vs 66 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -220,33 +210,29 @@
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
-          "memory-context",
-          "multi-agent-orchestration",
-          "skills-plugins",
-          "worktree-isolation"
+          "memory-context"
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "api-gateway",
           "auto-failover",
-          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
           "model-routing",
-          "multi-account-switching",
           "multi-agent-orchestration",
+          "notifications",
+          "parallel-execution",
           "security-isolation",
           "self-hosted",
           "session-persistence",
           "skills-plugins",
-          "team-collaboration",
-          "usage-analytics",
           "worktree-isolation"
         ],
         "incumbent_health": 53,
         "challenger_health": 89,
-        "incumbent_setup_score": 73,
+        "incumbent_setup_score": 66,
         "challenger_setup_score": 57
       }
     }

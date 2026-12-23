@@ -6,9 +6,9 @@
   "url": "https://github.com/h0x91b/dev-3.0",
   "description": "Mission control for the One Person Studio — run a fleet of AI coding agents in parallel without losing your mind. Kanban + git worktrees + tmux for Claude Code, Codex, Gemini CLI, OpenCode and any shell agent. Not an IDE.",
   "homepage": "https://dev3.h0x91b.com/",
-  "stars": 342,
-  "forks": 49,
-  "open_issues": 65,
+  "stars": 345,
+  "forks": 51,
+  "open_issues": 76,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -28,33 +28,33 @@
     "tmux"
   ],
   "created_at": "2026-02-18T12:21:07Z",
-  "updated_at": "2026-12-21T09:53:39Z",
-  "pushed_at": "2026-12-22T11:28:03Z",
+  "updated_at": "2026-12-23T09:53:06Z",
+  "pushed_at": "2026-12-22T22:27:52Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 306,
+  "age_days": 307,
   "days_since_push": 0,
-  "health_score": 55,
+  "health_score": 57,
   "health_components": {
-    "popularity": 50.7,
-    "momentum": 0.3,
+    "popularity": 50.8,
+    "momentum": 0.7,
     "maintenance": 100.0,
     "documentation": 66.0,
-    "accessibility": 88.0
+    "accessibility": 97.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 0.4,
+    "stars_per_day": 0.8,
     "lifetime_stars_per_day": 1.12,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "h0x91b/dev-3.0",
-    "readme_chars": 22729,
+    "readme_chars": 22866,
     "capabilities": [
       "quota-management",
       "auto-failover",
@@ -80,7 +80,7 @@
       "multi-agent-orchestration": "",
       "parallel-execution": "",
       "worktree-isolation": "e the work and choose the agent.",
-      "usage-analytics": "ibuting Setup, the pre-PR checklist, and what review looks like here",
+      "usage-analytics": "g Setup, the pre-PR checklist, and what review looks like here",
       "session-persistence": "Headless** Linux x64 and arm64 (dev3 CLI + browser UI)",
       "skills-plugins": "",
       "agent-runtime": "",
@@ -108,10 +108,11 @@
     },
     "friction": {
       "level": "turnkey",
-      "score": 12,
+      "score": 3,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
+        "bunx one-liner",
         "Homebrew install",
         "native installer / package"
       ],
@@ -129,8 +130,8 @@
         "Linux",
         "Web"
       ],
-      "note_en": "Turnkey. install via Homebrew install, native installer / package; configure environment variables, process manager; one-click setup",
-      "note_zh": "开箱即用。可通过 Homebrew install、native installer / package 安装；需配置 environment variables、process manager；one-click setup"
+      "note_en": "Turnkey. install via bunx one-liner, Homebrew install; configure environment variables, process manager; one-click setup",
+      "note_zh": "开箱即用。可通过 bunx one-liner、Homebrew install 安装；需配置 environment variables、process manager；one-click setup"
     },
     "doc_score": 66,
     "doc_signals": [
@@ -163,7 +164,7 @@
       "signals": [
         "invites project submissions"
       ],
-      "external_link_ratio": 0.352
+      "external_link_ratio": 0.35
     },
     "highlights": [
       "Integrate through your agent. Claude Code, Codex & co. already speak MCP to Linear, Jira,",
@@ -178,7 +179,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:38:26+00:00",
+  "fetched_at": "2026-12-23T11:31:28+00:00",
   "categories": [
     "isolation-parallelism",
     "mobile",

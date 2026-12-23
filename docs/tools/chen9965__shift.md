@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,392 |
-| Star velocity | 66.3/day (lifetime basis, 21d span) |
-| Health score | 73/100 |
-| Documentation | 70/100 |
+| Stars | 1,410 |
+| Star velocity | 64.1/day (lifetime basis, 22d span) |
+| Health score | 71/100 |
+| Documentation | 73/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-11-30 |
-| Last push | 2026-12-20 (2 days ago) |
-| Analyzed README | 14,913 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-22 (0 days ago) |
+| Analyzed README | 20,469 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -38,9 +38,13 @@
 
 > t setup), local web launcher & OS integrations
 
+### Parallel execution
+
+> hen you need local files.
+
 ### Workspace isolation
 
-> isses and recount the costs.
+> Arena edits, select the original Git repository root on a branch with at least one commit and a clean working tree.
 
 ### Usage analytics
 
@@ -54,7 +58,7 @@
 
 ### MCP support
 
-> ift · One bug, competing patches, independent tests.
+> ting patches, independent tests.
 
 ### Security & isolation
 
@@ -62,11 +66,11 @@
 
 ### GUI / desktop app
 
-> ste into Claude Code, Codex, or OpenCode):
+> Each candidate edits a separate worktree.
 
 ### Notifications
 
-> HA256SUMS from GitHub Releases.
+> Shift.ps1 scripts are optional.
 
 ### Cross-agent support
 
@@ -74,20 +78,22 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 18/100)
+- **Difficulty:** 🟢 Easy (friction score 30/100)
 - **Out of the box:** no
-- **Non-programmer friendly:** yes
+- **Non-programmer friendly:** no
 - **Quickest install:** `npx skills add chen9965/shift`
 
 **Signals that make it easy:** npx one-liner, native installer / package
 
 **Signals that add work:** git clone (build from source), npm install/build
 
-*Turnkey. install via npx one-liner, native installer / package; needs git clone (build from source), npm install/build; GUI application*
+**Configuration required:** environment variables, database dependency
+
+*Easy. install via npx one-liner, native installer / package; needs git clone (build from source), npm install/build; configure environment variables, database dependency; GUI application*
 
 ## Documentation quality
 
-Score **70/100**, based on these detected signals:
+Score **73/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -101,16 +107,17 @@ Score **70/100**, based on these detected signals:
 - has a Chinese translation
 - reports benchmarks
 - explains architecture
+- long, detailed README
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
-| popularity | 62.9 |
-| momentum | 55.2 |
+| popularity | 63.0 |
+| momentum | 53.4 |
 | maintenance | 100.0 |
-| documentation | 70.0 |
-| accessibility | 90.0 |
+| documentation | 73.0 |
+| accessibility | 70.0 |
 
 ---
 

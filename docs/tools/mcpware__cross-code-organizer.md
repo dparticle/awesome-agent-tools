@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-03-18 |
-| Last push | 2026-12-18 (4 days ago) |
+| Last push | 2026-12-18 (5 days ago) |
 | Analyzed README | 43,257 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [langfuse/langfuse](https://github.com/langfuse/langfuse)** — Superseded by langfuse/langfuse: covers 100% of capabilities (6/6).

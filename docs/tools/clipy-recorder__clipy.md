@@ -12,23 +12,25 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,014 |
-| Star velocity | 202.2/day (history basis, 5d span) |
+| Stars | 5,192 |
+| Star velocity | 224.0/day (history basis, 5d span) |
 | Health score | 84/100 |
-| Documentation | 64/100 |
+| Documentation | 65/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-11-22 |
-| Last push | 2026-12-10 (11 days ago) |
-| Analyzed README | 28,796 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-23 (0 days ago) |
+| Analyzed README | 31,446 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Mobile access
 
 ### Model / provider routing
+
+> he Gemini CLI extension with the same /watch command, generated from the Claude watch skill.
 
 ### API gateway / proxy
 
@@ -40,11 +42,11 @@
 
 ### Self-hostable
 
-> r AI agent eyes in 30 seconds
+### Team collaboration
 
 ### GUI / desktop app
 
-> h: Clipy open source in 90 seconds
+> . Claude gets what you said,
 
 ### Cross-agent support
 
@@ -52,22 +54,22 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 14/100)
+- **Difficulty:** 🟢 Easy (friction score 29/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `npm i -g @clipy/cli`
 
-**Signals that make it easy:** npx one-liner, native installer / package
+**Signals that make it easy:** npx one-liner, Homebrew install, winget install, global npm install, native installer / package
 
-**Signals that add work:** pnpm install/build
+**Signals that add work:** git clone (build from source), pnpm install/build, npm install/build
 
-**Configuration required:** config file, server/reverse-proxy setup
+**Configuration required:** config file, database migration, server/reverse-proxy setup
 
-*Turnkey. install via npx one-liner, native installer / package; needs pnpm install/build; configure config file, server/reverse-proxy setup; one-click setup*
+*Easy. install via npx one-liner, Homebrew install; needs git clone (build from source), pnpm install/build; configure config file, database migration; one-click setup*
 
 ## Documentation quality
 
-Score **64/100**, based on these detected signals:
+Score **65/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -85,11 +87,11 @@ Score **64/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 74.0 |
+| popularity | 74.3 |
 | momentum | 100.0 |
-| maintenance | 92.0 |
-| documentation | 64.0 |
-| accessibility | 86.0 |
+| maintenance | 100.0 |
+| documentation | 65.0 |
+| accessibility | 71.0 |
 
 ---
 

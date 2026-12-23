@@ -6,8 +6,8 @@
   "url": "https://github.com/clipy-recorder/clipy",
   "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
   "homepage": "https://clipy.online",
-  "stars": 5014,
-  "forks": 5013,
+  "stars": 5192,
+  "forks": 5053,
   "open_issues": 122,
   "language": "Rust",
   "license": "Apache-2.0",
@@ -34,49 +34,51 @@
     "windows"
   ],
   "created_at": "2026-11-22T16:08:49Z",
-  "updated_at": "2026-12-22T11:28:02Z",
-  "pushed_at": "2026-12-10T23:04:33Z",
+  "updated_at": "2026-12-23T10:26:56Z",
+  "pushed_at": "2026-12-23T11:18:57Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 29,
-  "days_since_push": 11,
+  "age_days": 30,
+  "days_since_push": 0,
   "health_score": 84,
   "health_components": {
-    "popularity": 74.0,
+    "popularity": 74.3,
     "momentum": 100.0,
-    "maintenance": 92.0,
-    "documentation": 64.0,
-    "accessibility": 86.0
+    "maintenance": 100.0,
+    "documentation": 65.0,
+    "accessibility": 71.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1011,
+    "stars_gained": 1120,
     "days_span": 5,
-    "stars_per_day": 202.2,
-    "lifetime_stars_per_day": 172.9,
+    "stars_per_day": 224.0,
+    "lifetime_stars_per_day": 173.07,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "clipy-recorder/clipy",
-    "readme_chars": 28796,
+    "readme_chars": 31446,
     "capabilities": [
       "mobile-access",
       "model-routing",
       "api-gateway",
       "mcp-support",
       "self-hosted",
+      "team-collaboration",
       "gui-desktop",
       "cross-agent-support"
     ],
     "capability_evidence": {
       "mobile-access": "",
-      "model-routing": "",
+      "model-routing": "he Gemini CLI extension with the same /watch command, generated from the Claude watch skill.",
       "api-gateway": "he Gemini CLI extension with the same /watch command, generated from the Claude watch skill.",
       "mcp-support": "dex, or only the Clipy skill with --skill-only.",
-      "self-hosted": "r AI agent eyes in 30 seconds",
-      "gui-desktop": "h: Clipy open source in 90 seconds",
+      "self-hosted": "",
+      "team-collaboration": "",
+      "gui-desktop": ". Claude gets what you said,",
       "cross-agent-support": "Mentions Claude Code, Codex, Cursor, Gemini CLI"
     },
     "capability_hits": {
@@ -85,23 +87,30 @@
       "api-gateway": 1,
       "mcp-support": 4,
       "self-hosted": 2,
-      "gui-desktop": 11,
+      "team-collaboration": 1,
+      "gui-desktop": 10,
       "cross-agent-support": 5
     },
     "friction": {
-      "level": "turnkey",
-      "score": 14,
+      "level": "low",
+      "score": 29,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
         "npx one-liner",
+        "Homebrew install",
+        "winget install",
+        "global npm install",
         "native installer / package"
       ],
       "hard_signals": [
-        "pnpm install/build"
+        "git clone (build from source)",
+        "pnpm install/build",
+        "npm install/build"
       ],
       "config_signals": [
         "config file",
+        "database migration",
         "server/reverse-proxy setup"
       ],
       "friendliness_signals": [
@@ -116,10 +125,10 @@
         "Android",
         "Web"
       ],
-      "note_en": "Turnkey. install via npx one-liner, native installer / package; needs pnpm install/build; configure config file, server/reverse-proxy setup; one-click setup",
-      "note_zh": "开箱即用。可通过 npx one-liner、native installer / package 安装；需要 pnpm install/build；需配置 config file、server/reverse-proxy setup；one-click setup"
+      "note_en": "Easy. install via npx one-liner, Homebrew install; needs git clone (build from source), pnpm install/build; configure config file, database migration; one-click setup",
+      "note_zh": "较易上手。可通过 npx one-liner、Homebrew install 安装；需要 git clone (build from source)、pnpm install/build；需配置 config file、database migration；one-click setup"
     },
-    "doc_score": 64,
+    "doc_score": 65,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
@@ -146,12 +155,11 @@
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
-      "score": 2,
+      "score": 1,
       "signals": [
-        "bullet list of external links",
         "link-directory table of contents"
       ],
-      "external_link_ratio": 1.32
+      "external_link_ratio": 1.081
     },
     "highlights": [
       "Everywhere you record. macOS, Windows, Linux (the desktop app on X11,",
@@ -167,11 +175,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:37:42+00:00",
+  "fetched_at": "2026-12-23T11:30:41+00:00",
   "categories": [
-    "desktop-ui"
+    "desktop-ui",
+    "security",
+    "self-hosting-gateways"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "self-hosting-gateways",
   "lifecycle": {
     "state": "active",
     "note_en": "",

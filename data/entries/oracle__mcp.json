@@ -6,26 +6,26 @@
   "url": "https://github.com/oracle/mcp",
   "description": "Repository containing MCP (Model Context Protocol) servers that provides a suite of tools for managing and interacting with Oracle products.",
   "homepage": "",
-  "stars": 496,
+  "stars": 497,
   "forks": 165,
-  "open_issues": 48,
+  "open_issues": 49,
   "language": "Python",
   "license": "UPL-1.0",
   "topics": [],
   "created_at": "2025-07-27T08:02:34Z",
-  "updated_at": "2026-12-21T16:04:59Z",
-  "pushed_at": "2026-12-22T04:37:45Z",
+  "updated_at": "2026-12-22T11:45:58Z",
+  "pushed_at": "2026-12-23T05:51:11Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 513,
+  "age_days": 514,
   "days_since_push": 0,
-  "health_score": 53,
+  "health_score": 54,
   "health_components": {
     "popularity": 53.9,
     "momentum": 0.5,
     "maintenance": 100.0,
-    "documentation": 60.0,
+    "documentation": 61.0,
     "accessibility": 72.0
   },
   "tier": "notable",
@@ -39,7 +39,7 @@
   },
   "analysis": {
     "full_name": "oracle/mcp",
-    "readme_chars": 29993,
+    "readme_chars": 30799,
     "capabilities": [
       "multi-agent-orchestration",
       "model-routing",
@@ -60,7 +60,7 @@
       "multi-agent-orchestration": 1,
       "model-routing": 3,
       "agent-runtime": 1,
-      "mcp-support": 77,
+      "mcp-support": 82,
       "security-isolation": 1,
       "cross-agent-support": 2
     },
@@ -95,7 +95,7 @@
       "note_en": "Easy. install via npx one-liner, uvx one-liner; configure API key configuration, config file",
       "note_zh": "较易上手。可通过 npx one-liner、uvx one-liner 安装；需配置 API key configuration、config file"
     },
-    "doc_score": 60,
+    "doc_score": 61,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
@@ -122,7 +122,7 @@
       "signals": [
         "has an index/catalogue section"
       ],
-      "external_link_ratio": 0.567
+      "external_link_ratio": 0.552
     },
     "highlights": [
       "Verify the ollama server has started with curl http://localhost:11434.",
@@ -139,26 +139,27 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:38:17+00:00",
+  "fetched_at": "2026-12-23T11:31:18+00:00",
   "categories": [
+    "desktop-ui",
     "parallelism",
     "self-hosting-gateways"
   ],
   "primary_category": "self-hosting-gateways",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by vstorm-co/agenticos: covers 100% of capabilities (6/6).",
-    "note_zh": "已被 vstorm-co/agenticos 取代：covers 100% of capabilities (6/6)。",
-    "superseded_by": "vstorm-co/agenticos",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (6/6).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (6/6)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
     "challenger": "",
     "supersede": {
       "incumbent": "oracle/mcp",
-      "challenger": "vstorm-co/agenticos",
+      "challenger": "cheaper-inference/omniroute",
       "incumbent_name": "oracle/mcp",
-      "challenger_name": "vstorm-co/agenticos",
+      "challenger_name": "cheaper-inference/OmniRoute",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "high",
+      "confidence": "medium",
       "coverage": 1.0,
       "covered": [
         "agent-runtime",
@@ -168,15 +169,15 @@
         "multi-agent-orchestration",
         "security-isolation"
       ],
-      "star_ratio": 2.173,
-      "momentum_ratio": 9.0,
-      "setup_delta": -24,
-      "dominance": 0.927,
+      "star_ratio": 192.757,
+      "momentum_ratio": 347.0,
+      "setup_delta": 4,
+      "dominance": 0.98,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "2.17x the stars (1,078 vs 496)",
-        "9.00x the star velocity (5.4/day vs 0.6/day)",
-        "no harder to set up (4 vs 28 friction)"
+        "192.76x the stars (95,800 vs 497)",
+        "347.00x the star velocity (208.2/day vs 0.6/day)",
+        "slightly heavier setup (+4 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -191,6 +192,8 @@
         "challenger_capabilities": [
           "agent-runtime",
           "api-gateway",
+          "auto-failover",
+          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
@@ -199,15 +202,17 @@
           "model-routing",
           "multi-agent-orchestration",
           "notifications",
-          "quota-distribution",
+          "quota-management",
           "security-isolation",
           "self-hosted",
-          "skills-plugins"
+          "skills-plugins",
+          "usage-analytics",
+          "worktree-isolation"
         ],
-        "incumbent_health": 53,
-        "challenger_health": 60,
+        "incumbent_health": 54,
+        "challenger_health": 93,
         "incumbent_setup_score": 28,
-        "challenger_setup_score": 4
+        "challenger_setup_score": 32
       }
     }
   }

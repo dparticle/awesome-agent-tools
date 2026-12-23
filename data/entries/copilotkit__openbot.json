@@ -6,9 +6,9 @@
   "url": "https://github.com/CopilotKit/OpenBot",
   "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
   "homepage": "https://open.bot",
-  "stars": 16680,
-  "forks": 2129,
-  "open_issues": 451,
+  "stars": 16717,
+  "forks": 2139,
+  "open_issues": 460,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -21,39 +21,40 @@
     "mcp"
   ],
   "created_at": "2026-08-17T00:44:59Z",
-  "updated_at": "2026-12-22T11:10:23Z",
-  "pushed_at": "2026-12-22T11:10:11Z",
+  "updated_at": "2026-12-23T11:22:57Z",
+  "pushed_at": "2026-12-23T11:09:20Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 127,
+  "age_days": 128,
   "days_since_push": 0,
-  "health_score": 84,
+  "health_score": 82,
   "health_components": {
-    "popularity": 84.4,
-    "momentum": 100.0,
+    "popularity": 84.5,
+    "momentum": 93.3,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 36.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 796,
+    "stars_gained": 560,
     "days_span": 5,
-    "stars_per_day": 159.2,
-    "lifetime_stars_per_day": 131.34,
+    "stars_per_day": 112.0,
+    "lifetime_stars_per_day": 130.6,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "CopilotKit/OpenBot",
-    "readme_chars": 58524,
+    "readme_chars": 59194,
     "capabilities": [
       "auto-failover",
       "worktree-isolation",
       "model-routing",
       "api-gateway",
       "session-persistence",
+      "agent-runtime",
       "mcp-support",
       "security-isolation",
       "self-hosted",
@@ -65,9 +66,10 @@
       "model-routing": "",
       "api-gateway": "",
       "session-persistence": "",
+      "agent-runtime": "issions, approvals, and audit.",
       "mcp-support": ", fail closed: rules are Cedar policies, checked against OpenBot's schema when they are saved, and can inspect tool.name, intent, bot.id, actor.id, page.url, page.host, element., key, command, file., mcp., app., window.…",
       "security-isolation": "who gets in**: /admin/people lists everybody who has signed in, promotes and demotes them, and removes access, which ends the session they are using and stops the next sign-in.",
-      "self-hosted": "ot's organization, project and key in it.",
+      "self-hosted": "one workspace with company sign-in, tool permissions, approvals, and audit.",
       "notifications": ""
     },
     "capability_hits": {
@@ -76,9 +78,10 @@
       "model-routing": 2,
       "api-gateway": 1,
       "session-persistence": 1,
+      "agent-runtime": 1,
       "mcp-support": 3,
       "security-isolation": 2,
-      "self-hosted": 3,
+      "self-hosted": 6,
       "notifications": 1
     },
     "friction": {
@@ -145,7 +148,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.598
+      "external_link_ratio": 0.642
     },
     "highlights": [
       "Loopback by default: computers bind to 127.0.0.1 and require a per-container token, so nothing reaches a logged-in browser by knowing its port.",
@@ -162,17 +165,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:37:09+00:00",
+  "fetched_at": "2026-12-23T11:30:08+00:00",
   "categories": [
-    "desktop-ui",
     "failover",
+    "security",
     "self-hosting-gateways"
   ],
   "primary_category": "self-hosting-gateways",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (9/9).",
-    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (9/9)。",
+    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (10/10).",
+    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (10/10)。",
     "superseded_by": "affaan-m/ECC",
     "challenger": "",
     "supersede": {
@@ -185,6 +188,7 @@
       "confidence": "high",
       "coverage": 1.0,
       "covered": [
+        "agent-runtime",
         "api-gateway",
         "auto-failover",
         "mcp-support",
@@ -195,19 +199,20 @@
         "session-persistence",
         "worktree-isolation"
       ],
-      "star_ratio": 19.579,
-      "momentum_ratio": 3.098,
+      "star_ratio": 19.57,
+      "momentum_ratio": 4.727,
       "setup_delta": -7,
-      "dominance": 0.941,
+      "dominance": 0.993,
       "reasons": [
-        "covers 100% of capabilities (9/9)",
-        "19.58x the stars (326,579 vs 16,680)",
-        "3.10x the star velocity (493.2/day vs 159.2/day)",
+        "covers 100% of capabilities (10/10)",
+        "19.57x the stars (327,155 vs 16,717)",
+        "4.73x the star velocity (529.4/day vs 112.0/day)",
         "no harder to set up (57 vs 64 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
         "incumbent_capabilities": [
+          "agent-runtime",
           "api-gateway",
           "auto-failover",
           "mcp-support",
@@ -236,7 +241,7 @@
           "skills-plugins",
           "worktree-isolation"
         ],
-        "incumbent_health": 84,
+        "incumbent_health": 82,
         "challenger_health": 89,
         "incumbent_setup_score": 64,
         "challenger_setup_score": 57

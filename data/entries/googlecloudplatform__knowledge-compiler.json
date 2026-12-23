@@ -6,8 +6,8 @@
   "url": "https://github.com/GoogleCloudPlatform/knowledge-compiler",
   "description": "Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats into an OKF v0.3 Markdown wiki and 3D WebGL graph.",
   "homepage": "https://googlecloudplatform.github.io/knowledge-compiler/",
-  "stars": 428,
-  "forks": 24,
+  "stars": 433,
+  "forks": 25,
   "open_issues": 0,
   "language": "Python",
   "license": "Apache-2.0",
@@ -29,33 +29,33 @@
     "wikiskill"
   ],
   "created_at": "2026-11-04T15:45:40Z",
-  "updated_at": "2026-12-22T09:47:11Z",
-  "pushed_at": "2026-12-21T16:11:01Z",
+  "updated_at": "2026-12-23T04:24:03Z",
+  "pushed_at": "2026-12-22T21:55:10Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 47,
+  "age_days": 48,
   "days_since_push": 0,
-  "health_score": 60,
+  "health_score": 57,
   "health_components": {
-    "popularity": 52.6,
-    "momentum": 15.3,
+    "popularity": 52.7,
+    "momentum": 3.8,
     "maintenance": 100.0,
     "documentation": 72.0,
     "accessibility": 82.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 92,
+    "stars_gained": 23,
     "days_span": 5,
-    "stars_per_day": 18.4,
-    "lifetime_stars_per_day": 9.11,
+    "stars_per_day": 4.6,
+    "lifetime_stars_per_day": 9.02,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "GoogleCloudPlatform/knowledge-compiler",
-    "readme_chars": 45678,
+    "readme_chars": 48360,
     "capabilities": [
       "auto-failover",
       "multi-agent-orchestration",
@@ -72,7 +72,7 @@
     ],
     "capability_evidence": {
       "auto-failover": "ut appending bare updated:, ensuring edited human-reviewed notes surface in staleverificationnotes; updates vaultlint.detectstalesyntheses() to decode RFC 3986 %20-encoded relative Markdown links and fall back to genera…",
-      "multi-agent-orchestration": "- Universal Multi-Agent Packaging & Cross-Agent Installer (gemini-extension.json, scripts/install_plugin.py, skills/*/SKILL.md): Fixes kc-install-plugin to target ~/.gemini/config/plugins/knowledge-compiler (replacing t…",
+      "multi-agent-orchestration": "- **Universal Multi-Agent Packaging & Cross-Agent Installer (gemini-extension.json, scripts/installplugin.py, skills//SKILL.md): Fixes kc-install-plugin to target ~/.gemini/config/plugins/knowledge-compiler (replacing t…",
       "worktree-isolation": "t detection (stalesyntheses, --strict-drift), plain-text unlinked mention scanning (--mentions), two-phase CAS entity/concept deduplication (--dedup-manifest / --apply-manifest), one-command isolated worktree pattern PR…",
       "api-gateway": "torial.md, terraform/outputs.tf, README.md): Bootstraps Artifact Registry via Terraform before regional gcloud builds submit, documents fresh-project Cloud Build SA IAM grants and gcloud run services proxy for zero-toke…",
       "memory-context": "for users who explicitly back their vault with a Git origin remote (with OKF-aware union rebasing for log.md and index.md).",
@@ -81,7 +81,7 @@
       "mcp-support": "nest lexical abstention caveats (20% lexical vs.",
       "self-hosted": "- **Opt-In Tenant-Isolated Cloud Run MCP Server & Terraform Deployment (deploy/cloudrun-mcp/)**: Adds a self-hosted **Model Context Protocol (2025-06-18)** Streamable HTTP server (POST /mcp, GET /graph, GET /healthz) ba…",
       "gui-desktop": "- Cross-Platform Opt-In Hooks & 1-Command Antigravity Quick Start (hooks.json, README.md, docs/index.html, skills/ingest/SKILL.md): Adds cmd.exe/sh Python fallback chains (python3 py -3 python with -X utf8 -B), promotes…",
-      "notifications": "MCP Apps Bridge & Host Light/Dark Theming (scripts/vaultgraph.py, deploy/cloudrun-mcp/mcpserver.py)**: Upgrades ui://knowledge-compiler/graph-explorer to a two-way SEP-1865 MCP App (ui/initialize, ui/notifications/size-…",
+      "notifications": "MCP Apps Bridge & Host Light/Dark Theming (scripts/vault_graph.py, deploy/cloudrun-mcp/mcp_server.py): Upgrades ui://knowledge-compiler/graph-explorer to a two-way SEP-1865 MCP App (ui/initialize, ui/notifications/size-…",
       "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Cursor"
     },
     "capability_hits": {
@@ -92,7 +92,7 @@
       "memory-context": 2,
       "skills-plugins": 4,
       "agent-runtime": 4,
-      "mcp-support": 47,
+      "mcp-support": 48,
       "self-hosted": 2,
       "gui-desktop": 1,
       "notifications": 3,
@@ -159,7 +159,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.131
+      "external_link_ratio": 0.124
     },
     "highlights": [
       "Path Resolution, superseded_by Edges, team: Actors & Attested Computation (§5.4, §6.2, §7, §10.2–§10.3): Supports relative vs leading-/ bundle-root path resolution with automatic v0.2 fallb…",
@@ -176,9 +176,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:38:21+00:00",
+  "fetched_at": "2026-12-23T11:31:23+00:00",
   "categories": [
-    "desktop-ui",
+    "isolation-parallelism",
     "parallelism",
     "self-hosting-gateways"
   ],

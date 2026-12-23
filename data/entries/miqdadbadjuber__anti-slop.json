@@ -6,9 +6,9 @@
   "url": "https://github.com/miqdadbadjuber/anti-slop",
   "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
   "homepage": "https://antislop.ai.id",
-  "stars": 11742,
-  "forks": 778,
-  "open_issues": 2,
+  "stars": 11790,
+  "forks": 780,
+  "open_issues": 0,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -24,12 +24,12 @@
     "ui-design"
   ],
   "created_at": "2026-08-07T10:29:56Z",
-  "updated_at": "2026-12-22T11:03:29Z",
-  "pushed_at": "2026-12-21T12:10:01Z",
+  "updated_at": "2026-12-23T11:19:12Z",
+  "pushed_at": "2026-12-23T03:32:15Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 137,
+  "age_days": 138,
   "days_since_push": 0,
   "health_score": 68,
   "health_components": {
@@ -44,29 +44,32 @@
     "stars_gained": 184,
     "days_span": 5,
     "stars_per_day": 36.8,
-    "lifetime_stars_per_day": 85.71,
+    "lifetime_stars_per_day": 85.43,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "miqdadbadjuber/anti-slop",
-    "readme_chars": 16517,
+    "readme_chars": 17239,
     "capabilities": [
+      "model-routing",
       "skills-plugins",
       "agent-runtime",
       "mcp-support",
       "cross-agent-support"
     ],
     "capability_evidence": {
+      "model-routing": ", data pipelines, infrastructure, and test-only tasks stay untouched.",
       "skills-plugins": "ll them (this project or everywhere), and which agents you use, then copies the folders and writes the pointer that reloads antislop every session.",
       "agent-runtime": "# Rules for AI Coding Agents",
       "mcp-support": "Windows, set $env:MUSEEXPERIMENTALPLUGINS = \"1\" in PowerShell first, then run the two muse lines unchanged.",
       "cross-agent-support": "Mentions Amp, Claude Code, Cline, Codex"
     },
     "capability_hits": {
-      "skills-plugins": 3,
+      "model-routing": 1,
+      "skills-plugins": 2,
       "agent-runtime": 2,
-      "mcp-support": 1,
+      "mcp-support": 2,
       "cross-agent-support": 10
     },
     "friction": {
@@ -121,7 +124,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.848
+      "external_link_ratio": 0.812
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -133,15 +136,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:37:11+00:00",
+  "fetched_at": "2026-12-23T11:30:10+00:00",
   "categories": [
+    "desktop-ui",
+    "failover",
     "parallelism"
   ],
   "primary_category": "parallelism",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (4/4)。",
+    "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (5/5)。",
     "superseded_by": "sickn33/agentic-awesome-skills",
     "challenger": "",
     "supersede": {
@@ -157,16 +162,17 @@
         "agent-runtime",
         "cross-agent-support",
         "mcp-support",
+        "model-routing",
         "skills-plugins"
       ],
-      "star_ratio": 4.595,
-      "momentum_ratio": 12.592,
+      "star_ratio": 4.622,
+      "momentum_ratio": 15.163,
       "setup_delta": 7,
       "dominance": 0.965,
       "reasons": [
-        "covers 100% of capabilities (4/4)",
-        "4.60x the stars (53,960 vs 11,742)",
-        "12.59x the star velocity (463.4/day vs 36.8/day)",
+        "covers 100% of capabilities (5/5)",
+        "4.62x the stars (54,493 vs 11,790)",
+        "15.16x the star velocity (558.0/day vs 36.8/day)",
         "slightly heavier setup (+7 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -175,6 +181,7 @@
           "agent-runtime",
           "cross-agent-support",
           "mcp-support",
+          "model-routing",
           "skills-plugins"
         ],
         "challenger_capabilities": [
@@ -195,7 +202,7 @@
           "usage-analytics"
         ],
         "incumbent_health": 68,
-        "challenger_health": 92,
+        "challenger_health": 93,
         "incumbent_setup_score": 16,
         "challenger_setup_score": 23
       }

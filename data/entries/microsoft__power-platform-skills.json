@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/power-platform-skills",
   "description": "A plugin marketplace for GitHub Copilot and other AI agents that provides Power Platform development plugins, including reusable skills, agents, and commands for building and deploying solutions.",
   "homepage": "https://microsoft.github.io/power-platform-skills/",
-  "stars": 1255,
+  "stars": 1257,
   "forks": 258,
-  "open_issues": 214,
+  "open_issues": 216,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -21,27 +21,27 @@
     "power-platform"
   ],
   "created_at": "2026-01-21T18:25:14Z",
-  "updated_at": "2026-12-22T05:43:59Z",
-  "pushed_at": "2026-12-22T05:10:53Z",
+  "updated_at": "2026-12-23T08:34:16Z",
+  "pushed_at": "2026-12-23T10:50:26Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 334,
+  "age_days": 335,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
     "popularity": 62.0,
-    "momentum": 1.7,
+    "momentum": 1.3,
     "maintenance": 100.0,
     "documentation": 42.0,
     "accessibility": 71.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 10,
+    "stars_gained": 8,
     "days_span": 5,
-    "stars_per_day": 2.0,
-    "lifetime_stars_per_day": 3.76,
+    "stars_per_day": 1.6,
+    "lifetime_stars_per_day": 3.75,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -142,22 +142,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:37:57+00:00",
+  "fetched_at": "2026-12-23T11:30:58+00:00",
   "categories": [
     "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (7/7).",
-    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (7/7)。",
-    "superseded_by": "cheaper-inference/OmniRoute",
+    "note_en": "Superseded by VoltAgent/claude-code-skills: covers 100% of capabilities (7/7).",
+    "note_zh": "已被 VoltAgent/claude-code-skills 取代：covers 100% of capabilities (7/7)。",
+    "superseded_by": "VoltAgent/claude-code-skills",
     "challenger": "",
     "supersede": {
       "incumbent": "microsoft/power-platform-skills",
-      "challenger": "cheaper-inference/omniroute",
+      "challenger": "voltagent/claude-code-skills",
       "incumbent_name": "microsoft/power-platform-skills",
-      "challenger_name": "cheaper-inference/OmniRoute",
+      "challenger_name": "VoltAgent/claude-code-skills",
       "kind": "supersede",
       "source": "auto",
       "confidence": "medium",
@@ -171,14 +171,14 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 76.163,
-      "momentum_ratio": 99.8,
+      "star_ratio": 30.632,
+      "momentum_ratio": 37.625,
       "setup_delta": 3,
       "dominance": 0.985,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "76.16x the stars (95,584 vs 1,255)",
-        "99.80x the star velocity (199.6/day vs 2.0/day)",
+        "30.63x the stars (38,504 vs 1,257)",
+        "37.62x the star velocity (60.2/day vs 1.6/day)",
         "slightly heavier setup (+3 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -194,8 +194,6 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "api-gateway",
-          "auto-failover",
           "billing-metering",
           "cross-agent-support",
           "gui-desktop",
@@ -205,15 +203,17 @@
           "model-routing",
           "multi-agent-orchestration",
           "notifications",
-          "quota-management",
+          "parallel-execution",
           "security-isolation",
           "self-hosted",
           "skills-plugins",
+          "team-collaboration",
           "usage-analytics",
+          "voice-input",
           "worktree-isolation"
         ],
         "incumbent_health": 53,
-        "challenger_health": 93,
+        "challenger_health": 78,
         "incumbent_setup_score": 29,
         "challenger_setup_score": 32
       }

@@ -6,9 +6,9 @@
   "url": "https://github.com/google/elephant-goldfish-model",
   "description": "Open-source plugin for designing and reviewing software with agents",
   "homepage": "https://egm.dev",
-  "stars": 27888,
-  "forks": 2076,
-  "open_issues": 140,
+  "stars": 28035,
+  "forks": 2092,
+  "open_issues": 139,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -30,33 +30,33 @@
     "spec-driven-development"
   ],
   "created_at": "2026-09-13T16:31:06Z",
-  "updated_at": "2026-12-22T11:23:51Z",
-  "pushed_at": "2026-12-21T19:08:20Z",
+  "updated_at": "2026-12-23T11:20:25Z",
+  "pushed_at": "2026-12-22T21:46:05Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 99,
+  "age_days": 100,
   "days_since_push": 0,
-  "health_score": 77,
+  "health_score": 79,
   "health_components": {
-    "popularity": 88.9,
-    "momentum": 73.8,
+    "popularity": 89.0,
+    "momentum": 83.0,
     "maintenance": 100.0,
     "documentation": 44.0,
     "accessibility": 61.0
   },
-  "tier": "recommended",
+  "tier": "flagship",
   "momentum": {
-    "stars_gained": 443,
+    "stars_gained": 498,
     "days_span": 5,
-    "stars_per_day": 88.6,
-    "lifetime_stars_per_day": 281.7,
+    "stars_per_day": 99.6,
+    "lifetime_stars_per_day": 280.35,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "google/elephant-goldfish-model",
-    "readme_chars": 13116,
+    "readme_chars": 13677,
     "capabilities": [
       "multi-agent-orchestration",
       "agent-runtime",
@@ -116,7 +116,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.534
+      "external_link_ratio": 0.512
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -128,7 +128,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:37:06+00:00",
+  "fetched_at": "2026-12-23T11:30:04+00:00",
   "categories": [
     "parallelism"
   ],
@@ -154,14 +154,14 @@
         "multi-agent-orchestration",
         "notifications"
       ],
-      "star_ratio": 1.935,
-      "momentum_ratio": 5.23,
+      "star_ratio": 1.944,
+      "momentum_ratio": 5.602,
       "setup_delta": -16,
-      "dominance": 0.9,
+      "dominance": 0.901,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "1.93x the stars (53,960 vs 27,888)",
-        "5.23x the star velocity (463.4/day vs 88.6/day)",
+        "1.94x the stars (54,493 vs 28,035)",
+        "5.60x the star velocity (558.0/day vs 99.6/day)",
         "no harder to set up (23 vs 39 friction)"
       ],
       "reasons_zh": [],
@@ -189,8 +189,8 @@
           "team-collaboration",
           "usage-analytics"
         ],
-        "incumbent_health": 77,
-        "challenger_health": 92,
+        "incumbent_health": 79,
+        "challenger_health": 93,
         "incumbent_setup_score": 39,
         "challenger_setup_score": 23
       }

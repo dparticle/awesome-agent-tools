@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,177 |
-| Star velocity | 78.5/day (lifetime basis, 15d span) |
+| Stars | 1,260 |
+| Star velocity | 78.8/day (lifetime basis, 16d span) |
 | Health score | 71/100 |
 | Documentation | 81/100 |
 | Tier | ✅ Recommended |
@@ -21,12 +21,20 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-12-07 |
-| Last push | 2026-12-22 (0 days ago) |
-| Analyzed README | 91,512 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-23 (0 days ago) |
+| Analyzed README | 94,527 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (9/9).
+> ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (11/11).
 
 ## What it solves
+
+### Parallel execution
+
+> attachments and canvases as versioned files that agents search mirabase sync --space --once, then merge the branch it prints (Obsidian)
+
+### Workspace isolation
+
+> Claude Code and Codex across git worktrees Coordinates parallel sessions with handoffs, file edit leases and a key per role /mirabase:team-init in Claude Code, then /mirabase:team-assign for each other worktree, with --…
 
 ### Model / provider routing
 
@@ -101,8 +109,8 @@ Score **81/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 61.4 |
-| momentum | 65.4 |
+| popularity | 62.0 |
+| momentum | 65.6 |
 | maintenance | 100.0 |
 | documentation | 81.0 |
 | accessibility | 43.0 |

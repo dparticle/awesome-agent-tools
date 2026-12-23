@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 425 |
-| Star velocity | 0.0/day (history basis, 5d span) |
+| Stars | 424 |
+| Star velocity | 0.0/day (history basis, 16d span) |
 | Health score | 50/100 |
 | Documentation | 58/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MPL-2.0 |
 | Language | Python |
 | Created | 2025-03-22 |
-| Last push | 2026-12-20 (2 days ago) |
+| Last push | 2026-12-20 (3 days ago) |
 | Analyzed README | 43,173 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -85,7 +85,7 @@ Score **58/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 52.6 |
+| popularity | 52.5 |
 | momentum | 0.0 |
 | maintenance | 100.0 |
 | documentation | 58.0 |

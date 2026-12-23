@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,995 |
+| Stars | 2,994 |
 | Star velocity | 0.2/day (history basis, 5d span) |
 | Health score | 50/100 |
 | Documentation | 30/100 |
@@ -21,7 +21,7 @@
 | License | not declared |
 | Language | JavaScript |
 | Created | 2026-02-01 |
-| Last push | 2026-12-12 (9 days ago) |
+| Last push | 2026-12-12 (10 days ago) |
 | Analyzed README | 9,909 chars from `raw:HEAD/README.md` |
 
 ## What it solves

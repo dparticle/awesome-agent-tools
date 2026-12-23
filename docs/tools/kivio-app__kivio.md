@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 692 |
-| Star velocity | 0.0/day (history basis, 6d span) |
+| Stars | 693 |
+| Star velocity | 0.1/day (history basis, 7d span) |
 | Health score | 60/100 |
 | Documentation | 75/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Rust |
 | Created | 2025-12-17 |
-| Last push | 2026-12-22 (0 days ago) |
+| Last push | 2026-12-22 (1 days ago) |
 | Analyzed README | 9,222 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -119,7 +119,7 @@ Score **75/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 56.8 |
-| momentum | 0.0 |
+| momentum | 0.1 |
 | maintenance | 100.0 |
 | documentation | 75.0 |
 | accessibility | 100.0 |

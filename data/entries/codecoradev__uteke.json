@@ -6,9 +6,9 @@
   "url": "https://github.com/codecoradev/uteke",
   "description": "Long-term memory for AI agents (MCP). One Rust binary, offline, 98.2% recall@5 on LongMemEval-S. Works with Claude Code, Cursor, Codex. Self-host free or use Uteke Cloud.",
   "homepage": "https://uteke.app",
-  "stars": 344,
+  "stars": 345,
   "forks": 34,
-  "open_issues": 16,
+  "open_issues": 31,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -34,16 +34,16 @@
     "vector-database"
   ],
   "created_at": "2026-05-29T00:27:31Z",
-  "updated_at": "2026-12-21T16:01:09Z",
-  "pushed_at": "2026-12-22T11:07:16Z",
+  "updated_at": "2026-12-23T09:22:42Z",
+  "pushed_at": "2026-12-23T11:16:29Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "develop",
-  "age_days": 207,
+  "age_days": 208,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
-    "popularity": 50.7,
+    "popularity": 50.8,
     "momentum": 1.0,
     "maintenance": 100.0,
     "documentation": 62.0,
@@ -160,70 +160,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:38:25+00:00",
+  "fetched_at": "2026-12-23T11:31:28+00:00",
   "categories": [
-    "memory-sessions"
+    "memory-sessions",
+    "self-hosting-gateways"
   ],
   "primary_category": "memory-sessions",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by felinics/Memoh: covers 100% of capabilities (6/6).",
-    "note_zh": "已被 felinics/Memoh 取代：covers 100% of capabilities (6/6)。",
-    "superseded_by": "felinics/Memoh",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "codecoradev/uteke",
-      "challenger": "felinics/memoh",
-      "incumbent_name": "codecoradev/uteke",
-      "challenger_name": "felinics/Memoh",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "cross-agent-support",
-        "gui-desktop",
-        "mcp-support",
-        "memory-context",
-        "multi-agent-orchestration",
-        "self-hosted"
-      ],
-      "star_ratio": 8.299,
-      "momentum_ratio": 1.333,
-      "setup_delta": 7,
-      "dominance": 0.801,
-      "reasons": [
-        "covers 100% of capabilities (6/6)",
-        "8.30x the stars (2,855 vs 344)",
-        "1.33x the star velocity (1.6/day vs 1.2/day)",
-        "slightly heavier setup (+7 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "multi-agent-orchestration",
-          "self-hosted"
-        ],
-        "challenger_capabilities": [
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "multi-agent-orchestration",
-          "notifications",
-          "self-hosted",
-          "team-collaboration",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 53,
-        "challenger_health": 56,
-        "incumbent_setup_score": 30,
-        "challenger_setup_score": 37
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

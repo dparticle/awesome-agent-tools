@@ -6,8 +6,8 @@
   "url": "https://github.com/tigerless-labs/agent-memory",
   "description": "Long-term memory runtime for AI agents — plain Markdown as the source of truth, local ranked retrieval, and an independent sleep-time Manage layer. Claude Code and Codex share one store. No API key.",
   "homepage": "",
-  "stars": 3000,
-  "forks": 205,
+  "stars": 3019,
+  "forks": 211,
   "open_issues": 21,
   "language": "Python",
   "license": "MIT",
@@ -26,16 +26,16 @@
     "sqlite"
   ],
   "created_at": "2026-09-01T21:52:29Z",
-  "updated_at": "2026-12-22T11:22:09Z",
+  "updated_at": "2026-12-23T11:02:28Z",
   "pushed_at": "2026-12-16T21:12:58Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 111,
-  "days_since_push": 5,
+  "age_days": 112,
+  "days_since_push": 6,
   "health_score": 62,
   "health_components": {
-    "popularity": 69.5,
+    "popularity": 69.6,
     "momentum": 22.5,
     "maintenance": 100.0,
     "documentation": 66.0,
@@ -43,10 +43,10 @@
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 3000,
-    "days_span": 111,
-    "stars_per_day": 27.03,
-    "lifetime_stars_per_day": 27.03,
+    "stars_gained": 3019,
+    "days_span": 112,
+    "stars_per_day": 26.96,
+    "lifetime_stars_per_day": 26.96,
     "basis": "lifetime",
     "is_fast_riser": true
   },
@@ -140,26 +140,25 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:37:46+00:00",
+  "fetched_at": "2026-12-23T11:30:45+00:00",
   "categories": [
-    "desktop-ui",
     "self-hosting-gateways"
   ],
   "primary_category": "self-hosting-gateways",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (6/6).",
-    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (6/6)。",
-    "superseded_by": "affaan-m/ECC",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (6/6).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (6/6)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
     "challenger": "",
     "supersede": {
       "incumbent": "tigerless-labs/agent-memory",
-      "challenger": "affaan-m/ecc",
+      "challenger": "cheaper-inference/omniroute",
       "incumbent_name": "tigerless-labs/agent-memory",
-      "challenger_name": "affaan-m/ECC",
+      "challenger_name": "cheaper-inference/OmniRoute",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "medium",
+      "confidence": "high",
       "coverage": 1.0,
       "covered": [
         "api-gateway",
@@ -169,15 +168,15 @@
         "model-routing",
         "worktree-isolation"
       ],
-      "star_ratio": 108.86,
-      "momentum_ratio": 18.246,
-      "setup_delta": 8,
-      "dominance": 0.96,
+      "star_ratio": 31.732,
+      "momentum_ratio": 7.723,
+      "setup_delta": -17,
+      "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "108.86x the stars (326,579 vs 3,000)",
-        "18.25x the star velocity (493.2/day vs 27.0/day)",
-        "slightly heavier setup (+8 friction, within tolerance)"
+        "31.73x the stars (95,800 vs 3,019)",
+        "7.72x the star velocity (208.2/day vs 27.0/day)",
+        "no harder to set up (32 vs 49 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -193,24 +192,26 @@
           "agent-runtime",
           "api-gateway",
           "auto-failover",
+          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
+          "mobile-access",
           "model-routing",
           "multi-agent-orchestration",
           "notifications",
-          "parallel-execution",
+          "quota-management",
           "security-isolation",
           "self-hosted",
-          "session-persistence",
           "skills-plugins",
+          "usage-analytics",
           "worktree-isolation"
         ],
         "incumbent_health": 62,
-        "challenger_health": 89,
+        "challenger_health": 93,
         "incumbent_setup_score": 49,
-        "challenger_setup_score": 57
+        "challenger_setup_score": 32
       }
     }
   }

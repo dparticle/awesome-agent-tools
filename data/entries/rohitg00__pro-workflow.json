@@ -6,7 +6,7 @@
   "url": "https://github.com/rohitg00/pro-workflow",
   "description": "Claude Code learns from your corrections: self-correcting memory that compounds over 50+ sessions. Context engineering, parallel worktrees, agent teams, and 17 battle-tested skills.",
   "homepage": "https://rohitg00.github.io/pro-workflow/infographic.html",
-  "stars": 2995,
+  "stars": 2994,
   "forks": 301,
   "open_issues": 36,
   "language": "JavaScript",
@@ -33,13 +33,13 @@
     "worktrees"
   ],
   "created_at": "2026-02-01T19:47:29Z",
-  "updated_at": "2026-12-22T10:58:32Z",
+  "updated_at": "2026-12-22T15:04:38Z",
   "pushed_at": "2026-12-12T19:21:11Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 323,
-  "days_since_push": 9,
+  "age_days": 324,
+  "days_since_push": 10,
   "health_score": 50,
   "health_components": {
     "popularity": 69.5,
@@ -53,7 +53,7 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 9.27,
+    "lifetime_stars_per_day": 9.24,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -131,7 +131,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:37:46+00:00",
+  "fetched_at": "2026-12-23T11:30:46+00:00",
   "categories": [
     "security"
   ],

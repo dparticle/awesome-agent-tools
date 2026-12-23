@@ -6,7 +6,7 @@
   "url": "https://github.com/aoci-spec/aoci-code",
   "description": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.",
   "homepage": "www.aoci.ai",
-  "stars": 3391,
+  "stars": 3400,
   "forks": 303,
   "open_issues": 23,
   "language": "Go",
@@ -34,8 +34,8 @@
     "repo-map"
   ],
   "created_at": "2026-08-08T11:33:08Z",
-  "updated_at": "2026-12-22T10:49:25Z",
-  "pushed_at": "2026-12-22T10:57:21Z",
+  "updated_at": "2026-12-23T08:48:54Z",
+  "pushed_at": "2026-12-23T04:34:14Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
@@ -44,17 +44,17 @@
   "health_score": 57,
   "health_components": {
     "popularity": 70.6,
-    "momentum": 9.5,
+    "momentum": 9.8,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 27.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 57,
+    "stars_gained": 59,
     "days_span": 5,
-    "stars_per_day": 11.4,
-    "lifetime_stars_per_day": 24.93,
+    "stars_per_day": 11.8,
+    "lifetime_stars_per_day": 25.0,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -175,11 +175,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:37:45+00:00",
+  "fetched_at": "2026-12-23T11:30:45+00:00",
   "categories": [
     "desktop-ui",
-    "memory-sessions",
-    "parallelism"
+    "failover",
+    "memory-sessions"
   ],
   "primary_category": "memory-sessions",
   "lifecycle": {
@@ -208,14 +208,14 @@
         "multi-agent-orchestration",
         "session-persistence"
       ],
-      "star_ratio": 20.257,
-      "momentum_ratio": 12.456,
+      "star_ratio": 20.256,
+      "momentum_ratio": 13.034,
       "setup_delta": -16,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (9/9)",
-        "20.26x the stars (68,693 vs 3,391)",
-        "12.46x the star velocity (142.0/day vs 11.4/day)",
+        "20.26x the stars (68,871 vs 3,400)",
+        "13.03x the star velocity (153.8/day vs 11.8/day)",
         "no harder to set up (57 vs 73 friction)"
       ],
       "reasons_zh": [],

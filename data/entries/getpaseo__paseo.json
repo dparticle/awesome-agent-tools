@@ -6,9 +6,9 @@
   "url": "https://github.com/getpaseo/paseo",
   "description": "Orchestrate multiple coding agents from desktop and mobile",
   "homepage": "https://paseo.sh",
-  "stars": 28624,
-  "forks": 3585,
-  "open_issues": 2075,
+  "stars": 28713,
+  "forks": 3599,
+  "open_issues": 2089,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -29,33 +29,33 @@
     "windows"
   ],
   "created_at": "2025-10-13T12:27:02Z",
-  "updated_at": "2026-12-22T10:45:33Z",
-  "pushed_at": "2026-12-22T11:35:46Z",
+  "updated_at": "2026-12-23T11:23:54Z",
+  "pushed_at": "2026-12-23T11:24:08Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 434,
+  "age_days": 435,
   "days_since_push": 0,
-  "health_score": 76,
+  "health_score": 77,
   "health_components": {
-    "popularity": 89.1,
-    "momentum": 55.3,
+    "popularity": 89.2,
+    "momentum": 56.0,
     "maintenance": 100.0,
     "documentation": 51.0,
     "accessibility": 84.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 332,
+    "stars_gained": 336,
     "days_span": 5,
-    "stars_per_day": 66.4,
-    "lifetime_stars_per_day": 65.95,
+    "stars_per_day": 67.2,
+    "lifetime_stars_per_day": 66.01,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "getpaseo/paseo",
-    "readme_chars": 9409,
+    "readme_chars": 9413,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -154,7 +154,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 2.87
+      "external_link_ratio": 2.868
     },
     "highlights": [
       "Cross-device: iOS, Android, desktop, web, and CLI.",
@@ -176,11 +176,11 @@
     "seed_reason": "Orchestrate several coding agents from desktop and mobile; easier on-ramp than Orca.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-22T11:36:59+00:00",
+  "fetched_at": "2026-12-23T11:29:57+00:00",
   "categories": [
     "isolation-parallelism",
     "mobile",
-    "self-hosting-gateways"
+    "security"
   ],
   "primary_category": "mobile",
   "lifecycle": {

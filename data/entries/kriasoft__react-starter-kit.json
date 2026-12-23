@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "full_name": "kriasoft/react-starter-kit",
+  "name": "react-starter-kit",
+  "owner": "kriasoft",
+  "url": "https://github.com/kriasoft/react-starter-kit",
+  "description": "Full-stack React starter kit for multi-tenant SaaS. TypeScript, Bun, tRPC, PostgreSQL, Stripe, and Cloudflare Workers. Run AI coding agents in parallel with a separate database and ports per Git worktree.",
+  "homepage": "https://reactstarter.com",
+  "stars": 23750,
+  "forks": 4189,
+  "open_issues": 13,
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "better-auth",
+    "bun",
+    "cloudflare-workers",
+    "drizzle-orm",
+    "git-worktrees",
+    "hono",
+    "monorepo",
+    "postgresql",
+    "react",
+    "react-boilerplate",
+    "saas",
+    "saas-boilerplate",
+    "shadcn-ui",
+    "starter-kit",
+    "stripe",
+    "tailwindcss",
+    "tanstack-router",
+    "trpc",
+    "typescript",
+    "vite"
+  ],
+  "created_at": "2014-04-16T13:08:18Z",
+  "updated_at": "2026-12-23T00:37:42Z",
+  "pushed_at": "2026-12-22T20:49:02Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 4633,
+  "days_since_push": 0,
+  "health_score": 57,
+  "health_components": {
+    "popularity": 87.5,
+    "momentum": 4.3,
+    "maintenance": 100.0,
+    "documentation": 54.0,
+    "accessibility": 22.0
+  },
+  "tier": "notable",
+  "momentum": {
+    "stars_gained": 23750,
+    "days_span": 4633,
+    "stars_per_day": 5.13,
+    "lifetime_stars_per_day": 5.13,
+    "basis": "lifetime",
+    "is_fast_riser": false
+  },
+  "analysis": {
+    "full_name": "kriasoft/react-starter-kit",
+    "readme_chars": 13503,
+    "capabilities": [
+      "worktree-isolation",
+      "model-routing",
+      "billing-metering",
+      "agent-runtime",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "worktree-isolation": "",
+      "model-routing": "stgreSQL on localhost:5432 with user and password postgres.",
+      "billing-metering": "safe full stack – TypeScript, tRPC, and Drizzle ORM create a single type contract from database to UI",
+      "agent-runtime": "With the placeholder RESENDAPI_KEY, a delivery error appears next to the code; the code still works.",
+      "cross-agent-support": "Mentions Claude Code, Codex"
+    },
+    "capability_hits": {
+      "worktree-isolation": 2,
+      "model-routing": 1,
+      "billing-metering": 2,
+      "agent-runtime": 1,
+      "cross-agent-support": 2
+    },
+    "friction": {
+      "level": "high",
+      "score": 78,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
+      "easy_signals": [],
+      "hard_signals": [
+        "docker run",
+        "git clone (build from source)"
+      ],
+      "config_signals": [
+        "OAuth login flow",
+        "sign-in required",
+        "database dependency"
+      ],
+      "friendliness_signals": [],
+      "platforms": [
+        "Web"
+      ],
+      "note_en": "Involved setup. needs docker run, git clone (build from source); configure OAuth login flow, sign-in required",
+      "note_zh": "配置较重。需要 docker run、git clone (build from source)；需配置 OAuth login flow、sign-in required"
+    },
+    "doc_score": 54,
+    "doc_signals": [
+      "contains code blocks",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "documents configuration",
+      "has contribution guidance",
+      "mentions licensing",
+      "links to dedicated docs",
+      "explains architecture"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex"
+    ],
+    "summary_en": "A full-stack monorepo template for building SaaS applications with React 19, tRPC, and Cloudflare Workers.",
+    "summary_zh": "",
+    "install_hint": "docker run -d --name example-db -p 127.0.0.1:5432:5432 \\",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 1,
+      "signals": [
+        "bullet list of external links"
+      ],
+      "external_link_ratio": 3.184
+    },
+    "highlights": [
+      "Modern React – React 19, TanStack Router (file-based), TanStack Query, Jotai, Tailwind CSS v4, shadcn/ui",
+      "Database ready – Drizzle ORM with Neon PostgreSQL, migrations, and seed data",
+      "Edge-native – Three Cloudflare Workers (site, app, api) connected via service bindings",
+      "Type-safe full stack – TypeScript, tRPC, and Drizzle ORM create a single type contract from database to UI"
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-23T11:30:35+00:00",
+  "categories": [
+    "billing-2",
+    "desktop-ui"
+  ],
+  "primary_category": "billing-2",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

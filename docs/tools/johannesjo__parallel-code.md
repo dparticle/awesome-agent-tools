@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-02-18 |
-| Last push | 2026-12-22 (0 days ago) |
-| Analyzed README | 9,185 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-23 (0 days ago) |
+| Analyzed README | 9,368 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [leepokai/Codync](https://github.com/leepokai/Codync)** — Superseded by leepokai/Codync: covers 100% of capabilities (7/7).
 
@@ -30,9 +30,11 @@
 
 ### Remote control
 
+> own: your code goes only to the agent CLIs you run and to the models you choose in Settings.
+
 ### Mobile access
 
-> run and to the models you choose in Settings.
+> **Keyboard-first** — every action has a shortcut or runs by name from the command palette.
 
 ### Workspace isolation
 
@@ -44,7 +46,7 @@
 
 ### GUI / desktop app
 
-> s that keep working in the cloud while your laptop is off.
+> ▶ Watch the showcase (MP4) More videos on YouTube: Let your AI agent fix its own failing CI ## Getting started 1.
 
 ### Notifications
 

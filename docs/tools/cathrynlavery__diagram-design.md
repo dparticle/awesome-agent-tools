@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 83,501 |
-| Star velocity | 180.2/day (history basis, 5d span) |
+| Stars | 83,716 |
+| Star velocity | 184.4/day (history basis, 5d span) |
 | Health score | 92/100 |
 | Documentation | 73/100 |
 | Tier | 🏆 Flagship |
@@ -22,7 +22,7 @@
 | Language | HTML |
 | Created | 2026-04-16 |
 | Last push | 2026-12-22 (0 days ago) |
-| Analyzed README | 66,800 chars from `raw:HEAD/README.md` |
+| Analyzed README | 67,251 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,7 +32,7 @@
 
 ### Billing & metering
 
-> o; Dependency covers arc diagram and problem investigation.
+> ram and problem investigation; Timeline covers route strip.
 
 ### Skills & plugins
 
@@ -84,7 +84,7 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 98.4 |
+| popularity | 98.5 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 73.0 |

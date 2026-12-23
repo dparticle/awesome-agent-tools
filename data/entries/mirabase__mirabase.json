@@ -6,9 +6,9 @@
   "url": "https://github.com/mirabase/mirabase",
   "description": "Give your agents precise context. Mirabase is an open-source context system for AI agents, the Agentic Dropbox: files in, context out. The Context Compiler turns versioned files, searchable knowledge and long-term memory into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
   "homepage": "https://mirabase.io",
-  "stars": 1177,
-  "forks": 64,
-  "open_issues": 96,
+  "stars": 1260,
+  "forks": 77,
+  "open_issues": 84,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,34 +34,36 @@
     "versioning"
   ],
   "created_at": "2026-12-07T09:34:39Z",
-  "updated_at": "2026-12-22T11:30:13Z",
-  "pushed_at": "2026-12-22T11:33:09Z",
+  "updated_at": "2026-12-23T11:27:19Z",
+  "pushed_at": "2026-12-23T11:26:13Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 15,
+  "age_days": 16,
   "days_since_push": 0,
   "health_score": 71,
   "health_components": {
-    "popularity": 61.4,
-    "momentum": 65.4,
+    "popularity": 62.0,
+    "momentum": 65.6,
     "maintenance": 100.0,
     "documentation": 81.0,
     "accessibility": 43.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 1177,
-    "days_span": 15,
-    "stars_per_day": 78.47,
-    "lifetime_stars_per_day": 78.47,
+    "stars_gained": 1260,
+    "days_span": 16,
+    "stars_per_day": 78.75,
+    "lifetime_stars_per_day": 78.75,
     "basis": "lifetime",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "mirabase/mirabase",
-    "readme_chars": 91512,
+    "readme_chars": 94527,
     "capabilities": [
+      "parallel-execution",
+      "worktree-isolation",
       "model-routing",
       "api-gateway",
       "memory-context",
@@ -73,6 +75,8 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
+      "parallel-execution": "attachments and canvases as versioned files that agents search mirabase sync --space --once, then merge the branch it prints (Obsidian)",
+      "worktree-isolation": "Claude Code and Codex across git worktrees Coordinates parallel sessions with handoffs, file edit leases and a key per role /mirabase:team-init in Claude Code, then /mirabase:team-assign for each other worktree, with --…",
       "model-routing": "r memories with its own models (what moves).",
       "api-gateway": "r memories with its own models (what moves).",
       "memory-context": "Mirabase is an open-source context system for AI agents: everything you need to give your agents better context.",
@@ -84,15 +88,17 @@
       "cross-agent-support": "Mentions Claude Code, Codex, Cursor, Gemini CLI"
     },
     "capability_hits": {
+      "parallel-execution": 1,
+      "worktree-isolation": 1,
       "model-routing": 1,
       "api-gateway": 1,
       "memory-context": 8,
       "skills-plugins": 2,
       "agent-runtime": 4,
-      "mcp-support": 44,
+      "mcp-support": 45,
       "self-hosted": 24,
       "notifications": 2,
-      "cross-agent-support": 4
+      "cross-agent-support": 5
     },
     "friction": {
       "level": "moderate",
@@ -158,7 +164,8 @@
       "Claude Code",
       "Codex",
       "Gemini CLI",
-      "Cursor"
+      "Cursor",
+      "Goose"
     ],
     "summary_en": "Mirabase is an open-source context system for AI agents: everything you need to give your agents better context.",
     "summary_zh": "",
@@ -170,7 +177,7 @@
       "signals": [
         "link-directory table of contents"
       ],
-      "external_link_ratio": 0.557
+      "external_link_ratio": 0.561
     },
     "highlights": [
       "Docker Engine 20.10 or later with Compose 2.24 or later (Docker Desktop, OrbStack or Colima on macOS; docker-ce with docker-compose-plugin on Linux), with 6 GiB of memory and 12 GB of free…",
@@ -192,17 +199,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:37:58+00:00",
+  "fetched_at": "2026-12-23T11:30:57+00:00",
   "categories": [
     "desktop-ui",
-    "parallelism",
+    "isolation-parallelism",
     "self-hosting-gateways"
   ],
   "primary_category": "self-hosting-gateways",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (9/9).",
-    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (9/9)。",
+    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (11/11).",
+    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (11/11)。",
     "superseded_by": "affaan-m/ECC",
     "challenger": "",
     "supersede": {
@@ -222,17 +229,19 @@
         "memory-context",
         "model-routing",
         "notifications",
+        "parallel-execution",
         "self-hosted",
-        "skills-plugins"
+        "skills-plugins",
+        "worktree-isolation"
       ],
-      "star_ratio": 277.467,
-      "momentum_ratio": 6.285,
+      "star_ratio": 259.647,
+      "momentum_ratio": 6.723,
       "setup_delta": 0,
       "dominance": 1.0,
       "reasons": [
-        "covers 100% of capabilities (9/9)",
-        "277.47x the stars (326,579 vs 1,177)",
-        "6.29x the star velocity (493.2/day vs 78.5/day)",
+        "covers 100% of capabilities (11/11)",
+        "259.65x the stars (327,155 vs 1,260)",
+        "6.72x the star velocity (529.4/day vs 78.8/day)",
         "no harder to set up (57 vs 57 friction)"
       ],
       "reasons_zh": [],
@@ -245,8 +254,10 @@
           "memory-context",
           "model-routing",
           "notifications",
+          "parallel-execution",
           "self-hosted",
-          "skills-plugins"
+          "skills-plugins",
+          "worktree-isolation"
         ],
         "challenger_capabilities": [
           "agent-runtime",

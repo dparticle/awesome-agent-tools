@@ -6,10 +6,10 @@
   "url": "https://github.com/Nanako0129/syrtis",
   "description": "AI token usage & quota monitor for the macOS menu bar — native Swift, Liquid Glass, 3D contribution graph. Tracks Claude Code, Codex, Cursor, OpenCode & 25+ agents locally.",
   "homepage": "https://syrtis.nyanako.com/",
-  "stars": 535,
+  "stars": 536,
   "forks": 47,
-  "open_issues": 17,
-  "language": "Swift",
+  "open_issues": 12,
+  "language": "Rust",
   "license": "MIT",
   "topics": [
     "ai-usage",
@@ -24,33 +24,33 @@
     "token-tracking"
   ],
   "created_at": "2026-06-10T05:08:47Z",
-  "updated_at": "2026-12-22T10:48:54Z",
-  "pushed_at": "2026-12-22T10:18:05Z",
+  "updated_at": "2026-12-23T10:02:05Z",
+  "pushed_at": "2026-12-23T11:15:09Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 195,
+  "age_days": 196,
   "days_since_push": 0,
-  "health_score": 52,
+  "health_score": 54,
   "health_components": {
     "popularity": 54.6,
-    "momentum": 0.7,
+    "momentum": 0.8,
     "maintenance": 100.0,
     "documentation": 47.0,
-    "accessibility": 72.0
+    "accessibility": 90.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 4,
+    "stars_gained": 5,
     "days_span": 5,
-    "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 2.74,
+    "stars_per_day": 1.0,
+    "lifetime_stars_per_day": 2.73,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "Nanako0129/syrtis",
-    "readme_chars": 8164,
+    "readme_chars": 9191,
     "capabilities": [
       "quota-management",
       "multi-agent-orchestration",
@@ -61,24 +61,27 @@
     "capability_evidence": {
       "quota-management": "",
       "multi-agent-orchestration": "",
-      "memory-context": "rsing, aggregation, and pricing; the app-owned crates/tbcoreffi adds quota fetching and exposes the C ABI.",
-      "gui-desktop": "pple Silicon Mac on macOS 14+ (Liquid Glass needs macOS 26 and the glass panel macOS 27; earlier systems get a vibrancy fallback).",
+      "memory-context": "",
+      "gui-desktop": "macOS 11–13? The final Tauri build stays as tokenbar@legacy.",
       "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Cursor"
     },
     "capability_hits": {
       "quota-management": 1,
       "multi-agent-orchestration": 1,
       "memory-context": 1,
-      "gui-desktop": 2,
+      "gui-desktop": 3,
       "cross-agent-support": 6
     },
     "friction": {
-      "level": "low",
-      "score": 36,
+      "level": "turnkey",
+      "score": 18,
       "out_of_the_box": false,
       "non_programmer_friendly": true,
       "easy_signals": [
-        "Homebrew install"
+        "Homebrew install",
+        "scoop install",
+        "download a release binary",
+        "native installer / package"
       ],
       "hard_signals": [
         "cargo build"
@@ -95,8 +98,8 @@
         "macOS",
         "Windows"
       ],
-      "note_en": "Easy. install via Homebrew install; needs cargo build; configure OAuth login flow, sign-in required; GUI application",
-      "note_zh": "较易上手。可通过 Homebrew install 安装；需要 cargo build；需配置 OAuth login flow、sign-in required；GUI application"
+      "note_en": "Turnkey. install via Homebrew install, scoop install; needs cargo build; configure OAuth login flow, sign-in required; GUI application",
+      "note_zh": "开箱即用。可通过 Homebrew install、scoop install 安装；需要 cargo build；需配置 OAuth login flow、sign-in required；GUI application"
     },
     "doc_score": 47,
     "doc_signals": [
@@ -117,7 +120,7 @@
       "Cursor",
       "Copilot"
     ],
-    "summary_en": "Syrtis is a free, open-source macOS menu-bar app that reads the session logs your AI coding tools already write to disk and displays your tokens, costs, and subscription quotas.",
+    "summary_en": "Syrtis is a free, open-source app for the macOS menu bar and the Windows system tray that reads the session logs your AI coding tools already write to disk and displays your tokens, costs, and subscription quotas.",
     "summary_zh": "",
     "install_hint": "brew install --cask nanako0129/tap/syrtis",
     "source": "raw:HEAD/README.md",
@@ -125,10 +128,10 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.347
+      "external_link_ratio": 1.306
     },
     "highlights": [],
-    "summary_zh_native": "Syrtis 是一款免费、基于 MIT 协议的开源 macOS 菜单栏软件，直接读取电脑上 AI 编程工具已有的会话日志，实时显示 token 用量、花费与订阅额度。它支持超过 25 款工具——包括 Claude Code、Codex、Cursor、OpenCode、Gemini CLI、Copilot、Kiro 与 Antigravity——完全在本地设备完成解析，无 Dock 图标、不收集遥测数据、无需注册账户，亦不同步至云端。",
+    "summary_zh_native": "Syrtis 是一款免费、基于 MIT 协议的开源软件，常驻在 macOS 菜单栏或 Windows 系统托盘，直接读取电脑上 AI 编程工具已有的会话日志，实时显示 token 用量、花费与订阅额度。它支持超过 25 款工具——包括 Claude Code、Codex、Cursor、OpenCode、Gemini CLI、Copilot、Kiro 与 Antigravity——完全在本地设备完成解析，不收集遥测数据、无需注册账户，亦不同步至云端。",
     "highlights_zh": [],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -137,7 +140,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:38:14+00:00",
+  "fetched_at": "2026-12-23T11:31:15+00:00",
   "categories": [
     "billing"
   ],

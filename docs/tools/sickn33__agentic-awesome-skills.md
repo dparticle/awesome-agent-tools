@@ -2,7 +2,7 @@
 
 # sickn33/agentic-awesome-skills
 
-> Agentic Awesome Skills is a library of 3,899+ installable skills for AI coding agents.
+> Agentic Awesome Skills is a library of 3,913+ installable skills for AI coding agents.
 
 [Repository](https://github.com/sickn33/agentic-awesome-skills) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 53,960 |
-| Star velocity | 463.4/day (history basis, 5d span) |
-| Health score | 92/100 |
-| Documentation | 76/100 |
+| Stars | 54,493 |
+| Star velocity | 558.0/day (history basis, 5d span) |
+| Health score | 93/100 |
+| Documentation | 84/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-01-14 |
-| Last push | 2026-12-22 (0 days ago) |
-| Analyzed README | 187,730 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-23 (0 days ago) |
+| Analyzed README | 191,117 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -60,7 +60,7 @@
 
 ### MCP support
 
-> se: V23.0.0.** AAS Core supports local catalog inspection, agent-owned selection, stack validation, and plan preview.
+> the full index on GitHub.
 
 ### Security & isolation
 
@@ -102,9 +102,10 @@
 
 ## Documentation quality
 
-Score **76/100**, based on these detected signals:
+Score **84/100**, based on these detected signals:
 
 - contains code blocks
+- contains screenshots/diagrams
 - has section headings
 - has a quick-start section
 - documents installation
@@ -123,10 +124,10 @@ Score **76/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 94.6 |
+| popularity | 94.7 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 76.0 |
+| documentation | 84.0 |
 | accessibility | 77.0 |
 
 ---

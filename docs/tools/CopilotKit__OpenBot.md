@@ -12,19 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 16,680 |
-| Star velocity | 159.2/day (history basis, 5d span) |
-| Health score | 84/100 |
+| Stars | 16,717 |
+| Star velocity | 112.0/day (history basis, 5d span) |
+| Health score | 82/100 |
 | Documentation | 74/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-08-17 |
-| Last push | 2026-12-22 (0 days ago) |
-| Analyzed README | 58,524 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-23 (0 days ago) |
+| Analyzed README | 59,194 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (9/9).
+> ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (10/10).
 
 ## What it solves
 
@@ -40,6 +40,10 @@
 
 ### Session persistence
 
+### Agent runtime
+
+> issions, approvals, and audit.
+
 ### MCP support
 
 > , fail closed: rules are Cedar policies, checked against OpenBot's schema when they are saved, and can inspect tool.name, intent, bot.id, actor.id, page.url, page.host, element., key, command, file., mcp., app., window.…
@@ -50,7 +54,7 @@
 
 ### Self-hostable
 
-> ot's organization, project and key in it.
+> one workspace with company sign-in, tool permissions, approvals, and audit.
 
 ### Notifications
 
@@ -90,8 +94,8 @@ Score **74/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 84.4 |
-| momentum | 100.0 |
+| popularity | 84.5 |
+| momentum | 93.3 |
 | maintenance | 100.0 |
 | documentation | 74.0 |
 | accessibility | 36.0 |

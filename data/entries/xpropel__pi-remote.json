@@ -8,7 +8,7 @@
   "homepage": "",
   "stars": 343,
   "forks": 11,
-  "open_issues": 2,
+  "open_issues": 0,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -29,37 +29,39 @@
   ],
   "created_at": "2026-10-28T10:46:22Z",
   "updated_at": "2026-12-21T15:17:12Z",
-  "pushed_at": "2026-12-22T11:30:03Z",
+  "pushed_at": "2026-12-23T05:16:50Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 55,
+  "age_days": 56,
   "days_since_push": 0,
-  "health_score": 56,
+  "health_score": 54,
   "health_components": {
     "popularity": 50.7,
-    "momentum": 0.3,
+    "momentum": 0.2,
     "maintenance": 100.0,
-    "documentation": 69.0,
-    "accessibility": 88.0
+    "documentation": 74.0,
+    "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 6.24,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 6.12,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "Xpropel/Pi-Remote",
-    "readme_chars": 18698,
+    "readme_chars": 50469,
     "capabilities": [
+      "multi-account-switching",
       "remote-control",
       "mobile-access",
       "parallel-execution",
       "model-routing",
+      "session-persistence",
       "agent-runtime",
       "security-isolation",
       "self-hosted",
@@ -68,22 +70,26 @@
       "voice-input"
     ],
     "capability_evidence": {
+      "multi-account-switching": "e File Export & Keyboard Polish — Export remote files through the native iOS share sheet, plus WKWebView keyboard focus/resume polish and full iOS Safari PWA support.",
       "remote-control": "ngside the responsive Web UI — bringing live task status right to your phone's Dynamic Island, Lock Screen, and status bar.",
       "mobile-access": "and submit Pull Requests to help optimize and improve it together!",
       "parallel-execution": "al › Voice Input, paired with universal 16kHz PCM WAV push-to-talk across Web, iOS, and Android.",
       "model-routing": "load) with 0600 masked key storage and pure in-memory audio forwarding.",
+      "session-persistence": "",
       "agent-runtime": "pect referenced files, answer model questions, switch models, run commands, and launch sessions across multiple machines.",
-      "security-isolation": "ll referenced files (≤ 512 KB) are pre-uploaded asynchronously to a pure in-memory 5-minute TTL cache on the relay (never written to disk, automatically invalidated after write/edit, and disabled for E2EE rooms).",
+      "security-isolation": "l random domains, and LAN IPs).",
       "self-hosted": "preview, provider brand badges, and background keep-alive settings to prevent OS throttling.",
       "gui-desktop": ": Pi Hosts on top (Add Device pairing) and Remote Control Devices below (live online Web / Phone / Tablet controller counts and roster), with an Add Control Device QR share panel (one-scan join link, native App deep lin…",
       "notifications": "p --local or npm run relay:tunnel.",
       "voice-input": "ive task status right to your phone's Dynamic Island, Lock Screen, and status bar."
     },
     "capability_hits": {
+      "multi-account-switching": 1,
       "remote-control": 4,
       "mobile-access": 4,
       "parallel-execution": 1,
-      "model-routing": 1,
+      "model-routing": 2,
+      "session-persistence": 1,
       "agent-runtime": 2,
       "security-isolation": 1,
       "self-hosted": 2,
@@ -92,8 +98,8 @@
       "voice-input": 2
     },
     "friction": {
-      "level": "turnkey",
-      "score": 12,
+      "level": "low",
+      "score": 30,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
@@ -105,6 +111,12 @@
         "npm install/build"
       ],
       "config_signals": [
+        "environment variables",
+        "API key configuration",
+        ".env file",
+        "config.json/yaml/toml",
+        "sign-in required",
+        "database migration",
         "server/reverse-proxy setup",
         "process manager"
       ],
@@ -119,10 +131,10 @@
         "Android",
         "Web"
       ],
-      "note_en": "Turnkey. install via npx one-liner, global npm install; needs npm install/build; configure server/reverse-proxy setup, process manager; one-click setup",
-      "note_zh": "开箱即用。可通过 npx one-liner、global npm install 安装；需要 npm install/build；需配置 server/reverse-proxy setup、process manager；one-click setup"
+      "note_en": "Easy. install via npx one-liner, global npm install; needs npm install/build; configure environment variables, API key configuration; one-click setup",
+      "note_zh": "较易上手。可通过 npx one-liner、global npm install 安装；需要 npm install/build；需配置 environment variables、API key configuration；one-click setup"
     },
-    "doc_score": 69,
+    "doc_score": 74,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -134,12 +146,13 @@
       "has contribution guidance",
       "mentions licensing",
       "has a Chinese translation",
-      "explains architecture"
+      "explains architecture",
+      "long, detailed README"
     ],
     "agents": [
       "Cursor"
     ],
-    "summary_en": "Pi-Remote attaches to a running pi session through pi's official extension API.",
+    "summary_en": "Using Pi on your own devices?",
     "summary_zh": "",
     "install_hint": "npm install",
     "source": "raw:HEAD/README.md",
@@ -147,18 +160,18 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.321
+      "external_link_ratio": 0.119
     },
     "highlights": [
-      "Zero persistent file storage on the relay: small referenced files (≤ 512 KB) are pre-uploaded asynchronously to a pure in-memory 5-minute TTL cache on the relay (never written to disk, auto…",
       "Remote File Viewer with 5-Minute Ephemeral Cache — Click Markdown links (label, file:///...#L10-L20), inline code paths with line ranges (bridge.ts:160-170), or bare file path mentions in m…",
+      "In-memory file previews. The extension can prefetch referenced files up to 512 KiB. Previews expire after five minutes by default. Edits through Pi invalidate the preview. Encrypted rooms s…",
       "Live Updates & Fluid Cloud (Android 16 / API 36) — Live status capsule (Working / Thinking / Running / Worked), 3-node task progress cards, live thinking preview, provider brand badges, and…",
       "Strict path jail & ephemeral-only file relay: get_file is strictly confined to the session's cwd (blocking .."
     ],
-    "summary_zh_native": "Pi-Remote 通过 pi 官方扩展 API 接入正在运行的本机会话，不修改 pi 源码，也不接管本机终端。会话始终由你电脑（Windows / macOS / Linux）上的 pi 进程持有；你可以随时通过浏览器、Android App 或 iPhone App 实时查看输出、点击浏览模型引用的本地文件、回答模型提问、切换模型、执行命令以及管理多台设备上的会话。",
+    "summary_zh_native": "只在自己的设备上用　先按快速开始在电脑上完成本机安装，再按需连接手机、暂停共享或排查安装问题。个人访问没有最长在线时限，后台会话默认不会因空闲而退出。",
     "highlights_zh": [
       "中转端统一语音转文字（STT）与按住说话：中转服务提供 /api/stt/{config,test,transcribe} 统一接口（支持原始 WAV 二进制、JSON base64 与 multipart 表单上传），密钥仅存于中转端 0600 文件且全量脱敏，音频仅在内存转发不落盘；内置 阿里云百炼（qwen3.8-omni-flash、qwen3-asr-flash）与…",
-      "中转服务器绝不持久化保存用户文件：模型引用文件时，本机扩展自动在后台将小文件（≤ 512 KB）预上传到中转服务器的纯内存 5 分钟临时缓存（不写磁盘、write/edit 修改后立即失效、加密房间跳过预上传）；超过 5 分钟过期后再次点击，立即向本机实时拉取最新版本（支持最大 5 MB）。",
+      "文件预览只缓存在内存中。 扩展可预取不超过 512 KiB 的引用文件。预览默认保留 5 分钟，使用 Pi 改写文件后失效。加密会话跳过预取。来源电脑在线时可重新打开文件获取最新内容，手动请求上限为 5 MiB。",
       "回复引用文件远程查看 + 中转 5 分钟临时内存缓存：模型回复中的 Markdown 链接（label、file:///...#L10-L20）、带行号范围的行内代码（bridge.ts:160-170）及正文裸路径均可直接点击查看，归档 / 未载入会话同样支持：",
       "交互式终端与排期收件箱：内置交互式 PTY Shell（支持 E2EE 加密终端）、远程 bash、会话树导航 / 分叉 / 克隆 / 压缩、收件箱提醒与定时消息。"
     ],
@@ -169,11 +182,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:38:25+00:00",
+  "fetched_at": "2026-12-23T11:31:29+00:00",
   "categories": [
+    "desktop-ui",
     "mobile",
-    "security",
-    "self-hosting-gateways"
+    "security"
   ],
   "primary_category": "mobile",
   "lifecycle": {

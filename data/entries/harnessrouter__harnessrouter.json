@@ -6,9 +6,9 @@
   "url": "https://github.com/HarnessRouter/harnessrouter",
   "description": "HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Run Codex, Claude Code, Hermes, PI, DSH, and more through one API, with sessions, streaming, files, cancellation, and failure handling. Implements the Unified Harness Protocol (UHP), an open standard. Your keys, your infrastructure.",
   "homepage": "https://harnessrouter.ai/",
-  "stars": 4788,
-  "forks": 537,
-  "open_issues": 59,
+  "stars": 4802,
+  "forks": 541,
+  "open_issues": 62,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,33 +34,33 @@
     "unified-interface"
   ],
   "created_at": "2026-08-09T20:19:14Z",
-  "updated_at": "2026-12-22T11:28:08Z",
-  "pushed_at": "2026-12-22T07:46:07Z",
+  "updated_at": "2026-12-23T09:53:20Z",
+  "pushed_at": "2026-12-23T10:54:50Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 134,
+  "age_days": 135,
   "days_since_push": 0,
   "health_score": 60,
   "health_components": {
     "popularity": 73.6,
-    "momentum": 15.8,
+    "momentum": 17.0,
     "maintenance": 100.0,
     "documentation": 64.0,
     "accessibility": 43.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 95,
+    "stars_gained": 102,
     "days_span": 5,
-    "stars_per_day": 19.0,
-    "lifetime_stars_per_day": 35.73,
+    "stars_per_day": 20.4,
+    "lifetime_stars_per_day": 35.57,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "HarnessRouter/harnessrouter",
-    "readme_chars": 24667,
+    "readme_chars": 24856,
     "capabilities": [
       "model-routing",
       "provider-aggregation",
@@ -70,10 +70,10 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "model-routing": "",
+      "model-routing": "These credentials sign you into the Console.",
       "provider-aggregation": "The unified interface for agent harnesses.",
       "session-persistence": "s, retrieve results, and switch harnesses through one API.",
-      "mcp-support": ", and you can tap an answer or reply in your own words.",
+      "mcp-support": "u can tap an answer or reply in your own words.",
       "self-hosted": "h a browsable copy at /v1/docs.",
       "cross-agent-support": "Mentions Aider, Claude Code, Cline, Codex"
     },
@@ -138,7 +138,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.73
+      "external_link_ratio": 0.724
     },
     "highlights": [
       "Your infrastructure. One Docker deployment for the Console, Gateway, and Runner."
@@ -152,10 +152,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:37:19+00:00",
+  "fetched_at": "2026-12-23T11:30:19+00:00",
   "categories": [
-    "billing-2",
-    "providers"
+    "providers",
+    "self-hosting-gateways"
   ],
   "primary_category": "providers",
   "lifecycle": {

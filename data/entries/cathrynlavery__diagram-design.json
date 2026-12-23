@@ -6,9 +6,9 @@
   "url": "https://github.com/cathrynlavery/diagram-design",
   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
   "homepage": "https://diagramdesign.dev",
-  "stars": 83501,
-  "forks": 5642,
-  "open_issues": 34,
+  "stars": 83716,
+  "forks": 5660,
+  "open_issues": 32,
   "language": "HTML",
   "license": "MIT",
   "topics": [
@@ -22,16 +22,16 @@
     "svg"
   ],
   "created_at": "2026-04-16T18:01:16Z",
-  "updated_at": "2026-12-22T10:49:45Z",
-  "pushed_at": "2026-12-22T04:30:02Z",
+  "updated_at": "2026-12-23T11:17:13Z",
+  "pushed_at": "2026-12-22T19:59:33Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 249,
+  "age_days": 250,
   "days_since_push": 0,
   "health_score": 92,
   "health_components": {
-    "popularity": 98.4,
+    "popularity": 98.5,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 73.0,
@@ -39,16 +39,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 901,
+    "stars_gained": 922,
     "days_span": 5,
-    "stars_per_day": 180.2,
-    "lifetime_stars_per_day": 335.35,
+    "stars_per_day": 184.4,
+    "lifetime_stars_per_day": 334.86,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "cathrynlavery/diagram-design",
-    "readme_chars": 66800,
+    "readme_chars": 67251,
     "capabilities": [
       "parallel-execution",
       "billing-metering",
@@ -59,7 +59,7 @@
     ],
     "capability_evidence": {
       "parallel-execution": "board a brand once, save the result as a named profile, then add a .diagram-design marker containing profile: to each client project.",
-      "billing-metering": "o; Dependency covers arc diagram and problem investigation.",
+      "billing-metering": "ram and problem investigation; Timeline covers route strip.",
       "skills-plugins": "skills/diagram-design/SKILL.md, and installs the whole skill (references/, assets/, scripts/) into every host root you select, including Cursor's:",
       "mcp-support": "arding can update references/style-guide.md; profile commands can read and save profiles under ~/.diagram-design/profiles/; and a project can contain a .diagram-design marker selecting a profile.",
       "team-collaboration": "",
@@ -137,7 +137,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.269
+      "external_link_ratio": 0.268
     },
     "highlights": [
       "python3 skills/diagram-design/scripts/verify_geometry.py reports 0 findings.",
@@ -153,10 +153,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:37:29+00:00",
+  "fetched_at": "2026-12-23T11:30:28+00:00",
   "categories": [
-    "billing-2",
-    "isolation-parallelism"
+    "billing-2"
   ],
   "primary_category": "billing-2",
   "lifecycle": {

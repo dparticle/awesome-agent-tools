@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 353,
-  "days_since_push": 101,
+  "age_days": 354,
+  "days_since_push": 102,
   "health_score": 47,
   "health_components": {
     "popularity": 60.4,
@@ -33,7 +33,7 @@
     "stars_gained": 2,
     "days_span": 5,
     "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 2.98,
+    "lifetime_stars_per_day": 2.97,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -110,8 +110,8 @@
     },
     "highlights": [
       "Abandoned or unmaintained projects",
-      "Clean, well-documented code",
-      "Genuine utility for developers"
+      "Genuine utility for developers",
+      "Clean, well-documented code"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -122,7 +122,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:38:00+00:00",
+  "fetched_at": "2026-12-23T11:31:01+00:00",
   "categories": [
     "parallelism"
   ],
@@ -149,14 +149,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 51.293,
-      "momentum_ratio": 1158.5,
+      "star_ratio": 51.799,
+      "momentum_ratio": 1395.0,
       "setup_delta": 7,
       "dominance": 0.965,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "51.29x the stars (53,960 vs 1,052)",
-        "1158.50x the star velocity (463.4/day vs 0.4/day)",
+        "51.80x the stars (54,493 vs 1,052)",
+        "1395.00x the star velocity (558.0/day vs 0.4/day)",
         "slightly heavier setup (+7 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -186,7 +186,7 @@
           "usage-analytics"
         ],
         "incumbent_health": 47,
-        "challenger_health": 92,
+        "challenger_health": 93,
         "incumbent_setup_score": 16,
         "challenger_setup_score": 23
       }

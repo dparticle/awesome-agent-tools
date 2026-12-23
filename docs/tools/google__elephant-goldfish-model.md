@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 27,888 |
-| Star velocity | 88.6/day (history basis, 5d span) |
-| Health score | 77/100 |
+| Stars | 28,035 |
+| Star velocity | 99.6/day (history basis, 5d span) |
+| Health score | 79/100 |
 | Documentation | 44/100 |
-| Tier | ✅ Recommended |
+| Tier | 🏆 Flagship |
 | Lifecycle | 🔻 Superseded |
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2026-09-13 |
-| Last push | 2026-12-21 (0 days ago) |
-| Analyzed README | 13,116 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-22 (0 days ago) |
+| Analyzed README | 13,677 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).
 
@@ -70,8 +70,8 @@ Score **44/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 88.9 |
-| momentum | 73.8 |
+| popularity | 89.0 |
+| momentum | 83.0 |
 | maintenance | 100.0 |
 | documentation | 44.0 |
 | accessibility | 61.0 |

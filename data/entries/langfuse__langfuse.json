@@ -6,9 +6,9 @@
   "url": "https://github.com/langfuse/langfuse",
   "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
   "homepage": "https://langfuse.com",
-  "stars": 38918,
-  "forks": 4513,
-  "open_issues": 1464,
+  "stars": 38972,
+  "forks": 4521,
+  "open_issues": 1477,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -34,27 +34,27 @@
     "self-hosted"
   ],
   "created_at": "2023-05-18T17:47:09Z",
-  "updated_at": "2026-12-22T11:34:20Z",
-  "pushed_at": "2026-12-22T11:35:42Z",
+  "updated_at": "2026-12-23T10:55:05Z",
+  "pushed_at": "2026-12-23T11:26:35Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1313,
+  "age_days": 1314,
   "days_since_push": 0,
   "health_score": 76,
   "health_components": {
     "popularity": 91.8,
-    "momentum": 29.5,
+    "momentum": 29.3,
     "maintenance": 100.0,
     "documentation": 81.0,
     "accessibility": 84.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 177,
+    "stars_gained": 176,
     "days_span": 5,
-    "stars_per_day": 35.4,
-    "lifetime_stars_per_day": 29.64,
+    "stars_per_day": 35.2,
+    "lifetime_stars_per_day": 29.66,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -173,18 +173,87 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:37:33+00:00",
+  "fetched_at": "2026-12-23T11:30:32+00:00",
   "categories": [
-    "analytics",
+    "desktop-ui",
     "parallelism",
     "self-hosting-gateways"
   ],
   "primary_category": "self-hosting-gateways",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (9/9).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (9/9)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "langfuse/langfuse",
+      "challenger": "cheaper-inference/omniroute",
+      "incumbent_name": "langfuse/langfuse",
+      "challenger_name": "cheaper-inference/OmniRoute",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "model-routing",
+        "multi-agent-orchestration",
+        "self-hosted",
+        "skills-plugins",
+        "usage-analytics"
+      ],
+      "star_ratio": 2.458,
+      "momentum_ratio": 5.915,
+      "setup_delta": 8,
+      "dominance": 0.915,
+      "reasons": [
+        "covers 100% of capabilities (9/9)",
+        "2.46x the stars (95,800 vs 38,972)",
+        "5.91x the star velocity (208.2/day vs 35.2/day)",
+        "slightly heavier setup (+8 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "model-routing",
+          "multi-agent-orchestration",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 76,
+        "challenger_health": 93,
+        "incumbent_setup_score": 24,
+        "challenger_setup_score": 32
+      }
+    }
   }
 }

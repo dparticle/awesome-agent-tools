@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 274,
-  "days_since_push": 34,
+  "age_days": 275,
+  "days_since_push": 35,
   "health_score": 49,
   "health_components": {
     "popularity": 62.9,
@@ -33,7 +33,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 5.09,
+    "lifetime_stars_per_day": 5.08,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -131,22 +131,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:37:53+00:00",
+  "fetched_at": "2026-12-23T11:30:54+00:00",
   "categories": [
     "parallelism"
   ],
   "primary_category": "parallelism",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by kajisho5/ffmpeg-skill: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 kajisho5/ffmpeg-skill 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "kajisho5/ffmpeg-skill",
+    "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "sickn33/agentic-awesome-skills",
     "challenger": "",
     "supersede": {
       "incumbent": "wenfxl/openai-cpa",
-      "challenger": "kajisho5/ffmpeg-skill",
+      "challenger": "sickn33/agentic-awesome-skills",
       "incumbent_name": "wenfxl/openai-cpa",
-      "challenger_name": "kajisho5/ffmpeg-skill",
+      "challenger_name": "sickn33/agentic-awesome-skills",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -157,15 +157,15 @@
         "security-isolation",
         "skills-plugins"
       ],
-      "star_ratio": 13.237,
-      "momentum_ratio": 4484.0,
-      "setup_delta": -7,
+      "star_ratio": 39.035,
+      "momentum_ratio": 11160.0,
+      "setup_delta": -34,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "13.24x the stars (18,479 vs 1,396)",
-        "4484.00x the star velocity (224.2/day vs 0.0/day)",
-        "no harder to set up (50 vs 57 friction)"
+        "39.04x the stars (54,493 vs 1,396)",
+        "11160.00x the star velocity (558.0/day vs 0.0/day)",
+        "no harder to set up (23 vs 57 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -177,21 +177,25 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "api-gateway",
-          "auto-failover",
+          "billing-metering",
           "cross-agent-support",
+          "gui-desktop",
           "mcp-support",
           "memory-context",
+          "mobile-access",
+          "model-routing",
           "multi-agent-orchestration",
           "notifications",
           "security-isolation",
+          "self-hosted",
           "skills-plugins",
-          "voice-input"
+          "team-collaboration",
+          "usage-analytics"
         ],
         "incumbent_health": 49,
-        "challenger_health": 92,
+        "challenger_health": 93,
         "incumbent_setup_score": 57,
-        "challenger_setup_score": 50
+        "challenger_setup_score": 23
       }
     }
   }

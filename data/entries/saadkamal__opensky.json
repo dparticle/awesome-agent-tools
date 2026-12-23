@@ -6,9 +6,9 @@
   "url": "https://github.com/saadkamal/opensky",
   "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
   "homepage": "https://saadkamal.github.io/opensky/",
-  "stars": 7255,
-  "forks": 1045,
-  "open_issues": 23,
+  "stars": 7650,
+  "forks": 1125,
+  "open_issues": 35,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,16 +34,16 @@
     "windows"
   ],
   "created_at": "2026-12-14T22:23:08Z",
-  "updated_at": "2026-12-22T11:34:46Z",
-  "pushed_at": "2026-12-22T11:28:21Z",
+  "updated_at": "2026-12-23T11:23:41Z",
+  "pushed_at": "2026-12-23T11:28:29Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 7,
+  "age_days": 8,
   "days_since_push": 0,
-  "health_score": 86,
+  "health_score": 87,
   "health_components": {
-    "popularity": 77.2,
+    "popularity": 77.7,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 72.0,
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 7255,
-    "days_span": 7,
-    "stars_per_day": 1036.43,
-    "lifetime_stars_per_day": 1036.43,
+    "stars_gained": 7650,
+    "days_span": 8,
+    "stars_per_day": 956.25,
+    "lifetime_stars_per_day": 956.25,
     "basis": "lifetime",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "saadkamal/opensky",
-    "readme_chars": 39053,
+    "readme_chars": 39105,
     "capabilities": [
       "model-routing",
       "self-hosted",
@@ -132,7 +132,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.896
+      "external_link_ratio": 0.895
     },
     "highlights": [
       "ChatGPT. Press Use ChatGPT and sign in. If you already use Codex, Opensky uses that sign-in. On supported models such as GPT-6.3 Astra, Settings → Your AI → Speed → Fast shortens the pause…",
@@ -149,7 +149,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:37:16+00:00",
+  "fetched_at": "2026-12-23T11:30:15+00:00",
   "categories": [
     "desktop-ui",
     "mobile"

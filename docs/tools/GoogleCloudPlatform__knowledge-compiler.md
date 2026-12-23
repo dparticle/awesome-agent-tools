@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 428 |
-| Star velocity | 18.4/day (history basis, 5d span) |
-| Health score | 60/100 |
+| Stars | 433 |
+| Star velocity | 4.6/day (history basis, 5d span) |
+| Health score | 57/100 |
 | Documentation | 72/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2026-11-04 |
-| Last push | 2026-12-21 (0 days ago) |
-| Analyzed README | 45,678 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-22 (0 days ago) |
+| Analyzed README | 48,360 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,7 +32,7 @@
 
 ### Multi-agent orchestration
 
-> - Universal Multi-Agent Packaging & Cross-Agent Installer (gemini-extension.json, scripts/install_plugin.py, skills/*/SKILL.md): Fixes kc-install-plugin to target ~/.gemini/config/plugins/knowledge-compiler (replacing t…
+> - **Universal Multi-Agent Packaging & Cross-Agent Installer (gemini-extension.json, scripts/installplugin.py, skills//SKILL.md): Fixes kc-install-plugin to target ~/.gemini/config/plugins/knowledge-compiler (replacing t…
 
 ### Workspace isolation
 
@@ -68,7 +68,7 @@
 
 ### Notifications
 
-> MCP Apps Bridge & Host Light/Dark Theming (scripts/vaultgraph.py, deploy/cloudrun-mcp/mcpserver.py)**: Upgrades ui://knowledge-compiler/graph-explorer to a two-way SEP-1865 MCP App (ui/initialize, ui/notifications/size-…
+> MCP Apps Bridge & Host Light/Dark Theming (scripts/vault_graph.py, deploy/cloudrun-mcp/mcp_server.py): Upgrades ui://knowledge-compiler/graph-explorer to a two-way SEP-1865 MCP App (ui/initialize, ui/notifications/size-…
 
 ### Cross-agent support
 
@@ -109,8 +109,8 @@ Score **72/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 52.6 |
-| momentum | 15.3 |
+| popularity | 52.7 |
+| momentum | 3.8 |
 | maintenance | 100.0 |
 | documentation | 72.0 |
 | accessibility | 82.0 |

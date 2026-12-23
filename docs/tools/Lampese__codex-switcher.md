@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 987 |
-| Star velocity | 3.6/day (history basis, 5d span) |
+| Stars | 990 |
+| Star velocity | 3.8/day (history basis, 5d span) |
 | Health score | 52/100 |
 | Documentation | 36/100 |
 | Tier | 🔹 Notable |
@@ -21,10 +21,10 @@
 | License | MIT |
 | Language | Rust |
 | Created | 2026-01-14 |
-| Last push | 2026-12-22 (0 days ago) |
-| Analyzed README | 15,658 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-23 (0 days ago) |
+| Analyzed README | 15,949 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)** — Superseded by Ebony-Vinyl/dsh-our-free-model: covers 100% of capabilities (5/5).
+> ⚠️ **Superseded by [jlcodes99/cockpit-tools](https://github.com/jlcodes99/cockpit-tools)** — Superseded by jlcodes99/cockpit-tools: covers 100% of capabilities (5/5).
 
 ## What it solves
 
@@ -38,7 +38,7 @@
 
 ### Automatic failover
 
-> Closing is graceful unless Force close was explicitly selected in
+> to restore the window’s position and size.
 
 ### Multi-agent orchestration
 
@@ -76,7 +76,7 @@ Score **36/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 59.9 |
-| momentum | 3.0 |
+| momentum | 3.2 |
 | maintenance | 100.0 |
 | documentation | 36.0 |
 | accessibility | 72.0 |

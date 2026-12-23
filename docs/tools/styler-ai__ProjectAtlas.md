@@ -17,14 +17,12 @@
 | Health score | 55/100 |
 | Documentation | 52/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Rust |
 | Created | 2026-01-01 |
-| Last push | 2026-12-22 (0 days ago) |
+| Last push | 2026-12-23 (0 days ago) |
 | Analyzed README | 10,957 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [chen9965/shift](https://github.com/chen9965/shift)** — Superseded by chen9965/shift: covers 100% of capabilities (6/6).
 
 ## What it solves
 

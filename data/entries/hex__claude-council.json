@@ -6,7 +6,7 @@
   "url": "https://github.com/hex/claude-council",
   "description": "Claude Code plugin that asks several AI coding agents the same question and shows their answers side by side. Gemini, OpenAI, Grok, Perplexity, Kimi and any model OpenRouter routes to over API; codex, antigravity, grok, kimi and cursor CLIs on subscription auth; ollama locally. Codex specialists take coding tasks on their own branch (experimental).",
   "homepage": "",
-  "stars": 1002,
+  "stars": 1004,
   "forks": 114,
   "open_issues": 0,
   "language": "Shell",
@@ -31,27 +31,27 @@
     "tmux"
   ],
   "created_at": "2025-12-17T20:05:12Z",
-  "updated_at": "2026-12-21T22:09:53Z",
+  "updated_at": "2026-12-22T20:55:35Z",
   "pushed_at": "2026-12-10T15:59:20Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 369,
-  "days_since_push": 11,
+  "age_days": 370,
+  "days_since_push": 12,
   "health_score": 49,
   "health_components": {
     "popularity": 60.0,
-    "momentum": 1.7,
+    "momentum": 1.5,
     "maintenance": 92.0,
     "documentation": 51.0,
     "accessibility": 47.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 10,
+    "stars_gained": 9,
     "days_span": 5,
-    "stars_per_day": 2.0,
-    "lifetime_stars_per_day": 2.72,
+    "stars_per_day": 1.8,
+    "lifetime_stars_per_day": 2.71,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -157,7 +157,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:38:01+00:00",
+  "fetched_at": "2026-12-23T11:31:02+00:00",
   "categories": [
     "desktop-ui",
     "memory-sessions",
@@ -189,14 +189,14 @@
         "multi-agent-orchestration",
         "session-persistence"
       ],
-      "star_ratio": 68.556,
-      "momentum_ratio": 71.0,
+      "star_ratio": 68.597,
+      "momentum_ratio": 85.444,
       "setup_delta": 4,
       "dominance": 0.98,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "68.56x the stars (68,693 vs 1,002)",
-        "71.00x the star velocity (142.0/day vs 2.0/day)",
+        "68.60x the stars (68,871 vs 1,004)",
+        "85.44x the star velocity (153.8/day vs 1.8/day)",
         "slightly heavier setup (+4 friction, within tolerance)"
       ],
       "reasons_zh": [],

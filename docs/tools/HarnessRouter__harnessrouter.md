@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 4,788 |
-| Star velocity | 19.0/day (history basis, 5d span) |
+| Stars | 4,802 |
+| Star velocity | 20.4/day (history basis, 5d span) |
 | Health score | 60/100 |
 | Documentation | 64/100 |
 | Tier | 🔹 Notable |
@@ -21,12 +21,14 @@
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2026-08-09 |
-| Last push | 2026-12-22 (0 days ago) |
-| Analyzed README | 24,667 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-23 (0 days ago) |
+| Analyzed README | 24,856 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Model / provider routing
+
+> These credentials sign you into the Console.
 
 ### Multi-provider aggregation
 
@@ -38,7 +40,7 @@
 
 ### MCP support
 
-> , and you can tap an answer or reply in your own words.
+> u can tap an answer or reply in your own words.
 
 ### Self-hostable
 
@@ -82,7 +84,7 @@ Score **64/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 73.6 |
-| momentum | 15.8 |
+| momentum | 17.0 |
 | maintenance | 100.0 |
 | documentation | 64.0 |
 | accessibility | 43.0 |

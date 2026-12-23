@@ -6,8 +6,8 @@
   "url": "https://github.com/oil-oil/oil-ui",
   "description": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。",
   "homepage": "https://ui.oiloil.org",
-  "stars": 4788,
-  "forks": 283,
+  "stars": 4807,
+  "forks": 286,
   "open_issues": 4,
   "language": "Python",
   "license": "MIT",
@@ -27,33 +27,33 @@
     "ux-design"
   ],
   "created_at": "2026-09-30T03:55:35Z",
-  "updated_at": "2026-12-22T09:34:33Z",
-  "pushed_at": "2026-12-16T09:01:06Z",
+  "updated_at": "2026-12-23T10:38:58Z",
+  "pushed_at": "2026-12-22T15:58:07Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 83,
-  "days_since_push": 6,
+  "age_days": 84,
+  "days_since_push": 0,
   "health_score": 64,
   "health_components": {
     "popularity": 73.6,
-    "momentum": 16.8,
+    "momentum": 16.2,
     "maintenance": 100.0,
     "documentation": 51.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 101,
+    "stars_gained": 97,
     "days_span": 5,
-    "stars_per_day": 20.2,
-    "lifetime_stars_per_day": 57.69,
+    "stars_per_day": 19.4,
+    "lifetime_stars_per_day": 57.23,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "oil-oil/oil-ui",
-    "readme_chars": 18709,
+    "readme_chars": 19544,
     "capabilities": [
       "skills-plugins",
       "agent-runtime",
@@ -69,7 +69,7 @@
       "cross-agent-support": "Mentions Claude Code, Cline, Codex, Copilot"
     },
     "capability_hits": {
-      "skills-plugins": 2,
+      "skills-plugins": 3,
       "agent-runtime": 1,
       "self-hosted": 1,
       "gui-desktop": 1,
@@ -120,13 +120,13 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.604
+      "external_link_ratio": 1.535
     },
     "highlights": [
       "Agent & scenario guides: Claude Code · OpenAI Codex · SaaS Landing Pages · Dashboards & Workspaces · Interactive Walkthrough",
       "3-direction comparison (reproduces the hero above):",
-      "Fixing Generic \"AI Slop\" UI: Concrete subtraction checklist for removing eyebrow pills, 4px accent bars, nested card wrappers, and invented metrics.",
-      "Finish with a subtraction pass."
+      "Finish with a subtraction pass.",
+      "Fixing Generic \"AI Slop\" UI: Concrete subtraction checklist for removing eyebrow pills, 4px accent bars, nested card wrappers, and invented metrics."
     ],
     "summary_zh_native": "English · 中文 · 日本語 · 한국어 · Deutsch · Español",
     "highlights_zh": [
@@ -142,8 +142,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:37:19+00:00",
+  "fetched_at": "2026-12-23T11:30:19+00:00",
   "categories": [
+    "desktop-ui",
     "parallelism"
   ],
   "primary_category": "parallelism",
@@ -169,14 +170,14 @@
         "self-hosted",
         "skills-plugins"
       ],
-      "star_ratio": 11.27,
-      "momentum_ratio": 22.941,
+      "star_ratio": 11.336,
+      "momentum_ratio": 28.763,
       "setup_delta": 7,
       "dominance": 0.965,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "11.27x the stars (53,960 vs 4,788)",
-        "22.94x the star velocity (463.4/day vs 20.2/day)",
+        "11.34x the stars (54,493 vs 4,807)",
+        "28.76x the star velocity (558.0/day vs 19.4/day)",
         "slightly heavier setup (+7 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -206,7 +207,7 @@
           "usage-analytics"
         ],
         "incumbent_health": 64,
-        "challenger_health": 92,
+        "challenger_health": 93,
         "incumbent_setup_score": 16,
         "challenger_setup_score": 23
       }

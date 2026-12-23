@@ -6,8 +6,8 @@
   "url": "https://github.com/wangzan101/Mika",
   "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
   "homepage": "https://mikaphone.com",
-  "stars": 11993,
-  "forks": 2665,
+  "stars": 12054,
+  "forks": 2685,
   "open_issues": 38,
   "language": "Kotlin",
   "license": "Apache-2.0",
@@ -22,33 +22,33 @@
     "mobile-agent"
   ],
   "created_at": "2026-10-29T14:34:07Z",
-  "updated_at": "2026-12-22T11:22:39Z",
-  "pushed_at": "2026-12-22T11:28:03Z",
+  "updated_at": "2026-12-23T10:56:40Z",
+  "pushed_at": "2026-12-22T16:15:26Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 53,
+  "age_days": 54,
   "days_since_push": 0,
   "health_score": 76,
   "health_components": {
     "popularity": 81.6,
-    "momentum": 65.5,
+    "momentum": 64.3,
     "maintenance": 100.0,
     "documentation": 50.0,
     "accessibility": 80.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 393,
+    "stars_gained": 386,
     "days_span": 5,
-    "stars_per_day": 78.6,
-    "lifetime_stars_per_day": 226.28,
+    "stars_per_day": 77.2,
+    "lifetime_stars_per_day": 223.22,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "wangzan101/Mika",
-    "readme_chars": 23734,
+    "readme_chars": 23755,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -142,11 +142,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:37:11+00:00",
+  "fetched_at": "2026-12-23T11:30:10+00:00",
   "categories": [
-    "billing-2",
-    "mobile",
-    "security"
+    "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {

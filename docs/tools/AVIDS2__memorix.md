@@ -2,7 +2,7 @@
 
 # AVIDS2/memorix
 
-> One Git-anchored, evidence-backed memory layer shared across Claude Code, Codex, CodeBuddy Code, Cursor, Windsurf, Copilot, Gemini CLI, OpenCode, Grok Build, OpenClaw, Hermes Agent, Oh-my-Pi, Pi, Kiro, Antigravity, Trae, DeepSeek Harness,…
+> Save a decision in Claude Code.
 
 [Repository](https://github.com/AVIDS2/memorix) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,57 +12,45 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,004 |
-| Star velocity | 2.0/day (history basis, 5d span) |
+| Stars | 1,008 |
+| Star velocity | 2.2/day (history basis, 5d span) |
 | Health score | 53/100 |
-| Documentation | 78/100 |
+| Documentation | 76/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-02-14 |
-| Last push | 2026-12-19 (2 days ago) |
-| Analyzed README | 36,659 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-23 (0 days ago) |
+| Analyzed README | 26,994 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (8/8).
+> ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (5/5).
 
 ## What it solves
 
-### Multi-agent orchestration
-
-> to --mode micro (8 tools) to keep agent tool schemas tiny.
-
-### Workspace isolation
-
-> Repeat runs skip unchanged files and never delete your hand-written notes.
-
 ### Memory & context
 
-> under your Git project — never trapped inside a single chat window or vendor silo.
-
-### Skills & plugins
-
-> nfig or sandbox settings.
+> retrieval on this fixture.
 
 ### Agent runtime
 
-> media, and session workflows.
+> MCP ecosystem and pioneering memory systems including mcp-memory-service, MemCP, claude-mem, Mem0, Zep/Graphiti, Letta, OpenViking, and Basic Memory.
 
 ### MCP support
 
-> ss Claude Code, Codex, CodeBuddy Code, Cursor, Windsurf, Copilot, Gemini CLI, OpenCode, Grok Build, OpenClaw, Hermes Agent, Oh-my-Pi, Pi, Kiro, Antigravity, Trae, DeepSeek Harness, WorkBuddy, and any MCP client.
+> Git identifies the project.
 
 ### GUI / desktop app
 
-> e Code entries, include "alwaysLoad": true so tools load in print mode (memorix doctor agents --agent claude checks and repairs this automatically).
+> ame key and the new value.
 
 ### Cross-agent support
 
-> Mentions Claude Code, Codex, Copilot, Cursor
+> Mentions Claude Code, Cline, Codex, Copilot
 
 ## Setup reality check
 
-- **Difficulty:** 🔴 Involved (friction score 73/100)
+- **Difficulty:** 🔴 Involved (friction score 66/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `npm install -g memorix`
@@ -71,13 +59,13 @@
 
 **Signals that add work:** docker compose up, git clone (build from source), npm install/build
 
-**Configuration required:** environment variables, config.json/yaml/toml, config file, database dependency, database migration
+**Configuration required:** environment variables, config file, config.json/yaml/toml, config file, database dependency, database migration
 
-*Involved setup. install via global npm install; needs docker compose up, git clone (build from source); configure environment variables, config.json/yaml/toml*
+*Involved setup. install via global npm install; needs docker compose up, git clone (build from source); configure environment variables, config file; GUI application*
 
 ## Documentation quality
 
-Score **78/100**, based on these detected signals:
+Score **76/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -98,11 +86,11 @@ Score **78/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 60.0 |
-| momentum | 1.7 |
+| popularity | 60.1 |
+| momentum | 1.8 |
 | maintenance | 100.0 |
-| documentation | 78.0 |
-| accessibility | 27.0 |
+| documentation | 76.0 |
+| accessibility | 34.0 |
 
 ---
 

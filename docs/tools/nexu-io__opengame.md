@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 7,446 |
-| Star velocity | 70.6/day (history basis, 5d span) |
+| Stars | 7,514 |
+| Star velocity | 67.0/day (history basis, 5d span) |
 | Health score | 75/100 |
 | Documentation | 64/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-11-25 |
-| Last push | 2026-12-22 (0 days ago) |
-| Analyzed README | 49,630 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-23 (0 days ago) |
+| Analyzed README | 50,177 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -36,15 +36,15 @@
 
 ### Agent runtime
 
-> key setup required — open **https://apps.open-design.ai** to create, remix, playtest, and publish games and media directly with the hosted **Super Agent** in your browser.
+> API-key setup required — open **OpenDesign Game Studio** to create, remix, playtest, and publish games and media directly with the hosted **Super Agent** in your browser.
 
 ### MCP support
 
-> The First Super Game Agent — Ship Your First $100K Game
+> d ship 3D mini-games or playable ads in your browser.
 
 ### Self-hostable
 
-> /apps.open-design.ai** to create, remix, playtest, and publish games and media directly with the hosted **Super Agent** in your browser.
+> enDesign Game Studio** to create, remix, playtest, and publish games and media directly with the hosted **Super Agent** in your browser.
 
 ### GUI / desktop app
 
@@ -87,8 +87,8 @@ Score **64/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 77.4 |
-| momentum | 58.8 |
+| popularity | 77.5 |
+| momentum | 55.8 |
 | maintenance | 100.0 |
 | documentation | 64.0 |
 | accessibility | 77.0 |

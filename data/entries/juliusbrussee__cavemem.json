@@ -6,9 +6,9 @@
   "url": "https://github.com/JuliusBrussee/cavemem",
   "description": "Frozen — cross-agent persistent memory for coding assistants. Still works; the compressed-memory core now ships inside JuliusBrussee/caveman.",
   "homepage": "https://caveman.so/",
-  "stars": 679,
+  "stars": 680,
   "forks": 57,
-  "open_issues": 12,
+  "open_issues": 13,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -22,27 +22,27 @@
     "rag-chatbot"
   ],
   "created_at": "2026-04-18T00:21:39Z",
-  "updated_at": "2026-12-17T10:14:36Z",
+  "updated_at": "2026-12-22T13:32:16Z",
   "pushed_at": "2026-11-17T21:48:00Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 248,
-  "days_since_push": 34,
+  "age_days": 249,
+  "days_since_push": 35,
   "health_score": 50,
   "health_components": {
-    "popularity": 56.6,
-    "momentum": 0.0,
+    "popularity": 56.7,
+    "momentum": 0.2,
     "maintenance": 78.0,
     "documentation": 43.0,
     "accessibility": 99.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 2.74,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 2.73,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -142,7 +142,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:38:08+00:00",
+  "fetched_at": "2026-12-23T11:31:10+00:00",
   "categories": [
     "memory-sessions"
   ],

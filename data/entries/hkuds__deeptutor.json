@@ -6,9 +6,9 @@
   "url": "https://github.com/HKUDS/DeepTutor",
   "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info",
   "homepage": "http://arxiv.org/abs/2604.26962",
-  "stars": 68693,
-  "forks": 8330,
-  "open_issues": 557,
+  "stars": 68871,
+  "forks": 8350,
+  "open_issues": 554,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -23,16 +23,16 @@
     "rag"
   ],
   "created_at": "2025-12-28T15:35:54Z",
-  "updated_at": "2026-12-22T11:28:55Z",
-  "pushed_at": "2026-12-22T11:21:44Z",
+  "updated_at": "2026-12-23T11:19:33Z",
+  "pushed_at": "2026-12-23T10:37:27Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 358,
+  "age_days": 359,
   "days_since_push": 0,
   "health_score": 89,
   "health_components": {
-    "popularity": 96.7,
+    "popularity": 96.8,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 81.0,
@@ -40,10 +40,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 710,
+    "stars_gained": 769,
     "days_span": 5,
-    "stars_per_day": 142.0,
-    "lifetime_stars_per_day": 191.88,
+    "stars_per_day": 153.8,
+    "lifetime_stars_per_day": 191.84,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -190,11 +190,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:37:31+00:00",
+  "fetched_at": "2026-12-23T11:30:31+00:00",
   "categories": [
-    "analytics",
     "memory-sessions",
-    "parallelism"
+    "parallelism",
+    "security"
   ],
   "primary_category": "memory-sessions",
   "lifecycle": {

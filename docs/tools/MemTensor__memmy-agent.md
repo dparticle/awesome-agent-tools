@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,415 |
-| Star velocity | 1.4/day (history basis, 5d span) |
-| Health score | 57/100 |
+| Stars | 2,416 |
+| Star velocity | 0.8/day (history basis, 5d span) |
+| Health score | 56/100 |
 | Documentation | 65/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-07-16 |
-| Last push | 2026-12-22 (0 days ago) |
-| Analyzed README | 10,163 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-23 (0 days ago) |
+| Analyzed README | 10,164 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory)** — Superseded by akitaonrails/ai-memory: covers 100% of capabilities (7/7).
 
@@ -88,7 +88,7 @@ Score **65/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 67.7 |
-| momentum | 1.2 |
+| momentum | 0.7 |
 | maintenance | 100.0 |
 | documentation | 65.0 |
 | accessibility | 58.0 |

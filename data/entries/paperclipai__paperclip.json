@@ -6,9 +6,9 @@
   "url": "https://github.com/paperclipai/paperclip",
   "description": "The open-source app everyone uses to manage agents at work",
   "homepage": "https://paperclip.ing",
-  "stars": 123654,
-  "forks": 20649,
-  "open_issues": 6966,
+  "stars": 123855,
+  "forks": 20684,
+  "open_issues": 7007,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "workflow-automation"
   ],
   "created_at": "2026-03-02T15:01:51Z",
-  "updated_at": "2026-12-22T11:33:39Z",
-  "pushed_at": "2026-12-22T11:33:46Z",
+  "updated_at": "2026-12-23T11:27:50Z",
+  "pushed_at": "2026-12-23T11:24:51Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 294,
+  "age_days": 295,
   "days_since_push": 0,
   "health_score": 89,
   "health_components": {
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1093,
+    "stars_gained": 1064,
     "days_span": 5,
-    "stars_per_day": 218.6,
-    "lifetime_stars_per_day": 420.59,
+    "stars_per_day": 212.8,
+    "lifetime_stars_per_day": 419.85,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -193,11 +193,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:37:24+00:00",
+  "fetched_at": "2026-12-23T11:30:24+00:00",
   "categories": [
     "memory-sessions",
     "mobile",
-    "parallelism"
+    "security"
   ],
   "primary_category": "mobile",
   "lifecycle": {

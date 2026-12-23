@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 3,000 |
-| Star velocity | 27.0/day (lifetime basis, 111d span) |
+| Stars | 3,019 |
+| Star velocity | 27.0/day (lifetime basis, 112d span) |
 | Health score | 62/100 |
 | Documentation | 66/100 |
 | Tier | ✅ Recommended |
@@ -21,10 +21,10 @@
 | License | MIT |
 | Language | Python |
 | Created | 2026-09-01 |
-| Last push | 2026-12-16 (5 days ago) |
+| Last push | 2026-12-16 (6 days ago) |
 | Analyzed README | 35,061 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (6/6).
+> ⚠️ **Superseded by [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** — Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (6/6).
 
 ## What it solves
 
@@ -83,7 +83,7 @@ Score **66/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 69.5 |
+| popularity | 69.6 |
 | momentum | 22.5 |
 | maintenance | 100.0 |
 | documentation | 66.0 |

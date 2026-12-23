@@ -8,7 +8,7 @@
   "homepage": "https://parallelcode.app",
   "stars": 1140,
   "forks": 156,
-  "open_issues": 54,
+  "open_issues": 56,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -24,12 +24,12 @@
     "terminal"
   ],
   "created_at": "2026-02-18T09:53:27Z",
-  "updated_at": "2026-12-22T01:45:54Z",
-  "pushed_at": "2026-12-22T09:34:16Z",
+  "updated_at": "2026-12-23T08:59:11Z",
+  "pushed_at": "2026-12-23T11:10:27Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 307,
+  "age_days": 308,
   "days_since_push": 0,
   "health_score": 57,
   "health_components": {
@@ -44,13 +44,13 @@
     "stars_gained": 13,
     "days_span": 5,
     "stars_per_day": 2.6,
-    "lifetime_stars_per_day": 3.71,
+    "lifetime_stars_per_day": 3.7,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "johannesjo/parallel-code",
-    "readme_chars": 9185,
+    "readme_chars": 9368,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -61,11 +61,11 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "remote-control": "",
-      "mobile-access": "run and to the models you choose in Settings.",
+      "remote-control": "own: your code goes only to the agent CLIs you run and to the models you choose in Settings.",
+      "mobile-access": "**Keyboard-first** — every action has a shortcut or runs by name from the command palette.",
       "worktree-isolation": "tigravity CLI side by side, each in its own git worktree.",
       "agent-runtime": "l, or read the shortcut list.",
-      "gui-desktop": "s that keep working in the cloud while your laptop is off.",
+      "gui-desktop": "▶ Watch the showcase (MP4) More videos on YouTube: Let your AI agent fix its own failing CI ## Getting started 1.",
       "notifications": "r-project Docker sandboxes (not for Antigravity), direct mode without a worktree, folders without git, and importing existing worktrees",
       "cross-agent-support": "Mentions Claude Code, Codex, Copilot, OpenCode"
     },
@@ -133,11 +133,11 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.306
+      "external_link_ratio": 1.281
     },
     "highlights": [
       "Mix the agents you already use — Claude Code, Codex CLI, OpenCode, Copilot CLI, Antigravity CLI, or any other terminal agent, side by side on one board.",
-      "Customization — Focus, Tiles and Board layouts, configurable shortcuts, custom agents, and 16 themes",
+      "Customization — Focus, Tiles and Board layouts, configurable shortcuts, custom agents, and 20 themes",
       "Running code — shell terminals per task, a browser preview of your local app, per-project Docker sandboxes (not for Antigravity), direct mode without a worktree, folders without git, and im…",
       "Phone — a phone UI in any mobile browser, an Android app, and notifications when a task needs you."
     ],
@@ -150,8 +150,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-22T11:37:59+00:00",
+  "fetched_at": "2026-12-23T11:30:59+00:00",
   "categories": [
+    "desktop-ui",
     "mobile"
   ],
   "primary_category": "mobile",
@@ -179,14 +180,14 @@
         "remote-control",
         "worktree-isolation"
       ],
-      "star_ratio": 2.433,
-      "momentum_ratio": 4.0,
+      "star_ratio": 2.439,
+      "momentum_ratio": 3.462,
       "setup_delta": -15,
-      "dominance": 0.925,
+      "dominance": 0.907,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "2.43x the stars (2,774 vs 1,140)",
-        "4.00x the star velocity (10.4/day vs 2.6/day)",
+        "2.44x the stars (2,781 vs 1,140)",
+        "3.46x the star velocity (9.0/day vs 2.6/day)",
         "no harder to set up (9 vs 24 friction)"
       ],
       "reasons_zh": [],
@@ -215,7 +216,7 @@
           "worktree-isolation"
         ],
         "incumbent_health": 57,
-        "challenger_health": 63,
+        "challenger_health": 62,
         "incumbent_setup_score": 24,
         "challenger_setup_score": 9
       }

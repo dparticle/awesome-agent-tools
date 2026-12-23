@@ -2,7 +2,7 @@
 
 # Xpropel/Pi-Remote
 
-> Pi-Remote attaches to a running pi session through pi's official extension API.
+> Using Pi on your own devices?
 
 [Repository](https://github.com/Xpropel/Pi-Remote) · [Back to index](../../README.md) · Category: **None**
 
@@ -13,18 +13,22 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 343 |
-| Star velocity | 0.4/day (history basis, 5d span) |
-| Health score | 56/100 |
-| Documentation | 69/100 |
+| Star velocity | 0.2/day (history basis, 5d span) |
+| Health score | 54/100 |
+| Documentation | 74/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-10-28 |
-| Last push | 2026-12-22 (0 days ago) |
-| Analyzed README | 18,698 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-23 (0 days ago) |
+| Analyzed README | 50,469 chars from `raw:HEAD/README.md` |
 
 ## What it solves
+
+### Multi-account switching
+
+> e File Export & Keyboard Polish — Export remote files through the native iOS share sheet, plus WKWebView keyboard focus/resume polish and full iOS Safari PWA support.
 
 ### Remote control
 
@@ -42,13 +46,15 @@
 
 > load) with 0600 masked key storage and pure in-memory audio forwarding.
 
+### Session persistence
+
 ### Agent runtime
 
 > pect referenced files, answer model questions, switch models, run commands, and launch sessions across multiple machines.
 
 ### Security & isolation
 
-> ll referenced files (≤ 512 KB) are pre-uploaded asynchronously to a pure in-memory 5-minute TTL cache on the relay (never written to disk, automatically invalidated after write/edit, and disabled for E2EE rooms).
+> l random domains, and LAN IPs).
 
 ### Self-hostable
 
@@ -68,7 +74,7 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 12/100)
+- **Difficulty:** 🟢 Easy (friction score 30/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `npm install`
@@ -77,13 +83,13 @@
 
 **Signals that add work:** npm install/build
 
-**Configuration required:** server/reverse-proxy setup, process manager
+**Configuration required:** environment variables, API key configuration, .env file, config.json/yaml/toml, sign-in required, database migration, server/reverse-proxy setup, process manager
 
-*Turnkey. install via npx one-liner, global npm install; needs npm install/build; configure server/reverse-proxy setup, process manager; one-click setup*
+*Easy. install via npx one-liner, global npm install; needs npm install/build; configure environment variables, API key configuration; one-click setup*
 
 ## Documentation quality
 
-Score **69/100**, based on these detected signals:
+Score **74/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -96,16 +102,17 @@ Score **69/100**, based on these detected signals:
 - mentions licensing
 - has a Chinese translation
 - explains architecture
+- long, detailed README
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
 | popularity | 50.7 |
-| momentum | 0.3 |
+| momentum | 0.2 |
 | maintenance | 100.0 |
-| documentation | 69.0 |
-| accessibility | 88.0 |
+| documentation | 74.0 |
+| accessibility | 70.0 |
 
 ---
 
