@@ -6,9 +6,9 @@
   "url": "https://github.com/nexu-io/open-design",
   "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
   "homepage": "https://open-design.ai",
-  "stars": 113181,
-  "forks": 12663,
-  "open_issues": 1639,
+  "stars": 113360,
+  "forks": 12680,
+  "open_issues": 1640,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,33 +34,33 @@
     "vibe-coding"
   ],
   "created_at": "2026-04-28T04:25:20Z",
-  "updated_at": "2026-12-23T11:16:26Z",
-  "pushed_at": "2026-12-23T11:16:53Z",
+  "updated_at": "2026-12-24T11:27:12Z",
+  "pushed_at": "2026-12-24T11:16:43Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 239,
+  "age_days": 240,
   "days_since_push": 0,
-  "health_score": 92,
+  "health_score": 95,
   "health_components": {
     "popularity": 100.0,
-    "momentum": 84.8,
+    "momentum": 99.7,
     "maintenance": 100.0,
     "documentation": 92.0,
     "accessibility": 71.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 509,
+    "stars_gained": 598,
     "days_span": 5,
-    "stars_per_day": 101.8,
-    "lifetime_stars_per_day": 473.56,
+    "stars_per_day": 119.6,
+    "lifetime_stars_per_day": 472.33,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "nexu-io/open-design",
-    "readme_chars": 55723,
+    "readme_chars": 55705,
     "capabilities": [
       "mobile-access",
       "model-routing",
@@ -185,10 +185,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:30:25+00:00",
+  "fetched_at": "2026-12-24T11:30:19+00:00",
   "categories": [
     "desktop-ui",
-    "parallelism",
+    "memory-sessions",
     "self-hosting-gateways"
   ],
   "primary_category": "self-hosting-gateways",

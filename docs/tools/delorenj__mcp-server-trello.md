@@ -17,14 +17,12 @@
 | Health score | 51/100 |
 | Documentation | 64/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2025-01-03 |
-| Last push | 2026-12-15 (8 days ago) |
+| Last push | 2026-12-15 (9 days ago) |
 | Analyzed README | 27,969 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** — Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (5/5).
 
 ## What it solves
 

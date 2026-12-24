@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 426 |
+| Stars | 427 |
 | Star velocity | 0.4/day (history basis, 5d span) |
 | Health score | 53/100 |
 | Documentation | 74/100 |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | Java |
 | Created | 2016-10-13 |
-| Last push | 2026-12-23 (0 days ago) |
-| Analyzed README | 32,056 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-24 (0 days ago) |
+| Analyzed README | 34,105 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -42,7 +42,7 @@
 
 ### Session persistence
 
-> es can need sign-off per phase or per task.
+> sign-off per phase or per task.
 
 ### Memory & context
 

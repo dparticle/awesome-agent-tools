@@ -6,7 +6,7 @@
   "url": "https://github.com/zhnt/loushang",
   "description": "AI-native agent harness for coding workflows by python: multi-model LLM orchestration, stateful sessions, tool governance,   traceable delivery, and provider routing for GPT, Claude, DeepSeek, Qwen, Kimi, GLM, and MiniMax.",
   "homepage": "",
-  "stars": 2111,
+  "stars": 2112,
   "forks": 330,
   "open_issues": 46,
   "language": "Python",
@@ -34,27 +34,27 @@
     "workflow"
   ],
   "created_at": "2026-05-29T17:25:11Z",
-  "updated_at": "2026-12-15T23:32:11Z",
-  "pushed_at": "2026-12-23T10:13:43Z",
+  "updated_at": "2026-12-24T10:49:41Z",
+  "pushed_at": "2026-12-24T11:11:32Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 207,
+  "age_days": 208,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
     "popularity": 66.5,
-    "momentum": 0.0,
+    "momentum": 0.2,
     "maintenance": 100.0,
     "documentation": 47.0,
     "accessibility": 54.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 10.2,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 10.15,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -139,7 +139,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:30:48+00:00",
+  "fetched_at": "2026-12-24T11:30:41+00:00",
   "categories": [
     "memory-sessions"
   ],

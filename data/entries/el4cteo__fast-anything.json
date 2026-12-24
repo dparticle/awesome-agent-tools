@@ -6,9 +6,9 @@
   "url": "https://github.com/EL4CTEO/fast-anything",
   "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
   "homepage": "https://fastanything.com",
-  "stars": 8192,
-  "forks": 660,
-  "open_issues": 7,
+  "stars": 8217,
+  "forks": 661,
+  "open_issues": 3,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -34,65 +34,67 @@
     "typescript"
   ],
   "created_at": "2026-11-21T14:40:27Z",
-  "updated_at": "2026-12-23T10:35:13Z",
-  "pushed_at": "2026-12-22T19:44:31Z",
+  "updated_at": "2026-12-24T11:10:20Z",
+  "pushed_at": "2026-12-24T11:19:39Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 31,
+  "age_days": 32,
   "days_since_push": 0,
   "health_score": 71,
   "health_components": {
     "popularity": 78.3,
-    "momentum": 59.3,
+    "momentum": 50.2,
     "maintenance": 100.0,
-    "documentation": 49.0,
-    "accessibility": 61.0
+    "documentation": 50.0,
+    "accessibility": 75.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 356,
+    "stars_gained": 301,
     "days_span": 5,
-    "stars_per_day": 71.2,
-    "lifetime_stars_per_day": 264.26,
+    "stars_per_day": 60.2,
+    "lifetime_stars_per_day": 256.78,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "EL4CTEO/fast-anything",
-    "readme_chars": 4665,
+    "readme_chars": 5500,
     "capabilities": [
       "agent-runtime",
       "mcp-support"
     ],
     "capability_evidence": {
-      "agent-runtime": "Anything the command that feels slow.",
-      "mcp-support": ""
+      "agent-runtime": "un, tries a change in a private copy and shows you the diff, the time saved and the memory cost.",
+      "mcp-support": "ff, the time saved and the memory cost."
     },
     "capability_hits": {
-      "agent-runtime": 1,
-      "mcp-support": 1
+      "agent-runtime": 2,
+      "mcp-support": 2
     },
     "friction": {
-      "level": "moderate",
-      "score": 39,
+      "level": "low",
+      "score": 25,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
-      "easy_signals": [],
+      "easy_signals": [
+        "cargo install",
+        "global npm install"
+      ],
       "hard_signals": [
+        "git clone (build from source)",
         "npm install/build"
       ],
       "config_signals": [],
       "friendliness_signals": [],
       "platforms": [
-        "macOS",
-        "Windows",
         "Linux"
       ],
-      "note_en": "Some setup. needs npm install/build",
-      "note_zh": "需要一些配置。需要 npm install/build"
+      "note_en": "Easy. install via cargo install, global npm install; needs git clone (build from source), npm install/build",
+      "note_zh": "较易上手。可通过 cargo install、global npm install 安装；需要 git clone (build from source)、npm install/build"
     },
-    "doc_score": 49,
+    "doc_score": 50,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -105,15 +107,15 @@
       "reports benchmarks"
     ],
     "agents": [],
-    "summary_en": "Give Fast Anything the command that feels slow.",
+    "summary_en": "Give Fast Anything a command that feels slow.",
     "summary_zh": "",
-    "install_hint": "npm i -g @el4cteo/fast-anything",
+    "install_hint": "npm install -g @el4cteo/fast-anything",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.0
+      "external_link_ratio": 0.182
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -125,7 +127,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:30:13+00:00",
+  "fetched_at": "2026-12-24T11:30:09+00:00",
   "categories": [
     "desktop-ui"
   ],

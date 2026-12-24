@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 215,
-  "days_since_push": 146,
+  "age_days": 216,
+  "days_since_push": 147,
   "health_score": 41,
   "health_components": {
     "popularity": 52.9,
@@ -31,9 +31,9 @@
   "tier": "watchlist",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 37,
+    "days_span": 38,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 2.06,
+    "lifetime_stars_per_day": 2.05,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -124,17 +124,78 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:31:22+00:00",
+  "fetched_at": "2026-12-24T11:31:10+00:00",
   "categories": [
-    "memory-sessions",
-    "parallelism"
+    "parallelism",
+    "self-hosting-gateways"
   ],
-  "primary_category": "memory-sessions",
+  "primary_category": "self-hosting-gateways",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "autoloops/greplica",
+      "challenger": "cheaper-inference/omniroute",
+      "incumbent_name": "Autoloops/greplica",
+      "challenger_name": "cheaper-inference/OmniRoute",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "memory-context",
+        "self-hosted",
+        "skills-plugins"
+      ],
+      "star_ratio": 217.253,
+      "momentum_ratio": 4364.0,
+      "setup_delta": -5,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "217.25x the stars (96,026 vs 442)",
+        "4364.00x the star velocity (218.2/day vs 0.0/day)",
+        "no harder to set up (32 vs 37 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "memory-context",
+          "self-hosted",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 41,
+        "challenger_health": 94,
+        "incumbent_setup_score": 37,
+        "challenger_setup_score": 32
+      }
+    }
   }
 }

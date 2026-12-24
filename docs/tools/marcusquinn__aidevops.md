@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Shell |
 | Created | 2025-11-09 |
-| Last push | 2026-12-23 (0 days ago) |
+| Last push | 2026-12-24 (0 days ago) |
 | Analyzed README | 54,844 chars from `raw:HEAD/README.md` |
 
 ## What it solves

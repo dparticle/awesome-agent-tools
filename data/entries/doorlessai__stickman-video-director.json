@@ -6,9 +6,9 @@
   "url": "https://github.com/doorlessai/stickman-video-director",
   "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
   "homepage": "https://doorlessai.github.io/stickman-video-director/",
-  "stars": 13301,
-  "forks": 2197,
-  "open_issues": 5,
+  "stars": 13469,
+  "forks": 2216,
+  "open_issues": 0,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -34,16 +34,16 @@
     "youtube-shorts"
   ],
   "created_at": "2026-08-03T07:44:33Z",
-  "updated_at": "2026-12-23T11:22:58Z",
-  "pushed_at": "2026-12-21T10:01:56Z",
+  "updated_at": "2026-12-24T11:26:25Z",
+  "pushed_at": "2026-12-24T03:15:29Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 142,
-  "days_since_push": 2,
+  "age_days": 143,
+  "days_since_push": 0,
   "health_score": 88,
   "health_components": {
-    "popularity": 82.5,
+    "popularity": 82.6,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 73.0,
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 879,
+    "stars_gained": 846,
     "days_span": 5,
-    "stars_per_day": 175.8,
-    "lifetime_stars_per_day": 93.67,
+    "stars_per_day": 169.2,
+    "lifetime_stars_per_day": 94.19,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -147,10 +147,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:30:09+00:00",
+  "fetched_at": "2026-12-24T11:30:06+00:00",
   "categories": [
-    "billing-2",
-    "self-hosting-gateways"
+    "billing-2"
   ],
   "primary_category": "billing-2",
   "lifecycle": {

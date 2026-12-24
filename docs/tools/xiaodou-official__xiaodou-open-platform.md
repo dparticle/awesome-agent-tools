@@ -13,16 +13,16 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 737 |
-| Star velocity | 9.1/day (history basis, 44d span) |
-| Health score | 56/100 |
+| Star velocity | 0.0/day (history basis, 5d span) |
+| Health score | 54/100 |
 | Documentation | 59/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | NOASSERTION |
 | Language | n/a |
 | Created | 2026-09-27 |
-| Last push | 2026-12-18 (5 days ago) |
-| Analyzed README | 19,549 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-23 (0 days ago) |
+| Analyzed README | 19,546 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -48,7 +48,7 @@
 
 ### Agent runtime
 
-> 案 0 开户费、保证金 50 起（支付宝 ¥50、微信 ¥168；开通后 48 小时内 0 保证金即可售卖）；A 方案（新渠道直收） 收取一次性服务开通费 ¥475（支付宝）/ ¥950（微信）（原价 ¥500 / ¥1,000），其费率与适用范围以商户门户开通页签署页回显为准。
+> 已全面停收保证金，2026-12 起；商户开通收款不再有保证金要求，此前已缴纳的保证金可联系平台按规则退还）；A 方案（新渠道直收） 收取一次性服务开通费 ¥475（支付宝）/ ¥950（微信）（原价 ¥500 / ¥1,000），其费率与适用范围以商户门户开通页签署页回显为准。
 
 ### Security & isolation
 
@@ -87,7 +87,7 @@ Score **59/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 57.3 |
-| momentum | 7.5 |
+| momentum | 0.0 |
 | maintenance | 100.0 |
 | documentation | 59.0 |
 | accessibility | 70.0 |

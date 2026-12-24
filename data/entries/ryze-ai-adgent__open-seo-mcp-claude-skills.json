@@ -6,7 +6,7 @@
   "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
   "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
   "homepage": "https://www.get-ryze.ai/how-to-connect-claude-to-google-meta-ads-mcp",
-  "stars": 13106,
+  "stars": 13127,
   "forks": 433,
   "open_issues": 5,
   "language": "Shell",
@@ -34,27 +34,27 @@
     "seo-mcp-server"
   ],
   "created_at": "2026-08-29T23:37:01Z",
-  "updated_at": "2026-12-23T11:19:50Z",
+  "updated_at": "2026-12-24T11:08:48Z",
   "pushed_at": "2026-12-03T00:16:30Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 115,
-  "days_since_push": 20,
-  "health_score": 78,
+  "age_days": 116,
+  "days_since_push": 21,
+  "health_score": 69,
   "health_components": {
-    "popularity": 82.3,
-    "momentum": 98.5,
+    "popularity": 82.4,
+    "momentum": 60.8,
     "maintenance": 92.0,
     "documentation": 42.0,
     "accessibility": 50.0
   },
-  "tier": "flagship",
+  "tier": "recommended",
   "momentum": {
-    "stars_gained": 591,
+    "stars_gained": 365,
     "days_span": 5,
-    "stars_per_day": 118.2,
-    "lifetime_stars_per_day": 113.97,
+    "stars_per_day": 73.0,
+    "lifetime_stars_per_day": 113.16,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -138,76 +138,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:30:09+00:00",
+  "fetched_at": "2026-12-24T11:30:06+00:00",
   "categories": [
     "failover",
-    "self-hosting-gateways"
+    "security"
   ],
-  "primary_category": "self-hosting-gateways",
+  "primary_category": "security",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "affaan-m/ECC",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "ryze-ai-adgent/open-seo-mcp-claude-skills",
-      "challenger": "affaan-m/ecc",
-      "incumbent_name": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
-      "challenger_name": "affaan-m/ECC",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "cross-agent-support",
-        "mcp-support",
-        "model-routing",
-        "security-isolation",
-        "skills-plugins"
-      ],
-      "star_ratio": 24.962,
-      "momentum_ratio": 4.479,
-      "setup_delta": 7,
-      "dominance": 0.951,
-      "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "24.96x the stars (327,155 vs 13,106)",
-        "4.48x the star velocity (529.4/day vs 118.2/day)",
-        "slightly heavier setup (+7 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "cross-agent-support",
-          "mcp-support",
-          "model-routing",
-          "security-isolation",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "parallel-execution",
-          "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 78,
-        "challenger_health": 89,
-        "incumbent_setup_score": 50,
-        "challenger_setup_score": 57
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

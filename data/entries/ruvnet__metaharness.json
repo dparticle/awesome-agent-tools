@@ -6,9 +6,9 @@
   "url": "https://github.com/ruvnet/metaharness",
   "description": "🛠️ The meta-harness for AI agents — scaffold your own focused, branded agent harness with its own npx CLI, MCP server, memory, learning loop, and witness-signed releases. Works with Claude Code, Codex, pi.dev, Hermes, OpenClaw, and RVM (hardware-isolated sandbox).",
   "homepage": "https://ruv.io",
-  "stars": 792,
-  "forks": 105,
-  "open_issues": 255,
+  "stars": 793,
+  "forks": 104,
+  "open_issues": 257,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "sandboxing"
   ],
   "created_at": "2026-06-13T18:29:11Z",
-  "updated_at": "2026-12-22T19:36:56Z",
-  "pushed_at": "2026-12-23T09:23:45Z",
+  "updated_at": "2026-12-24T08:33:15Z",
+  "pushed_at": "2026-12-24T09:42:30Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 192,
+  "age_days": 193,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
@@ -54,7 +54,7 @@
     "stars_gained": 8,
     "days_span": 5,
     "stars_per_day": 1.6,
-    "lifetime_stars_per_day": 4.12,
+    "lifetime_stars_per_day": 4.11,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -160,24 +160,24 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:31:07+00:00",
+  "fetched_at": "2026-12-24T11:30:57+00:00",
   "categories": [
     "desktop-ui",
-    "parallelism",
-    "self-hosting-gateways"
+    "memory-sessions",
+    "parallelism"
   ],
-  "primary_category": "self-hosting-gateways",
+  "primary_category": "memory-sessions",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (6/6).",
-    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (6/6)。",
-    "superseded_by": "affaan-m/ECC",
+    "note_en": "Superseded by huytieu/COG-second-brain: covers 100% of capabilities (6/6).",
+    "note_zh": "已被 huytieu/COG-second-brain 取代：covers 100% of capabilities (6/6)。",
+    "superseded_by": "huytieu/COG-second-brain",
     "challenger": "",
     "supersede": {
       "incumbent": "ruvnet/metaharness",
-      "challenger": "affaan-m/ecc",
+      "challenger": "huytieu/cog-second-brain",
       "incumbent_name": "ruvnet/metaharness",
-      "challenger_name": "affaan-m/ECC",
+      "challenger_name": "huytieu/COG-second-brain",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -190,15 +190,15 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 413.074,
-      "momentum_ratio": 330.875,
-      "setup_delta": -1,
-      "dominance": 1.0,
+      "star_ratio": 2.035,
+      "momentum_ratio": 2.25,
+      "setup_delta": -15,
+      "dominance": 0.812,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "413.07x the stars (327,155 vs 792)",
-        "330.87x the star velocity (529.4/day vs 1.6/day)",
-        "no harder to set up (57 vs 58 friction)"
+        "2.04x the stars (1,614 vs 793)",
+        "2.25x the star velocity (3.6/day vs 1.6/day)",
+        "no harder to set up (43 vs 58 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -212,26 +212,19 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "api-gateway",
-          "auto-failover",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
           "model-routing",
           "multi-agent-orchestration",
-          "notifications",
-          "parallel-execution",
-          "security-isolation",
-          "self-hosted",
-          "session-persistence",
           "skills-plugins",
-          "worktree-isolation"
+          "team-collaboration"
         ],
         "incumbent_health": 53,
-        "challenger_health": 89,
+        "challenger_health": 57,
         "incumbent_setup_score": 58,
-        "challenger_setup_score": 57
+        "challenger_setup_score": 43
       }
     }
   }

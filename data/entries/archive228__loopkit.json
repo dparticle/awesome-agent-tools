@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 176,
-  "days_since_push": 161,
+  "age_days": 177,
+  "days_since_push": 162,
   "health_score": 45,
   "health_components": {
     "popularity": 57.6,
@@ -31,9 +31,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 15,
+    "days_span": 16,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 4.31,
+    "lifetime_stars_per_day": 4.29,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -115,9 +115,9 @@
     },
     "highlights": [
       "A wrapper CLI. No daemon, no server, no runtime state. run.sh is 8 lines.",
-      "planner-spec-expand — 1–4 sentence brief → full ambitious spec with design language and ordered feature list → starting a fresh project or major feature",
       "feature-list-json — enumerate every feature as strict JSON, passes:false, editable-passes-only → multi-session builds",
-      "sql-review — indexes, N+1, plan → any non-trivial query"
+      "sql-review — indexes, N+1, plan → any non-trivial query",
+      "planner-spec-expand — 1–4 sentence brief → full ambitious spec with design language and ordered feature list → starting a fresh project or major feature"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -128,7 +128,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:31:08+00:00",
+  "fetched_at": "2026-12-24T11:30:58+00:00",
   "categories": [
     "parallelism"
   ],
@@ -155,14 +155,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 71.796,
-      "momentum_ratio": 11160.0,
+      "star_ratio": 72.224,
+      "momentum_ratio": 12156.0,
       "setup_delta": 4,
       "dominance": 0.98,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "71.80x the stars (54,493 vs 759)",
-        "11160.00x the star velocity (558.0/day vs 0.0/day)",
+        "72.22x the stars (54,818 vs 759)",
+        "12156.00x the star velocity (607.8/day vs 0.0/day)",
         "slightly heavier setup (+4 friction, within tolerance)"
       ],
       "reasons_zh": [],

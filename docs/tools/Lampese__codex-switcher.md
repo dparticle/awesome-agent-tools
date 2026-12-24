@@ -2,7 +2,7 @@
 
 # Lampese/codex-switcher
 
-> A Desktop Application for Managing Multiple OpenAI Codex Accounts Easily switch between accounts, monitor usage, schedule warm-ups, and stay in control of your quota
+> A Desktop Application for Managing Multiple OpenAI Codex Accounts, and Claude Accounts in Beta Easily switch between accounts, monitor usage, schedule warm-ups, and stay in control of your quota
 
 [Repository](https://github.com/Lampese/codex-switcher) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,19 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 990 |
-| Star velocity | 3.8/day (history basis, 5d span) |
-| Health score | 52/100 |
-| Documentation | 36/100 |
+| Stars | 996 |
+| Star velocity | 4.6/day (history basis, 5d span) |
+| Health score | 53/100 |
+| Documentation | 39/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Rust |
 | Created | 2026-01-14 |
-| Last push | 2026-12-23 (0 days ago) |
-| Analyzed README | 15,949 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-24 (0 days ago) |
+| Analyzed README | 23,225 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [jlcodes99/cockpit-tools](https://github.com/jlcodes99/cockpit-tools)** — Superseded by jlcodes99/cockpit-tools: covers 100% of capabilities (5/5).
+> ⚠️ **Superseded by [jlcodes99/cockpit-tools](https://github.com/jlcodes99/cockpit-tools)** — Superseded by jlcodes99/cockpit-tools: covers 100% of capabilities (6/6).
 
 ## What it solves
 
@@ -34,19 +34,23 @@
 
 ### Quota & usage management
 
-> nnel when you expose the chosen port safely.
+> unning macOS and Windows chats interrupted by account switching
 
 ### Automatic failover
 
-> to restore the window’s position and size.
+> restore the window’s position and size.
 
 ### Multi-agent orchestration
 
-> nable Auto-resume interrupted conversations after switching in Settings or the close-and-switch confirmation dialog.
+> e **Auto-resume interrupted conversations after switching** in Settings or the close-and-switch confirmation dialog.
 
 ### GUI / desktop app
 
 > update package is available, the app shows an update prompt and can install it from inside the app. ### Build from Source #### Prerequisites - Node.js (v18+) - pnpm - Rust > Windows: the pnpm tauri script runs through a…
+
+### Cross-agent support
+
+> Mentions Claude Code, Codex
 
 ## Setup reality check
 
@@ -64,21 +68,22 @@
 
 ## Documentation quality
 
-Score **36/100**, based on these detected signals:
+Score **39/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
 - has section headings
 - documents installation
+- long, detailed README
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
-| popularity | 59.9 |
-| momentum | 3.2 |
+| popularity | 60.0 |
+| momentum | 3.8 |
 | maintenance | 100.0 |
-| documentation | 36.0 |
+| documentation | 39.0 |
 | accessibility | 72.0 |
 
 ---

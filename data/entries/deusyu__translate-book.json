@@ -1,0 +1,207 @@
+{
+  "schema": 1,
+  "full_name": "deusyu/translate-book",
+  "name": "translate-book",
+  "owner": "deusyu",
+  "url": "https://github.com/deusyu/translate-book",
+  "description": "Open-source Agent Skill and CLI toolkit for translating entire books with AI. Use Claude Code, Codex, Cursor, OpenClaw or your own agent. Import EPUB, PDF, DOCX or Markdown and compare each paragraph with its translation in bilingual HTML.",
+  "homepage": "https://translate.dyu.sh/en/",
+  "stars": 2623,
+  "forks": 300,
+  "open_issues": 4,
+  "language": "Python",
+  "license": "MIT",
+  "topics": [
+    "agent-skills",
+    "ai-translation",
+    "bilingual",
+    "book-translation",
+    "claude-code",
+    "cli",
+    "codex",
+    "cursor",
+    "docx",
+    "ebook",
+    "epub",
+    "epub-translator",
+    "llm",
+    "markdown",
+    "openclaw",
+    "pdf",
+    "pdf-translator",
+    "translation"
+  ],
+  "created_at": "2026-03-15T12:04:50Z",
+  "updated_at": "2026-12-24T05:33:21Z",
+  "pushed_at": "2026-12-24T08:00:16Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 283,
+  "days_since_push": 0,
+  "health_score": 62,
+  "health_components": {
+    "popularity": 68.4,
+    "momentum": 7.7,
+    "maintenance": 100.0,
+    "documentation": 59.0,
+    "accessibility": 96.0
+  },
+  "tier": "recommended",
+  "momentum": {
+    "stars_gained": 2623,
+    "days_span": 283,
+    "stars_per_day": 9.27,
+    "lifetime_stars_per_day": 9.27,
+    "basis": "lifetime",
+    "is_fast_riser": false
+  },
+  "analysis": {
+    "full_name": "deusyu/translate-book",
+    "readme_chars": 6435,
+    "capabilities": [
+      "multi-agent-orchestration",
+      "parallel-execution",
+      "skills-plugins",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "multi-agent-orchestration": "ngual output on the first run so the converter can mark paragraph boundaries.",
+      "parallel-execution": "al output on the first run so the converter can mark paragraph boundaries.",
+      "skills-plugins": "",
+      "cross-agent-support": "Mentions Claude Code, Codex, Cursor"
+    },
+    "capability_hits": {
+      "multi-agent-orchestration": 1,
+      "parallel-execution": 1,
+      "skills-plugins": 1,
+      "cross-agent-support": 3
+    },
+    "friction": {
+      "level": "turnkey",
+      "score": 16,
+      "out_of_the_box": true,
+      "non_programmer_friendly": false,
+      "easy_signals": [
+        "npx one-liner"
+      ],
+      "hard_signals": [],
+      "config_signals": [],
+      "friendliness_signals": [],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "note_en": "Turnkey. install via npx one-liner",
+      "note_zh": "开箱即用。可通过 npx one-liner 安装"
+    },
+    "doc_score": 59,
+    "doc_signals": [
+      "contains code blocks",
+      "contains screenshots/diagrams",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "has troubleshooting/FAQ",
+      "has contribution guidance",
+      "mentions licensing",
+      "has a Chinese translation",
+      "publishes a roadmap"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Cursor"
+    ],
+    "summary_en": "translate-book is an open-source Agent Skill and CLI toolkit for translating entire books with AI.",
+    "summary_zh": "",
+    "install_hint": "npx skills add deusyu/translate-book",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 3.574
+    },
+    "highlights": [],
+    "summary_zh_native": "translate-book 提供开源的 Agent Skill 和 CLI 工具，让你用 AI 翻译整本书。",
+    "highlights_zh": [
+      "吴诗涛的中文实测记录了如何让 Codex 调度专用翻译模型处理 207 个分块，校验译文并重新生成 EPUB。",
+      "Álex Ochoa 的西语教程演示了如何在 Codex 中安装这个 Skill、翻译整本书并检查导出的文件。",
+      "保留部分原文。 可以要求“翻译正文，版权页和索引保留英文”。选译仅适用于 EPUB、PDF、DOCX 和 Markdown。",
+      "中断后接着译。 工具会逐块记录进度。重新运行时，仍然有效的译文可以直接复用。"
+    ],
+    "chinese_readme": "README.zh-CN.md"
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-24T11:30:40+00:00",
+  "categories": [
+    "parallelism",
+    "parallelism-2"
+  ],
+  "primary_category": "parallelism-2",
+  "lifecycle": {
+    "state": "superseded",
+    "note_en": "Superseded by NousResearch/hermes-agent: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 NousResearch/hermes-agent 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "NousResearch/hermes-agent",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "deusyu/translate-book",
+      "challenger": "nousresearch/hermes-agent",
+      "incumbent_name": "deusyu/translate-book",
+      "challenger_name": "NousResearch/hermes-agent",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "cross-agent-support",
+        "multi-agent-orchestration",
+        "parallel-execution",
+        "skills-plugins"
+      ],
+      "star_ratio": 105.169,
+      "momentum_ratio": 57.338,
+      "setup_delta": -1,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "105.17x the stars (275,859 vs 2,623)",
+        "57.34x the star velocity (531.5/day vs 9.3/day)",
+        "no harder to set up (15 vs 16 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "cross-agent-support",
+          "multi-agent-orchestration",
+          "parallel-execution",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "parallel-execution",
+          "remote-control",
+          "session-persistence",
+          "skills-plugins"
+        ],
+        "incumbent_health": 62,
+        "challenger_health": 93,
+        "incumbent_setup_score": 16,
+        "challenger_setup_score": 15
+      }
+    }
+  }
+}

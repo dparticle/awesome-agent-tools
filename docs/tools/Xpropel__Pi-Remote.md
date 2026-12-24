@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 343 |
-| Star velocity | 0.2/day (history basis, 5d span) |
-| Health score | 54/100 |
+| Stars | 345 |
+| Star velocity | 0.6/day (history basis, 5d span) |
+| Health score | 55/100 |
 | Documentation | 74/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-10-28 |
-| Last push | 2026-12-23 (0 days ago) |
-| Analyzed README | 50,469 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-24 (0 days ago) |
+| Analyzed README | 53,518 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -48,6 +48,8 @@
 
 ### Session persistence
 
+> livery status.** Pi can accept a message while it is busy.
+
 ### Agent runtime
 
 > pect referenced files, answer model questions, switch models, run commands, and launch sessions across multiple machines.
@@ -70,7 +72,7 @@
 
 ### Voice input
 
-> ive task status right to your phone's Dynamic Island, Lock Screen, and status bar.
+> ba Cloud DashScope (qwen3.8-omni-flash, qwen3-asr-flash), DeepSeek ASR (/tools/asr), and user-defined custom providers (openaiwhisper, dashscopechataudio, deepseekasr) managed in Settings › General › Voice Input, paired…
 
 ## Setup reality check
 
@@ -108,8 +110,8 @@ Score **74/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 50.7 |
-| momentum | 0.2 |
+| popularity | 50.8 |
+| momentum | 0.5 |
 | maintenance | 100.0 |
 | documentation | 74.0 |
 | accessibility | 70.0 |

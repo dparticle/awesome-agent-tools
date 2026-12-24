@@ -39,12 +39,12 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 23,
-  "days_since_push": 21,
+  "age_days": 24,
+  "days_since_push": 22,
   "health_score": 53,
   "health_components": {
     "popularity": 53.2,
-    "momentum": 16.6,
+    "momentum": 15.9,
     "maintenance": 92.0,
     "documentation": 57.0,
     "accessibility": 55.0
@@ -52,9 +52,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 459,
-    "days_span": 23,
-    "stars_per_day": 19.96,
-    "lifetime_stars_per_day": 19.96,
+    "days_span": 24,
+    "stars_per_day": 19.12,
+    "lifetime_stars_per_day": 19.12,
     "basis": "lifetime",
     "is_fast_riser": true
   },
@@ -157,7 +157,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:31:20+00:00",
+  "fetched_at": "2026-12-24T11:31:09+00:00",
   "categories": [
     "billing",
     "self-hosting-gateways"

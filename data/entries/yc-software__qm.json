@@ -6,9 +6,9 @@
   "url": "https://github.com/yc-software/qm",
   "description": "Multiplayer agent harness for teams",
   "homepage": "https://labs.ycombinator.com/qm",
-  "stars": 16699,
+  "stars": 16706,
   "forks": 2073,
-  "open_issues": 1428,
+  "open_issues": 1445,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -18,27 +18,27 @@
     "qm"
   ],
   "created_at": "2026-07-29T20:03:08Z",
-  "updated_at": "2026-12-23T09:56:01Z",
-  "pushed_at": "2026-12-23T10:18:42Z",
+  "updated_at": "2026-12-24T04:43:39Z",
+  "pushed_at": "2026-12-24T11:25:28Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 146,
+  "age_days": 147,
   "days_since_push": 0,
-  "health_score": 60,
+  "health_score": 59,
   "health_components": {
     "popularity": 84.5,
-    "momentum": 5.3,
+    "momentum": 4.5,
     "maintenance": 100.0,
     "documentation": 59.0,
     "accessibility": 43.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 32,
+    "stars_gained": 27,
     "days_span": 5,
-    "stars_per_day": 6.4,
-    "lifetime_stars_per_day": 114.38,
+    "stars_per_day": 5.4,
+    "lifetime_stars_per_day": 113.65,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -141,10 +141,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:30:08+00:00",
+  "fetched_at": "2026-12-24T11:30:05+00:00",
   "categories": [
     "desktop-ui",
-    "security",
+    "parallelism",
     "self-hosting-gateways"
   ],
   "primary_category": "self-hosting-gateways",
@@ -175,14 +175,14 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 19.591,
-      "momentum_ratio": 82.719,
+      "star_ratio": 19.613,
+      "momentum_ratio": 104.37,
       "setup_delta": 0,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (10/10)",
-        "19.59x the stars (327,155 vs 16,699)",
-        "82.72x the star velocity (529.4/day vs 6.4/day)",
+        "19.61x the stars (327,662 vs 16,706)",
+        "104.37x the star velocity (563.6/day vs 5.4/day)",
         "no harder to set up (57 vs 57 friction)"
       ],
       "reasons_zh": [],
@@ -217,7 +217,7 @@
           "skills-plugins",
           "worktree-isolation"
         ],
-        "incumbent_health": 60,
+        "incumbent_health": 59,
         "challenger_health": 89,
         "incumbent_setup_score": 57,
         "challenger_setup_score": 57

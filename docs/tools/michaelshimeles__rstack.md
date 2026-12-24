@@ -12,19 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,649 |
-| Star velocity | 1.2/day (history basis, 5d span) |
-| Health score | 52/100 |
+| Stars | 1,656 |
+| Star velocity | 2.6/day (history basis, 5d span) |
+| Health score | 54/100 |
 | Documentation | 39/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | not declared |
 | Language | Python |
 | Created | 2026-03-05 |
-| Last push | 2026-12-08 (15 days ago) |
+| Last push | 2026-12-24 (0 days ago) |
 | Analyzed README | 9,648 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)** — Superseded by iOfficeAI/AionUi: covers 100% of capabilities (5/5).
 
 ## What it solves
 
@@ -72,9 +70,9 @@ Score **39/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 64.3 |
-| momentum | 1.0 |
-| maintenance | 92.0 |
+| popularity | 64.4 |
+| momentum | 2.2 |
+| maintenance | 100.0 |
 | documentation | 39.0 |
 | accessibility | 75.0 |
 

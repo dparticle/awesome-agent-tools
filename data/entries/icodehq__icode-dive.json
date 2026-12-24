@@ -6,7 +6,7 @@
   "url": "https://github.com/icodehq/icode-dive",
   "description": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
   "homepage": "https://icodehq.github.io/icode-dive/",
-  "stars": 602,
+  "stars": 604,
   "forks": 27,
   "open_issues": 3,
   "language": "Go",
@@ -34,33 +34,33 @@
     "windows"
   ],
   "created_at": "2026-12-15T07:17:07Z",
-  "updated_at": "2026-12-23T10:57:45Z",
-  "pushed_at": "2026-12-23T11:03:52Z",
+  "updated_at": "2026-12-24T07:21:02Z",
+  "pushed_at": "2026-12-23T17:39:00Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 8,
+  "age_days": 9,
   "days_since_push": 0,
   "health_score": 58,
   "health_components": {
     "popularity": 55.6,
-    "momentum": 7.2,
+    "momentum": 6.8,
     "maintenance": 100.0,
     "documentation": 84.0,
     "accessibility": 64.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 43,
+    "stars_gained": 41,
     "days_span": 5,
-    "stars_per_day": 8.6,
-    "lifetime_stars_per_day": 75.25,
+    "stars_per_day": 8.2,
+    "lifetime_stars_per_day": 67.11,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "icodehq/icode-dive",
-    "readme_chars": 54596,
+    "readme_chars": 58330,
     "capabilities": [
       "auto-failover",
       "multi-agent-orchestration",
@@ -169,20 +169,20 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.403
+      "external_link_ratio": 0.446
     },
     "highlights": [
+      "OSWorld 2.1 (Dec 2026; turn-based, partial credit, mostly vendor-reported): Claude Opus 5.5 81.8%, Claude Fable 5.1 80.7%, Claude Sonnet 5.5 80.1%, MiniMax M4 80.0%, Kimi K3.1 Pro 79.6%.",
+      "DuplexCUA-Bench (Dec 2026; full-duplex voice computer use): API realtime systems complete only 47–52% of English Web tasks and 11–23% of macOS tasks on their own; Skydive's native streaming…",
       "Go sidecar, thin UI. Runtime logic lives in a platform-neutral Go sidecar over JSON-RPC 2.0 / NDJSON stdio; Electron is a disposable shell. No account, no telemetry, no listening network po…",
-      "Agent-native. Electron is a pure UI shell. All runtime logic lives behind a JSON-RPC 2.0 sidecar over NDJSON stdio, so the same core can be driven by a CLI, a test harness or another client.",
-      "Policy outside the model. Side-effect actions pass dry-run / review / auto policies, action and rate limits, and no-change / repeat-call / repeat-click loop guards.",
-      "Local audit and replay. Every run is written locally as JSONL plus frames; replay is renderer-only and never executes actions."
+      "Agent-native. Electron is a pure UI shell. All runtime logic lives behind a JSON-RPC 2.0 sidecar over NDJSON stdio, so the same core can be driven by a CLI, a test harness or another client."
     ],
     "summary_zh_native": "iCode Dive 是 OpenAI Skydive 的开源替代：语音优先的 computer-use harness。它只看活动窗口，让实时模型判断下一步，按你的策略检查动作，并把确认后的 Prompt 和视觉上下文交给 Claude Code、Codex、Gemini CLI、Cursor 等 coding agent。",
     "highlights_zh": [
-      "Harness 适配器契约 — Claude Code、Codex、Gemini CLI、Cursor、GitHub Copilot、Windsurf、Cline、Amp、Qwen Code、Goose、OpenCode 和 Pi 共享一套结构化 session 契约。",
-      "The Orb for coding agents。 一个声音，同时驱动桌面操作和你的 coding agents。Dive 看你的屏幕，把模糊口语变成 grounded Prompt，捕获相关视觉上下文，把两者在发送前摊开给你看，等你语音确认，再把 Prompt 和视觉上下文交给 Claude Code、Codex、Gemini CLI、Cursor、GitHub Copi…",
-      "Go sidecar + 薄 UI：运行时逻辑在平台中立的 Go sidecar 中，通过 JSON-RPC 2.0 / NDJSON stdio 通信；Electron 只是可替换的壳。",
-      "自动更新 — 打包版本每 6 小时在后台检查 GitHub Releases，并在 设置 → 关于 提供 下载更新 / 重启并安装（有新版本时主界面也会显示提示条）。"
+      "DuplexCUA-Bench（arXiv 2612.32416）：英文 Web 最高的 API 系统是 Gemini 4 Live 51.8% 和 Qwen3.8-Omni-Flash-Realtime 47.3%；macOS 最高 API 是 GPT-Live 1.1 Astra 47.8%，Qwen 23.0%，Gemini 11.3%。",
+      "OSWorld 2.1 完整集（回合制、partial credit、多为厂商自报）：Claude Opus 5.5 81.8%、Claude Fable 5.1 80.7%、Claude Sonnet 5.5 80.1%、MiniMax M4 80.0%、Kimi K3.1 Pro 79.6%、GPT-6 Astra 75.8%。",
+      "OSWorld 2.1（2026 年 12 月；回合制、partial credit、多为厂商自报）：Claude Opus 5.5 81.8%、Claude Fable 5.1 80.7%、Claude Sonnet 5.5 80.1%、MiniMax M4 80.0%、Kimi K3.1 Pro 79.6%。",
+      "DuplexCUA-Bench（2026 年 12 月；全双工语音 computer use）：API realtime 系统单独使用时，英文 Web 任务完成率只有 47–52%，macOS 只有 11–23%；Skydive 原生流式界面达到 78.4%。"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -191,10 +191,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:31:12+00:00",
+  "fetched_at": "2026-12-24T11:31:02+00:00",
   "categories": [
     "desktop-ui",
-    "isolation-parallelism",
+    "memory-sessions",
     "parallelism"
   ],
   "primary_category": "desktop-ui",

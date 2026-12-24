@@ -6,9 +6,9 @@
   "url": "https://github.com/langfuse/langfuse",
   "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
   "homepage": "https://langfuse.com",
-  "stars": 38972,
-  "forks": 4521,
-  "open_issues": 1477,
+  "stars": 39005,
+  "forks": 4523,
+  "open_issues": 1474,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -34,26 +34,26 @@
     "self-hosted"
   ],
   "created_at": "2023-05-18T17:47:09Z",
-  "updated_at": "2026-12-23T10:55:05Z",
-  "pushed_at": "2026-12-23T11:26:35Z",
+  "updated_at": "2026-12-24T10:32:12Z",
+  "pushed_at": "2026-12-24T11:27:39Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1314,
+  "age_days": 1315,
   "days_since_push": 0,
   "health_score": 76,
   "health_components": {
     "popularity": 91.8,
-    "momentum": 29.3,
+    "momentum": 31.8,
     "maintenance": 100.0,
     "documentation": 81.0,
     "accessibility": 84.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 176,
+    "stars_gained": 191,
     "days_span": 5,
-    "stars_per_day": 35.2,
+    "stars_per_day": 38.2,
     "lifetime_stars_per_day": 29.66,
     "basis": "history",
     "is_fast_riser": true
@@ -173,7 +173,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:30:32+00:00",
+  "fetched_at": "2026-12-24T11:30:27+00:00",
   "categories": [
     "desktop-ui",
     "parallelism",
@@ -206,14 +206,14 @@
         "skills-plugins",
         "usage-analytics"
       ],
-      "star_ratio": 2.458,
-      "momentum_ratio": 5.915,
+      "star_ratio": 2.462,
+      "momentum_ratio": 5.712,
       "setup_delta": 8,
       "dominance": 0.915,
       "reasons": [
         "covers 100% of capabilities (9/9)",
-        "2.46x the stars (95,800 vs 38,972)",
-        "5.91x the star velocity (208.2/day vs 35.2/day)",
+        "2.46x the stars (96,026 vs 39,005)",
+        "5.71x the star velocity (218.2/day vs 38.2/day)",
         "slightly heavier setup (+8 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -250,7 +250,7 @@
           "worktree-isolation"
         ],
         "incumbent_health": 76,
-        "challenger_health": 93,
+        "challenger_health": 94,
         "incumbent_setup_score": 24,
         "challenger_setup_score": 32
       }

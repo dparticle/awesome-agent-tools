@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 292,
-  "days_since_push": 105,
+  "age_days": 293,
+  "days_since_push": 106,
   "health_score": 39,
   "health_components": {
     "popularity": 54.5,
@@ -118,77 +118,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:31:16+00:00",
+  "fetched_at": "2026-12-24T11:31:05+00:00",
   "categories": [
     "failover",
     "memory-sessions"
   ],
-  "primary_category": "memory-sessions",
+  "primary_category": "failover",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "HKUDS/DeepTutor",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "eliaalberti/cpr-compress-preserve-resume",
-      "challenger": "hkuds/deeptutor",
-      "incumbent_name": "EliaAlberti/cpr-compress-preserve-resume",
-      "challenger_name": "HKUDS/DeepTutor",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "auto-failover",
-        "memory-context",
-        "session-persistence",
-        "skills-plugins",
-        "usage-analytics"
-      ],
-      "star_ratio": 129.457,
-      "momentum_ratio": 3076.0,
-      "setup_delta": -6,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "129.46x the stars (68,871 vs 532)",
-        "3076.00x the star velocity (153.8/day vs 0.0/day)",
-        "no harder to set up (57 vs 63 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "auto-failover",
-          "memory-context",
-          "session-persistence",
-          "skills-plugins",
-          "usage-analytics"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "auto-failover",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-account-switching",
-          "multi-agent-orchestration",
-          "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
-          "team-collaboration",
-          "usage-analytics",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 39,
-        "challenger_health": 89,
-        "incumbent_setup_score": 63,
-        "challenger_setup_score": 57
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

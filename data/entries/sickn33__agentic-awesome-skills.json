@@ -4,10 +4,10 @@
   "name": "agentic-awesome-skills",
   "owner": "sickn33",
   "url": "https://github.com/sickn33/agentic-awesome-skills",
-  "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
   "homepage": "https://aaskills.tech/",
-  "stars": 54493,
-  "forks": 7795,
+  "stars": 54818,
+  "forks": 7836,
   "open_issues": 21,
   "language": "Python",
   "license": "MIT",
@@ -34,16 +34,16 @@
     "skill-library"
   ],
   "created_at": "2026-01-14T17:48:09Z",
-  "updated_at": "2026-12-23T11:27:42Z",
-  "pushed_at": "2026-12-23T06:01:30Z",
+  "updated_at": "2026-12-24T11:25:42Z",
+  "pushed_at": "2026-12-23T16:57:50Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 342,
+  "age_days": 343,
   "days_since_push": 0,
   "health_score": 93,
   "health_components": {
-    "popularity": 94.7,
+    "popularity": 94.8,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 84.0,
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 2790,
+    "stars_gained": 3039,
     "days_span": 5,
-    "stars_per_day": 558.0,
-    "lifetime_stars_per_day": 159.34,
+    "stars_per_day": 607.8,
+    "lifetime_stars_per_day": 159.82,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "sickn33/agentic-awesome-skills",
-    "readme_chars": 191117,
+    "readme_chars": 193595,
     "capabilities": [
       "mobile-access",
       "multi-agent-orchestration",
@@ -102,9 +102,9 @@
       "billing-metering": 2,
       "usage-analytics": 1,
       "memory-context": 6,
-      "skills-plugins": 266,
+      "skills-plugins": 268,
       "agent-runtime": 10,
-      "mcp-support": 129,
+      "mcp-support": 132,
       "security-isolation": 1,
       "self-hosted": 2,
       "team-collaboration": 1,
@@ -176,7 +176,7 @@
       "Cline / Roo",
       "Goose"
     ],
-    "summary_en": "Agentic Awesome Skills is a library of 3,913+ installable skills for AI coding agents.",
+    "summary_en": "Agentic Awesome Skills is a library of 3,925+ installable skills for AI coding agents.",
     "summary_zh": "",
     "install_hint": "",
     "source": "raw:HEAD/README.md",
@@ -187,7 +187,7 @@
         "bullet list of external links",
         "link-directory table of contents"
       ],
-      "external_link_ratio": 3.909
+      "external_link_ratio": 3.91
     },
     "highlights": [
       "sandbaseai/cli: Official source for the sandbase-mcp skill - discover, inspect, and invoke 2,000+ AI models and APIs through a local MCP bridge with explicit schema and cost checks (Apache-…",
@@ -204,11 +204,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:30:31+00:00",
+  "fetched_at": "2026-12-24T11:30:26+00:00",
   "categories": [
+    "billing-2",
     "desktop-ui",
-    "parallelism",
-    "security"
+    "parallelism"
   ],
   "primary_category": "parallelism",
   "lifecycle": {

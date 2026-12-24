@@ -6,9 +6,9 @@
   "url": "https://github.com/wrong-nebula/sculta",
   "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
   "homepage": "",
-  "stars": 36488,
-  "forks": 2798,
-  "open_issues": 254,
+  "stars": 37203,
+  "forks": 2856,
+  "open_issues": 216,
   "language": "Rust",
   "license": "GPL-3.0",
   "topics": [
@@ -22,46 +22,46 @@
     "step"
   ],
   "created_at": "2026-12-02T18:09:07Z",
-  "updated_at": "2026-12-23T11:29:20Z",
-  "pushed_at": "2026-12-23T10:42:19Z",
+  "updated_at": "2026-12-24T11:28:59Z",
+  "pushed_at": "2026-12-24T04:58:10Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 20,
+  "age_days": 21,
   "days_since_push": 0,
   "health_score": 88,
   "health_components": {
-    "popularity": 91.2,
+    "popularity": 91.4,
     "momentum": 100.0,
     "maintenance": 100.0,
-    "documentation": 64.0,
+    "documentation": 65.0,
     "accessibility": 69.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 4688,
+    "stars_gained": 4566,
     "days_span": 5,
-    "stars_per_day": 937.6,
-    "lifetime_stars_per_day": 1824.4,
+    "stars_per_day": 913.2,
+    "lifetime_stars_per_day": 1771.57,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "wrong-nebula/sculta",
-    "readme_chars": 28945,
+    "readme_chars": 31795,
     "capabilities": [
       "agent-runtime",
       "mcp-support",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "agent-runtime": "go build --release -p sculta-server, compact static binary,",
+      "agent-runtime": "",
       "mcp-support": "ea, volume / sizex/y/z, deterministic features(part) geometric fact extraction (planes, bores/bosses, symmetry, min/p01/med wall thickness — cached lazily per part and available via sculta inspect or MCP inspect(part=..…",
       "cross-agent-support": "Mentions Claude Code, Codex, Cursor"
     },
     "capability_hits": {
       "agent-runtime": 1,
-      "mcp-support": 12,
+      "mcp-support": 16,
       "cross-agent-support": 3
     },
     "friction": {
@@ -92,7 +92,7 @@
       "note_en": "Easy. install via npx one-liner, curl | sh installer; needs git clone (build from source), npm install/build; configure API token/secret",
       "note_zh": "较易上手。可通过 npx one-liner、curl | sh installer 安装；需要 git clone (build from source)、npm install/build；需配置 API token/secret"
     },
-    "doc_score": 64,
+    "doc_score": 65,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -111,7 +111,7 @@
       "Codex",
       "Cursor"
     ],
-    "summary_en": "A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.",
+    "summary_en": "A compact pure-Rust headless 3D polyhedral modeling engine built for AI agents — native CLI, ~2.96 MB WASM, and 4-tool MCP server.",
     "summary_zh": "",
     "install_hint": "npx -y sculta-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'",
     "source": "raw:HEAD/README.md",
@@ -119,7 +119,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.38
+      "external_link_ratio": 0.346
     },
     "highlights": [
       "Optional Headless Server (sculta-server): Separate opt-in HTTP/1.1 worker crate (cargo build --release -p sculta-server, compact static binary, < 5 MB scratch Dockerfile) with zero impact o…",
@@ -135,11 +135,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:30:03+00:00",
+  "fetched_at": "2026-12-24T11:30:01+00:00",
   "categories": [
-    "self-hosting-gateways"
+    "memory-sessions"
   ],
-  "primary_category": "self-hosting-gateways",
+  "primary_category": "memory-sessions",
   "lifecycle": {
     "state": "active",
     "note_en": "",

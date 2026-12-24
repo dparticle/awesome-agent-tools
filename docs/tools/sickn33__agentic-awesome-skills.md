@@ -2,7 +2,7 @@
 
 # sickn33/agentic-awesome-skills
 
-> Agentic Awesome Skills is a library of 3,913+ installable skills for AI coding agents.
+> Agentic Awesome Skills is a library of 3,925+ installable skills for AI coding agents.
 
 [Repository](https://github.com/sickn33/agentic-awesome-skills) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 54,493 |
-| Star velocity | 558.0/day (history basis, 5d span) |
+| Stars | 54,818 |
+| Star velocity | 607.8/day (history basis, 5d span) |
 | Health score | 93/100 |
 | Documentation | 84/100 |
 | Tier | 🏆 Flagship |
@@ -22,7 +22,7 @@
 | Language | Python |
 | Created | 2026-01-14 |
 | Last push | 2026-12-23 (0 days ago) |
-| Analyzed README | 191,117 chars from `raw:HEAD/README.md` |
+| Analyzed README | 193,595 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -124,7 +124,7 @@ Score **84/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 94.7 |
+| popularity | 94.8 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 84.0 |

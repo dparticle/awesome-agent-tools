@@ -7,8 +7,8 @@
   "description": "Full-stack React starter kit for multi-tenant SaaS. TypeScript, Bun, tRPC, PostgreSQL, Stripe, and Cloudflare Workers. Run AI coding agents in parallel with a separate database and ports per Git worktree.",
   "homepage": "https://reactstarter.com",
   "stars": 23750,
-  "forks": 4189,
-  "open_issues": 13,
+  "forks": 4187,
+  "open_issues": 14,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "vite"
   ],
   "created_at": "2014-04-16T13:08:18Z",
-  "updated_at": "2026-12-23T00:37:42Z",
-  "pushed_at": "2026-12-22T20:49:02Z",
+  "updated_at": "2026-12-24T10:26:12Z",
+  "pushed_at": "2026-12-24T08:18:29Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 4633,
+  "age_days": 4634,
   "days_since_push": 0,
   "health_score": 57,
   "health_components": {
@@ -52,7 +52,7 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 23750,
-    "days_span": 4633,
+    "days_span": 4634,
     "stars_per_day": 5.13,
     "lifetime_stars_per_day": 5.13,
     "basis": "lifetime",
@@ -60,24 +60,21 @@
   },
   "analysis": {
     "full_name": "kriasoft/react-starter-kit",
-    "readme_chars": 13503,
+    "readme_chars": 13399,
     "capabilities": [
       "worktree-isolation",
-      "model-routing",
       "billing-metering",
       "agent-runtime",
       "cross-agent-support"
     ],
     "capability_evidence": {
       "worktree-isolation": "",
-      "model-routing": "stgreSQL on localhost:5432 with user and password postgres.",
       "billing-metering": "safe full stack – TypeScript, tRPC, and Drizzle ORM create a single type contract from database to UI",
-      "agent-runtime": "With the placeholder RESENDAPI_KEY, a delivery error appears next to the code; the code still works.",
+      "agent-runtime": "and enter any email address.",
       "cross-agent-support": "Mentions Claude Code, Codex"
     },
     "capability_hits": {
       "worktree-isolation": 2,
-      "model-routing": 1,
       "billing-metering": 2,
       "agent-runtime": 1,
       "cross-agent-support": 2
@@ -130,7 +127,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 3.184
+      "external_link_ratio": 3.209
     },
     "highlights": [
       "Modern React – React 19, TanStack Router (file-based), TanStack Query, Jotai, Tailwind CSS v4, shadcn/ui",
@@ -147,10 +144,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:30:35+00:00",
+  "fetched_at": "2026-12-24T11:30:30+00:00",
   "categories": [
-    "billing-2",
-    "desktop-ui"
+    "billing-2"
   ],
   "primary_category": "billing-2",
   "lifecycle": {

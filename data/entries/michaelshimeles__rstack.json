@@ -6,9 +6,9 @@
   "url": "https://github.com/michaelshimeles/rstack",
   "description": "Agent skills and an AGENTS.md workflow template — isolate in worktrees, build to a service layer, prove with evidence, ship with before/after proof and Greptile review loops. For Claude Code, Cursor, and Codex.",
   "homepage": "",
-  "stars": 1649,
+  "stars": 1656,
   "forks": 276,
-  "open_issues": 5,
+  "open_issues": 7,
   "language": "Python",
   "license": "",
   "topics": [
@@ -22,26 +22,26 @@
     "greptile"
   ],
   "created_at": "2026-03-05T17:40:23Z",
-  "updated_at": "2026-12-23T10:36:42Z",
-  "pushed_at": "2026-12-08T01:52:22Z",
+  "updated_at": "2026-12-24T05:49:46Z",
+  "pushed_at": "2026-12-24T09:32:37Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 292,
-  "days_since_push": 15,
-  "health_score": 52,
+  "age_days": 293,
+  "days_since_push": 0,
+  "health_score": 54,
   "health_components": {
-    "popularity": 64.3,
-    "momentum": 1.0,
-    "maintenance": 92.0,
+    "popularity": 64.4,
+    "momentum": 2.2,
+    "maintenance": 100.0,
     "documentation": 39.0,
     "accessibility": 75.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 6,
+    "stars_gained": 13,
     "days_span": 5,
-    "stars_per_day": 1.2,
+    "stars_per_day": 2.6,
     "lifetime_stars_per_day": 5.65,
     "basis": "history",
     "is_fast_riser": false
@@ -128,72 +128,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:30:50+00:00",
+  "fetched_at": "2026-12-24T11:30:43+00:00",
   "categories": [
     "isolation-parallelism",
     "parallelism"
   ],
   "primary_category": "isolation-parallelism",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by iOfficeAI/AionUi: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 iOfficeAI/AionUi 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "iOfficeAI/AionUi",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "michaelshimeles/rstack",
-      "challenger": "iofficeai/aionui",
-      "incumbent_name": "michaelshimeles/rstack",
-      "challenger_name": "iOfficeAI/AionUi",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "multi-agent-orchestration",
-        "skills-plugins",
-        "worktree-isolation"
-      ],
-      "star_ratio": 21.218,
-      "momentum_ratio": 11.5,
-      "setup_delta": -23,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "21.22x the stars (34,988 vs 1,649)",
-        "11.50x the star velocity (13.8/day vs 1.2/day)",
-        "no harder to set up (2 vs 25 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "multi-agent-orchestration",
-          "skills-plugins",
-          "worktree-isolation"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "multi-agent-orchestration",
-          "notifications",
-          "parallel-execution",
-          "remote-control",
-          "skills-plugins",
-          "team-collaboration",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 52,
-        "challenger_health": 66,
-        "incumbent_setup_score": 25,
-        "challenger_setup_score": 2
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

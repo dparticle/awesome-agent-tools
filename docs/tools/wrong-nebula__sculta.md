@@ -2,7 +2,7 @@
 
 # wrong-nebula/sculta
 
-> A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.
+> A compact pure-Rust headless 3D polyhedral modeling engine built for AI agents — native CLI, ~2.96 MB WASM, and 4-tool MCP server.
 
 [Repository](https://github.com/wrong-nebula/sculta) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,23 +12,21 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 36,488 |
-| Star velocity | 937.6/day (history basis, 5d span) |
+| Stars | 37,203 |
+| Star velocity | 913.2/day (history basis, 5d span) |
 | Health score | 88/100 |
-| Documentation | 64/100 |
+| Documentation | 65/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | GPL-3.0 |
 | Language | Rust |
 | Created | 2026-12-02 |
-| Last push | 2026-12-23 (0 days ago) |
-| Analyzed README | 28,945 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-24 (0 days ago) |
+| Analyzed README | 31,795 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Agent runtime
-
-> go build --release -p sculta-server, compact static binary,
 
 ### MCP support
 
@@ -55,7 +53,7 @@
 
 ## Documentation quality
 
-Score **64/100**, based on these detected signals:
+Score **65/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -73,10 +71,10 @@ Score **64/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 91.2 |
+| popularity | 91.4 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 64.0 |
+| documentation | 65.0 |
 | accessibility | 69.0 |
 
 ---

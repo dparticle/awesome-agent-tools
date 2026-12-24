@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 328 |
-| Star velocity | 0.6/day (history basis, 5d span) |
+| Stars | 330 |
+| Star velocity | 1.0/day (history basis, 5d span) |
 | Health score | 45/100 |
 | Documentation | 32/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Python |
 | Created | 2026-03-05 |
-| Last push | 2026-12-18 (5 days ago) |
+| Last push | 2026-12-18 (6 days ago) |
 | Analyzed README | 6,433 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).
@@ -66,8 +66,8 @@ Score **32/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 50.3 |
-| momentum | 0.5 |
+| popularity | 50.4 |
+| momentum | 0.8 |
 | maintenance | 100.0 |
 | documentation | 32.0 |
 | accessibility | 50.0 |

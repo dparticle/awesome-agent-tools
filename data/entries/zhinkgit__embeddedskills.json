@@ -6,7 +6,7 @@
   "url": "https://github.com/zhinkgit/embeddedskills",
   "description": "An open-source collection of embedded development and debugging skills for Claude Code, Copilot, TRAE, and other AI coding assistants that support the Skill protocol. Once installed, the AI assistant can directly operate compilers, debuggers, and communication buses, automating the full workflow from code generation to hardware verification.",
   "homepage": "",
-  "stars": 859,
+  "stars": 865,
   "forks": 111,
   "open_issues": 4,
   "language": "Python",
@@ -33,27 +33,27 @@
     "workflow"
   ],
   "created_at": "2026-04-10T09:27:48Z",
-  "updated_at": "2026-12-23T04:02:15Z",
+  "updated_at": "2026-12-24T09:32:46Z",
   "pushed_at": "2026-12-09T05:26:09Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 257,
-  "days_since_push": 14,
+  "age_days": 258,
+  "days_since_push": 15,
   "health_score": 52,
   "health_components": {
     "popularity": 58.7,
-    "momentum": 1.2,
+    "momentum": 2.0,
     "maintenance": 92.0,
     "documentation": 49.0,
     "accessibility": 76.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 7,
+    "stars_gained": 12,
     "days_span": 5,
-    "stars_per_day": 1.4,
-    "lifetime_stars_per_day": 3.34,
+    "stars_per_day": 2.4,
+    "lifetime_stars_per_day": 3.35,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -139,7 +139,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:31:05+00:00",
+  "fetched_at": "2026-12-24T11:30:55+00:00",
   "categories": [
     "desktop-ui"
   ],

@@ -22,7 +22,7 @@
 | Language | Rust |
 | Created | 2026-01-01 |
 | Last push | 2026-12-23 (0 days ago) |
-| Analyzed README | 10,957 chars from `raw:HEAD/README.md` |
+| Analyzed README | 10,522 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 

@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,414 |
-| Star velocity | 54.4/day (history basis, 5d span) |
-| Health score | 71/100 |
-| Documentation | 68/100 |
+| Stars | 5,439 |
+| Star velocity | 58.8/day (history basis, 5d span) |
+| Health score | 69/100 |
+| Documentation | 65/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | AGPL-3.0 |
 | Language | TypeScript |
 | Created | 2025-09-08 |
-| Last push | 2026-12-23 (0 days ago) |
-| Analyzed README | 23,573 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-24 (0 days ago) |
+| Analyzed README | 24,098 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -30,41 +30,43 @@
 
 > nd Supported Export Tools
 
+### Quota & usage management
+
 ### Model / provider routing
 
-> xport Quota inspection across sites, one-click copying, and client config exports
+> and edit API keys across sites from one place.
 
 ### Billing & metering
 
 ### Usage analytics
 
-> scheduled polling, smart retry, and reward tracking
+> lti-account scheduled polling, smart retry, and reward tracking
 
 ### Self-hostable
 
-> automated check-ins, WebDAV auto-sync, or model sync completes, receive the result through your browser or a configured notification method so failures and exceptions can be handled promptly.
+> - **Self-hosted admin backends & AI gateways**: OmniRoute, CLIProxyAPI, New API, Magpie, Sub2API, gpt-load, AxonHub, Claude Code Hub, Octopus, Veloera, DoneHub, and more, for channel or provider management, with mig
 
 ### Notifications
 
-> nd other updates—no need to check sites one by one.
+> API compatibility before configuring your client.
 
 ### Cross-agent support
 
-> Mentions Claude Code, Cursor, Kilo Code, Roo Code
+> Mentions Claude Code, Codex, Cursor, Gemini CLI
 
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 41/100)
+- **Difficulty:** 🟡 Some setup (friction score 47/100)
 - **Out of the box:** no
-- **Non-programmer friendly:** yes
+- **Non-programmer friendly:** no
 
-**Configuration required:** sign-in required, API token/secret, database migration
+**Configuration required:** API key configuration, sign-in required, API token/secret, database migration
 
-*Some setup. configure sign-in required, API token/secret; one-click setup*
+*Some setup. configure API key configuration, sign-in required; one-click setup*
 
 ## Documentation quality
 
-Score **68/100**, based on these detected signals:
+Score **65/100**, based on these detected signals:
 
 - contains screenshots/diagrams
 - has section headings
@@ -76,7 +78,6 @@ Score **68/100**, based on these detected signals:
 - mentions licensing
 - has a Chinese translation
 - documents changes
-- reports benchmarks
 - explains architecture
 - long, detailed README
 
@@ -85,10 +86,10 @@ Score **68/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 74.7 |
-| momentum | 45.3 |
+| momentum | 49.0 |
 | maintenance | 100.0 |
-| documentation | 68.0 |
-| accessibility | 67.0 |
+| documentation | 65.0 |
+| accessibility | 53.0 |
 
 ---
 

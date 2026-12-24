@@ -7,7 +7,7 @@
   "description": "个人支付接口：小豆支付开放平台——个人支付接口无需营业执照，身份证+银行卡即可接入支付宝、微信支付接口；兼容易支付协议插件零代码迁移，支持聚合收款与分账，已兼容 Sub2API、New API（源码级核对）。RSA2 签名、webhook 验签、持牌机构清算、次日中午前到账。China individual payment API: Alipay + WeChat Pay.",
   "homepage": "https://xdfair.cn/",
   "stars": 737,
-  "forks": 13,
+  "forks": 14,
   "open_issues": 1,
   "language": "",
   "license": "NOASSERTION",
@@ -34,33 +34,33 @@
     "wechat-pay"
   ],
   "created_at": "2026-09-27T12:05:21Z",
-  "updated_at": "2026-12-19T02:30:15Z",
-  "pushed_at": "2026-12-18T08:15:24Z",
+  "updated_at": "2026-12-24T05:50:40Z",
+  "pushed_at": "2026-12-23T14:06:04Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 86,
-  "days_since_push": 5,
-  "health_score": 56,
+  "age_days": 87,
+  "days_since_push": 0,
+  "health_score": 54,
   "health_components": {
     "popularity": 57.3,
-    "momentum": 7.5,
+    "momentum": 0.0,
     "maintenance": 100.0,
     "documentation": 59.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 398,
-    "days_span": 44,
-    "stars_per_day": 9.05,
-    "lifetime_stars_per_day": 8.57,
+    "stars_gained": 0,
+    "days_span": 5,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 8.47,
     "basis": "history",
-    "is_fast_riser": true
+    "is_fast_riser": false
   },
   "analysis": {
     "full_name": "xiaodou-official/xiaodou-open-platform",
-    "readme_chars": 19549,
+    "readme_chars": 19546,
     "capabilities": [
       "quota-management",
       "worktree-isolation",
@@ -78,7 +78,7 @@
       "provider-aggregation": "系统，想要一条H5、JSAPI收款通道：建单、拿收款码、收终态通知、退款、对账。",
       "api-gateway": "# 小豆支付开放平台 · 个人支付接口与虚拟发卡 / 数字商品接入资料（支付宝 + 微信聚合收款 · 持牌机构清算）",
       "billing-metering": "# 小豆支付开放平台 · 个人支付接口与虚拟发卡 / 数字商品接入资料（支付宝 + 微信聚合收款 · 持牌机构清算）",
-      "agent-runtime": "案 0 开户费、保证金 50 起（支付宝 ¥50、微信 ¥168；开通后 48 小时内 0 保证金即可售卖）；A 方案（新渠道直收） 收取一次性服务开通费 ¥475（支付宝）/ ¥950（微信）（原价 ¥500 / ¥1,000），其费率与适用范围以商户门户开通页签署页回显为准。",
+      "agent-runtime": "已全面停收保证金，2026-12 起；商户开通收款不再有保证金要求，此前已缴纳的保证金可联系平台按规则退还）；A 方案（新渠道直收） 收取一次性服务开通费 ¥475（支付宝）/ ¥950（微信）（原价 ¥500 / ¥1,000），其费率与适用范围以商户门户开通页签署页回显为准。",
       "security-isolation": "",
       "notifications": "议的多种接口（submit.php 表单收单 / mapi.php 程序化收单 / api.php 查询），见易支付协议兼容接入。",
       "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Cursor"
@@ -88,7 +88,7 @@
       "worktree-isolation": 4,
       "provider-aggregation": 1,
       "api-gateway": 5,
-      "billing-metering": 37,
+      "billing-metering": 36,
       "agent-runtime": 2,
       "security-isolation": 2,
       "notifications": 10,
@@ -139,7 +139,7 @@
     },
     "highlights": [
       "费率公开：平台服务费 1.5%～2.8%（商家实收 98.5%～97.2%；存量商户按其冻结费率），手续费 0.01 元起。",
-      "一次性收费只有 A 方案开通费：入驻与接入免费（不收搭建费、入驻费、通道费）；B 方案 0 开户费、按规则缴保证金；A 方案一次性服务开通费 ¥475/¥950（原价 ¥500/¥1,000）。",
+      "一次性收费只有 A 方案开通费：入驻与接入免费（不收搭建费、入驻费、通道费）；B 方案 0 开户费、0 保证金（平台已全面停收保证金，2026-12 起）；A 方案一次性服务开通费 ¥475/¥950（原价 ¥500/¥1,000）。",
       "钱先进哪个账户、按什么规则分，由你的「收款分配」说了算：可以绑定多个到账账号，单账号全额、按顺序轮流或比例分账（2–4 个参与账号，配置面每项 0 < shareBps < 10000、合计 10000bps）；一单一结、随单冻结，退款按原订单冻结的分配快照发起回退（实际到账路径以支付服务方原交易与分账合同为准）。",
       "费率：1.5%～2.8%，写在上面了（入账对账口径以每单 feeProjection 为准；存量商户按其冻结费率）。"
     ],
@@ -152,7 +152,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:31:09+00:00",
+  "fetched_at": "2026-12-24T11:30:59+00:00",
   "categories": [
     "billing",
     "billing-2"

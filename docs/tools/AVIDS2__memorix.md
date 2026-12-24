@@ -12,21 +12,23 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,008 |
+| Stars | 1,010 |
 | Star velocity | 2.2/day (history basis, 5d span) |
-| Health score | 53/100 |
+| Health score | 54/100 |
 | Documentation | 76/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-02-14 |
-| Last push | 2026-12-23 (0 days ago) |
-| Analyzed README | 26,994 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (5/5).
+| Last push | 2026-12-24 (0 days ago) |
+| Analyzed README | 27,326 chars from `raw:HEAD/README.md` |
 
 ## What it solves
+
+### Workspace isolation
+
+> sistant? The opt-in Companion SDK remembers a user's preferences between sessions.
 
 ### Memory & context
 
@@ -38,7 +40,7 @@
 
 ### MCP support
 
-> Git identifies the project.
+> ct selection and topic restoration
 
 ### GUI / desktop app
 

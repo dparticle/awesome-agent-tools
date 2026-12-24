@@ -6,9 +6,9 @@
   "url": "https://github.com/NousResearch/hermes-agent",
   "description": "The agent that grows with you",
   "homepage": "https://hermesagent.com",
-  "stars": 275614,
-  "forks": 63079,
-  "open_issues": 58307,
+  "stars": 275859,
+  "forks": 63226,
+  "open_issues": 58648,
   "language": "Python",
   "license": "NOASSERTION",
   "topics": [
@@ -27,12 +27,12 @@
     "openai"
   ],
   "created_at": "2025-07-22T22:22:28Z",
-  "updated_at": "2026-12-23T11:20:20Z",
-  "pushed_at": "2026-12-23T11:27:17Z",
+  "updated_at": "2026-12-24T11:22:12Z",
+  "pushed_at": "2026-12-24T11:27:44Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 518,
+  "age_days": 519,
   "days_since_push": 0,
   "health_score": 93,
   "health_components": {
@@ -44,10 +44,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 275614,
-    "days_span": 518,
-    "stars_per_day": 532.07,
-    "lifetime_stars_per_day": 532.07,
+    "stars_gained": 275859,
+    "days_span": 519,
+    "stars_per_day": 531.52,
+    "lifetime_stars_per_day": 531.52,
     "basis": "lifetime",
     "is_fast_riser": false
   },
@@ -155,22 +155,27 @@
     "highlights": [
       "Windows Defender: Run PowerShell as Admin → Add-MpPreference -ExclusionPath \"$env:LOCALAPPDATA\\hermes\\bin\""
     ],
-    "summary_zh_native": "",
-    "highlights_zh": [],
-    "chinese_readme": ""
+    "summary_zh_native": "Hermes 会记住你的偏好，检索过去的对话，并将复杂任务的处理方法整理成可复用的技能。你可以在电脑或服务器上运行 Hermes，随时用手机继续对话。",
+    "highlights_zh": [
+      "Tool Gateway — 网页搜索、图像生成（FAL）、文本转语音（OpenAI）、云浏览器（Browser Use），全部通过订阅托管。",
+      "API 密钥 — 白名单中的密钥（Telegram、OpenRouter、OpenAI、Anthropic、ElevenLabs）",
+      "技能 — 用户创建的技能 → ~/.hermes/skills/openclaw-imports/",
+      "🔌 HermesClaw — 社区微信桥接：在同一微信账号上运行 Hermes Agent 和 OpenClaw。"
+    ],
+    "chinese_readme": "README.zh-CN.md"
   },
   "discovery": {
     "source": "search",
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:30:22+00:00",
+  "fetched_at": "2026-12-24T11:30:16+00:00",
   "categories": [
-    "isolation-parallelism",
     "memory-sessions",
-    "mobile"
+    "mobile",
+    "parallelism-2"
   ],
-  "primary_category": "mobile",
+  "primary_category": "parallelism-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -6,9 +6,9 @@
   "url": "https://github.com/chen9965/shift",
   "description": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
   "homepage": "",
-  "stars": 1410,
-  "forks": 200,
-  "open_issues": 3,
+  "stars": 1414,
+  "forks": 203,
+  "open_issues": 7,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -30,27 +30,27 @@
     "typescript"
   ],
   "created_at": "2026-11-30T17:27:36Z",
-  "updated_at": "2026-12-23T10:28:45Z",
+  "updated_at": "2026-12-24T09:09:49Z",
   "pushed_at": "2026-12-22T18:46:06Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 22,
-  "days_since_push": 0,
-  "health_score": 71,
+  "age_days": 23,
+  "days_since_push": 1,
+  "health_score": 70,
   "health_components": {
     "popularity": 63.0,
-    "momentum": 53.4,
+    "momentum": 51.2,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 70.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 1410,
-    "days_span": 22,
-    "stars_per_day": 64.09,
-    "lifetime_stars_per_day": 64.09,
+    "stars_gained": 1414,
+    "days_span": 23,
+    "stars_per_day": 61.48,
+    "lifetime_stars_per_day": 61.48,
     "basis": "lifetime",
     "is_fast_riser": true
   },
@@ -175,7 +175,7 @@
       "本机存储包括 Git 工作树和会话、事件数据库（Windows 默认路径为 %APPDATA%\\Shift\\data\\mcp-runtime\\shift.sqlite）。",
       "严格 拦截 > 询问 > 允许 规则引擎：支持命令前缀与路径通配符，内置安全包装器剥离与复合命令（&& / |）逐段校验；拒绝时可附纠偏说明直接回传模型。",
       "内置 Skill 市场一键发现与录用：直接在 Shift 内浏览、搜索并一键录用来自 skills.sh、任意 GitHub 技能仓库 或 本地目录 的专家 Skill，自动锁定 Commit / 内容哈希，更新清晰可控。",
-      "把多名“专家员工”编进同一个并行团队：可以直接把产品评审、TDD 专家、业务开发等多名录用员工编入同一张并行 DAG 里协同作战，也可以随时单独委派任意专家。"
+      "只读零打扰 + 前缀一键「始终允许」：git status / git diff / rg / docker ps 等只读检查在所有模式下静默放行；审批弹窗自动提取安全命令前缀（如 run_command(npm run dev *)）记住到项目或全局规则。"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -184,11 +184,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:30:52+00:00",
+  "fetched_at": "2026-12-24T11:30:45+00:00",
   "categories": [
+    "desktop-ui",
     "isolation-parallelism",
-    "parallelism",
-    "self-hosting-gateways"
+    "parallelism"
   ],
   "primary_category": "isolation-parallelism",
   "lifecycle": {

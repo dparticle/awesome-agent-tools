@@ -14,14 +14,14 @@
 | --- | --- |
 | Stars | 373 |
 | Star velocity | 0.0/day (history basis, 5d span) |
-| Health score | 53/100 |
+| Health score | 52/100 |
 | Documentation | 64/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Go |
 | Created | 2026-04-14 |
-| Last push | 2026-12-16 (7 days ago) |
+| Last push | 2026-12-16 (8 days ago) |
 | Analyzed README | 20,365 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [tigicion/dao-code](https://github.com/tigicion/dao-code)** — Superseded by tigicion/dao-code: covers 100% of capabilities (5/5).
@@ -78,7 +78,7 @@ Score **64/100**, based on these detected signals:
 | --- | ---: |
 | popularity | 51.4 |
 | momentum | 0.0 |
-| maintenance | 100.0 |
+| maintenance | 92.0 |
 | documentation | 64.0 |
 | accessibility | 72.0 |
 

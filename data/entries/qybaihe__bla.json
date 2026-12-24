@@ -6,9 +6,9 @@
   "url": "https://github.com/qybaihe/bla",
   "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
   "homepage": "https://bla.tools",
-  "stars": 9174,
-  "forks": 1103,
-  "open_issues": 21,
+  "stars": 9208,
+  "forks": 1106,
+  "open_issues": 7,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -33,33 +33,33 @@
     "webassembly"
   ],
   "created_at": "2026-10-25T05:25:45Z",
-  "updated_at": "2026-12-23T11:21:31Z",
-  "pushed_at": "2026-12-23T06:00:21Z",
+  "updated_at": "2026-12-24T10:45:39Z",
+  "pushed_at": "2026-12-24T11:28:43Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 59,
+  "age_days": 60,
   "days_since_push": 0,
   "health_score": 71,
   "health_components": {
     "popularity": 79.3,
-    "momentum": 32.8,
+    "momentum": 34.3,
     "maintenance": 100.0,
     "documentation": 81.0,
     "accessibility": 65.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 197,
+    "stars_gained": 206,
     "days_span": 5,
-    "stars_per_day": 39.4,
-    "lifetime_stars_per_day": 155.49,
+    "stars_per_day": 41.2,
+    "lifetime_stars_per_day": 153.47,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "qybaihe/bla",
-    "readme_chars": 37450,
+    "readme_chars": 38132,
     "capabilities": [
       "multi-account-switching",
       "multi-agent-orchestration",
@@ -131,13 +131,13 @@
     "agents": [],
     "summary_en": "English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Türkçe · Русский · Tiếng Việt · ไทย · Deutsch · Español · Français · Українська · Polski · Português (Brasil) · العربية · فارسی · Bahasa Indonesia · Italiano · Ελληνικά · മലയാളം · Roman Urdu · Română",
     "summary_zh": "",
-    "install_hint": "npx -y bla-agents@3.10.20 harden . --dry-run",
+    "install_hint": "npx -y bla-agents@3.12.0 harden . --dry-run",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.668
+      "external_link_ratio": 0.656
     },
     "highlights": [
       "🧠 mu (μ) — Coding agent harness with a tiny judgment kernel (+9.5pp on Terminal-Bench 2.1).",
@@ -153,7 +153,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:30:12+00:00",
+  "fetched_at": "2026-12-24T11:30:09+00:00",
   "categories": [
     "desktop-ui",
     "parallelism"

@@ -8,7 +8,7 @@
   "homepage": "https://www.npmjs.com/package/codex-multi-auth",
   "stars": 585,
   "forks": 77,
-  "open_issues": 3,
+  "open_issues": 1,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -35,32 +35,32 @@
   ],
   "created_at": "2026-02-22T22:37:04Z",
   "updated_at": "2026-12-22T18:54:45Z",
-  "pushed_at": "2026-12-12T08:50:53Z",
+  "pushed_at": "2026-12-24T07:04:55Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 303,
-  "days_since_push": 11,
-  "health_score": 53,
+  "age_days": 304,
+  "days_since_push": 0,
+  "health_score": 54,
   "health_components": {
     "popularity": 55.3,
-    "momentum": 0.5,
-    "maintenance": 92.0,
+    "momentum": 0.3,
+    "maintenance": 100.0,
     "documentation": 66.0,
     "accessibility": 67.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
+    "stars_gained": 2,
     "days_span": 5,
-    "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 1.93,
+    "stars_per_day": 0.4,
+    "lifetime_stars_per_day": 1.92,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "ndycode/codex-multi-auth",
-    "readme_chars": 13667,
+    "readme_chars": 13980,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -138,7 +138,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.366
+      "external_link_ratio": 0.358
     },
     "highlights": [
       "Per-account quota floor — codex-multi-auth account min-remaining keeps a reserve on one account: rotation still uses it, but the runtime benches it once its 5-hour (optionally --weekly 7-da…",
@@ -155,7 +155,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:31:13+00:00",
+  "fetched_at": "2026-12-24T11:31:03+00:00",
   "categories": [
     "billing"
   ],
@@ -184,14 +184,14 @@
         "quota-management",
         "voice-input"
       ],
-      "star_ratio": 38.409,
-      "momentum_ratio": 168.667,
+      "star_ratio": 38.602,
+      "momentum_ratio": 275.5,
       "setup_delta": -9,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "38.41x the stars (22,469 vs 585)",
-        "168.67x the star velocity (101.2/day vs 0.6/day)",
+        "38.60x the stars (22,582 vs 585)",
+        "275.50x the star velocity (110.2/day vs 0.4/day)",
         "no harder to set up (32 vs 41 friction)"
       ],
       "reasons_zh": [],
@@ -225,8 +225,8 @@
           "voice-input",
           "worktree-isolation"
         ],
-        "incumbent_health": 53,
-        "challenger_health": 84,
+        "incumbent_health": 54,
+        "challenger_health": 85,
         "incumbent_setup_score": 41,
         "challenger_setup_score": 32
       }

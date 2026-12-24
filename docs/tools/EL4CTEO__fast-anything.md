@@ -2,7 +2,7 @@
 
 # EL4CTEO/fast-anything
 
-> Give Fast Anything the command that feels slow.
+> Give Fast Anything a command that feels slow.
 
 [Repository](https://github.com/EL4CTEO/fast-anything) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,40 +12,44 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 8,192 |
-| Star velocity | 71.2/day (history basis, 5d span) |
+| Stars | 8,217 |
+| Star velocity | 60.2/day (history basis, 5d span) |
 | Health score | 71/100 |
-| Documentation | 49/100 |
+| Documentation | 50/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-11-21 |
-| Last push | 2026-12-22 (0 days ago) |
-| Analyzed README | 4,665 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-24 (0 days ago) |
+| Analyzed README | 5,500 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Agent runtime
 
-> Anything the command that feels slow.
+> un, tries a change in a private copy and shows you the diff, the time saved and the memory cost.
 
 ### MCP support
 
+> ff, the time saved and the memory cost.
+
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 39/100)
+- **Difficulty:** 🟢 Easy (friction score 25/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `npm i -g @el4cteo/fast-anything`
+- **Quickest install:** `npm install -g @el4cteo/fast-anything`
 
-**Signals that add work:** npm install/build
+**Signals that make it easy:** cargo install, global npm install
 
-*Some setup. needs npm install/build*
+**Signals that add work:** git clone (build from source), npm install/build
+
+*Easy. install via cargo install, global npm install; needs git clone (build from source), npm install/build*
 
 ## Documentation quality
 
-Score **49/100**, based on these detected signals:
+Score **50/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -62,10 +66,10 @@ Score **49/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 78.3 |
-| momentum | 59.3 |
+| momentum | 50.2 |
 | maintenance | 100.0 |
-| documentation | 49.0 |
-| accessibility | 61.0 |
+| documentation | 50.0 |
+| accessibility | 75.0 |
 
 ---
 

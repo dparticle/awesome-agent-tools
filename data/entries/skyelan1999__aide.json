@@ -6,7 +6,7 @@
   "url": "https://github.com/skyelan1999/aide",
   "description": "aide, AI+IDE. Self-hosted AI workspace for developers and engineers. Bring your own models, work with local or SSH projects, and automate coding and project workflows with AI agents, plugins, skills, and MCP. Keep your files, tools, and reviewable changes in one place.",
   "homepage": "https://skyelan1999.github.io/aide/",
-  "stars": 611,
+  "stars": 610,
   "forks": 3,
   "open_issues": 3,
   "language": "Go",
@@ -25,29 +25,29 @@
     "workflow-automation"
   ],
   "created_at": "2026-09-23T11:56:05Z",
-  "updated_at": "2026-12-23T02:39:58Z",
-  "pushed_at": "2026-12-23T10:37:05Z",
+  "updated_at": "2026-12-24T05:49:21Z",
+  "pushed_at": "2026-12-24T09:43:02Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 90,
+  "age_days": 91,
   "days_since_push": 0,
   "health_score": 51,
   "health_components": {
     "popularity": 55.7,
-    "momentum": 2.2,
+    "momentum": 4.5,
     "maintenance": 100.0,
     "documentation": 58.0,
     "accessibility": 43.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 13,
+    "stars_gained": 27,
     "days_span": 5,
-    "stars_per_day": 2.6,
-    "lifetime_stars_per_day": 6.79,
+    "stars_per_day": 5.4,
+    "lifetime_stars_per_day": 6.7,
     "basis": "history",
-    "is_fast_riser": false
+    "is_fast_riser": true
   },
   "analysis": {
     "full_name": "skyelan1999/aide",
@@ -133,16 +133,78 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:31:11+00:00",
+  "fetched_at": "2026-12-24T11:31:01+00:00",
   "categories": [
-    "security"
+    "self-hosting-gateways"
   ],
-  "primary_category": "security",
+  "primary_category": "self-hosting-gateways",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (6/6).",
+    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (6/6)。",
+    "superseded_by": "HKUDS/DeepTutor",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "skyelan1999/aide",
+      "challenger": "hkuds/deeptutor",
+      "incumbent_name": "skyelan1999/aide",
+      "challenger_name": "HKUDS/DeepTutor",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "cross-agent-support",
+        "security-isolation",
+        "self-hosted",
+        "skills-plugins",
+        "team-collaboration",
+        "worktree-isolation"
+      ],
+      "star_ratio": 113.12,
+      "momentum_ratio": 29.259,
+      "setup_delta": 0,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (6/6)",
+        "113.12x the stars (69,003 vs 610)",
+        "29.26x the star velocity (158.0/day vs 5.4/day)",
+        "no harder to set up (57 vs 57 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "cross-agent-support",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "team-collaboration",
+          "worktree-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-account-switching",
+          "multi-agent-orchestration",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 51,
+        "challenger_health": 89,
+        "incumbent_setup_score": 57,
+        "challenger_setup_score": 57
+      }
+    }
   }
 }

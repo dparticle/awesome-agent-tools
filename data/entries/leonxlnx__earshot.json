@@ -6,9 +6,9 @@
   "url": "https://github.com/Leonxlnx/earshot",
   "description": "Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source.",
   "homepage": "https://leonxlnx.github.io/earshot-site/",
-  "stars": 7701,
-  "forks": 634,
-  "open_issues": 13,
+  "stars": 7755,
+  "forks": 639,
+  "open_issues": 19,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -21,27 +21,27 @@
     "sound-effects"
   ],
   "created_at": "2026-10-15T06:52:46Z",
-  "updated_at": "2026-12-23T10:27:23Z",
+  "updated_at": "2026-12-24T10:56:15Z",
   "pushed_at": "2026-12-19T21:49:33Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 69,
-  "days_since_push": 3,
-  "health_score": 68,
+  "age_days": 70,
+  "days_since_push": 4,
+  "health_score": 69,
   "health_components": {
-    "popularity": 77.7,
-    "momentum": 47.0,
+    "popularity": 77.8,
+    "momentum": 48.2,
     "maintenance": 100.0,
     "documentation": 57.0,
     "accessibility": 51.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 282,
+    "stars_gained": 289,
     "days_span": 5,
-    "stars_per_day": 56.4,
-    "lifetime_stars_per_day": 111.61,
+    "stars_per_day": 57.8,
+    "lifetime_stars_per_day": 110.79,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -135,23 +135,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:30:15+00:00",
+  "fetched_at": "2026-12-24T11:30:10+00:00",
   "categories": [
-    "parallelism",
-    "self-hosting-gateways"
+    "parallelism"
   ],
-  "primary_category": "self-hosting-gateways",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "cheaper-inference/OmniRoute",
+    "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "sickn33/agentic-awesome-skills",
     "challenger": "",
     "supersede": {
       "incumbent": "leonxlnx/earshot",
-      "challenger": "cheaper-inference/omniroute",
+      "challenger": "sickn33/agentic-awesome-skills",
       "incumbent_name": "Leonxlnx/earshot",
-      "challenger_name": "cheaper-inference/OmniRoute",
+      "challenger_name": "sickn33/agentic-awesome-skills",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -162,15 +161,15 @@
         "notifications",
         "skills-plugins"
       ],
-      "star_ratio": 12.44,
-      "momentum_ratio": 3.691,
-      "setup_delta": -17,
-      "dominance": 0.962,
+      "star_ratio": 7.069,
+      "momentum_ratio": 10.516,
+      "setup_delta": -26,
+      "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "12.44x the stars (95,800 vs 7,701)",
-        "3.69x the star velocity (208.2/day vs 56.4/day)",
-        "no harder to set up (32 vs 49 friction)"
+        "7.07x the stars (54,818 vs 7,755)",
+        "10.52x the star velocity (607.8/day vs 57.8/day)",
+        "no harder to set up (23 vs 49 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -182,8 +181,6 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "api-gateway",
-          "auto-failover",
           "billing-metering",
           "cross-agent-support",
           "gui-desktop",
@@ -193,17 +190,16 @@
           "model-routing",
           "multi-agent-orchestration",
           "notifications",
-          "quota-management",
           "security-isolation",
           "self-hosted",
           "skills-plugins",
-          "usage-analytics",
-          "worktree-isolation"
+          "team-collaboration",
+          "usage-analytics"
         ],
-        "incumbent_health": 68,
+        "incumbent_health": 69,
         "challenger_health": 93,
         "incumbent_setup_score": 49,
-        "challenger_setup_score": 32
+        "challenger_setup_score": 23
       }
     }
   }

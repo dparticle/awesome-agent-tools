@@ -6,8 +6,8 @@
   "url": "https://github.com/PopostAI/popost",
   "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
   "homepage": "https://popost.ai",
-  "stars": 9443,
-  "forks": 585,
+  "stars": 10320,
+  "forks": 618,
   "open_issues": 3,
   "language": "TypeScript",
   "license": "NOASSERTION",
@@ -34,16 +34,16 @@
     "youtube"
   ],
   "created_at": "2026-11-19T07:20:33Z",
-  "updated_at": "2026-12-23T11:29:16Z",
-  "pushed_at": "2026-12-23T05:35:23Z",
+  "updated_at": "2026-12-24T11:28:57Z",
+  "pushed_at": "2026-12-24T10:59:37Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 34,
+  "age_days": 35,
   "days_since_push": 0,
-  "health_score": 85,
+  "health_score": 86,
   "health_components": {
-    "popularity": 79.5,
+    "popularity": 80.3,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 45.0,
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 9443,
-    "days_span": 34,
-    "stars_per_day": 277.74,
-    "lifetime_stars_per_day": 277.74,
-    "basis": "lifetime",
+    "stars_gained": 4900,
+    "days_span": 5,
+    "stars_per_day": 980.0,
+    "lifetime_stars_per_day": 294.86,
+    "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "PopostAI/popost",
-    "readme_chars": 39338,
+    "readme_chars": 40619,
     "capabilities": [
       "auto-failover",
       "model-routing",
@@ -137,7 +137,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.296
+      "external_link_ratio": 1.256
     },
     "highlights": [],
     "summary_zh_native": "Popost 是社媒内容复刻与创作 Skill，支持包括 Codex、Claude Code（CC）、DSH、WorkBuddy 在内的 20+ AI Agent。你可以直接在 Agent 里提出需求，把参考链接、主题和素材交给 Agent，支持视频和图文类型的复刻。它会基于你的要求完成参考分析与制作，交付成品和可继续修改的工程。",
@@ -149,8 +149,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:30:12+00:00",
+  "fetched_at": "2026-12-24T11:30:08+00:00",
   "categories": [
+    "billing-2",
     "failover"
   ],
   "primary_category": "failover",

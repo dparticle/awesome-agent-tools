@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 773 |
-| Star velocity | 0.0/day (history basis, 41d span) |
+| Stars | 774 |
+| Star velocity | 0.0/day (history basis, 5d span) |
 | Health score | 48/100 |
 | Documentation | 28/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | not declared |
 | Language | Java |
 | Created | 2026-03-12 |
-| Last push | 2026-11-02 (51 days ago) |
+| Last push | 2026-11-02 (52 days ago) |
 | Analyzed README | 2,493 chars from `raw:HEAD/README.md` |
 
 ## What it solves

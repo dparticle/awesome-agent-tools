@@ -6,34 +6,34 @@
   "url": "https://github.com/oracle/mcp",
   "description": "Repository containing MCP (Model Context Protocol) servers that provides a suite of tools for managing and interacting with Oracle products.",
   "homepage": "",
-  "stars": 497,
+  "stars": 496,
   "forks": 165,
   "open_issues": 49,
   "language": "Python",
   "license": "UPL-1.0",
   "topics": [],
   "created_at": "2025-07-27T08:02:34Z",
-  "updated_at": "2026-12-22T11:45:58Z",
+  "updated_at": "2026-12-23T16:18:16Z",
   "pushed_at": "2026-12-23T05:51:11Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 514,
-  "days_since_push": 0,
+  "age_days": 515,
+  "days_since_push": 1,
   "health_score": 54,
   "health_components": {
     "popularity": 53.9,
-    "momentum": 0.5,
+    "momentum": 0.3,
     "maintenance": 100.0,
     "documentation": 61.0,
     "accessibility": 72.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
+    "stars_gained": 2,
     "days_span": 5,
-    "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 0.97,
+    "stars_per_day": 0.4,
+    "lifetime_stars_per_day": 0.96,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -139,81 +139,18 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:31:18+00:00",
+  "fetched_at": "2026-12-24T11:31:07+00:00",
   "categories": [
     "desktop-ui",
-    "parallelism",
-    "self-hosting-gateways"
+    "memory-sessions",
+    "parallelism"
   ],
-  "primary_category": "self-hosting-gateways",
+  "primary_category": "memory-sessions",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (6/6).",
-    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (6/6)。",
-    "superseded_by": "cheaper-inference/OmniRoute",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "oracle/mcp",
-      "challenger": "cheaper-inference/omniroute",
-      "incumbent_name": "oracle/mcp",
-      "challenger_name": "cheaper-inference/OmniRoute",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "mcp-support",
-        "model-routing",
-        "multi-agent-orchestration",
-        "security-isolation"
-      ],
-      "star_ratio": 192.757,
-      "momentum_ratio": 347.0,
-      "setup_delta": 4,
-      "dominance": 0.98,
-      "reasons": [
-        "covers 100% of capabilities (6/6)",
-        "192.76x the stars (95,800 vs 497)",
-        "347.00x the star velocity (208.2/day vs 0.6/day)",
-        "slightly heavier setup (+4 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "mcp-support",
-          "model-routing",
-          "multi-agent-orchestration",
-          "security-isolation"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "quota-management",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "usage-analytics",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 54,
-        "challenger_health": 93,
-        "incumbent_setup_score": 28,
-        "challenger_setup_score": 32
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

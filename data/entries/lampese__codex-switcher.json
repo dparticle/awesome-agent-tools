@@ -6,9 +6,9 @@
   "url": "https://github.com/Lampese/codex-switcher",
   "description": "A Desktop Application for Managing Multiple OpenAI Codex CLI Accounts",
   "homepage": "",
-  "stars": 990,
-  "forks": 171,
-  "open_issues": 70,
+  "stars": 996,
+  "forks": 172,
+  "open_issues": 68,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -21,53 +21,56 @@
     "vibe-coding"
   ],
   "created_at": "2026-01-14T02:44:13Z",
-  "updated_at": "2026-12-23T08:44:12Z",
-  "pushed_at": "2026-12-23T07:00:30Z",
+  "updated_at": "2026-12-24T03:45:33Z",
+  "pushed_at": "2026-12-24T10:44:28Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 343,
+  "age_days": 344,
   "days_since_push": 0,
-  "health_score": 52,
+  "health_score": 53,
   "health_components": {
-    "popularity": 59.9,
-    "momentum": 3.2,
+    "popularity": 60.0,
+    "momentum": 3.8,
     "maintenance": 100.0,
-    "documentation": 36.0,
+    "documentation": 39.0,
     "accessibility": 72.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 19,
+    "stars_gained": 23,
     "days_span": 5,
-    "stars_per_day": 3.8,
-    "lifetime_stars_per_day": 2.89,
+    "stars_per_day": 4.6,
+    "lifetime_stars_per_day": 2.9,
     "basis": "history",
-    "is_fast_riser": false
+    "is_fast_riser": true
   },
   "analysis": {
     "full_name": "Lampese/codex-switcher",
-    "readme_chars": 15949,
+    "readme_chars": 23225,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
       "auto-failover",
       "multi-agent-orchestration",
-      "gui-desktop"
+      "gui-desktop",
+      "cross-agent-support"
     ],
     "capability_evidence": {
       "multi-account-switching": "ew real-time 5-hour session and weekly usage, reset timing, credits, and subscription expiry",
-      "quota-management": "nnel when you expose the chosen port safely.",
-      "auto-failover": "to restore the window’s position and size.",
-      "multi-agent-orchestration": "nable Auto-resume interrupted conversations after switching in Settings or the close-and-switch confirmation dialog.",
-      "gui-desktop": "update package is available, the app shows an update prompt and can install it from inside the app. ### Build from Source #### Prerequisites - Node.js (v18+) - pnpm - Rust > Windows: the pnpm tauri script runs through a…"
+      "quota-management": "unning macOS and Windows chats interrupted by account switching",
+      "auto-failover": "restore the window’s position and size.",
+      "multi-agent-orchestration": "e **Auto-resume interrupted conversations after switching** in Settings or the close-and-switch confirmation dialog.",
+      "gui-desktop": "update package is available, the app shows an update prompt and can install it from inside the app. ### Build from Source #### Prerequisites - Node.js (v18+) - pnpm - Rust > Windows: the pnpm tauri script runs through a…",
+      "cross-agent-support": "Mentions Claude Code, Codex"
     },
     "capability_hits": {
       "multi-account-switching": 5,
-      "quota-management": 3,
+      "quota-management": 6,
       "auto-failover": 4,
       "multi-agent-orchestration": 1,
-      "gui-desktop": 8
+      "gui-desktop": 8,
+      "cross-agent-support": 2
     },
     "friction": {
       "level": "low",
@@ -99,17 +102,19 @@
       "note_en": "Easy. install via download a release binary, native installer / package; needs git clone (build from source), pnpm install/build; configure environment variables, OAuth login flow; GUI application",
       "note_zh": "较易上手。可通过 download a release binary、native installer / package 安装；需要 git clone (build from source)、pnpm install/build；需配置 environment variables、OAuth login flow；GUI application"
     },
-    "doc_score": 36,
+    "doc_score": 39,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
       "has section headings",
-      "documents installation"
+      "documents installation",
+      "long, detailed README"
     ],
     "agents": [
+      "Claude Code",
       "Codex"
     ],
-    "summary_en": "A Desktop Application for Managing Multiple OpenAI Codex Accounts Easily switch between accounts, monitor usage, schedule warm-ups, and stay in control of your quota",
+    "summary_en": "A Desktop Application for Managing Multiple OpenAI Codex Accounts, and Claude Accounts in Beta Easily switch between accounts, monitor usage, schedule warm-ups, and stay in control of your quota",
     "summary_zh": "",
     "install_hint": "",
     "source": "raw:HEAD/README.md",
@@ -119,13 +124,13 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.313
+      "external_link_ratio": 0.344
     },
     "highlights": [
       "Timed – pick specific times of day (e.g.",
       "Conversation Recovery – Optionally continue quota-stopped chats and running macOS and Windows chats interrupted by account switching",
       "Rate-Limit Monitoring – View real-time 5-hour session and weekly usage, reset timing, credits, and subscription expiry",
-      "macOS Dock Control – Keep Codex Switcher in the Dock or run it as a menu bar only app, with a first-close prompt and a tray fallback"
+      "Claude Accounts (Beta) – Switch between accounts of Claude Desktop and Claude Code, keep your Claude Code chats, watch the 5-hour and weekly limits, and warm accounts up, see Claude Accounts"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -136,15 +141,15 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:31:02+00:00",
+  "fetched_at": "2026-12-24T11:30:53+00:00",
   "categories": [
     "billing"
   ],
   "primary_category": "billing",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by jlcodes99/cockpit-tools: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 jlcodes99/cockpit-tools 取代：covers 100% of capabilities (5/5)。",
+    "note_en": "Superseded by jlcodes99/cockpit-tools: covers 100% of capabilities (6/6).",
+    "note_zh": "已被 jlcodes99/cockpit-tools 取代：covers 100% of capabilities (6/6)。",
     "superseded_by": "jlcodes99/cockpit-tools",
     "challenger": "",
     "supersede": {
@@ -158,25 +163,27 @@
       "coverage": 1.0,
       "covered": [
         "auto-failover",
+        "cross-agent-support",
         "gui-desktop",
         "multi-account-switching",
         "multi-agent-orchestration",
         "quota-management"
       ],
-      "star_ratio": 22.696,
-      "momentum_ratio": 26.632,
+      "star_ratio": 22.673,
+      "momentum_ratio": 23.957,
       "setup_delta": -4,
       "dominance": 1.0,
       "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "22.70x the stars (22,469 vs 990)",
-        "26.63x the star velocity (101.2/day vs 3.8/day)",
+        "covers 100% of capabilities (6/6)",
+        "22.67x the stars (22,582 vs 996)",
+        "23.96x the star velocity (110.2/day vs 4.6/day)",
         "no harder to set up (32 vs 36 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
         "incumbent_capabilities": [
           "auto-failover",
+          "cross-agent-support",
           "gui-desktop",
           "multi-account-switching",
           "multi-agent-orchestration",
@@ -202,8 +209,8 @@
           "voice-input",
           "worktree-isolation"
         ],
-        "incumbent_health": 52,
-        "challenger_health": 84,
+        "incumbent_health": 53,
+        "challenger_health": 85,
         "incumbent_setup_score": 36,
         "challenger_setup_score": 32
       }

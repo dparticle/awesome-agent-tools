@@ -7,7 +7,7 @@
   "description": "The Agentic Startup - A collection of Claude Code commands, skills, and agents.",
   "homepage": "https://www.r16t.com/agentic-startup",
   "stars": 589,
-  "forks": 71,
+  "forks": 72,
   "open_issues": 0,
   "language": "JavaScript",
   "license": "MIT",
@@ -23,8 +23,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 498,
-  "days_since_push": 9,
+  "age_days": 499,
+  "days_since_push": 10,
   "health_score": 51,
   "health_components": {
     "popularity": 55.4,
@@ -124,23 +124,23 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:31:13+00:00",
+  "fetched_at": "2026-12-24T11:31:02+00:00",
   "categories": [
-    "isolation-parallelism",
-    "parallelism"
+    "parallelism",
+    "parallelism-2"
   ],
-  "primary_category": "isolation-parallelism",
+  "primary_category": "parallelism-2",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by pedrohcgs/claude-code-my-workflow: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 pedrohcgs/claude-code-my-workflow 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "pedrohcgs/claude-code-my-workflow",
+    "note_en": "Superseded by NousResearch/hermes-agent: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 NousResearch/hermes-agent 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "NousResearch/hermes-agent",
     "challenger": "",
     "supersede": {
       "incumbent": "rsmdt/the-startup",
-      "challenger": "pedrohcgs/claude-code-my-workflow",
+      "challenger": "nousresearch/hermes-agent",
       "incumbent_name": "rsmdt/the-startup",
-      "challenger_name": "pedrohcgs/claude-code-my-workflow",
+      "challenger_name": "NousResearch/hermes-agent",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -151,15 +151,15 @@
         "parallel-execution",
         "skills-plugins"
       ],
-      "star_ratio": 3.07,
-      "momentum_ratio": 13.0,
-      "setup_delta": -17,
+      "star_ratio": 468.351,
+      "momentum_ratio": 2657.6,
+      "setup_delta": -10,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "3.07x the stars (1,808 vs 589)",
-        "13.00x the star velocity (2.6/day vs 0.2/day)",
-        "no harder to set up (8 vs 25 friction)"
+        "468.35x the stars (275,859 vs 589)",
+        "2657.60x the star velocity (531.5/day vs 0.2/day)",
+        "no harder to set up (15 vs 25 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -174,17 +174,18 @@
           "gui-desktop",
           "mcp-support",
           "memory-context",
+          "mobile-access",
           "model-routing",
           "multi-agent-orchestration",
           "parallel-execution",
-          "security-isolation",
-          "skills-plugins",
-          "worktree-isolation"
+          "remote-control",
+          "session-persistence",
+          "skills-plugins"
         ],
         "incumbent_health": 51,
-        "challenger_health": 58,
+        "challenger_health": 93,
         "incumbent_setup_score": 25,
-        "challenger_setup_score": 8
+        "challenger_setup_score": 15
       }
     }
   }

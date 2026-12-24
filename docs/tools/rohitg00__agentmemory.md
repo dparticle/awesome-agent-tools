@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 31,063 |
-| Star velocity | 16.2/day (history basis, 5d span) |
+| Stars | 31,089 |
+| Star velocity | 17.4/day (history basis, 5d span) |
 | Health score | 67/100 |
 | Documentation | 73/100 |
 | Tier | ✅ Recommended |
@@ -22,7 +22,7 @@
 | Language | TypeScript |
 | Created | 2026-02-25 |
 | Last push | 2026-12-23 (0 days ago) |
-| Analyzed README | 124,323 chars from `raw:HEAD/README.md` |
+| Analyzed README | 124,084 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -46,7 +46,7 @@
 
 ### Memory & context
 
-> Auto-forget checks contradictions only between memories with the same agent scope, excluding pairs with different explicit projects; an unscoped project can still be compared with a scoped one.
+> changed, only new ones need summarizing.
 
 ### Skills & plugins
 
@@ -117,8 +117,8 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 89.8 |
-| momentum | 13.5 |
+| popularity | 89.9 |
+| momentum | 14.5 |
 | maintenance | 100.0 |
 | documentation | 73.0 |
 | accessibility | 59.0 |

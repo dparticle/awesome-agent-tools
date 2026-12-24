@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 23,750 |
-| Star velocity | 5.1/day (lifetime basis, 4633d span) |
+| Star velocity | 5.1/day (lifetime basis, 4634d span) |
 | Health score | 57/100 |
 | Documentation | 54/100 |
 | Tier | 🔹 Notable |
@@ -21,16 +21,12 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2014-04-16 |
-| Last push | 2026-12-22 (0 days ago) |
-| Analyzed README | 13,503 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-24 (0 days ago) |
+| Analyzed README | 13,399 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Workspace isolation
-
-### Model / provider routing
-
-> stgreSQL on localhost:5432 with user and password postgres.
 
 ### Billing & metering
 
@@ -38,7 +34,7 @@
 
 ### Agent runtime
 
-> With the placeholder RESENDAPI_KEY, a delivery error appears next to the code; the code still works.
+> and enter any email address.
 
 ### Cross-agent support
 

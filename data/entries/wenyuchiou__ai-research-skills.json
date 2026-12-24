@@ -6,7 +6,7 @@
   "url": "https://github.com/WenyuChiou/ai-research-skills",
   "description": "Universal SKILL.md catalog for research workflows: literature review, research design, project memory, manuscript writing, and cross-agent delegation for Claude Code, Codex, Gemini, Cursor, OpenClaw, and generic AI clients.",
   "homepage": "https://github.com/WenyuChiou/ai-research-skills/blob/main/README.md",
-  "stars": 762,
+  "stars": 763,
   "forks": 56,
   "open_issues": 1,
   "language": "Python",
@@ -34,27 +34,27 @@
     "zotero"
   ],
   "created_at": "2026-04-25T17:46:37Z",
-  "updated_at": "2026-12-22T16:36:50Z",
+  "updated_at": "2026-12-24T08:52:19Z",
   "pushed_at": "2026-12-23T05:22:06Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 241,
-  "days_since_push": 0,
+  "age_days": 242,
+  "days_since_push": 1,
   "health_score": 54,
   "health_components": {
-    "popularity": 57.6,
-    "momentum": 2.0,
+    "popularity": 57.7,
+    "momentum": 1.8,
     "maintenance": 100.0,
     "documentation": 58.0,
     "accessibility": 69.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 12,
+    "stars_gained": 11,
     "days_span": 5,
-    "stars_per_day": 2.4,
-    "lifetime_stars_per_day": 3.16,
+    "stars_per_day": 2.2,
+    "lifetime_stars_per_day": 3.15,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -141,7 +141,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:31:08+00:00",
+  "fetched_at": "2026-12-24T11:30:58+00:00",
   "categories": [
     "parallelism"
   ],
@@ -168,14 +168,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 71.513,
-      "momentum_ratio": 232.5,
+      "star_ratio": 71.845,
+      "momentum_ratio": 276.273,
       "setup_delta": -8,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "71.51x the stars (54,493 vs 762)",
-        "232.50x the star velocity (558.0/day vs 2.4/day)",
+        "71.85x the stars (54,818 vs 763)",
+        "276.27x the star velocity (607.8/day vs 2.2/day)",
         "no harder to set up (23 vs 31 friction)"
       ],
       "reasons_zh": [],

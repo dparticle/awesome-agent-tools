@@ -27,8 +27,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1927,
-  "days_since_push": 11,
+  "age_days": 1928,
+  "days_since_push": 12,
   "health_score": 47,
   "health_components": {
     "popularity": 50.2,
@@ -148,12 +148,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:31:31+00:00",
+  "fetched_at": "2026-12-24T11:31:18+00:00",
   "categories": [
     "isolation-parallelism",
-    "security"
+    "parallelism-2",
+    "self-hosting-gateways"
   ],
-  "primary_category": "isolation-parallelism",
+  "primary_category": "parallelism-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

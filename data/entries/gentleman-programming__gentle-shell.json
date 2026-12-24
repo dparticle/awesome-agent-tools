@@ -6,9 +6,9 @@
   "url": "https://github.com/Gentleman-Programming/gentle-shell",
   "description": "Gentle Shell is a Pi-native workspace for AI-assisted development, bringing parallel coding agents, live tasks, Git diffs, persistent memory, and permission controls into one terminal interface. Powered by Gentle AI and Organic Driven Development (ODD).",
   "homepage": "https://gentlemanprogramming.com/gentle-shell/",
-  "stars": 3531,
-  "forks": 350,
-  "open_issues": 418,
+  "stars": 3546,
+  "forks": 355,
+  "open_issues": 417,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,27 +34,27 @@
     "tdd"
   ],
   "created_at": "2026-05-10T10:11:33Z",
-  "updated_at": "2026-12-23T11:10:05Z",
-  "pushed_at": "2026-12-23T08:24:59Z",
+  "updated_at": "2026-12-24T08:43:09Z",
+  "pushed_at": "2026-12-24T04:24:07Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 227,
+  "age_days": 228,
   "days_since_push": 0,
   "health_score": 62,
   "health_components": {
     "popularity": 71.0,
-    "momentum": 6.8,
+    "momentum": 8.5,
     "maintenance": 100.0,
     "documentation": 67.0,
     "accessibility": 78.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 41,
+    "stars_gained": 51,
     "days_span": 5,
-    "stars_per_day": 8.2,
-    "lifetime_stars_per_day": 15.56,
+    "stars_per_day": 10.2,
+    "lifetime_stars_per_day": 15.55,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -178,11 +178,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:30:44+00:00",
+  "fetched_at": "2026-12-24T11:30:37+00:00",
   "categories": [
     "failover",
-    "isolation-parallelism",
-    "mobile"
+    "mobile",
+    "parallelism"
   ],
   "primary_category": "mobile",
   "lifecycle": {

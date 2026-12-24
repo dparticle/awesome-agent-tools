@@ -2,7 +2,7 @@
 
 # nurettincoban/ai-prd-workflow
 
-> Idea or existing code → verified PRD → features → rules → sequenced RFCs → reviewed, tested code
+> A lockfile for your spec.
 
 [Repository](https://github.com/nurettincoban/ai-prd-workflow) · [Back to index](../../README.md) · Category: **None**
 
@@ -15,24 +15,20 @@
 | Stars | 321 |
 | Star velocity | 0.2/day (history basis, 5d span) |
 | Health score | 53/100 |
-| Documentation | 61/100 |
+| Documentation | 53/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2025-03-09 |
-| Last push | 2026-12-23 (0 days ago) |
-| Analyzed README | 18,781 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-24 (0 days ago) |
+| Analyzed README | 18,992 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Skills & plugins
 
-> ds, so decisions outlive the chat session.
-
-### Agent runtime
-
-> License: MIT GitHub stars Claude Code Agent Skills 🌐 Website · See a real run · Quick start · How it works · Why · Evidence · Install options English · 简体中文 · Türkçe · 日本語 · 한국어 · Español --- AI coding agents write code…
+> ocuments agree with each other, and that none was reworded after something was built on it.
 
 ### Cross-agent support
 
@@ -40,29 +36,28 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 25/100)
+- **Difficulty:** 🟢 Turnkey (friction score 18/100)
 - **Out of the box:** no
-- **Non-programmer friendly:** no
+- **Non-programmer friendly:** yes
 - **Quickest install:** `curl -fsSL https://raw.githubusercontent.com/nurettincoban/ai-prd-workflow/main/install.sh | bash -s -- .`
 
 **Signals that make it easy:** curl | sh installer
 
 **Signals that add work:** git clone (build from source)
 
-*Easy. install via curl | sh installer; needs git clone (build from source)*
+*Turnkey. install via curl | sh installer; needs git clone (build from source); no-code positioning*
 
 ## Documentation quality
 
-Score **61/100**, based on these detected signals:
+Score **53/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
 - has section headings
-- has a quick-start section
 - documents installation
-- documents configuration
 - has contribution guidance
 - mentions licensing
+- links to dedicated docs
 - has a Chinese translation
 
 ## Score breakdown
@@ -72,8 +67,8 @@ Score **61/100**, based on these detected signals:
 | popularity | 50.1 |
 | momentum | 0.2 |
 | maintenance | 100.0 |
-| documentation | 61.0 |
-| accessibility | 75.0 |
+| documentation | 53.0 |
+| accessibility | 90.0 |
 
 ---
 

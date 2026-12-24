@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2025-10-28 |
-| Last push | 2026-12-20 (3 days ago) |
-| Analyzed README | 32,908 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-24 (0 days ago) |
+| Analyzed README | 34,859 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 

@@ -6,9 +6,9 @@
   "url": "https://github.com/codecoradev/uteke",
   "description": "Long-term memory for AI agents (MCP). One Rust binary, offline, 98.2% recall@5 on LongMemEval-S. Works with Claude Code, Cursor, Codex. Self-host free or use Uteke Cloud.",
   "homepage": "https://uteke.app",
-  "stars": 345,
+  "stars": 347,
   "forks": 34,
-  "open_issues": 31,
+  "open_issues": 30,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -34,26 +34,26 @@
     "vector-database"
   ],
   "created_at": "2026-05-29T00:27:31Z",
-  "updated_at": "2026-12-23T09:22:42Z",
-  "pushed_at": "2026-12-23T11:16:29Z",
+  "updated_at": "2026-12-24T09:05:58Z",
+  "pushed_at": "2026-12-23T12:54:07Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "develop",
-  "age_days": 208,
+  "age_days": 209,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
     "popularity": 50.8,
-    "momentum": 1.0,
+    "momentum": 1.2,
     "maintenance": 100.0,
     "documentation": 62.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 6,
+    "stars_gained": 7,
     "days_span": 5,
-    "stars_per_day": 1.2,
+    "stars_per_day": 1.4,
     "lifetime_stars_per_day": 1.66,
     "basis": "history",
     "is_fast_riser": false
@@ -160,17 +160,73 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:31:28+00:00",
+  "fetched_at": "2026-12-24T11:31:16+00:00",
   "categories": [
-    "memory-sessions",
-    "self-hosting-gateways"
+    "memory-sessions"
   ],
   "primary_category": "memory-sessions",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by GoogleCloudPlatform/knowledge-compiler: covers 100% of capabilities (6/6).",
+    "note_zh": "已被 GoogleCloudPlatform/knowledge-compiler 取代：covers 100% of capabilities (6/6)。",
+    "superseded_by": "GoogleCloudPlatform/knowledge-compiler",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "codecoradev/uteke",
+      "challenger": "googlecloudplatform/knowledge-compiler",
+      "incumbent_name": "codecoradev/uteke",
+      "challenger_name": "GoogleCloudPlatform/knowledge-compiler",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "memory-context",
+        "multi-agent-orchestration",
+        "self-hosted"
+      ],
+      "star_ratio": 1.259,
+      "momentum_ratio": 3.286,
+      "setup_delta": -12,
+      "dominance": 0.75,
+      "reasons": [
+        "covers 100% of capabilities (6/6)",
+        "1.26x the stars (437 vs 347)",
+        "3.29x the star velocity (4.6/day vs 1.4/day)",
+        "no harder to set up (18 vs 30 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "multi-agent-orchestration",
+          "self-hosted"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "multi-agent-orchestration",
+          "notifications",
+          "self-hosted",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 53,
+        "challenger_health": 57,
+        "incumbent_setup_score": 30,
+        "challenger_setup_score": 18
+      }
+    }
   }
 }

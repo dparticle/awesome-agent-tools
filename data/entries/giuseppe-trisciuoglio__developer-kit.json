@@ -36,8 +36,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 428,
-  "days_since_push": 104,
+  "age_days": 429,
+  "days_since_push": 105,
   "health_score": 39,
   "health_components": {
     "popularity": 51.7,
@@ -147,22 +147,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:31:25+00:00",
+  "fetched_at": "2026-12-24T11:31:13+00:00",
   "categories": [
     "parallelism"
   ],
   "primary_category": "parallelism",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "sickn33/agentic-awesome-skills",
+    "note_en": "Superseded by kajisho5/ffmpeg-skill: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 kajisho5/ffmpeg-skill 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "kajisho5/ffmpeg-skill",
     "challenger": "",
     "supersede": {
       "incumbent": "giuseppe-trisciuoglio/developer-kit",
-      "challenger": "sickn33/agentic-awesome-skills",
+      "challenger": "kajisho5/ffmpeg-skill",
       "incumbent_name": "giuseppe-trisciuoglio/developer-kit",
-      "challenger_name": "sickn33/agentic-awesome-skills",
+      "challenger_name": "kajisho5/ffmpeg-skill",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -174,15 +174,15 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 141.909,
-      "momentum_ratio": 2790.0,
-      "setup_delta": -43,
+      "star_ratio": 48.547,
+      "momentum_ratio": 858.0,
+      "setup_delta": -16,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "141.91x the stars (54,493 vs 384)",
-        "2790.00x the star velocity (558.0/day vs 0.2/day)",
-        "no harder to set up (23 vs 66 friction)"
+        "48.55x the stars (18,642 vs 384)",
+        "858.00x the star velocity (171.6/day vs 0.2/day)",
+        "no harder to set up (50 vs 66 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -195,25 +195,21 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "billing-metering",
+          "api-gateway",
+          "auto-failover",
           "cross-agent-support",
-          "gui-desktop",
           "mcp-support",
           "memory-context",
-          "mobile-access",
-          "model-routing",
           "multi-agent-orchestration",
           "notifications",
           "security-isolation",
-          "self-hosted",
           "skills-plugins",
-          "team-collaboration",
-          "usage-analytics"
+          "voice-input"
         ],
         "incumbent_health": 39,
-        "challenger_health": 93,
+        "challenger_health": 92,
         "incumbent_setup_score": 66,
-        "challenger_setup_score": 23
+        "challenger_setup_score": 50
       }
     }
   }

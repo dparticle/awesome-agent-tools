@@ -6,9 +6,9 @@
   "url": "https://github.com/qixing-jk/all-api-hub",
   "description": "All-in-one New-API/Sub2API account hub: balance/usage dashboard, auto check-in, one-click keys, price comparison, health checks, plus advanced channel management | 一站式 New-API/Sub2API 等中转站账号管理：余额/用量看板、自动签到、密钥一键使用、价格对比、可用性测试，另提供高级渠道管理",
   "homepage": "https://all-api-hub.qixing1217.top/",
-  "stars": 5414,
-  "forks": 376,
-  "open_issues": 91,
+  "stars": 5439,
+  "forks": 378,
+  "open_issues": 84,
   "language": "TypeScript",
   "license": "AGPL-3.0",
   "topics": [
@@ -30,35 +30,36 @@
     "voapi"
   ],
   "created_at": "2025-09-08T15:51:38Z",
-  "updated_at": "2026-12-23T11:07:20Z",
-  "pushed_at": "2026-12-23T10:41:20Z",
+  "updated_at": "2026-12-24T10:54:29Z",
+  "pushed_at": "2026-12-24T07:09:10Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 470,
+  "age_days": 471,
   "days_since_push": 0,
-  "health_score": 71,
+  "health_score": 69,
   "health_components": {
     "popularity": 74.7,
-    "momentum": 45.3,
+    "momentum": 49.0,
     "maintenance": 100.0,
-    "documentation": 68.0,
-    "accessibility": 67.0
+    "documentation": 65.0,
+    "accessibility": 53.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 272,
+    "stars_gained": 294,
     "days_span": 5,
-    "stars_per_day": 54.4,
-    "lifetime_stars_per_day": 11.52,
+    "stars_per_day": 58.8,
+    "lifetime_stars_per_day": 11.55,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "qixing-jk/all-api-hub",
-    "readme_chars": 23573,
+    "readme_chars": 24098,
     "capabilities": [
       "multi-account-switching",
+      "quota-management",
       "model-routing",
       "billing-metering",
       "usage-analytics",
@@ -68,30 +69,33 @@
     ],
     "capability_evidence": {
       "multi-account-switching": "nd Supported Export Tools",
-      "model-routing": "xport Quota inspection across sites, one-click copying, and client config exports",
+      "quota-management": "",
+      "model-routing": "and edit API keys across sites from one place.",
       "billing-metering": "",
-      "usage-analytics": "scheduled polling, smart retry, and reward tracking",
-      "self-hosted": "automated check-ins, WebDAV auto-sync, or model sync completes, receive the result through your browser or a configured notification method so failures and exceptions can be handled promptly.",
-      "notifications": "nd other updates—no need to check sites one by one.",
-      "cross-agent-support": "Mentions Claude Code, Cursor, Kilo Code, Roo Code"
+      "usage-analytics": "lti-account scheduled polling, smart retry, and reward tracking",
+      "self-hosted": "- **Self-hosted admin backends & AI gateways**: OmniRoute, CLIProxyAPI, New API, Magpie, Sub2API, gpt-load, AxonHub, Claude Code Hub, Octopus, Veloera, DoneHub, and more, for channel or provider management, with mig",
+      "notifications": "API compatibility before configuring your client.",
+      "cross-agent-support": "Mentions Claude Code, Codex, Cursor, Gemini CLI"
     },
     "capability_hits": {
       "multi-account-switching": 2,
-      "model-routing": 1,
+      "quota-management": 1,
+      "model-routing": 2,
       "billing-metering": 1,
       "usage-analytics": 1,
-      "self-hosted": 5,
+      "self-hosted": 4,
       "notifications": 1,
-      "cross-agent-support": 4
+      "cross-agent-support": 6
     },
     "friction": {
       "level": "moderate",
-      "score": 41,
+      "score": 47,
       "out_of_the_box": false,
-      "non_programmer_friendly": true,
+      "non_programmer_friendly": false,
       "easy_signals": [],
       "hard_signals": [],
       "config_signals": [
+        "API key configuration",
         "sign-in required",
         "API token/secret",
         "database migration"
@@ -105,10 +109,10 @@
         "Android",
         "Web"
       ],
-      "note_en": "Some setup. configure sign-in required, API token/secret; one-click setup",
-      "note_zh": "需要一些配置。需配置 sign-in required、API token/secret；one-click setup"
+      "note_en": "Some setup. configure API key configuration, sign-in required; one-click setup",
+      "note_zh": "需要一些配置。需配置 API key configuration、sign-in required；one-click setup"
     },
-    "doc_score": 68,
+    "doc_score": 65,
     "doc_signals": [
       "contains screenshots/diagrams",
       "has section headings",
@@ -120,12 +124,13 @@
       "mentions licensing",
       "has a Chinese translation",
       "documents changes",
-      "reports benchmarks",
       "explains architecture",
       "long, detailed README"
     ],
     "agents": [
       "Claude Code",
+      "Codex",
+      "Gemini CLI",
       "Cursor",
       "Cline / Roo"
     ],
@@ -139,20 +144,20 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 2.885
+      "external_link_ratio": 2.946
     },
     "highlights": [
-      "Quickly Create Gateway Channels: Turn saved site accounts or credentials from the API Credential Library into self-hosted AI gateway channels, then call models through the gateway and switc…",
+      "Manage Popular AI Gateways in One Place: Manage channels and providers for gateways such as OmniRoute, CLIProxyAPI, New API, and Magpie without opening each admin panel.",
+      "One-Click Client Export: Export API settings to CC Switch, Cherry Studio, Claude Code Router, and other supported tools without retyping URLs and keys.",
       "Batch imports can combine same-site keys on Magpie, New API, Octopus, gpt-load, regular API-key AxonHub channels, and CLIProxyAPI OpenAI-compatible resources; the target gateway owns schedu…",
-      "Encrypted WebDAV Auto-Sync: Enable encryption and scheduled auto-sync to keep data safely synchronized across devices and pick up where you left off after switching computers.",
-      "🔌 Annoying setup work: API details must be copied into tools such as cc-switch and Cherry Studio again and again."
+      "API Credential Library: With just a base URL and API key, check your balance, browse models, test the connection, or export a configuration."
     ],
     "summary_zh_native": "简体中文 | English | 日本語",
     "highlights_zh": [
-      "独立账号平台与中转站：OpenRouter、Kimi 开放平台（国内/国际版）、AnyRouter、AgentRouter、AIHubMix、老张 API、Dahl、FoxCode、肖恩 AI、Cubence、RightCode、Grsai、FreeModel、SharedChat、WONG公益站、Krill AI、EMRank、RelayFor、Daya API、PM-AP…",
-      "账号站点兼容架构：New API、Sub2API、One API、one-hub、Veloera、VoAPI / VoAPI v2、DoneHub、Shell API、Super-API、PM-Plan、API易、ModelFlare、v-api、Qulink、Weiwan、Luna AI 以及 Neo-API、RIX_API 等变体。",
-      "API 凭据库：无需绑定站点账号，把别人分享或平时零散收集的 Base URL 与 API Key 集中收好；查余额、看模型、测连接或导出，打开就能用。",
-      "客户端与开发工具一键导出：CC Switch、Cherry Studio、Claude Code Router、Kilo Code、Roo Code、Kelivo、AI Toolbox、Cursor++ 等，详见 支持的导出工具"
+      "CLI 兼容性测试：模拟 Claude Code、Codex CLI 和 Gemini CLI 的请求，在配置客户端前检查 API 兼容性。",
+      "独立账号平台与中转站：OpenRouter、Kimi 开放平台（中国站、国际站）、AnyRouter、AgentRouter、AIHubMix、老张 API、Dahl、FoxCode、肖恩 AI、Cubence、RightCode、Grsai、FreeModel、SharedChat、WONG公益站、Krill AI、EMRank、RelayFor、Daya API、PM-A…",
+      "账号站点兼容架构：New API、Sub2API（含 AI-ROUTER）、One API、one-hub、Veloera、VoAPI / VoAPI v2、DoneHub、Shell API、Super-API、PM-Plan、API易、ModelFlare、v-api、Qulink、Weiwan（Mujian、Manliao）、Luna AI 以及 Neo-API、RIX…",
+      "API 凭据库：无需绑定站点账号，保存 Base URL 和 API Key 就能查余额、看模型、测连接或导出配置，还能查看 Coding Plan 的剩余额度和重置时间。"
     ],
     "chinese_readme": "README_CN.md"
   },
@@ -161,9 +166,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:30:41+00:00",
+  "fetched_at": "2026-12-24T11:30:35+00:00",
   "categories": [
-    "billing"
+    "billing",
+    "billing-2"
   ],
   "primary_category": "billing",
   "lifecycle": {

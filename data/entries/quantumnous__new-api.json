@@ -6,9 +6,9 @@
   "url": "https://github.com/QuantumNous/new-api",
   "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
   "homepage": "https://www.newapi.ai",
-  "stars": 54071,
-  "forks": 13257,
-  "open_issues": 1321,
+  "stars": 54141,
+  "forks": 13262,
+  "open_issues": 1325,
   "language": "Go",
   "license": "AGPL-3.0",
   "topics": [
@@ -25,33 +25,33 @@
     "self-hosted"
   ],
   "created_at": "2023-11-10T19:33:36Z",
-  "updated_at": "2026-12-23T11:20:31Z",
-  "pushed_at": "2026-12-23T10:42:45Z",
+  "updated_at": "2026-12-24T11:11:02Z",
+  "pushed_at": "2026-12-24T09:05:03Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1138,
+  "age_days": 1139,
   "days_since_push": 0,
-  "health_score": 73,
+  "health_score": 74,
   "health_components": {
     "popularity": 94.7,
-    "momentum": 58.5,
+    "momentum": 63.8,
     "maintenance": 100.0,
     "documentation": 75.0,
     "accessibility": 0.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 351,
+    "stars_gained": 383,
     "days_span": 5,
-    "stars_per_day": 70.2,
-    "lifetime_stars_per_day": 47.51,
+    "stars_per_day": 76.6,
+    "lifetime_stars_per_day": 47.53,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "QuantumNous/new-api",
-    "readme_chars": 17626,
+    "readme_chars": 17992,
     "capabilities": [
       "model-routing",
       "api-gateway",
@@ -63,7 +63,7 @@
     ],
     "capability_evidence": {
       "model-routing": "",
-      "api-gateway": "ure container variables in Compose's environment or env_file; copying .env.example alone does not inject variables into the container.",
+      "api-gateway": "gure container variables in Compose's environment or envfile; copying .env.example alone does not inject variables into the container.",
       "usage-analytics": "DeepSeek, Qwen, and other compatible services.",
       "skills-plugins": "plugin installation states, usage, prices, and costs shown below are simulated data.",
       "security-isolation": "Asynchronous tasks Extend image, video, and other task APIs with JavaScript plugins, including task status and output retrieval Web console Configure channels and models, inspect usage and audit logs, and try models in…",
@@ -132,7 +132,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.135
+      "external_link_ratio": 1.112
     },
     "highlights": [
       "Set your client's base URL to http://localhost:3000/v1 for OpenAI-compatible clients and use the New API-issued key.",
@@ -147,10 +147,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:30:32+00:00",
+  "fetched_at": "2026-12-24T11:30:26+00:00",
   "categories": [
+    "billing-2",
     "desktop-ui",
-    "security",
     "self-hosting-gateways"
   ],
   "primary_category": "self-hosting-gateways",
@@ -178,14 +178,14 @@
         "skills-plugins",
         "usage-analytics"
       ],
-      "star_ratio": 1.772,
-      "momentum_ratio": 2.966,
+      "star_ratio": 1.774,
+      "momentum_ratio": 2.849,
       "setup_delta": -68,
-      "dominance": 0.815,
+      "dominance": 0.81,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "1.77x the stars (95,800 vs 54,071)",
-        "2.97x the star velocity (208.2/day vs 70.2/day)",
+        "1.77x the stars (96,026 vs 54,141)",
+        "2.85x the star velocity (218.2/day vs 76.6/day)",
         "no harder to set up (32 vs 100 friction)"
       ],
       "reasons_zh": [],
@@ -219,8 +219,8 @@
           "usage-analytics",
           "worktree-isolation"
         ],
-        "incumbent_health": 73,
-        "challenger_health": 93,
+        "incumbent_health": 74,
+        "challenger_health": 94,
         "incumbent_setup_score": 100,
         "challenger_setup_score": 32
       }

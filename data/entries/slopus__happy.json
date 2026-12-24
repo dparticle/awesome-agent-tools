@@ -6,8 +6,8 @@
   "url": "https://github.com/slopus/happy",
   "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
   "homepage": "https://happy.engineering/",
-  "stars": 25179,
-  "forks": 2181,
+  "stars": 25190,
+  "forks": 2182,
   "open_issues": 1151,
   "language": "Swift",
   "license": "MIT",
@@ -23,27 +23,27 @@
     "hacktoberfest"
   ],
   "created_at": "2025-07-18T05:53:18Z",
-  "updated_at": "2026-12-23T09:55:08Z",
-  "pushed_at": "2026-12-23T11:29:44Z",
+  "updated_at": "2026-12-24T09:58:26Z",
+  "pushed_at": "2026-12-24T09:32:05Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 523,
+  "age_days": 524,
   "days_since_push": 0,
-  "health_score": 64,
+  "health_score": 63,
   "health_components": {
     "popularity": 88.0,
-    "momentum": 11.5,
+    "momentum": 10.8,
     "maintenance": 100.0,
     "documentation": 29.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 69,
+    "stars_gained": 65,
     "days_span": 5,
-    "stars_per_day": 13.8,
-    "lifetime_stars_per_day": 48.14,
+    "stars_per_day": 13.0,
+    "lifetime_stars_per_day": 48.07,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -130,8 +130,8 @@
     },
     "highlights": [
       "End-to-end encrypted mobile app.",
-      "Natively multiplayer. Invite a colleague or a friend into the session.",
       "Reuse your subscriptions. Sign in with the Claude, Codex, and Grok",
+      "Natively multiplayer. Invite a colleague or a friend into the session.",
       "happy-android: native Kotlin/Jetpack Compose Android app"
     ],
     "summary_zh_native": "",
@@ -143,9 +143,10 @@
     "seed_reason": "Drive Claude Code / Codex from a phone with end-to-end encryption.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-23T11:29:57+00:00",
+  "fetched_at": "2026-12-24T11:29:54+00:00",
   "categories": [
-    "mobile"
+    "mobile",
+    "security"
   ],
   "primary_category": "mobile",
   "lifecycle": {

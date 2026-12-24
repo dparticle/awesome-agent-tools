@@ -7,8 +7,8 @@
   "description": "Let AI agents investigate and operate infrastructure through declared actions, bounded by policy and host-side checks. Approvals when required, with an audit trail.",
   "homepage": "https://emisar.dev/",
   "stars": 470,
-  "forks": 27,
-  "open_issues": 3,
+  "forks": 28,
+  "open_issues": 5,
   "language": "Elixir",
   "license": "NOASSERTION",
   "topics": [
@@ -35,26 +35,26 @@
   ],
   "created_at": "2026-05-19T01:21:19Z",
   "updated_at": "2026-12-22T17:37:55Z",
-  "pushed_at": "2026-12-22T09:08:08Z",
+  "pushed_at": "2026-12-24T09:09:08Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 218,
-  "days_since_push": 1,
+  "age_days": 219,
+  "days_since_push": 0,
   "health_score": 52,
   "health_components": {
     "popularity": 53.4,
-    "momentum": 0.0,
+    "momentum": 0.2,
     "maintenance": 100.0,
     "documentation": 53.0,
     "accessibility": 75.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 2.16,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 2.15,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -145,11 +145,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:31:20+00:00",
+  "fetched_at": "2026-12-24T11:31:09+00:00",
   "categories": [
-    "self-hosting-gateways"
+    "security"
   ],
-  "primary_category": "self-hosting-gateways",
+  "primary_category": "security",
   "lifecycle": {
     "state": "active",
     "note_en": "",

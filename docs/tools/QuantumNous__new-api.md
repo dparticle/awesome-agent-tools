@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 54,071 |
-| Star velocity | 70.2/day (history basis, 5d span) |
-| Health score | 73/100 |
+| Stars | 54,141 |
+| Star velocity | 76.6/day (history basis, 5d span) |
+| Health score | 74/100 |
 | Documentation | 75/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🔻 Superseded |
 | License | AGPL-3.0 |
 | Language | Go |
 | Created | 2023-11-10 |
-| Last push | 2026-12-23 (0 days ago) |
-| Analyzed README | 17,626 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-24 (0 days ago) |
+| Analyzed README | 17,992 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** — Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (7/7).
 
@@ -32,7 +32,7 @@
 
 ### API gateway / proxy
 
-> ure container variables in Compose's environment or env_file; copying .env.example alone does not inject variables into the container.
+> gure container variables in Compose's environment or envfile; copying .env.example alone does not inject variables into the container.
 
 ### Usage analytics
 
@@ -87,7 +87,7 @@ Score **75/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 94.7 |
-| momentum | 58.5 |
+| momentum | 63.8 |
 | maintenance | 100.0 |
 | documentation | 75.0 |
 | accessibility | 0.0 |

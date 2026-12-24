@@ -13,16 +13,16 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 2,994 |
-| Star velocity | 0.2/day (history basis, 5d span) |
-| Health score | 50/100 |
-| Documentation | 30/100 |
+| Star velocity | 0.0/day (history basis, 5d span) |
+| Health score | 52/100 |
+| Documentation | 31/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | not declared |
 | Language | JavaScript |
 | Created | 2026-02-01 |
-| Last push | 2026-12-12 (10 days ago) |
-| Analyzed README | 9,909 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-24 (0 days ago) |
+| Analyzed README | 10,265 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -51,7 +51,7 @@
 
 ## Documentation quality
 
-Score **30/100**, based on these detected signals:
+Score **31/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -63,9 +63,9 @@ Score **30/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 69.5 |
-| momentum | 0.2 |
-| maintenance | 92.0 |
-| documentation | 30.0 |
+| momentum | 0.0 |
+| maintenance | 100.0 |
+| documentation | 31.0 |
 | accessibility | 60.0 |
 
 ---

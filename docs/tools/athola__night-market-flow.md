@@ -1,10 +1,10 @@
 <!-- GENERATED FILE — do not edit by hand. Run `python scripts/agentindex.py build` (or wait for the daily workflow). -->
 
-# athola/claude-night-market
+# athola/night-market-flow
 
 > A plugin marketplace for Claude Code.
 
-[Repository](https://github.com/athola/claude-night-market) · [Back to index](../../README.md) · Category: **None**
+[Repository](https://github.com/athola/night-market-flow) · [Back to index](../../README.md) · Category: **None**
 
 ---
 
@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 362 |
-| Star velocity | 0.2/day (history basis, 5d span) |
+| Stars | 364 |
+| Star velocity | 0.9/day (lifetime basis, 396d span) |
 | Health score | 52/100 |
 | Documentation | 65/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Python |
 | Created | 2025-11-23 |
-| Last push | 2026-12-23 (0 days ago) |
+| Last push | 2026-12-24 (0 days ago) |
 | Analyzed README | 11,490 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).
@@ -71,7 +71,7 @@ Score **65/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 51.2 |
-| momentum | 0.2 |
+| momentum | 0.8 |
 | maintenance | 100.0 |
 | documentation | 65.0 |
 | accessibility | 58.0 |

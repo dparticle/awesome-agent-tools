@@ -4,11 +4,11 @@
   "name": "Free-LLM",
   "owner": "nejib1",
   "url": "https://github.com/nejib1/Free-LLM",
-  "description": "83 free LLM API providers & 490+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill.",
+  "description": "85 free LLM API providers & 490+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill.",
   "homepage": "https://free-llm.com",
-  "stars": 1433,
-  "forks": 208,
-  "open_issues": 0,
+  "stars": 1446,
+  "forks": 210,
+  "open_issues": 2,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "qwen"
   ],
   "created_at": "2026-02-13T14:11:27Z",
-  "updated_at": "2026-12-23T09:55:29Z",
-  "pushed_at": "2026-12-23T03:00:06Z",
+  "updated_at": "2026-12-24T10:56:11Z",
+  "pushed_at": "2026-12-24T03:00:07Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 312,
+  "age_days": 313,
   "days_since_push": 0,
   "health_score": 62,
   "health_components": {
-    "popularity": 63.1,
-    "momentum": 12.8,
+    "popularity": 63.2,
+    "momentum": 14.0,
     "maintenance": 100.0,
     "documentation": 80.0,
     "accessibility": 70.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 77,
+    "stars_gained": 84,
     "days_span": 5,
-    "stars_per_day": 15.4,
-    "lifetime_stars_per_day": 4.59,
+    "stars_per_day": 16.8,
+    "lifetime_stars_per_day": 4.62,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "nejib1/Free-LLM",
-    "readme_chars": 88161,
+    "readme_chars": 89380,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -168,7 +168,7 @@
       "is_list": false,
       "score": 1,
       "signals": [],
-      "external_link_ratio": 4.571
+      "external_link_ratio": 4.576
     },
     "highlights": [
       "2026-12-22 ➖ UncensoredLabs — no longer free: DeepSeek V4.1 Flash 1017 Fast Abliterated, DeepSeek V4.1 Flash 1017 Abliterated, DeepSeek V4.1 Flash 1017",
@@ -190,11 +190,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:30:52+00:00",
+  "fetched_at": "2026-12-24T11:30:44+00:00",
   "categories": [
     "billing",
-    "failover",
-    "self-hosting-gateways"
+    "desktop-ui",
+    "failover"
   ],
   "primary_category": "billing",
   "lifecycle": {

@@ -6,9 +6,9 @@
   "url": "https://github.com/ftooling/fcode",
   "description": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
   "homepage": "https://ftooling.dev/fcode/",
-  "stars": 349,
-  "forks": 4,
-  "open_issues": 5,
+  "stars": 354,
+  "forks": 9,
+  "open_issues": 0,
   "language": "Rust",
   "license": "AGPL-3.0",
   "topics": [
@@ -34,33 +34,33 @@
     "worktree"
   ],
   "created_at": "2026-12-17T20:32:54Z",
-  "updated_at": "2026-12-23T00:46:52Z",
-  "pushed_at": "2026-12-23T03:19:20Z",
+  "updated_at": "2026-12-24T06:02:54Z",
+  "pushed_at": "2026-12-24T00:16:04Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 5,
+  "age_days": 6,
   "days_since_push": 0,
-  "health_score": 68,
+  "health_score": 66,
   "health_components": {
-    "popularity": 50.9,
-    "momentum": 58.2,
+    "popularity": 51.0,
+    "momentum": 49.2,
     "maintenance": 100.0,
     "documentation": 50.0,
     "accessibility": 97.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 349,
-    "days_span": 5,
-    "stars_per_day": 69.8,
-    "lifetime_stars_per_day": 69.8,
+    "stars_gained": 354,
+    "days_span": 6,
+    "stars_per_day": 59.0,
+    "lifetime_stars_per_day": 59.0,
     "basis": "lifetime",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "ftooling/fcode",
-    "readme_chars": 9271,
+    "readme_chars": 9792,
     "capabilities": [
       "multi-agent-orchestration",
       "worktree-isolation",
@@ -84,7 +84,7 @@
       "worktree-isolation": 1,
       "model-routing": 1,
       "agent-runtime": 1,
-      "mcp-support": 8,
+      "mcp-support": 9,
       "gui-desktop": 2,
       "cross-agent-support": 7
     },
@@ -147,13 +147,13 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.539
+      "external_link_ratio": 0.511
     },
     "highlights": [
-      "No Python, Node, or Electron: fcode --version starts in 1.29 ms warm (1.33 ms cold, 4.2 MiB peak RSS), and the idle daemon sits at 14.7 MiB.",
+      "No Python, Node, or Electron: fcode --version starts in 1.27 ms warm (1.33 ms cold, 4.1 MiB peak RSS), and the idle daemon sits at 15.1 MiB.",
+      "v1.0.6 vertical substrate and resilience: declarative v2 plugin vertical packs ([vertical], [[modes]], [[ui_panels]]) rendered safely in Desktop/TUI, MCP bridge session cwd inheritance, nat…",
       "Zero-config launch, 330 providers: Pick up existing env keys or local servers automatically (Ollama, LM Studio, llama.cpp, vLLM), or connect via the two-step searchable /connect catalog acr…",
-      "Edits fail closed on drift: Every file write uses LINE#HASH anchors (44,373 edits/s) with automatic checkpoints before mutation.",
-      "Site & Guides: ftooling.dev/fcode · Architecture · Standards · Providers · Swarm · MCP & ACP"
+      "Edits fail closed on drift: Every file write uses LINE#HASH anchors (46,269 edits/s) with automatic checkpoints before mutation."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -164,13 +164,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-23T11:31:28+00:00",
+  "fetched_at": "2026-12-24T11:31:15+00:00",
   "categories": [
     "desktop-ui",
-    "isolation-parallelism",
+    "memory-sessions",
     "parallelism"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "memory-sessions",
   "lifecycle": {
     "state": "active",
     "note_en": "",

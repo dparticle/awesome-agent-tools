@@ -13,16 +13,16 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 585 |
-| Star velocity | 0.6/day (history basis, 5d span) |
-| Health score | 53/100 |
+| Star velocity | 0.4/day (history basis, 5d span) |
+| Health score | 54/100 |
 | Documentation | 66/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-02-22 |
-| Last push | 2026-12-12 (11 days ago) |
-| Analyzed README | 13,667 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-24 (0 days ago) |
+| Analyzed README | 13,980 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [jlcodes99/cockpit-tools](https://github.com/jlcodes99/cockpit-tools)** — Superseded by jlcodes99/cockpit-tools: covers 100% of capabilities (7/7).
 
@@ -86,8 +86,8 @@ Score **66/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 55.3 |
-| momentum | 0.5 |
-| maintenance | 92.0 |
+| momentum | 0.3 |
+| maintenance | 100.0 |
 | documentation | 66.0 |
 | accessibility | 67.0 |
 

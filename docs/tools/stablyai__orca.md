@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 206,698 |
-| Star velocity | 2657.6/day (history basis, 5d span) |
-| Health score | 92/100 |
-| Documentation | 53/100 |
+| Stars | 209,635 |
+| Star velocity | 2849.0/day (history basis, 5d span) |
+| Health score | 93/100 |
+| Documentation | 56/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-03-17 |
-| Last push | 2026-12-23 (0 days ago) |
-| Analyzed README | 21,732 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-24 (0 days ago) |
+| Analyzed README | 22,218 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -56,7 +56,7 @@
 
 ### GUI / desktop app
 
-> tart a workspace for each when you're ready to build.
+> each when you're ready to build.
 
 ### Notifications
 
@@ -83,7 +83,7 @@
 
 ## Documentation quality
 
-Score **53/100**, based on these detected signals:
+Score **56/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -93,6 +93,7 @@ Score **53/100**, based on these detected signals:
 - mentions licensing
 - links to dedicated docs
 - documents changes
+- explains architecture
 - long, detailed README
 
 ## Score breakdown
@@ -102,7 +103,7 @@ Score **53/100**, based on these detected signals:
 | popularity | 100.0 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 53.0 |
+| documentation | 56.0 |
 | accessibility | 100.0 |
 
 ---
