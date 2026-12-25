@@ -6,7 +6,7 @@
   "url": "https://github.com/xuliang2024/wechat-notify-agent",
   "description": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
   "homepage": "https://botcall.me",
-  "stars": 459,
+  "stars": 460,
   "forks": 62,
   "open_issues": 0,
   "language": "Python",
@@ -34,27 +34,27 @@
     "weixin"
   ],
   "created_at": "2026-11-30T09:07:21Z",
-  "updated_at": "2026-12-23T06:41:06Z",
+  "updated_at": "2026-12-25T08:23:12Z",
   "pushed_at": "2026-12-01T11:52:53Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 24,
-  "days_since_push": 22,
+  "age_days": 25,
+  "days_since_push": 23,
   "health_score": 53,
   "health_components": {
-    "popularity": 53.2,
-    "momentum": 15.9,
+    "popularity": 53.3,
+    "momentum": 15.3,
     "maintenance": 92.0,
     "documentation": 57.0,
     "accessibility": 55.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 459,
-    "days_span": 24,
-    "stars_per_day": 19.12,
-    "lifetime_stars_per_day": 19.12,
+    "stars_gained": 460,
+    "days_span": 25,
+    "stars_per_day": 18.4,
+    "lifetime_stars_per_day": 18.4,
     "basis": "lifetime",
     "is_fast_riser": true
   },
@@ -157,7 +157,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:31:09+00:00",
+  "fetched_at": "2026-12-25T11:33:50+00:00",
   "categories": [
     "billing",
     "self-hosting-gateways"

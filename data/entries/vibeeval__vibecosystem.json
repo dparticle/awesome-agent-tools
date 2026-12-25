@@ -34,8 +34,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 284,
-  "days_since_push": 42,
+  "age_days": 285,
+  "days_since_push": 43,
   "health_score": 49,
   "health_components": {
     "popularity": 54.9,
@@ -49,7 +49,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 1.95,
+    "lifetime_stars_per_day": 1.94,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -143,26 +143,26 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:31:04+00:00",
+  "fetched_at": "2026-12-25T11:33:44+00:00",
   "categories": [
     "memory-sessions",
     "parallelism"
   ],
-  "primary_category": "memory-sessions",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by huytieu/COG-second-brain: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 huytieu/COG-second-brain 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "huytieu/COG-second-brain",
+    "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "sickn33/agentic-awesome-skills",
     "challenger": "",
     "supersede": {
       "incumbent": "vibeeval/vibecosystem",
-      "challenger": "huytieu/cog-second-brain",
+      "challenger": "sickn33/agentic-awesome-skills",
       "incumbent_name": "vibeeval/vibecosystem",
-      "challenger_name": "huytieu/COG-second-brain",
+      "challenger_name": "sickn33/agentic-awesome-skills",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "medium",
+      "confidence": "high",
       "coverage": 1.0,
       "covered": [
         "cross-agent-support",
@@ -171,15 +171,15 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 2.919,
-      "momentum_ratio": 72.0,
-      "setup_delta": 6,
-      "dominance": 0.964,
+      "star_ratio": 99.454,
+      "momentum_ratio": 10460.0,
+      "setup_delta": -14,
+      "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "2.92x the stars (1,614 vs 553)",
-        "72.00x the star velocity (3.6/day vs 0.0/day)",
-        "slightly heavier setup (+6 friction, within tolerance)"
+        "99.45x the stars (54,998 vs 553)",
+        "10460.00x the star velocity (523.0/day vs 0.0/day)",
+        "no harder to set up (23 vs 37 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -192,19 +192,25 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
+          "mobile-access",
           "model-routing",
           "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
+          "self-hosted",
           "skills-plugins",
-          "team-collaboration"
+          "team-collaboration",
+          "usage-analytics"
         ],
         "incumbent_health": 49,
-        "challenger_health": 57,
+        "challenger_health": 93,
         "incumbent_setup_score": 37,
-        "challenger_setup_score": 43
+        "challenger_setup_score": 23
       }
     }
   }

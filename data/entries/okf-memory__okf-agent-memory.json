@@ -6,9 +6,9 @@
   "url": "https://github.com/okf-memory/okf-agent-memory",
   "description": "Git-native persistent memory for AI coding agents. Implements Google OKF v0.3 with sub-300µs in-memory BM25 search, embedded MCP server, and progressive disclosure. Slashes token bloat by 80% with zero external databases or dependencies. Built in pure Go.",
   "homepage": "https://okf-memory.dev",
-  "stars": 907,
-  "forks": 74,
-  "open_issues": 4,
+  "stars": 908,
+  "forks": 75,
+  "open_issues": 6,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -32,27 +32,27 @@
     "persistent-memory"
   ],
   "created_at": "2026-09-05T21:26:04Z",
-  "updated_at": "2026-12-24T03:58:13Z",
+  "updated_at": "2026-12-25T04:08:31Z",
   "pushed_at": "2026-12-10T20:45:29Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "develop",
-  "age_days": 109,
-  "days_since_push": 13,
+  "age_days": 110,
+  "days_since_push": 14,
   "health_score": 53,
   "health_components": {
     "popularity": 59.2,
-    "momentum": 1.2,
+    "momentum": 1.0,
     "maintenance": 92.0,
     "documentation": 70.0,
     "accessibility": 55.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 7,
+    "stars_gained": 6,
     "days_span": 5,
-    "stars_per_day": 1.4,
-    "lifetime_stars_per_day": 8.32,
+    "stars_per_day": 1.2,
+    "lifetime_stars_per_day": 8.25,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -146,69 +146,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:30:55+00:00",
+  "fetched_at": "2026-12-25T11:33:35+00:00",
   "categories": [
     "memory-sessions",
     "parallelism"
   ],
   "primary_category": "memory-sessions",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by huytieu/COG-second-brain: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 huytieu/COG-second-brain 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "huytieu/COG-second-brain",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "okf-memory/okf-agent-memory",
-      "challenger": "huytieu/cog-second-brain",
-      "incumbent_name": "okf-memory/okf-agent-memory",
-      "challenger_name": "huytieu/COG-second-brain",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "mcp-support",
-        "memory-context",
-        "multi-agent-orchestration"
-      ],
-      "star_ratio": 1.779,
-      "momentum_ratio": 2.571,
-      "setup_delta": -2,
-      "dominance": 0.799,
-      "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "1.78x the stars (1,614 vs 907)",
-        "2.57x the star velocity (3.6/day vs 1.4/day)",
-        "no harder to set up (43 vs 45 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "mcp-support",
-          "memory-context",
-          "multi-agent-orchestration"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-agent-orchestration",
-          "skills-plugins",
-          "team-collaboration"
-        ],
-        "incumbent_health": 53,
-        "challenger_health": 57,
-        "incumbent_setup_score": 45,
-        "challenger_setup_score": 43
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

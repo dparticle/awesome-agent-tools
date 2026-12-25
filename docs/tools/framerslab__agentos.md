@@ -2,7 +2,7 @@
 
 # framerslab/agentos
 
-> Open-source TypeScript runtime for AI agents that remember across sessions, adapt personality and mood, orchestrate multi-agent teams, and forge tools at runtime.
+> Open-source TypeScript runtime (Apache-2.0) for persistent AI agents: Hybrid memory and character files, pre-commit false-premise checks, and multi-agent teams under spend caps.
 
 [Repository](https://github.com/framerslab/agentos) · [Back to index](../../README.md) · Category: **None**
 
@@ -15,45 +15,58 @@
 | Stars | 699 |
 | Star velocity | 0.2/day (history basis, 5d span) |
 | Health score | 50/100 |
-| Documentation | 67/100 |
+| Documentation | 69/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2025-10-28 |
-| Last push | 2026-12-24 (0 days ago) |
-| Analyzed README | 34,859 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-25 (0 days ago) |
+| Analyzed README | 23,471 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-agent orchestration
 
-> # AgentOS — Open-Source TypeScript Runtime for Persistent AI Agents (GMIs)
+> layer Stacked GraphRAG, and per-user erasure (host duties).
+
+### Model / provider routing
+
+> s-encoder.mjs Local Transformers.js cross-encoder reranking
+
+### Billing & metering
 
 ### Memory & context
 
-> run: 28/30 (93.3%, 0 points lost vs.
+> se-premise checks, and multi-agent teams under spend caps.
+
+### Self-hostable
+
+> runtime specialist spawning) plus workflow() DAGs, AgentGraph, mission(), and SQL checkpointing.
 
 ## Setup reality check
 
-- **Difficulty:** 🔴 Involved (friction score 69/100)
+- **Difficulty:** 🔴 Involved (friction score 75/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `npm install @framers/agentos`
 
 **Signals that add work:** git clone (build from source), pnpm install/build, npm install/build
 
-*Involved setup. needs git clone (build from source), pnpm install/build*
+**Configuration required:** database dependency
+
+*Involved setup. needs git clone (build from source), pnpm install/build; configure database dependency*
 
 ## Documentation quality
 
-Score **67/100**, based on these detected signals:
+Score **69/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
 - has section headings
 - has a quick-start section
 - documents installation
+- documents configuration
 - has contribution guidance
 - mentions licensing
 - links to dedicated docs
@@ -68,8 +81,8 @@ Score **67/100**, based on these detected signals:
 | popularity | 56.9 |
 | momentum | 0.2 |
 | maintenance | 100.0 |
-| documentation | 67.0 |
-| accessibility | 31.0 |
+| documentation | 69.0 |
+| accessibility | 25.0 |
 
 ---
 

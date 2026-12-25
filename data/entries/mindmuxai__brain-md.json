@@ -32,8 +32,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 189,
-  "days_since_push": 41,
+  "age_days": 190,
+  "days_since_push": 42,
   "health_score": 52,
   "health_components": {
     "popularity": 57.5,
@@ -47,7 +47,7 @@
     "stars_gained": 3,
     "days_span": 5,
     "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 3.97,
+    "lifetime_stars_per_day": 3.95,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -144,13 +144,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:30:59+00:00",
+  "fetched_at": "2026-12-25T11:33:39+00:00",
   "categories": [
     "desktop-ui",
     "memory-sessions",
     "parallelism"
   ],
-  "primary_category": "memory-sessions",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

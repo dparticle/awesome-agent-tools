@@ -6,9 +6,9 @@
   "url": "https://github.com/career-ops-hq/career-ops",
   "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
   "homepage": "https://career-ops.org",
-  "stars": 90404,
-  "forks": 16346,
-  "open_issues": 860,
+  "stars": 90554,
+  "forks": 16361,
+  "open_issues": 920,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "resume"
   ],
   "created_at": "2026-04-04T18:21:18Z",
-  "updated_at": "2026-12-24T11:27:22Z",
-  "pushed_at": "2026-12-24T11:14:46Z",
+  "updated_at": "2026-12-25T11:27:52Z",
+  "pushed_at": "2026-12-24T19:29:32Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 263,
+  "age_days": 264,
   "days_since_push": 0,
   "health_score": 90,
   "health_components": {
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 980,
+    "stars_gained": 970,
     "days_span": 5,
-    "stars_per_day": 196.0,
-    "lifetime_stars_per_day": 343.74,
+    "stars_per_day": 194.0,
+    "lifetime_stars_per_day": 343.01,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "career-ops-hq/career-ops",
-    "readme_chars": 51771,
+    "readme_chars": 52217,
     "capabilities": [
       "model-routing",
       "api-gateway",
@@ -69,8 +69,8 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "model-routing": "s the same in longer words.",
-      "api-gateway": "s the same in longer words.",
+      "model-routing": "says the same in longer words.",
+      "api-gateway": "says the same in longer words.",
       "skills-plugins": "d seeded reminders (followup-cadence.mjs, followup-seed.mjs); turn them off with follow_ups.enabled: false in config/profile.yml; employer reply classification into tracker updates (reply-watch)",
       "gui-desktop": "terminal dashboard lets you browse your pipeline visually:",
       "cross-agent-support": "Mentions Claude Code, Codex, Cursor, OpenCode"
@@ -141,7 +141,7 @@
       "signals": [
         "invites project submissions"
       ],
-      "external_link_ratio": 0.483
+      "external_link_ratio": 0.479
     },
     "highlights": [
       "Push you to apply below 4.0/5. It will tell you not to. You can override it, and it will say so.",
@@ -158,7 +158,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:30:22+00:00",
+  "fetched_at": "2026-12-25T11:32:58+00:00",
   "categories": [
     "desktop-ui",
     "failover",
@@ -187,14 +187,14 @@
         "model-routing",
         "skills-plugins"
       ],
-      "star_ratio": 3.624,
-      "momentum_ratio": 2.876,
+      "star_ratio": 3.627,
+      "momentum_ratio": 3.169,
       "setup_delta": 8,
-      "dominance": 0.861,
+      "dominance": 0.873,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "3.62x the stars (327,662 vs 90,404)",
-        "2.88x the star velocity (563.6/day vs 196.0/day)",
+        "3.63x the stars (328,442 vs 90,554)",
+        "3.17x the star velocity (614.8/day vs 194.0/day)",
         "slightly heavier setup (+8 friction, within tolerance)"
       ],
       "reasons_zh": [],

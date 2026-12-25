@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 613 |
-| Star velocity | 0.8/day (history basis, 5d span) |
+| Star velocity | 0.6/day (history basis, 5d span) |
 | Health score | 53/100 |
 | Documentation | 63/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | JavaScript |
 | Created | 2022-03-18 |
-| Last push | 2026-12-16 (8 days ago) |
+| Last push | 2026-12-16 (9 days ago) |
 | Analyzed README | 25,630 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [riponcm/projectmem](https://github.com/riponcm/projectmem)** — Superseded by riponcm/projectmem: covers 100% of capabilities (4/4).
@@ -79,7 +79,7 @@ Score **63/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 55.7 |
-| momentum | 0.7 |
+| momentum | 0.5 |
 | maintenance | 92.0 |
 | documentation | 63.0 |
 | accessibility | 72.0 |

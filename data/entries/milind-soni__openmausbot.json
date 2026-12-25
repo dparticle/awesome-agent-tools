@@ -6,9 +6,9 @@
   "url": "https://github.com/milind-soni/OpenMausBot",
   "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
   "homepage": "https://www.mausbot.com/",
-  "stars": 33227,
-  "forks": 4806,
-  "open_issues": 1604,
+  "stars": 33282,
+  "forks": 4812,
+  "open_issues": 1626,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -25,27 +25,27 @@
     "typescript"
   ],
   "created_at": "2026-08-11T18:58:55Z",
-  "updated_at": "2026-12-24T11:08:55Z",
-  "pushed_at": "2026-12-24T10:59:29Z",
+  "updated_at": "2026-12-25T11:24:33Z",
+  "pushed_at": "2026-12-25T11:31:07Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 134,
+  "age_days": 135,
   "days_since_push": 0,
-  "health_score": 81,
+  "health_score": 79,
   "health_components": {
     "popularity": 90.4,
-    "momentum": 67.5,
+    "momentum": 61.3,
     "maintenance": 100.0,
     "documentation": 71.0,
     "accessibility": 66.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 405,
+    "stars_gained": 368,
     "days_span": 5,
-    "stars_per_day": 81.0,
-    "lifetime_stars_per_day": 247.96,
+    "stars_per_day": 73.6,
+    "lifetime_stars_per_day": 246.53,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -182,7 +182,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:30:01+00:00",
+  "fetched_at": "2026-12-25T11:32:33+00:00",
   "categories": [
     "memory-sessions",
     "mobile",

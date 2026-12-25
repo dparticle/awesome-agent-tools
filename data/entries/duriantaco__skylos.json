@@ -6,9 +6,9 @@
   "url": "https://github.com/duriantaco/skylos",
   "description": "Free, open-source (Apache-2.0) CLI and PR gate that checks what AI coding agents changed before merge: deleted or skipped tests, packages that don't exist, security bugs, secrets, vulnerable dependencies, quality regressions and dead code. Runs locally, no account. Depth varies by language and check: see the docs.",
   "homepage": "https://skylos.dev/",
-  "stars": 967,
-  "forks": 81,
-  "open_issues": 17,
+  "stars": 968,
+  "forks": 82,
+  "open_issues": 16,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,12 +34,12 @@
     "typescript"
   ],
   "created_at": "2025-04-28T14:41:35Z",
-  "updated_at": "2026-12-20T06:44:32Z",
-  "pushed_at": "2026-12-24T08:10:55Z",
+  "updated_at": "2026-12-24T18:48:50Z",
+  "pushed_at": "2026-12-25T11:08:40Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 604,
+  "age_days": 605,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
@@ -60,7 +60,7 @@
   },
   "analysis": {
     "full_name": "duriantaco/skylos",
-    "readme_chars": 26257,
+    "readme_chars": 26593,
     "capabilities": [
       "billing-metering",
       "agent-runtime",
@@ -73,7 +73,7 @@
     ],
     "capability_evidence": {
       "billing-metering": "Enables verified CI uploads on every PR and push with no secret token to copy.",
-      "agent-runtime": "Skylos Cloud · Docs & Guides · Website · VS Code · Discord",
+      "agent-runtime": "· Quick Start · Skylos Cloud · Docs & Guides · Website · VS Code · Discord",
       "mcp-support": "cks \"done\" while issues introduced by the agent are still open.",
       "security-isolation": "briefs, automatic fix PRs, or weekly cleanup PRs.",
       "self-hosted": "ongside them, adding coding-agent guardrails, framework-aware dead code, and one unified gate across security, secrets, dependencies, and quality.",
@@ -149,7 +149,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.99
+      "external_link_ratio": 1.015
     },
     "highlights": [
       "Go uses the bundled skylos-go engine (included in Linux, macOS 12+, and Windows wheels; elsewhere skylos doctor prints the build command).",
@@ -166,7 +166,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:30:54+00:00",
+  "fetched_at": "2026-12-25T11:33:34+00:00",
   "categories": [
     "billing-2",
     "desktop-ui"

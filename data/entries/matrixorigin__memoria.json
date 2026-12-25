@@ -6,9 +6,9 @@
   "url": "https://github.com/matrixorigin/memoria",
   "description": "Secure memory management for AI Agents • Ensures data integrity • Reduces hallucinations • Maintains consistent long-term context",
   "homepage": "https://thememoria.ai/",
-  "stars": 634,
+  "stars": 635,
   "forks": 80,
-  "open_issues": 56,
+  "open_issues": 63,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -20,26 +20,26 @@
     "storage"
   ],
   "created_at": "2026-03-09T23:44:24Z",
-  "updated_at": "2026-12-24T10:58:49Z",
+  "updated_at": "2026-12-25T04:50:48Z",
   "pushed_at": "2026-12-24T03:42:27Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 289,
-  "days_since_push": 0,
+  "age_days": 290,
+  "days_since_push": 1,
   "health_score": 51,
   "health_components": {
-    "popularity": 56.0,
-    "momentum": 0.5,
+    "popularity": 56.1,
+    "momentum": 0.7,
     "maintenance": 100.0,
     "documentation": 68.0,
     "accessibility": 37.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 0.6,
+    "stars_per_day": 0.8,
     "lifetime_stars_per_day": 2.19,
     "basis": "history",
     "is_fast_riser": false
@@ -139,7 +139,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:31:01+00:00",
+  "fetched_at": "2026-12-25T11:33:41+00:00",
   "categories": [
     "memory-sessions",
     "security",
@@ -169,14 +169,14 @@
         "self-hosted",
         "worktree-isolation"
       ],
-      "star_ratio": 516.817,
-      "momentum_ratio": 939.333,
+      "star_ratio": 517.231,
+      "momentum_ratio": 768.5,
       "setup_delta": -6,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "516.82x the stars (327,662 vs 634)",
-        "939.33x the star velocity (563.6/day vs 0.6/day)",
+        "517.23x the stars (328,442 vs 635)",
+        "768.50x the star velocity (614.8/day vs 0.8/day)",
         "no harder to set up (57 vs 63 friction)"
       ],
       "reasons_zh": [],

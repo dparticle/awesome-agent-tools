@@ -29,8 +29,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 295,
-  "days_since_push": 54,
+  "age_days": 296,
+  "days_since_push": 55,
   "health_score": 47,
   "health_components": {
     "popularity": 54.0,
@@ -42,7 +42,7 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 499,
-    "days_span": 295,
+    "days_span": 296,
     "stars_per_day": 1.69,
     "lifetime_stars_per_day": 1.69,
     "basis": "lifetime",
@@ -161,7 +161,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:31:07+00:00",
+  "fetched_at": "2026-12-25T11:33:48+00:00",
   "categories": [
     "billing-2",
     "desktop-ui",

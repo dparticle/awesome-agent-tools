@@ -6,9 +6,9 @@
   "url": "https://github.com/Oldcircle/geo-sleuth",
   "description": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot.",
   "homepage": "",
-  "stars": 8916,
-  "forks": 1049,
-  "open_issues": 27,
+  "stars": 8980,
+  "forks": 1058,
+  "open_issues": 28,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -32,27 +32,27 @@
     "satellite-imagery"
   ],
   "created_at": "2026-09-18T08:51:34Z",
-  "updated_at": "2026-12-24T11:20:18Z",
+  "updated_at": "2026-12-25T11:10:44Z",
   "pushed_at": "2026-12-02T10:45:00Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 97,
-  "days_since_push": 22,
-  "health_score": 71,
+  "age_days": 98,
+  "days_since_push": 23,
+  "health_score": 73,
   "health_components": {
-    "popularity": 79.0,
-    "momentum": 30.2,
+    "popularity": 79.1,
+    "momentum": 37.2,
     "maintenance": 92.0,
     "documentation": 75.0,
     "accessibility": 93.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 181,
+    "stars_gained": 223,
     "days_span": 5,
-    "stars_per_day": 36.2,
-    "lifetime_stars_per_day": 91.92,
+    "stars_per_day": 44.6,
+    "lifetime_stars_per_day": 91.63,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -152,7 +152,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:30:09+00:00",
+  "fetched_at": "2026-12-25T11:32:43+00:00",
   "categories": [
     "failover"
   ],

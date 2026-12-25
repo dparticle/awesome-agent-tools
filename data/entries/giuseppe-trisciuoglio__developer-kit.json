@@ -6,7 +6,7 @@
   "url": "https://github.com/giuseppe-trisciuoglio/developer-kit",
   "description": " Modular plugin marketplace for Claude Code and agentic CLIs, with validated, spec-driven skills, agents, commands, and workflows for Java, TypeScript, Python, PHP, AWS, and AI.",
   "homepage": "",
-  "stars": 384,
+  "stars": 383,
   "forks": 44,
   "open_issues": 18,
   "language": "Python",
@@ -31,27 +31,27 @@
     "typescript"
   ],
   "created_at": "2025-10-21T08:08:21Z",
-  "updated_at": "2026-12-21T10:31:58Z",
+  "updated_at": "2026-12-25T09:37:30Z",
   "pushed_at": "2026-09-10T11:05:54Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 429,
-  "days_since_push": 105,
+  "age_days": 430,
+  "days_since_push": 106,
   "health_score": 39,
   "health_components": {
     "popularity": 51.7,
-    "momentum": 0.2,
+    "momentum": 0.0,
     "maintenance": 55.0,
     "documentation": 59.0,
     "accessibility": 34.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 0,
     "days_span": 5,
-    "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 0.9,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 0.89,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -147,7 +147,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:31:13+00:00",
+  "fetched_at": "2026-12-25T11:33:54+00:00",
   "categories": [
     "parallelism"
   ],
@@ -174,14 +174,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 48.547,
-      "momentum_ratio": 858.0,
+      "star_ratio": 48.817,
+      "momentum_ratio": 2828.0,
       "setup_delta": -16,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "48.55x the stars (18,642 vs 384)",
-        "858.00x the star velocity (171.6/day vs 0.2/day)",
+        "48.82x the stars (18,697 vs 383)",
+        "2828.00x the star velocity (141.4/day vs 0.0/day)",
         "no harder to set up (50 vs 66 friction)"
       ],
       "reasons_zh": [],

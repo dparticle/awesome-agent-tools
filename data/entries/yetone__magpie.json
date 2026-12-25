@@ -6,9 +6,9 @@
   "url": "https://github.com/yetone/magpie",
   "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
   "homepage": "https://usemagpie.ai",
-  "stars": 51846,
-  "forks": 4948,
-  "open_issues": 7650,
+  "stars": 52164,
+  "forks": 4982,
+  "open_issues": 7713,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -29,12 +29,12 @@
     "windows"
   ],
   "created_at": "2026-09-23T16:22:35Z",
-  "updated_at": "2026-12-24T11:27:56Z",
-  "pushed_at": "2026-12-24T11:20:36Z",
+  "updated_at": "2026-12-25T11:32:25Z",
+  "pushed_at": "2026-12-25T11:29:08Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 91,
+  "age_days": 92,
   "days_since_push": 0,
   "health_score": 92,
   "health_components": {
@@ -46,16 +46,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1506,
+    "stars_gained": 1562,
     "days_span": 5,
-    "stars_per_day": 301.2,
-    "lifetime_stars_per_day": 569.74,
+    "stars_per_day": 312.4,
+    "lifetime_stars_per_day": 567.0,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "yetone/magpie",
-    "readme_chars": 26916,
+    "readme_chars": 26734,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -71,7 +71,7 @@
       "quota-management": "you-go keys and local models.",
       "multi-agent-orchestration": "**Sync** Back up to a file, or sync machines over WebDAV (Nutstore, Nextcloud…), S3, or an encrypted GitHub repository backup",
       "model-routing": "r any agent from one list.",
-      "api-gateway": "ter · Vercel AI Gateway · GMI Cloud · Nebius Token Factory · Synthetic · ai& · Together · Fireworks · Fireworks Nexus · SiliconFlow · NVIDIA NIM · ModelScope · Ollama · LM Studio … and any OpenAI- or Anthropic-compatibl…",
+      "api-gateway": "· Cloudflare Workers AI · GMI Cloud · Nebius Token Factory · Synthetic · ai& · Together · Fireworks · Fireworks Nexus · SiliconFlow · NVIDIA NIM · ModelScope · Ollama · LM Studio … and any OpenAI- or Anthropic-compatibl…",
       "mcp-support": "ers it as a provider to every other agent.",
       "gui-desktop": "f you use more than one agent, more than one provider, or more than one account.",
       "cross-agent-support": "Mentions Claude Code, Cline, Codex, Copilot"
@@ -148,7 +148,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.375
+      "external_link_ratio": 1.384
     },
     "highlights": [
       "WSL: on Windows, agents inside WSL distros are wired too, and their sessions counted.",
@@ -157,9 +157,9 @@
     "summary_zh_native": "Claude Code 用你的 ChatGPT Pro，Codex 用你的 Claude Max，Claude Desktop 用你的 GLM Coding Plan。",
     "highlights_zh": [
       "任何模型都能联网搜索：不能搜索的模型由 magpie 代为搜索，用能搜索的 provider 或搜索 API（Tavily、Brave、Exa、Firecrawl、You.com、DeepSeek、Ollama、火山引擎豆包搜索、腾讯云元宝搜索、TinyFish、Jina、Context.dev、Keenable、SearXNG），按你拖好的顺序调用，每个都能单独关闭而不删除…",
-      "WSL：在 Windows 上，WSL 发行版里的 Agent 一样能配置，会话也一样统计。",
       "买过的套餐汇成一池：你登录着的 Claude、ChatGPT、Copilot、Gemini、Grok 订阅，按 key 卖的 Coding Plan（GLM、Kimi Code、火山方舟、百炼、阶跃星辰），按量付费的 key 和本地模型。",
-      "GitHub Copilot、Gemini（Code Assist）、Antigravity（经你自己的 agy CLI）、Grok（SuperGrok） 等等"
+      "GitHub Copilot、Gemini（Code Assist）、Antigravity（经你自己的 agy CLI）、Grok（SuperGrok） 等等",
+      "WSL：在 Windows 上，WSL 发行版里的 Agent 一样能配置，会话也一样统计。"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -168,7 +168,7 @@
     "seed_reason": "One place for every agent's model; pools accounts and reroutes models.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-24T11:29:56+00:00",
+  "fetched_at": "2026-12-25T11:32:29+00:00",
   "categories": [
     "billing",
     "desktop-ui"

@@ -20,11 +20,11 @@
   ],
   "created_at": "2026-07-05T07:14:39Z",
   "updated_at": "2026-12-24T00:50:32Z",
-  "pushed_at": "2026-12-23T19:18:36Z",
+  "pushed_at": "2026-12-24T16:57:44Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 172,
+  "age_days": 173,
   "days_since_push": 0,
   "health_score": 51,
   "health_components": {
@@ -39,7 +39,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 1.9,
+    "lifetime_stars_per_day": 1.88,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -150,10 +150,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:31:17+00:00",
+  "fetched_at": "2026-12-25T11:33:58+00:00",
   "categories": [
     "billing",
-    "billing-2",
     "self-hosting-gateways"
   ],
   "primary_category": "billing",

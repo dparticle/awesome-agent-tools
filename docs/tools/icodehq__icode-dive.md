@@ -2,7 +2,7 @@
 
 # icodehq/icode-dive
 
-> iCode Dive is an open-source alternative to OpenAI Skydive: a voice-first computer-use harness that sees the active window, asks a realtime model what to do, checks every action against your policy, and hands confirmed prompts plus visuals…
+> iCode Dive is an open-source alternative to OpenAI Skydive: a voice-first computer-use harness that transcribes your voice, asks a turn-based planning model what to do, checks every action against your policy, speaks the result, and hands…
 
 [Repository](https://github.com/icodehq/icode-dive) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 604 |
-| Star velocity | 8.2/day (history basis, 5d span) |
+| Stars | 607 |
+| Star velocity | 7.8/day (history basis, 5d span) |
 | Health score | 58/100 |
 | Documentation | 84/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | Go |
 | Created | 2026-12-15 |
-| Last push | 2026-12-23 (0 days ago) |
-| Analyzed README | 58,330 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-24 (0 days ago) |
+| Analyzed README | 62,611 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,9 +32,13 @@
 
 ### Multi-agent orchestration
 
-> ptional active-window frames and policy-gated tool calls.
+> ime path (Qwen-Omni-Realtime or Gemini Live), which remains a separate session loop.
 
 ### Workspace isolation
+
+### Model / provider routing
+
+> ording and Accessibility permissions when asked.
 
 ### Session persistence
 
@@ -42,11 +46,11 @@
 
 ### Skills & plugins
 
-> , and approve or deny the target-anchored Confirm Pill.
+> r deny by voice or on the target-anchored Confirm Pill.
 
 ### Agent runtime
 
-> s that sees the active window, asks a realtime model what to do, checks every action against your policy, and hands confirmed prompts plus visuals to Claude Code, Codex, Gemini CLI, Cursor, and other coding agents.
+> asks a turn-based planning model what to do, checks every action against your policy, speaks the result, and hands confirmed prompts plus visuals to Claude Code, Codex, Gemini CLI, Cursor, and other coding agents.
 
 ### MCP support
 
@@ -103,8 +107,8 @@ Score **84/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 55.6 |
-| momentum | 6.8 |
+| popularity | 55.7 |
+| momentum | 6.5 |
 | maintenance | 100.0 |
 | documentation | 84.0 |
 | accessibility | 64.0 |

@@ -6,9 +6,9 @@
   "url": "https://github.com/yc-software/qm",
   "description": "Multiplayer agent harness for teams",
   "homepage": "https://labs.ycombinator.com/qm",
-  "stars": 16706,
-  "forks": 2073,
-  "open_issues": 1445,
+  "stars": 16713,
+  "forks": 2074,
+  "open_issues": 1451,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -18,27 +18,27 @@
     "qm"
   ],
   "created_at": "2026-07-29T20:03:08Z",
-  "updated_at": "2026-12-24T04:43:39Z",
-  "pushed_at": "2026-12-24T11:25:28Z",
+  "updated_at": "2026-12-25T09:46:20Z",
+  "pushed_at": "2026-12-25T10:26:32Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 147,
+  "age_days": 148,
   "days_since_push": 0,
   "health_score": 59,
   "health_components": {
     "popularity": 84.5,
-    "momentum": 4.5,
+    "momentum": 4.3,
     "maintenance": 100.0,
     "documentation": 59.0,
     "accessibility": 43.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 27,
+    "stars_gained": 26,
     "days_span": 5,
-    "stars_per_day": 5.4,
-    "lifetime_stars_per_day": 113.65,
+    "stars_per_day": 5.2,
+    "lifetime_stars_per_day": 112.93,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -141,7 +141,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:30:05+00:00",
+  "fetched_at": "2026-12-25T11:32:39+00:00",
   "categories": [
     "desktop-ui",
     "parallelism",
@@ -175,14 +175,14 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 19.613,
-      "momentum_ratio": 104.37,
+      "star_ratio": 19.652,
+      "momentum_ratio": 118.231,
       "setup_delta": 0,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (10/10)",
-        "19.61x the stars (327,662 vs 16,706)",
-        "104.37x the star velocity (563.6/day vs 5.4/day)",
+        "19.65x the stars (328,442 vs 16,713)",
+        "118.23x the star velocity (614.8/day vs 5.2/day)",
         "no harder to set up (57 vs 57 friction)"
       ],
       "reasons_zh": [],

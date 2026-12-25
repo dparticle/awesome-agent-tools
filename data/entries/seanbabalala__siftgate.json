@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 237,
-  "days_since_push": 31,
+  "age_days": 238,
+  "days_since_push": 32,
   "health_score": 45,
   "health_components": {
     "popularity": 55.5,
@@ -54,7 +54,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 2.51,
+    "lifetime_stars_per_day": 2.5,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -162,7 +162,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:31:02+00:00",
+  "fetched_at": "2026-12-25T11:33:42+00:00",
   "categories": [
     "billing-2",
     "failover",

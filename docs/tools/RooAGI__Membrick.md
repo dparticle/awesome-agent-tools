@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 598 |
-| Star velocity | 6.6/day (history basis, 5d span) |
+| Stars | 597 |
+| Star velocity | 2.2/day (history basis, 5d span) |
 | Health score | 53/100 |
 | Documentation | 55/100 |
 | Tier | 🔹 Notable |
@@ -22,7 +22,7 @@
 | Language | Rust |
 | Created | 2026-04-05 |
 | Last push | 2026-12-24 (0 days ago) |
-| Analyzed README | 8,101 chars from `raw:HEAD/README.md` |
+| Analyzed README | 7,936 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram)** — Superseded by Gentleman-Programming/engram: covers 100% of capabilities (4/4).
 
@@ -44,7 +44,7 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 37/100)
+- **Difficulty:** 🟢 Easy (friction score 31/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `cargo install --git https://github.com/RooAGI/Membrick`
@@ -53,9 +53,9 @@
 
 **Signals that add work:** docker compose up
 
-**Configuration required:** database dependency, server/reverse-proxy setup
+**Configuration required:** database dependency
 
-*Some setup. install via cargo install; needs docker compose up; configure database dependency, server/reverse-proxy setup*
+*Easy. install via cargo install; needs docker compose up; configure database dependency*
 
 ## Documentation quality
 
@@ -76,10 +76,10 @@ Score **55/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 55.5 |
-| momentum | 5.5 |
+| momentum | 1.8 |
 | maintenance | 100.0 |
 | documentation | 55.0 |
-| accessibility | 63.0 |
+| accessibility | 69.0 |
 
 ---
 

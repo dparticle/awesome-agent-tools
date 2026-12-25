@@ -2,7 +2,7 @@
 
 # athola/night-market-flow
 
-> A plugin marketplace for Claude Code.
+> Captured workflows for AI coding agents.
 
 [Repository](https://github.com/athola/night-market-flow) · [Back to index](../../README.md) · Category: **None**
 
@@ -13,53 +13,54 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 364 |
-| Star velocity | 0.9/day (lifetime basis, 396d span) |
+| Star velocity | 0.9/day (lifetime basis, 397d span) |
 | Health score | 52/100 |
-| Documentation | 65/100 |
+| Documentation | 59/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Python |
 | Created | 2025-11-23 |
-| Last push | 2026-12-24 (0 days ago) |
-| Analyzed README | 11,490 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-25 (0 days ago) |
+| Analyzed README | 8,795 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).
 
 ## What it solves
 
-### Multi-agent orchestration
-
 ### Skills & plugins
+
+> build, review, and ship software as skills,
+
+### Agent runtime
+
+> lls export to OpenClaw and ClawHub.
 
 ### Notifications
 
-> n optimization), conjure (delegation to seven external
-
 ### Cross-agent support
 
-> Mentions Claude Code, Codex, OpenCode
+> Mentions Claude Code, Codex, Cursor, Gemini CLI
 
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 42/100)
+- **Difficulty:** 🟢 Easy (friction score 36/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 
-**Configuration required:** config.json/yaml/toml, server/reverse-proxy setup
+**Configuration required:** server/reverse-proxy setup
 
-*Some setup. configure config.json/yaml/toml, server/reverse-proxy setup*
+*Easy. configure server/reverse-proxy setup*
 
 ## Documentation quality
 
-Score **65/100**, based on these detected signals:
+Score **59/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
 - has section headings
 - has a quick-start section
 - documents installation
-- documents configuration
 - has contribution guidance
 - mentions licensing
 - links to dedicated docs
@@ -73,8 +74,8 @@ Score **65/100**, based on these detected signals:
 | popularity | 51.2 |
 | momentum | 0.8 |
 | maintenance | 100.0 |
-| documentation | 65.0 |
-| accessibility | 58.0 |
+| documentation | 59.0 |
+| accessibility | 64.0 |
 
 ---
 

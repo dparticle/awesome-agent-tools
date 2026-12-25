@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 361 |
-| Star velocity | 1.9/day (lifetime basis, 189d span) |
+| Stars | 363 |
+| Star velocity | 1.9/day (lifetime basis, 190d span) |
 | Health score | 52/100 |
 | Documentation | 71/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2026-06-18 |
-| Last push | 2026-12-24 (0 days ago) |
-| Analyzed README | 16,323 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-25 (0 days ago) |
+| Analyzed README | 16,292 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -59,9 +59,9 @@
 
 **Signals that add work:** git clone (build from source), create a Python venv
 
-**Configuration required:** environment variables, API key configuration, config file, config.json/yaml/toml, config file, database dependency
+**Configuration required:** API key configuration, config file, config.json/yaml/toml, config file, database dependency
 
-*Some setup. install via pip install, native installer / package; needs git clone (build from source), create a Python venv; configure environment variables, API key configuration; one-click setup*
+*Some setup. install via pip install, native installer / package; needs git clone (build from source), create a Python venv; configure API key configuration, config file; one-click setup*
 
 ## Documentation quality
 

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 42,217 |
-| Star velocity | 2052.6/day (history basis, 5d span) |
+| Stars | 43,230 |
+| Star velocity | 1680.6/day (history basis, 5d span) |
 | Health score | 87/100 |
 | Documentation | 61/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Python |
 | Created | 2026-12-15 |
-| Last push | 2026-12-23 (0 days ago) |
-| Analyzed README | 52,706 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-25 (0 days ago) |
+| Analyzed README | 55,969 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,9 +32,13 @@
 
 ### Model / provider routing
 
-> 9.5, commit d1be6fde11ac6e0407606b4e42fe72d34add8037):
+> and in the app), and which models answer, then lists what to fix in plain words, with the exact System Settings page to open:
 
 ### API gateway / proxy
+
+### Skills & plugins
+
+> se assets at https://github.com/walidboulanouar/freefall/releases, the one-line installer from https://walidboulanouar.github.io/freefall (the install.sh command below) or freefall.run, and the other install commands in…
 
 ### Agent runtime
 
@@ -95,7 +99,7 @@ Score **61/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 92.5 |
+| popularity | 92.7 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 61.0 |

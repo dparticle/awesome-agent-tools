@@ -7,7 +7,7 @@
   "description": "Enterprise Distributed Automation Platform for massive concurrent workload execution. Unifies elastic cluster orchestration, multi-channel identity verification messaging, real-time ops telemetry, and multi-warehouse lifecycle control (CPA / Sub2API / Image2API) in one high-throughput control plane.",
   "homepage": "",
   "stars": 1397,
-  "forks": 434,
+  "forks": 433,
   "open_issues": 11,
   "language": "",
   "license": "NOASSERTION",
@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 276,
-  "days_since_push": 36,
+  "age_days": 277,
+  "days_since_push": 37,
   "health_score": 49,
   "health_components": {
     "popularity": 62.9,
@@ -33,7 +33,7 @@
     "stars_gained": 2,
     "days_span": 5,
     "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 5.06,
+    "lifetime_stars_per_day": 5.04,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -131,7 +131,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:30:46+00:00",
+  "fetched_at": "2026-12-25T11:33:26+00:00",
   "categories": [
     "parallelism"
   ],
@@ -157,14 +157,14 @@
         "security-isolation",
         "skills-plugins"
       ],
-      "star_ratio": 13.344,
-      "momentum_ratio": 429.0,
+      "star_ratio": 13.384,
+      "momentum_ratio": 353.5,
       "setup_delta": -7,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "13.34x the stars (18,642 vs 1,397)",
-        "429.00x the star velocity (171.6/day vs 0.4/day)",
+        "13.38x the stars (18,697 vs 1,397)",
+        "353.50x the star velocity (141.4/day vs 0.4/day)",
         "no harder to set up (50 vs 57 friction)"
       ],
       "reasons_zh": [],

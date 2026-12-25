@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 634 |
-| Star velocity | 0.6/day (history basis, 5d span) |
+| Stars | 635 |
+| Star velocity | 0.8/day (history basis, 5d span) |
 | Health score | 51/100 |
 | Documentation | 68/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-03-09 |
-| Last push | 2026-12-24 (0 days ago) |
+| Last push | 2026-12-24 (1 days ago) |
 | Analyzed README | 21,168 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (6/6).
@@ -82,8 +82,8 @@ Score **68/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 56.0 |
-| momentum | 0.5 |
+| popularity | 56.1 |
+| momentum | 0.7 |
 | maintenance | 100.0 |
 | documentation | 68.0 |
 | accessibility | 37.0 |

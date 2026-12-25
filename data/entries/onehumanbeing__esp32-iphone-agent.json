@@ -6,8 +6,8 @@
   "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
   "description": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
   "homepage": "https://manina.ai/llm?ref=github",
-  "stars": 6419,
-  "forks": 886,
+  "stars": 6443,
+  "forks": 888,
   "open_issues": 28,
   "language": "Swift",
   "license": "MIT",
@@ -34,27 +34,27 @@
     "xiao-esp32s3"
   ],
   "created_at": "2026-10-11T19:10:25Z",
-  "updated_at": "2026-12-24T11:27:00Z",
-  "pushed_at": "2026-12-24T08:35:28Z",
+  "updated_at": "2026-12-25T11:29:18Z",
+  "pushed_at": "2026-12-24T21:43:36Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 73,
+  "age_days": 74,
   "days_since_push": 0,
   "health_score": 70,
   "health_components": {
-    "popularity": 76.1,
-    "momentum": 24.5,
+    "popularity": 76.2,
+    "momentum": 24.2,
     "maintenance": 100.0,
     "documentation": 67.0,
     "accessibility": 100.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 147,
+    "stars_gained": 145,
     "days_span": 5,
-    "stars_per_day": 29.4,
-    "lifetime_stars_per_day": 87.93,
+    "stars_per_day": 29.0,
+    "lifetime_stars_per_day": 87.07,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -158,12 +158,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:30:12+00:00",
+  "fetched_at": "2026-12-25T11:32:47+00:00",
   "categories": [
     "desktop-ui",
-    "mobile"
+    "memory-sessions"
   ],
-  "primary_category": "mobile",
+  "primary_category": "memory-sessions",
   "lifecycle": {
     "state": "active",
     "note_en": "",

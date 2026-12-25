@@ -6,7 +6,7 @@
   "url": "https://github.com/icodehq/icode-dive",
   "description": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
   "homepage": "https://icodehq.github.io/icode-dive/",
-  "stars": 604,
+  "stars": 607,
   "forks": 27,
   "open_issues": 3,
   "language": "Go",
@@ -34,37 +34,38 @@
     "windows"
   ],
   "created_at": "2026-12-15T07:17:07Z",
-  "updated_at": "2026-12-24T07:21:02Z",
-  "pushed_at": "2026-12-23T17:39:00Z",
+  "updated_at": "2026-12-25T02:40:00Z",
+  "pushed_at": "2026-12-24T13:51:02Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 9,
+  "age_days": 10,
   "days_since_push": 0,
   "health_score": 58,
   "health_components": {
-    "popularity": 55.6,
-    "momentum": 6.8,
+    "popularity": 55.7,
+    "momentum": 6.5,
     "maintenance": 100.0,
     "documentation": 84.0,
     "accessibility": 64.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 41,
+    "stars_gained": 39,
     "days_span": 5,
-    "stars_per_day": 8.2,
-    "lifetime_stars_per_day": 67.11,
+    "stars_per_day": 7.8,
+    "lifetime_stars_per_day": 60.7,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "icodehq/icode-dive",
-    "readme_chars": 58330,
+    "readme_chars": 62611,
     "capabilities": [
       "auto-failover",
       "multi-agent-orchestration",
       "worktree-isolation",
+      "model-routing",
       "session-persistence",
       "skills-plugins",
       "agent-runtime",
@@ -76,11 +77,12 @@
     ],
     "capability_evidence": {
       "auto-failover": "D, approval box and result marks) plus model mark labels.",
-      "multi-agent-orchestration": "ptional active-window frames and policy-gated tool calls.",
+      "multi-agent-orchestration": "ime path (Qwen-Omni-Realtime or Gemini Live), which remains a separate session loop.",
       "worktree-isolation": "",
+      "model-routing": "ording and Accessibility permissions when asked.",
       "session-persistence": "dinate mapping, mouse / keyboard / scroll / drag input, and URL/app launching.",
-      "skills-plugins": ", and approve or deny the target-anchored Confirm Pill.",
-      "agent-runtime": "s that sees the active window, asks a realtime model what to do, checks every action against your policy, and hands confirmed prompts plus visuals to Claude Code, Codex, Gemini CLI, Cursor, and other coding agents.",
+      "skills-plugins": "r deny by voice or on the target-anchored Confirm Pill.",
+      "agent-runtime": "asks a turn-based planning model what to do, checks every action against your policy, speaks the result, and hands confirmed prompts plus visuals to Claude Code, Codex, Gemini CLI, Cursor, and other coding agents.",
       "mcp-support": "ce-confirms a grounded prompt with captured visuals; your coding agent keeps its own loop in a structured headless session.",
       "gui-desktop": "cy, approvals, journal and replay cover desktop actions and handoffs to 12 coding agents.",
       "notifications": "",
@@ -88,14 +90,15 @@
       "cross-agent-support": "Mentions Amp, Claude Code, Cline, Codex"
     },
     "capability_hits": {
-      "auto-failover": 1,
+      "auto-failover": 2,
       "multi-agent-orchestration": 2,
       "worktree-isolation": 1,
+      "model-routing": 4,
       "session-persistence": 1,
       "skills-plugins": 1,
-      "agent-runtime": 24,
+      "agent-runtime": 25,
       "mcp-support": 1,
-      "gui-desktop": 8,
+      "gui-desktop": 9,
       "notifications": 1,
       "voice-input": 2,
       "cross-agent-support": 10
@@ -159,7 +162,7 @@
       "Qwen Code",
       "Goose"
     ],
-    "summary_en": "iCode Dive is an open-source alternative to OpenAI Skydive: a voice-first computer-use harness that sees the active window, asks a realtime model what to do, checks every action against your policy, and hands confirmed prompts plus visuals…",
+    "summary_en": "iCode Dive is an open-source alternative to OpenAI Skydive: a voice-first computer-use harness that transcribes your voice, asks a turn-based planning model what to do, checks every action against your policy, speaks the result, and hands…",
     "summary_zh": "",
     "install_hint": "npm install",
     "source": "raw:HEAD/README.md",
@@ -169,15 +172,15 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.446
+      "external_link_ratio": 0.415
     },
     "highlights": [
       "OSWorld 2.1 (Dec 2026; turn-based, partial credit, mostly vendor-reported): Claude Opus 5.5 81.8%, Claude Fable 5.1 80.7%, Claude Sonnet 5.5 80.1%, MiniMax M4 80.0%, Kimi K3.1 Pro 79.6%.",
       "DuplexCUA-Bench (Dec 2026; full-duplex voice computer use): API realtime systems complete only 47–52% of English Web tasks and 11–23% of macOS tasks on their own; Skydive's native streaming…",
-      "Go sidecar, thin UI. Runtime logic lives in a platform-neutral Go sidecar over JSON-RPC 2.0 / NDJSON stdio; Electron is a disposable shell. No account, no telemetry, no listening network po…",
-      "Agent-native. Electron is a pure UI shell. All runtime logic lives behind a JSON-RPC 2.0 sidecar over NDJSON stdio, so the same core can be driven by a CLI, a test harness or another client."
+      "Voice-first agent loop. Click the bottom-right Dive orb (or press Ctrl+Shift+Space) to start talking; click again to transcribe and run the agent turn. Click while Dive works to interrupt,…",
+      "Go sidecar, thin UI. Runtime logic lives in a platform-neutral Go sidecar over JSON-RPC 2.0 / NDJSON stdio; Electron is a disposable shell. No account, no telemetry, no listening network po…"
     ],
-    "summary_zh_native": "iCode Dive 是 OpenAI Skydive 的开源替代：语音优先的 computer-use harness。它只看活动窗口，让实时模型判断下一步，按你的策略检查动作，并把确认后的 Prompt 和视觉上下文交给 Claude Code、Codex、Gemini CLI、Cursor 等 coding agent。",
+    "summary_zh_native": "iCode Dive 是 OpenAI Skydive 的开源替代：语音优先的 computer-use harness。它把语音转写成文字，交给回合制规划模型判断下一步，按你的策略检查动作，合成语音回复，并把确认后的 Prompt 和视觉上下文交给 Claude Code、Codex、Gemini CLI、Cursor 等 coding agent。",
     "highlights_zh": [
       "DuplexCUA-Bench（arXiv 2612.32416）：英文 Web 最高的 API 系统是 Gemini 4 Live 51.8% 和 Qwen3.8-Omni-Flash-Realtime 47.3%；macOS 最高 API 是 GPT-Live 1.1 Astra 47.8%，Qwen 23.0%，Gemini 11.3%。",
       "OSWorld 2.1 完整集（回合制、partial credit、多为厂商自报）：Claude Opus 5.5 81.8%、Claude Fable 5.1 80.7%、Claude Sonnet 5.5 80.1%、MiniMax M4 80.0%、Kimi K3.1 Pro 79.6%、GPT-6 Astra 75.8%。",
@@ -191,10 +194,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:31:02+00:00",
+  "fetched_at": "2026-12-25T11:33:42+00:00",
   "categories": [
     "desktop-ui",
-    "memory-sessions",
+    "failover",
     "parallelism"
   ],
   "primary_category": "desktop-ui",

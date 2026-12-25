@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 96,026 |
-| Star velocity | 218.2/day (history basis, 5d span) |
+| Stars | 96,262 |
+| Star velocity | 225.6/day (history basis, 5d span) |
 | Health score | 94/100 |
 | Documentation | 84/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-02-13 |
-| Last push | 2026-12-24 (0 days ago) |
-| Analyzed README | 226,275 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-25 (0 days ago) |
+| Analyzed README | 227,271 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,7 +32,7 @@
 
 ### Automatic failover
 
-> s each and where they report docs/architecture/admission-lanes.md
+> de Code, Cline, Continue, Cursor, Aider, OpenCode and more
 
 ### Mobile access
 
@@ -90,7 +90,7 @@
 
 ### Notifications
 
-> anage or admin (all tools), or with mcp:connect plus the scopes of the tools you need.
+> models.** Text-to-speech adds Azure AI Speech, Vercel AI Gateway and local Ollama.
 
 ### Cross-agent support
 
@@ -135,7 +135,7 @@ Score **84/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 99.6 |
+| popularity | 99.7 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 84.0 |

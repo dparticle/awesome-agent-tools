@@ -8,7 +8,7 @@
   "homepage": "https://skyelan1999.github.io/aide/",
   "stars": 610,
   "forks": 3,
-  "open_issues": 3,
+  "open_issues": 1,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -26,28 +26,28 @@
   ],
   "created_at": "2026-09-23T11:56:05Z",
   "updated_at": "2026-12-24T05:49:21Z",
-  "pushed_at": "2026-12-24T09:43:02Z",
+  "pushed_at": "2026-12-25T10:14:54Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 91,
+  "age_days": 92,
   "days_since_push": 0,
-  "health_score": 51,
+  "health_score": 50,
   "health_components": {
     "popularity": 55.7,
-    "momentum": 4.5,
+    "momentum": 0.5,
     "maintenance": 100.0,
     "documentation": 58.0,
     "accessibility": 43.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 27,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 5.4,
-    "lifetime_stars_per_day": 6.7,
+    "stars_per_day": 0.6,
+    "lifetime_stars_per_day": 6.63,
     "basis": "history",
-    "is_fast_riser": true
+    "is_fast_riser": false
   },
   "analysis": {
     "full_name": "skyelan1999/aide",
@@ -133,7 +133,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:31:01+00:00",
+  "fetched_at": "2026-12-25T11:33:42+00:00",
   "categories": [
     "self-hosting-gateways"
   ],
@@ -161,14 +161,14 @@
         "team-collaboration",
         "worktree-isolation"
       ],
-      "star_ratio": 113.12,
-      "momentum_ratio": 29.259,
+      "star_ratio": 113.39,
+      "momentum_ratio": 274.333,
       "setup_delta": 0,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "113.12x the stars (69,003 vs 610)",
-        "29.26x the star velocity (158.0/day vs 5.4/day)",
+        "113.39x the stars (69,168 vs 610)",
+        "274.33x the star velocity (164.6/day vs 0.6/day)",
         "no harder to set up (57 vs 57 friction)"
       ],
       "reasons_zh": [],
@@ -200,7 +200,7 @@
           "usage-analytics",
           "worktree-isolation"
         ],
-        "incumbent_health": 51,
+        "incumbent_health": 50,
         "challenger_health": 89,
         "incumbent_setup_score": 57,
         "challenger_setup_score": 57

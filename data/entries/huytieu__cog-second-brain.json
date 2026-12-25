@@ -6,9 +6,9 @@
   "url": "https://github.com/huytieu/COG-second-brain",
   "description": "Self-evolving second brain with 49 AI skills, 10 agents, and people CRM. Closed-loop harness: a V-model verification lifecycle where the worker never grades its own homework. Plus paired anti-slop design skills for marketing and product UI. Works with Claude Code, Cursor, Kiro, Gemini CLI, Codex.",
   "homepage": "",
-  "stars": 1614,
-  "forks": 205,
-  "open_issues": 4,
+  "stars": 1617,
+  "forks": 206,
+  "open_issues": 5,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -34,13 +34,13 @@
     "worker-agents"
   ],
   "created_at": "2025-10-15T03:50:52Z",
-  "updated_at": "2026-12-24T10:53:57Z",
+  "updated_at": "2026-12-25T10:44:11Z",
   "pushed_at": "2026-12-22T09:00:31Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 435,
-  "days_since_push": 2,
+  "age_days": 436,
+  "days_since_push": 3,
   "health_score": 57,
   "health_components": {
     "popularity": 64.2,
@@ -170,18 +170,85 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:30:43+00:00",
+  "fetched_at": "2026-12-25T11:33:22+00:00",
   "categories": [
     "desktop-ui",
-    "memory-sessions",
-    "parallelism"
+    "parallelism",
+    "self-hosting-gateways"
   ],
-  "primary_category": "memory-sessions",
+  "primary_category": "self-hosting-gateways",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (9/9).",
+    "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (9/9)。",
+    "superseded_by": "rohitg00/agentmemory",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "huytieu/cog-second-brain",
+      "challenger": "rohitg00/agentmemory",
+      "incumbent_name": "huytieu/COG-second-brain",
+      "challenger_name": "rohitg00/agentmemory",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "memory-context",
+        "model-routing",
+        "multi-agent-orchestration",
+        "skills-plugins",
+        "team-collaboration"
+      ],
+      "star_ratio": 19.243,
+      "momentum_ratio": 5.444,
+      "setup_delta": -2,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (9/9)",
+        "19.24x the stars (31,116 vs 1,617)",
+        "5.44x the star velocity (19.6/day vs 3.6/day)",
+        "no harder to set up (41 vs 43 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "skills-plugins",
+          "team-collaboration"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "team-collaboration"
+        ],
+        "incumbent_health": 57,
+        "challenger_health": 68,
+        "incumbent_setup_score": 43,
+        "challenger_setup_score": 41
+      }
+    }
   }
 }

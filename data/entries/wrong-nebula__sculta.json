@@ -6,9 +6,9 @@
   "url": "https://github.com/wrong-nebula/sculta",
   "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
   "homepage": "",
-  "stars": 37203,
-  "forks": 2856,
-  "open_issues": 216,
+  "stars": 37941,
+  "forks": 2915,
+  "open_issues": 237,
   "language": "Rust",
   "license": "GPL-3.0",
   "topics": [
@@ -22,16 +22,16 @@
     "step"
   ],
   "created_at": "2026-12-02T18:09:07Z",
-  "updated_at": "2026-12-24T11:28:59Z",
-  "pushed_at": "2026-12-24T04:58:10Z",
+  "updated_at": "2026-12-25T11:29:59Z",
+  "pushed_at": "2026-12-25T08:10:52Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 21,
+  "age_days": 22,
   "days_since_push": 0,
   "health_score": 88,
   "health_components": {
-    "popularity": 91.4,
+    "popularity": 91.6,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 65.0,
@@ -39,10 +39,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 4566,
+    "stars_gained": 4442,
     "days_span": 5,
-    "stars_per_day": 913.2,
-    "lifetime_stars_per_day": 1771.57,
+    "stars_per_day": 888.4,
+    "lifetime_stars_per_day": 1724.59,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -135,7 +135,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:30:01+00:00",
+  "fetched_at": "2026-12-25T11:32:33+00:00",
   "categories": [
     "memory-sessions"
   ],

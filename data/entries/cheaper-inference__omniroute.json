@@ -6,9 +6,9 @@
   "url": "https://github.com/cheaper-inference/OmniRoute",
   "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
   "homepage": "https://omniroute.online",
-  "stars": 96026,
-  "forks": 15367,
-  "open_issues": 734,
+  "stars": 96262,
+  "forks": 15416,
+  "open_issues": 762,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,16 +34,16 @@
     "token-saver"
   ],
   "created_at": "2026-02-13T12:38:31Z",
-  "updated_at": "2026-12-24T11:26:05Z",
-  "pushed_at": "2026-12-24T10:47:18Z",
+  "updated_at": "2026-12-25T11:23:26Z",
+  "pushed_at": "2026-12-25T06:44:27Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "release/v3.8.57",
-  "age_days": 313,
+  "age_days": 314,
   "days_since_push": 0,
   "health_score": 94,
   "health_components": {
-    "popularity": 99.6,
+    "popularity": 99.7,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 84.0,
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1091,
+    "stars_gained": 1128,
     "days_span": 5,
-    "stars_per_day": 218.2,
-    "lifetime_stars_per_day": 306.79,
+    "stars_per_day": 225.6,
+    "lifetime_stars_per_day": 306.57,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "cheaper-inference/OmniRoute",
-    "readme_chars": 226275,
+    "readme_chars": 227271,
     "capabilities": [
       "quota-management",
       "auto-failover",
@@ -83,7 +83,7 @@
     ],
     "capability_evidence": {
       "quota-management": "ons docs/OMNIROUTEPROVIDERFAILOVER.md",
-      "auto-failover": "s each and where they report docs/architecture/admission-lanes.md",
+      "auto-failover": "de Code, Cline, Continue, Cursor, Aider, OpenCode and more",
       "mobile-access": "ed runtime.** A best-effort compatibility path lets bun install -g omniroute start on bun:sqlite, without the same support guarantee.",
       "multi-agent-orchestration": "overy filters, per-key model pinning, the Nadir router and the LLMLingua compression sidecar.",
       "worktree-isolation": "th The smallest reliable development loop for a PR docs/ops/CONTRIBUTIONGOLDENPATH.md",
@@ -98,7 +98,7 @@
       "security-isolation": "m-interceptor 83 MITM interception/analysis of coding-assistant ↔ LLM traffic informed early Traffic Inspector requirements.",
       "self-hosted": "uest docs/getting-started/AUTO-COMBO-GUIDE.md",
       "gui-desktop": "made units in contrib/podman",
-      "notifications": "anage or admin (all tools), or with mcp:connect plus the scopes of the tools you need.",
+      "notifications": "models.** Text-to-speech adds Azure AI Speech, Vercel AI Gateway and local Ollama.",
       "cross-agent-support": "Mentions Aider, Amp, Claude Code, Cline"
     },
     "capability_hits": {
@@ -118,7 +118,7 @@
       "security-isolation": 1,
       "self-hosted": 1,
       "gui-desktop": 5,
-      "notifications": 2,
+      "notifications": 4,
       "cross-agent-support": 15
     },
     "friction": {
@@ -204,13 +204,13 @@
         "self-describes as a curated list",
         "self-describes as a maintained list"
       ],
-      "external_link_ratio": 0.42
+      "external_link_ratio": 0.436
     },
     "highlights": [
+      "Claude 5.6 models. Claude Opus 5.6 and Claude Sonnet 5.6 are available on Anthropic, Claude Code, Amazon Bedrock and Vertex AI. The default models stay the same. PR #23794",
       "MCP over HTTP starts disabled. Turn it on with omniroute mcp enable --transport streamable-http or from the dashboard's Endpoints page. One HTTP transport is active at a time: streamable-ht…",
-      "Provider sign-in. Use Sign in with ChatGPT for the public Responses API or sign in to Microsoft 365 Copilot with a work or school account. PR #15201 · Microsoft 365 Copilot",
-      "Remote MCP needs a suitable key.",
-      "Account routing. Mark Auto combo accounts Preferred, Normal, Reserve or Excluded. Enable failover to a sibling account when the preferred one is slow to respond. Auto-Combo · PR #19259"
+      "Persistent reasoning. Opt in to Persistent mode on /v1/responses for the Codex app-server and OpenAI API-key connections, so one request can keep reasoning for up to 24 hours. Use streaming…",
+      "Speech and local models. Text-to-speech adds Azure AI Speech, Vercel AI Gateway and local Ollama. Jan, KoboldCpp, GPT4All, SGLang and TabbyAPI join as local chat runtimes. PR #18786 · PR #2…"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -221,7 +221,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:30:22+00:00",
+  "fetched_at": "2026-12-25T11:32:58+00:00",
   "categories": [
     "billing-2",
     "desktop-ui",

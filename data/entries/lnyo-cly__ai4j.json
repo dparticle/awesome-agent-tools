@@ -38,8 +38,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 859,
-  "days_since_push": 0,
+  "age_days": 860,
+  "days_since_push": 1,
   "health_score": 52,
   "health_components": {
     "popularity": 52.9,
@@ -156,7 +156,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:31:10+00:00",
+  "fetched_at": "2026-12-25T11:33:51+00:00",
   "categories": [
     "desktop-ui",
     "memory-sessions",

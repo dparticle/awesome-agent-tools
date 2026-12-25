@@ -7,8 +7,8 @@
   "description": "Local long-term memory for Hermes, Codex, Claude Code, WorkBuddy and dsh agents: one SQLite store, source-backed recall, and tools to inspect, correct or delete what is remembered.",
   "homepage": "",
   "stars": 543,
-  "forks": 51,
-  "open_issues": 7,
+  "forks": 52,
+  "open_issues": 4,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -34,11 +34,11 @@
   ],
   "created_at": "2026-05-15T10:56:00Z",
   "updated_at": "2026-12-20T13:15:32Z",
-  "pushed_at": "2026-12-24T10:41:59Z",
+  "pushed_at": "2026-12-24T19:30:03Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 223,
+  "age_days": 224,
   "days_since_push": 0,
   "health_score": 57,
   "health_components": {
@@ -53,13 +53,13 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 2.43,
+    "lifetime_stars_per_day": 2.42,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "scope-recall/scope-recall-hermes",
-    "readme_chars": 12981,
+    "readme_chars": 13023,
     "capabilities": [
       "worktree-isolation",
       "memory-context",
@@ -118,7 +118,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.462
+      "external_link_ratio": 0.461
     },
     "highlights": [
       "Retrieval hygiene (compare_modes, real local ONNX hs-rerank-1): dev passes 12/12 hard limits (0 cross-scope leaks, 0.0% outdatedabovecurrent, 0.0% negated distractors, 100% multi-hop, 100%…",
@@ -139,7 +139,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:31:04+00:00",
+  "fetched_at": "2026-12-25T11:33:45+00:00",
   "categories": [
     "memory-sessions"
   ],

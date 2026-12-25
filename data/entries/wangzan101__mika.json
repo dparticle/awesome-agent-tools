@@ -6,9 +6,9 @@
   "url": "https://github.com/wangzan101/Mika",
   "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
   "homepage": "https://mikaphone.com",
-  "stars": 12088,
-  "forks": 2698,
-  "open_issues": 46,
+  "stars": 12137,
+  "forks": 2714,
+  "open_issues": 54,
   "language": "Kotlin",
   "license": "Apache-2.0",
   "topics": [
@@ -22,27 +22,27 @@
     "mobile-agent"
   ],
   "created_at": "2026-10-29T14:34:07Z",
-  "updated_at": "2026-12-24T11:06:12Z",
-  "pushed_at": "2026-12-23T17:15:47Z",
+  "updated_at": "2026-12-25T11:09:51Z",
+  "pushed_at": "2026-12-24T23:11:47Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 55,
+  "age_days": 56,
   "days_since_push": 0,
   "health_score": 74,
   "health_components": {
-    "popularity": 81.6,
-    "momentum": 57.7,
+    "popularity": 81.7,
+    "momentum": 57.3,
     "maintenance": 100.0,
     "documentation": 50.0,
     "accessibility": 80.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 346,
+    "stars_gained": 344,
     "days_span": 5,
-    "stars_per_day": 69.2,
-    "lifetime_stars_per_day": 219.78,
+    "stars_per_day": 68.8,
+    "lifetime_stars_per_day": 216.73,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -142,11 +142,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:30:07+00:00",
+  "fetched_at": "2026-12-25T11:32:41+00:00",
   "categories": [
+    "billing-2",
     "memory-sessions",
-    "mobile",
-    "security"
+    "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {

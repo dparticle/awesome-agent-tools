@@ -12,19 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,623 |
-| Star velocity | 9.3/day (lifetime basis, 283d span) |
+| Stars | 2,628 |
+| Star velocity | 9.2/day (lifetime basis, 284d span) |
 | Health score | 62/100 |
 | Documentation | 59/100 |
 | Tier | ✅ Recommended |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-03-15 |
-| Last push | 2026-12-24 (0 days ago) |
+| Last push | 2026-12-25 (0 days ago) |
 | Analyzed README | 6,435 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** — Superseded by NousResearch/hermes-agent: covers 100% of capabilities (4/4).
 
 ## What it solves
 

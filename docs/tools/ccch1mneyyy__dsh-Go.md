@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 74,169 |
-| Star velocity | 1236.2/day (lifetime basis, 60d span) |
+| Stars | 76,412 |
+| Star velocity | 1252.7/day (lifetime basis, 61d span) |
 | Health score | 87/100 |
 | Documentation | 46/100 |
 | Tier | 🏆 Flagship |
@@ -21,7 +21,7 @@
 | License | AGPL-3.0 |
 | Language | Dart |
 | Created | 2026-10-25 |
-| Last push | 2026-12-23 (1 days ago) |
+| Last push | 2026-12-24 (0 days ago) |
 | Analyzed README | 14,729 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -93,7 +93,7 @@ Score **46/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 97.4 |
+| popularity | 97.7 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 46.0 |

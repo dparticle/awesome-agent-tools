@@ -6,9 +6,9 @@
   "url": "https://github.com/BaaRai/ARTEX",
   "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
   "homepage": "",
-  "stars": 51226,
-  "forks": 18469,
-  "open_issues": 274,
+  "stars": 52041,
+  "forks": 18780,
+  "open_issues": 281,
   "language": "Go",
   "license": "AGPL-3.0",
   "topics": [
@@ -34,16 +34,16 @@
     "typescript"
   ],
   "created_at": "2026-10-08T21:14:39Z",
-  "updated_at": "2026-12-24T11:28:18Z",
-  "pushed_at": "2026-12-24T05:59:20Z",
+  "updated_at": "2026-12-25T11:31:09Z",
+  "pushed_at": "2026-12-25T10:30:56Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 76,
+  "age_days": 77,
   "days_since_push": 0,
   "health_score": 85,
   "health_components": {
-    "popularity": 94.2,
+    "popularity": 94.3,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 73.0,
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 4814,
+    "stars_gained": 4923,
     "days_span": 5,
-    "stars_per_day": 962.8,
-    "lifetime_stars_per_day": 674.03,
+    "stars_per_day": 984.6,
+    "lifetime_stars_per_day": 675.86,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "BaaRai/ARTEX",
-    "readme_chars": 74044,
+    "readme_chars": 74150,
     "capabilities": [
       "auto-failover",
       "multi-agent-orchestration",
@@ -168,7 +168,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.176
+      "external_link_ratio": 0.175
     },
     "highlights": [
       "nginx and ARTEX both on the host (binary, ./start.sh): the peer is 127.0.0.1; start ARTEX",
@@ -185,7 +185,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:30:00+00:00",
+  "fetched_at": "2026-12-25T11:32:32+00:00",
   "categories": [
     "billing-2",
     "failover",

@@ -1,0 +1,193 @@
+{
+  "schema": 1,
+  "full_name": "shader-effects-inc/shaders",
+  "name": "shaders",
+  "owner": "shader-effects-inc",
+  "url": "https://github.com/shader-effects-inc/shaders",
+  "description": "The canvas where agents ship magic.",
+  "homepage": "https://shaders.com",
+  "stars": 6268,
+  "forks": 309,
+  "open_issues": 1,
+  "language": "TypeScript",
+  "license": "MIT",
+  "topics": [
+    "cli",
+    "javascript",
+    "mcp",
+    "react",
+    "shaders",
+    "solid",
+    "svelte",
+    "vue",
+    "webgpu-shaders"
+  ],
+  "created_at": "2026-09-29T16:36:26Z",
+  "updated_at": "2026-12-25T10:33:00Z",
+  "pushed_at": "2026-12-25T03:52:34Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 86,
+  "days_since_push": 0,
+  "health_score": 59,
+  "health_components": {
+    "popularity": 75.9,
+    "momentum": 6.2,
+    "maintenance": 100.0,
+    "documentation": 39.0,
+    "accessibility": 87.0
+  },
+  "tier": "notable",
+  "momentum": {
+    "stars_gained": 82,
+    "days_span": 11,
+    "stars_per_day": 7.45,
+    "lifetime_stars_per_day": 72.88,
+    "basis": "history",
+    "is_fast_riser": true
+  },
+  "analysis": {
+    "full_name": "shader-effects-inc/shaders",
+    "readme_chars": 8950,
+    "capabilities": [
+      "agent-runtime",
+      "mcp-support",
+      "gui-desktop",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "agent-runtime": "",
+      "mcp-support": "then ship them as components in your web projects",
+      "gui-desktop": "nt writes when it designs a custom component in the app.",
+      "cross-agent-support": "Mentions Claude Code, Codex, Cursor"
+    },
+    "capability_hits": {
+      "agent-runtime": 1,
+      "mcp-support": 3,
+      "gui-desktop": 3,
+      "cross-agent-support": 3
+    },
+    "friction": {
+      "level": "low",
+      "score": 33,
+      "out_of_the_box": true,
+      "non_programmer_friendly": true,
+      "easy_signals": [
+        "npx one-liner"
+      ],
+      "hard_signals": [
+        "pnpm install/build",
+        "npm install/build"
+      ],
+      "config_signals": [
+        "sign-in required"
+      ],
+      "friendliness_signals": [
+        "GUI application"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "note_en": "Easy. install via npx one-liner; needs pnpm install/build, npm install/build; configure sign-in required; GUI application",
+      "note_zh": "较易上手。可通过 npx one-liner 安装；需要 pnpm install/build、npm install/build；需配置 sign-in required；GUI application"
+    },
+    "doc_score": 39,
+    "doc_signals": [
+      "contains code blocks",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "has contribution guidance",
+      "mentions licensing"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Cursor"
+    ],
+    "summary_en": "Design WebGPU effects with your AI agent, then ship them as components in your web projects",
+    "summary_zh": "",
+    "install_hint": "npm install shaders",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 1.564
+    },
+    "highlights": [],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "rising",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-25T11:32:48+00:00",
+  "categories": [
+    "desktop-ui"
+  ],
+  "primary_category": "desktop-ui",
+  "lifecycle": {
+    "state": "superseded",
+    "note_en": "Superseded by microsoft/TokenEconomizer: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 microsoft/TokenEconomizer 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "microsoft/TokenEconomizer",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "shader-effects-inc/shaders",
+      "challenger": "microsoft/tokeneconomizer",
+      "incumbent_name": "shader-effects-inc/shaders",
+      "challenger_name": "microsoft/TokenEconomizer",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support"
+      ],
+      "star_ratio": 1.547,
+      "momentum_ratio": 5.047,
+      "setup_delta": 3,
+      "dominance": 0.834,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "1.55x the stars (9,697 vs 6,268)",
+        "5.05x the star velocity (37.6/day vs 7.5/day)",
+        "slightly heavier setup (+3 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
+          "session-persistence"
+        ],
+        "incumbent_health": 59,
+        "challenger_health": 69,
+        "incumbent_setup_score": 33,
+        "challenger_setup_score": 36
+      }
+    }
+  }
+}

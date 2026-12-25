@@ -17,12 +17,14 @@
 | Health score | 47/100 |
 | Documentation | 62/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2021-09-12 |
-| Last push | 2026-12-11 (12 days ago) |
+| Last push | 2026-12-11 (13 days ago) |
 | Analyzed README | 25,556 chars from `raw:HEAD/docs/README.md` |
+
+> ⚠️ **Superseded by [greenfield-inc/Pane](https://github.com/greenfield-inc/Pane)** — Superseded by greenfield-inc/Pane: covers 100% of capabilities (7/7).
 
 ## What it solves
 

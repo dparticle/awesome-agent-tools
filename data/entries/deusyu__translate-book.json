@@ -6,9 +6,9 @@
   "url": "https://github.com/deusyu/translate-book",
   "description": "Open-source Agent Skill and CLI toolkit for translating entire books with AI. Use Claude Code, Codex, Cursor, OpenClaw or your own agent. Import EPUB, PDF, DOCX or Markdown and compare each paragraph with its translation in bilingual HTML.",
   "homepage": "https://translate.dyu.sh/en/",
-  "stars": 2623,
-  "forks": 300,
-  "open_issues": 4,
+  "stars": 2628,
+  "forks": 302,
+  "open_issues": 7,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -32,12 +32,12 @@
     "translation"
   ],
   "created_at": "2026-03-15T12:04:50Z",
-  "updated_at": "2026-12-24T05:33:21Z",
-  "pushed_at": "2026-12-24T08:00:16Z",
+  "updated_at": "2026-12-24T23:55:50Z",
+  "pushed_at": "2026-12-25T07:43:49Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 283,
+  "age_days": 284,
   "days_since_push": 0,
   "health_score": 62,
   "health_components": {
@@ -49,10 +49,10 @@
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 2623,
-    "days_span": 283,
-    "stars_per_day": 9.27,
-    "lifetime_stars_per_day": 9.27,
+    "stars_gained": 2628,
+    "days_span": 284,
+    "stars_per_day": 9.25,
+    "lifetime_stars_per_day": 9.25,
     "basis": "lifetime",
     "is_fast_riser": false
   },
@@ -139,69 +139,16 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:30:40+00:00",
+  "fetched_at": "2026-12-25T11:33:19+00:00",
   "categories": [
-    "parallelism",
-    "parallelism-2"
+    "parallelism"
   ],
-  "primary_category": "parallelism-2",
+  "primary_category": "parallelism",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by NousResearch/hermes-agent: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 NousResearch/hermes-agent 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "NousResearch/hermes-agent",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "deusyu/translate-book",
-      "challenger": "nousresearch/hermes-agent",
-      "incumbent_name": "deusyu/translate-book",
-      "challenger_name": "NousResearch/hermes-agent",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "cross-agent-support",
-        "multi-agent-orchestration",
-        "parallel-execution",
-        "skills-plugins"
-      ],
-      "star_ratio": 105.169,
-      "momentum_ratio": 57.338,
-      "setup_delta": -1,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (4/4)",
-        "105.17x the stars (275,859 vs 2,623)",
-        "57.34x the star velocity (531.5/day vs 9.3/day)",
-        "no harder to set up (15 vs 16 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "cross-agent-support",
-          "multi-agent-orchestration",
-          "parallel-execution",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "parallel-execution",
-          "remote-control",
-          "session-persistence",
-          "skills-plugins"
-        ],
-        "incumbent_health": 62,
-        "challenger_health": 93,
-        "incumbent_setup_score": 16,
-        "challenger_setup_score": 15
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

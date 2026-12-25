@@ -2,7 +2,7 @@
 
 # Lampese/codex-switcher
 
-> A Desktop Application for Managing Multiple OpenAI Codex Accounts, and Claude Accounts in Beta Easily switch between accounts, monitor usage, schedule warm-ups, and stay in control of your quota
+> A Desktop Application for Managing Multiple OpenAI Codex Accounts, Claude Accounts (Beta) and a Google Antigravity / Gemini Account (Beta) Easily switch between accounts, monitor usage, schedule warm-ups, and stay in control of your quota
 
 [Repository](https://github.com/Lampese/codex-switcher) · [Back to index](../../README.md) · Category: **None**
 
@@ -13,8 +13,8 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 996 |
-| Star velocity | 4.6/day (history basis, 5d span) |
-| Health score | 53/100 |
+| Star velocity | 4.0/day (history basis, 5d span) |
+| Health score | 52/100 |
 | Documentation | 39/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
@@ -22,7 +22,7 @@
 | Language | Rust |
 | Created | 2026-01-14 |
 | Last push | 2026-12-24 (0 days ago) |
-| Analyzed README | 23,225 chars from `raw:HEAD/README.md` |
+| Analyzed README | 23,472 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [jlcodes99/cockpit-tools](https://github.com/jlcodes99/cockpit-tools)** — Superseded by jlcodes99/cockpit-tools: covers 100% of capabilities (6/6).
 
@@ -34,7 +34,7 @@
 
 ### Quota & usage management
 
-> unning macOS and Windows chats interrupted by account switching
+> import, export, and manage multiple Codex accounts in one place
 
 ### Automatic failover
 
@@ -81,7 +81,7 @@ Score **39/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 60.0 |
-| momentum | 3.8 |
+| momentum | 3.3 |
 | maintenance | 100.0 |
 | documentation | 39.0 |
 | accessibility | 72.0 |

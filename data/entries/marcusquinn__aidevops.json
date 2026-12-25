@@ -8,7 +8,7 @@
   "homepage": "https://www.aidevops.sh",
   "stars": 490,
   "forks": 85,
-  "open_issues": 6,
+  "open_issues": 8,
   "language": "Shell",
   "license": "MIT",
   "topics": [
@@ -34,11 +34,11 @@
   ],
   "created_at": "2025-11-09T05:15:11Z",
   "updated_at": "2026-12-22T18:00:25Z",
-  "pushed_at": "2026-12-24T05:45:58Z",
+  "pushed_at": "2026-12-25T05:48:52Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 410,
+  "age_days": 411,
   "days_since_push": 0,
   "health_score": 54,
   "health_components": {
@@ -53,7 +53,7 @@
     "stars_gained": 2,
     "days_span": 5,
     "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 1.2,
+    "lifetime_stars_per_day": 1.19,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -184,9 +184,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:31:08+00:00",
+  "fetched_at": "2026-12-25T11:33:48+00:00",
   "categories": [
-    "billing",
+    "billing-2",
     "isolation-parallelism",
     "memory-sessions"
   ],

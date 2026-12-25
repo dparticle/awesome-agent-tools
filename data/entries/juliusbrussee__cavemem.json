@@ -7,8 +7,8 @@
   "description": "Frozen — cross-agent persistent memory for coding assistants. Still works; the compressed-memory core now ships inside JuliusBrussee/caveman.",
   "homepage": "https://caveman.so/",
   "stars": 681,
-  "forks": 57,
-  "open_issues": 13,
+  "forks": 58,
+  "open_issues": 14,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -27,8 +27,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 250,
-  "days_since_push": 36,
+  "age_days": 251,
+  "days_since_push": 37,
   "health_score": 50,
   "health_components": {
     "popularity": 56.7,
@@ -42,7 +42,7 @@
     "stars_gained": 2,
     "days_span": 5,
     "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 2.72,
+    "lifetime_stars_per_day": 2.71,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -142,7 +142,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:31:00+00:00",
+  "fetched_at": "2026-12-25T11:33:40+00:00",
   "categories": [
     "memory-sessions"
   ],

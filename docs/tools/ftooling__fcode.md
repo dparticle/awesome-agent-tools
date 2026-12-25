@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 354 |
-| Star velocity | 59.0/day (lifetime basis, 6d span) |
-| Health score | 66/100 |
-| Documentation | 50/100 |
+| Stars | 355 |
+| Star velocity | 50.7/day (lifetime basis, 7d span) |
+| Health score | 64/100 |
+| Documentation | 51/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | AGPL-3.0 |
 | Language | Rust |
 | Created | 2026-12-17 |
-| Last push | 2026-12-24 (0 days ago) |
-| Analyzed README | 9,792 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-25 (0 days ago) |
+| Analyzed README | 10,572 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -37,6 +37,14 @@
 ### Model / provider routing
 
 > ipt (repo read-only, final 2.0.0) VS Code, JetBrains, CLI config.yaml providers Autocomplete + apply; IDE agent mode + CLI Context providers, MCP
+
+### Billing & metering
+
+> The Desktop updater offers a stable default and opt-in RC channel, background SHA-256 verified downloads with progress, restart-to-update with window/session restore, localized post-update What's New, multi-window
+
+### Session persistence
+
+> e-dev on 8900, fcode-rc on 8898, stable on 8899).
 
 ### Agent runtime
 
@@ -67,7 +75,7 @@
 
 ## Documentation quality
 
-Score **50/100**, based on these detected signals:
+Score **51/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -84,9 +92,9 @@ Score **50/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 51.0 |
-| momentum | 49.2 |
+| momentum | 42.3 |
 | maintenance | 100.0 |
-| documentation | 50.0 |
+| documentation | 51.0 |
 | accessibility | 97.0 |
 
 ---

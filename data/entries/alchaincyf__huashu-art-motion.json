@@ -6,8 +6,8 @@
   "url": "https://github.com/alchaincyf/huashu-art-motion",
   "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
   "homepage": "https://www.huasheng.ai/skills/huashu-art-motion/",
-  "stars": 9037,
-  "forks": 880,
+  "stars": 9086,
+  "forks": 885,
   "open_issues": 2,
   "language": "JavaScript",
   "license": "MIT",
@@ -26,27 +26,27 @@
     "video"
   ],
   "created_at": "2026-10-06T04:49:37Z",
-  "updated_at": "2026-12-24T11:03:21Z",
+  "updated_at": "2026-12-25T11:10:27Z",
   "pushed_at": "2026-12-22T09:36:14Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 79,
-  "days_since_push": 2,
+  "age_days": 80,
+  "days_since_push": 3,
   "health_score": 70,
   "health_components": {
-    "popularity": 79.1,
-    "momentum": 25.2,
+    "popularity": 79.2,
+    "momentum": 26.8,
     "maintenance": 100.0,
     "documentation": 64.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 151,
+    "stars_gained": 161,
     "days_span": 5,
-    "stars_per_day": 30.2,
-    "lifetime_stars_per_day": 114.39,
+    "stars_per_day": 32.2,
+    "lifetime_stars_per_day": 113.58,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -137,7 +137,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:30:09+00:00",
+  "fetched_at": "2026-12-25T11:32:43+00:00",
   "categories": [
     "parallelism"
   ],
@@ -163,14 +163,14 @@
         "mcp-support",
         "skills-plugins"
       ],
-      "star_ratio": 6.066,
-      "momentum_ratio": 20.126,
+      "star_ratio": 6.053,
+      "momentum_ratio": 16.242,
       "setup_delta": 7,
       "dominance": 0.965,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "6.07x the stars (54,818 vs 9,037)",
-        "20.13x the star velocity (607.8/day vs 30.2/day)",
+        "6.05x the stars (54,998 vs 9,086)",
+        "16.24x the star velocity (523.0/day vs 32.2/day)",
         "slightly heavier setup (+7 friction, within tolerance)"
       ],
       "reasons_zh": [],

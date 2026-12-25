@@ -6,9 +6,9 @@
   "url": "https://github.com/michaelshimeles/rstack",
   "description": "Agent skills and an AGENTS.md workflow template — isolate in worktrees, build to a service layer, prove with evidence, ship with before/after proof and Greptile review loops. For Claude Code, Cursor, and Codex.",
   "homepage": "",
-  "stars": 1656,
+  "stars": 1658,
   "forks": 276,
-  "open_issues": 7,
+  "open_issues": 5,
   "language": "Python",
   "license": "",
   "topics": [
@@ -22,33 +22,33 @@
     "greptile"
   ],
   "created_at": "2026-03-05T17:40:23Z",
-  "updated_at": "2026-12-24T05:49:46Z",
-  "pushed_at": "2026-12-24T09:32:37Z",
+  "updated_at": "2026-12-25T07:08:30Z",
+  "pushed_at": "2026-12-24T14:34:29Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 293,
+  "age_days": 294,
   "days_since_push": 0,
   "health_score": 54,
   "health_components": {
     "popularity": 64.4,
-    "momentum": 2.2,
+    "momentum": 2.3,
     "maintenance": 100.0,
     "documentation": 39.0,
     "accessibility": 75.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 13,
+    "stars_gained": 14,
     "days_span": 5,
-    "stars_per_day": 2.6,
-    "lifetime_stars_per_day": 5.65,
+    "stars_per_day": 2.8,
+    "lifetime_stars_per_day": 5.64,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "michaelshimeles/rstack",
-    "readme_chars": 9648,
+    "readme_chars": 9985,
     "capabilities": [
       "multi-agent-orchestration",
       "worktree-isolation",
@@ -57,7 +57,7 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "multi-agent-orchestration": "",
+      "multi-agent-orchestration": "ge is live, and names what happens after the merge.",
       "worktree-isolation": "e from a clean branch to a reviewed pull request.",
       "skills-plugins": "nstalling, -s picks skills, -a picks agents (claude-code, cursor, codex), and -g installs at user level instead of project level.",
       "agent-runtime": "",
@@ -114,11 +114,9 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.14
+      "external_link_ratio": 1.102
     },
-    "highlights": [
-      "Ship. Open the PR with evidence that fits the change. /before-and-after adds a screenshot table when visuals help. /greploop runs Greptile review cycles for code and executable workflow cha…"
-    ],
+    "highlights": [],
     "summary_zh_native": "",
     "highlights_zh": [],
     "chinese_readme": ""
@@ -128,7 +126,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:30:43+00:00",
+  "fetched_at": "2026-12-25T11:33:22+00:00",
   "categories": [
     "isolation-parallelism",
     "parallelism"

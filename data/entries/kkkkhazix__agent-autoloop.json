@@ -6,9 +6,9 @@
   "url": "https://github.com/KKKKhazix/agent-autoloop",
   "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
   "homepage": "",
-  "stars": 7610,
-  "forks": 1376,
-  "open_issues": 7,
+  "stars": 7626,
+  "forks": 1378,
+  "open_issues": 2,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -25,12 +25,12 @@
     "workflow"
   ],
   "created_at": "2026-11-03T08:02:11Z",
-  "updated_at": "2026-12-24T11:12:24Z",
-  "pushed_at": "2026-12-24T01:54:56Z",
+  "updated_at": "2026-12-25T09:52:27Z",
+  "pushed_at": "2026-12-25T01:23:15Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 51,
+  "age_days": 52,
   "days_since_push": 0,
   "health_score": 63,
   "health_components": {
@@ -45,7 +45,7 @@
     "stars_gained": 90,
     "days_span": 5,
     "stars_per_day": 18.0,
-    "lifetime_stars_per_day": 149.22,
+    "lifetime_stars_per_day": 146.65,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -150,7 +150,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:30:11+00:00",
+  "fetched_at": "2026-12-25T11:32:46+00:00",
   "categories": [
     "billing",
     "memory-sessions"
@@ -180,14 +180,14 @@
         "session-persistence",
         "usage-analytics"
       ],
-      "star_ratio": 2.967,
-      "momentum_ratio": 6.122,
+      "star_ratio": 2.974,
+      "momentum_ratio": 6.1,
       "setup_delta": -2,
       "dominance": 0.998,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "2.97x the stars (22,582 vs 7,610)",
-        "6.12x the star velocity (110.2/day vs 18.0/day)",
+        "2.97x the stars (22,681 vs 7,626)",
+        "6.10x the star velocity (109.8/day vs 18.0/day)",
         "no harder to set up (32 vs 34 friction)"
       ],
       "reasons_zh": [],

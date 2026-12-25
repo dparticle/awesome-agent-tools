@@ -6,9 +6,9 @@
   "url": "https://github.com/nexu-io/open-design",
   "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
   "homepage": "https://open-design.ai",
-  "stars": 113360,
-  "forks": 12680,
-  "open_issues": 1640,
+  "stars": 113491,
+  "forks": 12690,
+  "open_issues": 1436,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,33 +34,33 @@
     "vibe-coding"
   ],
   "created_at": "2026-04-28T04:25:20Z",
-  "updated_at": "2026-12-24T11:27:12Z",
-  "pushed_at": "2026-12-24T11:16:43Z",
+  "updated_at": "2026-12-25T11:29:21Z",
+  "pushed_at": "2026-12-25T10:28:27Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 240,
+  "age_days": 241,
   "days_since_push": 0,
   "health_score": 95,
   "health_components": {
     "popularity": 100.0,
-    "momentum": 99.7,
+    "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 92.0,
     "accessibility": 71.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 598,
+    "stars_gained": 634,
     "days_span": 5,
-    "stars_per_day": 119.6,
-    "lifetime_stars_per_day": 472.33,
+    "stars_per_day": 126.8,
+    "lifetime_stars_per_day": 470.92,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "nexu-io/open-design",
-    "readme_chars": 55705,
+    "readme_chars": 55847,
     "capabilities": [
       "mobile-access",
       "model-routing",
@@ -169,7 +169,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.969
+      "external_link_ratio": 0.985
     },
     "highlights": [
       "🤖 Agent-native, model-agnostic.",
@@ -185,7 +185,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:30:19+00:00",
+  "fetched_at": "2026-12-25T11:32:55+00:00",
   "categories": [
     "desktop-ui",
     "memory-sessions",

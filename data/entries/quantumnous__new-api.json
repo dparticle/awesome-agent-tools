@@ -6,9 +6,9 @@
   "url": "https://github.com/QuantumNous/new-api",
   "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
   "homepage": "https://www.newapi.ai",
-  "stars": 54141,
-  "forks": 13262,
-  "open_issues": 1325,
+  "stars": 54209,
+  "forks": 13270,
+  "open_issues": 1330,
   "language": "Go",
   "license": "AGPL-3.0",
   "topics": [
@@ -25,27 +25,27 @@
     "self-hosted"
   ],
   "created_at": "2023-11-10T19:33:36Z",
-  "updated_at": "2026-12-24T11:11:02Z",
-  "pushed_at": "2026-12-24T09:05:03Z",
+  "updated_at": "2026-12-25T11:00:40Z",
+  "pushed_at": "2026-12-25T11:21:02Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1139,
+  "age_days": 1140,
   "days_since_push": 0,
   "health_score": 74,
   "health_components": {
     "popularity": 94.7,
-    "momentum": 63.8,
+    "momentum": 65.0,
     "maintenance": 100.0,
     "documentation": 75.0,
     "accessibility": 0.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 383,
+    "stars_gained": 390,
     "days_span": 5,
-    "stars_per_day": 76.6,
-    "lifetime_stars_per_day": 47.53,
+    "stars_per_day": 78.0,
+    "lifetime_stars_per_day": 47.55,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -147,7 +147,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:30:26+00:00",
+  "fetched_at": "2026-12-25T11:33:04+00:00",
   "categories": [
     "billing-2",
     "desktop-ui",
@@ -178,14 +178,14 @@
         "skills-plugins",
         "usage-analytics"
       ],
-      "star_ratio": 1.774,
-      "momentum_ratio": 2.849,
+      "star_ratio": 1.776,
+      "momentum_ratio": 2.892,
       "setup_delta": -68,
-      "dominance": 0.81,
+      "dominance": 0.813,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "1.77x the stars (96,026 vs 54,141)",
-        "2.85x the star velocity (218.2/day vs 76.6/day)",
+        "1.78x the stars (96,262 vs 54,209)",
+        "2.89x the star velocity (225.6/day vs 78.0/day)",
         "no harder to set up (32 vs 100 friction)"
       ],
       "reasons_zh": [],

@@ -21,7 +21,7 @@
 | License | AGPL-3.0 |
 | Language | Python |
 | Created | 2026-02-17 |
-| Last push | 2026-09-27 (87 days ago) |
+| Last push | 2026-09-27 (88 days ago) |
 | Analyzed README | 20,137 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [open-kitty/spec-kitty](https://github.com/open-kitty/spec-kitty)** — Superseded by open-kitty/spec-kitty: covers 100% of capabilities (5/5).

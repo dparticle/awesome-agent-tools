@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,656 |
-| Star velocity | 2.6/day (history basis, 5d span) |
+| Stars | 1,658 |
+| Star velocity | 2.8/day (history basis, 5d span) |
 | Health score | 54/100 |
 | Documentation | 39/100 |
 | Tier | 🔹 Notable |
@@ -22,11 +22,13 @@
 | Language | Python |
 | Created | 2026-03-05 |
 | Last push | 2026-12-24 (0 days ago) |
-| Analyzed README | 9,648 chars from `raw:HEAD/README.md` |
+| Analyzed README | 9,985 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-agent orchestration
+
+> ge is live, and names what happens after the merge.
 
 ### Workspace isolation
 
@@ -71,7 +73,7 @@ Score **39/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 64.4 |
-| momentum | 2.2 |
+| momentum | 2.3 |
 | maintenance | 100.0 |
 | documentation | 39.0 |
 | accessibility | 75.0 |

@@ -6,9 +6,9 @@
   "url": "https://github.com/NousResearch/hermes-agent",
   "description": "The agent that grows with you",
   "homepage": "https://hermesagent.com",
-  "stars": 275859,
-  "forks": 63226,
-  "open_issues": 58648,
+  "stars": 276100,
+  "forks": 63334,
+  "open_issues": 59011,
   "language": "Python",
   "license": "NOASSERTION",
   "topics": [
@@ -27,12 +27,12 @@
     "openai"
   ],
   "created_at": "2025-07-22T22:22:28Z",
-  "updated_at": "2026-12-24T11:22:12Z",
-  "pushed_at": "2026-12-24T11:27:44Z",
+  "updated_at": "2026-12-25T11:16:24Z",
+  "pushed_at": "2026-12-25T11:00:42Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 519,
+  "age_days": 520,
   "days_since_push": 0,
   "health_score": 93,
   "health_components": {
@@ -44,12 +44,12 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 275859,
-    "days_span": 519,
-    "stars_per_day": 531.52,
-    "lifetime_stars_per_day": 531.52,
-    "basis": "lifetime",
-    "is_fast_riser": false
+    "stars_gained": 1414,
+    "days_span": 5,
+    "stars_per_day": 282.8,
+    "lifetime_stars_per_day": 530.96,
+    "basis": "history",
+    "is_fast_riser": true
   },
   "analysis": {
     "full_name": "NousResearch/hermes-agent",
@@ -159,8 +159,8 @@
     "highlights_zh": [
       "Tool Gateway — 网页搜索、图像生成（FAL）、文本转语音（OpenAI）、云浏览器（Browser Use），全部通过订阅托管。",
       "API 密钥 — 白名单中的密钥（Telegram、OpenRouter、OpenAI、Anthropic、ElevenLabs）",
-      "技能 — 用户创建的技能 → ~/.hermes/skills/openclaw-imports/",
-      "🔌 HermesClaw — 社区微信桥接：在同一微信账号上运行 Hermes Agent 和 OpenClaw。"
+      "工作区指令 — AGENTS.md（使用 --workspace-target）",
+      "技能 — 用户创建的技能 → ~/.hermes/skills/openclaw-imports/"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -169,13 +169,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:30:16+00:00",
+  "fetched_at": "2026-12-25T11:32:51+00:00",
   "categories": [
     "memory-sessions",
     "mobile",
-    "parallelism-2"
+    "parallelism"
   ],
-  "primary_category": "parallelism-2",
+  "primary_category": "mobile",
   "lifecycle": {
     "state": "active",
     "note_en": "",

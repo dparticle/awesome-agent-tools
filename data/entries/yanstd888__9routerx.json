@@ -6,9 +6,9 @@
   "url": "https://github.com/yanstd888/9routerx",
   "description": "Self-hosted LLM gateway in one Go binary: 416 providers, 248 free models. Use Claude Code, Cursor, Codex & Cline: auto-failover, token saver, reversible compaction, per-key budgets. 9Router / LiteLLM alternative.",
   "homepage": "https://9routerx.yanstd.dev/",
-  "stars": 414,
-  "forks": 209,
-  "open_issues": 5,
+  "stars": 419,
+  "forks": 210,
+  "open_issues": 7,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "token-saver"
   ],
   "created_at": "2026-11-07T11:54:33Z",
-  "updated_at": "2026-12-24T10:42:35Z",
-  "pushed_at": "2026-12-24T11:03:22Z",
+  "updated_at": "2026-12-25T08:02:42Z",
+  "pushed_at": "2026-12-25T00:13:17Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 46,
+  "age_days": 47,
   "days_since_push": 0,
   "health_score": 54,
   "health_components": {
-    "popularity": 52.3,
-    "momentum": 3.8,
+    "popularity": 52.4,
+    "momentum": 4.7,
     "maintenance": 100.0,
     "documentation": 76.0,
     "accessibility": 52.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 23,
+    "stars_gained": 28,
     "days_span": 5,
-    "stars_per_day": 4.6,
-    "lifetime_stars_per_day": 9.0,
+    "stars_per_day": 5.6,
+    "lifetime_stars_per_day": 8.91,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "yanstd888/9routerx",
-    "readme_chars": 41876,
+    "readme_chars": 42405,
     "capabilities": [
       "multi-account-switching",
       "auto-failover",
@@ -178,7 +178,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 2.412
+      "external_link_ratio": 2.382
     },
     "highlights": [
       "vs OmniRoute: a TypeScript gateway with a larger catalog ( 516 providers, 304 free models and 22 routing strategies per its README, checked 2026-12-13 ).",
@@ -195,7 +195,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:31:13+00:00",
+  "fetched_at": "2026-12-25T11:33:54+00:00",
   "categories": [
     "desktop-ui",
     "failover",

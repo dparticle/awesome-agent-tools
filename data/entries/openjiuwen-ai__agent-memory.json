@@ -6,19 +6,19 @@
   "url": "https://github.com/openJiuwen-ai/agent-memory",
   "description": "Memory is a long-term memory module for AI agents, providing capabilities for memory extraction, storage, retrieval, and migration for agents running on the openJiuwen framework.",
   "homepage": "",
-  "stars": 361,
-  "forks": 39,
-  "open_issues": 172,
+  "stars": 363,
+  "forks": 40,
+  "open_issues": 177,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [],
   "created_at": "2026-06-18T02:33:51Z",
-  "updated_at": "2026-12-24T10:57:45Z",
-  "pushed_at": "2026-12-24T09:48:24Z",
+  "updated_at": "2026-12-25T08:40:41Z",
+  "pushed_at": "2026-12-25T10:30:24Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "mem2.0",
-  "age_days": 189,
+  "age_days": 190,
   "days_since_push": 0,
   "health_score": 52,
   "health_components": {
@@ -30,8 +30,8 @@
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 361,
-    "days_span": 189,
+    "stars_gained": 363,
+    "days_span": 190,
     "stars_per_day": 1.91,
     "lifetime_stars_per_day": 1.91,
     "basis": "lifetime",
@@ -39,7 +39,7 @@
   },
   "analysis": {
     "full_name": "openJiuwen-ai/agent-memory",
-    "readme_chars": 16323,
+    "readme_chars": 16292,
     "capabilities": [
       "memory-context",
       "agent-runtime",
@@ -59,7 +59,7 @@
     "capability_hits": {
       "memory-context": 2,
       "agent-runtime": 1,
-      "mcp-support": 11,
+      "mcp-support": 10,
       "security-isolation": 1,
       "gui-desktop": 1,
       "cross-agent-support": 2
@@ -78,7 +78,6 @@
         "create a Python venv"
       ],
       "config_signals": [
-        "environment variables",
         "API key configuration",
         "config file",
         "config.json/yaml/toml",
@@ -94,8 +93,8 @@
         "Linux",
         "Web"
       ],
-      "note_en": "Some setup. install via pip install, native installer / package; needs git clone (build from source), create a Python venv; configure environment variables, API key configuration; one-click setup",
-      "note_zh": "需要一些配置。可通过 pip install、native installer / package 安装；需要 git clone (build from source)、create a Python venv；需配置 environment variables、API key configuration；one-click setup"
+      "note_en": "Some setup. install via pip install, native installer / package; needs git clone (build from source), create a Python venv; configure API key configuration, config file; one-click setup",
+      "note_zh": "需要一些配置。可通过 pip install、native installer / package 安装；需要 git clone (build from source)、create a Python venv；需配置 API key configuration、config file；one-click setup"
     },
     "doc_score": 71,
     "doc_signals": [
@@ -124,7 +123,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.735
+      "external_link_ratio": 0.737
     },
     "highlights": [
       "Multiple Integration Surfaces: Offers a local CLI and Web Portal, standard MCP integration, an in-process Python SDK, and an HTTP API — all backed by a unified MemoryAPI.",
@@ -141,7 +140,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:31:15+00:00",
+  "fetched_at": "2026-12-25T11:33:56+00:00",
   "categories": [
     "desktop-ui",
     "memory-sessions",

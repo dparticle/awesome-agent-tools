@@ -1,0 +1,202 @@
+{
+  "schema": 1,
+  "full_name": "cloveric/tarobird",
+  "name": "tarobird",
+  "owner": "cloveric",
+  "url": "https://github.com/cloveric/tarobird",
+  "description": "Open-source, self-hosted ADE (agentic development environment) that works like a chat app (IM). Run Claude Code, Codex, Antigravity and other CLI agents on your computer and remote control them from your phone. Free on macOS, Windows, iOS, Android.",
+  "homepage": "https://cloveric.github.io/tarobird-site/",
+  "stars": 910,
+  "forks": 110,
+  "open_issues": 38,
+  "language": "TypeScript",
+  "license": "AGPL-3.0",
+  "topics": [
+    "ade",
+    "agent-orchestration",
+    "agentic-development-environment",
+    "ai-agents",
+    "ai-assistant",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "codex-cli",
+    "coding-agents",
+    "deepseek",
+    "desktop-app",
+    "instant-messaging",
+    "kimi-code",
+    "mobile-app",
+    "multi-agent",
+    "remote-access",
+    "remote-control",
+    "self-hosted",
+    "workflow-automation"
+  ],
+  "created_at": "2026-11-05T00:22:56Z",
+  "updated_at": "2026-12-25T10:58:46Z",
+  "pushed_at": "2026-12-25T10:14:46Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 50,
+  "days_since_push": 0,
+  "health_score": 62,
+  "health_components": {
+    "popularity": 59.2,
+    "momentum": 18.8,
+    "maintenance": 100.0,
+    "documentation": 68.0,
+    "accessibility": 80.0
+  },
+  "tier": "recommended",
+  "momentum": {
+    "stars_gained": 608,
+    "days_span": 27,
+    "stars_per_day": 22.52,
+    "lifetime_stars_per_day": 18.2,
+    "basis": "history",
+    "is_fast_riser": true
+  },
+  "analysis": {
+    "full_name": "cloveric/tarobird",
+    "readme_chars": 54600,
+    "capabilities": [
+      "quota-management",
+      "auto-failover",
+      "remote-control",
+      "mobile-access",
+      "multi-agent-orchestration",
+      "model-routing",
+      "session-persistence",
+      "skills-plugins",
+      "agent-runtime",
+      "security-isolation",
+      "self-hosted",
+      "gui-desktop",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "quota-management": "shows the files each reply changed, with added and removed lines, next to the conversation's files and Workbench items.",
+      "auto-failover": "",
+      "remote-control": "an open-source, self-hosted ADE that works like a messaging app.",
+      "mobile-access": "r local chat to release it.",
+      "multi-agent-orchestration": "rivate network · Connection options",
+      "model-routing": "Bots to get started; TaroBird does not include AI engines, model accounts or credits.",
+      "session-persistence": "llel replies for everyone to answer independently.",
+      "skills-plugins": "d opens the account behind that reading.",
+      "agent-runtime": "h, agy, pi and opencode CLIs, plus oh-my-pi (omp), the same way it runs Codex and Claude Code.",
+      "security-isolation": "",
+      "self-hosted": "TaroBird is an open-source, self-hosted ADE that works like a messaging app.",
+      "gui-desktop": "nversation's Workbench; the Bot in that conversation can observe and operate the page within its limits.",
+      "cross-agent-support": "Mentions Claude Code, Codex, OpenCode"
+    },
+    "capability_hits": {
+      "quota-management": 1,
+      "auto-failover": 1,
+      "remote-control": 3,
+      "mobile-access": 6,
+      "multi-agent-orchestration": 2,
+      "model-routing": 1,
+      "session-persistence": 2,
+      "skills-plugins": 2,
+      "agent-runtime": 1,
+      "security-isolation": 1,
+      "self-hosted": 5,
+      "gui-desktop": 7,
+      "cross-agent-support": 3
+    },
+    "friction": {
+      "level": "low",
+      "score": 20,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
+      "easy_signals": [
+        "native installer / package"
+      ],
+      "hard_signals": [],
+      "config_signals": [
+        "config.json/yaml/toml",
+        "sign-in required",
+        "process manager"
+      ],
+      "friendliness_signals": [
+        "one-click setup",
+        "GUI application"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "iOS",
+        "Android",
+        "Web"
+      ],
+      "note_en": "Easy. install via native installer / package; configure config.json/yaml/toml, sign-in required; one-click setup",
+      "note_zh": "较易上手。可通过 native installer / package 安装；需配置 config.json/yaml/toml、sign-in required；one-click setup"
+    },
+    "doc_score": 68,
+    "doc_signals": [
+      "contains code blocks",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "documents configuration",
+      "has troubleshooting/FAQ",
+      "has contribution guidance",
+      "mentions licensing",
+      "documents changes",
+      "reports benchmarks",
+      "explains architecture",
+      "long, detailed README"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "OpenCode"
+    ],
+    "summary_en": "Conversations or Bots from any host.",
+    "summary_zh": "",
+    "install_hint": "",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.275
+    },
+    "highlights": [
+      "Open in a browser on the host itself: run tarobot pair --browser, open the printed http://127.0.0.1: /#pair=...",
+      "1.11.5. ADHD mode opens faster the first time, and its panels use the same colors as chat with one less outer frame. On Windows, Back to chat and the browser controls stay clear of the wind…",
+      "Sharper and smoother. From 1.7.0, an optional UDP boost (experimental) carries the screen, including 2K and 3K quality. Compatible relay routes are chosen automatically, and the connection…",
+      "On your phone and on Windows. From 1.6.0, the phone App and the Windows App can view the same screens, for example to check on a running task."
+    ],
+    "summary_zh_native": "任意主机的对话或 Bot。",
+    "highlights_zh": [
+      "在主机本机的浏览器打开：运行 tarobot pair --browser，在主机本机浏览器打开输出的 http://127.0.0.1: /#pair=... 链接，点击 配对此设备 后运行 tarobot devices approve （注意：在笔记本上打开 127.0.0.1 访问的是笔记本自身，不是远程服务器）。",
+      "更清晰、更流畅。 从 1.7.0 起，可选的 UDP 加速（实验性）负责传输画面，支持 2K 和 3K 画质；会自动选择兼容的中继线路，UDP 不可用时回落到 TCP。",
+      "灵活布局。 支持自动排布或每行 2–6 列，可调整侧栏、重排面板或放大单个面板；ADHD 字号可在 11–16 px 间单独设置。",
+      "手机和 Windows 也能看。 从 1.6.0 起，手机 App 和 Windows App 都能查看同一块屏幕，比如随时看一眼正在跑的任务。"
+    ],
+    "chinese_readme": "README.zh-CN.md"
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-25T11:33:35+00:00",
+  "categories": [
+    "desktop-ui",
+    "failover",
+    "mobile"
+  ],
+  "primary_category": "mobile",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

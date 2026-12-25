@@ -7,8 +7,8 @@
   "description": "23 workflow plugins: TDD enforcement hooks, git/PR workflows, spec-driven development, code review, documentation and AI-slop detection, project lifecycle, fix-from-error, maintenance automation, context optimization, research, and multi-LLM delegation. 199 skills, 134 commands, 57 agents.",
   "homepage": "https://athola.github.io/night-market-flow/",
   "stars": 364,
-  "forks": 48,
-  "open_issues": 6,
+  "forks": 47,
+  "open_issues": 5,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -35,24 +35,24 @@
   ],
   "created_at": "2025-11-23T06:45:40Z",
   "updated_at": "2026-12-24T05:58:28Z",
-  "pushed_at": "2026-12-24T01:06:36Z",
+  "pushed_at": "2026-12-25T02:06:40Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 396,
+  "age_days": 397,
   "days_since_push": 0,
   "health_score": 52,
   "health_components": {
     "popularity": 51.2,
     "momentum": 0.8,
     "maintenance": 100.0,
-    "documentation": 65.0,
-    "accessibility": 58.0
+    "documentation": 59.0,
+    "accessibility": 64.0
   },
   "tier": "notable",
   "momentum": {
     "stars_gained": 364,
-    "days_span": 396,
+    "days_span": 397,
     "stars_per_day": 0.92,
     "lifetime_stars_per_day": 0.92,
     "basis": "lifetime",
@@ -60,34 +60,33 @@
   },
   "analysis": {
     "full_name": "athola/night-market-flow",
-    "readme_chars": 11490,
+    "readme_chars": 8795,
     "capabilities": [
-      "multi-agent-orchestration",
       "skills-plugins",
+      "agent-runtime",
       "notifications",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "multi-agent-orchestration": "",
-      "skills-plugins": "",
-      "notifications": "n optimization), conjure (delegation to seven external",
-      "cross-agent-support": "Mentions Claude Code, Codex, OpenCode"
+      "skills-plugins": "build, review, and ship software as skills,",
+      "agent-runtime": "lls export to OpenClaw and ClawHub.",
+      "notifications": "",
+      "cross-agent-support": "Mentions Claude Code, Codex, Cursor, Gemini CLI"
     },
     "capability_hits": {
-      "multi-agent-orchestration": 2,
-      "skills-plugins": 1,
+      "skills-plugins": 2,
+      "agent-runtime": 2,
       "notifications": 1,
-      "cross-agent-support": 3
+      "cross-agent-support": 4
     },
     "friction": {
-      "level": "moderate",
-      "score": 42,
+      "level": "low",
+      "score": 36,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [],
       "hard_signals": [],
       "config_signals": [
-        "config.json/yaml/toml",
         "server/reverse-proxy setup"
       ],
       "friendliness_signals": [],
@@ -96,17 +95,16 @@
         "Linux",
         "Web"
       ],
-      "note_en": "Some setup. configure config.json/yaml/toml, server/reverse-proxy setup",
-      "note_zh": "需要一些配置。需配置 config.json/yaml/toml、server/reverse-proxy setup"
+      "note_en": "Easy. configure server/reverse-proxy setup",
+      "note_zh": "较易上手。需配置 server/reverse-proxy setup"
     },
-    "doc_score": 65,
+    "doc_score": 59,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
       "has section headings",
       "has a quick-start section",
       "documents installation",
-      "documents configuration",
       "has contribution guidance",
       "mentions licensing",
       "links to dedicated docs",
@@ -116,9 +114,10 @@
     "agents": [
       "Claude Code",
       "Codex",
-      "OpenCode"
+      "Gemini CLI",
+      "Cursor"
     ],
-    "summary_en": "A plugin marketplace for Claude Code.",
+    "summary_en": "Captured workflows for AI coding agents.",
     "summary_zh": "",
     "install_hint": "",
     "source": "raw:HEAD/README.md",
@@ -126,12 +125,13 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.522
+      "external_link_ratio": 0.796
     },
     "highlights": [
-      "Destructive-command blockers (conserve, hookify)",
-      "Delegation (conjure, also reached by attune missions and",
-      "External-content sanitizing (leyline) strips invisible"
+      "/prepare-pr runs the checks and drafts the pull request.",
+      "/full-review reviews the change.",
+      "/fix-pr answers review comments, and /catchup rebuilds your context",
+      "/attune:mission takes an idea through a brief, a spec, a plan and the"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -142,7 +142,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-24T11:31:15+00:00",
+  "fetched_at": "2026-12-25T11:33:56+00:00",
   "categories": [
     "parallelism"
   ],
@@ -163,26 +163,26 @@
       "confidence": "high",
       "coverage": 1.0,
       "covered": [
+        "agent-runtime",
         "cross-agent-support",
-        "multi-agent-orchestration",
         "notifications",
         "skills-plugins"
       ],
-      "star_ratio": 150.599,
-      "momentum_ratio": 660.652,
-      "setup_delta": -19,
+      "star_ratio": 151.093,
+      "momentum_ratio": 568.478,
+      "setup_delta": -13,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "150.60x the stars (54,818 vs 364)",
-        "660.65x the star velocity (607.8/day vs 0.9/day)",
-        "no harder to set up (23 vs 42 friction)"
+        "151.09x the stars (54,998 vs 364)",
+        "568.48x the star velocity (523.0/day vs 0.9/day)",
+        "no harder to set up (23 vs 36 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
         "incumbent_capabilities": [
+          "agent-runtime",
           "cross-agent-support",
-          "multi-agent-orchestration",
           "notifications",
           "skills-plugins"
         ],
@@ -205,7 +205,7 @@
         ],
         "incumbent_health": 52,
         "challenger_health": 93,
-        "incumbent_setup_score": 42,
+        "incumbent_setup_score": 36,
         "challenger_setup_score": 23
       }
     }

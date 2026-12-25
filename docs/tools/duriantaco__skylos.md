@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 967 |
+| Stars | 968 |
 | Star velocity | 0.2/day (history basis, 5d span) |
 | Health score | 56/100 |
 | Documentation | 83/100 |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2025-04-28 |
-| Last push | 2026-12-24 (0 days ago) |
-| Analyzed README | 26,257 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-25 (0 days ago) |
+| Analyzed README | 26,593 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,7 +32,7 @@
 
 ### Agent runtime
 
-> Skylos Cloud · Docs & Guides · Website · VS Code · Discord
+> · Quick Start · Skylos Cloud · Docs & Guides · Website · VS Code · Discord
 
 ### MCP support
 

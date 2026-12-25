@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Go |
 | Created | 2026-04-14 |
-| Last push | 2026-12-16 (8 days ago) |
+| Last push | 2026-12-16 (9 days ago) |
 | Analyzed README | 20,365 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [tigicion/dao-code](https://github.com/tigicion/dao-code)** — Superseded by tigicion/dao-code: covers 100% of capabilities (5/5).

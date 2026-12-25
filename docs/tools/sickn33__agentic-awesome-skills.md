@@ -2,7 +2,7 @@
 
 # sickn33/agentic-awesome-skills
 
-> Agentic Awesome Skills is a library of 3,925+ installable skills for AI coding agents.
+> Agentic Awesome Skills is a library of 3,946+ installable skills for AI coding agents.
 
 [Repository](https://github.com/sickn33/agentic-awesome-skills) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 54,818 |
-| Star velocity | 607.8/day (history basis, 5d span) |
+| Stars | 54,998 |
+| Star velocity | 523.0/day (history basis, 5d span) |
 | Health score | 93/100 |
 | Documentation | 84/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Python |
 | Created | 2026-01-14 |
-| Last push | 2026-12-23 (0 days ago) |
-| Analyzed README | 193,595 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-25 (0 days ago) |
+| Analyzed README | 195,984 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -64,7 +64,7 @@
 
 ### Security & isolation
 
-> -AI/aident-skill: MIT official source for the aident-loadout skill - search actions across apps the user connected in Aident Loadout, read live schemas, check connections and cost before running, and require approval fo…
+> ady running Core locally? Watch GitHub Releases or run aas update --check with an update-capable CLI.
 
 ### Self-hostable
 
