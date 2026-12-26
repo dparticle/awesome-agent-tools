@@ -8,7 +8,7 @@
   "homepage": "https://www.npmjs.com/package/codex-multi-auth",
   "stars": 587,
   "forks": 77,
-  "open_issues": 1,
+  "open_issues": 2,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -39,21 +39,21 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 305,
-  "days_since_push": 1,
+  "age_days": 306,
+  "days_since_push": 2,
   "health_score": 54,
   "health_components": {
     "popularity": 55.4,
-    "momentum": 0.7,
+    "momentum": 0.5,
     "maintenance": 100.0,
     "documentation": 66.0,
     "accessibility": 67.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 4,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 0.8,
+    "stars_per_day": 0.6,
     "lifetime_stars_per_day": 1.92,
     "basis": "history",
     "is_fast_riser": false
@@ -155,7 +155,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:43+00:00",
+  "fetched_at": "2026-12-26T11:01:05+00:00",
   "categories": [
     "billing"
   ],
@@ -184,14 +184,14 @@
         "quota-management",
         "voice-input"
       ],
-      "star_ratio": 38.639,
-      "momentum_ratio": 137.25,
+      "star_ratio": 38.773,
+      "momentum_ratio": 174.667,
       "setup_delta": -9,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "38.64x the stars (22,681 vs 587)",
-        "137.25x the star velocity (109.8/day vs 0.8/day)",
+        "38.77x the stars (22,760 vs 587)",
+        "174.67x the star velocity (104.8/day vs 0.6/day)",
         "no harder to set up (32 vs 41 friction)"
       ],
       "reasons_zh": [],

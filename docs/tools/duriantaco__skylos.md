@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 968 |
-| Star velocity | 0.2/day (history basis, 5d span) |
+| Stars | 970 |
+| Star velocity | 0.6/day (history basis, 5d span) |
 | Health score | 56/100 |
-| Documentation | 83/100 |
+| Documentation | 84/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2025-04-28 |
-| Last push | 2026-12-25 (0 days ago) |
-| Analyzed README | 26,593 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-26 (0 days ago) |
+| Analyzed README | 28,112 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -75,7 +75,7 @@
 
 ## Documentation quality
 
-Score **83/100**, based on these detected signals:
+Score **84/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -98,9 +98,9 @@ Score **83/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 59.7 |
-| momentum | 0.2 |
+| momentum | 0.5 |
 | maintenance | 100.0 |
-| documentation | 83.0 |
+| documentation | 84.0 |
 | accessibility | 51.0 |
 
 ---

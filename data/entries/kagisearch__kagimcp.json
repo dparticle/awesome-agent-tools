@@ -18,21 +18,21 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 742,
-  "days_since_push": 16,
+  "age_days": 743,
+  "days_since_push": 17,
   "health_score": 46,
   "health_components": {
     "popularity": 55.4,
-    "momentum": 0.3,
+    "momentum": 0.2,
     "maintenance": 92.0,
     "documentation": 35.0,
     "accessibility": 54.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.4,
+    "stars_per_day": 0.2,
     "lifetime_stars_per_day": 0.79,
     "basis": "history",
     "is_fast_riser": false
@@ -124,11 +124,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:43+00:00",
+  "fetched_at": "2026-12-26T11:01:04+00:00",
   "categories": [
-    "self-hosting-gateways"
+    "gateways"
   ],
-  "primary_category": "self-hosting-gateways",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by nexu-io/open-design: covers 100% of capabilities (4/4).",
@@ -150,14 +150,14 @@
         "model-routing",
         "self-hosted"
       ],
-      "star_ratio": 192.684,
-      "momentum_ratio": 317.0,
+      "star_ratio": 192.839,
+      "momentum_ratio": 606.0,
       "setup_delta": -17,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "192.68x the stars (113,491 vs 589)",
-        "317.00x the star velocity (126.8/day vs 0.4/day)",
+        "192.84x the stars (113,582 vs 589)",
+        "606.00x the star velocity (121.2/day vs 0.2/day)",
         "no harder to set up (29 vs 46 friction)"
       ],
       "reasons_zh": [],

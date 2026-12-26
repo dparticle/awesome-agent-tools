@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 17,501 |
-| Star velocity | 8.2/day (history basis, 5d span) |
+| Stars | 17,509 |
+| Star velocity | 9.4/day (history basis, 5d span) |
 | Health score | 53/100 |
 | Documentation | 60/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2025-05-27 |
-| Last push | 2026-07-14 (163 days ago) |
+| Last push | 2026-07-14 (164 days ago) |
 | Analyzed README | 16,317 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -66,7 +66,7 @@ Score **60/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 84.9 |
-| momentum | 6.8 |
+| momentum | 7.8 |
 | maintenance | 55.0 |
 | documentation | 60.0 |
 | accessibility | 60.0 |

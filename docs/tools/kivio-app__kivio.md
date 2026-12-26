@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Rust |
 | Created | 2025-12-17 |
-| Last push | 2026-12-25 (0 days ago) |
+| Last push | 2026-12-26 (0 days ago) |
 | Analyzed README | 9,222 chars from `raw:HEAD/README.md` |
 
 ## What it solves

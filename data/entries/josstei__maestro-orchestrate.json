@@ -34,26 +34,26 @@
     "subagents"
   ],
   "created_at": "2026-02-09T06:49:37Z",
-  "updated_at": "2026-12-20T15:45:30Z",
+  "updated_at": "2026-12-26T10:48:57Z",
   "pushed_at": "2026-11-02T04:41:58Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 319,
-  "days_since_push": 53,
+  "age_days": 320,
+  "days_since_push": 54,
   "health_score": 46,
   "health_components": {
     "popularity": 53.9,
-    "momentum": 0.2,
+    "momentum": 0.0,
     "maintenance": 78.0,
     "documentation": 61.0,
     "accessibility": 49.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 0,
     "days_span": 5,
-    "stars_per_day": 0.2,
+    "stars_per_day": 0.0,
     "lifetime_stars_per_day": 1.55,
     "basis": "history",
     "is_fast_riser": false
@@ -135,22 +135,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:48+00:00",
+  "fetched_at": "2026-12-26T11:01:09+00:00",
   "categories": [
-    "memory-sessions"
+    "sessions"
   ],
-  "primary_category": "memory-sessions",
+  "primary_category": "sessions",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by hoangsonww/Claude-Code-Agent-Monitor: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 hoangsonww/Claude-Code-Agent-Monitor 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "hoangsonww/Claude-Code-Agent-Monitor",
+    "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "rohitg00/agentmemory",
     "challenger": "",
     "supersede": {
       "incumbent": "josstei/maestro-orchestrate",
-      "challenger": "hoangsonww/claude-code-agent-monitor",
+      "challenger": "rohitg00/agentmemory",
       "incumbent_name": "josstei/maestro-orchestrate",
-      "challenger_name": "hoangsonww/Claude-Code-Agent-Monitor",
+      "challenger_name": "rohitg00/agentmemory",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -161,15 +161,15 @@
         "multi-agent-orchestration",
         "session-persistence"
       ],
-      "star_ratio": 2.58,
-      "momentum_ratio": 16.0,
-      "setup_delta": -21,
-      "dominance": 0.966,
+      "star_ratio": 62.877,
+      "momentum_ratio": 344.0,
+      "setup_delta": -10,
+      "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "2.58x the stars (1,277 vs 495)",
-        "16.00x the star velocity (3.2/day vs 0.2/day)",
-        "no harder to set up (30 vs 51 friction)"
+        "62.88x the stars (31,124 vs 495)",
+        "344.00x the star velocity (17.2/day vs 0.0/day)",
+        "no harder to set up (41 vs 51 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -181,18 +181,26 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "api-gateway",
+          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
+          "memory-context",
+          "model-routing",
           "multi-agent-orchestration",
           "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
           "session-persistence",
-          "skills-plugins"
+          "skills-plugins",
+          "team-collaboration"
         ],
         "incumbent_health": 46,
-        "challenger_health": 56,
+        "challenger_health": 67,
         "incumbent_setup_score": 51,
-        "challenger_setup_score": 30
+        "challenger_setup_score": 41
       }
     }
   }

@@ -6,9 +6,9 @@
   "url": "https://github.com/wshobson/agents",
   "description": "Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
   "homepage": "https://sethhobson.com/projects/agents/",
-  "stars": 44105,
-  "forks": 4661,
-  "open_issues": 7,
+  "stars": 44124,
+  "forks": 4667,
+  "open_issues": 11,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -34,27 +34,27 @@
     "subagents"
   ],
   "created_at": "2025-07-24T23:28:14Z",
-  "updated_at": "2026-12-25T11:18:37Z",
-  "pushed_at": "2026-12-24T16:56:25Z",
+  "updated_at": "2026-12-26T10:35:19Z",
+  "pushed_at": "2026-12-25T16:04:40Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 518,
+  "age_days": 519,
   "days_since_push": 0,
   "health_score": 81,
   "health_components": {
     "popularity": 92.9,
-    "momentum": 71.0,
+    "momentum": 70.8,
     "maintenance": 100.0,
     "documentation": 61.0,
     "accessibility": 72.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 44105,
-    "days_span": 518,
-    "stars_per_day": 85.14,
-    "lifetime_stars_per_day": 85.14,
+    "stars_gained": 44124,
+    "days_span": 519,
+    "stars_per_day": 85.02,
+    "lifetime_stars_per_day": 85.02,
     "basis": "lifetime",
     "is_fast_riser": false
   },
@@ -143,11 +143,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:05+00:00",
+  "fetched_at": "2026-12-26T11:00:31+00:00",
   "categories": [
-    "parallelism"
+    "gateways",
+    "memory-sessions"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "memory-sessions",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).",
@@ -170,14 +171,14 @@
         "self-hosted",
         "skills-plugins"
       ],
-      "star_ratio": 1.247,
-      "momentum_ratio": 6.143,
+      "star_ratio": 1.249,
+      "momentum_ratio": 4.599,
       "setup_delta": -5,
-      "dominance": 0.8,
+      "dominance": 0.79,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "1.25x the stars (54,998 vs 44,105)",
-        "6.14x the star velocity (523.0/day vs 85.1/day)",
+        "1.25x the stars (55,124 vs 44,124)",
+        "4.60x the star velocity (391.0/day vs 85.0/day)",
         "no harder to set up (23 vs 28 friction)"
       ],
       "reasons_zh": [],

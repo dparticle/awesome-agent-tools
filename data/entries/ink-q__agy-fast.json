@@ -6,9 +6,9 @@
   "url": "https://github.com/INK-Q/agy-fast",
   "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
   "homepage": "",
-  "stars": 6330,
-  "forks": 319,
-  "open_issues": 10,
+  "stars": 6361,
+  "forks": 322,
+  "open_issues": 9,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,16 +34,16 @@
     "token-optimization"
   ],
   "created_at": "2026-11-19T04:58:46Z",
-  "updated_at": "2026-12-25T11:25:23Z",
-  "pushed_at": "2026-12-24T04:36:55Z",
+  "updated_at": "2026-12-26T10:01:31Z",
+  "pushed_at": "2026-12-26T07:20:54Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 36,
-  "days_since_push": 1,
+  "age_days": 37,
+  "days_since_push": 0,
   "health_score": 86,
   "health_components": {
-    "popularity": 76.0,
+    "popularity": 76.1,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 78.0,
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 6330,
-    "days_span": 36,
-    "stars_per_day": 175.83,
-    "lifetime_stars_per_day": 175.83,
+    "stars_gained": 6361,
+    "days_span": 37,
+    "stars_per_day": 171.92,
+    "lifetime_stars_per_day": 171.92,
     "basis": "lifetime",
     "is_fast_riser": true
   },
@@ -171,16 +171,82 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:32:47+00:00",
+  "fetched_at": "2026-12-26T11:00:18+00:00",
   "categories": [
-    "memory-sessions"
+    "gateways",
+    "security"
   ],
-  "primary_category": "memory-sessions",
+  "primary_category": "gateways",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (7/7).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (7/7)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "ink-q/agy-fast",
+      "challenger": "cheaper-inference/omniroute",
+      "incumbent_name": "INK-Q/agy-fast",
+      "challenger_name": "cheaper-inference/OmniRoute",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "auto-failover",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "multi-agent-orchestration",
+        "security-isolation",
+        "self-hosted"
+      ],
+      "star_ratio": 15.18,
+      "momentum_ratio": 1.408,
+      "setup_delta": -4,
+      "dominance": 0.842,
+      "reasons": [
+        "covers 100% of capabilities (7/7)",
+        "15.18x the stars (96,561 vs 6,361)",
+        "1.41x the star velocity (242.0/day vs 171.9/day)",
+        "no harder to set up (32 vs 36 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "auto-failover",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "multi-agent-orchestration",
+          "security-isolation",
+          "self-hosted"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 86,
+        "challenger_health": 94,
+        "incumbent_setup_score": 36,
+        "challenger_setup_score": 32
+      }
+    }
   }
 }

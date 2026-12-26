@@ -6,7 +6,7 @@
   "url": "https://github.com/huytieu/COG-second-brain",
   "description": "Self-evolving second brain with 49 AI skills, 10 agents, and people CRM. Closed-loop harness: a V-model verification lifecycle where the worker never grades its own homework. Plus paired anti-slop design skills for marketing and product UI. Works with Claude Code, Cursor, Kiro, Gemini CLI, Codex.",
   "homepage": "",
-  "stars": 1617,
+  "stars": 1621,
   "forks": 206,
   "open_issues": 5,
   "language": "Python",
@@ -34,26 +34,26 @@
     "worker-agents"
   ],
   "created_at": "2025-10-15T03:50:52Z",
-  "updated_at": "2026-12-25T10:44:11Z",
+  "updated_at": "2026-12-26T07:26:14Z",
   "pushed_at": "2026-12-22T09:00:31Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 436,
-  "days_since_push": 3,
+  "age_days": 437,
+  "days_since_push": 4,
   "health_score": 57,
   "health_components": {
     "popularity": 64.2,
-    "momentum": 3.0,
+    "momentum": 3.2,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 57.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 18,
+    "stars_gained": 19,
     "days_span": 5,
-    "stars_per_day": 3.6,
+    "stars_per_day": 3.8,
     "lifetime_stars_per_day": 3.71,
     "basis": "history",
     "is_fast_riser": false
@@ -170,13 +170,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:22+00:00",
+  "fetched_at": "2026-12-26T11:00:47+00:00",
   "categories": [
     "desktop-ui",
-    "parallelism",
-    "self-hosting-gateways"
+    "memory-sessions",
+    "sessions"
   ],
-  "primary_category": "self-hosting-gateways",
+  "primary_category": "sessions",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (9/9).",
@@ -203,14 +203,14 @@
         "skills-plugins",
         "team-collaboration"
       ],
-      "star_ratio": 19.243,
-      "momentum_ratio": 5.444,
+      "star_ratio": 19.2,
+      "momentum_ratio": 4.526,
       "setup_delta": -2,
-      "dominance": 1.0,
+      "dominance": 0.988,
       "reasons": [
         "covers 100% of capabilities (9/9)",
-        "19.24x the stars (31,116 vs 1,617)",
-        "5.44x the star velocity (19.6/day vs 3.6/day)",
+        "19.20x the stars (31,124 vs 1,621)",
+        "4.53x the star velocity (17.2/day vs 3.8/day)",
         "no harder to set up (41 vs 43 friction)"
       ],
       "reasons_zh": [],
@@ -245,7 +245,7 @@
           "team-collaboration"
         ],
         "incumbent_health": 57,
-        "challenger_health": 68,
+        "challenger_health": 67,
         "incumbent_setup_score": 43,
         "challenger_setup_score": 41
       }

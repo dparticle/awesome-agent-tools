@@ -12,17 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 908 |
+| Stars | 909 |
 | Star velocity | 1.2/day (history basis, 5d span) |
 | Health score | 53/100 |
 | Documentation | 70/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Go |
 | Created | 2026-09-05 |
-| Last push | 2026-12-10 (14 days ago) |
+| Last push | 2026-12-10 (15 days ago) |
 | Analyzed README | 21,493 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory)** — Superseded by rohitg00/agentmemory: covers 100% of capabilities (5/5).
 
 ## What it solves
 

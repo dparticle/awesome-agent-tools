@@ -6,9 +6,9 @@
   "url": "https://github.com/aoci-spec/aoci-code",
   "description": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.",
   "homepage": "www.aoci.ai",
-  "stars": 3417,
+  "stars": 3420,
   "forks": 305,
-  "open_issues": 23,
+  "open_issues": 25,
   "language": "Go",
   "license": "NOASSERTION",
   "topics": [
@@ -34,33 +34,33 @@
     "repo-map"
   ],
   "created_at": "2026-08-08T11:33:08Z",
-  "updated_at": "2026-12-25T05:48:24Z",
-  "pushed_at": "2026-12-25T01:13:18Z",
+  "updated_at": "2026-12-26T08:02:46Z",
+  "pushed_at": "2026-12-25T19:18:02Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
   "age_days": 139,
   "days_since_push": 0,
-  "health_score": 58,
+  "health_score": 57,
   "health_components": {
     "popularity": 70.7,
-    "momentum": 12.3,
+    "momentum": 6.8,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 27.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 74,
+    "stars_gained": 41,
     "days_span": 5,
-    "stars_per_day": 14.8,
-    "lifetime_stars_per_day": 24.58,
+    "stars_per_day": 8.2,
+    "lifetime_stars_per_day": 24.6,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "aoci-spec/aoci-code",
-    "readme_chars": 83057,
+    "readme_chars": 83326,
     "capabilities": [
       "auto-failover",
       "multi-agent-orchestration",
@@ -74,7 +74,7 @@
     ],
     "capability_evidence": {
       "auto-failover": "",
-      "multi-agent-orchestration": "cognitionreceipt at that point only means this session has not read the complete index through aocioverview yet—it is not an error.",
+      "multi-agent-orchestration": "ns this session's prior receipt does not yet match the newly written index—it is not an error and requires no further aocimaintain.",
       "model-routing": "CP host, such as Codex, Claude Code, Cursor, or OpenCode.",
       "session-persistence": "",
       "memory-context": "isting authoritative assets and require no graph database, vector database, or remote graph service.",
@@ -175,18 +175,86 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:17+00:00",
+  "fetched_at": "2026-12-26T11:00:42+00:00",
   "categories": [
     "desktop-ui",
-    "failover",
-    "memory-sessions"
+    "parallelism",
+    "sessions"
   ],
-  "primary_category": "memory-sessions",
+  "primary_category": "sessions",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (9/9).",
+    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (9/9)。",
+    "superseded_by": "HKUDS/DeepTutor",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "aoci-spec/aoci-code",
+      "challenger": "hkuds/deeptutor",
+      "incumbent_name": "aoci-spec/aoci-code",
+      "challenger_name": "HKUDS/DeepTutor",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "auto-failover",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "memory-context",
+        "model-routing",
+        "multi-agent-orchestration",
+        "session-persistence"
+      ],
+      "star_ratio": 20.257,
+      "momentum_ratio": 18.317,
+      "setup_delta": -16,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (9/9)",
+        "20.26x the stars (69,278 vs 3,420)",
+        "18.32x the star velocity (150.2/day vs 8.2/day)",
+        "no harder to set up (57 vs 73 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "auto-failover",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "session-persistence"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-account-switching",
+          "multi-agent-orchestration",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 57,
+        "challenger_health": 89,
+        "incumbent_setup_score": 73,
+        "challenger_setup_score": 57
+      }
+    }
   }
 }

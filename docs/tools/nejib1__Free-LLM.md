@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,453 |
-| Star velocity | 13.8/day (history basis, 5d span) |
-| Health score | 62/100 |
+| Stars | 1,461 |
+| Star velocity | 11.8/day (history basis, 5d span) |
+| Health score | 61/100 |
 | Documentation | 80/100 |
-| Tier | ✅ Recommended |
+| Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-02-13 |
-| Last push | 2026-12-25 (0 days ago) |
-| Analyzed README | 89,360 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-26 (0 days ago) |
+| Analyzed README | 91,510 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -111,8 +111,8 @@ Score **80/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 63.2 |
-| momentum | 11.5 |
+| popularity | 63.3 |
+| momentum | 9.8 |
 | maintenance | 100.0 |
 | documentation | 80.0 |
 | accessibility | 70.0 |

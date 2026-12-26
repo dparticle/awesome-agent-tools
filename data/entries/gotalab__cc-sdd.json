@@ -31,22 +31,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 526,
-  "days_since_push": 64,
+  "age_days": 527,
+  "days_since_push": 65,
   "health_score": 55,
   "health_components": {
     "popularity": 71.6,
-    "momentum": 0.3,
+    "momentum": 0.5,
     "maintenance": 78.0,
     "documentation": 62.0,
     "accessibility": 75.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 7.26,
+    "stars_per_day": 0.6,
+    "lifetime_stars_per_day": 7.25,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -141,74 +141,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:15+00:00",
+  "fetched_at": "2026-12-26T11:00:40+00:00",
   "categories": [
+    "memory-sessions",
     "parallelism"
   ],
   "primary_category": "parallelism",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "sickn33/agentic-awesome-skills",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "gotalab/cc-sdd",
-      "challenger": "sickn33/agentic-awesome-skills",
-      "incumbent_name": "gotalab/cc-sdd",
-      "challenger_name": "sickn33/agentic-awesome-skills",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "multi-agent-orchestration",
-        "skills-plugins",
-        "team-collaboration"
-      ],
-      "star_ratio": 14.401,
-      "momentum_ratio": 1307.5,
-      "setup_delta": -2,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "14.40x the stars (54,998 vs 3,819)",
-        "1307.50x the star velocity (523.0/day vs 0.4/day)",
-        "no harder to set up (23 vs 25 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "multi-agent-orchestration",
-          "skills-plugins",
-          "team-collaboration"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "team-collaboration",
-          "usage-analytics"
-        ],
-        "incumbent_health": 55,
-        "challenger_health": 93,
-        "incumbent_setup_score": 25,
-        "challenger_setup_score": 23
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

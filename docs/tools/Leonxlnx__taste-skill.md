@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 133,427 |
-| Star velocity | 391.2/day (history basis, 5d span) |
+| Stars | 133,714 |
+| Star velocity | 366.8/day (history basis, 5d span) |
 | Health score | 88/100 |
 | Documentation | 46/100 |
 | Tier | 🏆 Flagship |
@@ -21,14 +21,14 @@
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-02-19 |
-| Last push | 2026-12-25 (0 days ago) |
-| Analyzed README | 68,437 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-26 (0 days ago) |
+| Analyzed README | 67,853 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Skills & plugins
 
-> andPush.co · Launching what you built? Get it published on news sites ChatGPT and Google cite.
+> at skills/taste-skill/SKILL.md there.
 
 ### Agent runtime
 

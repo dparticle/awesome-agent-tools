@@ -8,7 +8,7 @@
   "homepage": "https://ruv.io",
   "stars": 793,
   "forks": 104,
-  "open_issues": 259,
+  "open_issues": 261,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -35,26 +35,26 @@
   ],
   "created_at": "2026-06-13T18:29:11Z",
   "updated_at": "2026-12-24T08:33:15Z",
-  "pushed_at": "2026-12-25T09:28:23Z",
+  "pushed_at": "2026-12-26T09:27:25Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 194,
+  "age_days": 195,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
     "popularity": 58.0,
-    "momentum": 1.2,
+    "momentum": 0.8,
     "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 42.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 7,
+    "stars_gained": 5,
     "days_span": 5,
-    "stars_per_day": 1.4,
-    "lifetime_stars_per_day": 4.09,
+    "stars_per_day": 1.0,
+    "lifetime_stars_per_day": 4.07,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -160,18 +160,79 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:38+00:00",
+  "fetched_at": "2026-12-26T11:00:59+00:00",
   "categories": [
-    "desktop-ui",
+    "gateways",
     "memory-sessions",
     "parallelism"
   ],
-  "primary_category": "memory-sessions",
+  "primary_category": "gateways",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (6/6).",
+    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (6/6)。",
+    "superseded_by": "affaan-m/ECC",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "ruvnet/metaharness",
+      "challenger": "affaan-m/ecc",
+      "incumbent_name": "ruvnet/metaharness",
+      "challenger_name": "affaan-m/ECC",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "mcp-support",
+        "model-routing",
+        "multi-agent-orchestration",
+        "skills-plugins"
+      ],
+      "star_ratio": 415.199,
+      "momentum_ratio": 652.8,
+      "setup_delta": -1,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (6/6)",
+        "415.20x the stars (329,253 vs 793)",
+        "652.80x the star velocity (652.8/day vs 1.0/day)",
+        "no harder to set up (57 vs 58 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "model-routing",
+          "multi-agent-orchestration",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "parallel-execution",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 53,
+        "challenger_health": 89,
+        "incumbent_setup_score": 58,
+        "challenger_setup_score": 57
+      }
+    }
   }
 }

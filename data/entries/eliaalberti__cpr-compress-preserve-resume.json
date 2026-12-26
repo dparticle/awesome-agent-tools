@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 294,
-  "days_since_push": 107,
+  "age_days": 295,
+  "days_since_push": 108,
   "health_score": 39,
   "health_components": {
     "popularity": 54.5,
@@ -118,17 +118,77 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:45+00:00",
+  "fetched_at": "2026-12-26T11:01:07+00:00",
   "categories": [
     "failover",
-    "memory-sessions"
+    "sessions"
   ],
-  "primary_category": "failover",
+  "primary_category": "sessions",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "HKUDS/DeepTutor",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "eliaalberti/cpr-compress-preserve-resume",
+      "challenger": "hkuds/deeptutor",
+      "incumbent_name": "EliaAlberti/cpr-compress-preserve-resume",
+      "challenger_name": "HKUDS/DeepTutor",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "auto-failover",
+        "memory-context",
+        "session-persistence",
+        "skills-plugins",
+        "usage-analytics"
+      ],
+      "star_ratio": 129.977,
+      "momentum_ratio": 751.0,
+      "setup_delta": -6,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "129.98x the stars (69,278 vs 533)",
+        "751.00x the star velocity (150.2/day vs 0.2/day)",
+        "no harder to set up (57 vs 63 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "auto-failover",
+          "memory-context",
+          "session-persistence",
+          "skills-plugins",
+          "usage-analytics"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-account-switching",
+          "multi-agent-orchestration",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "team-collaboration",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 39,
+        "challenger_health": 89,
+        "incumbent_setup_score": 63,
+        "challenger_setup_score": 57
+      }
+    }
   }
 }

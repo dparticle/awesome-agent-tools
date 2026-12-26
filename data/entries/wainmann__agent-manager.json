@@ -8,7 +8,7 @@
   "homepage": "https://agent-manager.dev",
   "stars": 746,
   "forks": 105,
-  "open_issues": 216,
+  "open_issues": 199,
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [
@@ -34,33 +34,33 @@
     "tui"
   ],
   "created_at": "2026-07-15T16:27:33Z",
-  "updated_at": "2026-12-24T23:32:27Z",
-  "pushed_at": "2026-12-25T11:25:18Z",
+  "updated_at": "2026-12-26T01:27:57Z",
+  "pushed_at": "2026-12-26T10:37:27Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 162,
+  "age_days": 163,
   "days_since_push": 0,
-  "health_score": 56,
+  "health_score": 55,
   "health_components": {
     "popularity": 57.5,
-    "momentum": 0.7,
+    "momentum": 0.5,
     "maintenance": 100.0,
     "documentation": 53.0,
     "accessibility": 90.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 4,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 4.6,
+    "stars_per_day": 0.6,
+    "lifetime_stars_per_day": 4.58,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "wainmann/agent-manager",
-    "readme_chars": 18635,
+    "readme_chars": 18779,
     "capabilities": [
       "multi-account-switching",
       "multi-agent-orchestration",
@@ -71,12 +71,12 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "multi-account-switching": "is advisory and blocks nothing.",
+      "multi-account-switching": "",
       "multi-agent-orchestration": "ompt, a focused session, spawn --saved, send --saved, or createsession.",
       "worktree-isolation": "· Usage · Keys · Diff review · Configuration · Docs site",
       "agent-runtime": "The fastest developer workflow for every AI coding agent.",
       "mcp-support": "own persistent tmux session.",
-      "notifications": "art a session on an empty context: same name, group, directory and tool, fresh conversation",
+      "notifications": "",
       "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Cursor"
     },
     "capability_hits": {
@@ -95,6 +95,7 @@
       "non_programmer_friendly": false,
       "easy_signals": [
         "Homebrew install",
+        "winget install",
         "scoop install",
         "go install",
         "curl | sh installer",
@@ -112,8 +113,8 @@
         "Linux",
         "Web"
       ],
-      "note_en": "Turnkey. install via Homebrew install, scoop install; configure environment variables, sign-in required",
-      "note_zh": "开箱即用。可通过 Homebrew install、scoop install 安装；需配置 environment variables、sign-in required"
+      "note_en": "Turnkey. install via Homebrew install, winget install; configure environment variables, sign-in required",
+      "note_zh": "开箱即用。可通过 Homebrew install、winget install 安装；需配置 environment variables、sign-in required"
     },
     "doc_score": 53,
     "doc_signals": [
@@ -142,10 +143,10 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.483
+      "external_link_ratio": 0.479
     },
     "highlights": [],
-    "summary_zh_native": "Claude Code、Codex、OpenCode、Grok、Gemini CLI、Antigravity CLI、Pi、Command Code、Hermes Agent、Muse Code、Oh My Pi 和 Cursor CLI 可以并排运行。每个工具都运行在自己的持久 tmux 会话中。",
+    "summary_zh_native": "Claude Code、Codex、OpenCode、Grok、Gemini CLI、Antigravity CLI、Pi、Command Code、Hermes Agent、Muse Code、Oh My Pi 和 Cursor CLI 可以并排运行。每个 CLI 都运行在自己的持久 tmux 会话中。",
     "highlights_zh": [
       "共享任务列表。 智能体通过 agent-manager task 创建、认领和完成任务。任务可以依赖其他任务，并且只能由一个智能体认领。",
       "共用同一个检出目录。 agent-manager reserve 会登记智能体即将编辑的文件，并报告与其他智能体登记的冲突。它仅供参考，不会阻止任何编辑。参见 File reservations。",
@@ -159,9 +160,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:39+00:00",
+  "fetched_at": "2026-12-26T11:01:01+00:00",
   "categories": [
     "isolation-parallelism",
+    "memory-sessions",
     "parallelism"
   ],
   "primary_category": "isolation-parallelism",

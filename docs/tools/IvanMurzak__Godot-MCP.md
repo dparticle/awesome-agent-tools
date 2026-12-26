@@ -12,17 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 464 |
+| Stars | 466 |
 | Star velocity | 2.4/day (history basis, 5d span) |
 | Health score | 53/100 |
-| Documentation | 65/100 |
+| Documentation | 64/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | Apache-2.0 |
 | Language | C# |
 | Created | 2026-06-04 |
-| Last push | 2026-12-24 (1 days ago) |
-| Analyzed README | 22,510 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-26 (0 days ago) |
+| Analyzed README | 22,465 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [nexu-io/open-design](https://github.com/nexu-io/open-design)** — Superseded by nexu-io/open-design: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -57,7 +59,7 @@
 
 ## Documentation quality
 
-Score **65/100**, based on these detected signals:
+Score **64/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -75,10 +77,10 @@ Score **65/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 53.3 |
+| popularity | 53.4 |
 | momentum | 2.0 |
 | maintenance | 100.0 |
-| documentation | 65.0 |
+| documentation | 64.0 |
 | accessibility | 63.0 |
 
 ---

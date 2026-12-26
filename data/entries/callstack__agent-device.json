@@ -6,9 +6,9 @@
   "url": "https://github.com/callstack/agent-device",
   "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, wearables, and desktop apps on devices and simulators, locally or in the cloud.",
   "homepage": "https://agent-device.dev",
-  "stars": 5889,
-  "forks": 491,
-  "open_issues": 181,
+  "stars": 5899,
+  "forks": 492,
+  "open_issues": 191,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -31,27 +31,27 @@
     "xcuitest"
   ],
   "created_at": "2026-01-30T18:41:54Z",
-  "updated_at": "2026-12-25T10:45:00Z",
-  "pushed_at": "2026-12-25T11:27:43Z",
+  "updated_at": "2026-12-26T08:42:57Z",
+  "pushed_at": "2026-12-26T08:43:56Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 328,
+  "age_days": 329,
   "days_since_push": 0,
   "health_score": 65,
   "health_components": {
     "popularity": 75.4,
-    "momentum": 12.0,
+    "momentum": 10.8,
     "maintenance": 100.0,
     "documentation": 60.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 72,
+    "stars_gained": 65,
     "days_span": 5,
-    "stars_per_day": 14.4,
-    "lifetime_stars_per_day": 17.95,
+    "stars_per_day": 13.0,
+    "lifetime_stars_per_day": 17.93,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -162,11 +162,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:12+00:00",
+  "fetched_at": "2026-12-26T11:00:38+00:00",
   "categories": [
-    "desktop-ui",
     "isolation-parallelism",
-    "mobile"
+    "mobile",
+    "parallelism"
   ],
   "primary_category": "mobile",
   "lifecycle": {
@@ -195,14 +195,14 @@
         "remote-control",
         "worktree-isolation"
       ],
-      "star_ratio": 4.903,
-      "momentum_ratio": 5.542,
+      "star_ratio": 4.906,
+      "momentum_ratio": 6.077,
       "setup_delta": 0,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (9/9)",
-        "4.90x the stars (28,875 vs 5,889)",
-        "5.54x the star velocity (79.8/day vs 14.4/day)",
+        "4.91x the stars (28,943 vs 5,899)",
+        "6.08x the star velocity (79.0/day vs 13.0/day)",
         "no harder to set up (24 vs 24 friction)"
       ],
       "reasons_zh": [],

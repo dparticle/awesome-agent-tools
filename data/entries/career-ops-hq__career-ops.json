@@ -6,9 +6,9 @@
   "url": "https://github.com/career-ops-hq/career-ops",
   "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
   "homepage": "https://career-ops.org",
-  "stars": 90554,
-  "forks": 16361,
-  "open_issues": 920,
+  "stars": 90727,
+  "forks": 16382,
+  "open_issues": 956,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,16 +34,16 @@
     "resume"
   ],
   "created_at": "2026-04-04T18:21:18Z",
-  "updated_at": "2026-12-25T11:27:52Z",
-  "pushed_at": "2026-12-24T19:29:32Z",
+  "updated_at": "2026-12-26T10:53:32Z",
+  "pushed_at": "2026-12-26T09:05:02Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 264,
+  "age_days": 265,
   "days_since_push": 0,
   "health_score": 90,
   "health_components": {
-    "popularity": 99.1,
+    "popularity": 99.2,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 74.0,
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 970,
+    "stars_gained": 944,
     "days_span": 5,
-    "stars_per_day": 194.0,
-    "lifetime_stars_per_day": 343.01,
+    "stars_per_day": 188.8,
+    "lifetime_stars_per_day": 342.37,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -158,77 +158,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:32:58+00:00",
+  "fetched_at": "2026-12-26T11:00:27+00:00",
   "categories": [
     "desktop-ui",
-    "failover",
-    "self-hosting-gateways"
+    "failover"
   ],
-  "primary_category": "self-hosting-gateways",
+  "primary_category": "desktop-ui",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "affaan-m/ECC",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "career-ops-hq/career-ops",
-      "challenger": "affaan-m/ecc",
-      "incumbent_name": "career-ops-hq/career-ops",
-      "challenger_name": "affaan-m/ECC",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "api-gateway",
-        "cross-agent-support",
-        "gui-desktop",
-        "model-routing",
-        "skills-plugins"
-      ],
-      "star_ratio": 3.627,
-      "momentum_ratio": 3.169,
-      "setup_delta": 8,
-      "dominance": 0.873,
-      "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "3.63x the stars (328,442 vs 90,554)",
-        "3.17x the star velocity (614.8/day vs 194.0/day)",
-        "slightly heavier setup (+8 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "api-gateway",
-          "cross-agent-support",
-          "gui-desktop",
-          "model-routing",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "parallel-execution",
-          "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 90,
-        "challenger_health": 89,
-        "incumbent_setup_score": 49,
-        "challenger_setup_score": 57
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

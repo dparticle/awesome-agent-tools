@@ -6,9 +6,9 @@
   "url": "https://github.com/framerslab/agentos",
   "description": "Open-source TypeScript AI agent framework. Agents with long-term cognitive memory, multi-agent orchestration, runtime tool forging, RAG, guardrails and voice, across 14 LLM providers through one API.",
   "homepage": "https://docs.agentos.sh",
-  "stars": 699,
-  "forks": 109,
-  "open_issues": 18,
+  "stars": 700,
+  "forks": 110,
+  "open_issues": 20,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,19 +34,19 @@
     "voice-ai"
   ],
   "created_at": "2025-10-28T04:35:14Z",
-  "updated_at": "2026-12-21T08:09:16Z",
-  "pushed_at": "2026-12-25T10:37:16Z",
+  "updated_at": "2026-12-26T10:45:30Z",
+  "pushed_at": "2026-12-26T10:36:07Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 423,
+  "age_days": 424,
   "days_since_push": 0,
   "health_score": 50,
   "health_components": {
     "popularity": 56.9,
     "momentum": 0.2,
     "maintenance": 100.0,
-    "documentation": 69.0,
+    "documentation": 70.0,
     "accessibility": 25.0
   },
   "tier": "notable",
@@ -60,7 +60,7 @@
   },
   "analysis": {
     "full_name": "framerslab/agentos",
-    "readme_chars": 23471,
+    "readme_chars": 25283,
     "capabilities": [
       "multi-agent-orchestration",
       "model-routing",
@@ -103,7 +103,7 @@
       "note_en": "Involved setup. needs git clone (build from source), pnpm install/build; configure database dependency",
       "note_zh": "配置较重。需要 git clone (build from source)、pnpm install/build；需配置 database dependency"
     },
-    "doc_score": 69,
+    "doc_score": 70,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -127,7 +127,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.747
+      "external_link_ratio": 1.622
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -139,7 +139,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:40+00:00",
+  "fetched_at": "2026-12-26T11:01:01+00:00",
   "categories": [
     "billing-2"
   ],

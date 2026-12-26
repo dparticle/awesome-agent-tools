@@ -6,9 +6,9 @@
   "url": "https://github.com/jlcodes99/cockpit-tools",
   "description": " 🚀 通用 AI IDE 账号管理工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy，多账号切换、配额监控、自动唤醒与多开实例管理。 🚀 Universal AI IDE account manager for Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy, with multi-account switching, quota monitoring, wake-up automation, and multi-insta",
   "homepage": "https://github.com/jlcodes99/cockpit-tools#readme",
-  "stars": 22681,
-  "forks": 2088,
-  "open_issues": 68,
+  "stars": 22760,
+  "forks": 2098,
+  "open_issues": 64,
   "language": "Rust",
   "license": "",
   "topics": [
@@ -23,33 +23,33 @@
     "windsurf"
   ],
   "created_at": "2026-01-16T07:09:32Z",
-  "updated_at": "2026-12-25T10:42:06Z",
-  "pushed_at": "2026-12-25T09:24:59Z",
+  "updated_at": "2026-12-26T10:52:35Z",
+  "pushed_at": "2026-12-25T15:15:17Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 343,
+  "age_days": 344,
   "days_since_push": 0,
   "health_score": 85,
   "health_components": {
     "popularity": 87.1,
-    "momentum": 91.5,
+    "momentum": 87.3,
     "maintenance": 100.0,
-    "documentation": 68.0,
+    "documentation": 69.0,
     "accessibility": 68.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 549,
+    "stars_gained": 524,
     "days_span": 5,
-    "stars_per_day": 109.8,
-    "lifetime_stars_per_day": 66.13,
+    "stars_per_day": 104.8,
+    "lifetime_stars_per_day": 66.16,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "jlcodes99/cockpit-tools",
-    "readme_chars": 29812,
+    "readme_chars": 30658,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -99,13 +99,13 @@
       "worktree-isolation": 1,
       "model-routing": 1,
       "provider-aggregation": 1,
-      "api-gateway": 11,
+      "api-gateway": 14,
       "billing-metering": 12,
       "usage-analytics": 1,
       "session-persistence": 1,
       "mcp-support": 9,
       "security-isolation": 3,
-      "gui-desktop": 12,
+      "gui-desktop": 13,
       "notifications": 2,
       "voice-input": 2,
       "cross-agent-support": 5
@@ -141,7 +141,7 @@
       "note_en": "Easy. install via Homebrew install, native installer / package; needs npm install/build; configure API key configuration, config.json/yaml/toml; GUI application",
       "note_zh": "较易上手。可通过 Homebrew install、native installer / package 安装；需要 npm install/build；需配置 API key configuration、config.json/yaml/toml；GUI application"
     },
-    "doc_score": 68,
+    "doc_score": 69,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -173,7 +173,7 @@
       "signals": [
         "Chinese: directory framing"
       ],
-      "external_link_ratio": 0.537
+      "external_link_ratio": 0.522
     },
     "highlights": [
       "Codex API 服务集成 CLIProxyAPI，Codex Live WebRTC/sideband、Responses WebSocket 状态安全、canonical token accounting v2、Multi-Agent V2 兼容、Grok CLI 账号与 OAuth、Grok apply_patch 协议兼容，以及账号池错误分类与状态恢复边界参考其开源…",
@@ -190,7 +190,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:08+00:00",
+  "fetched_at": "2026-12-26T11:00:34+00:00",
   "categories": [
     "billing",
     "billing-2",

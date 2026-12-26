@@ -6,7 +6,7 @@
   "url": "https://github.com/modu-ai/moai-adk",
   "description": "Agentic development kit for Claude Code — one moai skill runs plan → implement → verify → independent review → land. NeXT-Flow card ledger, parallel lanes in git worktrees, safety hooks, Claude×GLM. Single Rust binary for macOS, Linux and Windows.",
   "homepage": "https://adk.mo.ai.kr",
-  "stars": 1282,
+  "stars": 1283,
   "forks": 226,
   "open_issues": 2,
   "language": "Rust",
@@ -34,19 +34,19 @@
     "workflow-automation"
   ],
   "created_at": "2025-09-16T13:07:11Z",
-  "updated_at": "2026-12-24T08:06:40Z",
-  "pushed_at": "2026-12-25T09:43:21Z",
+  "updated_at": "2026-12-26T06:19:36Z",
+  "pushed_at": "2026-12-26T09:52:50Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 464,
+  "age_days": 465,
   "days_since_push": 0,
-  "health_score": 59,
+  "health_score": 60,
   "health_components": {
     "popularity": 62.2,
     "momentum": 0.2,
     "maintenance": 100.0,
-    "documentation": 60.0,
+    "documentation": 65.0,
     "accessibility": 100.0
   },
   "tier": "notable",
@@ -60,7 +60,7 @@
   },
   "analysis": {
     "full_name": "modu-ai/moai-adk",
-    "readme_chars": 15286,
+    "readme_chars": 15419,
     "capabilities": [
       "parallel-execution",
       "worktree-isolation",
@@ -97,13 +97,14 @@
       "note_en": "Turnkey. install via curl | sh installer, PowerShell irm | iex installer",
       "note_zh": "开箱即用。可通过 curl | sh installer、PowerShell irm | iex installer 安装"
     },
-    "doc_score": 60,
+    "doc_score": 65,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
       "has section headings",
       "has a quick-start section",
       "documents installation",
+      "documents configuration",
       "has troubleshooting/FAQ",
       "has contribution guidance",
       "mentions licensing",
@@ -120,7 +121,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.981
+      "external_link_ratio": 0.973
     },
     "highlights": [
       "Version form: 4. . (HeadVer); the releases of one week are numbered from .0",
@@ -142,7 +143,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:29+00:00",
+  "fetched_at": "2026-12-26T11:00:52+00:00",
   "categories": [
     "isolation-parallelism"
   ],

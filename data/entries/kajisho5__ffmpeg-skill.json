@@ -4,12 +4,12 @@
   "name": "ffmpeg-skill",
   "owner": "kajisho5",
   "url": "https://github.com/kajisho5/ffmpeg-skill",
-  "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-  "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
-  "stars": 18697,
-  "forks": 1422,
-  "open_issues": 30,
-  "language": "Python",
+  "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
+  "homepage": "https://kajisho5.github.io/ffmpeg-skill/",
+  "stars": 18774,
+  "forks": 1432,
+  "open_issues": 1,
+  "language": "Rust",
   "license": "MIT",
   "topics": [
     "agent-skills",
@@ -34,153 +34,114 @@
     "whisper"
   ],
   "created_at": "2026-09-03T14:33:38Z",
-  "updated_at": "2026-12-25T11:14:28Z",
-  "pushed_at": "2026-12-24T14:30:37Z",
+  "updated_at": "2026-12-26T10:54:51Z",
+  "pushed_at": "2026-12-26T10:37:40Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 112,
+  "age_days": 113,
   "days_since_push": 0,
-  "health_score": 92,
+  "health_score": 82,
   "health_components": {
-    "popularity": 85.4,
-    "momentum": 100.0,
+    "popularity": 85.5,
+    "momentum": 85.3,
     "maintenance": 100.0,
-    "documentation": 76.0,
-    "accessibility": 100.0
+    "documentation": 42.0,
+    "accessibility": 90.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 707,
+    "stars_gained": 512,
     "days_span": 5,
-    "stars_per_day": 141.4,
-    "lifetime_stars_per_day": 166.94,
+    "stars_per_day": 102.4,
+    "lifetime_stars_per_day": 166.14,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "kajisho5/ffmpeg-skill",
-    "readme_chars": 151986,
+    "readme_chars": 16919,
     "capabilities": [
-      "auto-failover",
-      "multi-agent-orchestration",
-      "api-gateway",
-      "memory-context",
-      "skills-plugins",
-      "agent-runtime",
-      "mcp-support",
-      "security-isolation",
-      "notifications",
-      "voice-input",
+      "parallel-execution",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "auto-failover": "It falls back to the CPU encoder — reported in the result's hw.fallback/hw.notes — when the GPU encoder is not in the build, and when VideoToolbox or NVENC itself refuses a job (a build lists h264nvenc on machines wh",
-      "multi-agent-orchestration": "contract and the test suite (tests/testcontract.py,",
-      "api-gateway": "-pass encode and measures it ; --preset copy --repair remuxes a damaged file (timestamps regenerated, corrupt packets dropped) and counts the errors before and after",
-      "memory-context": "ly selected material, trim before reframing, adding",
-      "skills-plugins": "otage/: clips AI-generated with Google Veo (the people and places do not exist) and a few shot on a phone.",
-      "agent-runtime": "Give your coding agent a video editor.",
-      "mcp-support": "Give your coding agent a video editor.",
-      "security-isolation": "ticcodes); tools that draw text name the font face they drew with (fontused; libass draws a glyph that face lacks from another, not named).",
-      "notifications": "",
-      "voice-input": "",
-      "cross-agent-support": "Mentions Claude Code, Codex, Cursor, Gemini CLI"
+      "parallel-execution": "",
+      "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Cursor"
     },
     "capability_hits": {
-      "auto-failover": 1,
-      "multi-agent-orchestration": 2,
-      "api-gateway": 1,
-      "memory-context": 1,
-      "skills-plugins": 9,
-      "agent-runtime": 2,
-      "mcp-support": 26,
-      "security-isolation": 1,
-      "notifications": 1,
-      "voice-input": 1,
-      "cross-agent-support": 4
+      "parallel-execution": 1,
+      "cross-agent-support": 6
     },
     "friction": {
-      "level": "turnkey",
-      "score": 0,
+      "level": "low",
+      "score": 22,
       "out_of_the_box": true,
       "non_programmer_friendly": false,
       "easy_signals": [
-        "npx one-liner",
-        "pip install",
-        "Homebrew install",
-        "winget install",
-        "native installer / package"
+        "npx one-liner"
       ],
       "hard_signals": [],
-      "config_signals": [],
+      "config_signals": [
+        "environment variables"
+      ],
       "friendliness_signals": [],
       "platforms": [
-        "macOS",
         "Windows",
-        "Linux",
-        "iOS",
-        "Android",
         "Web"
       ],
-      "note_en": "Turnkey. install via npx one-liner, pip install",
-      "note_zh": "开箱即用。可通过 npx one-liner、pip install 安装"
+      "note_en": "Easy. install via npx one-liner; configure environment variables",
+      "note_zh": "较易上手。可通过 npx one-liner 安装；需配置 environment variables"
     },
-    "doc_score": 76,
+    "doc_score": 42,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
-      "has a quick-start section",
       "documents installation",
-      "documents configuration",
-      "has troubleshooting/FAQ",
       "has contribution guidance",
       "mentions licensing",
-      "links to dedicated docs",
-      "documents changes",
-      "publishes a roadmap",
-      "reports benchmarks",
-      "explains architecture",
-      "long, detailed README"
+      "has a Chinese translation",
+      "reports benchmarks"
     ],
     "agents": [
       "Claude Code",
       "Codex",
       "Gemini CLI",
-      "Cursor"
+      "OpenCode",
+      "Cursor",
+      "Copilot"
     ],
-    "summary_en": "Claude Code, Cursor, Codex or any MCP client edits your footage with local FFmpeg, then checks its own output.",
+    "summary_en": "You say what should change.",
     "summary_zh": "",
-    "install_hint": "npx ffmpeg-skill",
+    "install_hint": "npx ffmpeg-skill setup",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.158
+      "external_link_ratio": 0.177
     },
     "highlights": [
-      "Loudness targets. −14 LUFS / −1 dBTP for YouTube and social platforms (the loudness.py default), -I -16 --tp -1.5 for podcasts, -I -23 for broadcast. A clip measured at −40 LUFS or below is…",
-      "Cropping 16:9 to 9:16 discards 70 % of the width.",
-      "Sample-accurate trims. cut.py talk.wav --start 1.2345 --end 2.3456 --accurate trims at the sample; the JSON reports precision (packet for a stream copy, sample for PCM / FLAC, codecframe wh…",
-      "SKILL.md is two-tier (1.11.0): the file the agent loads every session keeps the workflow, the"
+      "Behind it: Kajiyama, S. (2026). What Is Verification-Driven Coding? A Discipline for Not Trusting Generation."
     ],
-    "summary_zh_native": "",
-    "highlights_zh": [],
-    "chinese_readme": ""
+    "summary_zh_native": "你说要改什么，一条命令、一次编码就完成，并检查生成的文件。",
+    "highlights_zh": [
+      "make short：把一段讲话变成竖屏短视频：去掉停顿，让人脸保持在画面内，并加上逐词显示的字幕。",
+      "review：在浏览器里自己动手：划掉一个词，视频就在那里剪掉。",
+      "你喜欢的语音识别程序：例如 whisper.cpp、faster-whisper 或 Parakeet，只需一项设置"
+    ],
+    "chinese_readme": "README.zh-CN.md"
   },
   "discovery": {
     "source": "rising",
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:32:37+00:00",
+  "fetched_at": "2026-12-26T11:00:09+00:00",
   "categories": [
-    "memory-sessions",
-    "parallelism",
-    "security"
+    "isolation-parallelism"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "isolation-parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

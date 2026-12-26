@@ -14,17 +14,15 @@
 | --- | --- |
 | Stars | 984 |
 | Star velocity | 0.0/day (history basis, 5d span) |
-| Health score | 55/100 |
+| Health score | 54/100 |
 | Documentation | 65/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | AGPL-3.0 |
 | Language | Go |
 | Created | 2026-04-17 |
-| Last push | 2026-12-18 (7 days ago) |
+| Last push | 2026-12-18 (8 days ago) |
 | Analyzed README | 9,593 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [farion1231/cc-switch](https://github.com/farion1231/cc-switch)** — Superseded by farion1231/cc-switch: covers 100% of capabilities (5/5).
 
 ## What it solves
 
@@ -83,7 +81,7 @@ Score **65/100**, based on these detected signals:
 | --- | ---: |
 | popularity | 59.9 |
 | momentum | 0.0 |
-| maintenance | 100.0 |
+| maintenance | 92.0 |
 | documentation | 65.0 |
 | accessibility | 67.0 |
 

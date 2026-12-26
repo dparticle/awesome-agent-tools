@@ -6,40 +6,40 @@
   "url": "https://github.com/cita-777/metapi",
   "description": "把你在各处注册的 New API / One API / OneHub / DoneHub / Veloera / AnyRouter / Sub2API 等站点， 汇聚成 一个 API Key、一个入口，自动发现模型、智能路由、成本最优",
   "homepage": "http://metapi.cita777.me/",
-  "stars": 3350,
-  "forks": 538,
-  "open_issues": 72,
+  "stars": 3349,
+  "forks": 537,
+  "open_issues": 71,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
   "created_at": "2026-02-27T16:37:27Z",
-  "updated_at": "2026-12-25T05:26:35Z",
-  "pushed_at": "2026-12-25T11:29:34Z",
+  "updated_at": "2026-12-25T15:43:19Z",
+  "pushed_at": "2026-12-26T10:46:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 300,
+  "age_days": 301,
   "days_since_push": 0,
   "health_score": 54,
   "health_components": {
     "popularity": 70.5,
-    "momentum": 0.0,
+    "momentum": 0.1,
     "maintenance": 100.0,
     "documentation": 71.0,
     "accessibility": 22.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
-    "days_span": 8,
-    "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 11.17,
+    "stars_gained": 1,
+    "days_span": 16,
+    "stars_per_day": 0.06,
+    "lifetime_stars_per_day": 11.13,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "cita-777/metapi",
-    "readme_chars": 23902,
+    "readme_chars": 23085,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -62,7 +62,7 @@
       "security-isolation": "ite, multi-account**: Each site supports multiple accounts, each account can hold multiple API tokens",
       "self-hosted": "",
       "notifications": "sage Logs — Proxy request logs and cost breakdown",
-      "cross-agent-support": "Mentions Claude Code, Codex, Cursor, Gemini CLI"
+      "cross-agent-support": "Mentions Claude Code, Codex, Cursor"
     },
     "capability_hits": {
       "multi-account-switching": 2,
@@ -74,7 +74,7 @@
       "security-isolation": 1,
       "self-hosted": 1,
       "notifications": 6,
-      "cross-agent-support": 4
+      "cross-agent-support": 3
     },
     "friction": {
       "level": "high",
@@ -122,7 +122,6 @@
     "agents": [
       "Claude Code",
       "Codex",
-      "Gemini CLI",
       "Cursor"
     ],
     "summary_en": "A relay for relays — aggregate scattered AI relay stations into one unified gateway",
@@ -135,13 +134,13 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 1.757
+      "external_link_ratio": 1.473
     },
     "highlights": [
       "Multi-channel probabilistic distribution weighted by cost (40%), balance (30%), and usage (30%)",
       "Cron-scheduled automatic check-in (default: daily at 08:00)",
       "Encrypted credential storage: All sensitive credentials are encrypted in the local database",
-      "Failed channels auto-cool down (default 10-minute cooldown)"
+      "Aggregation panels: New API, AnyRouter, and Sub2API."
     ],
     "summary_zh_native": "中转站的中转站 — 将分散的 AI 中转站聚合为一个统一网关",
     "highlights_zh": [
@@ -157,11 +156,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:17+00:00",
+  "fetched_at": "2026-12-26T11:00:42+00:00",
   "categories": [
     "billing",
     "billing-2",
-    "self-hosting-gateways"
+    "gateways"
   ],
   "primary_category": "billing",
   "lifecycle": {

@@ -12,19 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 324 |
-| Star velocity | 0.0/day (history basis, 5d span) |
+| Stars | 325 |
+| Star velocity | 0.2/day (history basis, 5d span) |
 | Health score | 47/100 |
 | Documentation | 62/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2021-09-12 |
-| Last push | 2026-12-11 (13 days ago) |
+| Last push | 2026-12-11 (14 days ago) |
 | Analyzed README | 25,556 chars from `raw:HEAD/docs/README.md` |
-
-> ⚠️ **Superseded by [greenfield-inc/Pane](https://github.com/greenfield-inc/Pane)** — Superseded by greenfield-inc/Pane: covers 100% of capabilities (7/7).
 
 ## What it solves
 
@@ -88,7 +86,7 @@ Score **62/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 50.2 |
-| momentum | 0.0 |
+| momentum | 0.2 |
 | maintenance | 92.0 |
 | documentation | 62.0 |
 | accessibility | 35.0 |

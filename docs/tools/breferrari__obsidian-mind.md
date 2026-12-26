@@ -12,19 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,634 |
+| Stars | 5,635 |
 | Star velocity | 3.6/day (history basis, 5d span) |
 | Health score | 60/100 |
 | Documentation | 81/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-02-28 |
-| Last push | 2026-12-22 (2 days ago) |
+| Last push | 2026-12-22 (3 days ago) |
 | Analyzed README | 51,528 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)** — Superseded by DeusData/codebase-memory-mcp: covers 100% of capabilities (7/7).
 
 ## What it solves
 

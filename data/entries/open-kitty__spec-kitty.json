@@ -6,9 +6,9 @@
   "url": "https://github.com/open-kitty/spec-kitty",
   "description": "Open-source CLI for spec-driven development with AI coding agents. Keeps specs, plans, work packages, reviews and merge decisions in your Git repository and runs agents in parallel in isolated worktrees. Works with Claude Code, Codex, Cursor, Gemini, Copilot, Windsurf, OpenCode and more. The operational core of Open Kitty.",
   "homepage": "https://open-kitty.github.io/spec-kitty/",
-  "stars": 1796,
+  "stars": 1797,
   "forks": 214,
-  "open_issues": 671,
+  "open_issues": 659,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "windsurf"
   ],
   "created_at": "2025-10-09T12:29:47Z",
-  "updated_at": "2026-12-24T12:08:38Z",
-  "pushed_at": "2026-12-25T11:08:34Z",
+  "updated_at": "2026-12-25T12:50:08Z",
+  "pushed_at": "2026-12-26T10:03:37Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 441,
+  "age_days": 442,
   "days_since_push": 0,
   "health_score": 58,
   "health_components": {
@@ -60,7 +60,7 @@
   },
   "analysis": {
     "full_name": "open-kitty/spec-kitty",
-    "readme_chars": 14093,
+    "readme_chars": 13899,
     "capabilities": [
       "multi-agent-orchestration",
       "parallel-execution",
@@ -71,7 +71,7 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "multi-agent-orchestration": "",
+      "multi-agent-orchestration": "- Getting Started - Your First Mission - CLI Command Reference - Slash Commands - Supported Agents - Install and Upgrade Deeper topics: - Spec-Driven Development - Mission System - Git Worktrees - Multi-Agent Orchestrat…",
       "parallel-execution": "gents aligned Repository-native mission artifacts under kitty-specs/",
       "worktree-isolation": "Windsurf, OpenCode, and other AI coding agents.",
       "skills-plugins": "Every install command passes that index (--index for uv, --extra-index-url for pip and pipx); the index also serves the CLI's spec-kitty-events dependency, which is released on GitHub only since 12.0.0, and the CLI's ot…",
@@ -80,7 +80,7 @@
       "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Cursor"
     },
     "capability_hits": {
-      "multi-agent-orchestration": 3,
+      "multi-agent-orchestration": 2,
       "parallel-execution": 1,
       "worktree-isolation": 5,
       "skills-plugins": 2,
@@ -137,7 +137,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.639
+      "external_link_ratio": 0.648
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -149,9 +149,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:22+00:00",
+  "fetched_at": "2026-12-26T11:00:46+00:00",
   "categories": [
     "isolation-parallelism",
+    "memory-sessions",
     "parallelism"
   ],
   "primary_category": "isolation-parallelism",

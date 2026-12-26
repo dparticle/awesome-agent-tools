@@ -6,8 +6,8 @@
   "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
   "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
   "homepage": "https://www.get-ryze.ai/how-to-connect-claude-to-google-meta-ads-mcp",
-  "stars": 13153,
-  "forks": 432,
+  "stars": 13163,
+  "forks": 433,
   "open_issues": 5,
   "language": "Shell",
   "license": "MIT",
@@ -34,27 +34,27 @@
     "seo-mcp-server"
   ],
   "created_at": "2026-08-29T23:37:01Z",
-  "updated_at": "2026-12-25T09:52:03Z",
+  "updated_at": "2026-12-26T08:15:48Z",
   "pushed_at": "2026-12-03T00:16:30Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 117,
-  "days_since_push": 22,
-  "health_score": 61,
+  "age_days": 118,
+  "days_since_push": 23,
+  "health_score": 57,
   "health_components": {
     "popularity": 82.4,
-    "momentum": 29.3,
+    "momentum": 13.2,
     "maintenance": 92.0,
     "documentation": 42.0,
     "accessibility": 50.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 176,
+    "stars_gained": 79,
     "days_span": 5,
-    "stars_per_day": 35.2,
-    "lifetime_stars_per_day": 112.42,
+    "stars_per_day": 15.8,
+    "lifetime_stars_per_day": 111.55,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -138,17 +138,78 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:32:40+00:00",
+  "fetched_at": "2026-12-26T11:00:11+00:00",
   "categories": [
     "failover",
-    "memory-sessions"
+    "gateways"
   ],
-  "primary_category": "memory-sessions",
+  "primary_category": "gateways",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "ryze-ai-adgent/open-seo-mcp-claude-skills",
+      "challenger": "cheaper-inference/omniroute",
+      "incumbent_name": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+      "challenger_name": "cheaper-inference/OmniRoute",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "cross-agent-support",
+        "mcp-support",
+        "model-routing",
+        "security-isolation",
+        "skills-plugins"
+      ],
+      "star_ratio": 7.336,
+      "momentum_ratio": 15.316,
+      "setup_delta": -18,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "7.34x the stars (96,561 vs 13,163)",
+        "15.32x the star velocity (242.0/day vs 15.8/day)",
+        "no harder to set up (32 vs 50 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "cross-agent-support",
+          "mcp-support",
+          "model-routing",
+          "security-isolation",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 57,
+        "challenger_health": 94,
+        "incumbent_setup_score": 50,
+        "challenger_setup_score": 32
+      }
+    }
   }
 }

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 607 |
-| Star velocity | 7.8/day (history basis, 5d span) |
+| Stars | 610 |
+| Star velocity | 7.0/day (history basis, 5d span) |
 | Health score | 58/100 |
 | Documentation | 84/100 |
 | Tier | 🔹 Notable |
@@ -21,14 +21,16 @@
 | License | Apache-2.0 |
 | Language | Go |
 | Created | 2026-12-15 |
-| Last push | 2026-12-24 (0 days ago) |
-| Analyzed README | 62,611 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-26 (0 days ago) |
+| Analyzed README | 65,465 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Automatic failover
 
 > D, approval box and result marks) plus model mark labels.
+
+### Mobile access
 
 ### Multi-agent orchestration
 
@@ -38,7 +40,7 @@
 
 ### Model / provider routing
 
-> ording and Accessibility permissions when asked.
+> ately in encrypted OS secure storage (secrets.json ciphertext), passed only to the sidecar process, and never returned to the renderer or logs.
 
 ### Session persistence
 
@@ -108,7 +110,7 @@ Score **84/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 55.7 |
-| momentum | 6.5 |
+| momentum | 5.8 |
 | maintenance | 100.0 |
 | documentation | 84.0 |
 | accessibility | 64.0 |

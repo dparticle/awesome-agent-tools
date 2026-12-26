@@ -6,9 +6,9 @@
   "url": "https://github.com/saadkamal/opensky",
   "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
   "homepage": "https://saadkamal.github.io/opensky/",
-  "stars": 8313,
-  "forks": 1240,
-  "open_issues": 88,
+  "stars": 8648,
+  "forks": 1308,
+  "open_issues": 29,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,16 +34,16 @@
     "windows"
   ],
   "created_at": "2026-12-14T22:23:08Z",
-  "updated_at": "2026-12-25T11:31:43Z",
-  "pushed_at": "2026-12-24T21:17:18Z",
+  "updated_at": "2026-12-26T10:59:14Z",
+  "pushed_at": "2026-12-26T10:56:39Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 10,
+  "age_days": 11,
   "days_since_push": 0,
   "health_score": 87,
   "health_components": {
-    "popularity": 78.4,
+    "popularity": 78.7,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 72.0,
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 8313,
-    "days_span": 10,
-    "stars_per_day": 831.3,
-    "lifetime_stars_per_day": 831.3,
+    "stars_gained": 8648,
+    "days_span": 11,
+    "stars_per_day": 786.18,
+    "lifetime_stars_per_day": 786.18,
     "basis": "lifetime",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "saadkamal/opensky",
-    "readme_chars": 39105,
+    "readme_chars": 39335,
     "capabilities": [
       "model-routing",
       "self-hosted",
@@ -132,12 +132,12 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.895
+      "external_link_ratio": 0.89
     },
     "highlights": [
       "ChatGPT. Press Use ChatGPT and sign in. If you already use Codex, Opensky uses that sign-in. On supported models such as GPT-6.3 Astra, Settings → Your AI → Speed → Fast shortens the pause…",
       "Ollama, MonstarX Studio and MiniCPM from 0.8.0.",
-      "API keys. Paste your key in setup, or set GEMINIAPIKEY, OPENROUTERAPIKEY, TRUSTEDROUTERAPIKEY, AIGATEWAYAPIKEY, DEEPSEEKAPIKEY or OPENAIAPI_KEY before you open Opensky. One OpenRouter key w…",
+      "API keys. Paste your key in setup, or set GEMINIAPIKEY, OPENROUTERAPIKEY, TRUSTEDROUTERAPIKEY, AIGATEWAYAPIKEY, DEEPSEEKAPIKEY or OPENAIAPI_KEY before you open Opensky. If you do both, Open…",
       "OpenRouter on Linux. If the model you picked understands speech, OpenRouter and that model’s provider get a voice clip of each request. On Mac and Windows they get the text."
     ],
     "summary_zh_native": "",
@@ -149,17 +149,68 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:32:44+00:00",
+  "fetched_at": "2026-12-26T11:00:15+00:00",
   "categories": [
     "desktop-ui",
     "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by walidboulanouar/freefall: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 walidboulanouar/freefall 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "walidboulanouar/freefall",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "saadkamal/opensky",
+      "challenger": "walidboulanouar/freefall",
+      "incumbent_name": "saadkamal/opensky",
+      "challenger_name": "walidboulanouar/freefall",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "gui-desktop",
+        "model-routing",
+        "self-hosted",
+        "voice-input"
+      ],
+      "star_ratio": 5.088,
+      "momentum_ratio": 1.658,
+      "setup_delta": 9,
+      "dominance": 0.818,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "5.09x the stars (44,002 vs 8,648)",
+        "1.66x the star velocity (1303.6/day vs 786.2/day)",
+        "slightly heavier setup (+9 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "gui-desktop",
+          "model-routing",
+          "self-hosted",
+          "voice-input"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "model-routing",
+          "self-hosted",
+          "skills-plugins",
+          "voice-input"
+        ],
+        "incumbent_health": 87,
+        "challenger_health": 88,
+        "incumbent_setup_score": 30,
+        "challenger_setup_score": 39
+      }
+    }
   }
 }

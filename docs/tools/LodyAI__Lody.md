@@ -2,7 +2,7 @@
 
 # LodyAI/Lody
 
-> Connect any machine and bring any coding agent through ACP.
+> Run Claude Code, Codex, and others on your machines — multiplayer, multi-device, any agent.
 
 [Repository](https://github.com/LodyAI/Lody) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,91 +12,87 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,114 |
-| Star velocity | 15.1/day (lifetime basis, 140d span) |
-| Health score | 63/100 |
-| Documentation | 57/100 |
-| Tier | ✅ Recommended |
-| Lifecycle | 🟢 Active |
+| Stars | 2,190 |
+| Star velocity | 15.5/day (lifetime basis, 141d span) |
+| Health score | 61/100 |
+| Documentation | 45/100 |
+| Tier | 🔹 Notable |
+| Lifecycle | 🔻 Superseded |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-08-07 |
-| Last push | 2026-12-25 (0 days ago) |
-| Analyzed README | 11,817 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-26 (0 days ago) |
+| Analyzed README | 17,604 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [getpaseo/paseo](https://github.com/getpaseo/paseo)** — Superseded by getpaseo/paseo: covers 100% of capabilities (8/8).
 
 ## What it solves
 
+### Remote control
+
 ### Mobile access
 
-> cial Agent skills submodule (LodyAI/skills), including lody and lody-cli
+> — or implement ACP to connect your own harness.
 
-### Parallel execution
+### Multi-agent orchestration
+
+> ion? Hand the same thread and uncommitted files between Claude Code, Codex, Antigravity, Kimi, or any ACP agent — or enable auto-resume when Claude quota resets.
 
 ### Workspace isolation
 
-> eferenced with an @ mention when you or an Agent needs to connect work across sessions.
+> agent, model, and instructions into a reusable @Role.
 
 ### Agent runtime
 
-### Security & isolation
+> The lody CLI runs the background daemon that connects any machine to Lody, and gives CI pipelines, shell scripts, and Personal Agents (GrokBot, Muse, Dot) a direct way to dispatch, steer, and monitor coding agents insid…
 
-> ines and run coding agents
+### MCP support
 
-### Team collaboration
+> rompt or a recurring Schedule from the chat composer — pick a time, flip **Repeat**, done.
 
-> — New native iOS and Android clients
+### Self-hostable
 
-### GUI / desktop app
-
-> ent iOS and Android build
-
-### Notifications
-
-> nize conversations without losing their history.
+> itLab MRs across repos in one Pull Requests view with live CI, merge-queue status, and linked sessions.
 
 ### Cross-agent support
 
-> Mentions Claude Code, Codex, OpenCode
+> Mentions Claude Code, Codex
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 6/100)
-- **Out of the box:** yes
+- **Difficulty:** 🟢 Turnkey (friction score 12/100)
+- **Out of the box:** no
 - **Non-programmer friendly:** yes
-- **Quickest install:** `curl -fsSL 'https://api.lody.ai/install.sh' | sh -s -- --channel 'stable'`
+- **Quickest install:** `curl -fsSL https://api.lody.ai/install.sh | sh`
 
-**Signals that make it easy:** npx one-liner, global npm install, native installer / package
+**Signals that make it easy:** npx one-liner, Homebrew install, curl | sh installer, PowerShell irm | iex installer, global npm install, native installer / package
 
 **Signals that add work:** npm install/build
 
-**Configuration required:** sign-in required
+**Configuration required:** OAuth login flow, sign-in required
 
-*Turnkey. install via npx one-liner, global npm install; needs npm install/build; configure sign-in required; GUI application*
+*Turnkey. install via npx one-liner, Homebrew install; needs npm install/build; configure OAuth login flow, sign-in required; one-click setup*
 
 ## Documentation quality
 
-Score **57/100**, based on these detected signals:
+Score **45/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
 - has a quick-start section
 - documents installation
-- documents configuration
 - has contribution guidance
-- mentions licensing
 - has a Chinese translation
-- documents changes
-- explains architecture
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
-| popularity | 66.5 |
-| momentum | 12.6 |
+| popularity | 66.8 |
+| momentum | 12.9 |
 | maintenance | 100.0 |
-| documentation | 57.0 |
-| accessibility | 100.0 |
+| documentation | 45.0 |
+| accessibility | 96.0 |
 
 ---
 

@@ -12,23 +12,25 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,013 |
-| Star velocity | 2.4/day (history basis, 5d span) |
+| Stars | 1,016 |
+| Star velocity | 2.8/day (history basis, 5d span) |
 | Health score | 54/100 |
-| Documentation | 76/100 |
+| Documentation | 77/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-02-14 |
-| Last push | 2026-12-24 (1 days ago) |
-| Analyzed README | 27,326 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-26 (0 days ago) |
+| Analyzed README | 27,505 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (6/6).
 
 ## What it solves
 
 ### Workspace isolation
 
-> sistant? The opt-in Companion SDK remembers a user's preferences between sessions.
+> remembers a user's preferences between sessions.
 
 ### Memory & context
 
@@ -67,7 +69,7 @@
 
 ## Documentation quality
 
-Score **76/100**, based on these detected signals:
+Score **77/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -89,9 +91,9 @@ Score **76/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 60.1 |
-| momentum | 2.0 |
+| momentum | 2.3 |
 | maintenance | 100.0 |
-| documentation | 76.0 |
+| documentation | 77.0 |
 | accessibility | 34.0 |
 
 ---

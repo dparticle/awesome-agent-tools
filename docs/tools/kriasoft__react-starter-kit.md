@@ -2,7 +2,7 @@
 
 # kriasoft/react-starter-kit
 
-> A full-stack monorepo template for building SaaS applications with React 19, tRPC, and Cloudflare Workers.
+> A full-stack React template for multi-tenant SaaS with sign-in, organizations, and Stripe subscriptions.
 
 [Repository](https://github.com/kriasoft/react-starter-kit) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,29 +12,45 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 23,750 |
-| Star velocity | 5.1/day (lifetime basis, 4635d span) |
-| Health score | 57/100 |
+| Stars | 23,749 |
+| Star velocity | 5.1/day (lifetime basis, 4636d span) |
+| Health score | 56/100 |
 | Documentation | 54/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2014-04-16 |
-| Last push | 2026-12-25 (0 days ago) |
-| Analyzed README | 13,399 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-26 (0 days ago) |
+| Analyzed README | 14,172 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
+### Parallel execution
+
 ### Workspace isolation
+
+> mplate for multi-tenant SaaS with sign-in, organizations, and Stripe subscriptions.
+
+### Model / provider routing
+
+> stgreSQL on localhost:5432 with user and password postgres.
+
+### Quota sharing / splitting
+
+> an run AI coding agents in parallel.
 
 ### Billing & metering
 
-> safe full stack – TypeScript, tRPC, and Drizzle ORM create a single type contract from database to UI
+> - **Sign-in** – Email codes, passkeys, and Google OAuth through Better Auth - **Organizations** – Switch between organizations, invite members by email, and manage owner, admin, and member roles - **Billing** – Free, St…
 
 ### Agent runtime
 
-> and enter any email address.
+> One domain** – A single public Worker serves the Astro marketing site and routes to the app and API
+
+### Team collaboration
+
+> an run AI coding agents in parallel.
 
 ### Cross-agent support
 
@@ -42,14 +58,14 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🔴 Involved (friction score 78/100)
+- **Difficulty:** 🔴 Involved (friction score 84/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `docker run -d --name example-db -p 127.0.0.1:5432:5432 \`
 
 **Signals that add work:** docker run, git clone (build from source)
 
-**Configuration required:** OAuth login flow, sign-in required, database dependency
+**Configuration required:** OAuth login flow, sign-in required, database dependency, server/reverse-proxy setup
 
 *Involved setup. needs docker run, git clone (build from source); configure OAuth login flow, sign-in required*
 
@@ -75,7 +91,7 @@ Score **54/100**, based on these detected signals:
 | momentum | 4.3 |
 | maintenance | 100.0 |
 | documentation | 54.0 |
-| accessibility | 22.0 |
+| accessibility | 16.0 |
 
 ---
 

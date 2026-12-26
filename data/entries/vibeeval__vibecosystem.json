@@ -6,7 +6,7 @@
   "url": "https://github.com/vibeeval/vibecosystem",
   "description": "Profile-based coding runtime for Claude Code and Codex. Lean core; opt-in quality, context, memory, orchestration and dashboard.",
   "homepage": "",
-  "stars": 553,
+  "stars": 554,
   "forks": 47,
   "open_issues": 13,
   "language": "C#",
@@ -29,26 +29,26 @@
     "vibecoding"
   ],
   "created_at": "2026-03-14T11:57:55Z",
-  "updated_at": "2026-12-17T10:20:27Z",
+  "updated_at": "2026-12-26T02:00:48Z",
   "pushed_at": "2026-11-11T23:44:40Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 285,
-  "days_since_push": 43,
+  "age_days": 286,
+  "days_since_push": 44,
   "health_score": 49,
   "health_components": {
     "popularity": 54.9,
-    "momentum": 0.0,
+    "momentum": 0.2,
     "maintenance": 78.0,
     "documentation": 63.0,
     "accessibility": 63.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.0,
+    "stars_per_day": 0.2,
     "lifetime_stars_per_day": 1.94,
     "basis": "history",
     "is_fast_riser": false
@@ -143,26 +143,26 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:44+00:00",
+  "fetched_at": "2026-12-26T11:01:05+00:00",
   "categories": [
     "memory-sessions",
-    "parallelism"
+    "sessions"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "sessions",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "sickn33/agentic-awesome-skills",
+    "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "rohitg00/agentmemory",
     "challenger": "",
     "supersede": {
       "incumbent": "vibeeval/vibecosystem",
-      "challenger": "sickn33/agentic-awesome-skills",
+      "challenger": "rohitg00/agentmemory",
       "incumbent_name": "vibeeval/vibecosystem",
-      "challenger_name": "sickn33/agentic-awesome-skills",
+      "challenger_name": "rohitg00/agentmemory",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "high",
+      "confidence": "medium",
       "coverage": 1.0,
       "covered": [
         "cross-agent-support",
@@ -171,15 +171,15 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 99.454,
-      "momentum_ratio": 10460.0,
-      "setup_delta": -14,
-      "dominance": 1.0,
+      "star_ratio": 56.181,
+      "momentum_ratio": 86.0,
+      "setup_delta": 4,
+      "dominance": 0.98,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "99.45x the stars (54,998 vs 553)",
-        "10460.00x the star velocity (523.0/day vs 0.0/day)",
-        "no harder to set up (23 vs 37 friction)"
+        "56.18x the stars (31,124 vs 554)",
+        "86.00x the star velocity (17.2/day vs 0.2/day)",
+        "slightly heavier setup (+4 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -192,25 +192,26 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "api-gateway",
           "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
-          "mobile-access",
           "model-routing",
           "multi-agent-orchestration",
           "notifications",
+          "quota-management",
           "security-isolation",
           "self-hosted",
+          "session-persistence",
           "skills-plugins",
-          "team-collaboration",
-          "usage-analytics"
+          "team-collaboration"
         ],
         "incumbent_health": 49,
-        "challenger_health": 93,
+        "challenger_health": 67,
         "incumbent_setup_score": 37,
-        "challenger_setup_score": 23
+        "challenger_setup_score": 41
       }
     }
   }

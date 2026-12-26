@@ -8,7 +8,7 @@
   "homepage": "https://harness-kit.dev/",
   "stars": 530,
   "forks": 61,
-  "open_issues": 11,
+  "open_issues": 12,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -27,22 +27,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 272,
-  "days_since_push": 0,
+  "age_days": 273,
+  "days_since_push": 1,
   "health_score": 56,
   "health_components": {
     "popularity": 54.5,
-    "momentum": 1.2,
+    "momentum": 0.7,
     "maintenance": 100.0,
     "documentation": 56.0,
     "accessibility": 98.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 7,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 1.4,
-    "lifetime_stars_per_day": 1.95,
+    "stars_per_day": 0.8,
+    "lifetime_stars_per_day": 1.94,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -155,9 +155,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:46+00:00",
+  "fetched_at": "2026-12-26T11:01:07+00:00",
   "categories": [
     "desktop-ui",
+    "isolation-parallelism",
     "parallelism"
   ],
   "primary_category": "desktop-ui",

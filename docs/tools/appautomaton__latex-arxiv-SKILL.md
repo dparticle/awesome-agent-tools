@@ -21,10 +21,10 @@
 | License | MIT |
 | Language | TeX |
 | Created | 2025-03-18 |
-| Last push | 2026-09-13 (102 days ago) |
+| Last push | 2026-09-13 (103 days ago) |
 | Analyzed README | 7,515 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [icodehq/icode-dive](https://github.com/icodehq/icode-dive)** — Superseded by icodehq/icode-dive: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).
 
 ## What it solves
 

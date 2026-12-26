@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 397,
-  "days_since_push": 0,
+  "age_days": 398,
+  "days_since_push": 1,
   "health_score": 52,
   "health_components": {
     "popularity": 51.2,
@@ -52,9 +52,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 364,
-    "days_span": 397,
-    "stars_per_day": 0.92,
-    "lifetime_stars_per_day": 0.92,
+    "days_span": 398,
+    "stars_per_day": 0.91,
+    "lifetime_stars_per_day": 0.91,
     "basis": "lifetime",
     "is_fast_riser": false
   },
@@ -142,11 +142,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:56+00:00",
+  "fetched_at": "2026-12-26T11:01:16+00:00",
   "categories": [
+    "memory-sessions",
     "parallelism"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "memory-sessions",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
@@ -168,14 +169,14 @@
         "notifications",
         "skills-plugins"
       ],
-      "star_ratio": 151.093,
-      "momentum_ratio": 568.478,
+      "star_ratio": 151.44,
+      "momentum_ratio": 429.67,
       "setup_delta": -13,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "151.09x the stars (54,998 vs 364)",
-        "568.48x the star velocity (523.0/day vs 0.9/day)",
+        "151.44x the stars (55,124 vs 364)",
+        "429.67x the star velocity (391.0/day vs 0.9/day)",
         "no harder to set up (23 vs 36 friction)"
       ],
       "reasons_zh": [],

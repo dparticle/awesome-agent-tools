@@ -27,12 +27,12 @@
     "windows"
   ],
   "created_at": "2025-12-17T03:04:18Z",
-  "updated_at": "2026-12-25T07:16:53Z",
-  "pushed_at": "2026-12-25T03:41:45Z",
+  "updated_at": "2026-12-26T05:48:11Z",
+  "pushed_at": "2026-12-26T04:23:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 373,
+  "age_days": 374,
   "days_since_push": 0,
   "health_score": 60,
   "health_components": {
@@ -175,10 +175,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:40+00:00",
+  "fetched_at": "2026-12-26T11:01:02+00:00",
   "categories": [
-    "billing",
     "isolation-parallelism",
+    "memory-sessions",
     "parallelism"
   ],
   "primary_category": "isolation-parallelism",

@@ -6,8 +6,8 @@
   "url": "https://github.com/miqdadbadjuber/anti-slop",
   "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
   "homepage": "https://antislop.ai.id",
-  "stars": 11864,
-  "forks": 784,
+  "stars": 11898,
+  "forks": 786,
   "open_issues": 0,
   "language": "Python",
   "license": "MIT",
@@ -24,33 +24,33 @@
     "ui-design"
   ],
   "created_at": "2026-08-07T10:29:56Z",
-  "updated_at": "2026-12-25T11:07:15Z",
-  "pushed_at": "2026-12-24T04:22:17Z",
+  "updated_at": "2026-12-26T10:50:35Z",
+  "pushed_at": "2026-12-26T08:32:43Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 140,
-  "days_since_push": 1,
-  "health_score": 69,
+  "age_days": 141,
+  "days_since_push": 0,
+  "health_score": 68,
   "health_components": {
     "popularity": 81.5,
-    "momentum": 32.8,
+    "momentum": 30.5,
     "maintenance": 100.0,
     "documentation": 50.0,
     "accessibility": 84.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 197,
+    "stars_gained": 183,
     "days_span": 5,
-    "stars_per_day": 39.4,
-    "lifetime_stars_per_day": 84.74,
+    "stars_per_day": 36.6,
+    "lifetime_stars_per_day": 84.38,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "miqdadbadjuber/anti-slop",
-    "readme_chars": 17293,
+    "readme_chars": 17088,
     "capabilities": [
       "skills-plugins",
       "agent-runtime",
@@ -64,7 +64,7 @@
       "cross-agent-support": "Mentions Amp, Claude Code, Cline, Codex"
     },
     "capability_hits": {
-      "skills-plugins": 3,
+      "skills-plugins": 2,
       "agent-runtime": 2,
       "mcp-support": 1,
       "cross-agent-support": 10
@@ -87,6 +87,7 @@
         "macOS",
         "Windows",
         "Linux",
+        "iOS",
         "Web"
       ],
       "note_en": "Turnkey. install via npx one-liner, native installer / package; needs git clone (build from source)",
@@ -121,7 +122,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.81
+      "external_link_ratio": 0.819
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -133,11 +134,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:32:41+00:00",
+  "fetched_at": "2026-12-26T11:00:12+00:00",
   "categories": [
-    "parallelism"
+    "memory-sessions"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "memory-sessions",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
@@ -159,14 +160,14 @@
         "mcp-support",
         "skills-plugins"
       ],
-      "star_ratio": 4.636,
-      "momentum_ratio": 13.274,
+      "star_ratio": 4.633,
+      "momentum_ratio": 10.683,
       "setup_delta": 7,
       "dominance": 0.965,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "4.64x the stars (54,998 vs 11,864)",
-        "13.27x the star velocity (523.0/day vs 39.4/day)",
+        "4.63x the stars (55,124 vs 11,898)",
+        "10.68x the star velocity (391.0/day vs 36.6/day)",
         "slightly heavier setup (+7 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -194,7 +195,7 @@
           "team-collaboration",
           "usage-analytics"
         ],
-        "incumbent_health": 69,
+        "incumbent_health": 68,
         "challenger_health": 93,
         "incumbent_setup_score": 16,
         "challenger_setup_score": 23

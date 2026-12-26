@@ -35,11 +35,11 @@
   ],
   "created_at": "2026-03-22T18:38:00Z",
   "updated_at": "2026-12-17T17:09:14Z",
-  "pushed_at": "2026-12-25T07:40:40Z",
+  "pushed_at": "2026-12-25T11:47:24Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 277,
+  "age_days": 278,
   "days_since_push": 0,
   "health_score": 57,
   "health_components": {
@@ -54,7 +54,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 1.37,
+    "lifetime_stars_per_day": 1.36,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -173,7 +173,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:55+00:00",
+  "fetched_at": "2026-12-26T11:01:15+00:00",
   "categories": [
     "billing-2",
     "desktop-ui",

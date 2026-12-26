@@ -13,16 +13,18 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 399 |
-| Star velocity | 0.4/day (history basis, 5d span) |
+| Star velocity | 0.2/day (history basis, 5d span) |
 | Health score | 55/100 |
 | Documentation | 64/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-03-18 |
-| Last push | 2026-12-24 (1 days ago) |
+| Last push | 2026-12-24 (2 days ago) |
 | Analyzed README | 43,257 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [langfuse/langfuse](https://github.com/langfuse/langfuse)** — Superseded by langfuse/langfuse: covers 100% of capabilities (6/6).
 
 ## What it solves
 
@@ -82,7 +84,7 @@ Score **64/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 52.0 |
-| momentum | 0.3 |
+| momentum | 0.2 |
 | maintenance | 100.0 |
 | documentation | 64.0 |
 | accessibility | 82.0 |

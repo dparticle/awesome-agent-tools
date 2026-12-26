@@ -17,12 +17,14 @@
 | Health score | 39/100 |
 | Documentation | 49/100 |
 | Tier | 👀 Watchlist |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Python |
 | Created | 2026-03-05 |
-| Last push | 2026-09-09 (107 days ago) |
+| Last push | 2026-09-09 (108 days ago) |
 | Analyzed README | 21,073 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (5/5).
 
 ## What it solves
 

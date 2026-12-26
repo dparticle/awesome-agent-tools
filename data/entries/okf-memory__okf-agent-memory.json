@@ -6,7 +6,7 @@
   "url": "https://github.com/okf-memory/okf-agent-memory",
   "description": "Git-native persistent memory for AI coding agents. Implements Google OKF v0.3 with sub-300µs in-memory BM25 search, embedded MCP server, and progressive disclosure. Slashes token bloat by 80% with zero external databases or dependencies. Built in pure Go.",
   "homepage": "https://okf-memory.dev",
-  "stars": 908,
+  "stars": 909,
   "forks": 75,
   "open_issues": 6,
   "language": "Go",
@@ -32,13 +32,13 @@
     "persistent-memory"
   ],
   "created_at": "2026-09-05T21:26:04Z",
-  "updated_at": "2026-12-25T04:08:31Z",
+  "updated_at": "2026-12-26T05:28:41Z",
   "pushed_at": "2026-12-10T20:45:29Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "develop",
-  "age_days": 110,
-  "days_since_push": 14,
+  "age_days": 111,
+  "days_since_push": 15,
   "health_score": 53,
   "health_components": {
     "popularity": 59.2,
@@ -52,7 +52,7 @@
     "stars_gained": 6,
     "days_span": 5,
     "stars_per_day": 1.2,
-    "lifetime_stars_per_day": 8.25,
+    "lifetime_stars_per_day": 8.19,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -146,17 +146,77 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:35+00:00",
+  "fetched_at": "2026-12-26T11:00:58+00:00",
   "categories": [
     "memory-sessions",
-    "parallelism"
+    "parallelism",
+    "sessions"
   ],
-  "primary_category": "memory-sessions",
+  "primary_category": "sessions",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "rohitg00/agentmemory",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "okf-memory/okf-agent-memory",
+      "challenger": "rohitg00/agentmemory",
+      "incumbent_name": "okf-memory/okf-agent-memory",
+      "challenger_name": "rohitg00/agentmemory",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "mcp-support",
+        "memory-context",
+        "multi-agent-orchestration"
+      ],
+      "star_ratio": 34.24,
+      "momentum_ratio": 14.333,
+      "setup_delta": -4,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "34.24x the stars (31,124 vs 909)",
+        "14.33x the star velocity (17.2/day vs 1.2/day)",
+        "no harder to set up (41 vs 45 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "memory-context",
+          "multi-agent-orchestration"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "team-collaboration"
+        ],
+        "incumbent_health": 53,
+        "challenger_health": 67,
+        "incumbent_setup_score": 45,
+        "challenger_setup_score": 41
+      }
+    }
   }
 }

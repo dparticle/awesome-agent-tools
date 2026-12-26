@@ -6,9 +6,9 @@
   "url": "https://github.com/kriasoft/react-starter-kit",
   "description": "Full-stack React starter kit for multi-tenant SaaS. TypeScript, Bun, tRPC, PostgreSQL, Stripe, and Cloudflare Workers. Run AI coding agents in parallel with a separate database and ports per Git worktree.",
   "homepage": "https://reactstarter.com",
-  "stars": 23750,
+  "stars": 23749,
   "forks": 4186,
-  "open_issues": 16,
+  "open_issues": 22,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,25 +34,25 @@
     "vite"
   ],
   "created_at": "2014-04-16T13:08:18Z",
-  "updated_at": "2026-12-24T10:26:12Z",
-  "pushed_at": "2026-12-25T11:13:07Z",
+  "updated_at": "2026-12-25T23:56:36Z",
+  "pushed_at": "2026-12-26T10:53:41Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 4635,
+  "age_days": 4636,
   "days_since_push": 0,
-  "health_score": 57,
+  "health_score": 56,
   "health_components": {
     "popularity": 87.5,
     "momentum": 4.3,
     "maintenance": 100.0,
     "documentation": 54.0,
-    "accessibility": 22.0
+    "accessibility": 16.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 23750,
-    "days_span": 4635,
+    "stars_gained": 23749,
+    "days_span": 4636,
     "stars_per_day": 5.12,
     "lifetime_stars_per_day": 5.12,
     "basis": "lifetime",
@@ -60,28 +60,40 @@
   },
   "analysis": {
     "full_name": "kriasoft/react-starter-kit",
-    "readme_chars": 13399,
+    "readme_chars": 14172,
     "capabilities": [
+      "parallel-execution",
       "worktree-isolation",
+      "model-routing",
+      "quota-distribution",
       "billing-metering",
       "agent-runtime",
+      "team-collaboration",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "worktree-isolation": "",
-      "billing-metering": "safe full stack – TypeScript, tRPC, and Drizzle ORM create a single type contract from database to UI",
-      "agent-runtime": "and enter any email address.",
+      "parallel-execution": "",
+      "worktree-isolation": "mplate for multi-tenant SaaS with sign-in, organizations, and Stripe subscriptions.",
+      "model-routing": "stgreSQL on localhost:5432 with user and password postgres.",
+      "quota-distribution": "an run AI coding agents in parallel.",
+      "billing-metering": "- **Sign-in** – Email codes, passkeys, and Google OAuth through Better Auth - **Organizations** – Switch between organizations, invite members by email, and manage owner, admin, and member roles - **Billing** – Free, St…",
+      "agent-runtime": "One domain** – A single public Worker serves the Astro marketing site and routes to the app and API",
+      "team-collaboration": "an run AI coding agents in parallel.",
       "cross-agent-support": "Mentions Claude Code, Codex"
     },
     "capability_hits": {
-      "worktree-isolation": 2,
+      "parallel-execution": 1,
+      "worktree-isolation": 4,
+      "model-routing": 1,
+      "quota-distribution": 1,
       "billing-metering": 2,
-      "agent-runtime": 1,
+      "agent-runtime": 3,
+      "team-collaboration": 1,
       "cross-agent-support": 2
     },
     "friction": {
       "level": "high",
-      "score": 78,
+      "score": 84,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [],
@@ -92,7 +104,8 @@
       "config_signals": [
         "OAuth login flow",
         "sign-in required",
-        "database dependency"
+        "database dependency",
+        "server/reverse-proxy setup"
       ],
       "friendliness_signals": [],
       "platforms": [
@@ -117,7 +130,7 @@
       "Claude Code",
       "Codex"
     ],
-    "summary_en": "A full-stack monorepo template for building SaaS applications with React 19, tRPC, and Cloudflare Workers.",
+    "summary_en": "A full-stack React template for multi-tenant SaaS with sign-in, organizations, and Stripe subscriptions.",
     "summary_zh": "",
     "install_hint": "docker run -d --name example-db -p 127.0.0.1:5432:5432 \\",
     "source": "raw:HEAD/README.md",
@@ -127,13 +140,13 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 3.209
+      "external_link_ratio": 3.316
     },
     "highlights": [
-      "Modern React – React 19, TanStack Router (file-based), TanStack Query, Jotai, Tailwind CSS v4, shadcn/ui",
-      "Database ready – Drizzle ORM with Neon PostgreSQL, migrations, and seed data",
-      "Edge-native – Three Cloudflare Workers (site, app, api) connected via service bindings",
-      "Type-safe full stack – TypeScript, tRPC, and Drizzle ORM create a single type contract from database to UI"
+      "Typed end to end – Drizzle types the database queries, and the React app infers its API types from the tRPC router, with no client to generate",
+      "Tests and CI – Database tests run on in-process PostgreSQL, and GitHub Actions runs the sign-up, organization, and invitation flows in a real browser",
+      "One domain – A single public Worker serves the Astro marketing site and routes to the app and API",
+      "Parallel development – Each worktree also keeps its own sign-in sessions, and AGENTS.md gives coding agents the project's commands and conventions"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -144,11 +157,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:08+00:00",
+  "fetched_at": "2026-12-26T11:00:34+00:00",
   "categories": [
-    "billing-2"
+    "billing-2",
+    "desktop-ui",
+    "isolation-parallelism"
   ],
-  "primary_category": "billing-2",
+  "primary_category": "isolation-parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

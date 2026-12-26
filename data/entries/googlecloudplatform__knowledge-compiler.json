@@ -6,9 +6,9 @@
   "url": "https://github.com/GoogleCloudPlatform/knowledge-compiler",
   "description": "Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats into an OKF v0.3 Markdown wiki and 3D WebGL graph.",
   "homepage": "https://googlecloudplatform.github.io/knowledge-compiler/",
-  "stars": 451,
-  "forks": 26,
-  "open_issues": 1,
+  "stars": 760,
+  "forks": 42,
+  "open_issues": 2,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -29,27 +29,27 @@
     "wikiskill"
   ],
   "created_at": "2026-11-04T15:45:40Z",
-  "updated_at": "2026-12-25T11:22:41Z",
+  "updated_at": "2026-12-26T10:56:09Z",
   "pushed_at": "2026-12-24T19:08:37Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 50,
-  "days_since_push": 0,
-  "health_score": 58,
+  "age_days": 51,
+  "days_since_push": 1,
+  "health_score": 71,
   "health_components": {
-    "popularity": 53.1,
-    "momentum": 5.7,
+    "popularity": 57.6,
+    "momentum": 56.3,
     "maintenance": 100.0,
     "documentation": 72.0,
     "accessibility": 82.0
   },
-  "tier": "notable",
+  "tier": "recommended",
   "momentum": {
-    "stars_gained": 34,
+    "stars_gained": 338,
     "days_span": 5,
-    "stars_per_day": 6.8,
-    "lifetime_stars_per_day": 9.02,
+    "stars_per_day": 67.6,
+    "lifetime_stars_per_day": 14.9,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -176,13 +176,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:50+00:00",
+  "fetched_at": "2026-12-26T11:01:00+00:00",
   "categories": [
+    "gateways",
     "memory-sessions",
-    "parallelism",
-    "self-hosting-gateways"
+    "parallelism"
   ],
-  "primary_category": "self-hosting-gateways",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "active",
     "note_en": "",

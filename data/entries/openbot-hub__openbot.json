@@ -6,9 +6,9 @@
   "url": "https://github.com/openbot-hub/openbot",
   "description": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
   "homepage": "https://status.openbot.run/",
-  "stars": 19318,
-  "forks": 1918,
-  "open_issues": 8559,
+  "stars": 19513,
+  "forks": 1938,
+  "open_issues": 8700,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -22,16 +22,16 @@
     "typescript"
   ],
   "created_at": "2026-08-12T21:32:03Z",
-  "updated_at": "2026-12-25T11:27:41Z",
-  "pushed_at": "2026-12-25T11:30:10Z",
+  "updated_at": "2026-12-26T10:37:54Z",
+  "pushed_at": "2026-12-26T10:59:08Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 134,
+  "age_days": 135,
   "days_since_push": 0,
   "health_score": 86,
   "health_components": {
-    "popularity": 85.7,
+    "popularity": 85.8,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 73.0,
@@ -39,16 +39,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1052,
+    "stars_gained": 1008,
     "days_span": 5,
-    "stars_per_day": 210.4,
-    "lifetime_stars_per_day": 144.16,
+    "stars_per_day": 201.6,
+    "lifetime_stars_per_day": 144.54,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "openbot-hub/openbot",
-    "readme_chars": 84197,
+    "readme_chars": 84517,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -95,7 +95,7 @@
       "mcp-support": 4,
       "self-hosted": 4,
       "team-collaboration": 7,
-      "gui-desktop": 17,
+      "gui-desktop": 19,
       "notifications": 3,
       "voice-input": 1,
       "cross-agent-support": 7
@@ -168,7 +168,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.238
+      "external_link_ratio": 0.237
     },
     "highlights": [
       "~/.cursor — login and session history managed exclusively by the Cursor CLI.",
@@ -185,13 +185,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:32:36+00:00",
+  "fetched_at": "2026-12-26T11:00:09+00:00",
   "categories": [
-    "memory-sessions",
+    "gateways",
     "mobile",
-    "self-hosting-gateways"
+    "sessions"
   ],
-  "primary_category": "self-hosting-gateways",
+  "primary_category": "mobile",
   "lifecycle": {
     "state": "active",
     "note_en": "",

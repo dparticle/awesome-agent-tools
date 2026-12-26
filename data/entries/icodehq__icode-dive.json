@@ -6,9 +6,9 @@
   "url": "https://github.com/icodehq/icode-dive",
   "description": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
   "homepage": "https://icodehq.github.io/icode-dive/",
-  "stars": 607,
-  "forks": 27,
-  "open_issues": 3,
+  "stars": 610,
+  "forks": 28,
+  "open_issues": 4,
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [
@@ -34,35 +34,36 @@
     "windows"
   ],
   "created_at": "2026-12-15T07:17:07Z",
-  "updated_at": "2026-12-25T02:40:00Z",
-  "pushed_at": "2026-12-24T13:51:02Z",
+  "updated_at": "2026-12-26T10:35:14Z",
+  "pushed_at": "2026-12-26T05:06:47Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 10,
+  "age_days": 11,
   "days_since_push": 0,
   "health_score": 58,
   "health_components": {
     "popularity": 55.7,
-    "momentum": 6.5,
+    "momentum": 5.8,
     "maintenance": 100.0,
     "documentation": 84.0,
     "accessibility": 64.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 39,
+    "stars_gained": 35,
     "days_span": 5,
-    "stars_per_day": 7.8,
-    "lifetime_stars_per_day": 60.7,
+    "stars_per_day": 7.0,
+    "lifetime_stars_per_day": 55.45,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "icodehq/icode-dive",
-    "readme_chars": 62611,
+    "readme_chars": 65465,
     "capabilities": [
       "auto-failover",
+      "mobile-access",
       "multi-agent-orchestration",
       "worktree-isolation",
       "model-routing",
@@ -77,9 +78,10 @@
     ],
     "capability_evidence": {
       "auto-failover": "D, approval box and result marks) plus model mark labels.",
+      "mobile-access": "",
       "multi-agent-orchestration": "ime path (Qwen-Omni-Realtime or Gemini Live), which remains a separate session loop.",
       "worktree-isolation": "",
-      "model-routing": "ording and Accessibility permissions when asked.",
+      "model-routing": "ately in encrypted OS secure storage (secrets.json ciphertext), passed only to the sidecar process, and never returned to the renderer or logs.",
       "session-persistence": "dinate mapping, mouse / keyboard / scroll / drag input, and URL/app launching.",
       "skills-plugins": "r deny by voice or on the target-anchored Confirm Pill.",
       "agent-runtime": "asks a turn-based planning model what to do, checks every action against your policy, speaks the result, and hands confirmed prompts plus visuals to Claude Code, Codex, Gemini CLI, Cursor, and other coding agents.",
@@ -91,12 +93,13 @@
     },
     "capability_hits": {
       "auto-failover": 2,
+      "mobile-access": 1,
       "multi-agent-orchestration": 2,
       "worktree-isolation": 1,
       "model-routing": 4,
       "session-persistence": 1,
       "skills-plugins": 1,
-      "agent-runtime": 25,
+      "agent-runtime": 26,
       "mcp-support": 1,
       "gui-desktop": 9,
       "notifications": 1,
@@ -172,13 +175,13 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.415
+      "external_link_ratio": 0.397
     },
     "highlights": [
       "OSWorld 2.1 (Dec 2026; turn-based, partial credit, mostly vendor-reported): Claude Opus 5.5 81.8%, Claude Fable 5.1 80.7%, Claude Sonnet 5.5 80.1%, MiniMax M4 80.0%, Kimi K3.1 Pro 79.6%.",
       "DuplexCUA-Bench (Dec 2026; full-duplex voice computer use): API realtime systems complete only 47–52% of English Web tasks and 11–23% of macOS tasks on their own; Skydive's native streaming…",
-      "Voice-first agent loop. Click the bottom-right Dive orb (or press Ctrl+Shift+Space) to start talking; click again to transcribe and run the agent turn. Click while Dive works to interrupt,…",
-      "Go sidecar, thin UI. Runtime logic lives in a platform-neutral Go sidecar over JSON-RPC 2.0 / NDJSON stdio; Electron is a disposable shell. No account, no telemetry, no listening network po…"
+      "Provider speech — MiniMax asr-1.0 / T2A and DeepSeek ASR/TTS transcribe WAV-wrapped 16 kHz push-to-talk audio and synthesize final assistant text to 24 kHz PCM for WebAudio playback.",
+      "DeepSeek preset (experimental) — OpenAI-compatible deepseek-flash planner with thinking mode and vision, plus DeepSeek ASR (/v1/tools/asr) and TTS (/v1/tools/tts, 24 kHz PCM)."
     ],
     "summary_zh_native": "iCode Dive 是 OpenAI Skydive 的开源替代：语音优先的 computer-use harness。它把语音转写成文字，交给回合制规划模型判断下一步，按你的策略检查动作，合成语音回复，并把确认后的 Prompt 和视觉上下文交给 Claude Code、Codex、Gemini CLI、Cursor 等 coding agent。",
     "highlights_zh": [
@@ -194,13 +197,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:42+00:00",
+  "fetched_at": "2026-12-26T11:01:03+00:00",
   "categories": [
     "desktop-ui",
-    "failover",
+    "mobile",
     "parallelism"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "mobile",
   "lifecycle": {
     "state": "active",
     "note_en": "",

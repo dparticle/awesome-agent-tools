@@ -6,9 +6,9 @@
   "url": "https://github.com/LodyAI/Lody",
   "description": "Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing.",
   "homepage": "https://lody.ai",
-  "stars": 2114,
-  "forks": 241,
-  "open_issues": 406,
+  "stars": 2190,
+  "forks": 246,
+  "open_issues": 397,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -33,73 +33,73 @@
     "vibe-coding"
   ],
   "created_at": "2026-08-07T02:09:16Z",
-  "updated_at": "2026-12-25T11:13:29Z",
-  "pushed_at": "2026-12-25T11:16:23Z",
+  "updated_at": "2026-12-26T10:02:16Z",
+  "pushed_at": "2026-12-26T10:45:59Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 140,
+  "age_days": 141,
   "days_since_push": 0,
-  "health_score": 63,
+  "health_score": 61,
   "health_components": {
-    "popularity": 66.5,
-    "momentum": 12.6,
+    "popularity": 66.8,
+    "momentum": 12.9,
     "maintenance": 100.0,
-    "documentation": 57.0,
-    "accessibility": 100.0
+    "documentation": 45.0,
+    "accessibility": 96.0
   },
-  "tier": "recommended",
+  "tier": "notable",
   "momentum": {
-    "stars_gained": 2114,
-    "days_span": 140,
-    "stars_per_day": 15.1,
-    "lifetime_stars_per_day": 15.1,
+    "stars_gained": 2190,
+    "days_span": 141,
+    "stars_per_day": 15.53,
+    "lifetime_stars_per_day": 15.53,
     "basis": "lifetime",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "LodyAI/Lody",
-    "readme_chars": 11817,
+    "readme_chars": 17604,
     "capabilities": [
+      "remote-control",
       "mobile-access",
-      "parallel-execution",
+      "multi-agent-orchestration",
       "worktree-isolation",
       "agent-runtime",
-      "security-isolation",
-      "team-collaboration",
-      "gui-desktop",
-      "notifications",
+      "mcp-support",
+      "self-hosted",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "mobile-access": "cial Agent skills submodule (LodyAI/skills), including lody and lody-cli",
-      "parallel-execution": "",
-      "worktree-isolation": "eferenced with an @ mention when you or an Agent needs to connect work across sessions.",
-      "agent-runtime": "",
-      "security-isolation": "ines and run coding agents",
-      "team-collaboration": "— New native iOS and Android clients",
-      "gui-desktop": "ent iOS and Android build",
-      "notifications": "nize conversations without losing their history.",
-      "cross-agent-support": "Mentions Claude Code, Codex, OpenCode"
+      "remote-control": "",
+      "mobile-access": "— or implement ACP to connect your own harness.",
+      "multi-agent-orchestration": "ion? Hand the same thread and uncommitted files between Claude Code, Codex, Antigravity, Kimi, or any ACP agent — or enable auto-resume when Claude quota resets.",
+      "worktree-isolation": "agent, model, and instructions into a reusable @Role.",
+      "agent-runtime": "The lody CLI runs the background daemon that connects any machine to Lody, and gives CI pipelines, shell scripts, and Personal Agents (GrokBot, Muse, Dot) a direct way to dispatch, steer, and monitor coding agents insid…",
+      "mcp-support": "rompt or a recurring Schedule from the chat composer — pick a time, flip **Repeat**, done.",
+      "self-hosted": "itLab MRs across repos in one Pull Requests view with live CI, merge-queue status, and linked sessions.",
+      "cross-agent-support": "Mentions Claude Code, Codex"
     },
     "capability_hits": {
+      "remote-control": 1,
       "mobile-access": 1,
-      "parallel-execution": 1,
+      "multi-agent-orchestration": 3,
       "worktree-isolation": 2,
-      "agent-runtime": 3,
-      "security-isolation": 8,
-      "team-collaboration": 2,
-      "gui-desktop": 2,
-      "notifications": 1,
-      "cross-agent-support": 3
+      "agent-runtime": 2,
+      "mcp-support": 4,
+      "self-hosted": 1,
+      "cross-agent-support": 2
     },
     "friction": {
       "level": "turnkey",
-      "score": 6,
-      "out_of_the_box": true,
+      "score": 12,
+      "out_of_the_box": false,
       "non_programmer_friendly": true,
       "easy_signals": [
         "npx one-liner",
+        "Homebrew install",
+        "curl | sh installer",
+        "PowerShell irm | iex installer",
         "global npm install",
         "native installer / package"
       ],
@@ -107,10 +107,11 @@
         "npm install/build"
       ],
       "config_signals": [
+        "OAuth login flow",
         "sign-in required"
       ],
       "friendliness_signals": [
-        "GUI application"
+        "one-click setup"
       ],
       "platforms": [
         "macOS",
@@ -120,46 +121,43 @@
         "Android",
         "Web"
       ],
-      "note_en": "Turnkey. install via npx one-liner, global npm install; needs npm install/build; configure sign-in required; GUI application",
-      "note_zh": "开箱即用。可通过 npx one-liner、global npm install 安装；需要 npm install/build；需配置 sign-in required；GUI application"
+      "note_en": "Turnkey. install via npx one-liner, Homebrew install; needs npm install/build; configure OAuth login flow, sign-in required; one-click setup",
+      "note_zh": "开箱即用。可通过 npx one-liner、Homebrew install 安装；需要 npm install/build；需配置 OAuth login flow、sign-in required；one-click setup"
     },
-    "doc_score": 57,
+    "doc_score": 45,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
       "has a quick-start section",
       "documents installation",
-      "documents configuration",
       "has contribution guidance",
-      "mentions licensing",
-      "has a Chinese translation",
-      "documents changes",
-      "explains architecture"
+      "has a Chinese translation"
     ],
     "agents": [
       "Claude Code",
-      "Codex",
-      "OpenCode"
+      "Codex"
     ],
-    "summary_en": "Connect any machine and bring any coding agent through ACP.",
+    "summary_en": "Run Claude Code, Codex, and others on your machines — multiplayer, multi-device, any agent.",
     "summary_zh": "",
-    "install_hint": "curl -fsSL 'https://api.lody.ai/install.sh' | sh -s -- --channel 'stable'",
+    "install_hint": "curl -fsSL https://api.lody.ai/install.sh | sh",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.338
+      "external_link_ratio": 1.534
     },
     "highlights": [
-      "Usage visibility — see context, token and quota usage, plus machine and Agent resource consumption."
+      "Control the workspace: Read and edit Today notes, manage @Role presets, launch iOS/Android simulator & web previews, and configure MCP servers.",
+      "Test beside the chat. Operate a remote iOS or Android simulator, or annotate a live web page directly.",
+      "Every device, connected. One command adds a machine. Continue on native iOS or Android."
     ],
-    "summary_zh_native": "连接任意机器，通过 ACP 接入任意 Coding Agent。与团队共享对话，并从桌面端、移动端、网页端或 CLI 调度工作。",
+    "summary_zh_native": "轻松连接你的所有 Coding Agent 与机器，并与团队实时协作。",
     "highlights_zh": [
-      "skills — 官方 Agent 技能子模块（LodyAI/skills），包含 lody 与 lody-cli",
-      "用量信息 — 查看上下文、Token 和额度使用情况，以及机器和 Agent 的资源占用。",
-      "移动端控制 — 接收通知、批准权限请求、查看 Diff，并通过 iOS 实时活动跟踪正在进行的工作。",
-      "附件 — 从桌面端、移动端、网页端或 CLI 发送文件和图片，并接收 Agent 生成的文件。"
+      "控制工作区： 读写 Today 笔记、管理 @Role 预设、启动 iOS / Android 模拟器与网页预览、配置 MCP 服务器。",
+      "在对话旁调试： 直接操作远程 iOS / Android 模拟器，或在实时网页上点选元素、给 Agent 留批注。",
+      "按计划自动执行： 创建循环定时任务和条件触发的自动化流程，无需人工干预。",
+      "连接你的所有机器： 一条命令接入任意机器；原生 iOS 和 Android 客户端随时可用。"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -168,18 +166,79 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:20+00:00",
+  "fetched_at": "2026-12-26T11:00:44+00:00",
   "categories": [
-    "desktop-ui",
+    "gateways",
     "isolation-parallelism",
-    "security"
+    "mobile"
   ],
-  "primary_category": "security",
+  "primary_category": "mobile",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by getpaseo/paseo: covers 100% of capabilities (8/8).",
+    "note_zh": "已被 getpaseo/paseo 取代：covers 100% of capabilities (8/8)。",
+    "superseded_by": "getpaseo/paseo",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "lodyai/lody",
+      "challenger": "getpaseo/paseo",
+      "incumbent_name": "LodyAI/Lody",
+      "challenger_name": "getpaseo/paseo",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "mcp-support",
+        "mobile-access",
+        "multi-agent-orchestration",
+        "remote-control",
+        "self-hosted",
+        "worktree-isolation"
+      ],
+      "star_ratio": 13.216,
+      "momentum_ratio": 5.087,
+      "setup_delta": 12,
+      "dominance": 0.94,
+      "reasons": [
+        "covers 100% of capabilities (8/8)",
+        "13.22x the stars (28,943 vs 2,190)",
+        "5.09x the star velocity (79.0/day vs 15.5/day)",
+        "slightly heavier setup (+12 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "mobile-access",
+          "multi-agent-orchestration",
+          "remote-control",
+          "self-hosted",
+          "worktree-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "mobile-access",
+          "multi-agent-orchestration",
+          "parallel-execution",
+          "remote-control",
+          "security-isolation",
+          "self-hosted",
+          "voice-input",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 61,
+        "challenger_health": 79,
+        "incumbent_setup_score": 12,
+        "challenger_setup_score": 24
+      }
+    }
   }
 }

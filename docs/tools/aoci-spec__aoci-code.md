@@ -12,17 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 3,417 |
-| Star velocity | 14.8/day (history basis, 5d span) |
-| Health score | 58/100 |
+| Stars | 3,420 |
+| Star velocity | 8.2/day (history basis, 5d span) |
+| Health score | 57/100 |
 | Documentation | 74/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | NOASSERTION |
 | Language | Go |
 | Created | 2026-08-08 |
 | Last push | 2026-12-25 (0 days ago) |
-| Analyzed README | 83,057 chars from `raw:HEAD/README.md` |
+| Analyzed README | 83,326 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (9/9).
 
 ## What it solves
 
@@ -30,7 +32,7 @@
 
 ### Multi-agent orchestration
 
-> cognitionreceipt at that point only means this session has not read the complete index through aocioverview yet—it is not an error.
+> ns this session's prior receipt does not yet match the newly written index—it is not an error and requires no further aocimaintain.
 
 ### Model / provider routing
 
@@ -94,7 +96,7 @@ Score **74/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 70.7 |
-| momentum | 12.3 |
+| momentum | 6.8 |
 | maintenance | 100.0 |
 | documentation | 74.0 |
 | accessibility | 27.0 |

@@ -24,8 +24,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 562,
-  "days_since_push": 23,
+  "age_days": 563,
+  "days_since_push": 24,
   "health_score": 49,
   "health_components": {
     "popularity": 55.1,
@@ -167,11 +167,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:44+00:00",
+  "fetched_at": "2026-12-26T11:01:05+00:00",
   "categories": [
     "billing-2",
     "failover",
-    "self-hosting-gateways"
+    "gateways"
   ],
   "primary_category": "failover",
   "lifecycle": {

@@ -6,8 +6,8 @@
   "url": "https://github.com/wheresryan22/anatomy",
   "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
   "homepage": "https://skills.wheresryan.sh/anatomy",
-  "stars": 33076,
-  "forks": 2835,
+  "stars": 33148,
+  "forks": 2841,
   "open_issues": 76,
   "language": "JavaScript",
   "license": "MIT",
@@ -18,13 +18,13 @@
     "vizualization"
   ],
   "created_at": "2026-10-08T10:12:49Z",
-  "updated_at": "2026-12-25T11:15:36Z",
+  "updated_at": "2026-12-26T10:25:33Z",
   "pushed_at": "2026-10-18T20:20:24Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 78,
-  "days_since_push": 67,
+  "age_days": 79,
+  "days_since_push": 68,
   "health_score": 81,
   "health_components": {
     "popularity": 90.4,
@@ -35,10 +35,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1083,
+    "stars_gained": 947,
     "days_span": 5,
-    "stars_per_day": 216.6,
-    "lifetime_stars_per_day": 424.05,
+    "stars_per_day": 189.4,
+    "lifetime_stars_per_day": 419.59,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -125,11 +125,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:32:34+00:00",
+  "fetched_at": "2026-12-26T11:00:07+00:00",
   "categories": [
-    "parallelism"
+    "memory-sessions"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "memory-sessions",
   "lifecycle": {
     "state": "active",
     "note_en": "",

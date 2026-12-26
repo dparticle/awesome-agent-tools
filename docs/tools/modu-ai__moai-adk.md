@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,282 |
+| Stars | 1,283 |
 | Star velocity | 0.2/day (history basis, 5d span) |
-| Health score | 59/100 |
-| Documentation | 60/100 |
+| Health score | 60/100 |
+| Documentation | 65/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2025-09-16 |
-| Last push | 2026-12-25 (0 days ago) |
-| Analyzed README | 15,286 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-26 (0 days ago) |
+| Analyzed README | 15,419 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -49,13 +49,14 @@
 
 ## Documentation quality
 
-Score **60/100**, based on these detected signals:
+Score **65/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
 - has section headings
 - has a quick-start section
 - documents installation
+- documents configuration
 - has troubleshooting/FAQ
 - has contribution guidance
 - mentions licensing
@@ -68,7 +69,7 @@ Score **60/100**, based on these detected signals:
 | popularity | 62.2 |
 | momentum | 0.2 |
 | maintenance | 100.0 |
-| documentation | 60.0 |
+| documentation | 65.0 |
 | accessibility | 100.0 |
 
 ---

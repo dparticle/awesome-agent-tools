@@ -6,9 +6,9 @@
   "url": "https://github.com/yetone/magpie",
   "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
   "homepage": "https://usemagpie.ai",
-  "stars": 52164,
-  "forks": 4982,
-  "open_issues": 7713,
+  "stars": 52448,
+  "forks": 5010,
+  "open_issues": 7779,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -29,16 +29,16 @@
     "windows"
   ],
   "created_at": "2026-09-23T16:22:35Z",
-  "updated_at": "2026-12-25T11:32:25Z",
-  "pushed_at": "2026-12-25T11:29:08Z",
+  "updated_at": "2026-12-26T10:59:36Z",
+  "pushed_at": "2026-12-26T10:58:01Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 92,
+  "age_days": 93,
   "days_since_push": 0,
   "health_score": 92,
   "health_components": {
-    "popularity": 94.3,
+    "popularity": 94.4,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 64.0,
@@ -46,10 +46,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1562,
+    "stars_gained": 1504,
     "days_span": 5,
-    "stars_per_day": 312.4,
-    "lifetime_stars_per_day": 567.0,
+    "stars_per_day": 300.8,
+    "lifetime_stars_per_day": 563.96,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -157,9 +157,9 @@
     "summary_zh_native": "Claude Code 用你的 ChatGPT Pro，Codex 用你的 Claude Max，Claude Desktop 用你的 GLM Coding Plan。",
     "highlights_zh": [
       "任何模型都能联网搜索：不能搜索的模型由 magpie 代为搜索，用能搜索的 provider 或搜索 API（Tavily、Brave、Exa、Firecrawl、You.com、DeepSeek、Ollama、火山引擎豆包搜索、腾讯云元宝搜索、TinyFish、Jina、Context.dev、Keenable、SearXNG），按你拖好的顺序调用，每个都能单独关闭而不删除…",
+      "WSL：在 Windows 上，WSL 发行版里的 Agent 一样能配置，会话也一样统计。",
       "买过的套餐汇成一池：你登录着的 Claude、ChatGPT、Copilot、Gemini、Grok 订阅，按 key 卖的 Coding Plan（GLM、Kimi Code、火山方舟、百炼、阶跃星辰），按量付费的 key 和本地模型。",
-      "GitHub Copilot、Gemini（Code Assist）、Antigravity（经你自己的 agy CLI）、Grok（SuperGrok） 等等",
-      "WSL：在 Windows 上，WSL 发行版里的 Agent 一样能配置，会话也一样统计。"
+      "GitHub Copilot、Gemini（Code Assist）、Antigravity（经你自己的 agy CLI）、Grok（SuperGrok） 等等"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -168,10 +168,11 @@
     "seed_reason": "One place for every agent's model; pools accounts and reroutes models.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-25T11:32:29+00:00",
+  "fetched_at": "2026-12-26T11:00:03+00:00",
   "categories": [
     "billing",
-    "desktop-ui"
+    "desktop-ui",
+    "gateways"
   ],
   "primary_category": "billing",
   "lifecycle": {

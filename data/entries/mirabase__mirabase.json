@@ -6,9 +6,9 @@
   "url": "https://github.com/mirabase/mirabase",
   "description": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
   "homepage": "https://mirabase.io",
-  "stars": 1585,
-  "forks": 101,
-  "open_issues": 79,
+  "stars": 1687,
+  "forks": 111,
+  "open_issues": 84,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,34 +34,35 @@
     "versioning"
   ],
   "created_at": "2026-12-07T09:34:39Z",
-  "updated_at": "2026-12-25T11:26:20Z",
-  "pushed_at": "2026-12-25T11:22:33Z",
+  "updated_at": "2026-12-26T10:44:02Z",
+  "pushed_at": "2026-12-26T09:57:46Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 18,
+  "age_days": 19,
   "days_since_push": 0,
   "health_score": 74,
   "health_components": {
-    "popularity": 64.0,
-    "momentum": 73.4,
+    "popularity": 64.5,
+    "momentum": 74.0,
     "maintenance": 100.0,
     "documentation": 81.0,
     "accessibility": 43.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 1585,
-    "days_span": 18,
-    "stars_per_day": 88.06,
-    "lifetime_stars_per_day": 88.06,
+    "stars_gained": 1687,
+    "days_span": 19,
+    "stars_per_day": 88.79,
+    "lifetime_stars_per_day": 88.79,
     "basis": "lifetime",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "mirabase/mirabase",
-    "readme_chars": 95051,
+    "readme_chars": 98242,
     "capabilities": [
+      "multi-agent-orchestration",
       "parallel-execution",
       "worktree-isolation",
       "model-routing",
@@ -75,28 +76,30 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
+      "multi-agent-orchestration": "",
       "parallel-execution": "attachments and canvases as versioned files that agents search mirabase sync --space --once, then merge the branch it prints (Obsidian)",
       "worktree-isolation": "Claude Code and Codex across git worktrees Coordinates parallel sessions with handoffs, file edit leases and a key per role /mirabase:team-init in Claude Code, then /mirabase:team-assign for each other worktree, with --…",
       "model-routing": "r memories with its own models (what moves).",
       "api-gateway": "r memories with its own models (what moves).",
       "memory-context": "Mirabase is an open-source context system for AI agents: everything you need to give your agents better context.",
       "skills-plugins": "",
-      "agent-runtime": "from them cites the file version and sentence it came from and follows the file when it changes.",
+      "agent-runtime": "t, Python and Go SDKs, each with its own permissions.",
       "mcp-support": "ns versioned files, searchable knowledge and long-term memory into one cited context pack per task, within a token budget, coherent across your agent network.",
       "self-hosted": "sor and any other MCP client share a Space, and applications reach it through the REST API or the TypeScript, Python and Go SDKs, each with its own permissions.",
       "notifications": "GET /llms.txt), the MCP server (/mcp, with toolsets and a smaller surface at /mcp/lean), skills stored in a Space, the Claude Code plugin (mirabase/skills, set up in docs/mcp.md), the change feed and webhooks, model pro…",
       "cross-agent-support": "Mentions Claude Code, Codex, Cursor, Gemini CLI"
     },
     "capability_hits": {
+      "multi-agent-orchestration": 1,
       "parallel-execution": 1,
       "worktree-isolation": 1,
       "model-routing": 1,
       "api-gateway": 1,
-      "memory-context": 8,
+      "memory-context": 9,
       "skills-plugins": 2,
-      "agent-runtime": 4,
-      "mcp-support": 45,
-      "self-hosted": 26,
+      "agent-runtime": 5,
+      "mcp-support": 52,
+      "self-hosted": 27,
       "notifications": 2,
       "cross-agent-support": 5
     },
@@ -173,11 +176,12 @@
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
-      "score": 1,
+      "score": 2,
       "signals": [
+        "bullet list of external links",
         "link-directory table of contents"
       ],
-      "external_link_ratio": 0.558
+      "external_link_ratio": 0.641
     },
     "highlights": [
       "Docker Engine 20.10 or later with Compose 2.24 or later (Docker Desktop, OrbStack or Colima on macOS; docker-ce with docker-compose-plugin on Linux), with 6 GiB of memory and 12 GB of free…",
@@ -194,17 +198,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:23+00:00",
+  "fetched_at": "2026-12-26T11:00:46+00:00",
   "categories": [
+    "gateways",
     "isolation-parallelism",
-    "memory-sessions",
-    "self-hosting-gateways"
+    "parallelism"
   ],
-  "primary_category": "self-hosting-gateways",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (11/11).",
-    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (11/11)。",
+    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (12/12).",
+    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (12/12)。",
     "superseded_by": "affaan-m/ECC",
     "challenger": "",
     "supersede": {
@@ -223,20 +227,21 @@
         "mcp-support",
         "memory-context",
         "model-routing",
+        "multi-agent-orchestration",
         "notifications",
         "parallel-execution",
         "self-hosted",
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 207.219,
-      "momentum_ratio": 6.982,
+      "star_ratio": 195.171,
+      "momentum_ratio": 7.352,
       "setup_delta": 0,
       "dominance": 1.0,
       "reasons": [
-        "covers 100% of capabilities (11/11)",
-        "207.22x the stars (328,442 vs 1,585)",
-        "6.98x the star velocity (614.8/day vs 88.1/day)",
+        "covers 100% of capabilities (12/12)",
+        "195.17x the stars (329,253 vs 1,687)",
+        "7.35x the star velocity (652.8/day vs 88.8/day)",
         "no harder to set up (57 vs 57 friction)"
       ],
       "reasons_zh": [],
@@ -248,6 +253,7 @@
           "mcp-support",
           "memory-context",
           "model-routing",
+          "multi-agent-orchestration",
           "notifications",
           "parallel-execution",
           "self-hosted",

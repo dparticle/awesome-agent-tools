@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 646,
-  "days_since_push": 102,
+  "age_days": 647,
+  "days_since_push": 103,
   "health_score": 41,
   "health_components": {
     "popularity": 54.2,
@@ -133,27 +133,27 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:46+00:00",
+  "fetched_at": "2026-12-26T11:01:08+00:00",
   "categories": [
     "desktop-ui",
     "failover",
-    "parallelism"
+    "memory-sessions"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "memory-sessions",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by icodehq/icode-dive: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 icodehq/icode-dive 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "icodehq/icode-dive",
+    "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "sickn33/agentic-awesome-skills",
     "challenger": "",
     "supersede": {
       "incumbent": "appautomaton/latex-arxiv-skill",
-      "challenger": "icodehq/icode-dive",
+      "challenger": "sickn33/agentic-awesome-skills",
       "incumbent_name": "appautomaton/latex-arxiv-SKILL",
-      "challenger_name": "icodehq/icode-dive",
+      "challenger_name": "sickn33/agentic-awesome-skills",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "medium",
+      "confidence": "high",
       "coverage": 1.0,
       "covered": [
         "agent-runtime",
@@ -161,15 +161,15 @@
         "model-routing",
         "skills-plugins"
       ],
-      "star_ratio": 1.188,
-      "momentum_ratio": 19.5,
-      "setup_delta": 0,
-      "dominance": 0.789,
+      "star_ratio": 107.875,
+      "momentum_ratio": 977.5,
+      "setup_delta": -13,
+      "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "1.19x the stars (607 vs 511)",
-        "19.50x the star velocity (7.8/day vs 0.4/day)",
-        "no harder to set up (36 vs 36 friction)"
+        "107.87x the stars (55,124 vs 511)",
+        "977.50x the star velocity (391.0/day vs 0.4/day)",
+        "no harder to set up (23 vs 36 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -181,22 +181,25 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "auto-failover",
+          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
+          "memory-context",
+          "mobile-access",
           "model-routing",
           "multi-agent-orchestration",
           "notifications",
-          "session-persistence",
+          "security-isolation",
+          "self-hosted",
           "skills-plugins",
-          "voice-input",
-          "worktree-isolation"
+          "team-collaboration",
+          "usage-analytics"
         ],
         "incumbent_health": 41,
-        "challenger_health": 58,
+        "challenger_health": 93,
         "incumbent_setup_score": 36,
-        "challenger_setup_score": 36
+        "challenger_setup_score": 23
       }
     }
   }

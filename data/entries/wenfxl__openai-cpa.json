@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 277,
-  "days_since_push": 37,
+  "age_days": 278,
+  "days_since_push": 38,
   "health_score": 49,
   "health_components": {
     "popularity": 62.9,
@@ -33,7 +33,7 @@
     "stars_gained": 2,
     "days_span": 5,
     "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 5.04,
+    "lifetime_stars_per_day": 5.03,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -131,68 +131,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:26+00:00",
+  "fetched_at": "2026-12-26T11:00:49+00:00",
   "categories": [
+    "memory-sessions",
     "parallelism"
   ],
   "primary_category": "parallelism",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by kajisho5/ffmpeg-skill: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 kajisho5/ffmpeg-skill 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "kajisho5/ffmpeg-skill",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "wenfxl/openai-cpa",
-      "challenger": "kajisho5/ffmpeg-skill",
-      "incumbent_name": "wenfxl/openai-cpa",
-      "challenger_name": "kajisho5/ffmpeg-skill",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "multi-agent-orchestration",
-        "notifications",
-        "security-isolation",
-        "skills-plugins"
-      ],
-      "star_ratio": 13.384,
-      "momentum_ratio": 353.5,
-      "setup_delta": -7,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (4/4)",
-        "13.38x the stars (18,697 vs 1,397)",
-        "353.50x the star velocity (141.4/day vs 0.4/day)",
-        "no harder to set up (50 vs 57 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "multi-agent-orchestration",
-          "notifications",
-          "security-isolation",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "cross-agent-support",
-          "mcp-support",
-          "memory-context",
-          "multi-agent-orchestration",
-          "notifications",
-          "security-isolation",
-          "skills-plugins",
-          "voice-input"
-        ],
-        "incumbent_health": 49,
-        "challenger_health": 92,
-        "incumbent_setup_score": 57,
-        "challenger_setup_score": 50
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,585 |
-| Star velocity | 88.1/day (lifetime basis, 18d span) |
+| Stars | 1,687 |
+| Star velocity | 88.8/day (lifetime basis, 19d span) |
 | Health score | 74/100 |
 | Documentation | 81/100 |
 | Tier | ✅ Recommended |
@@ -21,12 +21,14 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-12-07 |
-| Last push | 2026-12-25 (0 days ago) |
-| Analyzed README | 95,051 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-26 (0 days ago) |
+| Analyzed README | 98,242 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (11/11).
+> ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (12/12).
 
 ## What it solves
+
+### Multi-agent orchestration
 
 ### Parallel execution
 
@@ -52,7 +54,7 @@
 
 ### Agent runtime
 
-> from them cites the file version and sentence it came from and follows the file when it changes.
+> t, Python and Go SDKs, each with its own permissions.
 
 ### MCP support
 
@@ -109,8 +111,8 @@ Score **81/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 64.0 |
-| momentum | 73.4 |
+| popularity | 64.5 |
+| momentum | 74.0 |
 | maintenance | 100.0 |
 | documentation | 81.0 |
 | accessibility | 43.0 |

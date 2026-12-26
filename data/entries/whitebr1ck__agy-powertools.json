@@ -6,9 +6,9 @@
   "url": "https://github.com/WhiteBr1ck/agy-powertools",
   "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
   "homepage": "",
-  "stars": 7390,
-  "forks": 429,
-  "open_issues": 26,
+  "stars": 7435,
+  "forks": 434,
+  "open_issues": 38,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -19,27 +19,27 @@
     "ui-enhancement"
   ],
   "created_at": "2026-11-16T21:35:31Z",
-  "updated_at": "2026-12-25T11:14:43Z",
-  "pushed_at": "2026-12-25T10:50:47Z",
+  "updated_at": "2026-12-26T10:55:22Z",
+  "pushed_at": "2026-12-25T12:05:33Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 38,
+  "age_days": 39,
   "days_since_push": 0,
-  "health_score": 76,
+  "health_score": 74,
   "health_components": {
     "popularity": 77.4,
-    "momentum": 68.7,
+    "momentum": 63.0,
     "maintenance": 100.0,
     "documentation": 58.0,
     "accessibility": 70.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 412,
+    "stars_gained": 378,
     "days_span": 5,
-    "stars_per_day": 82.4,
-    "lifetime_stars_per_day": 194.47,
+    "stars_per_day": 75.6,
+    "lifetime_stars_per_day": 190.64,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -170,7 +170,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:32:46+00:00",
+  "fetched_at": "2026-12-26T11:00:16+00:00",
   "categories": [
     "billing",
     "billing-2",

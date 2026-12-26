@@ -6,7 +6,7 @@
   "url": "https://github.com/newsnowlabs/dockside",
   "description": "Create dev containers that mirror your prod environment and sandbox your Claude/Codex CLIs. Develop with VS Code/Jet Brains, via SSH with e.g. Vim or VS Code in your browser. Unlimited staging for co-workers and clients. Dockside is an open source 'Codespaces' that runs on local machine, on prem, or in cloud",
   "homepage": "https://dockside.io/",
-  "stars": 324,
+  "stars": 325,
   "forks": 28,
   "open_issues": 17,
   "language": "Python",
@@ -22,26 +22,26 @@
     "web-ide"
   ],
   "created_at": "2021-09-12T13:23:51Z",
-  "updated_at": "2026-11-29T16:51:02Z",
+  "updated_at": "2026-12-25T20:41:34Z",
   "pushed_at": "2026-12-11T18:13:32Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1929,
-  "days_since_push": 13,
+  "age_days": 1930,
+  "days_since_push": 14,
   "health_score": 47,
   "health_components": {
     "popularity": 50.2,
-    "momentum": 0.0,
+    "momentum": 0.2,
     "maintenance": 92.0,
     "documentation": 62.0,
     "accessibility": 35.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.0,
+    "stars_per_day": 0.2,
     "lifetime_stars_per_day": 0.17,
     "basis": "history",
     "is_fast_riser": false
@@ -148,79 +148,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:59+00:00",
+  "fetched_at": "2026-12-26T11:01:19+00:00",
   "categories": [
     "isolation-parallelism",
-    "mobile",
-    "self-hosting-gateways"
+    "security"
   ],
-  "primary_category": "mobile",
+  "primary_category": "isolation-parallelism",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by greenfield-inc/Pane: covers 100% of capabilities (7/7).",
-    "note_zh": "已被 greenfield-inc/Pane 取代：covers 100% of capabilities (7/7)。",
-    "superseded_by": "greenfield-inc/Pane",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "newsnowlabs/dockside",
-      "challenger": "greenfield-inc/pane",
-      "incumbent_name": "newsnowlabs/dockside",
-      "challenger_name": "greenfield-inc/Pane",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "parallel-execution",
-        "remote-control",
-        "self-hosted",
-        "team-collaboration",
-        "worktree-isolation"
-      ],
-      "star_ratio": 2.33,
-      "momentum_ratio": 48.0,
-      "setup_delta": -36,
-      "dominance": 0.943,
-      "reasons": [
-        "covers 100% of capabilities (7/7)",
-        "2.33x the stars (755 vs 324)",
-        "48.00x the star velocity (2.4/day vs 0.0/day)",
-        "no harder to set up (29 vs 65 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "parallel-execution",
-          "remote-control",
-          "self-hosted",
-          "team-collaboration",
-          "worktree-isolation"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "parallel-execution",
-          "remote-control",
-          "self-hosted",
-          "team-collaboration",
-          "voice-input",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 47,
-        "challenger_health": 56,
-        "incumbent_setup_score": 65,
-        "challenger_setup_score": 29
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

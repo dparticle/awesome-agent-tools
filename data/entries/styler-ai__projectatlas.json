@@ -29,8 +29,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 357,
-  "days_since_push": 1,
+  "age_days": 358,
+  "days_since_push": 2,
   "health_score": 55,
   "health_components": {
     "popularity": 54.3,
@@ -134,9 +134,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:46+00:00",
+  "fetched_at": "2026-12-26T11:01:07+00:00",
   "categories": [
     "isolation-parallelism",
+    "memory-sessions",
     "parallelism"
   ],
   "primary_category": "isolation-parallelism",

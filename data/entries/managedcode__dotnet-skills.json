@@ -8,7 +8,7 @@
   "homepage": "https://skills.managed-code.com",
   "stars": 537,
   "forks": 40,
-  "open_issues": 0,
+  "open_issues": 1,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -26,21 +26,21 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 285,
+  "age_days": 286,
   "days_since_push": 2,
   "health_score": 56,
   "health_components": {
     "popularity": 54.6,
-    "momentum": 0.3,
+    "momentum": 0.2,
     "maintenance": 100.0,
     "documentation": 64.0,
     "accessibility": 90.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.4,
+    "stars_per_day": 0.2,
     "lifetime_stars_per_day": 1.88,
     "basis": "history",
     "is_fast_riser": false
@@ -133,12 +133,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:45+00:00",
+  "fetched_at": "2026-12-26T11:01:06+00:00",
   "categories": [
     "failover",
+    "memory-sessions",
     "parallelism"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "memory-sessions",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by data-goblin/power-bi-agentic-development: covers 100% of capabilities (6/6).",
@@ -162,14 +163,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 2.13,
-      "momentum_ratio": 4.0,
+      "star_ratio": 2.128,
+      "momentum_ratio": 5.0,
       "setup_delta": 12,
-      "dominance": 0.834,
+      "dominance": 0.862,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "2.13x the stars (1,144 vs 537)",
-        "4.00x the star velocity (1.6/day vs 0.4/day)",
+        "2.13x the stars (1,143 vs 537)",
+        "5.00x the star velocity (1.0/day vs 0.2/day)",
         "slightly heavier setup (+12 friction, within tolerance)"
       ],
       "reasons_zh": [],

@@ -39,12 +39,12 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 25,
-  "days_since_push": 23,
+  "age_days": 26,
+  "days_since_push": 24,
   "health_score": 53,
   "health_components": {
     "popularity": 53.3,
-    "momentum": 15.3,
+    "momentum": 14.7,
     "maintenance": 92.0,
     "documentation": 57.0,
     "accessibility": 55.0
@@ -52,9 +52,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 460,
-    "days_span": 25,
-    "stars_per_day": 18.4,
-    "lifetime_stars_per_day": 18.4,
+    "days_span": 26,
+    "stars_per_day": 17.69,
+    "lifetime_stars_per_day": 17.69,
     "basis": "lifetime",
     "is_fast_riser": true
   },
@@ -157,10 +157,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:50+00:00",
+  "fetched_at": "2026-12-26T11:01:10+00:00",
   "categories": [
     "billing",
-    "self-hosting-gateways"
+    "gateways"
   ],
   "primary_category": "billing",
   "lifecycle": {

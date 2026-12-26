@@ -7,8 +7,8 @@
   "description": "Save 94% on AI coding tokens. Index your codebase, agents search instead of reading files. Works with Claude Code, Codex, Copilot, Cursor, Gemini CLI. Local MCP server, free, open source.",
   "homepage": "https://elara-labs.github.io/code-context-engine/",
   "stars": 476,
-  "forks": 68,
-  "open_issues": 24,
+  "forks": 69,
+  "open_issues": 25,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -36,7 +36,7 @@
   "is_fork": false,
   "default_branch": "main",
   "age_days": 242,
-  "days_since_push": 123,
+  "days_since_push": 124,
   "health_score": 47,
   "health_components": {
     "popularity": 53.6,
@@ -159,11 +159,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:49+00:00",
+  "fetched_at": "2026-12-26T11:01:10+00:00",
   "categories": [
-    "memory-sessions"
+    "sessions"
   ],
-  "primary_category": "memory-sessions",
+  "primary_category": "sessions",
   "lifecycle": {
     "state": "active",
     "note_en": "",

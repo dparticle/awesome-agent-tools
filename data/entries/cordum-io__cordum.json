@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 347,
-  "days_since_push": 2,
+  "age_days": 348,
+  "days_since_push": 3,
   "health_score": 52,
   "health_components": {
     "popularity": 54.0,
@@ -168,11 +168,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:47+00:00",
+  "fetched_at": "2026-12-26T11:01:08+00:00",
   "categories": [
-    "self-hosting-gateways"
+    "gateways",
+    "isolation-parallelism",
+    "security"
   ],
-  "primary_category": "self-hosting-gateways",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -13,16 +13,16 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 352 |
-| Star velocity | 0.0/day (history basis, 8d span) |
+| Star velocity | 0.0/day (history basis, 9d span) |
 | Health score | 56/100 |
-| Documentation | 59/100 |
+| Documentation | 58/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2025-08-01 |
-| Last push | 2026-12-25 (0 days ago) |
-| Analyzed README | 19,438 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-26 (0 days ago) |
+| Analyzed README | 15,971 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -36,7 +36,7 @@
 
 ### Workspace isolation
 
-> den and agent launch line removed.
+> n and agent launch line removed.
 
 ### Skills & plugins
 
@@ -77,7 +77,7 @@
 
 ## Documentation quality
 
-Score **59/100**, based on these detected signals:
+Score **58/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -97,7 +97,7 @@ Score **59/100**, based on these detected signals:
 | popularity | 50.9 |
 | momentum | 0.0 |
 | maintenance | 100.0 |
-| documentation | 59.0 |
+| documentation | 58.0 |
 | accessibility | 100.0 |
 
 ---

@@ -39,22 +39,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "develop",
-  "age_days": 210,
-  "days_since_push": 1,
+  "age_days": 211,
+  "days_since_push": 2,
   "health_score": 53,
   "health_components": {
     "popularity": 50.8,
-    "momentum": 1.0,
+    "momentum": 0.7,
     "maintenance": 100.0,
     "documentation": 62.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 6,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 1.2,
-    "lifetime_stars_per_day": 1.65,
+    "stars_per_day": 0.8,
+    "lifetime_stars_per_day": 1.64,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -160,23 +160,23 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:57+00:00",
+  "fetched_at": "2026-12-26T11:01:17+00:00",
   "categories": [
-    "memory-sessions",
-    "self-hosting-gateways"
+    "gateways",
+    "sessions"
   ],
-  "primary_category": "self-hosting-gateways",
+  "primary_category": "sessions",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (6/6).",
-    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (6/6)。",
-    "superseded_by": "cheaper-inference/OmniRoute",
+    "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (6/6).",
+    "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (6/6)。",
+    "superseded_by": "rohitg00/agentmemory",
     "challenger": "",
     "supersede": {
       "incumbent": "codecoradev/uteke",
-      "challenger": "cheaper-inference/omniroute",
+      "challenger": "rohitg00/agentmemory",
       "incumbent_name": "codecoradev/uteke",
-      "challenger_name": "cheaper-inference/OmniRoute",
+      "challenger_name": "rohitg00/agentmemory",
       "kind": "supersede",
       "source": "auto",
       "confidence": "medium",
@@ -189,15 +189,15 @@
         "multi-agent-orchestration",
         "self-hosted"
       ],
-      "star_ratio": 277.412,
-      "momentum_ratio": 188.0,
-      "setup_delta": 2,
-      "dominance": 0.99,
+      "star_ratio": 89.695,
+      "momentum_ratio": 21.5,
+      "setup_delta": 11,
+      "dominance": 0.945,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "277.41x the stars (96,262 vs 347)",
-        "188.00x the star velocity (225.6/day vs 1.2/day)",
-        "slightly heavier setup (+2 friction, within tolerance)"
+        "89.69x the stars (31,124 vs 347)",
+        "21.50x the star velocity (17.2/day vs 0.8/day)",
+        "slightly heavier setup (+11 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -212,27 +212,25 @@
         "challenger_capabilities": [
           "agent-runtime",
           "api-gateway",
-          "auto-failover",
           "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
-          "mobile-access",
           "model-routing",
           "multi-agent-orchestration",
           "notifications",
           "quota-management",
           "security-isolation",
           "self-hosted",
+          "session-persistence",
           "skills-plugins",
-          "usage-analytics",
-          "worktree-isolation"
+          "team-collaboration"
         ],
         "incumbent_health": 53,
-        "challenger_health": 94,
+        "challenger_health": 67,
         "incumbent_setup_score": 30,
-        "challenger_setup_score": 32
+        "challenger_setup_score": 41
       }
     }
   }

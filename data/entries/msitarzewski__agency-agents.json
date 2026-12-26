@@ -6,19 +6,19 @@
   "url": "https://github.com/msitarzewski/agency-agents",
   "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
   "homepage": "",
-  "stars": 177955,
-  "forks": 29102,
-  "open_issues": 299,
+  "stars": 178161,
+  "forks": 29155,
+  "open_issues": 298,
   "language": "Shell",
   "license": "MIT",
   "topics": [],
   "created_at": "2025-10-13T12:12:29Z",
-  "updated_at": "2026-12-25T11:25:29Z",
-  "pushed_at": "2026-12-25T08:06:31Z",
+  "updated_at": "2026-12-26T10:53:08Z",
+  "pushed_at": "2026-12-26T10:54:43Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 437,
+  "age_days": 438,
   "days_since_push": 0,
   "health_score": 98,
   "health_components": {
@@ -30,16 +30,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 972,
+    "stars_gained": 1044,
     "days_span": 5,
-    "stars_per_day": 194.4,
-    "lifetime_stars_per_day": 407.22,
+    "stars_per_day": 208.8,
+    "lifetime_stars_per_day": 406.76,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "msitarzewski/agency-agents",
-    "readme_chars": 85541,
+    "readme_chars": 87207,
     "capabilities": [
       "multi-account-switching",
       "auto-failover",
@@ -89,7 +89,7 @@
       "mcp-support": 1,
       "security-isolation": 1,
       "team-collaboration": 1,
-      "gui-desktop": 2,
+      "gui-desktop": 3,
       "notifications": 1,
       "voice-input": 1,
       "cross-agent-support": 8
@@ -180,11 +180,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:32:52+00:00",
+  "fetched_at": "2026-12-26T11:00:22+00:00",
   "categories": [
-    "memory-sessions",
+    "gateways",
     "mobile",
-    "self-hosting-gateways"
+    "parallelism"
   ],
   "primary_category": "mobile",
   "lifecycle": {

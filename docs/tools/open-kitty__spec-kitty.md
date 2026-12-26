@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,796 |
+| Stars | 1,797 |
 | Star velocity | 1.2/day (history basis, 5d span) |
 | Health score | 58/100 |
 | Documentation | 61/100 |
@@ -21,12 +21,14 @@
 | License | MIT |
 | Language | Python |
 | Created | 2025-10-09 |
-| Last push | 2026-12-25 (0 days ago) |
-| Analyzed README | 14,093 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-26 (0 days ago) |
+| Analyzed README | 13,899 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-agent orchestration
+
+> - Getting Started - Your First Mission - CLI Command Reference - Slash Commands - Supported Agents - Install and Upgrade Deeper topics: - Spec-Driven Development - Mission System - Git Worktrees - Multi-Agent Orchestrat…
 
 ### Parallel execution
 

@@ -6,9 +6,9 @@
   "url": "https://github.com/pierridotite/mobile-agent-testers",
   "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
   "homepage": "https://pierridotite.github.io/explore-compile-replay/",
-  "stars": 5380,
-  "forks": 652,
-  "open_issues": 12,
+  "stars": 5438,
+  "forks": 658,
+  "open_issues": 13,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -34,27 +34,27 @@
     "ui-testing"
   ],
   "created_at": "2026-11-16T19:11:44Z",
-  "updated_at": "2026-12-25T10:17:32Z",
-  "pushed_at": "2026-12-25T09:04:53Z",
+  "updated_at": "2026-12-26T10:36:30Z",
+  "pushed_at": "2026-12-25T18:05:15Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 38,
+  "age_days": 39,
   "days_since_push": 0,
   "health_score": 74,
   "health_components": {
-    "popularity": 74.6,
-    "momentum": 53.3,
+    "popularity": 74.7,
+    "momentum": 52.2,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 70.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 320,
+    "stars_gained": 313,
     "days_span": 5,
-    "stars_per_day": 64.0,
-    "lifetime_stars_per_day": 141.58,
+    "stars_per_day": 62.6,
+    "lifetime_stars_per_day": 139.44,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -138,11 +138,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:32:48+00:00",
+  "fetched_at": "2026-12-26T11:00:18+00:00",
   "categories": [
-    "self-hosting-gateways"
+    "gateways"
   ],
-  "primary_category": "self-hosting-gateways",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "active",
     "note_en": "",

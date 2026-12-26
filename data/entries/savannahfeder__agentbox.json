@@ -7,7 +7,7 @@
   "description": "A desktop GUI for running dozens of Claude Code and Codex agents in parallel, each in its own git worktree. Answer them like email, or use the board view. Free, open source, on the plan you already pay for.",
   "homepage": "https://agentbox.ac",
   "stars": 503,
-  "forks": 53,
+  "forks": 52,
   "open_issues": 22,
   "language": "TypeScript",
   "license": "GPL-3.0",
@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 88,
-  "days_since_push": 16,
+  "age_days": 89,
+  "days_since_push": 17,
   "health_score": 48,
   "health_components": {
     "popularity": 54.0,
@@ -54,7 +54,7 @@
     "stars_gained": 2,
     "days_span": 5,
     "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 5.72,
+    "lifetime_stars_per_day": 5.65,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -158,7 +158,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:47+00:00",
+  "fetched_at": "2026-12-26T11:01:08+00:00",
   "categories": [
     "desktop-ui",
     "isolation-parallelism",
@@ -190,14 +190,14 @@
         "remote-control",
         "worktree-isolation"
       ],
-      "star_ratio": 57.406,
-      "momentum_ratio": 199.5,
+      "star_ratio": 57.541,
+      "momentum_ratio": 197.5,
       "setup_delta": -3,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "57.41x the stars (28,875 vs 503)",
-        "199.50x the star velocity (79.8/day vs 0.4/day)",
+        "57.54x the stars (28,943 vs 503)",
+        "197.50x the star velocity (79.0/day vs 0.4/day)",
         "no harder to set up (24 vs 27 friction)"
       ],
       "reasons_zh": [],

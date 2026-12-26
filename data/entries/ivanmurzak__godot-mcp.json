@@ -6,7 +6,7 @@
   "url": "https://github.com/IvanMurzak/Godot-MCP",
   "description": "Godot-MCP — Model Context Protocol (MCP) integration for the Godot Engine. AI tools for the Godot Editor in C#, with cloud connection to ai-game.dev. Apache-2.0.",
   "homepage": "https://ai-game.dev",
-  "stars": 464,
+  "stars": 466,
   "forks": 42,
   "open_issues": 8,
   "language": "C#",
@@ -34,19 +34,19 @@
     "openai"
   ],
   "created_at": "2026-06-04T05:09:26Z",
-  "updated_at": "2026-12-25T10:41:13Z",
-  "pushed_at": "2026-12-24T02:34:24Z",
+  "updated_at": "2026-12-26T09:13:12Z",
+  "pushed_at": "2026-12-26T10:22:54Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 204,
-  "days_since_push": 1,
+  "age_days": 205,
+  "days_since_push": 0,
   "health_score": 53,
   "health_components": {
-    "popularity": 53.3,
+    "popularity": 53.4,
     "momentum": 2.0,
     "maintenance": 100.0,
-    "documentation": 65.0,
+    "documentation": 64.0,
     "accessibility": 63.0
   },
   "tier": "notable",
@@ -60,7 +60,7 @@
   },
   "analysis": {
     "full_name": "IvanMurzak/Godot-MCP",
-    "readme_chars": 22510,
+    "readme_chars": 22465,
     "capabilities": [
       "skills-plugins",
       "mcp-support",
@@ -75,7 +75,7 @@
     },
     "capability_hits": {
       "skills-plugins": 1,
-      "mcp-support": 20,
+      "mcp-support": 21,
       "self-hosted": 1,
       "cross-agent-support": 7
     },
@@ -104,7 +104,7 @@
       "note_en": "Some setup. install via global npm install; needs npm install/build; configure config.json/yaml/toml, sign-in required",
       "note_zh": "需要一些配置。可通过 global npm install 安装；需要 npm install/build；需配置 config.json/yaml/toml、sign-in required"
     },
-    "doc_score": 65,
+    "doc_score": 64,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -134,7 +134,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.333
+      "external_link_ratio": 1.335
     },
     "highlights": [
       "Release gate: a release is cut only after the .NET tests, the CLI tests and the Godot 4.3–4.8 editor tests pass.",
@@ -150,16 +150,68 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:50+00:00",
+  "fetched_at": "2026-12-26T11:01:10+00:00",
   "categories": [
-    "memory-sessions"
+    "gateways"
   ],
-  "primary_category": "memory-sessions",
+  "primary_category": "gateways",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by nexu-io/open-design: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 nexu-io/open-design 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "nexu-io/open-design",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "ivanmurzak/godot-mcp",
+      "challenger": "nexu-io/open-design",
+      "incumbent_name": "IvanMurzak/Godot-MCP",
+      "challenger_name": "nexu-io/open-design",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "cross-agent-support",
+        "mcp-support",
+        "self-hosted",
+        "skills-plugins"
+      ],
+      "star_ratio": 243.738,
+      "momentum_ratio": 50.5,
+      "setup_delta": -8,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "243.74x the stars (113,582 vs 466)",
+        "50.50x the star velocity (121.2/day vs 2.4/day)",
+        "no harder to set up (29 vs 37 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "cross-agent-support",
+          "mcp-support",
+          "self-hosted",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "mobile-access",
+          "model-routing",
+          "quota-distribution",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins"
+        ],
+        "incumbent_health": 53,
+        "challenger_health": 95,
+        "incumbent_setup_score": 37,
+        "challenger_setup_score": 29
+      }
+    }
   }
 }

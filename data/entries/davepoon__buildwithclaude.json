@@ -6,9 +6,9 @@
   "url": "https://github.com/davepoon/buildwithclaude",
   "description": "A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to extend Claude Code, Claude Desktop, Agent SDK and OpenClaw",
   "homepage": "https://www.buildwithclaude.com",
-  "stars": 3899,
-  "forks": 966,
-  "open_issues": 22,
+  "stars": 3901,
+  "forks": 974,
+  "open_issues": 34,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -26,27 +26,27 @@
     "subagents"
   ],
   "created_at": "2025-07-25T02:26:45Z",
-  "updated_at": "2026-12-25T07:18:18Z",
+  "updated_at": "2026-12-25T21:12:47Z",
   "pushed_at": "2026-12-24T23:48:32Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 518,
-  "days_since_push": 0,
+  "age_days": 519,
+  "days_since_push": 1,
   "health_score": 57,
   "health_components": {
     "popularity": 71.8,
-    "momentum": 3.8,
+    "momentum": 3.7,
     "maintenance": 100.0,
     "documentation": 63.0,
     "accessibility": 50.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 23,
+    "stars_gained": 22,
     "days_span": 5,
-    "stars_per_day": 4.6,
-    "lifetime_stars_per_day": 7.53,
+    "stars_per_day": 4.4,
+    "lifetime_stars_per_day": 7.52,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -136,11 +136,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:15+00:00",
+  "fetched_at": "2026-12-26T11:00:40+00:00",
   "categories": [
+    "memory-sessions",
     "parallelism"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "memory-sessions",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).",
@@ -163,14 +164,14 @@
         "notifications",
         "skills-plugins"
       ],
-      "star_ratio": 14.106,
-      "momentum_ratio": 113.696,
+      "star_ratio": 14.131,
+      "momentum_ratio": 88.864,
       "setup_delta": -27,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "14.11x the stars (54,998 vs 3,899)",
-        "113.70x the star velocity (523.0/day vs 4.6/day)",
+        "14.13x the stars (55,124 vs 3,901)",
+        "88.86x the star velocity (391.0/day vs 4.4/day)",
         "no harder to set up (23 vs 50 friction)"
       ],
       "reasons_zh": [],

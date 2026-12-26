@@ -13,22 +13,20 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 746 |
-| Star velocity | 0.8/day (history basis, 5d span) |
-| Health score | 56/100 |
+| Star velocity | 0.6/day (history basis, 5d span) |
+| Health score | 55/100 |
 | Documentation | 53/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Go |
 | Created | 2026-07-15 |
-| Last push | 2026-12-25 (0 days ago) |
-| Analyzed README | 18,635 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-26 (0 days ago) |
+| Analyzed README | 18,779 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-account switching
-
-> is advisory and blocks nothing.
 
 ### Multi-agent orchestration
 
@@ -48,8 +46,6 @@
 
 ### Notifications
 
-> art a session on an empty context: same name, group, directory and tool, fresh conversation
-
 ### Cross-agent support
 
 > Mentions Claude Code, Codex, Copilot, Cursor
@@ -61,11 +57,11 @@
 - **Non-programmer friendly:** no
 - **Quickest install:** `brew install agent-manager                         # Homebrew (macOS / Linux)`
 
-**Signals that make it easy:** Homebrew install, scoop install, go install, curl | sh installer, PowerShell irm | iex installer
+**Signals that make it easy:** Homebrew install, winget install, scoop install, go install, curl | sh installer, PowerShell irm | iex installer
 
 **Configuration required:** environment variables, sign-in required
 
-*Turnkey. install via Homebrew install, scoop install; configure environment variables, sign-in required*
+*Turnkey. install via Homebrew install, winget install; configure environment variables, sign-in required*
 
 ## Documentation quality
 
@@ -85,7 +81,7 @@ Score **53/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 57.5 |
-| momentum | 0.7 |
+| momentum | 0.5 |
 | maintenance | 100.0 |
 | documentation | 53.0 |
 | accessibility | 90.0 |

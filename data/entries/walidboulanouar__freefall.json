@@ -6,9 +6,9 @@
   "url": "https://github.com/walidboulanouar/freefall",
   "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
   "homepage": "freefall.run",
-  "stars": 43230,
-  "forks": 7201,
-  "open_issues": 2523,
+  "stars": 44002,
+  "forks": 7304,
+  "open_issues": 2654,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -32,33 +32,33 @@
     "windows"
   ],
   "created_at": "2026-12-15T00:03:35Z",
-  "updated_at": "2026-12-25T11:31:22Z",
-  "pushed_at": "2026-12-25T11:16:53Z",
+  "updated_at": "2026-12-26T10:58:06Z",
+  "pushed_at": "2026-12-26T10:51:10Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 10,
+  "age_days": 11,
   "days_since_push": 0,
-  "health_score": 87,
+  "health_score": 88,
   "health_components": {
-    "popularity": 92.7,
+    "popularity": 92.9,
     "momentum": 100.0,
     "maintenance": 100.0,
-    "documentation": 61.0,
+    "documentation": 69.0,
     "accessibility": 61.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 8403,
+    "stars_gained": 6518,
     "days_span": 5,
-    "stars_per_day": 1680.6,
-    "lifetime_stars_per_day": 4323.0,
+    "stars_per_day": 1303.6,
+    "lifetime_stars_per_day": 4000.18,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "walidboulanouar/freefall",
-    "readme_chars": 55969,
+    "readme_chars": 60521,
     "capabilities": [
       "auto-failover",
       "model-routing",
@@ -91,7 +91,7 @@
       "agent-runtime": 1,
       "mcp-support": 12,
       "self-hosted": 1,
-      "gui-desktop": 7,
+      "gui-desktop": 8,
       "voice-input": 5,
       "cross-agent-support": 3
     },
@@ -128,10 +128,11 @@
       "note_en": "Some setup. install via pip install, curl | sh installer; needs git clone (build from source), cmake build; configure environment variables, API key configuration; one-click setup",
       "note_zh": "需要一些配置。可通过 pip install、curl | sh installer 安装；需要 git clone (build from source)、cmake build；需配置 environment variables、API key configuration；one-click setup"
     },
-    "doc_score": 61,
+    "doc_score": 69,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
+      "has a quick-start section",
       "documents installation",
       "documents configuration",
       "has troubleshooting/FAQ",
@@ -155,7 +156,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.286
+      "external_link_ratio": 0.297
     },
     "highlights": [
       "MCP stays local. HTTP binds to 127.0.0.1 and requires a bearer token. Anyone with the token can use the same brain and see screen images. Share it only with trusted clients.",
@@ -172,10 +173,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:32:33+00:00",
+  "fetched_at": "2026-12-26T11:00:06+00:00",
   "categories": [
     "desktop-ui",
-    "failover",
+    "gateways",
     "mobile"
   ],
   "primary_category": "mobile",

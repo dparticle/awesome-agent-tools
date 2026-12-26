@@ -12,16 +12,16 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 355 |
-| Star velocity | 50.7/day (lifetime basis, 7d span) |
-| Health score | 64/100 |
+| Stars | 354 |
+| Star velocity | 44.2/day (lifetime basis, 8d span) |
+| Health score | 63/100 |
 | Documentation | 51/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | AGPL-3.0 |
 | Language | Rust |
 | Created | 2026-12-17 |
-| Last push | 2026-12-25 (0 days ago) |
+| Last push | 2026-12-26 (0 days ago) |
 | Analyzed README | 10,572 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -92,7 +92,7 @@ Score **51/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 51.0 |
-| momentum | 42.3 |
+| momentum | 36.9 |
 | maintenance | 100.0 |
 | documentation | 51.0 |
 | accessibility | 97.0 |

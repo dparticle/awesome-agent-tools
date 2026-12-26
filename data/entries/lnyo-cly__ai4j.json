@@ -34,12 +34,12 @@
   ],
   "created_at": "2024-08-17T08:59:56Z",
   "updated_at": "2026-12-17T13:41:30Z",
-  "pushed_at": "2026-12-24T01:15:11Z",
+  "pushed_at": "2026-12-26T10:23:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 860,
-  "days_since_push": 1,
+  "age_days": 861,
+  "days_since_push": 0,
   "health_score": 52,
   "health_components": {
     "popularity": 52.9,
@@ -156,13 +156,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:51+00:00",
+  "fetched_at": "2026-12-26T11:01:12+00:00",
   "categories": [
     "desktop-ui",
     "memory-sessions",
-    "parallelism"
+    "sessions"
   ],
-  "primary_category": "memory-sessions",
+  "primary_category": "sessions",
   "lifecycle": {
     "state": "active",
     "note_en": "",

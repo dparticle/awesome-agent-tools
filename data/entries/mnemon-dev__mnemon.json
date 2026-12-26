@@ -36,21 +36,21 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 308,
-  "days_since_push": 4,
+  "age_days": 309,
+  "days_since_push": 5,
   "health_score": 51,
   "health_components": {
     "popularity": 58.1,
-    "momentum": 1.0,
+    "momentum": 0.7,
     "maintenance": 100.0,
     "documentation": 65.0,
     "accessibility": 36.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 6,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 1.2,
+    "stars_per_day": 0.8,
     "lifetime_stars_per_day": 2.61,
     "basis": "history",
     "is_fast_riser": false
@@ -153,7 +153,7 @@
       "1.x compatibility — supported interfaces and changes from 0.2.17",
       "Runtime-native integration — runtime-specific SKILL.md, shared guide.md, and supported hooks or extensions",
       "Built-in deduplication — remember and import skip exact content repeats and preserve distinct facts; similarity suggestions guide review",
-      "Retention lifecycle — importance decay, access-count boosting, and garbage collection"
+      "LLM-supervised — the host LLM decides what to remember, update, and forget; no embedded LLM, no API keys"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -164,24 +164,24 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:37+00:00",
+  "fetched_at": "2026-12-26T11:00:59+00:00",
   "categories": [
+    "gateways",
     "memory-sessions",
-    "parallelism",
-    "self-hosting-gateways"
+    "sessions"
   ],
-  "primary_category": "self-hosting-gateways",
+  "primary_category": "sessions",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (8/8).",
-    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (8/8)。",
-    "superseded_by": "affaan-m/ECC",
+    "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (8/8).",
+    "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (8/8)。",
+    "superseded_by": "rohitg00/agentmemory",
     "challenger": "",
     "supersede": {
       "incumbent": "mnemon-dev/mnemon",
-      "challenger": "affaan-m/ecc",
+      "challenger": "rohitg00/agentmemory",
       "incumbent_name": "mnemon-dev/mnemon",
-      "challenger_name": "affaan-m/ECC",
+      "challenger_name": "rohitg00/agentmemory",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -196,15 +196,15 @@
         "self-hosted",
         "skills-plugins"
       ],
-      "star_ratio": 408.002,
-      "momentum_ratio": 512.333,
-      "setup_delta": -7,
+      "star_ratio": 38.663,
+      "momentum_ratio": 21.5,
+      "setup_delta": -23,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "408.00x the stars (328,442 vs 805)",
-        "512.33x the star velocity (614.8/day vs 1.2/day)",
-        "no harder to set up (57 vs 64 friction)"
+        "38.66x the stars (31,124 vs 805)",
+        "21.50x the star velocity (17.2/day vs 0.8/day)",
+        "no harder to set up (41 vs 64 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -221,7 +221,7 @@
         "challenger_capabilities": [
           "agent-runtime",
           "api-gateway",
-          "auto-failover",
+          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
@@ -229,17 +229,17 @@
           "model-routing",
           "multi-agent-orchestration",
           "notifications",
-          "parallel-execution",
+          "quota-management",
           "security-isolation",
           "self-hosted",
           "session-persistence",
           "skills-plugins",
-          "worktree-isolation"
+          "team-collaboration"
         ],
         "incumbent_health": 51,
-        "challenger_health": 89,
+        "challenger_health": 67,
         "incumbent_setup_score": 64,
-        "challenger_setup_score": 57
+        "challenger_setup_score": 41
       }
     }
   }

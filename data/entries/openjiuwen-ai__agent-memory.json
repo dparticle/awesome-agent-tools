@@ -6,19 +6,19 @@
   "url": "https://github.com/openJiuwen-ai/agent-memory",
   "description": "Memory is a long-term memory module for AI agents, providing capabilities for memory extraction, storage, retrieval, and migration for agents running on the openJiuwen framework.",
   "homepage": "",
-  "stars": 363,
+  "stars": 364,
   "forks": 40,
-  "open_issues": 177,
+  "open_issues": 191,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [],
   "created_at": "2026-06-18T02:33:51Z",
-  "updated_at": "2026-12-25T08:40:41Z",
-  "pushed_at": "2026-12-25T10:30:24Z",
+  "updated_at": "2026-12-25T20:29:04Z",
+  "pushed_at": "2026-12-26T09:41:49Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "mem2.0",
-  "age_days": 190,
+  "age_days": 191,
   "days_since_push": 0,
   "health_score": 52,
   "health_components": {
@@ -30,8 +30,8 @@
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 363,
-    "days_span": 190,
+    "stars_gained": 364,
+    "days_span": 191,
     "stars_per_day": 1.91,
     "lifetime_stars_per_day": 1.91,
     "basis": "lifetime",
@@ -140,18 +140,78 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-25T11:33:56+00:00",
+  "fetched_at": "2026-12-26T11:01:16+00:00",
   "categories": [
     "desktop-ui",
-    "memory-sessions",
-    "security"
+    "sessions"
   ],
-  "primary_category": "memory-sessions",
+  "primary_category": "sessions",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (6/6).",
+    "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (6/6)。",
+    "superseded_by": "rohitg00/agentmemory",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "openjiuwen-ai/agent-memory",
+      "challenger": "rohitg00/agentmemory",
+      "incumbent_name": "openJiuwen-ai/agent-memory",
+      "challenger_name": "rohitg00/agentmemory",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "memory-context",
+        "security-isolation"
+      ],
+      "star_ratio": 85.505,
+      "momentum_ratio": 9.005,
+      "setup_delta": -7,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (6/6)",
+        "85.51x the stars (31,124 vs 364)",
+        "9.01x the star velocity (17.2/day vs 1.9/day)",
+        "no harder to set up (41 vs 48 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "security-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "team-collaboration"
+        ],
+        "incumbent_health": 52,
+        "challenger_health": 67,
+        "incumbent_setup_score": 48,
+        "challenger_setup_score": 41
+      }
+    }
   }
 }

@@ -2,7 +2,7 @@
 
 # kajisho5/ffmpeg-skill
 
-> Claude Code, Cursor, Codex or any MCP client edits your footage with local FFmpeg, then checks its own output.
+> You say what should change.
 
 [Repository](https://github.com/kajisho5/ffmpeg-skill) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,99 +12,60 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 18,697 |
-| Star velocity | 141.4/day (history basis, 5d span) |
-| Health score | 92/100 |
-| Documentation | 76/100 |
+| Stars | 18,774 |
+| Star velocity | 102.4/day (history basis, 5d span) |
+| Health score | 82/100 |
+| Documentation | 42/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
-| Language | Python |
+| Language | Rust |
 | Created | 2026-09-03 |
-| Last push | 2026-12-24 (0 days ago) |
-| Analyzed README | 151,986 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-26 (0 days ago) |
+| Analyzed README | 16,919 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
-### Automatic failover
-
-> It falls back to the CPU encoder — reported in the result's hw.fallback/hw.notes — when the GPU encoder is not in the build, and when VideoToolbox or NVENC itself refuses a job (a build lists h264nvenc on machines wh
-
-### Multi-agent orchestration
-
-> contract and the test suite (tests/testcontract.py,
-
-### API gateway / proxy
-
-> -pass encode and measures it ; --preset copy --repair remuxes a damaged file (timestamps regenerated, corrupt packets dropped) and counts the errors before and after
-
-### Memory & context
-
-> ly selected material, trim before reframing, adding
-
-### Skills & plugins
-
-> otage/: clips AI-generated with Google Veo (the people and places do not exist) and a few shot on a phone.
-
-### Agent runtime
-
-> Give your coding agent a video editor.
-
-### MCP support
-
-> Give your coding agent a video editor.
-
-### Security & isolation
-
-> ticcodes); tools that draw text name the font face they drew with (fontused; libass draws a glyph that face lacks from another, not named).
-
-### Notifications
-
-### Voice input
+### Parallel execution
 
 ### Cross-agent support
 
-> Mentions Claude Code, Codex, Cursor, Gemini CLI
+> Mentions Claude Code, Codex, Copilot, Cursor
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 0/100)
+- **Difficulty:** 🟢 Easy (friction score 22/100)
 - **Out of the box:** yes
 - **Non-programmer friendly:** no
-- **Quickest install:** `npx ffmpeg-skill`
+- **Quickest install:** `npx ffmpeg-skill setup`
 
-**Signals that make it easy:** npx one-liner, pip install, Homebrew install, winget install, native installer / package
+**Signals that make it easy:** npx one-liner
 
-*Turnkey. install via npx one-liner, pip install*
+**Configuration required:** environment variables
+
+*Easy. install via npx one-liner; configure environment variables*
 
 ## Documentation quality
 
-Score **76/100**, based on these detected signals:
+Score **42/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
-- has a quick-start section
 - documents installation
-- documents configuration
-- has troubleshooting/FAQ
 - has contribution guidance
 - mentions licensing
-- links to dedicated docs
-- documents changes
-- publishes a roadmap
+- has a Chinese translation
 - reports benchmarks
-- explains architecture
-- long, detailed README
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
-| popularity | 85.4 |
-| momentum | 100.0 |
+| popularity | 85.5 |
+| momentum | 85.3 |
 | maintenance | 100.0 |
-| documentation | 76.0 |
-| accessibility | 100.0 |
+| documentation | 42.0 |
+| accessibility | 90.0 |
 
 ---
 
