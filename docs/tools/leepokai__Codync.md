@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,812 |
-| Star velocity | 9.8/day (history basis, 5d span) |
+| Stars | 2,820 |
+| Star velocity | 9.2/day (history basis, 5d span) |
 | Health score | 62/100 |
 | Documentation | 64/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-03-18 |
-| Last push | 2026-12-26 (0 days ago) |
-| Analyzed README | 27,555 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-27 (0 days ago) |
+| Analyzed README | 27,680 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -40,7 +40,7 @@
 
 ### Parallel execution
 
-> ntation detail (resumed with session/load, restarted with *New session*).
+> team.** Run as many bots as you like side by side, each with its own agent, folders and approvals, all working at once.
 
 ### Workspace isolation
 
@@ -54,7 +54,7 @@
 
 ### MCP support
 
-> thread of its own, and can react to each other, up to 3 rounds.
+> answers from a copy of its own chat, and can ask another member.
 
 ### Security & isolation
 
@@ -106,7 +106,7 @@ Score **64/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 69.0 |
-| momentum | 8.2 |
+| momentum | 7.7 |
 | maintenance | 100.0 |
 | documentation | 64.0 |
 | accessibility | 91.0 |

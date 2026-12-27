@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,632 |
-| Star velocity | 9.2/day (lifetime basis, 285d span) |
+| Stars | 2,636 |
+| Star velocity | 9.2/day (lifetime basis, 286d span) |
 | Health score | 62/100 |
 | Documentation | 59/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Python |
 | Created | 2026-03-15 |
-| Last push | 2026-12-26 (0 days ago) |
-| Analyzed README | 6,435 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-27 (0 days ago) |
+| Analyzed README | 6,462 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)** — Superseded by iOfficeAI/AionUi: covers 100% of capabilities (4/4).
 
@@ -30,11 +30,11 @@
 
 ### Multi-agent orchestration
 
-> ngual output on the first run so the converter can mark paragraph boundaries.
+> run so the converter can mark paragraph boundaries.
 
 ### Parallel execution
 
-> al output on the first run so the converter can mark paragraph boundaries.
+> n so the converter can mark paragraph boundaries.
 
 ### Skills & plugins
 

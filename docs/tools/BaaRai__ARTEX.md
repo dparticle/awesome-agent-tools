@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 53,214 |
-| Star velocity | 994.4/day (history basis, 5d span) |
-| Health score | 85/100 |
-| Documentation | 73/100 |
+| Stars | 54,354 |
+| Star velocity | 1015.6/day (history basis, 5d span) |
+| Health score | 86/100 |
+| Documentation | 78/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | AGPL-3.0 |
 | Language | Go |
 | Created | 2026-10-08 |
-| Last push | 2026-12-26 (0 days ago) |
-| Analyzed README | 74,545 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-27 (0 days ago) |
+| Analyzed README | 76,935 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -62,7 +62,7 @@
 
 ### GUI / desktop app
 
-> XUPDATECHECK=1 to ask the
+> with the operator, the client address, and the previous and new setting.
 
 ### Notifications
 
@@ -79,13 +79,13 @@
 
 **Signals that add work:** docker compose up, docker run, git clone (build from source), npm install/build, go build
 
-**Configuration required:** environment variables, API key configuration, config.json/yaml/toml, config file, sign-in required, database dependency, database migration, server/reverse-proxy setup
+**Configuration required:** environment variables, API key configuration, config.json/yaml/toml, config file, sign-in required, database dependency, server/reverse-proxy setup
 
 *Involved setup. install via Homebrew install; needs docker compose up, docker run; configure environment variables, API key configuration; one-click setup*
 
 ## Documentation quality
 
-Score **73/100**, based on these detected signals:
+Score **78/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -96,6 +96,7 @@ Score **73/100**, based on these detected signals:
 - has troubleshooting/FAQ
 - has contribution guidance
 - mentions licensing
+- links to dedicated docs
 - documents changes
 - explains architecture
 - long, detailed README
@@ -104,10 +105,10 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 94.5 |
+| popularity | 94.7 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 73.0 |
+| documentation | 78.0 |
 | accessibility | 25.0 |
 
 ---

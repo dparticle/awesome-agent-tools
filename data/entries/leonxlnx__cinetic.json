@@ -6,9 +6,9 @@
   "url": "https://github.com/Leonxlnx/cinetic",
   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
   "homepage": "",
-  "stars": 13310,
-  "forks": 826,
-  "open_issues": 66,
+  "stars": 14000,
+  "forks": 880,
+  "open_issues": 72,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -20,41 +20,41 @@
     "remotion"
   ],
   "created_at": "2026-09-28T22:57:22Z",
-  "updated_at": "2026-12-26T10:58:16Z",
-  "pushed_at": "2026-12-19T21:40:49Z",
+  "updated_at": "2026-12-27T11:10:08Z",
+  "pushed_at": "2026-12-26T18:28:23Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 88,
-  "days_since_push": 6,
+  "age_days": 89,
+  "days_since_push": 0,
   "health_score": 85,
   "health_components": {
-    "popularity": 82.5,
+    "popularity": 82.9,
     "momentum": 100.0,
     "maintenance": 100.0,
-    "documentation": 34.0,
+    "documentation": 36.0,
     "accessibility": 100.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 13310,
-    "days_span": 88,
-    "stars_per_day": 151.25,
-    "lifetime_stars_per_day": 151.25,
+    "stars_gained": 14000,
+    "days_span": 89,
+    "stars_per_day": 157.3,
+    "lifetime_stars_per_day": 157.3,
     "basis": "lifetime",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "Leonxlnx/cinetic",
-    "readme_chars": 6883,
+    "readme_chars": 10234,
     "capabilities": [
       "skills-plugins",
       "agent-runtime",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "skills-plugins": "Watch with sound · 60 seconds · 1080p60 ·",
-      "agent-runtime": "Watch with sound · 60 seconds · 1080p60 ·",
+      "skills-plugins": "Watch with sound · 40 seconds · 1080p60 ·",
+      "agent-runtime": "Watch with sound · 40 seconds · 1080p60 ·",
       "cross-agent-support": "Mentions Claude Code, Codex"
     },
     "capability_hits": {
@@ -74,11 +74,14 @@
       "hard_signals": [],
       "config_signals": [],
       "friendliness_signals": [],
-      "platforms": [],
+      "platforms": [
+        "Linux",
+        "Web"
+      ],
       "note_en": "Turnkey. install via npx one-liner, pip install",
       "note_zh": "开箱即用。可通过 npx one-liner、pip install 安装"
     },
-    "doc_score": 34,
+    "doc_score": 36,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
@@ -91,7 +94,7 @@
       "Claude Code",
       "Codex"
     ],
-    "summary_en": "Cinetic v3 is a motion design skill for coding agents.",
+    "summary_en": "Cinetic Studio is a motion design skill for coding agents.",
     "summary_zh": "",
     "install_hint": "npx skills add Leonxlnx/cinetic --skill cinetic-studio",
     "source": "raw:HEAD/README.md",
@@ -99,7 +102,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.145
+      "external_link_ratio": 0.391
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -111,7 +114,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:11+00:00",
+  "fetched_at": "2026-12-27T11:11:15+00:00",
   "categories": [
     "memory-sessions"
   ],

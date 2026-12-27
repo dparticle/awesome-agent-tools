@@ -6,40 +6,40 @@
   "url": "https://github.com/cita-777/metapi",
   "description": "把你在各处注册的 New API / One API / OneHub / DoneHub / Veloera / AnyRouter / Sub2API 等站点， 汇聚成 一个 API Key、一个入口，自动发现模型、智能路由、成本最优",
   "homepage": "http://metapi.cita777.me/",
-  "stars": 3349,
-  "forks": 537,
-  "open_issues": 71,
+  "stars": 3350,
+  "forks": 539,
+  "open_issues": 67,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
   "created_at": "2026-02-27T16:37:27Z",
-  "updated_at": "2026-12-25T15:43:19Z",
-  "pushed_at": "2026-12-26T10:46:12Z",
+  "updated_at": "2026-12-26T15:59:12Z",
+  "pushed_at": "2026-12-27T11:07:32Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 301,
+  "age_days": 302,
   "days_since_push": 0,
   "health_score": 54,
   "health_components": {
     "popularity": 70.5,
-    "momentum": 0.1,
+    "momentum": 0.3,
     "maintenance": 100.0,
     "documentation": 71.0,
     "accessibility": 22.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
-    "days_span": 16,
-    "stars_per_day": 0.06,
-    "lifetime_stars_per_day": 11.13,
+    "stars_gained": 2,
+    "days_span": 5,
+    "stars_per_day": 0.4,
+    "lifetime_stars_per_day": 11.09,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "cita-777/metapi",
-    "readme_chars": 23085,
+    "readme_chars": 23293,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -134,7 +134,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 1.473
+      "external_link_ratio": 1.503
     },
     "highlights": [
       "Multi-channel probabilistic distribution weighted by cost (40%), balance (30%), and usage (30%)",
@@ -147,7 +147,7 @@
       "Sub2API 支持 GET-only 签到预设检测，也可手动选择预设。",
       "多通道概率分摊，基于成本（40%）、余额（30%）、使用率（30%）加权分配",
       "单 Docker 容器，默认本地数据目录部署，支持外接 MySQL / PostgreSQL 运行时数据库",
-      "多站点多账号：每个站点可添加多个账号，每个账号可持有多个 API Token"
+      "官方预设：阿里云 / 智谱 / 豆包 Coding Plan，DeepSeek，Moonshot(Kimi)，MiniMax，ModelScope，OpenRouter，OrcaRouter，无限星河，Cheaper Inference，Nodecode"
     ],
     "chinese_readme": "README_CN.md"
   },
@@ -156,7 +156,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:42+00:00",
+  "fetched_at": "2026-12-27T11:11:50+00:00",
   "categories": [
     "billing",
     "billing-2",

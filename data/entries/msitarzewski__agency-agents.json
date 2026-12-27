@@ -6,19 +6,19 @@
   "url": "https://github.com/msitarzewski/agency-agents",
   "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
   "homepage": "",
-  "stars": 178161,
-  "forks": 29155,
-  "open_issues": 298,
+  "stars": 178307,
+  "forks": 29172,
+  "open_issues": 299,
   "language": "Shell",
   "license": "MIT",
   "topics": [],
   "created_at": "2025-10-13T12:12:29Z",
-  "updated_at": "2026-12-26T10:53:08Z",
-  "pushed_at": "2026-12-26T10:54:43Z",
+  "updated_at": "2026-12-27T10:54:43Z",
+  "pushed_at": "2026-12-27T01:44:46Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 438,
+  "age_days": 439,
   "days_since_push": 0,
   "health_score": 98,
   "health_components": {
@@ -30,16 +30,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1044,
+    "stars_gained": 1038,
     "days_span": 5,
-    "stars_per_day": 208.8,
-    "lifetime_stars_per_day": 406.76,
+    "stars_per_day": 207.6,
+    "lifetime_stars_per_day": 406.17,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "msitarzewski/agency-agents",
-    "readme_chars": 87207,
+    "readme_chars": 87681,
     "capabilities": [
       "multi-account-switching",
       "auto-failover",
@@ -155,7 +155,7 @@
       "Aider",
       "Qwen Code"
     ],
-    "summary_en": "Born from a Reddit thread and months of iteration, The Agency is a growing collection of meticulously crafted AI agent personalities.",
+    "summary_en": "The Agency is free and MIT licensed, maintained by Michael Sitarzewski and a community of contributors.",
     "summary_zh": "",
     "install_hint": "brew install --cask msitarzewski/agency-agents/agency-agents",
     "source": "raw:HEAD/README.md",
@@ -163,7 +163,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.596
+      "external_link_ratio": 0.616
     },
     "highlights": [
       "👔 Senior Project Manager - Scope and task planning",
@@ -180,11 +180,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:22+00:00",
+  "fetched_at": "2026-12-27T11:11:28+00:00",
   "categories": [
+    "desktop-ui",
     "gateways",
-    "mobile",
-    "parallelism"
+    "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {

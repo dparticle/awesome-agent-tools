@@ -2,7 +2,7 @@
 
 # LodyAI/Lody
 
-> Run Claude Code, Codex, and others on your machines — multiplayer, multi-device, any agent.
+> Run Claude Code, Codex, and others on your machines — multi-device, multi-agent.
 
 [Repository](https://github.com/LodyAI/Lody) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,190 |
-| Star velocity | 15.5/day (lifetime basis, 141d span) |
+| Stars | 2,218 |
+| Star velocity | 15.6/day (lifetime basis, 142d span) |
 | Health score | 61/100 |
 | Documentation | 45/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-08-07 |
-| Last push | 2026-12-26 (0 days ago) |
-| Analyzed README | 17,604 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-27 (0 days ago) |
+| Analyzed README | 17,569 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [getpaseo/paseo](https://github.com/getpaseo/paseo)** — Superseded by getpaseo/paseo: covers 100% of capabilities (8/8).
 
@@ -88,8 +88,8 @@ Score **45/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 66.8 |
-| momentum | 12.9 |
+| popularity | 66.9 |
+| momentum | 13.0 |
 | maintenance | 100.0 |
 | documentation | 45.0 |
 | accessibility | 96.0 |

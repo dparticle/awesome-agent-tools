@@ -6,9 +6,9 @@
   "url": "https://github.com/AIDotNet/Octopus",
   "description": "Open-Source Agentic Development Environment (ADE) & Native AI Coding Workbench — 64 coding agents (Claude Code, Codex, Gemini, OpenCode), ACP GUI, Git worktrees, sandboxes, SSH tunnels & E2E encrypted mobile remote control. Built with .NET 11 + AwAUI + NativeAOT.",
   "homepage": "https://octoterm.si/",
-  "stars": 325,
-  "forks": 57,
-  "open_issues": 23,
+  "stars": 327,
+  "forks": 58,
+  "open_issues": 22,
   "language": "C#",
   "license": "MIT",
   "topics": [
@@ -34,27 +34,27 @@
     "terminal"
   ],
   "created_at": "2026-11-12T03:14:28Z",
-  "updated_at": "2026-12-26T06:12:12Z",
-  "pushed_at": "2026-12-25T19:08:26Z",
+  "updated_at": "2026-12-27T03:48:53Z",
+  "pushed_at": "2026-12-27T10:02:59Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 44,
+  "age_days": 45,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
-    "popularity": 50.2,
-    "momentum": 6.2,
+    "popularity": 50.3,
+    "momentum": 6.1,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 77.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 325,
-    "days_span": 44,
-    "stars_per_day": 7.39,
-    "lifetime_stars_per_day": 7.39,
+    "stars_gained": 327,
+    "days_span": 45,
+    "stars_per_day": 7.27,
+    "lifetime_stars_per_day": 7.27,
     "basis": "lifetime",
     "is_fast_riser": true
   },
@@ -206,9 +206,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:01:18+00:00",
+  "fetched_at": "2026-12-27T11:12:34+00:00",
   "categories": [
-    "desktop-ui",
+    "billing-2",
     "isolation-parallelism",
     "mobile"
   ],

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 347 |
-| Star velocity | 0.8/day (history basis, 5d span) |
+| Stars | 349 |
+| Star velocity | 1.0/day (history basis, 5d span) |
 | Health score | 53/100 |
 | Documentation | 62/100 |
 | Tier | 🔹 Notable |
@@ -21,10 +21,10 @@
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-05-29 |
-| Last push | 2026-12-23 (2 days ago) |
+| Last push | 2026-12-23 (3 days ago) |
 | Analyzed README | 27,498 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory)** — Superseded by rohitg00/agentmemory: covers 100% of capabilities (6/6).
+> ⚠️ **Superseded by [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** — Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (6/6).
 
 ## What it solves
 
@@ -87,8 +87,8 @@ Score **62/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 50.8 |
-| momentum | 0.7 |
+| popularity | 50.9 |
+| momentum | 0.8 |
 | maintenance | 100.0 |
 | documentation | 62.0 |
 | accessibility | 70.0 |

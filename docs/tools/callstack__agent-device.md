@@ -12,19 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,899 |
-| Star velocity | 13.0/day (history basis, 5d span) |
+| Stars | 5,907 |
+| Star velocity | 11.8/day (history basis, 5d span) |
 | Health score | 65/100 |
 | Documentation | 60/100 |
 | Tier | ✅ Recommended |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-01-30 |
-| Last push | 2026-12-26 (0 days ago) |
+| Last push | 2026-12-27 (0 days ago) |
 | Analyzed README | 16,952 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [getpaseo/paseo](https://github.com/getpaseo/paseo)** — Superseded by getpaseo/paseo: covers 100% of capabilities (9/9).
 
 ## What it solves
 
@@ -92,7 +90,7 @@ Score **60/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 75.4 |
-| momentum | 10.8 |
+| momentum | 9.8 |
 | maintenance | 100.0 |
 | documentation | 60.0 |
 | accessibility | 96.0 |

@@ -2,7 +2,7 @@
 
 # getpaseo/paseo
 
-> Paseo is an open source agentic development environment for desktop, mobile, web, and CLI.
+> Run many coding agents at once, on any machine.
 
 [Repository](https://github.com/getpaseo/paseo) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,61 +12,63 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 28,943 |
-| Star velocity | 79.0/day (history basis, 5d span) |
+| Stars | 29,008 |
+| Star velocity | 76.8/day (history basis, 5d span) |
 | Health score | 79/100 |
-| Documentation | 51/100 |
+| Documentation | 52/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | NOASSERTION |
 | Language | TypeScript |
 | Created | 2025-10-13 |
-| Last push | 2026-12-26 (0 days ago) |
-| Analyzed README | 9,413 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-27 (0 days ago) |
+| Analyzed README | 10,048 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Remote control
 
+> e Supported providers for the full list and setup steps.
+
 ### Mobile access
 
-> emon machine and inside connected clients; install only code you trust.
+> them messages, across providers.
 
 ### Multi-agent orchestration
 
-> once, each in its own worktree, on one machine or several.
-
-### Parallel execution
-
-> Paseo is an open source agentic development environment for desktop, mobile, web, and CLI.
+> alled them, with your skills and configuration.
 
 ### Workspace isolation
 
-> nt environment for desktop, mobile, web, and CLI.
+> Mistral Vibe, Muse Code, and many other agents as you installed them, with your skills and configuration.
+
+### Model / provider routing
+
+> and subscriptions: Paseo runs Claude Code, Codex, Copilot, OpenCode, Pi, Cursor, Antigravity, Mistral Vibe, Muse Code, and many other agents as you installed them, with your skills and configuration.
+
+### Skills & plugins
 
 ### Agent runtime
 
-> , composer pills, attachment sources, timeline items, themes.
+> s, attachment sources, timeline items, and themes.
 
 ### MCP support
 
-> : screens, sidebar items, workspace panels, Command Center items, slash commands, composer pills, attachment sources, timeline items, themes.
+> s on your laptop, a server at home, or the cloud.
 
 ### Security & isolation
 
-> ndroid, desktop, web, and CLI.
+> changes, and merge from iOS or Android, wherever you are.
 
 ### Self-hostable
 
-> , launch other agents, and talk to them, across providers.
-
 ### GUI / desktop app
 
-> ode, Codex, Copilot, OpenCode, Pi, Antigravity, Mistral Vibe, and Muse Code agents.
+> wnload or the GitHub releases page.
 
 ### Voice input
 
-> , your configs, and your skills.
+> al end-to-end encrypted relay.
 
 ### Cross-agent support
 
@@ -89,7 +91,7 @@
 
 ## Documentation quality
 
-Score **51/100**, based on these detected signals:
+Score **52/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -104,10 +106,10 @@ Score **51/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 89.2 |
-| momentum | 65.8 |
+| popularity | 89.3 |
+| momentum | 64.0 |
 | maintenance | 100.0 |
-| documentation | 51.0 |
+| documentation | 52.0 |
 | accessibility | 84.0 |
 
 ---

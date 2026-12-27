@@ -12,21 +12,23 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 18,774 |
-| Star velocity | 102.4/day (history basis, 5d span) |
-| Health score | 82/100 |
-| Documentation | 42/100 |
+| Stars | 18,887 |
+| Star velocity | 81.6/day (history basis, 5d span) |
+| Health score | 80/100 |
+| Documentation | 51/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Rust |
 | Created | 2026-09-03 |
-| Last push | 2026-12-26 (0 days ago) |
-| Analyzed README | 16,919 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-27 (0 days ago) |
+| Analyzed README | 18,236 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Parallel execution
+
+### GUI / desktop app
 
 ### Cross-agent support
 
@@ -34,22 +36,23 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 22/100)
+- **Difficulty:** 🟢 Turnkey (friction score 15/100)
 - **Out of the box:** yes
-- **Non-programmer friendly:** no
+- **Non-programmer friendly:** yes
 - **Quickest install:** `npx ffmpeg-skill setup`
 
 **Signals that make it easy:** npx one-liner
 
 **Configuration required:** environment variables
 
-*Easy. install via npx one-liner; configure environment variables*
+*Turnkey. install via npx one-liner; configure environment variables; GUI application*
 
 ## Documentation quality
 
-Score **42/100**, based on these detected signals:
+Score **51/100**, based on these detected signals:
 
 - contains code blocks
+- contains screenshots/diagrams
 - has section headings
 - documents installation
 - has contribution guidance
@@ -62,10 +65,10 @@ Score **42/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 85.5 |
-| momentum | 85.3 |
+| momentum | 68.0 |
 | maintenance | 100.0 |
-| documentation | 42.0 |
-| accessibility | 90.0 |
+| documentation | 51.0 |
+| accessibility | 100.0 |
 
 ---
 

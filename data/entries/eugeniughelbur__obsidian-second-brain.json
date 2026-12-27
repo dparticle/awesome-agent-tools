@@ -4,11 +4,11 @@
   "name": "obsidian-second-brain",
   "owner": "eugeniughelbur",
   "url": "https://github.com/eugeniughelbur/obsidian-second-brain",
-  "description": "Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 48 commands: semantic search, self-rewriting notes, key-less research, scheduled agents.",
+  "description": "Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 53 commands: semantic search, self-rewriting notes, key-less research, scheduled agents.",
   "homepage": "https://theaioperator.io",
-  "stars": 5791,
-  "forks": 703,
-  "open_issues": 6,
+  "stars": 5801,
+  "forks": 704,
+  "open_issues": 8,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "second-brain"
   ],
   "created_at": "2026-03-24T11:58:12Z",
-  "updated_at": "2026-12-26T08:52:31Z",
-  "pushed_at": "2026-12-25T18:45:19Z",
+  "updated_at": "2026-12-27T03:21:02Z",
+  "pushed_at": "2026-12-26T23:43:58Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 276,
+  "age_days": 277,
   "days_since_push": 0,
-  "health_score": 64,
+  "health_score": 63,
   "health_components": {
     "popularity": 75.3,
-    "momentum": 7.0,
+    "momentum": 6.5,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 76.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 42,
+    "stars_gained": 39,
     "days_span": 5,
-    "stars_per_day": 8.4,
-    "lifetime_stars_per_day": 20.98,
+    "stars_per_day": 7.8,
+    "lifetime_stars_per_day": 20.94,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "eugeniughelbur/obsidian-second-brain",
-    "readme_chars": 95607,
+    "readme_chars": 95903,
     "capabilities": [
       "auto-failover",
       "remote-control",
@@ -88,7 +88,7 @@
       "memory-context": "obsidian-second-brain: AI second brain for Obsidian - persistent memory for Claude Code, Codex, Cursor and Grok Bot",
       "skills-plugins": "'s GEMINI.md as passive context, but only detects active skills under .agents/skills/, so install this build (not gemini-cli) if you want Antigravity to surface the commands as skills.",
       "agent-runtime": "Antigravity to surface the commands as skills.",
-      "mcp-support": "lt patterns, and what works in practice.*",
+      "mcp-support": "ult patterns, and what works in practice.",
       "security-isolation": "",
       "notifications": "r when the model is slow to load cold (#386).",
       "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Cursor"
@@ -173,7 +173,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.397
+      "external_link_ratio": 0.396
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -185,11 +185,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:39+00:00",
+  "fetched_at": "2026-12-27T11:11:46+00:00",
   "categories": [
     "memory-sessions",
     "mobile",
-    "parallelism"
+    "security"
   ],
   "primary_category": "mobile",
   "lifecycle": {

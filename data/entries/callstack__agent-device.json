@@ -6,9 +6,9 @@
   "url": "https://github.com/callstack/agent-device",
   "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, wearables, and desktop apps on devices and simulators, locally or in the cloud.",
   "homepage": "https://agent-device.dev",
-  "stars": 5899,
+  "stars": 5907,
   "forks": 492,
-  "open_issues": 191,
+  "open_issues": 162,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -31,27 +31,27 @@
     "xcuitest"
   ],
   "created_at": "2026-01-30T18:41:54Z",
-  "updated_at": "2026-12-26T08:42:57Z",
-  "pushed_at": "2026-12-26T08:43:56Z",
+  "updated_at": "2026-12-27T10:27:19Z",
+  "pushed_at": "2026-12-27T11:02:43Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 329,
+  "age_days": 330,
   "days_since_push": 0,
   "health_score": 65,
   "health_components": {
     "popularity": 75.4,
-    "momentum": 10.8,
+    "momentum": 9.8,
     "maintenance": 100.0,
     "documentation": 60.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 65,
+    "stars_gained": 59,
     "days_span": 5,
-    "stars_per_day": 13.0,
-    "lifetime_stars_per_day": 17.93,
+    "stars_per_day": 11.8,
+    "lifetime_stars_per_day": 17.9,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -162,81 +162,18 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:38+00:00",
+  "fetched_at": "2026-12-27T11:11:46+00:00",
   "categories": [
+    "desktop-ui",
     "isolation-parallelism",
-    "mobile",
-    "parallelism"
+    "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by getpaseo/paseo: covers 100% of capabilities (9/9).",
-    "note_zh": "已被 getpaseo/paseo 取代：covers 100% of capabilities (9/9)。",
-    "superseded_by": "getpaseo/paseo",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "callstack/agent-device",
-      "challenger": "getpaseo/paseo",
-      "incumbent_name": "callstack/agent-device",
-      "challenger_name": "getpaseo/paseo",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "gui-desktop",
-        "mcp-support",
-        "mobile-access",
-        "multi-agent-orchestration",
-        "parallel-execution",
-        "remote-control",
-        "worktree-isolation"
-      ],
-      "star_ratio": 4.906,
-      "momentum_ratio": 6.077,
-      "setup_delta": 0,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (9/9)",
-        "4.91x the stars (28,943 vs 5,899)",
-        "6.08x the star velocity (79.0/day vs 13.0/day)",
-        "no harder to set up (24 vs 24 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "mobile-access",
-          "multi-agent-orchestration",
-          "parallel-execution",
-          "remote-control",
-          "worktree-isolation"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "mobile-access",
-          "multi-agent-orchestration",
-          "parallel-execution",
-          "remote-control",
-          "security-isolation",
-          "self-hosted",
-          "voice-input",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 65,
-        "challenger_health": 79,
-        "incumbent_setup_score": 24,
-        "challenger_setup_score": 24
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

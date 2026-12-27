@@ -6,9 +6,9 @@
   "url": "https://github.com/WhiteBr1ck/agy-powertools",
   "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
   "homepage": "",
-  "stars": 7435,
-  "forks": 434,
-  "open_issues": 38,
+  "stars": 7454,
+  "forks": 440,
+  "open_issues": 31,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -19,33 +19,33 @@
     "ui-enhancement"
   ],
   "created_at": "2026-11-16T21:35:31Z",
-  "updated_at": "2026-12-26T10:55:22Z",
-  "pushed_at": "2026-12-25T12:05:33Z",
+  "updated_at": "2026-12-27T11:09:43Z",
+  "pushed_at": "2026-12-26T19:30:22Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 39,
+  "age_days": 40,
   "days_since_push": 0,
-  "health_score": 74,
+  "health_score": 72,
   "health_components": {
     "popularity": 77.4,
-    "momentum": 63.0,
+    "momentum": 54.7,
     "maintenance": 100.0,
     "documentation": 58.0,
     "accessibility": 70.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 378,
+    "stars_gained": 328,
     "days_span": 5,
-    "stars_per_day": 75.6,
-    "lifetime_stars_per_day": 190.64,
+    "stars_per_day": 65.6,
+    "lifetime_stars_per_day": 186.35,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "WhiteBr1ck/agy-powertools",
-    "readme_chars": 28799,
+    "readme_chars": 29241,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -69,7 +69,7 @@
       "quota-management": "ertools 管理页（也可从标题栏快捷浮窗打开），汇总桌面端与 agy CLI 用量，支持 16 种显示币种实时汇率与中文 万/亿 单位；可选通过共享目录或 SSH 汇总多台设备的统计数据，不同步聊天正文。",
       "auto-failover": "），顶部可选显示当前项目与 Git 分支栏（Beta）。",
       "remote-control": "名或重打包的 Antigravity.app，不再仅按文件名匹配 (PR #786)",
-      "multi-agent-orchestration": "外部子智能体修改文件时面板显示 (+0 -0) 的问题，改为从本地会话记录还原真实增删行数与改动差异；无法获取行数时显示操作类型，不再误报 (+0 -0)",
+      "multi-agent-orchestration": "y-powertools 平级并排安装在 ~/.gemini/config/plugins/ 下（不修改本体文件），为自定义注入根节点添加 data-agy-ext-root 标记并只读复用主题 CSS 变量与供应商元数据；完成后可通过 Pull Request 在 plugins/registry.json 提交收录申请。",
       "worktree-isolation": "",
       "model-routing": "配置 HTTP 或 SOCKS5 代理（无需全局 TUN），支持自动检测本机代理、连通性测试以及 Windows 桌面直启快捷方式。",
       "quota-distribution": "",
@@ -84,10 +84,10 @@
     },
     "capability_hits": {
       "multi-account-switching": 8,
-      "quota-management": 31,
+      "quota-management": 32,
       "auto-failover": 1,
       "remote-control": 2,
-      "multi-agent-orchestration": 9,
+      "multi-agent-orchestration": 11,
       "worktree-isolation": 1,
       "model-routing": 8,
       "quota-distribution": 1,
@@ -153,7 +153,7 @@
       "signals": [
         "Chinese: directory framing"
       ],
-      "external_link_ratio": 0.521
+      "external_link_ratio": 0.513
     },
     "highlights": [
       "v2.20.0-beta.16 - beta.19：新增单会话上下文切换（#417）、伴生子智能体适配器协议（#406）、Orca ACP 来源（PR #413）、模型统计路由变体对照（#392、PR #402）与意图预测行内刷新按钮（PR #404）；加固 Windows 更新器与免 TUN 代理（#399、PR #418），优化侧栏样式、SSH 流量与原生分支菜单 13…",
@@ -170,11 +170,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:16+00:00",
+  "fetched_at": "2026-12-27T11:11:22+00:00",
   "categories": [
     "billing",
-    "billing-2",
-    "desktop-ui"
+    "desktop-ui",
+    "parallelism"
   ],
   "primary_category": "billing",
   "lifecycle": {

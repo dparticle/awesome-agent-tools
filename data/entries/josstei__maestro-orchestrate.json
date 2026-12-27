@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 320,
-  "days_since_push": 54,
+  "age_days": 321,
+  "days_since_push": 55,
   "health_score": 46,
   "health_components": {
     "popularity": 53.9,
@@ -54,7 +54,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 1.55,
+    "lifetime_stars_per_day": 1.54,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -135,7 +135,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:01:09+00:00",
+  "fetched_at": "2026-12-27T11:12:23+00:00",
   "categories": [
     "sessions"
   ],
@@ -161,14 +161,14 @@
         "multi-agent-orchestration",
         "session-persistence"
       ],
-      "star_ratio": 62.877,
-      "momentum_ratio": 344.0,
+      "star_ratio": 62.913,
+      "momentum_ratio": 352.0,
       "setup_delta": -10,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "62.88x the stars (31,124 vs 495)",
-        "344.00x the star velocity (17.2/day vs 0.0/day)",
+        "62.91x the stars (31,142 vs 495)",
+        "352.00x the star velocity (17.6/day vs 0.0/day)",
         "no harder to set up (41 vs 51 friction)"
       ],
       "reasons_zh": [],

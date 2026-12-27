@@ -6,9 +6,9 @@
   "url": "https://github.com/uwuclxdy/clauth",
   "description": "Claude Code multi-account manager, usage monitor (CLI, TUI & cross-account delegation via MCP)",
   "homepage": "",
-  "stars": 371,
-  "forks": 60,
-  "open_issues": 29,
+  "stars": 372,
+  "forks": 61,
+  "open_issues": 28,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -30,26 +30,26 @@
     "vibecoded"
   ],
   "created_at": "2026-04-28T12:20:42Z",
-  "updated_at": "2026-12-23T19:31:19Z",
-  "pushed_at": "2026-12-26T10:16:27Z",
+  "updated_at": "2026-12-26T19:33:16Z",
+  "pushed_at": "2026-12-26T18:57:55Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "mommy",
-  "age_days": 241,
+  "age_days": 242,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
     "popularity": 51.4,
-    "momentum": 0.2,
+    "momentum": 0.3,
     "maintenance": 100.0,
     "documentation": 57.0,
     "accessibility": 75.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 2,
     "days_span": 5,
-    "stars_per_day": 0.2,
+    "stars_per_day": 0.4,
     "lifetime_stars_per_day": 1.54,
     "basis": "history",
     "is_fast_riser": false
@@ -164,11 +164,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:01:15+00:00",
+  "fetched_at": "2026-12-27T11:12:32+00:00",
   "categories": [
     "billing",
-    "billing-2",
-    "mobile"
+    "mobile",
+    "sessions"
   ],
   "primary_category": "billing",
   "lifecycle": {

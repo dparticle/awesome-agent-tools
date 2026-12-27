@@ -6,9 +6,9 @@
   "url": "https://github.com/HarnessRouter/harnessrouter",
   "description": "HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Run Codex, Claude Code, Hermes, PI, DSH, and more through one API, with sessions, streaming, files, cancellation, and failure handling. Implements the Unified Harness Protocol (UHP), an open standard. Your keys, your infrastructure.",
   "homepage": "https://harnessrouter.ai/",
-  "stars": 4828,
-  "forks": 545,
-  "open_issues": 66,
+  "stars": 4835,
+  "forks": 550,
+  "open_issues": 67,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,33 +34,33 @@
     "unified-interface"
   ],
   "created_at": "2026-08-09T20:19:14Z",
-  "updated_at": "2026-12-26T08:54:01Z",
-  "pushed_at": "2026-12-26T07:08:03Z",
+  "updated_at": "2026-12-27T10:57:17Z",
+  "pushed_at": "2026-12-27T07:56:20Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 138,
+  "age_days": 139,
   "days_since_push": 0,
-  "health_score": 61,
+  "health_score": 58,
   "health_components": {
     "popularity": 73.7,
-    "momentum": 19.3,
+    "momentum": 7.8,
     "maintenance": 100.0,
-    "documentation": 64.0,
+    "documentation": 65.0,
     "accessibility": 43.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 116,
+    "stars_gained": 47,
     "days_span": 5,
-    "stars_per_day": 23.2,
-    "lifetime_stars_per_day": 34.99,
+    "stars_per_day": 9.4,
+    "lifetime_stars_per_day": 34.78,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "HarnessRouter/harnessrouter",
-    "readme_chars": 24849,
+    "readme_chars": 25074,
     "capabilities": [
       "model-routing",
       "provider-aggregation",
@@ -106,7 +106,7 @@
       "note_en": "Some setup. needs docker run; configure API key configuration, sign-in required",
       "note_zh": "需要一些配置。需要 docker run；需配置 API key configuration、sign-in required"
     },
-    "doc_score": 64,
+    "doc_score": 65,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -138,7 +138,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.724
+      "external_link_ratio": 0.718
     },
     "highlights": [
       "Your infrastructure. One Docker deployment for the Console, Gateway, and Runner."
@@ -152,10 +152,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:19+00:00",
+  "fetched_at": "2026-12-27T11:11:24+00:00",
   "categories": [
-    "gateways",
-    "providers"
+    "billing-2",
+    "providers",
+    "sessions"
   ],
   "primary_category": "providers",
   "lifecycle": {

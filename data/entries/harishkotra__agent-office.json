@@ -6,20 +6,20 @@
   "url": "https://github.com/harishkotra/agent-office",
   "description": "Watch AI agents walk to desks, think, collaborate, hire interns, assign tasks to each other, execute code, search the web, and grow their team - all rendered in real-time pixel art with persistent memory across sessions.",
   "homepage": "",
-  "stars": 450,
+  "stars": 451,
   "forks": 126,
   "open_issues": 3,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
   "created_at": "2026-02-25T04:43:02Z",
-  "updated_at": "2026-12-24T02:08:59Z",
+  "updated_at": "2026-12-26T18:10:51Z",
   "pushed_at": "2026-09-25T04:17:56Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 304,
-  "days_since_push": 92,
+  "age_days": 305,
+  "days_since_push": 93,
   "health_score": 38,
   "health_components": {
     "popularity": 53.1,
@@ -128,13 +128,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:01:11+00:00",
+  "fetched_at": "2026-12-27T11:12:25+00:00",
   "categories": [
+    "gateways",
     "isolation-parallelism",
-    "memory-sessions",
-    "sessions"
+    "memory-sessions"
   ],
-  "primary_category": "sessions",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -6,8 +6,8 @@
   "url": "https://github.com/hex/claude-council",
   "description": "Claude Code plugin that asks several AI coding agents the same question and shows their answers side by side. Gemini, OpenAI, Grok, Perplexity, Kimi and any model OpenRouter routes to over API; codex, antigravity, grok, kimi and cursor CLIs on subscription auth; ollama locally. Codex specialists take coding tasks on their own branch (experimental).",
   "homepage": "",
-  "stars": 1010,
-  "forks": 115,
+  "stars": 1011,
+  "forks": 116,
   "open_issues": 0,
   "language": "Shell",
   "license": "MIT",
@@ -31,13 +31,13 @@
     "tmux"
   ],
   "created_at": "2025-12-17T20:05:12Z",
-  "updated_at": "2026-12-25T16:15:20Z",
+  "updated_at": "2026-12-27T04:07:05Z",
   "pushed_at": "2026-12-10T15:59:20Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 373,
-  "days_since_push": 15,
+  "age_days": 374,
+  "days_since_push": 16,
   "health_score": 49,
   "health_components": {
     "popularity": 60.1,
@@ -51,7 +51,7 @@
     "stars_gained": 9,
     "days_span": 5,
     "stars_per_day": 1.8,
-    "lifetime_stars_per_day": 2.71,
+    "lifetime_stars_per_day": 2.7,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -157,7 +157,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:55+00:00",
+  "fetched_at": "2026-12-27T11:12:07+00:00",
   "categories": [
     "desktop-ui",
     "parallelism",
@@ -189,14 +189,14 @@
         "multi-agent-orchestration",
         "session-persistence"
       ],
-      "star_ratio": 30.816,
-      "momentum_ratio": 9.556,
+      "star_ratio": 30.803,
+      "momentum_ratio": 9.778,
       "setup_delta": -12,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "30.82x the stars (31,124 vs 1,010)",
-        "9.56x the star velocity (17.2/day vs 1.8/day)",
+        "30.80x the stars (31,142 vs 1,011)",
+        "9.78x the star velocity (17.6/day vs 1.8/day)",
         "no harder to set up (41 vs 53 friction)"
       ],
       "reasons_zh": [],

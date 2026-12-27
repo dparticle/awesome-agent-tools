@@ -8,7 +8,7 @@
   "homepage": "",
   "stars": 1052,
   "forks": 107,
-  "open_issues": 61,
+  "open_issues": 63,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [],
@@ -18,22 +18,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 357,
-  "days_since_push": 105,
+  "age_days": 358,
+  "days_since_push": 106,
   "health_score": 47,
   "health_components": {
     "popularity": 60.4,
-    "momentum": 0.2,
+    "momentum": 0.0,
     "maintenance": 55.0,
     "documentation": 47.0,
     "accessibility": 96.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 0,
     "days_span": 5,
-    "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 2.95,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 2.94,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -122,10 +122,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:55+00:00",
+  "fetched_at": "2026-12-27T11:12:06+00:00",
   "categories": [
-    "memory-sessions",
-    "parallelism"
+    "memory-sessions"
   ],
   "primary_category": "memory-sessions",
   "lifecycle": {
@@ -150,14 +149,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 52.399,
-      "momentum_ratio": 1955.0,
+      "star_ratio": 52.564,
+      "momentum_ratio": 5348.0,
       "setup_delta": 7,
       "dominance": 0.965,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "52.40x the stars (55,124 vs 1,052)",
-        "1955.00x the star velocity (391.0/day vs 0.2/day)",
+        "52.56x the stars (55,297 vs 1,052)",
+        "5348.00x the star velocity (267.4/day vs 0.0/day)",
         "slightly heavier setup (+7 friction, within tolerance)"
       ],
       "reasons_zh": [],

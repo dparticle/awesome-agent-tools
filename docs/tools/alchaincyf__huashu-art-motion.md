@@ -2,7 +2,7 @@
 
 # alchaincyf/huashu-art-motion
 
-> English | 简体中文 | Bahasa Indonesia | 日本語
+> English | 简体中文 | Bahasa Indonesia | 日本語 | ไทย
 
 [Repository](https://github.com/alchaincyf/huashu-art-motion) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 9,125 |
-| Star velocity | 33.2/day (history basis, 5d span) |
+| Stars | 9,176 |
+| Star velocity | 37.4/day (history basis, 5d span) |
 | Health score | 71/100 |
 | Documentation | 64/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-10-06 |
-| Last push | 2026-12-22 (4 days ago) |
-| Analyzed README | 20,088 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-27 (0 days ago) |
+| Analyzed README | 20,110 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).
 
@@ -34,7 +34,7 @@
 
 ### Agent runtime
 
-> English 简体中文 Bahasa Indonesia 日本語
+> English 简体中文 Bahasa Indonesia 日本語 ไทย
 
 ### MCP support
 
@@ -73,8 +73,8 @@ Score **64/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 79.2 |
-| momentum | 27.7 |
+| popularity | 79.3 |
+| momentum | 31.2 |
 | maintenance | 100.0 |
 | documentation | 64.0 |
 | accessibility | 96.0 |

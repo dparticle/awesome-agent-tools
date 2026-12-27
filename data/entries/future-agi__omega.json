@@ -1,0 +1,198 @@
+{
+  "schema": 1,
+  "full_name": "future-agi/omega",
+  "name": "omega",
+  "owner": "future-agi",
+  "url": "https://github.com/future-agi/omega",
+  "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+  "homepage": "https://futureagi.com",
+  "stars": 6428,
+  "forks": 138,
+  "open_issues": 122,
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "topics": [
+    "agent-framework",
+    "ai-agents",
+    "autonomous-agents",
+    "mcp",
+    "multi-agent",
+    "open-source",
+    "python",
+    "typescript"
+  ],
+  "created_at": "2026-12-10T07:24:56Z",
+  "updated_at": "2026-12-27T11:05:55Z",
+  "pushed_at": "2026-12-27T10:30:54Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 17,
+  "days_since_push": 0,
+  "health_score": 83,
+  "health_components": {
+    "popularity": 76.2,
+    "momentum": 100.0,
+    "maintenance": 100.0,
+    "documentation": 76.0,
+    "accessibility": 43.0
+  },
+  "tier": "flagship",
+  "momentum": {
+    "stars_gained": 6428,
+    "days_span": 17,
+    "stars_per_day": 378.12,
+    "lifetime_stars_per_day": 378.12,
+    "basis": "lifetime",
+    "is_fast_riser": true
+  },
+  "analysis": {
+    "full_name": "future-agi/omega",
+    "readme_chars": 79420,
+    "capabilities": [
+      "auto-failover",
+      "multi-agent-orchestration",
+      "worktree-isolation",
+      "model-routing",
+      "billing-metering",
+      "memory-context",
+      "skills-plugins",
+      "agent-runtime",
+      "mcp-support",
+      "self-hosted",
+      "team-collaboration",
+      "notifications",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "auto-failover": "- tau3 Banking Knowledge (776 eps, Policy-OS v6.4.1 multi-model ON arm — claude-opus-5-5 + claude-fable-5-2 skeptic + GPT-6.2 Astra failovers — under non-official GPT-5.6 Sol low UserSim, not official GPT-5.2): 74.23% p…",
+      "multi-agent-orchestration": "ways-on agents that wake on webhooks, Slack/WhatsApp events, schedules, and sleep-time memory dreaming, surviving crashes across hours, days, and weeks via durable workflows and tenant leases.",
+      "worktree-isolation": "run conformance tests against real servers/engines/emulators and 9 hosted SaaS stores run against API test harnesses (store matrix).",
+      "model-routing": "verified auto-updates + 1-command rollback:** standalone bundle installs that record or configure a release source — via scripts/install-remote.sh --github (GitHub Releases) or by setting OMEGARELEASEBASEURL / \"releaseB…",
+      "billing-metering": "",
+      "memory-context": "10) require opting into active reconstructive retrieval (reconstructive: true in packages/core/src/contexts.ts).",
+      "skills-plugins": "y You build agents in code: Build in TypeScript",
+      "agent-runtime": "## Give your coding agent the docs via MCP",
+      "mcp-support": "- Complete, unified stack — native Omega Memory (30 pluggable stores, 10M+-token horizon with opt-in reconstructive memory reconstructive: true, zero vector DB), 400 OSS connectors + virtual MCP router (-82.04% prompt t…",
+      "self-hosted": "ee sources: docs/public-docs",
+      "team-collaboration": "rvers; 27,058 native typed tools)",
+      "notifications": "ission into parallel tracks, delegates to specialists, adapts around obstacles, and keeps pushing until the goal is achieved.",
+      "cross-agent-support": "Mentions Aider, Claude Code, Codex, Cursor"
+    },
+    "capability_hits": {
+      "auto-failover": 1,
+      "multi-agent-orchestration": 9,
+      "worktree-isolation": 1,
+      "model-routing": 5,
+      "billing-metering": 1,
+      "memory-context": 2,
+      "skills-plugins": 1,
+      "agent-runtime": 3,
+      "mcp-support": 6,
+      "self-hosted": 2,
+      "team-collaboration": 1,
+      "notifications": 1,
+      "cross-agent-support": 5
+    },
+    "friction": {
+      "level": "moderate",
+      "score": 57,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
+      "easy_signals": [
+        "npx one-liner",
+        "pip install",
+        "Homebrew install",
+        "global npm install",
+        "native installer / package"
+      ],
+      "hard_signals": [
+        "docker compose up",
+        "git clone (build from source)",
+        "pnpm install/build",
+        "npm install/build"
+      ],
+      "config_signals": [
+        "environment variables",
+        "config.json/yaml/toml",
+        "sign-in required",
+        "database dependency",
+        "database migration",
+        "server/reverse-proxy setup",
+        "process manager"
+      ],
+      "friendliness_signals": [
+        "tutorial-style docs"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "note_en": "Some setup. install via npx one-liner, pip install; needs docker compose up, git clone (build from source); configure environment variables, config.json/yaml/toml; tutorial-style docs",
+      "note_zh": "需要一些配置。可通过 npx one-liner、pip install 安装；需要 docker compose up、git clone (build from source)；需配置 environment variables、config.json/yaml/toml；tutorial-style docs"
+    },
+    "doc_score": 76,
+    "doc_signals": [
+      "contains code blocks",
+      "contains screenshots/diagrams",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "documents configuration",
+      "has contribution guidance",
+      "mentions licensing",
+      "links to dedicated docs",
+      "documents changes",
+      "reports benchmarks",
+      "explains architecture",
+      "long, detailed README"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "OpenCode",
+      "Cursor",
+      "Aider"
+    ],
+    "summary_en": "Many agent frameworks are built around a single request and response: you prompt, the agent answers, and the process ends.",
+    "summary_zh": "",
+    "install_hint": "npm i -g @future-agi/omega",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.176
+    },
+    "highlights": [
+      "Matched-model speed vs Stock Codex (k16 same model & containers): With Omega's sticky KV-cache prefixing (94.30% KV cache hit rate), Omega runs 2.19× faster than Stock Codex (973.5 s vs 2,1…",
+      "Runtime & SDKs: Core runtime is TypeScript on Node.js (>=22.18.0); Python applications connect via the zero-dependency sdks/python/omega_client against omega serve (docker compose up).",
+      "Memory store matrix: 21 of 30 memory stores run conformance tests against real servers/engines/emulators and 9 hosted SaaS stores run against API test harnesses (store matrix).",
+      "Same-Model 6-Harness Comparison & SHA-256 Receipts: 6-harness protocol →"
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "rising",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-27T11:11:23+00:00",
+  "categories": [
+    "billing-2",
+    "gateways",
+    "parallelism"
+  ],
+  "primary_category": "gateways",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

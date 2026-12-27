@@ -6,9 +6,9 @@
   "url": "https://github.com/jlcodes99/cockpit-tools",
   "description": " 🚀 通用 AI IDE 账号管理工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy，多账号切换、配额监控、自动唤醒与多开实例管理。 🚀 Universal AI IDE account manager for Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy, with multi-account switching, quota monitoring, wake-up automation, and multi-insta",
   "homepage": "https://github.com/jlcodes99/cockpit-tools#readme",
-  "stars": 22760,
-  "forks": 2098,
-  "open_issues": 64,
+  "stars": 22817,
+  "forks": 2108,
+  "open_issues": 81,
   "language": "Rust",
   "license": "",
   "topics": [
@@ -23,27 +23,27 @@
     "windsurf"
   ],
   "created_at": "2026-01-16T07:09:32Z",
-  "updated_at": "2026-12-26T10:52:35Z",
-  "pushed_at": "2026-12-25T15:15:17Z",
+  "updated_at": "2026-12-27T10:59:08Z",
+  "pushed_at": "2026-12-27T10:01:27Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 344,
+  "age_days": 345,
   "days_since_push": 0,
-  "health_score": 85,
+  "health_score": 82,
   "health_components": {
-    "popularity": 87.1,
-    "momentum": 87.3,
+    "popularity": 87.2,
+    "momentum": 75.5,
     "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 68.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 524,
+    "stars_gained": 453,
     "days_span": 5,
-    "stars_per_day": 104.8,
-    "lifetime_stars_per_day": 66.16,
+    "stars_per_day": 90.6,
+    "lifetime_stars_per_day": 66.14,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -190,7 +190,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:34+00:00",
+  "fetched_at": "2026-12-27T11:11:41+00:00",
   "categories": [
     "billing",
     "billing-2",

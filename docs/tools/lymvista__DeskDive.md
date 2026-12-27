@@ -2,7 +2,7 @@
 
 # lymvista/DeskDive
 
-> Give any AI model or coding agent native desktop eyes and hands on Linux, macOS, and Windows.
+> description: Native Rust desktop control for any AI model or coding agent on Linux, macOS, and Windows.
 
 [Repository](https://github.com/lymvista/DeskDive) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,31 +12,31 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 6,441 |
-| Star velocity | 585.5/day (lifetime basis, 11d span) |
+| Stars | 6,598 |
+| Star velocity | 549.8/day (lifetime basis, 12d span) |
 | Health score | 89/100 |
-| Documentation | 71/100 |
+| Documentation | 70/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-12-15 |
-| Last push | 2026-12-25 (0 days ago) |
-| Analyzed README | 15,049 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-27 (0 days ago) |
+| Analyzed README | 14,299 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Agent runtime
 
-> rectly to MIT-SHM, ScreenShot2, ScreenCaptureKit, and Win32 with click-through HUD overlays and zero CUDA required by default.
+> for any AI model or coding agent on Linux, macOS, and Windows.
 
 ### MCP support
 
-> Shot2, ScreenCaptureKit, and Win32 with click-through HUD overlays and zero CUDA required by default.
+> ialog, and Stop responds in ~11 ms.
 
 ### Self-hostable
 
-> re agentshell across 14 named CLIs + custom (each CLI keeps its own auth and permissions; dsh has no connect dsh command and works as a preset or manual stdio MCP; cline requires desktop = "off").
+> Launch an installed foreground agent from DeskDive**: configure agentshell across 14 named CLIs + custom (each CLI keeps its own auth and permissions; see docs/host-protocol.md for per-CLI notes).
 
 ### GUI / desktop app
 
@@ -44,7 +44,7 @@
 
 ### Cross-agent support
 
-> Mentions Claude Code, Cline, Codex, Copilot
+> Mentions Claude Code, Codex, Copilot, Cursor
 
 ## Setup reality check
 
@@ -61,7 +61,7 @@
 
 ## Documentation quality
 
-Score **71/100**, based on these detected signals:
+Score **70/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -80,10 +80,10 @@ Score **71/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 76.2 |
+| popularity | 76.4 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 71.0 |
+| documentation | 70.0 |
 | accessibility | 100.0 |
 
 ---

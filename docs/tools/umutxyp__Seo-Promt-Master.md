@@ -12,17 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 614 |
+| Stars | 616 |
 | Star velocity | 0.8/day (history basis, 5d span) |
 | Health score | 53/100 |
 | Documentation | 63/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2022-03-18 |
-| Last push | 2026-12-16 (10 days ago) |
+| Last push | 2026-12-16 (11 days ago) |
 | Analyzed README | 25,630 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [riponcm/projectmem](https://github.com/riponcm/projectmem)** — Superseded by riponcm/projectmem: covers 100% of capabilities (4/4).
 
 ## What it solves
 

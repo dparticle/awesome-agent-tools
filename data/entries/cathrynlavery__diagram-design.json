@@ -6,9 +6,9 @@
   "url": "https://github.com/cathrynlavery/diagram-design",
   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
   "homepage": "https://diagramdesign.dev",
-  "stars": 84113,
-  "forks": 5678,
-  "open_issues": 41,
+  "stars": 84271,
+  "forks": 5692,
+  "open_issues": 39,
   "language": "HTML",
   "license": "MIT",
   "topics": [
@@ -22,39 +22,40 @@
     "svg"
   ],
   "created_at": "2026-04-16T18:01:16Z",
-  "updated_at": "2026-12-26T10:48:20Z",
-  "pushed_at": "2026-12-22T19:59:33Z",
+  "updated_at": "2026-12-27T10:55:23Z",
+  "pushed_at": "2026-12-26T19:29:46Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 253,
-  "days_since_push": 3,
-  "health_score": 92,
+  "age_days": 254,
+  "days_since_push": 0,
+  "health_score": 93,
   "health_components": {
     "popularity": 98.5,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 73.0,
-    "accessibility": 73.0
+    "accessibility": 80.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 788,
+    "stars_gained": 770,
     "days_span": 5,
-    "stars_per_day": 157.6,
-    "lifetime_stars_per_day": 332.46,
+    "stars_per_day": 154.0,
+    "lifetime_stars_per_day": 331.78,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "cathrynlavery/diagram-design",
-    "readme_chars": 67251,
+    "readme_chars": 68022,
     "capabilities": [
       "parallel-execution",
       "billing-metering",
       "skills-plugins",
       "mcp-support",
       "team-collaboration",
+      "gui-desktop",
       "cross-agent-support"
     ],
     "capability_evidence": {
@@ -63,6 +64,7 @@
       "skills-plugins": "skills/diagram-design/SKILL.md, and installs the whole skill (references/, assets/, scripts/) into every host root you select, including Cursor's:",
       "mcp-support": "arding can update references/style-guide.md; profile commands can read and save profiles under ~/.diagram-design/profiles/; and a project can contain a .diagram-design marker selecting a profile.",
       "team-collaboration": "",
+      "gui-desktop": "ette and fonts so every diagram after this one matches your site)",
       "cross-agent-support": "Mentions Amp, Claude Code, Cline, Codex"
     },
     "capability_hits": {
@@ -71,11 +73,12 @@
       "skills-plugins": 4,
       "mcp-support": 8,
       "team-collaboration": 1,
+      "gui-desktop": 1,
       "cross-agent-support": 9
     },
     "friction": {
       "level": "low",
-      "score": 27,
+      "score": 20,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
@@ -91,7 +94,8 @@
         "database migration"
       ],
       "friendliness_signals": [
-        "beginner-friendly"
+        "beginner-friendly",
+        "GUI application"
       ],
       "platforms": [
         "macOS",
@@ -137,7 +141,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.268
+      "external_link_ratio": 0.279
     },
     "highlights": [
       "python3 skills/diagram-design/scripts/verify_geometry.py reports 0 findings.",
@@ -153,7 +157,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:28+00:00",
+  "fetched_at": "2026-12-27T11:11:34+00:00",
   "categories": [
     "billing-2"
   ],

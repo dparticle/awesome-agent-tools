@@ -34,33 +34,33 @@
     "rust"
   ],
   "created_at": "2026-04-05T18:48:23Z",
-  "updated_at": "2026-12-25T17:18:06Z",
-  "pushed_at": "2026-12-26T08:00:13Z",
+  "updated_at": "2026-12-26T17:50:57Z",
+  "pushed_at": "2026-12-27T05:41:57Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 264,
+  "age_days": 265,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
     "popularity": 55.5,
-    "momentum": 0.8,
+    "momentum": 0.7,
     "maintenance": 100.0,
     "documentation": 55.0,
     "accessibility": 69.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 5,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 1.0,
-    "lifetime_stars_per_day": 2.27,
+    "stars_per_day": 0.8,
+    "lifetime_stars_per_day": 2.26,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "RooAGI/Membrick",
-    "readme_chars": 8484,
+    "readme_chars": 9036,
     "capabilities": [
       "memory-context",
       "agent-runtime",
@@ -127,7 +127,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.707
+      "external_link_ratio": 0.885
     },
     "highlights": [
       "Ranks current evidence ahead of superseded guidance, with sources",
@@ -144,7 +144,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:01:04+00:00",
+  "fetched_at": "2026-12-27T11:12:16+00:00",
   "categories": [
     "sessions"
   ],
@@ -170,14 +170,14 @@
         "mcp-support",
         "memory-context"
       ],
-      "star_ratio": 14.513,
-      "momentum_ratio": 11.4,
+      "star_ratio": 14.526,
+      "momentum_ratio": 14.0,
       "setup_delta": 3,
       "dominance": 0.985,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "14.51x the stars (8,693 vs 599)",
-        "11.40x the star velocity (11.4/day vs 1.0/day)",
+        "14.53x the stars (8,701 vs 599)",
+        "14.00x the star velocity (11.2/day vs 0.8/day)",
         "slightly heavier setup (+3 friction, within tolerance)"
       ],
       "reasons_zh": [],

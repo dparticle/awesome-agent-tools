@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 422 |
-| Star velocity | 5.6/day (history basis, 5d span) |
+| Stars | 426 |
+| Star velocity | 4.8/day (history basis, 5d span) |
 | Health score | 54/100 |
 | Documentation | 76/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Go |
 | Created | 2026-11-07 |
-| Last push | 2026-12-26 (0 days ago) |
-| Analyzed README | 42,405 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-27 (0 days ago) |
+| Analyzed README | 42,441 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -50,7 +50,7 @@
 
 ### Agent runtime
 
-> Free Models • Comparison • Deployment • FAQ • Docs • Wiki
+> s • Comparison • Deployment • FAQ • Docs • Wiki
 
 ### MCP support
 
@@ -113,8 +113,8 @@ Score **76/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 52.5 |
-| momentum | 4.7 |
+| popularity | 52.6 |
+| momentum | 4.0 |
 | maintenance | 100.0 |
 | documentation | 76.0 |
 | accessibility | 52.0 |

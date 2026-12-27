@@ -6,20 +6,20 @@
   "url": "https://github.com/wenfxl/openai-cpa",
   "description": "Enterprise Distributed Automation Platform for massive concurrent workload execution. Unifies elastic cluster orchestration, multi-channel identity verification messaging, real-time ops telemetry, and multi-warehouse lifecycle control (CPA / Sub2API / Image2API) in one high-throughput control plane.",
   "homepage": "",
-  "stars": 1397,
+  "stars": 1398,
   "forks": 433,
   "open_issues": 11,
   "language": "",
   "license": "NOASSERTION",
   "topics": [],
   "created_at": "2026-03-23T05:59:01Z",
-  "updated_at": "2026-12-23T17:22:49Z",
+  "updated_at": "2026-12-26T21:15:06Z",
   "pushed_at": "2026-11-17T12:08:56Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 278,
-  "days_since_push": 38,
+  "age_days": 279,
+  "days_since_push": 39,
   "health_score": 49,
   "health_components": {
     "popularity": 62.9,
@@ -33,7 +33,7 @@
     "stars_gained": 2,
     "days_span": 5,
     "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 5.03,
+    "lifetime_stars_per_day": 5.01,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -131,17 +131,71 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:49+00:00",
+  "fetched_at": "2026-12-27T11:12:00+00:00",
   "categories": [
     "memory-sessions",
-    "parallelism"
+    "mobile"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "mobile",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by milind-soni/OpenMausBot: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 milind-soni/OpenMausBot 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "milind-soni/OpenMausBot",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "wenfxl/openai-cpa",
+      "challenger": "milind-soni/openmausbot",
+      "incumbent_name": "wenfxl/openai-cpa",
+      "challenger_name": "milind-soni/OpenMausBot",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "multi-agent-orchestration",
+        "notifications",
+        "security-isolation",
+        "skills-plugins"
+      ],
+      "star_ratio": 23.891,
+      "momentum_ratio": 170.0,
+      "setup_delta": -23,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "23.89x the stars (33,399 vs 1,398)",
+        "170.00x the star velocity (68.0/day vs 0.4/day)",
+        "no harder to set up (34 vs 57 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "api-gateway",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "voice-input"
+        ],
+        "incumbent_health": 49,
+        "challenger_health": 78,
+        "incumbent_setup_score": 57,
+        "challenger_setup_score": 34
+      }
+    }
   }
 }

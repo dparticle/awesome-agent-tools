@@ -6,9 +6,9 @@
   "url": "https://github.com/LodyAI/Lody",
   "description": "Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing.",
   "homepage": "https://lody.ai",
-  "stars": 2190,
-  "forks": 246,
-  "open_issues": 397,
+  "stars": 2218,
+  "forks": 252,
+  "open_issues": 418,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -33,33 +33,33 @@
     "vibe-coding"
   ],
   "created_at": "2026-08-07T02:09:16Z",
-  "updated_at": "2026-12-26T10:02:16Z",
-  "pushed_at": "2026-12-26T10:45:59Z",
+  "updated_at": "2026-12-27T10:21:37Z",
+  "pushed_at": "2026-12-27T11:07:18Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 141,
+  "age_days": 142,
   "days_since_push": 0,
   "health_score": 61,
   "health_components": {
-    "popularity": 66.8,
-    "momentum": 12.9,
+    "popularity": 66.9,
+    "momentum": 13.0,
     "maintenance": 100.0,
     "documentation": 45.0,
     "accessibility": 96.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2190,
-    "days_span": 141,
-    "stars_per_day": 15.53,
-    "lifetime_stars_per_day": 15.53,
+    "stars_gained": 2218,
+    "days_span": 142,
+    "stars_per_day": 15.62,
+    "lifetime_stars_per_day": 15.62,
     "basis": "lifetime",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "LodyAI/Lody",
-    "readme_chars": 17604,
+    "readme_chars": 17569,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -137,7 +137,7 @@
       "Claude Code",
       "Codex"
     ],
-    "summary_en": "Run Claude Code, Codex, and others on your machines — multiplayer, multi-device, any agent.",
+    "summary_en": "Run Claude Code, Codex, and others on your machines — multi-device, multi-agent.",
     "summary_zh": "",
     "install_hint": "curl -fsSL https://api.lody.ai/install.sh | sh",
     "source": "raw:HEAD/README.md",
@@ -145,14 +145,14 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.534
+      "external_link_ratio": 1.537
     },
     "highlights": [
       "Control the workspace: Read and edit Today notes, manage @Role presets, launch iOS/Android simulator & web previews, and configure MCP servers.",
       "Test beside the chat. Operate a remote iOS or Android simulator, or annotate a live web page directly.",
       "Every device, connected. One command adds a machine. Continue on native iOS or Android."
     ],
-    "summary_zh_native": "轻松连接你的所有 Coding Agent 与机器，并与团队实时协作。",
+    "summary_zh_native": "在你的机器上运行 Claude Code、Codex 等 Agent——跨设备、多 Agent 并行，需要时随时协作。",
     "highlights_zh": [
       "控制工作区： 读写 Today 笔记、管理 @Role 预设、启动 iOS / Android 模拟器与网页预览、配置 MCP 服务器。",
       "在对话旁调试： 直接操作远程 iOS / Android 模拟器，或在实时网页上点选元素、给 Agent 留批注。",
@@ -166,10 +166,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:44+00:00",
+  "fetched_at": "2026-12-27T11:11:54+00:00",
   "categories": [
-    "gateways",
     "isolation-parallelism",
+    "memory-sessions",
     "mobile"
   ],
   "primary_category": "mobile",
@@ -198,14 +198,14 @@
         "self-hosted",
         "worktree-isolation"
       ],
-      "star_ratio": 13.216,
-      "momentum_ratio": 5.087,
+      "star_ratio": 13.078,
+      "momentum_ratio": 4.917,
       "setup_delta": 12,
-      "dominance": 0.94,
+      "dominance": 0.938,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "13.22x the stars (28,943 vs 2,190)",
-        "5.09x the star velocity (79.0/day vs 15.5/day)",
+        "13.08x the stars (29,008 vs 2,218)",
+        "4.92x the star velocity (76.8/day vs 15.6/day)",
         "slightly heavier setup (+12 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -226,11 +226,12 @@
           "gui-desktop",
           "mcp-support",
           "mobile-access",
+          "model-routing",
           "multi-agent-orchestration",
-          "parallel-execution",
           "remote-control",
           "security-isolation",
           "self-hosted",
+          "skills-plugins",
           "voice-input",
           "worktree-isolation"
         ],

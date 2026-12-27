@@ -12,17 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 613 |
-| Star velocity | 0.2/day (history basis, 5d span) |
+| Stars | 614 |
+| Star velocity | 0.4/day (history basis, 5d span) |
 | Health score | 57/100 |
 | Documentation | 63/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-02-06 |
-| Last push | 2026-12-26 (0 days ago) |
+| Last push | 2026-12-27 (0 days ago) |
 | Analyzed README | 11,299 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -71,8 +73,8 @@ Score **63/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 55.7 |
-| momentum | 0.2 |
+| popularity | 55.8 |
+| momentum | 0.3 |
 | maintenance | 100.0 |
 | documentation | 63.0 |
 | accessibility | 96.0 |

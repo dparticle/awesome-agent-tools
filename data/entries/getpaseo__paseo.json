@@ -6,9 +6,9 @@
   "url": "https://github.com/getpaseo/paseo",
   "description": "Orchestrate multiple coding agents from desktop and mobile",
   "homepage": "https://paseo.sh",
-  "stars": 28943,
-  "forks": 3634,
-  "open_issues": 2140,
+  "stars": 29008,
+  "forks": 3640,
+  "open_issues": 2138,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -29,39 +29,40 @@
     "windows"
   ],
   "created_at": "2025-10-13T12:27:02Z",
-  "updated_at": "2026-12-26T10:46:35Z",
-  "pushed_at": "2026-12-26T10:56:41Z",
+  "updated_at": "2026-12-27T10:39:18Z",
+  "pushed_at": "2026-12-27T11:08:33Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 438,
+  "age_days": 439,
   "days_since_push": 0,
   "health_score": 79,
   "health_components": {
-    "popularity": 89.2,
-    "momentum": 65.8,
+    "popularity": 89.3,
+    "momentum": 64.0,
     "maintenance": 100.0,
-    "documentation": 51.0,
+    "documentation": 52.0,
     "accessibility": 84.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 395,
+    "stars_gained": 384,
     "days_span": 5,
-    "stars_per_day": 79.0,
+    "stars_per_day": 76.8,
     "lifetime_stars_per_day": 66.08,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "getpaseo/paseo",
-    "readme_chars": 9413,
+    "readme_chars": 10048,
     "capabilities": [
       "remote-control",
       "mobile-access",
       "multi-agent-orchestration",
-      "parallel-execution",
       "worktree-isolation",
+      "model-routing",
+      "skills-plugins",
       "agent-runtime",
       "mcp-support",
       "security-isolation",
@@ -71,30 +72,32 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "remote-control": "",
-      "mobile-access": "emon machine and inside connected clients; install only code you trust.",
-      "multi-agent-orchestration": "once, each in its own worktree, on one machine or several.",
-      "parallel-execution": "Paseo is an open source agentic development environment for desktop, mobile, web, and CLI.",
-      "worktree-isolation": "nt environment for desktop, mobile, web, and CLI.",
-      "agent-runtime": ", composer pills, attachment sources, timeline items, themes.",
-      "mcp-support": ": screens, sidebar items, workspace panels, Command Center items, slash commands, composer pills, attachment sources, timeline items, themes.",
-      "security-isolation": "ndroid, desktop, web, and CLI.",
-      "self-hosted": ", launch other agents, and talk to them, across providers.",
-      "gui-desktop": "ode, Codex, Copilot, OpenCode, Pi, Antigravity, Mistral Vibe, and Muse Code agents.",
-      "voice-input": ", your configs, and your skills.",
+      "remote-control": "e Supported providers for the full list and setup steps.",
+      "mobile-access": "them messages, across providers.",
+      "multi-agent-orchestration": "alled them, with your skills and configuration.",
+      "worktree-isolation": "Mistral Vibe, Muse Code, and many other agents as you installed them, with your skills and configuration.",
+      "model-routing": "and subscriptions: Paseo runs Claude Code, Codex, Copilot, OpenCode, Pi, Cursor, Antigravity, Mistral Vibe, Muse Code, and many other agents as you installed them, with your skills and configuration.",
+      "skills-plugins": "",
+      "agent-runtime": "s, attachment sources, timeline items, and themes.",
+      "mcp-support": "s on your laptop, a server at home, or the cloud.",
+      "security-isolation": "changes, and merge from iOS or Android, wherever you are.",
+      "self-hosted": "",
+      "gui-desktop": "wnload or the GitHub releases page.",
+      "voice-input": "al end-to-end encrypted relay.",
       "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Cursor"
     },
     "capability_hits": {
       "remote-control": 2,
       "mobile-access": 2,
-      "multi-agent-orchestration": 4,
-      "parallel-execution": 2,
-      "worktree-isolation": 4,
-      "agent-runtime": 2,
-      "mcp-support": 2,
+      "multi-agent-orchestration": 2,
+      "worktree-isolation": 2,
+      "model-routing": 1,
+      "skills-plugins": 1,
+      "agent-runtime": 3,
+      "mcp-support": 3,
       "security-isolation": 2,
-      "self-hosted": 2,
-      "gui-desktop": 4,
+      "self-hosted": 1,
+      "gui-desktop": 2,
       "voice-input": 1,
       "cross-agent-support": 6
     },
@@ -125,7 +128,7 @@
       "note_en": "Easy. install via npx one-liner, global npm install; needs docker run, npm install/build; configure environment variables; GUI application",
       "note_zh": "较易上手。可通过 npx one-liner、global npm install 安装；需要 docker run、npm install/build；需配置 environment variables；GUI application"
     },
-    "doc_score": 51,
+    "doc_score": 52,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
@@ -144,7 +147,7 @@
       "Cursor",
       "Copilot"
     ],
-    "summary_en": "Paseo is an open source agentic development environment for desktop, mobile, web, and CLI.",
+    "summary_en": "Run many coding agents at once, on any machine.",
     "summary_zh": "",
     "install_hint": "npm install -g @getpaseo/cli",
     "source": "raw:HEAD/README.md",
@@ -154,13 +157,13 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 2.868
+      "external_link_ratio": 3.085
     },
     "highlights": [
-      "Cross-device: iOS, Android, desktop, web, and CLI.",
-      "Privacy-first: No telemetry, tracking, or forced login.",
-      "Built-in orchestration: Agents in Paseo can create worktrees, launch other agents, and talk to them, across providers.",
-      "Parallel agents: Run many agents at once, each in its own worktree."
+      "Automation: Use the CLI, the TypeScript SDK, or the MCP server.",
+      "Any machine: Run agents on your laptop, a server at home, or the cloud.",
+      "Native mobile apps: Start agents, use terminals, review changes, and merge from iOS or Android, wherever you are.",
+      "Orchestration: An agent in Paseo can create worktrees, start other agents, and send them messages, across providers."
     ],
     "summary_zh_native": "在你自己的机器上并行运行 agents。无论在手机上还是桌前，都能推进交付。",
     "highlights_zh": [
@@ -176,9 +179,9 @@
     "seed_reason": "Orchestrate several coding agents from desktop and mobile; easier on-ramp than Orca.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-26T11:00:02+00:00",
+  "fetched_at": "2026-12-27T11:11:04+00:00",
   "categories": [
-    "isolation-parallelism",
+    "memory-sessions",
     "mobile",
     "security"
   ],

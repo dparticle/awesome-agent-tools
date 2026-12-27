@@ -6,9 +6,9 @@
   "url": "https://github.com/paperclipai/paperclip",
   "description": "The open-source app everyone uses to manage agents at work",
   "homepage": "https://paperclip.ing",
-  "stars": 124484,
-  "forks": 20788,
-  "open_issues": 6960,
+  "stars": 124670,
+  "forks": 20810,
+  "open_issues": 7016,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "workflow-automation"
   ],
   "created_at": "2026-03-02T15:01:51Z",
-  "updated_at": "2026-12-26T10:57:15Z",
-  "pushed_at": "2026-12-26T09:44:46Z",
+  "updated_at": "2026-12-27T11:01:06Z",
+  "pushed_at": "2026-12-27T11:00:59Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 298,
+  "age_days": 299,
   "days_since_push": 0,
   "health_score": 89,
   "health_components": {
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1048,
+    "stars_gained": 1016,
     "days_span": 5,
-    "stars_per_day": 209.6,
-    "lifetime_stars_per_day": 417.73,
+    "stars_per_day": 203.2,
+    "lifetime_stars_per_day": 416.96,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "paperclipai/paperclip",
-    "readme_chars": 35676,
+    "readme_chars": 35644,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -89,7 +89,7 @@
       "usage-analytics": "hard-stops, and agent pause/resume/terminate.",
       "session-persistence": "",
       "memory-context": "",
-      "skills-plugins": "ntelemetry/api is a normal server dependency; the SDK, auto-instrumentation, and exporter packages are optional peer dependencies — install them only if you want tracing.",
+      "skills-plugins": "test does not run Playwright.",
       "agent-runtime": "delegation and supported managed connections.",
       "mcp-support": "xe.dev, self-hosted Kubernetes)",
       "security-isolation": "bility-gated host services, job scheduling, tool exposure, and UI contributions.",
@@ -193,7 +193,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:23+00:00",
+  "fetched_at": "2026-12-27T11:11:30+00:00",
   "categories": [
     "mobile",
     "security",

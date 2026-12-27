@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,791 |
-| Star velocity | 8.4/day (history basis, 5d span) |
-| Health score | 64/100 |
+| Stars | 5,801 |
+| Star velocity | 7.8/day (history basis, 5d span) |
+| Health score | 63/100 |
 | Documentation | 73/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-03-24 |
-| Last push | 2026-12-25 (0 days ago) |
-| Analyzed README | 95,607 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-26 (0 days ago) |
+| Analyzed README | 95,903 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -68,7 +68,7 @@
 
 ### MCP support
 
-> lt patterns, and what works in practice.*
+> ult patterns, and what works in practice.
 
 ### Security & isolation
 
@@ -118,7 +118,7 @@ Score **73/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 75.3 |
-| momentum | 7.0 |
+| momentum | 6.5 |
 | maintenance | 100.0 |
 | documentation | 73.0 |
 | accessibility | 76.0 |

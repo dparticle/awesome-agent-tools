@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 278,
-  "days_since_push": 0,
+  "age_days": 279,
+  "days_since_push": 1,
   "health_score": 57,
   "health_components": {
     "popularity": 51.6,
@@ -173,10 +173,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:01:15+00:00",
+  "fetched_at": "2026-12-27T11:12:31+00:00",
   "categories": [
     "billing-2",
-    "desktop-ui",
     "isolation-parallelism"
   ],
   "primary_category": "isolation-parallelism",

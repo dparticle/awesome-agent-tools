@@ -6,34 +6,34 @@
   "url": "https://github.com/trycompai/crm",
   "description": "Comp AI CRM is an open source, CRM designed for AI agents. Agentic-first CRM.",
   "homepage": "https://trycrm.ai",
-  "stars": 12525,
+  "stars": 12529,
   "forks": 1866,
   "open_issues": 23,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
   "created_at": "2026-07-31T21:38:51Z",
-  "updated_at": "2026-12-26T10:53:35Z",
+  "updated_at": "2026-12-26T23:33:49Z",
   "pushed_at": "2026-11-01T22:51:10Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "release",
-  "age_days": 147,
-  "days_since_push": 54,
+  "age_days": 148,
+  "days_since_push": 55,
   "health_score": 48,
   "health_components": {
     "popularity": 82.0,
-    "momentum": 3.5,
+    "momentum": 3.2,
     "maintenance": 78.0,
     "documentation": 49.0,
     "accessibility": 10.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 21,
+    "stars_gained": 19,
     "days_span": 5,
-    "stars_per_day": 4.2,
-    "lifetime_stars_per_day": 85.2,
+    "stars_per_day": 3.8,
+    "lifetime_stars_per_day": 84.66,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -121,10 +121,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:12+00:00",
+  "fetched_at": "2026-12-27T11:11:16+00:00",
   "categories": [
-    "billing-2",
-    "gateways"
+    "billing-2"
   ],
   "primary_category": "billing-2",
   "lifecycle": {

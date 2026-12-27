@@ -6,8 +6,8 @@
   "url": "https://github.com/clipy-recorder/clipy",
   "description": "Open-source AI screen recorder and Loom alternative for Mac, Windows and Linux. Record your screen and talk: AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
   "homepage": "https://clipy.online",
-  "stars": 5987,
-  "forks": 5237,
+  "stars": 6010,
+  "forks": 5241,
   "open_issues": 125,
   "language": "Rust",
   "license": "Apache-2.0",
@@ -34,37 +34,40 @@
     "windows"
   ],
   "created_at": "2026-11-22T16:08:49Z",
-  "updated_at": "2026-12-26T10:49:14Z",
-  "pushed_at": "2026-12-26T03:40:33Z",
+  "updated_at": "2026-12-27T09:46:11Z",
+  "pushed_at": "2026-12-27T00:36:28Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 33,
+  "age_days": 34,
   "days_since_push": 0,
-  "health_score": 84,
+  "health_score": 83,
   "health_components": {
-    "popularity": 75.5,
+    "popularity": 75.6,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 65.0,
-    "accessibility": 71.0
+    "accessibility": 65.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1326,
+    "stars_gained": 996,
     "days_span": 5,
-    "stars_per_day": 265.2,
-    "lifetime_stars_per_day": 181.42,
+    "stars_per_day": 199.2,
+    "lifetime_stars_per_day": 176.76,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "clipy-recorder/clipy",
-    "readme_chars": 32161,
+    "readme_chars": 38673,
     "capabilities": [
+      "auto-failover",
       "mobile-access",
       "model-routing",
       "api-gateway",
+      "billing-metering",
+      "agent-runtime",
       "mcp-support",
       "self-hosted",
       "team-collaboration",
@@ -72,19 +75,25 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
+      "auto-failover": "i@latest setup --on-device",
       "mobile-access": "",
       "model-routing": "he Gemini CLI extension with the same /watch command, generated from the Claude watch skill.",
       "api-gateway": "he Gemini CLI extension with the same /watch command, generated from the Claude watch skill.",
+      "billing-metering": "Then show your AI agent how it's done: record your screen, talk it through, press Enter, and Claude Code opens with the recording and gets to work.",
+      "agent-runtime": "ew, if you have it With winget, which asks you to accept its terms With apt, dnf or pacman, which asks for your password",
       "mcp-support": "dex, or only the Clipy skill with --skill-only.",
       "self-hosted": "",
       "team-collaboration": "",
-      "gui-desktop": ". Claude gets what you said,",
+      "gui-desktop": "Cursor and it knows what you showed it.",
       "cross-agent-support": "Mentions Claude Code, Codex, Cursor, Gemini CLI"
     },
     "capability_hits": {
+      "auto-failover": 1,
       "mobile-access": 1,
       "model-routing": 1,
       "api-gateway": 1,
+      "billing-metering": 1,
+      "agent-runtime": 1,
       "mcp-support": 4,
       "self-hosted": 2,
       "team-collaboration": 1,
@@ -93,7 +102,7 @@
     },
     "friction": {
       "level": "low",
-      "score": 29,
+      "score": 35,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
@@ -110,6 +119,7 @@
       ],
       "config_signals": [
         "config file",
+        "sign-in required",
         "database migration",
         "server/reverse-proxy setup"
       ],
@@ -125,8 +135,8 @@
         "Android",
         "Web"
       ],
-      "note_en": "Easy. install via npx one-liner, Homebrew install; needs git clone (build from source), pnpm install/build; configure config file, database migration; one-click setup",
-      "note_zh": "较易上手。可通过 npx one-liner、Homebrew install 安装；需要 git clone (build from source)、pnpm install/build；需配置 config file、database migration；one-click setup"
+      "note_en": "Easy. install via npx one-liner, Homebrew install; needs git clone (build from source), pnpm install/build; configure config file, sign-in required; one-click setup",
+      "note_zh": "较易上手。可通过 npx one-liner、Homebrew install 安装；需要 git clone (build from source)、pnpm install/build；需配置 config file、sign-in required；one-click setup"
     },
     "doc_score": 65,
     "doc_signals": [
@@ -151,7 +161,7 @@
     ],
     "summary_en": "The open-source, AI-native screen recorder.",
     "summary_zh": "",
-    "install_hint": "npm i -g @clipy/cli",
+    "install_hint": "npx -y @clipy/cli@latest setup",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
@@ -159,9 +169,10 @@
       "signals": [
         "link-directory table of contents"
       ],
-      "external_link_ratio": 1.119
+      "external_link_ratio": 0.957
     },
     "highlights": [
+      "For every recording your agent starts: clipy speech on-device, or npx -y @clipy/cli@latest setup --on-device",
       "Everywhere you record. macOS, Windows, Linux (the desktop app on X11,",
       "Share in seconds. Clipy uploads while you record, so the link is ready",
       "Watch: Clipy open source in 90 seconds"
@@ -175,11 +186,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:38+00:00",
+  "fetched_at": "2026-12-27T11:11:46+00:00",
   "categories": [
+    "billing-2",
     "desktop-ui",
-    "gateways",
-    "security"
+    "gateways"
   ],
   "primary_category": "gateways",
   "lifecycle": {

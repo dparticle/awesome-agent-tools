@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 8,648 |
-| Star velocity | 786.2/day (lifetime basis, 11d span) |
+| Stars | 9,015 |
+| Star velocity | 352.0/day (history basis, 5d span) |
 | Health score | 87/100 |
 | Documentation | 72/100 |
 | Tier | 🏆 Flagship |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-12-14 |
-| Last push | 2026-12-26 (0 days ago) |
+| Last push | 2026-12-27 (0 days ago) |
 | Analyzed README | 39,335 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** — Superseded by walidboulanouar/freefall: covers 100% of capabilities (4/4).
@@ -77,7 +77,7 @@ Score **72/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 78.7 |
+| popularity | 79.1 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 72.0 |

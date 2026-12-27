@@ -8,7 +8,7 @@
   "homepage": "https://www.aidevops.sh",
   "stars": 490,
   "forks": 85,
-  "open_issues": 7,
+  "open_issues": 6,
   "language": "Shell",
   "license": "MIT",
   "topics": [
@@ -34,11 +34,11 @@
   ],
   "created_at": "2025-11-09T05:15:11Z",
   "updated_at": "2026-12-22T18:00:25Z",
-  "pushed_at": "2026-12-26T05:47:48Z",
+  "pushed_at": "2026-12-27T10:34:52Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 412,
+  "age_days": 413,
   "days_since_push": 0,
   "health_score": 54,
   "health_components": {
@@ -59,7 +59,7 @@
   },
   "analysis": {
     "full_name": "marcusquinn/aidevops",
-    "readme_chars": 54844,
+    "readme_chars": 55345,
     "capabilities": [
       "multi-account-switching",
       "multi-agent-orchestration",
@@ -94,7 +94,7 @@
       "parallel-execution": 1,
       "worktree-isolation": 6,
       "model-routing": 2,
-      "billing-metering": 3,
+      "billing-metering": 4,
       "memory-context": 1,
       "skills-plugins": 2,
       "mcp-support": 5,
@@ -118,7 +118,9 @@
       ],
       "config_signals": [
         "environment variables",
+        "API key configuration",
         "OAuth login flow",
+        "sign-in required",
         "database migration",
         "server/reverse-proxy setup",
         "process manager"
@@ -130,8 +132,8 @@
         "Linux",
         "Web"
       ],
-      "note_en": "Some setup. install via Homebrew install, global npm install; needs git clone (build from source), npm install/build; configure environment variables, OAuth login flow",
-      "note_zh": "需要一些配置。可通过 Homebrew install、global npm install 安装；需要 git clone (build from source)、npm install/build；需配置 environment variables、OAuth login flow"
+      "note_en": "Some setup. install via Homebrew install, global npm install; needs git clone (build from source), npm install/build; configure environment variables, API key configuration",
+      "note_zh": "需要一些配置。可通过 Homebrew install、global npm install 安装；需要 git clone (build from source)、npm install/build；需配置 environment variables、API key configuration"
     },
     "doc_score": 76,
     "doc_signals": [
@@ -167,7 +169,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.292
+      "external_link_ratio": 0.289
     },
     "highlights": [
       "OpenCode 1.x to 2.x runtime and rollback:",
@@ -184,11 +186,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:01:09+00:00",
+  "fetched_at": "2026-12-27T11:12:23+00:00",
   "categories": [
     "billing-2",
     "isolation-parallelism",
-    "memory-sessions"
+    "sessions"
   ],
   "primary_category": "isolation-parallelism",
   "lifecycle": {

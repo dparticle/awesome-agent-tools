@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 503 |
-| Star velocity | 0.4/day (history basis, 5d span) |
+| Stars | 502 |
+| Star velocity | 0.0/day (history basis, 5d span) |
 | Health score | 48/100 |
 | Documentation | 38/100 |
 | Tier | 🔹 Notable |
@@ -21,10 +21,10 @@
 | License | GPL-3.0 |
 | Language | TypeScript |
 | Created | 2026-09-28 |
-| Last push | 2026-12-08 (17 days ago) |
+| Last push | 2026-12-08 (18 days ago) |
 | Analyzed README | 20,390 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [getpaseo/paseo](https://github.com/getpaseo/paseo)** — Superseded by getpaseo/paseo: covers 100% of capabilities (8/8).
+> ⚠️ **Superseded by [callstack/agent-device](https://github.com/callstack/agent-device)** — Superseded by callstack/agent-device: covers 100% of capabilities (8/8).
 
 ## What it solves
 
@@ -81,7 +81,7 @@ Score **38/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 54.0 |
-| momentum | 0.3 |
+| momentum | 0.0 |
 | maintenance | 92.0 |
 | documentation | 38.0 |
 | accessibility | 73.0 |

@@ -7,7 +7,7 @@
   "description": "33 battle-tested skills + minimal .claude harness for any coding agent (Claude Code, Cursor, Codex, Gemini CLI).",
   "homepage": "",
   "stars": 760,
-  "forks": 127,
+  "forks": 126,
   "open_issues": 0,
   "language": "Shell",
   "license": "MIT",
@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 179,
-  "days_since_push": 164,
+  "age_days": 180,
+  "days_since_push": 165,
   "health_score": 46,
   "health_components": {
     "popularity": 57.6,
@@ -33,7 +33,7 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 4.25,
+    "lifetime_stars_per_day": 4.22,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -128,10 +128,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:01:00+00:00",
+  "fetched_at": "2026-12-27T11:12:13+00:00",
   "categories": [
-    "memory-sessions",
-    "parallelism"
+    "memory-sessions"
   ],
   "primary_category": "memory-sessions",
   "lifecycle": {
@@ -156,14 +155,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 72.532,
-      "momentum_ratio": 1955.0,
+      "star_ratio": 72.759,
+      "momentum_ratio": 1337.0,
       "setup_delta": 4,
       "dominance": 0.98,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "72.53x the stars (55,124 vs 760)",
-        "1955.00x the star velocity (391.0/day vs 0.2/day)",
+        "72.76x the stars (55,297 vs 760)",
+        "1337.00x the star velocity (267.4/day vs 0.2/day)",
         "slightly heavier setup (+4 friction, within tolerance)"
       ],
       "reasons_zh": [],

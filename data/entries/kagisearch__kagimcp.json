@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 743,
-  "days_since_push": 17,
+  "age_days": 744,
+  "days_since_push": 18,
   "health_score": 46,
   "health_components": {
     "popularity": 55.4,
@@ -124,22 +124,23 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:01:04+00:00",
+  "fetched_at": "2026-12-27T11:12:17+00:00",
   "categories": [
+    "billing-2",
     "gateways"
   ],
   "primary_category": "gateways",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by nexu-io/open-design: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 nexu-io/open-design 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "nexu-io/open-design",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
     "challenger": "",
     "supersede": {
       "incumbent": "kagisearch/kagimcp",
-      "challenger": "nexu-io/open-design",
+      "challenger": "cheaper-inference/omniroute",
       "incumbent_name": "kagisearch/kagimcp",
-      "challenger_name": "nexu-io/open-design",
+      "challenger_name": "cheaper-inference/OmniRoute",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -150,15 +151,15 @@
         "model-routing",
         "self-hosted"
       ],
-      "star_ratio": 192.839,
-      "momentum_ratio": 606.0,
-      "setup_delta": -17,
+      "star_ratio": 164.414,
+      "momentum_ratio": 1256.0,
+      "setup_delta": -14,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "192.84x the stars (113,582 vs 589)",
-        "606.00x the star velocity (121.2/day vs 0.2/day)",
-        "no harder to set up (29 vs 46 friction)"
+        "164.41x the stars (96,840 vs 589)",
+        "1256.00x the star velocity (251.2/day vs 0.2/day)",
+        "no harder to set up (32 vs 46 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -171,20 +172,27 @@
         "challenger_capabilities": [
           "agent-runtime",
           "api-gateway",
+          "auto-failover",
+          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
+          "memory-context",
           "mobile-access",
           "model-routing",
-          "quota-distribution",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
           "self-hosted",
-          "session-persistence",
-          "skills-plugins"
+          "skills-plugins",
+          "usage-analytics",
+          "worktree-isolation"
         ],
         "incumbent_health": 46,
-        "challenger_health": 95,
+        "challenger_health": 94,
         "incumbent_setup_score": 46,
-        "challenger_setup_score": 29
+        "challenger_setup_score": 32
       }
     }
   }

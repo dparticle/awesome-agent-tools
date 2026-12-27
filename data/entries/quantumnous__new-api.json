@@ -6,9 +6,9 @@
   "url": "https://github.com/QuantumNous/new-api",
   "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
   "homepage": "https://www.newapi.ai",
-  "stars": 54242,
-  "forks": 13271,
-  "open_issues": 1323,
+  "stars": 54269,
+  "forks": 13272,
+  "open_issues": 1293,
   "language": "Go",
   "license": "AGPL-3.0",
   "topics": [
@@ -25,27 +25,27 @@
     "self-hosted"
   ],
   "created_at": "2023-11-10T19:33:36Z",
-  "updated_at": "2026-12-26T10:15:41Z",
-  "pushed_at": "2026-12-26T09:53:07Z",
+  "updated_at": "2026-12-27T11:08:01Z",
+  "pushed_at": "2026-12-27T10:22:26Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1141,
+  "age_days": 1142,
   "days_since_push": 0,
-  "health_score": 72,
+  "health_score": 70,
   "health_components": {
     "popularity": 94.7,
-    "momentum": 55.7,
+    "momentum": 47.2,
     "maintenance": 100.0,
     "documentation": 75.0,
     "accessibility": 0.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 334,
+    "stars_gained": 283,
     "days_span": 5,
-    "stars_per_day": 66.8,
-    "lifetime_stars_per_day": 47.54,
+    "stars_per_day": 56.6,
+    "lifetime_stars_per_day": 47.52,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -147,11 +147,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:31+00:00",
+  "fetched_at": "2026-12-27T11:11:38+00:00",
   "categories": [
     "billing-2",
-    "gateways",
-    "security"
+    "failover",
+    "gateways"
   ],
   "primary_category": "gateways",
   "lifecycle": {
@@ -178,14 +178,14 @@
         "skills-plugins",
         "usage-analytics"
       ],
-      "star_ratio": 1.78,
-      "momentum_ratio": 3.623,
+      "star_ratio": 1.784,
+      "momentum_ratio": 4.438,
       "setup_delta": -68,
-      "dominance": 0.841,
+      "dominance": 0.867,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "1.78x the stars (96,561 vs 54,242)",
-        "3.62x the star velocity (242.0/day vs 66.8/day)",
+        "1.78x the stars (96,840 vs 54,269)",
+        "4.44x the star velocity (251.2/day vs 56.6/day)",
         "no harder to set up (32 vs 100 friction)"
       ],
       "reasons_zh": [],
@@ -219,7 +219,7 @@
           "usage-analytics",
           "worktree-isolation"
         ],
-        "incumbent_health": 72,
+        "incumbent_health": 70,
         "challenger_health": 94,
         "incumbent_setup_score": 100,
         "challenger_setup_score": 32

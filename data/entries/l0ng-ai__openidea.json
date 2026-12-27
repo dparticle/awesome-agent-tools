@@ -6,9 +6,9 @@
   "url": "https://github.com/l0ng-ai/openidea",
   "description": "Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.",
   "homepage": "https://openidea.sh",
-  "stars": 17229,
-  "forks": 1727,
-  "open_issues": 651,
+  "stars": 17296,
+  "forks": 1744,
+  "open_issues": 645,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -29,16 +29,16 @@
     "terminal"
   ],
   "created_at": "2026-10-21T12:23:14Z",
-  "updated_at": "2026-12-26T10:55:41Z",
-  "pushed_at": "2026-12-26T08:14:26Z",
+  "updated_at": "2026-12-27T10:56:07Z",
+  "pushed_at": "2026-12-27T09:23:41Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 65,
+  "age_days": 66,
   "days_since_push": 0,
   "health_score": 85,
   "health_components": {
-    "popularity": 84.7,
+    "popularity": 84.8,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 37.0,
@@ -46,10 +46,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 17229,
-    "days_span": 65,
-    "stars_per_day": 265.06,
-    "lifetime_stars_per_day": 265.06,
+    "stars_gained": 17296,
+    "days_span": 66,
+    "stars_per_day": 262.06,
+    "lifetime_stars_per_day": 262.06,
     "basis": "lifetime",
     "is_fast_riser": true
   },
@@ -123,7 +123,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:10+00:00",
+  "fetched_at": "2026-12-27T11:11:13+00:00",
   "categories": [
     "desktop-ui"
   ],

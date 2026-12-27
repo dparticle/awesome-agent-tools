@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 295,
-  "days_since_push": 1,
+  "age_days": 296,
+  "days_since_push": 2,
   "health_score": 45,
   "health_components": {
     "popularity": 50.4,
@@ -33,7 +33,7 @@
     "stars_gained": 3,
     "days_span": 5,
     "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 1.12,
+    "lifetime_stars_per_day": 1.11,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -117,7 +117,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:01:18+00:00",
+  "fetched_at": "2026-12-27T11:12:34+00:00",
   "categories": [
     "memory-sessions"
   ],
@@ -143,14 +143,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 167.042,
-      "momentum_ratio": 651.667,
+      "star_ratio": 167.567,
+      "momentum_ratio": 445.667,
       "setup_delta": -27,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "167.04x the stars (55,124 vs 330)",
-        "651.67x the star velocity (391.0/day vs 0.6/day)",
+        "167.57x the stars (55,297 vs 330)",
+        "445.67x the star velocity (267.4/day vs 0.6/day)",
         "no harder to set up (23 vs 50 friction)"
       ],
       "reasons_zh": [],

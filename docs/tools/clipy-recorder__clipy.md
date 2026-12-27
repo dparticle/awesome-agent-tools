@@ -12,19 +12,23 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,987 |
-| Star velocity | 265.2/day (history basis, 5d span) |
-| Health score | 84/100 |
+| Stars | 6,010 |
+| Star velocity | 199.2/day (history basis, 5d span) |
+| Health score | 83/100 |
 | Documentation | 65/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-11-22 |
-| Last push | 2026-12-26 (0 days ago) |
-| Analyzed README | 32,161 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-27 (0 days ago) |
+| Analyzed README | 38,673 chars from `raw:HEAD/README.md` |
 
 ## What it solves
+
+### Automatic failover
+
+> i@latest setup --on-device
 
 ### Mobile access
 
@@ -36,6 +40,14 @@
 
 > he Gemini CLI extension with the same /watch command, generated from the Claude watch skill.
 
+### Billing & metering
+
+> Then show your AI agent how it's done: record your screen, talk it through, press Enter, and Claude Code opens with the recording and gets to work.
+
+### Agent runtime
+
+> ew, if you have it With winget, which asks you to accept its terms With apt, dnf or pacman, which asks for your password
+
 ### MCP support
 
 > dex, or only the Clipy skill with --skill-only.
@@ -46,7 +58,7 @@
 
 ### GUI / desktop app
 
-> . Claude gets what you said,
+> Cursor and it knows what you showed it.
 
 ### Cross-agent support
 
@@ -54,18 +66,18 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 29/100)
+- **Difficulty:** 🟢 Easy (friction score 35/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `npm i -g @clipy/cli`
+- **Quickest install:** `npx -y @clipy/cli@latest setup`
 
 **Signals that make it easy:** npx one-liner, Homebrew install, winget install, global npm install, native installer / package
 
 **Signals that add work:** git clone (build from source), pnpm install/build, npm install/build
 
-**Configuration required:** config file, database migration, server/reverse-proxy setup
+**Configuration required:** config file, sign-in required, database migration, server/reverse-proxy setup
 
-*Easy. install via npx one-liner, Homebrew install; needs git clone (build from source), pnpm install/build; configure config file, database migration; one-click setup*
+*Easy. install via npx one-liner, Homebrew install; needs git clone (build from source), pnpm install/build; configure config file, sign-in required; one-click setup*
 
 ## Documentation quality
 
@@ -87,11 +99,11 @@ Score **65/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 75.5 |
+| popularity | 75.6 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 65.0 |
-| accessibility | 71.0 |
+| accessibility | 65.0 |
 
 ---
 

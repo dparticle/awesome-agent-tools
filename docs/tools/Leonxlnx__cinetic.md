@@ -2,7 +2,7 @@
 
 # Leonxlnx/cinetic
 
-> Cinetic v3 is a motion design skill for coding agents.
+> Cinetic Studio is a motion design skill for coding agents.
 
 [Repository](https://github.com/Leonxlnx/cinetic) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,27 +12,27 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 13,310 |
-| Star velocity | 151.2/day (lifetime basis, 88d span) |
+| Stars | 14,000 |
+| Star velocity | 157.3/day (lifetime basis, 89d span) |
 | Health score | 85/100 |
-| Documentation | 34/100 |
+| Documentation | 36/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-09-28 |
-| Last push | 2026-12-19 (6 days ago) |
-| Analyzed README | 6,883 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-26 (0 days ago) |
+| Analyzed README | 10,234 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Skills & plugins
 
-> Watch with sound · 60 seconds · 1080p60 ·
+> Watch with sound · 40 seconds · 1080p60 ·
 
 ### Agent runtime
 
-> Watch with sound · 60 seconds · 1080p60 ·
+> Watch with sound · 40 seconds · 1080p60 ·
 
 ### Cross-agent support
 
@@ -51,7 +51,7 @@
 
 ## Documentation quality
 
-Score **34/100**, based on these detected signals:
+Score **36/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -64,10 +64,10 @@ Score **34/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 82.5 |
+| popularity | 82.9 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 34.0 |
+| documentation | 36.0 |
 | accessibility | 100.0 |
 
 ---

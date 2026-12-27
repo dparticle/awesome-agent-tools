@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Shell |
 | Created | 2025-11-09 |
-| Last push | 2026-12-26 (0 days ago) |
-| Analyzed README | 54,844 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-27 (0 days ago) |
+| Analyzed README | 55,345 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -81,9 +81,9 @@
 
 **Signals that add work:** git clone (build from source), npm install/build
 
-**Configuration required:** environment variables, OAuth login flow, database migration, server/reverse-proxy setup, process manager
+**Configuration required:** environment variables, API key configuration, OAuth login flow, sign-in required, database migration, server/reverse-proxy setup, process manager
 
-*Some setup. install via Homebrew install, global npm install; needs git clone (build from source), npm install/build; configure environment variables, OAuth login flow*
+*Some setup. install via Homebrew install, global npm install; needs git clone (build from source), npm install/build; configure environment variables, API key configuration*
 
 ## Documentation quality
 

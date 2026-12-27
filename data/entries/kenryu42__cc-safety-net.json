@@ -4,9 +4,9 @@
   "name": "cc-safety-net",
   "owner": "kenryu42",
   "url": "https://github.com/kenryu42/cc-safety-net",
-  "description": "A pre-execution guard for AI coding agents. It blocks destructive Git and file system commands, plus common attempts to access sensitive files, before a tool call runs. Supports Amp Code, Antigravity CLI, Claude Code, Codex, Cursor, DeepSeek Harness, Devin CLI, GitHub Copilot CLI, Grok Build, Hermes Agent, Kimi Code, OpenClaw, OpenCode, and Pi.",
+  "description": "Blocks destructive Git and file system commands and access to sensitive files before AI coding agents run them. Supports Amp Code, Antigravity CLI, Claude Code, Codex, Cursor, DeepSeek Harness, Devin CLI, Factory Droid, Gemini CLI, GitHub Copilot CLI, Grok Build, Hermes Agent, Kimi Code, OpenClaw, OpenCode, Pi, Qwen Code, and VS Code.",
   "homepage": "https://ccsafetynet.com",
-  "stars": 2294,
+  "stars": 2301,
   "forks": 108,
   "open_issues": 8,
   "language": "TypeScript",
@@ -15,52 +15,52 @@
     "ai-agents",
     "ai-safety",
     "antigravity",
-    "claude",
     "claude-code",
     "claude-code-plugin",
     "codex",
-    "codex-cli",
     "coding-agent",
     "cursor",
-    "developer-tools",
     "dsh",
     "dsh-plugin",
+    "github-copilot",
     "guardrails",
     "hermes-agent",
     "hooks",
     "openclaw",
     "opencode",
     "pi-extension",
-    "security"
+    "qwen-code",
+    "security",
+    "vscode"
   ],
   "created_at": "2025-12-25T17:52:57Z",
-  "updated_at": "2026-12-26T08:57:01Z",
-  "pushed_at": "2026-12-26T06:56:59Z",
+  "updated_at": "2026-12-27T09:27:03Z",
+  "pushed_at": "2026-12-27T10:07:24Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 365,
+  "age_days": 366,
   "days_since_push": 0,
   "health_score": 61,
   "health_components": {
     "popularity": 67.2,
-    "momentum": 4.3,
+    "momentum": 4.7,
     "maintenance": 100.0,
     "documentation": 57.0,
     "accessibility": 100.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 26,
+    "stars_gained": 28,
     "days_span": 5,
-    "stars_per_day": 5.2,
-    "lifetime_stars_per_day": 6.28,
+    "stars_per_day": 5.6,
+    "lifetime_stars_per_day": 6.29,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "kenryu42/cc-safety-net",
-    "readme_chars": 8770,
+    "readme_chars": 9145,
     "capabilities": [
       "auto-failover",
       "agent-runtime",
@@ -69,15 +69,15 @@
     ],
     "capability_evidence": {
       "auto-failover": "mands and access to secrets such as SSH keys and .env files before the tool call runs.",
-      "agent-runtime": "tallation, configuration, reference material, guides, and the security model.",
+      "agent-runtime": "llation, configuration, reference material, guides, and the security model.",
       "gui-desktop": "ks secret access to SSH keys, .env files, ~/.aws, and coding-CLI credentials, from the shell and from the agent's file tools.",
       "cross-agent-support": "Mentions Amp, Claude Code, Codex, Copilot"
     },
     "capability_hits": {
       "auto-failover": 1,
-      "agent-runtime": 2,
+      "agent-runtime": 3,
       "gui-desktop": 2,
-      "cross-agent-support": 8
+      "cross-agent-support": 9
     },
     "friction": {
       "level": "turnkey",
@@ -121,6 +121,7 @@
       "OpenCode",
       "Cursor",
       "Copilot",
+      "Qwen Code",
       "Droid"
     ],
     "summary_en": "English · 简体中文 · 日本語",
@@ -131,7 +132,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.938
+      "external_link_ratio": 1.859
     },
     "highlights": [
       "Shares policy through git. Commit .cc-safety-net/ so clones and cloud sessions get the same rules. See Team setup.",
@@ -147,12 +148,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:44+00:00",
+  "fetched_at": "2026-12-27T11:11:53+00:00",
   "categories": [
     "desktop-ui",
-    "failover"
+    "parallelism"
   ],
-  "primary_category": "failover",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

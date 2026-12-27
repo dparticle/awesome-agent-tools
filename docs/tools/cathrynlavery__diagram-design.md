@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 84,113 |
-| Star velocity | 157.6/day (history basis, 5d span) |
-| Health score | 92/100 |
+| Stars | 84,271 |
+| Star velocity | 154.0/day (history basis, 5d span) |
+| Health score | 93/100 |
 | Documentation | 73/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | HTML |
 | Created | 2026-04-16 |
-| Last push | 2026-12-22 (3 days ago) |
-| Analyzed README | 67,251 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-26 (0 days ago) |
+| Analyzed README | 68,022 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -44,13 +44,17 @@
 
 ### Team collaboration
 
+### GUI / desktop app
+
+> ette and fonts so every diagram after this one matches your site)
+
 ### Cross-agent support
 
 > Mentions Amp, Claude Code, Cline, Codex
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 27/100)
+- **Difficulty:** 🟢 Easy (friction score 20/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `npx skills add cathrynlavery/diagram-design`
@@ -88,7 +92,7 @@ Score **73/100**, based on these detected signals:
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 73.0 |
-| accessibility | 73.0 |
+| accessibility | 80.0 |
 
 ---
 

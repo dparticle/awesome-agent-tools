@@ -6,9 +6,9 @@
   "url": "https://github.com/walidboulanouar/freefall",
   "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
   "homepage": "freefall.run",
-  "stars": 44002,
-  "forks": 7304,
-  "open_issues": 2654,
+  "stars": 44944,
+  "forks": 7416,
+  "open_issues": 2532,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -32,16 +32,16 @@
     "windows"
   ],
   "created_at": "2026-12-15T00:03:35Z",
-  "updated_at": "2026-12-26T10:58:06Z",
-  "pushed_at": "2026-12-26T10:51:10Z",
+  "updated_at": "2026-12-27T11:09:15Z",
+  "pushed_at": "2026-12-27T07:30:52Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 11,
+  "age_days": 12,
   "days_since_push": 0,
   "health_score": 88,
   "health_components": {
-    "popularity": 92.9,
+    "popularity": 93.1,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 69.0,
@@ -49,16 +49,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 6518,
+    "stars_gained": 5559,
     "days_span": 5,
-    "stars_per_day": 1303.6,
-    "lifetime_stars_per_day": 4000.18,
+    "stars_per_day": 1111.8,
+    "lifetime_stars_per_day": 3745.33,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "walidboulanouar/freefall",
-    "readme_chars": 60521,
+    "readme_chars": 60646,
     "capabilities": [
       "auto-failover",
       "model-routing",
@@ -173,9 +173,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:06+00:00",
+  "fetched_at": "2026-12-27T11:11:10+00:00",
   "categories": [
-    "desktop-ui",
+    "failover",
     "gateways",
     "mobile"
   ],

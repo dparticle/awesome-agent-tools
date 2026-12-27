@@ -38,8 +38,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 372,
-  "days_since_push": 3,
+  "age_days": 373,
+  "days_since_push": 4,
   "health_score": 55,
   "health_components": {
     "popularity": 56.4,
@@ -143,7 +143,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:01:02+00:00",
+  "fetched_at": "2026-12-27T11:12:15+00:00",
   "categories": [
     "sessions"
   ],

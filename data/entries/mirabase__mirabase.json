@@ -6,9 +6,9 @@
   "url": "https://github.com/mirabase/mirabase",
   "description": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
   "homepage": "https://mirabase.io",
-  "stars": 1687,
-  "forks": 111,
-  "open_issues": 84,
+  "stars": 1763,
+  "forks": 127,
+  "open_issues": 90,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,33 +34,33 @@
     "versioning"
   ],
   "created_at": "2026-12-07T09:34:39Z",
-  "updated_at": "2026-12-26T10:44:02Z",
-  "pushed_at": "2026-12-26T09:57:46Z",
+  "updated_at": "2026-12-27T10:30:43Z",
+  "pushed_at": "2026-12-27T07:27:14Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 19,
+  "age_days": 20,
   "days_since_push": 0,
-  "health_score": 74,
+  "health_score": 80,
   "health_components": {
-    "popularity": 64.5,
-    "momentum": 74.0,
+    "popularity": 64.9,
+    "momentum": 97.7,
     "maintenance": 100.0,
     "documentation": 81.0,
     "accessibility": 43.0
   },
-  "tier": "recommended",
+  "tier": "flagship",
   "momentum": {
-    "stars_gained": 1687,
-    "days_span": 19,
-    "stars_per_day": 88.79,
-    "lifetime_stars_per_day": 88.79,
-    "basis": "lifetime",
+    "stars_gained": 586,
+    "days_span": 5,
+    "stars_per_day": 117.2,
+    "lifetime_stars_per_day": 88.15,
+    "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "mirabase/mirabase",
-    "readme_chars": 98242,
+    "readme_chars": 98447,
     "capabilities": [
       "multi-agent-orchestration",
       "parallel-execution",
@@ -181,7 +181,7 @@
         "bullet list of external links",
         "link-directory table of contents"
       ],
-      "external_link_ratio": 0.641
+      "external_link_ratio": 0.66
     },
     "highlights": [
       "Docker Engine 20.10 or later with Compose 2.24 or later (Docker Desktop, OrbStack or Colima on macOS; docker-ce with docker-compose-plugin on Linux), with 6 GiB of memory and 12 GB of free…",
@@ -198,7 +198,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:46+00:00",
+  "fetched_at": "2026-12-27T11:11:56+00:00",
   "categories": [
     "gateways",
     "isolation-parallelism",
@@ -234,14 +234,14 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 195.171,
-      "momentum_ratio": 7.352,
+      "star_ratio": 187.195,
+      "momentum_ratio": 5.881,
       "setup_delta": 0,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (12/12)",
-        "195.17x the stars (329,253 vs 1,687)",
-        "7.35x the star velocity (652.8/day vs 88.8/day)",
+        "187.20x the stars (330,025 vs 1,763)",
+        "5.88x the star velocity (689.2/day vs 117.2/day)",
         "no harder to set up (57 vs 57 friction)"
       ],
       "reasons_zh": [],
@@ -278,7 +278,7 @@
           "skills-plugins",
           "worktree-isolation"
         ],
-        "incumbent_health": 74,
+        "incumbent_health": 80,
         "challenger_health": 89,
         "incumbent_setup_score": 57,
         "challenger_setup_score": 57

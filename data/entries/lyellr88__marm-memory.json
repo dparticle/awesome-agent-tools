@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "MARM-main",
-  "age_days": 564,
-  "days_since_push": 2,
+  "age_days": 565,
+  "days_since_push": 3,
   "health_score": 54,
   "health_components": {
     "popularity": 52.9,
@@ -196,7 +196,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:01:13+00:00",
+  "fetched_at": "2026-12-27T11:12:28+00:00",
   "categories": [
     "gateways",
     "parallelism",

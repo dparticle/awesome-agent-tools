@@ -6,9 +6,9 @@
   "url": "https://github.com/saadkamal/opensky",
   "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
   "homepage": "https://saadkamal.github.io/opensky/",
-  "stars": 8648,
-  "forks": 1308,
-  "open_issues": 29,
+  "stars": 9015,
+  "forks": 1354,
+  "open_issues": 43,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,16 +34,16 @@
     "windows"
   ],
   "created_at": "2026-12-14T22:23:08Z",
-  "updated_at": "2026-12-26T10:59:14Z",
-  "pushed_at": "2026-12-26T10:56:39Z",
+  "updated_at": "2026-12-27T11:06:33Z",
+  "pushed_at": "2026-12-27T11:10:16Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 11,
+  "age_days": 12,
   "days_since_push": 0,
   "health_score": 87,
   "health_components": {
-    "popularity": 78.7,
+    "popularity": 79.1,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 72.0,
@@ -51,11 +51,11 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 8648,
-    "days_span": 11,
-    "stars_per_day": 786.18,
-    "lifetime_stars_per_day": 786.18,
-    "basis": "lifetime",
+    "stars_gained": 1760,
+    "days_span": 5,
+    "stars_per_day": 352.0,
+    "lifetime_stars_per_day": 751.25,
+    "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
@@ -149,9 +149,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:15+00:00",
+  "fetched_at": "2026-12-27T11:11:19+00:00",
   "categories": [
-    "desktop-ui",
+    "billing-2",
     "mobile"
   ],
   "primary_category": "mobile",
@@ -176,14 +176,14 @@
         "self-hosted",
         "voice-input"
       ],
-      "star_ratio": 5.088,
-      "momentum_ratio": 1.658,
+      "star_ratio": 4.985,
+      "momentum_ratio": 3.159,
       "setup_delta": 9,
-      "dominance": 0.818,
+      "dominance": 0.898,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "5.09x the stars (44,002 vs 8,648)",
-        "1.66x the star velocity (1303.6/day vs 786.2/day)",
+        "4.99x the stars (44,944 vs 9,015)",
+        "3.16x the star velocity (1111.8/day vs 352.0/day)",
         "slightly heavier setup (+9 friction, within tolerance)"
       ],
       "reasons_zh": [],

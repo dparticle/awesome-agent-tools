@@ -12,17 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 90,727 |
-| Star velocity | 188.8/day (history basis, 5d span) |
+| Stars | 90,916 |
+| Star velocity | 183.0/day (history basis, 5d span) |
 | Health score | 90/100 |
-| Documentation | 74/100 |
+| Documentation | 77/100 |
 | Tier | 🏆 Flagship |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-04-04 |
-| Last push | 2026-12-26 (0 days ago) |
-| Analyzed README | 52,217 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-27 (0 days ago) |
+| Analyzed README | 53,368 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (5/5).
 
 ## What it solves
 
@@ -63,7 +65,7 @@
 
 ## Documentation quality
 
-Score **74/100**, based on these detected signals:
+Score **77/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -75,6 +77,7 @@ Score **74/100**, based on these detected signals:
 - has contribution guidance
 - mentions licensing
 - has a Chinese translation
+- publishes a roadmap
 - explains architecture
 - long, detailed README
 
@@ -85,7 +88,7 @@ Score **74/100**, based on these detected signals:
 | popularity | 99.2 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 74.0 |
+| documentation | 77.0 |
 | accessibility | 51.0 |
 
 ---

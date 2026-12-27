@@ -6,8 +6,8 @@
   "url": "https://github.com/alchaincyf/huashu-art-motion",
   "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
   "homepage": "https://www.huasheng.ai/skills/huashu-art-motion/",
-  "stars": 9125,
-  "forks": 889,
+  "stars": 9176,
+  "forks": 894,
   "open_issues": 2,
   "language": "JavaScript",
   "license": "MIT",
@@ -26,33 +26,33 @@
     "video"
   ],
   "created_at": "2026-10-06T04:49:37Z",
-  "updated_at": "2026-12-26T10:05:45Z",
-  "pushed_at": "2026-12-22T09:36:14Z",
+  "updated_at": "2026-12-27T11:08:08Z",
+  "pushed_at": "2026-12-27T09:20:34Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 81,
-  "days_since_push": 4,
+  "age_days": 82,
+  "days_since_push": 0,
   "health_score": 71,
   "health_components": {
-    "popularity": 79.2,
-    "momentum": 27.7,
+    "popularity": 79.3,
+    "momentum": 31.2,
     "maintenance": 100.0,
     "documentation": 64.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 166,
+    "stars_gained": 187,
     "days_span": 5,
-    "stars_per_day": 33.2,
-    "lifetime_stars_per_day": 112.65,
+    "stars_per_day": 37.4,
+    "lifetime_stars_per_day": 111.9,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "alchaincyf/huashu-art-motion",
-    "readme_chars": 20088,
+    "readme_chars": 20110,
     "capabilities": [
       "skills-plugins",
       "agent-runtime",
@@ -61,7 +61,7 @@
     ],
     "capability_evidence": {
       "skills-plugins": ", and checking where each segment moves—then drew and animated the paintings layer by layer in code.",
-      "agent-runtime": "English 简体中文 Bahasa Indonesia 日本語",
+      "agent-runtime": "English 简体中文 Bahasa Indonesia 日本語 ไทย",
       "mcp-support": "",
       "cross-agent-support": "Mentions Claude Code, Codex"
     },
@@ -108,7 +108,7 @@
       "Claude Code",
       "Codex"
     ],
-    "summary_en": "English | 简体中文 | Bahasa Indonesia | 日本語",
+    "summary_en": "English | 简体中文 | Bahasa Indonesia | 日本語 | ไทย",
     "summary_zh": "",
     "install_hint": "npx skills add alchaincyf/huashu-art-motion",
     "source": "raw:HEAD/README.md",
@@ -116,14 +116,14 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.444
+      "external_link_ratio": 1.442
     },
     "highlights": [
       "Voice and private configuration: configure only when needed, or skip it; the legacy koubo entry point remains compatible.",
       "Image-tool integration: create a plan first, let the agent call the tools, then validate and collect the assets.",
       "Maintenance, extensions, and releases: public defaults stay separate from private configuration, upgrades preserve personal choices, and release checks inspect the actual Git objects being…"
     ],
-    "summary_zh_native": "English | 简体中文 | Bahasa Indonesia | 日本語",
+    "summary_zh_native": "English | 简体中文 | Bahasa Indonesia | 日本語 | ไทย",
     "highlights_zh": [
       "兼容性与验证范围：三家安装重装通过；Codex在线回归通过，Claude Code/Kimi在线回归受测试账户条件阻塞，待补验。",
       "字体都是 SIL OFL 1.1 开源字体，清单和版权见 scripts/engine/lib/fonts/LICENSES.md。",
@@ -137,7 +137,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:14+00:00",
+  "fetched_at": "2026-12-27T11:11:18+00:00",
   "categories": [
     "memory-sessions"
   ],
@@ -163,14 +163,14 @@
         "mcp-support",
         "skills-plugins"
       ],
-      "star_ratio": 6.041,
-      "momentum_ratio": 11.777,
+      "star_ratio": 6.026,
+      "momentum_ratio": 7.15,
       "setup_delta": 7,
       "dominance": 0.965,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "6.04x the stars (55,124 vs 9,125)",
-        "11.78x the star velocity (391.0/day vs 33.2/day)",
+        "6.03x the stars (55,297 vs 9,176)",
+        "7.15x the star velocity (267.4/day vs 37.4/day)",
         "slightly heavier setup (+7 friction, within tolerance)"
       ],
       "reasons_zh": [],

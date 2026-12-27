@@ -6,9 +6,9 @@
   "url": "https://github.com/kajisho5/ffmpeg-skill",
   "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
   "homepage": "https://kajisho5.github.io/ffmpeg-skill/",
-  "stars": 18774,
-  "forks": 1432,
-  "open_issues": 1,
+  "stars": 18887,
+  "forks": 1448,
+  "open_issues": 2,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -34,50 +34,53 @@
     "whisper"
   ],
   "created_at": "2026-09-03T14:33:38Z",
-  "updated_at": "2026-12-26T10:54:51Z",
-  "pushed_at": "2026-12-26T10:37:40Z",
+  "updated_at": "2026-12-27T10:54:20Z",
+  "pushed_at": "2026-12-27T06:26:47Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 113,
+  "age_days": 114,
   "days_since_push": 0,
-  "health_score": 82,
+  "health_score": 80,
   "health_components": {
     "popularity": 85.5,
-    "momentum": 85.3,
+    "momentum": 68.0,
     "maintenance": 100.0,
-    "documentation": 42.0,
-    "accessibility": 90.0
+    "documentation": 51.0,
+    "accessibility": 100.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 512,
+    "stars_gained": 408,
     "days_span": 5,
-    "stars_per_day": 102.4,
-    "lifetime_stars_per_day": 166.14,
+    "stars_per_day": 81.6,
+    "lifetime_stars_per_day": 165.68,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "kajisho5/ffmpeg-skill",
-    "readme_chars": 16919,
+    "readme_chars": 18236,
     "capabilities": [
       "parallel-execution",
+      "gui-desktop",
       "cross-agent-support"
     ],
     "capability_evidence": {
       "parallel-execution": "",
+      "gui-desktop": "",
       "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Cursor"
     },
     "capability_hits": {
       "parallel-execution": 1,
+      "gui-desktop": 1,
       "cross-agent-support": 6
     },
     "friction": {
-      "level": "low",
-      "score": 22,
+      "level": "turnkey",
+      "score": 15,
       "out_of_the_box": true,
-      "non_programmer_friendly": false,
+      "non_programmer_friendly": true,
       "easy_signals": [
         "npx one-liner"
       ],
@@ -85,17 +88,20 @@
       "config_signals": [
         "environment variables"
       ],
-      "friendliness_signals": [],
+      "friendliness_signals": [
+        "GUI application"
+      ],
       "platforms": [
         "Windows",
         "Web"
       ],
-      "note_en": "Easy. install via npx one-liner; configure environment variables",
-      "note_zh": "较易上手。可通过 npx one-liner 安装；需配置 environment variables"
+      "note_en": "Turnkey. install via npx one-liner; configure environment variables; GUI application",
+      "note_zh": "开箱即用。可通过 npx one-liner 安装；需配置 environment variables；GUI application"
     },
-    "doc_score": 42,
+    "doc_score": 51,
     "doc_signals": [
       "contains code blocks",
+      "contains screenshots/diagrams",
       "has section headings",
       "documents installation",
       "has contribution guidance",
@@ -119,7 +125,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.177
+      "external_link_ratio": 0.274
     },
     "highlights": [
       "Behind it: Kajiyama, S. (2026). What Is Verification-Driven Coding? A Discipline for Not Trusting Generation."
@@ -137,7 +143,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:09+00:00",
+  "fetched_at": "2026-12-27T11:11:13+00:00",
   "categories": [
     "isolation-parallelism"
   ],

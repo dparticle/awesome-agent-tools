@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,294 |
-| Star velocity | 5.2/day (history basis, 5d span) |
+| Stars | 2,301 |
+| Star velocity | 5.6/day (history basis, 5d span) |
 | Health score | 61/100 |
 | Documentation | 57/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2025-12-25 |
-| Last push | 2026-12-26 (0 days ago) |
-| Analyzed README | 8,770 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-27 (0 days ago) |
+| Analyzed README | 9,145 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,7 +32,7 @@
 
 ### Agent runtime
 
-> tallation, configuration, reference material, guides, and the security model.
+> llation, configuration, reference material, guides, and the security model.
 
 ### GUI / desktop app
 
@@ -74,7 +74,7 @@ Score **57/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 67.2 |
-| momentum | 4.3 |
+| momentum | 4.7 |
 | maintenance | 100.0 |
 | documentation | 57.0 |
 | accessibility | 100.0 |

@@ -6,7 +6,7 @@
   "url": "https://github.com/michaelshimeles/rstack",
   "description": "Agent skills and an AGENTS.md workflow template — isolate in worktrees, build to a service layer, prove with evidence, ship with before/after proof and Greptile review loops. For Claude Code, Cursor, and Codex.",
   "homepage": "",
-  "stars": 1658,
+  "stars": 1661,
   "forks": 276,
   "open_issues": 5,
   "language": "Python",
@@ -22,27 +22,27 @@
     "greptile"
   ],
   "created_at": "2026-03-05T17:40:23Z",
-  "updated_at": "2026-12-25T22:30:09Z",
+  "updated_at": "2026-12-27T06:26:32Z",
   "pushed_at": "2026-12-24T14:34:29Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 295,
-  "days_since_push": 1,
+  "age_days": 296,
+  "days_since_push": 2,
   "health_score": 54,
   "health_components": {
     "popularity": 64.4,
-    "momentum": 2.0,
+    "momentum": 2.5,
     "maintenance": 100.0,
     "documentation": 39.0,
     "accessibility": 75.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 12,
+    "stars_gained": 15,
     "days_span": 5,
-    "stars_per_day": 2.4,
-    "lifetime_stars_per_day": 5.62,
+    "stars_per_day": 3.0,
+    "lifetime_stars_per_day": 5.61,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -126,11 +126,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:46+00:00",
+  "fetched_at": "2026-12-27T11:11:56+00:00",
   "categories": [
     "isolation-parallelism",
-    "memory-sessions",
-    "parallelism"
+    "memory-sessions"
   ],
   "primary_category": "isolation-parallelism",
   "lifecycle": {
@@ -155,14 +154,14 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 21.129,
-      "momentum_ratio": 5.75,
+      "star_ratio": 21.097,
+      "momentum_ratio": 4.667,
       "setup_delta": -23,
-      "dominance": 1.0,
+      "dominance": 0.991,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "21.13x the stars (35,032 vs 1,658)",
-        "5.75x the star velocity (13.8/day vs 2.4/day)",
+        "21.10x the stars (35,042 vs 1,661)",
+        "4.67x the star velocity (14.0/day vs 3.0/day)",
         "no harder to set up (2 vs 25 friction)"
       ],
       "reasons_zh": [],

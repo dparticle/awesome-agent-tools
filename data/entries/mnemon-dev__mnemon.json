@@ -6,7 +6,7 @@
   "url": "https://github.com/mnemon-dev/mnemon",
   "description": "LLM-supervised persistent memory for AI agents — graph-based recall, cross-session knowledge, single binary. Works with DeepSeek Harness, Claude Code, OpenClaw, and any agent runtime.",
   "homepage": "https://mnemon.dev",
-  "stars": 805,
+  "stars": 806,
   "forks": 89,
   "open_issues": 19,
   "language": "Go",
@@ -31,13 +31,13 @@
     "persistent-memory"
   ],
   "created_at": "2026-02-20T02:26:17Z",
-  "updated_at": "2026-12-25T06:02:31Z",
+  "updated_at": "2026-12-27T06:32:04Z",
   "pushed_at": "2026-12-20T19:30:23Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 309,
-  "days_since_push": 5,
+  "age_days": 310,
+  "days_since_push": 6,
   "health_score": 51,
   "health_components": {
     "popularity": 58.1,
@@ -51,7 +51,7 @@
     "stars_gained": 4,
     "days_span": 5,
     "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 2.61,
+    "lifetime_stars_per_day": 2.6,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -164,24 +164,24 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:59+00:00",
+  "fetched_at": "2026-12-27T11:12:11+00:00",
   "categories": [
     "gateways",
     "memory-sessions",
     "sessions"
   ],
-  "primary_category": "sessions",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (8/8).",
-    "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (8/8)。",
-    "superseded_by": "rohitg00/agentmemory",
+    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (8/8).",
+    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (8/8)。",
+    "superseded_by": "affaan-m/ECC",
     "challenger": "",
     "supersede": {
       "incumbent": "mnemon-dev/mnemon",
-      "challenger": "rohitg00/agentmemory",
+      "challenger": "affaan-m/ecc",
       "incumbent_name": "mnemon-dev/mnemon",
-      "challenger_name": "rohitg00/agentmemory",
+      "challenger_name": "affaan-m/ECC",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -196,15 +196,15 @@
         "self-hosted",
         "skills-plugins"
       ],
-      "star_ratio": 38.663,
-      "momentum_ratio": 21.5,
-      "setup_delta": -23,
+      "star_ratio": 409.46,
+      "momentum_ratio": 861.5,
+      "setup_delta": -7,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "38.66x the stars (31,124 vs 805)",
-        "21.50x the star velocity (17.2/day vs 0.8/day)",
-        "no harder to set up (41 vs 64 friction)"
+        "409.46x the stars (330,025 vs 806)",
+        "861.50x the star velocity (689.2/day vs 0.8/day)",
+        "no harder to set up (57 vs 64 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -221,7 +221,7 @@
         "challenger_capabilities": [
           "agent-runtime",
           "api-gateway",
-          "billing-metering",
+          "auto-failover",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
@@ -229,17 +229,17 @@
           "model-routing",
           "multi-agent-orchestration",
           "notifications",
-          "quota-management",
+          "parallel-execution",
           "security-isolation",
           "self-hosted",
           "session-persistence",
           "skills-plugins",
-          "team-collaboration"
+          "worktree-isolation"
         ],
         "incumbent_health": 51,
-        "challenger_health": 67,
+        "challenger_health": 89,
         "incumbent_setup_score": 64,
-        "challenger_setup_score": 41
+        "challenger_setup_score": 57
       }
     }
   }

@@ -4,10 +4,10 @@
   "name": "Free-LLM",
   "owner": "nejib1",
   "url": "https://github.com/nejib1/Free-LLM",
-  "description": "88 free LLM API providers & 500+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill.",
+  "description": "90 free LLM API providers & 510+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill.",
   "homepage": "https://free-llm.com",
-  "stars": 1461,
-  "forks": 212,
+  "stars": 1471,
+  "forks": 216,
   "open_issues": 3,
   "language": "JavaScript",
   "license": "MIT",
@@ -34,33 +34,33 @@
     "qwen"
   ],
   "created_at": "2026-02-13T14:11:27Z",
-  "updated_at": "2026-12-26T10:27:55Z",
-  "pushed_at": "2026-12-26T03:00:06Z",
+  "updated_at": "2026-12-27T08:28:25Z",
+  "pushed_at": "2026-12-27T03:00:07Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 315,
+  "age_days": 316,
   "days_since_push": 0,
   "health_score": 61,
   "health_components": {
-    "popularity": 63.3,
-    "momentum": 9.8,
+    "popularity": 63.4,
+    "momentum": 8.5,
     "maintenance": 100.0,
     "documentation": 80.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 59,
+    "stars_gained": 51,
     "days_span": 5,
-    "stars_per_day": 11.8,
-    "lifetime_stars_per_day": 4.64,
+    "stars_per_day": 10.2,
+    "lifetime_stars_per_day": 4.66,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "nejib1/Free-LLM",
-    "readme_chars": 91510,
+    "readme_chars": 92993,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -168,13 +168,13 @@
       "is_list": false,
       "score": 1,
       "signals": [],
-      "external_link_ratio": 4.579
+      "external_link_ratio": 4.57
     },
     "highlights": [
-      "2026-12-22 ➖ Requesty — no longer free: inclusionAI Ling 3.1 Flash, Meta Muse Glimmer 30B, Mistral Leanstral 1.5 +1 more",
-      "2026-12-22 ➖ OpenRouter — no longer free: Inkling 2 Small, Particle-1, Ling 3.2 Flash +4 more",
-      "2026-12-22 ➖ Hanzo AI — no longer free: Nemotron 3.5 Lightning 30B, Zen VL, Zen Coder +1 more",
-      "2026-12-22 ➖ OrcaRouter — no longer free: Tencent Hy3 (Free), Tencent Hy4 preview (Free), DeepSeek V4 Flash (Free) +1 more"
+      "2026-12-26 ➖ UncensoredLabs — no longer free: Mistral 5 Nano Abliterated, Qwen4 35B A3B Abliterated",
+      "2026-12-26 ➕ UncensoredLabs — free models added: Mistral 5 Nano Abliterated (free), Qwen4 35B A3B Abliterated (free)",
+      "2026-12-22 🆕 Ant Digital DTMaaS — new free provider",
+      "2026-12-26 🆕 Arka (BuildItOmi) — new free provider"
     ],
     "summary_zh_native": "🌐 English · 简体中文 · 繁體中文 · 日本語 · 한국어",
     "highlights_zh": [
@@ -190,11 +190,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-26T11:00:47+00:00",
+  "fetched_at": "2026-12-27T11:11:57+00:00",
   "categories": [
     "billing",
-    "failover",
-    "gateways"
+    "billing-2",
+    "failover"
   ],
   "primary_category": "billing",
   "lifecycle": {

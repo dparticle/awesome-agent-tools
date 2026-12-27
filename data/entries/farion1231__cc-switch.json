@@ -6,9 +6,9 @@
   "url": "https://github.com/farion1231/cc-switch",
   "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
   "homepage": "https://ccswitch.io",
-  "stars": 164167,
-  "forks": 10635,
-  "open_issues": 801,
+  "stars": 164350,
+  "forks": 10647,
+  "open_issues": 795,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -33,12 +33,12 @@
     "wsl-support"
   ],
   "created_at": "2025-08-04T14:16:16Z",
-  "updated_at": "2026-12-26T10:50:26Z",
-  "pushed_at": "2026-12-26T10:27:17Z",
+  "updated_at": "2026-12-27T11:10:50Z",
+  "pushed_at": "2026-12-27T11:10:53Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 508,
+  "age_days": 509,
   "days_since_push": 0,
   "health_score": 94,
   "health_components": {
@@ -50,16 +50,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1250,
+    "stars_gained": 1194,
     "days_span": 5,
-    "stars_per_day": 250.0,
-    "lifetime_stars_per_day": 323.16,
+    "stars_per_day": 238.8,
+    "lifetime_stars_per_day": 322.89,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "farion1231/cc-switch",
-    "readme_chars": 41887,
+    "readme_chars": 41986,
     "capabilities": [
       "multi-account-switching",
       "auto-failover",
@@ -88,7 +88,7 @@
       "session-persistence": "er at the top → \"New project\" to save the current configuration; later, pick it from the switcher to switch the whole setup at once",
       "memory-context": "unset keeps the default behavior.",
       "skills-plugins": "or upgrade all in one click, and diagnose duplicate installations; on Windows it can also manage tools inside WSL (see FAQ)",
-      "mcp-support": "Claw, Hermes Agent, Pi, MiniMax Code, Kimi Code, DeepSeek Harness, Antigravity, Oh My Pi, GitHub Copilot CLI, WorkBuddy, CodeBuddy CLI, ZCode & Qoder CLI",
+      "mcp-support": "s Agent, Pi, MiniMax Code, Kimi Code, DeepSeek Harness, Antigravity, Oh My Pi, GitHub Copilot CLI, WorkBuddy, CodeBuddy CLI, ZCode, Qoder CLI & Step Code",
       "gui-desktop": "witching API providers means hand-editing JSON, TOML, YAML, or .env files, and MCP, Skills, and prompts have to be maintained separately in every tool.",
       "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Gemini CLI"
     },
@@ -187,11 +187,11 @@
     "seed_reason": "The incumbent all-in-one provider/account switcher for Claude Code, Codex and friends.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-26T11:00:03+00:00",
+  "fetched_at": "2026-12-27T11:11:06+00:00",
   "categories": [
     "billing-2",
     "failover",
-    "providers"
+    "sessions"
   ],
   "primary_category": "billing-2",
   "lifecycle": {
@@ -225,13 +225,13 @@
         "Both manage multiple accounts and providers for Claude Code and Codex, and magpie additionally routes other models through the same agent loop.",
         "covers 43% of farion1231/cc-switch's capabilities (6/14)",
         "not covered: auto-failover, billing-metering, memory-context, parallel-execution, provider-aggregation, session-persistence, skills-plugins, usage-analytics",
-        "0.32x the stars (52,448 vs 164,167)"
+        "0.32x the stars (52,684 vs 164,350)"
       ],
       "reasons_zh": [
         "两者都为 Claude Code 和 Codex 管理多账号与多供应商，而 magpie 还能让其他模型走同一套 Agent 流程。",
         "覆盖 farion1231/cc-switch 的 43% 能力（6/14）",
         "未覆盖：auto-failover、billing-metering、memory-context、parallel-execution、provider-aggregation、session-persistence、skills-plugins、usage-analytics",
-        "star 数为 0.32 倍（52,448 vs 164,167）"
+        "star 数为 0.32 倍（52,684 vs 164,350）"
       ],
       "evidence": {
         "curated": true,

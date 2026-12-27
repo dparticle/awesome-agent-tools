@@ -2,7 +2,7 @@
 
 # msitarzewski/agency-agents
 
-> Born from a Reddit thread and months of iteration, The Agency is a growing collection of meticulously crafted AI agent personalities.
+> The Agency is free and MIT licensed, maintained by Michael Sitarzewski and a community of contributors.
 
 [Repository](https://github.com/msitarzewski/agency-agents) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 178,161 |
-| Star velocity | 208.8/day (history basis, 5d span) |
+| Stars | 178,307 |
+| Star velocity | 207.6/day (history basis, 5d span) |
 | Health score | 98/100 |
 | Documentation | 86/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Shell |
 | Created | 2025-10-13 |
-| Last push | 2026-12-26 (0 days ago) |
-| Analyzed README | 87,207 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-27 (0 days ago) |
+| Analyzed README | 87,681 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
