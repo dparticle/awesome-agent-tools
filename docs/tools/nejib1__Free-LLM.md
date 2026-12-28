@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,471 |
-| Star velocity | 10.2/day (history basis, 5d span) |
+| Stars | 1,485 |
+| Star velocity | 10.4/day (history basis, 5d span) |
 | Health score | 61/100 |
 | Documentation | 80/100 |
 | Tier | 🔹 Notable |
@@ -21,14 +21,14 @@
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-02-13 |
-| Last push | 2026-12-27 (0 days ago) |
-| Analyzed README | 92,993 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-28 (0 days ago) |
+| Analyzed README | 96,324 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-account switching
 
-> request: sealion@aisingapore.org) Qwen SEA-LION v4.5 27B Instruct, Llama SEA-LION v3.5 70B Reasoning, SEA-Guard (safety), SEA-LION Embedding 600M
+> on request: sealion@aisingapore.org) Qwen SEA-LION v4.5 27B Instruct, Llama SEA-LION v3.5 70B Reasoning, Qwen SEA-LION v5 27B, SEA-Guard (safety)
 
 ### Quota & usage management
 
@@ -70,6 +70,10 @@
 
 > in, CrewAI, Vercel AI SDK, n8n…), an Agent Skill for Claude and other agents, and the whole dataset as JSON
 
+### Voice input
+
+> nTyphoon (Typhoon API)** ✉️ Email sign-up ⏱️ 5 requests/second, 200 RPM (text models); 20 RPM for OCR 📅 No daily cap published Typhoon 2.5 30B A3B Instruct, Typhoon OCR 1.5, Typhoon ASR Realtime (speech to text)
+
 ### Cross-agent support
 
 > Mentions Claude Code, Codex, Cursor, OpenCode
@@ -85,7 +89,7 @@
 
 **Signals that add work:** npm install/build
 
-**Configuration required:** environment variables, API key configuration, config.json/yaml/toml, sign-in required, database dependency, server/reverse-proxy setup
+**Configuration required:** environment variables, API key configuration, config.json/yaml/toml, sign-in required, database dependency
 
 *Easy. install via curl | sh installer, PowerShell irm | iex installer; needs npm install/build; configure environment variables, API key configuration; GUI application*
 
@@ -112,7 +116,7 @@ Score **80/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 63.4 |
-| momentum | 8.5 |
+| momentum | 8.7 |
 | maintenance | 100.0 |
 | documentation | 80.0 |
 | accessibility | 70.0 |

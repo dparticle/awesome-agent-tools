@@ -6,9 +6,9 @@
   "url": "https://github.com/DeusData/codebase-memory-mcp",
   "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
   "homepage": "https://deusdata.github.io/codebase-memory-mcp/",
-  "stars": 50404,
-  "forks": 4194,
-  "open_issues": 542,
+  "stars": 50429,
+  "forks": 4198,
+  "open_issues": 597,
   "language": "C",
   "license": "MIT",
   "topics": [
@@ -34,27 +34,27 @@
     "windsurf"
   ],
   "created_at": "2026-02-24T22:01:00Z",
-  "updated_at": "2026-12-27T10:50:59Z",
-  "pushed_at": "2026-12-26T05:43:31Z",
+  "updated_at": "2026-12-28T12:41:16Z",
+  "pushed_at": "2026-12-27T14:14:26Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 305,
-  "days_since_push": 1,
+  "age_days": 306,
+  "days_since_push": 0,
   "health_score": 68,
   "health_components": {
-    "popularity": 94.0,
-    "momentum": 23.5,
+    "popularity": 94.1,
+    "momentum": 22.5,
     "maintenance": 100.0,
     "documentation": 76.0,
     "accessibility": 36.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 141,
+    "stars_gained": 135,
     "days_span": 5,
-    "stars_per_day": 28.2,
-    "lifetime_stars_per_day": 165.26,
+    "stars_per_day": 27.0,
+    "lifetime_stars_per_day": 164.8,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -188,11 +188,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:11:38+00:00",
+  "fetched_at": "2026-12-28T13:08:41+00:00",
   "categories": [
-    "isolation-parallelism",
-    "memory-sessions",
-    "sessions"
+    "desktop-ui",
+    "isolation-parallelism"
   ],
   "primary_category": "isolation-parallelism",
   "lifecycle": {

@@ -6,7 +6,7 @@
   "url": "https://github.com/codecoradev/uteke",
   "description": "Long-term memory for AI agents (MCP). One Rust binary, offline, 98.2% recall@5 on LongMemEval-S. Works with Claude Code, Cursor, Codex. Self-host free or use Uteke Cloud.",
   "homepage": "https://uteke.app",
-  "stars": 349,
+  "stars": 350,
   "forks": 34,
   "open_issues": 30,
   "language": "Rust",
@@ -34,13 +34,13 @@
     "vector-database"
   ],
   "created_at": "2026-05-29T00:27:31Z",
-  "updated_at": "2026-12-27T10:07:24Z",
+  "updated_at": "2026-12-28T00:52:30Z",
   "pushed_at": "2026-12-23T12:54:07Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "develop",
-  "age_days": 212,
-  "days_since_push": 3,
+  "age_days": 213,
+  "days_since_push": 5,
   "health_score": 53,
   "health_components": {
     "popularity": 50.9,
@@ -54,7 +54,7 @@
     "stars_gained": 5,
     "days_span": 5,
     "stars_per_day": 1.0,
-    "lifetime_stars_per_day": 1.65,
+    "lifetime_stars_per_day": 1.64,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -160,26 +160,25 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:12:33+00:00",
+  "fetched_at": "2026-12-28T13:12:09+00:00",
   "categories": [
-    "gateways",
     "sessions"
   ],
-  "primary_category": "gateways",
+  "primary_category": "sessions",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (6/6).",
-    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (6/6)。",
-    "superseded_by": "cheaper-inference/OmniRoute",
+    "note_en": "Superseded by GoogleCloudPlatform/knowledge-compiler: covers 100% of capabilities (6/6).",
+    "note_zh": "已被 GoogleCloudPlatform/knowledge-compiler 取代：covers 100% of capabilities (6/6)。",
+    "superseded_by": "GoogleCloudPlatform/knowledge-compiler",
     "challenger": "",
     "supersede": {
       "incumbent": "codecoradev/uteke",
-      "challenger": "cheaper-inference/omniroute",
+      "challenger": "googlecloudplatform/knowledge-compiler",
       "incumbent_name": "codecoradev/uteke",
-      "challenger_name": "cheaper-inference/OmniRoute",
+      "challenger_name": "GoogleCloudPlatform/knowledge-compiler",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "medium",
+      "confidence": "high",
       "coverage": 1.0,
       "covered": [
         "cross-agent-support",
@@ -189,15 +188,15 @@
         "multi-agent-orchestration",
         "self-hosted"
       ],
-      "star_ratio": 277.479,
-      "momentum_ratio": 251.2,
-      "setup_delta": 2,
-      "dominance": 0.99,
+      "star_ratio": 3.149,
+      "momentum_ratio": 133.8,
+      "setup_delta": -12,
+      "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "277.48x the stars (96,840 vs 349)",
-        "251.20x the star velocity (251.2/day vs 1.0/day)",
-        "slightly heavier setup (+2 friction, within tolerance)"
+        "3.15x the stars (1,102 vs 350)",
+        "133.80x the star velocity (133.8/day vs 1.0/day)",
+        "no harder to set up (18 vs 30 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -213,26 +212,20 @@
           "agent-runtime",
           "api-gateway",
           "auto-failover",
-          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
-          "mobile-access",
-          "model-routing",
           "multi-agent-orchestration",
           "notifications",
-          "quota-management",
-          "security-isolation",
           "self-hosted",
           "skills-plugins",
-          "usage-analytics",
           "worktree-isolation"
         ],
         "incumbent_health": 53,
-        "challenger_health": 94,
+        "challenger_health": 82,
         "incumbent_setup_score": 30,
-        "challenger_setup_score": 32
+        "challenger_setup_score": 18
       }
     }
   }

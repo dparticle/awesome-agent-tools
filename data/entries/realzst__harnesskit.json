@@ -6,9 +6,9 @@
   "url": "https://github.com/RealZST/HarnessKit",
   "description": "More than a skill manager — manage skills, MCP servers, plugins, hooks, CLIs, configs, memory & rules across every AI coding agent. 🌟 Star if you like it!",
   "homepage": "https://harness-kit.dev/",
-  "stars": 531,
+  "stars": 532,
   "forks": 62,
-  "open_issues": 13,
+  "open_issues": 10,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -22,13 +22,13 @@
     "skill-manager"
   ],
   "created_at": "2026-03-27T15:37:08Z",
-  "updated_at": "2026-12-27T10:43:36Z",
-  "pushed_at": "2026-12-25T01:26:54Z",
+  "updated_at": "2026-12-28T01:52:08Z",
+  "pushed_at": "2026-12-28T06:40:40Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 274,
-  "days_since_push": 2,
+  "age_days": 275,
+  "days_since_push": 0,
   "health_score": 56,
   "health_components": {
     "popularity": 54.5,
@@ -42,13 +42,13 @@
     "stars_gained": 5,
     "days_span": 5,
     "stars_per_day": 1.0,
-    "lifetime_stars_per_day": 1.94,
+    "lifetime_stars_per_day": 1.93,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "RealZST/HarnessKit",
-    "readme_chars": 18963,
+    "readme_chars": 19014,
     "capabilities": [
       "multi-agent-orchestration",
       "worktree-isolation",
@@ -126,14 +126,14 @@
     "summary_en": "A free, open-source app to manage all your AI coding agents — desktop, CLI, or web.",
     "summary_zh": "",
     "install_hint": "curl -fsSL https://raw.githubusercontent.com/RealZST/HarnessKit/main/install.sh | sh",
-    "source": "raw:HEAD/README.md",
+    "source": "raw:main/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 1,
       "signals": [
         "invites project submissions"
       ],
-      "external_link_ratio": 0.264
+      "external_link_ratio": 0.263
     },
     "highlights": [
       "Cross-agent deployment — See which agents have the extension and which don't — deploy to any missing agent with one click.",
@@ -155,13 +155,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:12:21+00:00",
+  "fetched_at": "2026-12-28T13:11:02+00:00",
   "categories": [
     "desktop-ui",
     "isolation-parallelism",
-    "memory-sessions"
+    "parallelism"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 415 |
-| Star velocity | 1.8/day (lifetime basis, 237d span) |
+| Star velocity | 1.7/day (lifetime basis, 238d span) |
 | Health score | 55/100 |
 | Documentation | 74/100 |
 | Tier | 🔹 Notable |
@@ -22,7 +22,7 @@
 | Language | TypeScript |
 | Created | 2026-05-04 |
 | Last push | 2026-12-27 (0 days ago) |
-| Analyzed README | 27,623 chars from `raw:HEAD/README.md` |
+| Analyzed README | 28,184 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -36,7 +36,7 @@
 
 ### Session persistence
 
-> , one workspace Claude Code, Codex, Kimi, OpenCode, Hermes, Oh My Hermes, Gemini CLI, Antigravity CLI and 19 more start from one command.
+> , one workspace Claude Code, Codex, Kimi, OpenCode, Hermes, Oh My Hermes, Gemini CLI, Antigravity CLI and 21 more start from one command.
 
 ### Agent runtime
 
@@ -54,7 +54,7 @@
 
 ### Cross-agent support
 
-> Mentions Aider, Claude Code, Cline, Codex
+> Mentions Aider, Amp, Claude Code, Cline
 
 ## Setup reality check
 

@@ -6,9 +6,9 @@
   "url": "https://github.com/marcusquinn/aidevops",
   "description": "Vibe-Coding is easy. DevOps is hard. OpenCode & Git token-efficient AI agent automation for your app, business, and personal development. Opinionated tools, services, CLI & API stack for speed, security, and 24/7 results. Open-source first. SOTA everything. The best AI harness for GitHub & teamwork.",
   "homepage": "https://www.aidevops.sh",
-  "stars": 490,
+  "stars": 491,
   "forks": 85,
-  "open_issues": 6,
+  "open_issues": 10,
   "language": "Shell",
   "license": "MIT",
   "topics": [
@@ -33,12 +33,12 @@
     "opencode-plugin"
   ],
   "created_at": "2025-11-09T05:15:11Z",
-  "updated_at": "2026-12-22T18:00:25Z",
-  "pushed_at": "2026-12-27T10:34:52Z",
+  "updated_at": "2026-12-27T23:19:41Z",
+  "pushed_at": "2026-12-28T06:25:40Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 413,
+  "age_days": 414,
   "days_since_push": 0,
   "health_score": 54,
   "health_components": {
@@ -164,7 +164,7 @@
     "summary_en": "aidevops.sh is a free, open-source AI DevOps framework and multi-harness operating layer — shipping a native OpenCode plugin alongside first-class integrations for Google Antigravity, Claude Code, Codex CLI, Grok Build (formerly Cursor), G…",
     "summary_zh": "",
     "install_hint": "brew install marcusquinn/tap/aidevops && aidevops update",
-    "source": "raw:HEAD/README.md",
+    "source": "raw:master/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
@@ -186,13 +186,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:12:23+00:00",
+  "fetched_at": "2026-12-28T13:11:27+00:00",
   "categories": [
+    "billing",
     "billing-2",
-    "isolation-parallelism",
-    "sessions"
+    "isolation-parallelism"
   ],
-  "primary_category": "isolation-parallelism",
+  "primary_category": "billing-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

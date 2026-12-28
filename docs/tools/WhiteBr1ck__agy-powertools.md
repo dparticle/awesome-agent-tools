@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 7,454 |
-| Star velocity | 65.6/day (history basis, 5d span) |
-| Health score | 72/100 |
+| Stars | 7,498 |
+| Star velocity | 46.4/day (history basis, 5d span) |
+| Health score | 69/100 |
 | Documentation | 58/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-11-16 |
-| Last push | 2026-12-26 (0 days ago) |
-| Analyzed README | 29,241 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-28 (0 days ago) |
+| Analyzed README | 29,954 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -44,7 +44,7 @@
 
 ### Multi-agent orchestration
 
-> y-powertools 平级并排安装在 ~/.gemini/config/plugins/ 下（不修改本体文件），为自定义注入根节点添加 data-agy-ext-root 标记并只读复用主题 CSS 变量与供应商元数据；完成后可通过 Pull Request 在 plugins/registry.json 提交收录申请。
+> ll Request 在 plugins/registry.json 提交收录申请。
 
 ### Workspace isolation
 
@@ -115,8 +115,8 @@ Score **58/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 77.4 |
-| momentum | 54.7 |
+| popularity | 77.5 |
+| momentum | 38.7 |
 | maintenance | 100.0 |
 | documentation | 58.0 |
 | accessibility | 70.0 |

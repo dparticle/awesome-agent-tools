@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 3,350 |
-| Star velocity | 0.4/day (history basis, 5d span) |
-| Health score | 54/100 |
-| Documentation | 71/100 |
+| Stars | 3,351 |
+| Star velocity | 0.6/day (history basis, 5d span) |
+| Health score | 55/100 |
+| Documentation | 76/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-02-27 |
-| Last push | 2026-12-27 (0 days ago) |
-| Analyzed README | 23,293 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-28 (0 days ago) |
+| Analyzed README | 23,659 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -77,7 +77,7 @@
 
 ## Documentation quality
 
-Score **71/100**, based on these detected signals:
+Score **76/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -88,6 +88,7 @@ Score **71/100**, based on these detected signals:
 - has troubleshooting/FAQ
 - has contribution guidance
 - mentions licensing
+- links to dedicated docs
 - has a Chinese translation
 - explains architecture
 - long, detailed README
@@ -97,9 +98,9 @@ Score **71/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 70.5 |
-| momentum | 0.3 |
+| momentum | 0.5 |
 | maintenance | 100.0 |
-| documentation | 71.0 |
+| documentation | 76.0 |
 | accessibility | 22.0 |
 
 ---

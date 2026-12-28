@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 13,178 |
-| Star velocity | 17.2/day (history basis, 5d span) |
+| Stars | 13,191 |
+| Star velocity | 17.0/day (history basis, 5d span) |
 | Health score | 58/100 |
 | Documentation | 42/100 |
 | Tier | 🔹 Notable |
@@ -21,10 +21,10 @@
 | License | MIT |
 | Language | Shell |
 | Created | 2026-08-29 |
-| Last push | 2026-12-03 (24 days ago) |
+| Last push | 2026-12-03 (25 days ago) |
 | Analyzed README | 10,163 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (5/5).
+> ⚠️ **Superseded by [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** — Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (5/5).
 
 ## What it solves
 
@@ -72,7 +72,7 @@ Score **42/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 82.4 |
-| momentum | 14.3 |
+| momentum | 14.2 |
 | maintenance | 92.0 |
 | documentation | 42.0 |
 | accessibility | 50.0 |

@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 490 |
+| Stars | 491 |
 | Star velocity | 0.2/day (history basis, 5d span) |
 | Health score | 54/100 |
 | Documentation | 76/100 |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Shell |
 | Created | 2025-11-09 |
-| Last push | 2026-12-27 (0 days ago) |
-| Analyzed README | 55,345 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-28 (0 days ago) |
+| Analyzed README | 55,345 chars from `raw:master/README.md` |
 
 ## What it solves
 

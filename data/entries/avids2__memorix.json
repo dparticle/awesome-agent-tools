@@ -6,9 +6,9 @@
   "url": "https://github.com/AVIDS2/memorix",
   "description": "Local-first memory for AI coding agents. Use MCP to share project decisions, code context and lessons across 20+ coding tools, including Claude Code, Codex and Cursor.",
   "homepage": "https://mem.rglens.com",
-  "stars": 1016,
+  "stars": 1019,
   "forks": 100,
-  "open_issues": 23,
+  "open_issues": 1,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,35 +34,34 @@
     "typescript"
   ],
   "created_at": "2026-02-14T06:53:17Z",
-  "updated_at": "2026-12-26T03:34:24Z",
-  "pushed_at": "2026-12-26T06:44:14Z",
+  "updated_at": "2026-12-28T12:55:48Z",
+  "pushed_at": "2026-12-28T05:29:49Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 316,
-  "days_since_push": 1,
+  "age_days": 317,
+  "days_since_push": 0,
   "health_score": 54,
   "health_components": {
-    "popularity": 60.1,
-    "momentum": 2.0,
+    "popularity": 60.2,
+    "momentum": 1.8,
     "maintenance": 100.0,
     "documentation": 77.0,
     "accessibility": 34.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 12,
+    "stars_gained": 11,
     "days_span": 5,
-    "stars_per_day": 2.4,
-    "lifetime_stars_per_day": 3.22,
+    "stars_per_day": 2.2,
+    "lifetime_stars_per_day": 3.21,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "AVIDS2/memorix",
-    "readme_chars": 27505,
+    "readme_chars": 29770,
     "capabilities": [
-      "worktree-isolation",
       "memory-context",
       "agent-runtime",
       "mcp-support",
@@ -70,17 +69,15 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "worktree-isolation": "remembers a user's preferences between sessions.",
-      "memory-context": "retrieval on this fixture.",
-      "agent-runtime": "MCP ecosystem and pioneering memory systems including mcp-memory-service, MemCP, claude-mem, Mem0, Zep/Graphiti, Letta, OpenViking, and Basic Memory.",
+      "memory-context": "etrieval on this fixture.",
+      "agent-runtime": "Any MCP Client stdio / HTTP Setup guide paths + checks Full support matrix and generated file details: docs/INTEGRATIONS.md Use **Node.js 22.19.0 or later**.",
       "mcp-support": "ct selection and topic restoration",
       "gui-desktop": "ame key and the new value.",
       "cross-agent-support": "Mentions Claude Code, Cline, Codex, Copilot"
     },
     "capability_hits": {
-      "worktree-isolation": 1,
       "memory-context": 1,
-      "agent-runtime": 3,
+      "agent-runtime": 4,
       "mcp-support": 33,
       "gui-desktop": 1,
       "cross-agent-support": 8
@@ -154,7 +151,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.109
+      "external_link_ratio": 0.101
     },
     "highlights": [],
     "summary_zh_native": "在 Claude Code 记下项目决策，换到 Codex 或 WorkBuddy 也能查回来。记忆默认保存在本机。",
@@ -168,23 +165,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:12:06+00:00",
+  "fetched_at": "2026-12-28T13:09:56+00:00",
   "categories": [
-    "desktop-ui",
     "sessions"
   ],
   "primary_category": "sessions",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (6/6).",
-    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (6/6)。",
-    "superseded_by": "HKUDS/DeepTutor",
+    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "affaan-m/ECC",
     "challenger": "",
     "supersede": {
       "incumbent": "avids2/memorix",
-      "challenger": "hkuds/deeptutor",
+      "challenger": "affaan-m/ecc",
       "incumbent_name": "AVIDS2/memorix",
-      "challenger_name": "HKUDS/DeepTutor",
+      "challenger_name": "affaan-m/ECC",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -194,17 +190,16 @@
         "cross-agent-support",
         "gui-desktop",
         "mcp-support",
-        "memory-context",
-        "worktree-isolation"
+        "memory-context"
       ],
-      "star_ratio": 68.304,
-      "momentum_ratio": 58.667,
+      "star_ratio": 324.582,
+      "momentum_ratio": 326.727,
       "setup_delta": -9,
       "dominance": 1.0,
       "reasons": [
-        "covers 100% of capabilities (6/6)",
-        "68.30x the stars (69,397 vs 1,016)",
-        "58.67x the star velocity (140.8/day vs 2.4/day)",
+        "covers 100% of capabilities (5/5)",
+        "324.58x the stars (330,749 vs 1,019)",
+        "326.73x the star velocity (718.8/day vs 2.2/day)",
         "no harder to set up (57 vs 66 friction)"
       ],
       "reasons_zh": [],
@@ -214,26 +209,24 @@
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
-          "memory-context",
-          "worktree-isolation"
+          "memory-context"
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "api-gateway",
           "auto-failover",
-          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
           "model-routing",
-          "multi-account-switching",
           "multi-agent-orchestration",
+          "notifications",
+          "parallel-execution",
           "security-isolation",
           "self-hosted",
           "session-persistence",
           "skills-plugins",
-          "team-collaboration",
-          "usage-analytics",
           "worktree-isolation"
         ],
         "incumbent_health": 54,

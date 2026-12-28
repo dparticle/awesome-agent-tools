@@ -6,9 +6,9 @@
   "url": "https://github.com/clipy-recorder/clipy",
   "description": "Open-source AI screen recorder and Loom alternative for Mac, Windows and Linux. Record your screen and talk: AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
   "homepage": "https://clipy.online",
-  "stars": 6010,
-  "forks": 5241,
-  "open_issues": 125,
+  "stars": 6186,
+  "forks": 5277,
+  "open_issues": 126,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -34,16 +34,16 @@
     "windows"
   ],
   "created_at": "2026-11-22T16:08:49Z",
-  "updated_at": "2026-12-27T09:46:11Z",
-  "pushed_at": "2026-12-27T00:36:28Z",
+  "updated_at": "2026-12-28T13:01:25Z",
+  "pushed_at": "2026-12-28T04:04:24Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 34,
+  "age_days": 35,
   "days_since_push": 0,
   "health_score": 83,
   "health_components": {
-    "popularity": 75.6,
+    "popularity": 75.8,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 65.0,
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 996,
+    "stars_gained": 994,
     "days_span": 5,
-    "stars_per_day": 199.2,
-    "lifetime_stars_per_day": 176.76,
+    "stars_per_day": 198.8,
+    "lifetime_stars_per_day": 176.74,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "clipy-recorder/clipy",
-    "readme_chars": 38673,
+    "readme_chars": 38815,
     "capabilities": [
       "auto-failover",
       "mobile-access",
@@ -169,7 +169,7 @@
       "signals": [
         "link-directory table of contents"
       ],
-      "external_link_ratio": 0.957
+      "external_link_ratio": 0.953
     },
     "highlights": [
       "For every recording your agent starts: clipy speech on-device, or npx -y @clipy/cli@latest setup --on-device",
@@ -186,13 +186,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:11:46+00:00",
+  "fetched_at": "2026-12-28T13:08:57+00:00",
   "categories": [
-    "billing-2",
-    "desktop-ui",
-    "gateways"
+    "agent-runtime",
+    "failover",
+    "sessions"
   ],
-  "primary_category": "gateways",
+  "primary_category": "sessions",
   "lifecycle": {
     "state": "active",
     "note_en": "",

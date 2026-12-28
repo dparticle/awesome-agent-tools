@@ -12,25 +12,31 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 806 |
-| Star velocity | 0.8/day (history basis, 5d span) |
+| Stars | 809 |
+| Star velocity | 1.4/day (history basis, 5d span) |
 | Health score | 51/100 |
-| Documentation | 65/100 |
+| Documentation | 66/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | Apache-2.0 |
 | Language | Go |
 | Created | 2026-02-20 |
-| Last push | 2026-12-20 (6 days ago) |
-| Analyzed README | 29,821 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-28 (0 days ago) |
+| Analyzed README | 32,740 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (8/8).
+> ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (10/10).
 
 ## What it solves
+
+### Automatic failover
 
 ### Multi-agent orchestration
 
 > fig → Mnemon to pick a storage scope, and use the Memory System tab in a session to create or activate memory spaces.
+
+### Model / provider routing
+
+> pty = disabled)* System One model name, e.g.
 
 ### API gateway / proxy
 
@@ -47,8 +53,6 @@
 ### MCP support
 
 ### Self-hostable
-
-> and resolve results to their source text brew install --cask mnemon-dev/tap/mnemon-index
 
 ### GUI / desktop app
 
@@ -69,13 +73,13 @@
 
 **Signals that add work:** git clone (build from source), npm install/build, make build
 
-**Configuration required:** environment variables, config.json/yaml/toml, database dependency, database migration, process manager
+**Configuration required:** environment variables, config.json/yaml/toml, API token/secret, database dependency, database migration, process manager
 
 *Involved setup. install via Homebrew install, go install; needs git clone (build from source), npm install/build; configure environment variables, config.json/yaml/toml*
 
 ## Documentation quality
 
-Score **65/100**, based on these detected signals:
+Score **66/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -93,10 +97,10 @@ Score **65/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 58.1 |
-| momentum | 0.7 |
+| popularity | 58.2 |
+| momentum | 1.2 |
 | maintenance | 100.0 |
-| documentation | 65.0 |
+| documentation | 66.0 |
 | accessibility | 36.0 |
 
 ---

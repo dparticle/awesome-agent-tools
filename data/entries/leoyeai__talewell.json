@@ -6,7 +6,7 @@
   "url": "https://github.com/LeoYeAI/talewell",
   "description": "Plugin-first long-term memory for agent platforms — reference implementation of AMP (Agent Memory Protocol).",
   "homepage": "https://myclaw.ai",
-  "stars": 547,
+  "stars": 548,
   "forks": 28,
   "open_issues": 1,
   "language": "JavaScript",
@@ -21,27 +21,27 @@
     "openclaw"
   ],
   "created_at": "2026-03-28T06:38:18Z",
-  "updated_at": "2026-12-23T03:27:44Z",
+  "updated_at": "2026-12-28T02:40:20Z",
   "pushed_at": "2026-10-01T16:15:03Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 274,
-  "days_since_push": 86,
+  "age_days": 275,
+  "days_since_push": 87,
   "health_score": 47,
   "health_components": {
     "popularity": 54.8,
-    "momentum": 0.0,
+    "momentum": 0.2,
     "maintenance": 78.0,
     "documentation": 36.0,
     "accessibility": 85.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
-    "days_span": 16,
-    "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 2.0,
+    "stars_gained": 1,
+    "days_span": 5,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 1.99,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -131,17 +131,78 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:12:19+00:00",
+  "fetched_at": "2026-12-28T13:10:53+00:00",
   "categories": [
-    "memory-sessions",
+    "desktop-ui",
     "sessions"
   ],
   "primary_category": "sessions",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "leoyeai/talewell",
+      "challenger": "cheaper-inference/omniroute",
+      "incumbent_name": "LeoYeAI/talewell",
+      "challenger_name": "cheaper-inference/OmniRoute",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "mcp-support",
+        "memory-context",
+        "skills-plugins"
+      ],
+      "star_ratio": 177.33,
+      "momentum_ratio": 1377.0,
+      "setup_delta": 9,
+      "dominance": 0.955,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "177.33x the stars (97,177 vs 548)",
+        "1377.00x the star velocity (275.4/day vs 0.2/day)",
+        "slightly heavier setup (+9 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "memory-context",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 47,
+        "challenger_health": 94,
+        "incumbent_setup_score": 23,
+        "challenger_setup_score": 32
+      }
+    }
   }
 }

@@ -33,8 +33,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 183,
-  "days_since_push": 170,
+  "age_days": 184,
+  "days_since_push": 171,
   "health_score": 41,
   "health_components": {
     "popularity": 53.0,
@@ -46,9 +46,9 @@
   "tier": "watchlist",
   "momentum": {
     "stars_gained": 449,
-    "days_span": 183,
-    "stars_per_day": 2.45,
-    "lifetime_stars_per_day": 2.45,
+    "days_span": 184,
+    "stars_per_day": 2.44,
+    "lifetime_stars_per_day": 2.44,
     "basis": "lifetime",
     "is_fast_riser": false
   },
@@ -134,7 +134,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:12:27+00:00",
+  "fetched_at": "2026-12-28T13:11:41+00:00",
   "categories": [
     "security"
   ],

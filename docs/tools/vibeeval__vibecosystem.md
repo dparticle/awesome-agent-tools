@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | C# |
 | Created | 2026-03-14 |
-| Last push | 2026-11-11 (45 days ago) |
-| Analyzed README | 12,425 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-11 (46 days ago) |
+| Analyzed README | 12,425 chars from `raw:master/README.md` |
 
 > ⚠️ **Superseded by [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).
 

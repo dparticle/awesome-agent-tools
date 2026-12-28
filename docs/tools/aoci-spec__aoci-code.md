@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 3,426 |
-| Star velocity | 7.0/day (history basis, 5d span) |
+| Stars | 3,430 |
+| Star velocity | 6.0/day (history basis, 5d span) |
 | Health score | 56/100 |
 | Documentation | 74/100 |
 | Tier | 🔹 Notable |
@@ -21,10 +21,10 @@
 | License | NOASSERTION |
 | Language | Go |
 | Created | 2026-08-08 |
-| Last push | 2026-12-25 (1 days ago) |
+| Last push | 2026-12-25 (2 days ago) |
 | Analyzed README | 83,326 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (9/9).
+> ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (9/9).
 
 ## What it solves
 
@@ -96,7 +96,7 @@ Score **74/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 70.7 |
-| momentum | 5.8 |
+| momentum | 5.0 |
 | maintenance | 100.0 |
 | documentation | 74.0 |
 | accessibility | 27.0 |

@@ -21,8 +21,8 @@
 | License | NOASSERTION |
 | Language | n/a |
 | Created | 2026-09-27 |
-| Last push | 2026-12-24 (2 days ago) |
-| Analyzed README | 19,546 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-28 (0 days ago) |
+| Analyzed README | 19,530 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -48,7 +48,7 @@
 
 ### Agent runtime
 
-> 已全面停收保证金，2026-12 起；商户开通收款不再有保证金要求，此前已缴纳的保证金可联系平台按规则退还）；A 方案（新渠道直收） 收取一次性服务开通费 ¥475（支付宝）/ ¥950（微信）（原价 ¥500 / ¥1,000），其费率与适用范围以商户门户开通页签署页回显为准。
+> 保证金（保证金暂时退役，2026-12 起；商户开通收款当前无需保证金，此前已缴纳的保证金微信截图请保留好）；A 方案（新渠道直收） 收取一次性服务开通费 ¥475（支付宝）/ ¥950（微信）（原价 ¥500 / ¥1,000），其费率与适用范围以商户门户开通页签署页回显为准。
 
 ### Security & isolation
 

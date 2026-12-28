@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 283,
-  "days_since_push": 3,
+  "age_days": 284,
+  "days_since_push": 4,
   "health_score": 55,
   "health_components": {
     "popularity": 52.0,
@@ -54,7 +54,7 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 1.41,
+    "lifetime_stars_per_day": 1.4,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -139,7 +139,7 @@
     "summary_en": "English | 简体中文 | 繁體中文 | 廣東話 | 日本語 | 한국어 | Español | Bahasa Indonesia | Italiano | Português | Türkçe | Tiếng Việt | ไทย",
     "summary_zh": "",
     "install_hint": "npm install -g @mcpware/cross-code-organizer",
-    "source": "raw:HEAD/README.md",
+    "source": "raw:master/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
@@ -166,10 +166,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:12:30+00:00",
+  "fetched_at": "2026-12-28T13:11:57+00:00",
   "categories": [
     "desktop-ui",
-    "memory-sessions",
     "sessions"
   ],
   "primary_category": "sessions",

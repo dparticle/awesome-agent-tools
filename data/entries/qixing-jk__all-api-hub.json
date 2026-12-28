@@ -6,9 +6,9 @@
   "url": "https://github.com/qixing-jk/all-api-hub",
   "description": "All-in-one New-API/Sub2API account hub: balance/usage dashboard, auto check-in, one-click keys, price comparison, health checks, plus advanced channel management | 一站式 New-API/Sub2API 等中转站账号管理：余额/用量看板、自动签到、密钥一键使用、价格对比、可用性测试，另提供高级渠道管理",
   "homepage": "https://all-api-hub.qixing1217.top/",
-  "stars": 5540,
-  "forks": 387,
-  "open_issues": 70,
+  "stars": 5547,
+  "forks": 386,
+  "open_issues": 71,
   "language": "TypeScript",
   "license": "AGPL-3.0",
   "topics": [
@@ -30,33 +30,33 @@
     "voapi"
   ],
   "created_at": "2025-09-08T15:51:38Z",
-  "updated_at": "2026-12-27T10:29:51Z",
-  "pushed_at": "2026-12-27T10:53:31Z",
+  "updated_at": "2026-12-28T12:49:12Z",
+  "pushed_at": "2026-12-28T12:54:42Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 474,
+  "age_days": 475,
   "days_since_push": 0,
-  "health_score": 64,
+  "health_score": 63,
   "health_components": {
     "popularity": 74.9,
-    "momentum": 26.7,
+    "momentum": 22.2,
     "maintenance": 100.0,
     "documentation": 65.0,
     "accessibility": 53.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 160,
+    "stars_gained": 133,
     "days_span": 5,
-    "stars_per_day": 32.0,
-    "lifetime_stars_per_day": 11.69,
+    "stars_per_day": 26.6,
+    "lifetime_stars_per_day": 11.68,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "qixing-jk/all-api-hub",
-    "readme_chars": 24098,
+    "readme_chars": 24127,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -144,7 +144,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 2.946
+      "external_link_ratio": 2.984
     },
     "highlights": [
       "Manage Popular AI Gateways in One Place: Manage channels and providers for gateways such as OmniRoute, CLIProxyAPI, New API, and Magpie without opening each admin panel.",
@@ -152,25 +152,20 @@
       "Batch imports can combine same-site keys on Magpie, New API, Octopus, gpt-load, regular API-key AxonHub channels, and CLIProxyAPI OpenAI-compatible resources; the target gateway owns schedu…",
       "API Credential Library: With just a base URL and API key, check your balance, browse models, test the connection, or export a configuration."
     ],
-    "summary_zh_native": "简体中文 | English | 日本語",
-    "highlights_zh": [
-      "CLI 兼容性测试：模拟 Claude Code、Codex CLI 和 Gemini CLI 的请求，在配置客户端前检查 API 兼容性。",
-      "独立账号平台与中转站：OpenRouter、Kimi 开放平台（中国站、国际站）、AnyRouter、AgentRouter、AIHubMix、老张 API、Dahl、FoxCode、肖恩 AI、Cubence、RightCode、Grsai、FreeModel、SharedChat、WONG公益站、Krill AI、EMRank、RelayFor、Daya API、PM-A…",
-      "账号站点兼容架构：New API、Sub2API（含 AI-ROUTER）、One API、one-hub、Veloera、VoAPI / VoAPI v2、DoneHub、Shell API、Super-API、PM-Plan、API易、ModelFlare、v-api、Qulink、Weiwan（Mujian、Manliao）、Luna AI 以及 Neo-API、RIX…",
-      "API 凭据库：无需绑定站点账号，保存 Base URL 和 API Key 就能查余额、看模型、测连接或导出配置，还能查看 Coding Plan 的剩余额度和重置时间。"
-    ],
-    "chinese_readme": "README_CN.md"
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
   },
   "discovery": {
     "source": "search",
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:11:47+00:00",
+  "fetched_at": "2026-12-28T13:09:00+00:00",
   "categories": [
     "billing",
     "billing-2",
-    "parallelism"
+    "sessions-2"
   ],
   "primary_category": "billing",
   "lifecycle": {

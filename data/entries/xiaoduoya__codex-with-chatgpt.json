@@ -6,8 +6,8 @@
   "url": "https://github.com/XiaoDuoYa/codex-with-chatgpt",
   "description": "ChatGPT thinks. Codex works. Use ChatGPT as the planning brain while keeping the Codex harness.",
   "homepage": "",
-  "stars": 7792,
-  "forks": 707,
+  "stars": 7791,
+  "forks": 706,
   "open_issues": 25,
   "language": "TypeScript",
   "license": "MIT",
@@ -20,27 +20,27 @@
     "oauth"
   ],
   "created_at": "2026-08-28T12:57:24Z",
-  "updated_at": "2026-12-27T08:59:37Z",
+  "updated_at": "2026-12-28T09:34:30Z",
   "pushed_at": "2026-12-10T23:28:09Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 120,
-  "days_since_push": 16,
+  "age_days": 122,
+  "days_since_push": 17,
   "health_score": 53,
   "health_components": {
     "popularity": 77.8,
-    "momentum": 0.1,
+    "momentum": 0.0,
     "maintenance": 92.0,
     "documentation": 50.0,
     "accessibility": 37.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
-    "days_span": 9,
-    "stars_per_day": 0.11,
-    "lifetime_stars_per_day": 64.93,
+    "stars_gained": 0,
+    "days_span": 10,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 63.86,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -133,10 +133,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:11:21+00:00",
+  "fetched_at": "2026-12-28T13:07:56+00:00",
   "categories": [
     "billing",
-    "memory-sessions"
+    "desktop-ui"
   ],
   "primary_category": "billing",
   "lifecycle": {

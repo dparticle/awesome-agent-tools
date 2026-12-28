@@ -35,24 +35,24 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 26,
-  "days_since_push": 0,
-  "health_score": 59,
+  "age_days": 27,
+  "days_since_push": 1,
+  "health_score": 58,
   "health_components": {
     "popularity": 63.1,
-    "momentum": 5.0,
+    "momentum": 2.0,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 30,
+    "stars_gained": 12,
     "days_span": 5,
-    "stars_per_day": 6.0,
-    "lifetime_stars_per_day": 54.69,
+    "stars_per_day": 2.4,
+    "lifetime_stars_per_day": 52.67,
     "basis": "history",
-    "is_fast_riser": true
+    "is_fast_riser": false
   },
   "analysis": {
     "full_name": "chen9965/shift",
@@ -184,11 +184,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:11:58+00:00",
+  "fetched_at": "2026-12-28T13:09:34+00:00",
   "categories": [
     "desktop-ui",
     "isolation-parallelism",
-    "memory-sessions"
+    "parallelism"
   ],
   "primary_category": "isolation-parallelism",
   "lifecycle": {

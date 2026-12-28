@@ -6,7 +6,7 @@
   "url": "https://github.com/athola/night-market-flow",
   "description": "23 workflow plugins: TDD enforcement hooks, git/PR workflows, spec-driven development, code review, documentation and AI-slop detection, project lifecycle, fix-from-error, maintenance automation, context optimization, research, and multi-LLM delegation. 199 skills, 134 commands, 57 agents.",
   "homepage": "https://athola.github.io/night-market-flow/",
-  "stars": 364,
+  "stars": 363,
   "forks": 47,
   "open_issues": 5,
   "language": "Python",
@@ -34,12 +34,12 @@
     "workflows"
   ],
   "created_at": "2025-11-23T06:45:40Z",
-  "updated_at": "2026-12-24T05:58:28Z",
-  "pushed_at": "2026-12-27T06:34:47Z",
+  "updated_at": "2026-12-28T04:16:45Z",
+  "pushed_at": "2026-12-28T05:15:01Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 399,
+  "age_days": 400,
   "days_since_push": 0,
   "health_score": 52,
   "health_components": {
@@ -51,8 +51,8 @@
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 364,
-    "days_span": 399,
+    "stars_gained": 363,
+    "days_span": 400,
     "stars_per_day": 0.91,
     "lifetime_stars_per_day": 0.91,
     "basis": "lifetime",
@@ -142,13 +142,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:12:32+00:00",
+  "fetched_at": "2026-12-28T13:12:06+00:00",
   "categories": [
-    "desktop-ui",
-    "memory-sessions",
-    "parallelism"
+    "desktop-ui"
   ],
-  "primary_category": "memory-sessions",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
@@ -170,14 +168,14 @@
         "notifications",
         "skills-plugins"
       ],
-      "star_ratio": 151.915,
-      "momentum_ratio": 293.846,
+      "star_ratio": 153.27,
+      "momentum_ratio": 251.429,
       "setup_delta": -13,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "151.91x the stars (55,297 vs 364)",
-        "293.85x the star velocity (267.4/day vs 0.9/day)",
+        "153.27x the stars (55,637 vs 363)",
+        "251.43x the star velocity (228.8/day vs 0.9/day)",
         "no harder to set up (23 vs 36 friction)"
       ],
       "reasons_zh": [],

@@ -2,7 +2,7 @@
 
 # darrenhinde/OpenAgentsControl
 
-> AI agents that learn YOUR coding patterns and generate matching code every time.
+> Welcome to the OpenAgents Control documentation!
 
 [Repository](https://github.com/darrenhinde/OpenAgentsControl) · [Back to index](../../README.md) · Category: **None**
 
@@ -13,68 +13,53 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 5,010 |
-| Star velocity | 0.8/day (history basis, 5d span) |
-| Health score | 60/100 |
-| Documentation | 72/100 |
+| Star velocity | 0.4/day (history basis, 5d span) |
+| Health score | 51/100 |
+| Documentation | 44/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2025-08-14 |
-| Last push | 2026-11-24 (32 days ago) |
-| Analyzed README | 30,172 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-24 (33 days ago) |
+| Analyzed README | 4,489 chars from `raw:HEAD/docs/README.md` |
 
 ## What it solves
 
 ### Multi-agent orchestration
 
-### Workspace isolation
-
-> engineer, code-reviewer, external-scout)
-
-### Memory & context
-
-### Cross-agent support
-
-> Mentions Claude Code, OpenCode
-
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 0/100)
-- **Out of the box:** yes
+- **Difficulty:** 🟢 Easy (friction score 36/100)
+- **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `curl -fsSL https://raw.githubusercontent.com/darrenhinde/OpenAgentsControl/main/install.sh | bash -s developer`
 
-**Signals that make it easy:** curl | sh installer, native installer / package
+**Configuration required:** server/reverse-proxy setup
 
-*Turnkey. install via curl | sh installer, native installer / package; tutorial-style docs*
+*Easy. configure server/reverse-proxy setup*
 
 ## Documentation quality
 
-Score **72/100**, based on these detected signals:
+Score **44/100**, based on these detected signals:
 
 - contains code blocks
-- contains screenshots/diagrams
 - has section headings
 - has a quick-start section
 - documents installation
-- documents configuration
-- has troubleshooting/FAQ
 - has contribution guidance
 - mentions licensing
-- publishes a roadmap
+- documents changes
 - explains architecture
-- long, detailed README
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
 | popularity | 74.0 |
-| momentum | 0.7 |
+| momentum | 0.3 |
 | maintenance | 78.0 |
-| documentation | 72.0 |
-| accessibility | 100.0 |
+| documentation | 44.0 |
+| accessibility | 64.0 |
 
 ---
 

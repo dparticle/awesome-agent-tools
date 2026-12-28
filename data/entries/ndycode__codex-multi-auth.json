@@ -6,9 +6,9 @@
   "url": "https://github.com/ndycode/codex-multi-auth",
   "description": "Codex CLI multi-account OAuth manager with account switching, health checks, runtime rotation, diagnostics, and recovery tools for @openai/codex",
   "homepage": "https://www.npmjs.com/package/codex-multi-auth",
-  "stars": 588,
+  "stars": 589,
   "forks": 78,
-  "open_issues": 0,
+  "open_issues": 1,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,13 +34,13 @@
     "typescript"
   ],
   "created_at": "2026-02-22T22:37:04Z",
-  "updated_at": "2026-12-27T01:29:28Z",
+  "updated_at": "2026-12-28T12:22:43Z",
   "pushed_at": "2026-12-27T09:55:36Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 307,
-  "days_since_push": 0,
+  "age_days": 308,
+  "days_since_push": 1,
   "health_score": 54,
   "health_components": {
     "popularity": 55.4,
@@ -54,7 +54,7 @@
     "stars_gained": 4,
     "days_span": 5,
     "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 1.92,
+    "lifetime_stars_per_day": 1.91,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -155,7 +155,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:12:18+00:00",
+  "fetched_at": "2026-12-28T13:10:42+00:00",
   "categories": [
     "billing"
   ],
@@ -184,14 +184,14 @@
         "quota-management",
         "voice-input"
       ],
-      "star_ratio": 38.804,
-      "momentum_ratio": 113.25,
+      "star_ratio": 38.883,
+      "momentum_ratio": 108.25,
       "setup_delta": -9,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "38.80x the stars (22,817 vs 588)",
-        "113.25x the star velocity (90.6/day vs 0.8/day)",
+        "38.88x the stars (22,902 vs 589)",
+        "108.25x the star velocity (86.6/day vs 0.8/day)",
         "no harder to set up (32 vs 41 friction)"
       ],
       "reasons_zh": [],
@@ -226,7 +226,7 @@
           "worktree-isolation"
         ],
         "incumbent_health": 54,
-        "challenger_health": 82,
+        "challenger_health": 81,
         "incumbent_setup_score": 41,
         "challenger_setup_score": 32
       }

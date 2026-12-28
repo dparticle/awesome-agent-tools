@@ -13,18 +13,18 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 616 |
-| Star velocity | 0.8/day (history basis, 5d span) |
-| Health score | 53/100 |
+| Star velocity | 1.0/day (history basis, 5d span) |
+| Health score | 55/100 |
 | Documentation | 63/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2022-03-18 |
-| Last push | 2026-12-16 (11 days ago) |
-| Analyzed README | 25,630 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-27 (0 days ago) |
+| Analyzed README | 25,608 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [riponcm/projectmem](https://github.com/riponcm/projectmem)** — Superseded by riponcm/projectmem: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** — Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -79,8 +79,8 @@ Score **63/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 55.8 |
-| momentum | 0.7 |
-| maintenance | 92.0 |
+| momentum | 0.8 |
+| maintenance | 100.0 |
 | documentation | 63.0 |
 | accessibility | 72.0 |
 

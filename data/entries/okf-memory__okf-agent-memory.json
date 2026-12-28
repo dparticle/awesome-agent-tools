@@ -6,8 +6,8 @@
   "url": "https://github.com/okf-memory/okf-agent-memory",
   "description": "Git-native persistent memory for AI coding agents. Implements Google OKF v0.3 with sub-300µs in-memory BM25 search, embedded MCP server, and progressive disclosure. Slashes token bloat by 80% with zero external databases or dependencies. Built in pure Go.",
   "homepage": "https://okf-memory.dev",
-  "stars": 909,
-  "forks": 75,
+  "stars": 912,
+  "forks": 76,
   "open_issues": 9,
   "language": "Go",
   "license": "MIT",
@@ -32,27 +32,27 @@
     "persistent-memory"
   ],
   "created_at": "2026-09-05T21:26:04Z",
-  "updated_at": "2026-12-26T05:28:41Z",
+  "updated_at": "2026-12-28T00:49:29Z",
   "pushed_at": "2026-12-10T20:45:29Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "develop",
-  "age_days": 112,
-  "days_since_push": 16,
+  "age_days": 113,
+  "days_since_push": 17,
   "health_score": 53,
   "health_components": {
     "popularity": 59.2,
-    "momentum": 0.8,
+    "momentum": 1.3,
     "maintenance": 92.0,
     "documentation": 70.0,
     "accessibility": 55.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 5,
+    "stars_gained": 8,
     "days_span": 5,
-    "stars_per_day": 1.0,
-    "lifetime_stars_per_day": 8.12,
+    "stars_per_day": 1.6,
+    "lifetime_stars_per_day": 8.07,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -146,23 +146,23 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:12:10+00:00",
+  "fetched_at": "2026-12-28T13:10:12+00:00",
   "categories": [
-    "memory-sessions",
+    "desktop-ui",
     "sessions"
   ],
   "primary_category": "sessions",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "rohitg00/agentmemory",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
     "challenger": "",
     "supersede": {
       "incumbent": "okf-memory/okf-agent-memory",
-      "challenger": "rohitg00/agentmemory",
+      "challenger": "cheaper-inference/omniroute",
       "incumbent_name": "okf-memory/okf-agent-memory",
-      "challenger_name": "rohitg00/agentmemory",
+      "challenger_name": "cheaper-inference/OmniRoute",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -174,15 +174,15 @@
         "memory-context",
         "multi-agent-orchestration"
       ],
-      "star_ratio": 34.26,
-      "momentum_ratio": 17.6,
-      "setup_delta": -4,
+      "star_ratio": 106.554,
+      "momentum_ratio": 172.125,
+      "setup_delta": -13,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "34.26x the stars (31,142 vs 909)",
-        "17.60x the star velocity (17.6/day vs 1.0/day)",
-        "no harder to set up (41 vs 45 friction)"
+        "106.55x the stars (97,177 vs 912)",
+        "172.12x the star velocity (275.4/day vs 1.6/day)",
+        "no harder to set up (32 vs 45 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -196,25 +196,27 @@
         "challenger_capabilities": [
           "agent-runtime",
           "api-gateway",
+          "auto-failover",
           "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
+          "mobile-access",
           "model-routing",
           "multi-agent-orchestration",
           "notifications",
           "quota-management",
           "security-isolation",
           "self-hosted",
-          "session-persistence",
           "skills-plugins",
-          "team-collaboration"
+          "usage-analytics",
+          "worktree-isolation"
         ],
         "incumbent_health": 53,
-        "challenger_health": 67,
+        "challenger_health": 94,
         "incumbent_setup_score": 45,
-        "challenger_setup_score": 41
+        "challenger_setup_score": 32
       }
     }
   }

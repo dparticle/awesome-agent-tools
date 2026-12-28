@@ -6,9 +6,9 @@
   "url": "https://github.com/kriasoft/react-starter-kit",
   "description": "Full-stack React starter kit for multi-tenant SaaS. TypeScript, Bun, tRPC, PostgreSQL, Stripe, and Cloudflare Workers. Run AI coding agents in parallel with a separate database and ports per Git worktree.",
   "homepage": "https://reactstarter.com",
-  "stars": 23750,
-  "forks": 4187,
-  "open_issues": 22,
+  "stars": 23751,
+  "forks": 4191,
+  "open_issues": 21,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "vite"
   ],
   "created_at": "2014-04-16T13:08:18Z",
-  "updated_at": "2026-12-27T08:33:58Z",
-  "pushed_at": "2026-12-27T11:07:54Z",
+  "updated_at": "2026-12-28T12:12:20Z",
+  "pushed_at": "2026-12-28T13:04:28Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 4637,
+  "age_days": 4639,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
     "popularity": 87.5,
-    "momentum": 4.3,
+    "momentum": 0.2,
     "maintenance": 100.0,
     "documentation": 54.0,
-    "accessibility": 16.0
+    "accessibility": 25.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 23750,
-    "days_span": 4637,
-    "stars_per_day": 5.12,
+    "stars_gained": 1,
+    "days_span": 5,
+    "stars_per_day": 0.2,
     "lifetime_stars_per_day": 5.12,
-    "basis": "lifetime",
+    "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "kriasoft/react-starter-kit",
-    "readme_chars": 14641,
+    "readme_chars": 14743,
     "capabilities": [
       "parallel-execution",
       "worktree-isolation",
@@ -74,7 +74,7 @@
     "capability_evidence": {
       "parallel-execution": "",
       "worktree-isolation": "mplate for multi-tenant SaaS with sign-in, organizations, and Stripe subscriptions.",
-      "model-routing": "stgreSQL on localhost:5432 with user and password postgres.",
+      "model-routing": "in .env expect PostgreSQL on localhost:5432 with user and password postgres.",
       "quota-distribution": "an run AI coding agents in parallel.",
       "billing-metering": "- **Sign-in** – Email codes, passkeys, and Google OAuth through Better Auth - **Organizations** – Switch between organizations, invite members by email, and manage owner, admin, and member roles - **Billing** – Free, St…",
       "agent-runtime": "One domain** – A single public Worker serves the Astro marketing site and routes to the app and API",
@@ -93,12 +93,11 @@
     },
     "friction": {
       "level": "high",
-      "score": 84,
+      "score": 75,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [],
       "hard_signals": [
-        "docker run",
         "git clone (build from source)"
       ],
       "config_signals": [
@@ -111,8 +110,8 @@
       "platforms": [
         "Web"
       ],
-      "note_en": "Involved setup. needs docker run, git clone (build from source); configure OAuth login flow, sign-in required",
-      "note_zh": "配置较重。需要 docker run、git clone (build from source)；需配置 OAuth login flow、sign-in required"
+      "note_en": "Involved setup. needs git clone (build from source); configure OAuth login flow, sign-in required",
+      "note_zh": "配置较重。需要 git clone (build from source)；需配置 OAuth login flow、sign-in required"
     },
     "doc_score": 54,
     "doc_signals": [
@@ -132,7 +131,7 @@
     ],
     "summary_en": "A full-stack React template for multi-tenant SaaS with sign-in, organizations, and Stripe subscriptions.",
     "summary_zh": "",
-    "install_hint": "docker run -d --name example-db -p 127.0.0.1:5432:5432 \\",
+    "install_hint": "",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
@@ -140,7 +139,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 3.347
+      "external_link_ratio": 3.324
     },
     "highlights": [
       "Typed end to end – Drizzle types the database queries, and the React app infers its API types from the tRPC router, with no client to generate",
@@ -157,11 +156,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:11:41+00:00",
+  "fetched_at": "2026-12-28T13:08:48+00:00",
   "categories": [
-    "billing-2",
-    "isolation-parallelism",
-    "parallelism"
+    "agent-runtime",
+    "failover",
+    "isolation-parallelism"
   ],
   "primary_category": "isolation-parallelism",
   "lifecycle": {

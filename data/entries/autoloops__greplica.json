@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 219,
-  "days_since_push": 150,
+  "age_days": 220,
+  "days_since_push": 151,
   "health_score": 41,
   "health_components": {
     "popularity": 52.9,
@@ -33,7 +33,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 2.02,
+    "lifetime_stars_per_day": 2.01,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -124,12 +124,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:12:28+00:00",
+  "fetched_at": "2026-12-28T13:11:49+00:00",
   "categories": [
-    "memory-sessions",
-    "parallelism"
+    "agent-runtime",
+    "desktop-ui"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "agent-runtime",
   "lifecycle": {
     "state": "active",
     "note_en": "",

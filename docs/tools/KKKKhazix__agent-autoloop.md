@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 7,653 |
-| Star velocity | 16.8/day (history basis, 5d span) |
-| Health score | 62/100 |
-| Documentation | 59/100 |
+| Stars | 7,674 |
+| Star velocity | 17.4/day (history basis, 5d span) |
+| Health score | 63/100 |
+| Documentation | 60/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-11-03 |
-| Last push | 2026-12-26 (0 days ago) |
-| Analyzed README | 12,453 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-27 (0 days ago) |
+| Analyzed README | 12,651 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [jlcodes99/cockpit-tools](https://github.com/jlcodes99/cockpit-tools)** — Superseded by jlcodes99/cockpit-tools: covers 100% of capabilities (7/7).
 
@@ -44,11 +44,9 @@
 
 ### MCP support
 
-> 进到上线：审代码 → 等 CI → 合并 PR → 等部署 → 核对线上版本。
-
 ### Notifications
 
-> 一次几点恢复；给它写了替补（fallback）的，这期间活先交给替补。
+> 间停止给它派活，排着的和新来的事件都留着，到点自动接着派，并通知你一次几点恢复；给它写了替补（fallback）的，这期间活先交给替补。
 
 ### Cross-agent support
 
@@ -69,7 +67,7 @@
 
 ## Documentation quality
 
-Score **59/100**, based on these detected signals:
+Score **60/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -88,9 +86,9 @@ Score **59/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 77.7 |
-| momentum | 14.0 |
+| momentum | 14.5 |
 | maintenance | 100.0 |
-| documentation | 59.0 |
+| documentation | 60.0 |
 | accessibility | 66.0 |
 
 ---

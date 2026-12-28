@@ -6,9 +6,9 @@
   "url": "https://github.com/NousResearch/hermes-agent",
   "description": "The agent that grows with you",
   "homepage": "https://hermesagent.com",
-  "stars": 276559,
-  "forks": 63536,
-  "open_issues": 59362,
+  "stars": 276835,
+  "forks": 63641,
+  "open_issues": 59095,
   "language": "Python",
   "license": "NOASSERTION",
   "topics": [
@@ -27,12 +27,12 @@
     "openai"
   ],
   "created_at": "2025-07-22T22:22:28Z",
-  "updated_at": "2026-12-27T11:03:56Z",
-  "pushed_at": "2026-12-27T11:05:08Z",
+  "updated_at": "2026-12-28T13:03:47Z",
+  "pushed_at": "2026-12-28T13:03:36Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 522,
+  "age_days": 523,
   "days_since_push": 0,
   "health_score": 93,
   "health_components": {
@@ -44,10 +44,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1204,
+    "stars_gained": 1221,
     "days_span": 5,
-    "stars_per_day": 240.8,
-    "lifetime_stars_per_day": 529.81,
+    "stars_per_day": 244.2,
+    "lifetime_stars_per_day": 529.32,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -145,7 +145,7 @@
     "summary_en": "Hermes remembers your preferences, searches past conversations, and turns complex tasks into reusable skills.",
     "summary_zh": "",
     "install_hint": "curl -fsSL https://hermesagent.com/install.sh | bash",
-    "source": "raw:HEAD/README.md",
+    "source": "raw:main/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
@@ -169,11 +169,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:11:27+00:00",
+  "fetched_at": "2026-12-28T13:08:18+00:00",
   "categories": [
     "isolation-parallelism",
     "mobile",
-    "sessions"
+    "parallelism"
   ],
   "primary_category": "mobile",
   "lifecycle": {

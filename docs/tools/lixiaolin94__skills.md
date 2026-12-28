@@ -21,8 +21,8 @@
 | License | not declared |
 | Language | Java |
 | Created | 2026-03-12 |
-| Last push | 2026-11-02 (55 days ago) |
-| Analyzed README | 2,493 chars from `raw:HEAD/README.md` |
+| Last push | 2026-11-02 (56 days ago) |
+| Analyzed README | 2,493 chars from `raw:main/README.md` |
 
 ## What it solves
 

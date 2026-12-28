@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 550 |
+| Stars | 551 |
 | Star velocity | 3.0/day (history basis, 5d span) |
 | Health score | 54/100 |
 | Documentation | 47/100 |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Rust |
 | Created | 2026-06-10 |
-| Last push | 2026-12-27 (0 days ago) |
+| Last push | 2026-12-28 (0 days ago) |
 | Analyzed README | 9,191 chars from `raw:HEAD/README.md` |
 
 ## What it solves

@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,446 |
-| Star velocity | 15.0/day (history basis, 5d span) |
-| Health score | 57/100 |
+| Stars | 1,479 |
+| Star velocity | 19.2/day (history basis, 5d span) |
+| Health score | 58/100 |
 | Documentation | 51/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | AGPL-3.0 |
 | Language | TypeScript |
 | Created | 2026-09-25 |
-| Last push | 2026-12-27 (0 days ago) |
-| Analyzed README | 9,911 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-28 (0 days ago) |
+| Analyzed README | 9,392 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -40,7 +40,7 @@
 
 ### GUI / desktop app
 
-> 下载 · 无缝衔接 · 团队 · 手机端 · 使用指南 · English 桌面分屏 · Claude Code 正在跑测试，Codex 等你批准升级 React。
+> 桌面分屏 · 左边把审查、测试和排查分给三个智能体，右边把功能交给团队并行开发。
 
 ### Cross-agent support
 
@@ -76,8 +76,8 @@ Score **51/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 63.2 |
-| momentum | 12.5 |
+| popularity | 63.4 |
+| momentum | 16.0 |
 | maintenance | 100.0 |
 | documentation | 51.0 |
 | accessibility | 66.0 |

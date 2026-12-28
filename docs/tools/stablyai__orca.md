@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 216,071 |
-| Star velocity | 2453.0/day (history basis, 5d span) |
+| Stars | 219,053 |
+| Star velocity | 2471.0/day (history basis, 5d span) |
 | Health score | 93/100 |
-| Documentation | 56/100 |
+| Documentation | 57/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-03-17 |
-| Last push | 2026-12-27 (0 days ago) |
-| Analyzed README | 22,218 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-28 (0 days ago) |
+| Analyzed README | 23,312 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,9 +32,11 @@
 
 ### Remote control
 
-> S Apple Silicon · macOS Intel · Windows (.exe) · Linux AppImage · All builds
+> OS Apple Silicon · macOS Intel · Windows (.exe) · Linux AppImage · All builds
 
 ### Mobile access
+
+> sktop — macOS, Windows, Linux
 
 ### Multi-agent orchestration
 
@@ -68,7 +70,7 @@
 
 ### Cross-agent support
 
-> Mentions Amp, Claude Code, Cline, Codex
+> Mentions Aider, Amp, Claude Code, Cline
 
 ## Setup reality check
 
@@ -83,7 +85,7 @@
 
 ## Documentation quality
 
-Score **56/100**, based on these detected signals:
+Score **57/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -103,7 +105,7 @@ Score **56/100**, based on these detected signals:
 | popularity | 100.0 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 56.0 |
+| documentation | 57.0 |
 | accessibility | 100.0 |
 
 ---

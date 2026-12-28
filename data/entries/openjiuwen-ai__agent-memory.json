@@ -6,40 +6,40 @@
   "url": "https://github.com/openJiuwen-ai/agent-memory",
   "description": "Memory is a long-term memory module for AI agents, providing capabilities for memory extraction, storage, retrieval, and migration for agents running on the openJiuwen framework.",
   "homepage": "",
-  "stars": 364,
+  "stars": 370,
   "forks": 40,
-  "open_issues": 192,
+  "open_issues": 193,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [],
   "created_at": "2026-06-18T02:33:51Z",
-  "updated_at": "2026-12-25T20:29:04Z",
-  "pushed_at": "2026-12-26T12:44:28Z",
+  "updated_at": "2026-12-28T12:33:36Z",
+  "pushed_at": "2026-12-28T09:35:44Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "mem2.0",
-  "age_days": 192,
+  "age_days": 193,
   "days_since_push": 0,
-  "health_score": 52,
+  "health_score": 54,
   "health_components": {
-    "popularity": 51.2,
-    "momentum": 1.6,
+    "popularity": 51.4,
+    "momentum": 7.3,
     "maintenance": 100.0,
     "documentation": 71.0,
     "accessibility": 52.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 364,
-    "days_span": 192,
-    "stars_per_day": 1.9,
-    "lifetime_stars_per_day": 1.9,
-    "basis": "lifetime",
-    "is_fast_riser": false
+    "stars_gained": 44,
+    "days_span": 5,
+    "stars_per_day": 8.8,
+    "lifetime_stars_per_day": 1.92,
+    "basis": "history",
+    "is_fast_riser": true
   },
   "analysis": {
     "full_name": "openJiuwen-ai/agent-memory",
-    "readme_chars": 16292,
+    "readme_chars": 16293,
     "capabilities": [
       "memory-context",
       "agent-runtime",
@@ -140,79 +140,16 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:12:32+00:00",
+  "fetched_at": "2026-12-28T13:12:02+00:00",
   "categories": [
-    "desktop-ui",
-    "security",
-    "sessions"
+    "security"
   ],
-  "primary_category": "sessions",
+  "primary_category": "security",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (6/6).",
-    "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (6/6)。",
-    "superseded_by": "rohitg00/agentmemory",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "openjiuwen-ai/agent-memory",
-      "challenger": "rohitg00/agentmemory",
-      "incumbent_name": "openJiuwen-ai/agent-memory",
-      "challenger_name": "rohitg00/agentmemory",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "gui-desktop",
-        "mcp-support",
-        "memory-context",
-        "security-isolation"
-      ],
-      "star_ratio": 85.555,
-      "momentum_ratio": 9.263,
-      "setup_delta": -7,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (6/6)",
-        "85.55x the stars (31,142 vs 364)",
-        "9.26x the star velocity (17.6/day vs 1.9/day)",
-        "no harder to set up (41 vs 48 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "security-isolation"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "quota-management",
-          "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
-          "team-collaboration"
-        ],
-        "incumbent_health": 52,
-        "challenger_health": 67,
-        "incumbent_setup_score": 48,
-        "challenger_setup_score": 41
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

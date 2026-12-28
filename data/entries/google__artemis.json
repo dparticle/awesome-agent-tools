@@ -6,9 +6,9 @@
   "url": "https://github.com/google/artemis",
   "description": "ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code.  It also achieves 99%+ success rate on AndroidWorld Benchmark.",
   "homepage": "",
-  "stars": 19809,
-  "forks": 2247,
-  "open_issues": 206,
+  "stars": 19863,
+  "forks": 2252,
+  "open_issues": 208,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -19,27 +19,27 @@
     "testing"
   ],
   "created_at": "2026-08-13T17:59:37Z",
-  "updated_at": "2026-12-27T10:48:40Z",
+  "updated_at": "2026-12-28T12:53:56Z",
   "pushed_at": "2026-10-01T21:37:15Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 135,
-  "days_since_push": 86,
-  "health_score": 77,
+  "age_days": 136,
+  "days_since_push": 87,
+  "health_score": 75,
   "health_components": {
-    "popularity": 85.9,
-    "momentum": 89.0,
+    "popularity": 86.0,
+    "momentum": 80.7,
     "maintenance": 78.0,
     "documentation": 68.0,
     "accessibility": 44.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 534,
+    "stars_gained": 484,
     "days_span": 5,
-    "stars_per_day": 106.8,
-    "lifetime_stars_per_day": 146.73,
+    "stars_per_day": 96.8,
+    "lifetime_stars_per_day": 146.05,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -148,7 +148,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:11:12+00:00",
+  "fetched_at": "2026-12-28T13:07:23+00:00",
   "categories": [
     "mobile"
   ],
@@ -176,14 +176,14 @@
         "multi-agent-orchestration",
         "notifications"
       ],
-      "star_ratio": 9.001,
-      "momentum_ratio": 1.944,
+      "star_ratio": 8.99,
+      "momentum_ratio": 2.326,
       "setup_delta": -55,
-      "dominance": 0.883,
+      "dominance": 0.905,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "9.00x the stars (178,307 vs 19,809)",
-        "1.94x the star velocity (207.6/day vs 106.8/day)",
+        "8.99x the stars (178,578 vs 19,863)",
+        "2.33x the star velocity (225.2/day vs 96.8/day)",
         "no harder to set up (1 vs 56 friction)"
       ],
       "reasons_zh": [],
@@ -214,7 +214,7 @@
           "team-collaboration",
           "voice-input"
         ],
-        "incumbent_health": 77,
+        "incumbent_health": 75,
         "challenger_health": 98,
         "incumbent_setup_score": 56,
         "challenger_setup_score": 1

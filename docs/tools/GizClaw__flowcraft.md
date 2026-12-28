@@ -17,12 +17,14 @@
 | Health score | 52/100 |
 | Documentation | 64/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Go |
 | Created | 2026-04-14 |
-| Last push | 2026-12-16 (11 days ago) |
-| Analyzed README | 20,365 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-16 (12 days ago) |
+| Analyzed README | 20,365 chars from `raw:main/README.md` |
+
+> ⚠️ **Superseded by [GoogleCloudPlatform/knowledge-compiler](https://github.com/GoogleCloudPlatform/knowledge-compiler)** — Superseded by GoogleCloudPlatform/knowledge-compiler: covers 100% of capabilities (5/5).
 
 ## What it solves
 

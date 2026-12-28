@@ -6,10 +6,10 @@
   "url": "https://github.com/managedcode/dotnet-skills",
   "description": "One of the largest .NET-focused skill collections for AI coding assistants, with a catalog, CLI, and orchestration agents for Codex, Claude Code, GitHub Copilot, Gemini, and Junie.",
   "homepage": "https://skills.managed-code.com",
-  "stars": 537,
+  "stars": 538,
   "forks": 40,
   "open_issues": 1,
-  "language": "Python",
+  "language": "TypeScript",
   "license": "MIT",
   "topics": [
     "claude-code",
@@ -21,33 +21,33 @@
     "skills"
   ],
   "created_at": "2026-03-15T10:43:01Z",
-  "updated_at": "2026-12-21T21:10:37Z",
-  "pushed_at": "2026-12-23T11:04:33Z",
+  "updated_at": "2026-12-27T23:39:19Z",
+  "pushed_at": "2026-12-28T12:41:14Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 287,
-  "days_since_push": 4,
-  "health_score": 56,
+  "age_days": 288,
+  "days_since_push": 0,
+  "health_score": 57,
   "health_components": {
     "popularity": 54.6,
-    "momentum": 0.0,
+    "momentum": 0.2,
     "maintenance": 100.0,
     "documentation": 64.0,
-    "accessibility": 90.0
+    "accessibility": 99.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.0,
+    "stars_per_day": 0.2,
     "lifetime_stars_per_day": 1.87,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "managedcode/dotnet-skills",
-    "readme_chars": 33506,
+    "readme_chars": 35129,
     "capabilities": [
       "auto-failover",
       "multi-agent-orchestration",
@@ -60,7 +60,7 @@
       "auto-failover": "automatic installs use its shared skills/ or agents/ directory.",
       "multi-agent-orchestration": "or dotnet skills and dotnet agents.",
       "skills-plugins": "r and Blazor WebAssembly aren't the same thing.",
-      "agent-runtime": "rce projects and their authors:",
+      "agent-runtime": "c Studio and the Remotion kit",
       "mcp-support": "It covers dotnet-diagnostics-mcp setup, CPU/allocation/GC capture, and the prompt: \"Profile all unit tests and identify bottlenecks in the code tested.\" It belongs to Diagnostics & Metrics, with test-host discovery and…",
       "cross-agent-support": "Mentions Claude Code, Codex, Copilot"
     },
@@ -73,11 +73,12 @@
       "cross-agent-support": 3
     },
     "friction": {
-      "level": "low",
-      "score": 22,
+      "level": "turnkey",
+      "score": 13,
       "out_of_the_box": true,
       "non_programmer_friendly": false,
       "easy_signals": [
+        "npx one-liner",
         "native installer / package"
       ],
       "hard_signals": [],
@@ -90,8 +91,8 @@
         "Linux",
         "Web"
       ],
-      "note_en": "Easy. install via native installer / package; configure database migration",
-      "note_zh": "较易上手。可通过 native installer / package 安装；需配置 database migration"
+      "note_en": "Turnkey. install via npx one-liner, native installer / package; configure database migration",
+      "note_zh": "开箱即用。可通过 npx one-liner、native installer / package 安装；需配置 database migration"
     },
     "doc_score": 64,
     "doc_signals": [
@@ -119,7 +120,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.462
+      "external_link_ratio": 1.736
     },
     "highlights": [
       "the current dotnet-skills CLI remains skill-first; repo-owned agents can evolve and ship on their own track."
@@ -133,69 +134,16 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:12:20+00:00",
+  "fetched_at": "2026-12-28T13:10:58+00:00",
   "categories": [
-    "failover",
-    "memory-sessions"
+    "desktop-ui"
   ],
-  "primary_category": "memory-sessions",
+  "primary_category": "desktop-ui",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by data-goblin/power-bi-agentic-development: covers 100% of capabilities (6/6).",
-    "note_zh": "已被 data-goblin/power-bi-agentic-development 取代：covers 100% of capabilities (6/6)。",
-    "superseded_by": "data-goblin/power-bi-agentic-development",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "managedcode/dotnet-skills",
-      "challenger": "data-goblin/power-bi-agentic-development",
-      "incumbent_name": "managedcode/dotnet-skills",
-      "challenger_name": "data-goblin/power-bi-agentic-development",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "auto-failover",
-        "cross-agent-support",
-        "mcp-support",
-        "multi-agent-orchestration",
-        "skills-plugins"
-      ],
-      "star_ratio": 2.13,
-      "momentum_ratio": 20.0,
-      "setup_delta": 12,
-      "dominance": 0.862,
-      "reasons": [
-        "covers 100% of capabilities (6/6)",
-        "2.13x the stars (1,144 vs 537)",
-        "20.00x the star velocity (1.0/day vs 0.0/day)",
-        "slightly heavier setup (+12 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "auto-failover",
-          "cross-agent-support",
-          "mcp-support",
-          "multi-agent-orchestration",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "auto-failover",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "multi-agent-orchestration",
-          "skills-plugins"
-        ],
-        "incumbent_health": 56,
-        "challenger_health": 57,
-        "incumbent_setup_score": 22,
-        "challenger_setup_score": 34
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

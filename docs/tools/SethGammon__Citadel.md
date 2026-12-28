@@ -13,16 +13,18 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 947 |
-| Star velocity | 0.6/day (history basis, 5d span) |
+| Star velocity | 0.4/day (history basis, 5d span) |
 | Health score | 54/100 |
-| Documentation | 55/100 |
+| Documentation | 56/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-03-20 |
 | Last push | 2026-12-27 (0 days ago) |
-| Analyzed README | 11,954 chars from `raw:HEAD/README.md` |
+| Analyzed README | 12,817 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)** — Superseded by iOfficeAI/AionUi: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -33,6 +35,10 @@
 ### Skills & plugins
 
 > The slim release archive omits it.
+
+### GUI / desktop app
+
+> s use fictional profiles and results.
 
 ### Cross-agent support
 
@@ -48,7 +54,7 @@
 
 ## Documentation quality
 
-Score **55/100**, based on these detected signals:
+Score **56/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -66,9 +72,9 @@ Score **55/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 59.5 |
-| momentum | 0.5 |
+| momentum | 0.3 |
 | maintenance | 100.0 |
-| documentation | 55.0 |
+| documentation | 56.0 |
 | accessibility | 70.0 |
 
 ---

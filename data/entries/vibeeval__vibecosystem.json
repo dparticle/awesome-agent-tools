@@ -34,8 +34,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 287,
-  "days_since_push": 45,
+  "age_days": 289,
+  "days_since_push": 46,
   "health_score": 49,
   "health_components": {
     "popularity": 54.9,
@@ -49,7 +49,7 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 1.93,
+    "lifetime_stars_per_day": 1.92,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -124,7 +124,7 @@
     "summary_en": "A focused runtime for Claude Code.",
     "summary_zh": "",
     "install_hint": "npx vibecosystem init",
-    "source": "raw:HEAD/README.md",
+    "source": "raw:master/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 1,
@@ -143,12 +143,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:12:19+00:00",
+  "fetched_at": "2026-12-28T13:10:52+00:00",
   "categories": [
-    "memory-sessions",
-    "sessions"
+    "desktop-ui"
   ],
-  "primary_category": "memory-sessions",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).",
@@ -171,14 +170,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 99.814,
-      "momentum_ratio": 1337.0,
+      "star_ratio": 100.428,
+      "momentum_ratio": 1144.0,
       "setup_delta": -14,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "99.81x the stars (55,297 vs 554)",
-        "1337.00x the star velocity (267.4/day vs 0.2/day)",
+        "100.43x the stars (55,637 vs 554)",
+        "1144.00x the star velocity (228.8/day vs 0.2/day)",
         "no harder to set up (23 vs 37 friction)"
       ],
       "reasons_zh": [],

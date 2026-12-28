@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 504 |
-| Star velocity | 0.0/day (history basis, 5d span) |
+| Stars | 503 |
+| Star velocity | 0.0/day (history basis, 11d span) |
 | Health score | 52/100 |
 | Documentation | 81/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | NOASSERTION |
 | Language | Go |
 | Created | 2026-01-11 |
-| Last push | 2026-12-22 (4 days ago) |
+| Last push | 2026-12-22 (5 days ago) |
 | Analyzed README | 37,299 chars from `raw:HEAD/README.md` |
 
 ## What it solves

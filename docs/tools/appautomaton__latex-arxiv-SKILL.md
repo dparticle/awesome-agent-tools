@@ -17,12 +17,14 @@
 | Health score | 41/100 |
 | Documentation | 43/100 |
 | Tier | 👀 Watchlist |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | TeX |
 | Created | 2025-03-18 |
-| Last push | 2026-09-13 (104 days ago) |
-| Analyzed README | 7,515 chars from `raw:HEAD/README.md` |
+| Last push | 2026-09-13 (105 days ago) |
+| Analyzed README | 7,515 chars from `raw:main/README.md` |
+
+> ⚠️ **Superseded by [langfuse/langfuse](https://github.com/langfuse/langfuse)** — Superseded by langfuse/langfuse: covers 100% of capabilities (4/4).
 
 ## What it solves
 

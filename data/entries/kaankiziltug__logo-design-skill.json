@@ -6,8 +6,8 @@
   "url": "https://github.com/kaankiziltug/logo-design-skill",
   "description": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.",
   "homepage": "https://designway.md/logo",
-  "stars": 10077,
-  "forks": 776,
+  "stars": 10143,
+  "forks": 781,
   "open_issues": 27,
   "language": "HTML",
   "license": "MIT",
@@ -22,27 +22,27 @@
     "svg"
   ],
   "created_at": "2026-09-26T08:23:34Z",
-  "updated_at": "2026-12-27T10:52:10Z",
+  "updated_at": "2026-12-28T13:04:43Z",
   "pushed_at": "2026-12-07T13:44:54Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 92,
-  "days_since_push": 19,
+  "age_days": 93,
+  "days_since_push": 20,
   "health_score": 65,
   "health_components": {
     "popularity": 80.1,
-    "momentum": 43.0,
+    "momentum": 44.2,
     "maintenance": 92.0,
     "documentation": 51.0,
     "accessibility": 49.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 258,
+    "stars_gained": 265,
     "days_span": 5,
-    "stars_per_day": 51.6,
-    "lifetime_stars_per_day": 109.53,
+    "stars_per_day": 53.0,
+    "lifetime_stars_per_day": 109.06,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -102,7 +102,7 @@
     "summary_en": "Website: designway.md/logo",
     "summary_zh": "",
     "install_hint": "",
-    "source": "raw:HEAD/README.md",
+    "source": "raw:main/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
@@ -121,11 +121,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:11:18+00:00",
+  "fetched_at": "2026-12-28T13:07:46+00:00",
   "categories": [
-    "memory-sessions"
+    "desktop-ui"
   ],
-  "primary_category": "memory-sessions",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

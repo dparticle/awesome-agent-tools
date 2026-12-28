@@ -12,19 +12,21 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 14,494 |
-| Star velocity | 273.6/day (history basis, 5d span) |
+| Stars | 15,076 |
+| Star velocity | 355.0/day (history basis, 5d span) |
 | Health score | 88/100 |
-| Documentation | 73/100 |
+| Documentation | 70/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-08-03 |
-| Last push | 2026-12-26 (0 days ago) |
-| Analyzed README | 68,313 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-28 (0 days ago) |
+| Analyzed README | 68,251 chars from `raw:HEAD/README.md` |
 
 ## What it solves
+
+### Model / provider routing
 
 ### Billing & metering
 
@@ -32,7 +34,7 @@
 
 ### MCP support
 
-> roduct ads? Drop in a reference or idea: top AI video models, one subscription, consistent characters.
+> with no monthly subscription required — starting at $5 for 1,000,000 credits .
 
 ### Self-hostable
 
@@ -56,7 +58,7 @@
 
 ## Documentation quality
 
-Score **73/100**, based on these detected signals:
+Score **70/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -67,7 +69,6 @@ Score **73/100**, based on these detected signals:
 - has troubleshooting/FAQ
 - has contribution guidance
 - mentions licensing
-- publishes a roadmap
 - explains architecture
 - long, detailed README
 
@@ -75,10 +76,10 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 83.2 |
+| popularity | 83.6 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 73.0 |
+| documentation | 70.0 |
 | accessibility | 79.0 |
 
 ---

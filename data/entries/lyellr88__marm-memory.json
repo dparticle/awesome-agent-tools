@@ -6,7 +6,7 @@
   "url": "https://github.com/Lyellr88/marm-memory",
   "description": "Local-first 3-in-1 AI memory layer & MCP server for Claude Code, Codex, Grok, Gemini, VS Code and Cursor. Fuses session history, codebase indexing & concept graphs in SQLite. Enables zero-cloud, privacy-first context & instant recall, supports multi-agent swarms.",
   "homepage": "https://lyellr88.github.io/marm-memory",
-  "stars": 441,
+  "stars": 442,
   "forks": 95,
   "open_issues": 21,
   "language": "Python",
@@ -34,26 +34,26 @@
     "sqlite"
   ],
   "created_at": "2025-06-10T06:36:49Z",
-  "updated_at": "2026-12-20T06:11:26Z",
+  "updated_at": "2026-12-28T00:52:22Z",
   "pushed_at": "2026-12-24T01:24:06Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "MARM-main",
-  "age_days": 565,
-  "days_since_push": 3,
+  "age_days": 566,
+  "days_since_push": 4,
   "health_score": 54,
   "health_components": {
     "popularity": 52.9,
-    "momentum": 0.0,
+    "momentum": 0.2,
     "maintenance": 100.0,
     "documentation": 82.0,
     "accessibility": 52.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.0,
+    "stars_per_day": 0.2,
     "lifetime_stars_per_day": 0.78,
     "basis": "history",
     "is_fast_riser": false
@@ -172,7 +172,7 @@
     "summary_en": "alt=\"marm-memory - persistent local memory server for AI agents (Model Context Protocol)\"",
     "summary_zh": "",
     "install_hint": "pip install marm-mcp-server",
-    "source": "raw:HEAD/README.md",
+    "source": "contents-api",
     "list_assessment": {
       "is_list": false,
       "score": 1,
@@ -196,18 +196,91 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:12:28+00:00",
+  "fetched_at": "2026-12-28T13:11:49+00:00",
   "categories": [
-    "gateways",
-    "parallelism",
+    "agent-runtime",
+    "security",
     "sessions"
   ],
   "primary_category": "sessions",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (12/12).",
+    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (12/12)。",
+    "superseded_by": "affaan-m/ECC",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "lyellr88/marm-memory",
+      "challenger": "affaan-m/ecc",
+      "incumbent_name": "Lyellr88/marm-memory",
+      "challenger_name": "affaan-m/ECC",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "api-gateway",
+        "auto-failover",
+        "cross-agent-support",
+        "mcp-support",
+        "memory-context",
+        "model-routing",
+        "multi-agent-orchestration",
+        "notifications",
+        "security-isolation",
+        "self-hosted",
+        "session-persistence"
+      ],
+      "star_ratio": 748.301,
+      "momentum_ratio": 3594.0,
+      "setup_delta": 9,
+      "dominance": 0.955,
+      "reasons": [
+        "covers 100% of capabilities (12/12)",
+        "748.30x the stars (330,749 vs 442)",
+        "3594.00x the star velocity (718.8/day vs 0.2/day)",
+        "slightly heavier setup (+9 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "cross-agent-support",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "parallel-execution",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 54,
+        "challenger_health": 89,
+        "incumbent_setup_score": 48,
+        "challenger_setup_score": 57
+      }
+    }
   }
 }

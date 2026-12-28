@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 23,750 |
-| Star velocity | 5.1/day (lifetime basis, 4637d span) |
+| Stars | 23,751 |
+| Star velocity | 0.2/day (history basis, 5d span) |
 | Health score | 56/100 |
 | Documentation | 54/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2014-04-16 |
-| Last push | 2026-12-27 (0 days ago) |
-| Analyzed README | 14,641 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-28 (0 days ago) |
+| Analyzed README | 14,743 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -34,7 +34,7 @@
 
 ### Model / provider routing
 
-> stgreSQL on localhost:5432 with user and password postgres.
+> in .env expect PostgreSQL on localhost:5432 with user and password postgres.
 
 ### Quota sharing / splitting
 
@@ -58,16 +58,15 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🔴 Involved (friction score 84/100)
+- **Difficulty:** 🔴 Involved (friction score 75/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `docker run -d --name example-db -p 127.0.0.1:5432:5432 \`
 
-**Signals that add work:** docker run, git clone (build from source)
+**Signals that add work:** git clone (build from source)
 
 **Configuration required:** OAuth login flow, sign-in required, database dependency, server/reverse-proxy setup
 
-*Involved setup. needs docker run, git clone (build from source); configure OAuth login flow, sign-in required*
+*Involved setup. needs git clone (build from source); configure OAuth login flow, sign-in required*
 
 ## Documentation quality
 
@@ -88,10 +87,10 @@ Score **54/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 87.5 |
-| momentum | 4.3 |
+| momentum | 0.2 |
 | maintenance | 100.0 |
 | documentation | 54.0 |
-| accessibility | 16.0 |
+| accessibility | 25.0 |
 
 ---
 

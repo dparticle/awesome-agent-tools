@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 348 |
-| Star velocity | 1.2/day (history basis, 5d span) |
+| Stars | 350 |
+| Star velocity | 1.0/day (history basis, 5d span) |
 | Health score | 57/100 |
 | Documentation | 66/100 |
 | Tier | 🔹 Notable |
@@ -21,12 +21,14 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-02-18 |
-| Last push | 2026-12-27 (0 days ago) |
-| Analyzed README | 22,893 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-28 (0 days ago) |
+| Analyzed README | 23,353 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Quota & usage management
+
+> ot CLI, Antigravity CLI, Pi and Oh My Pi report their status back
 
 ### Automatic failover
 
@@ -40,8 +42,6 @@
 
 > in a terminal is miserable Full diff viewer with inline comments, and the review goes back as a prompt
 
-### Multi-agent orchestration
-
 ### Parallel execution
 
 ### Workspace isolation
@@ -54,11 +54,11 @@
 
 ### Session persistence
 
-> Headless** Linux x64 and arm64 (dev3 CLI + browser UI)
-
 ### Skills & plugins
 
 ### Agent runtime
+
+> your SSD dev3 doctor --worktrees shows exactly what is reclaimable, and only deletes on your say-so
 
 ### MCP support
 
@@ -66,26 +66,26 @@
 
 ### GUI / desktop app
 
-> onal troubleshooting step, not an install requirement.
+> d arm64), with the UI in your browser:
 
 ### Notifications
 
 ### Cross-agent support
 
-> Mentions Claude Code, Codex, Cursor, Gemini CLI
+> Mentions Claude Code, Codex, Copilot, Cursor
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 3/100)
+- **Difficulty:** 🟢 Turnkey (friction score 2/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `brew tap h0x91b/dev3`
 
 **Signals that make it easy:** bunx one-liner, Homebrew install, native installer / package
 
-**Configuration required:** environment variables, process manager
+**Configuration required:** environment variables, config.json/yaml/toml, process manager
 
-*Turnkey. install via bunx one-liner, Homebrew install; configure environment variables, process manager; one-click setup*
+*Turnkey. install via bunx one-liner, Homebrew install; configure environment variables, config.json/yaml/toml; one-click setup*
 
 ## Documentation quality
 
@@ -107,11 +107,11 @@ Score **66/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 50.8 |
-| momentum | 1.0 |
+| popularity | 50.9 |
+| momentum | 0.8 |
 | maintenance | 100.0 |
 | documentation | 66.0 |
-| accessibility | 97.0 |
+| accessibility | 98.0 |
 
 ---
 

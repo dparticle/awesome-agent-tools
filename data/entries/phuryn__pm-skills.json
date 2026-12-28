@@ -6,8 +6,8 @@
   "url": "https://github.com/phuryn/pm-skills",
   "description": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.",
   "homepage": "https://www.productcompass.pm/p/pm-skills-2-red-team-ship",
-  "stars": 29007,
-  "forks": 2902,
+  "stars": 29061,
+  "forks": 2905,
   "open_issues": 54,
   "language": "",
   "license": "MIT",
@@ -21,27 +21,27 @@
     "product-management"
   ],
   "created_at": "2026-03-01T23:33:44Z",
-  "updated_at": "2026-12-27T10:44:19Z",
+  "updated_at": "2026-12-28T13:04:52Z",
   "pushed_at": "2026-11-08T23:10:04Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 300,
-  "days_since_push": 48,
-  "health_score": 62,
+  "age_days": 301,
+  "days_since_push": 49,
+  "health_score": 63,
   "health_components": {
     "popularity": 89.3,
-    "momentum": 17.5,
+    "momentum": 23.2,
     "maintenance": 78.0,
     "documentation": 53.0,
     "accessibility": 73.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 105,
+    "stars_gained": 139,
     "days_span": 5,
-    "stars_per_day": 21.0,
-    "lifetime_stars_per_day": 96.69,
+    "stars_per_day": 27.8,
+    "lifetime_stars_per_day": 96.55,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -134,11 +134,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:11:41+00:00",
+  "fetched_at": "2026-12-28T13:08:47+00:00",
   "categories": [
-    "memory-sessions"
+    "desktop-ui"
   ],
-  "primary_category": "memory-sessions",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
@@ -160,14 +160,14 @@
         "skills-plugins",
         "usage-analytics"
       ],
-      "star_ratio": 1.906,
-      "momentum_ratio": 12.733,
+      "star_ratio": 1.914,
+      "momentum_ratio": 8.23,
       "setup_delta": -4,
-      "dominance": 0.897,
+      "dominance": 0.898,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "1.91x the stars (55,297 vs 29,007)",
-        "12.73x the star velocity (267.4/day vs 21.0/day)",
+        "1.91x the stars (55,637 vs 29,061)",
+        "8.23x the star velocity (228.8/day vs 27.8/day)",
         "no harder to set up (23 vs 27 friction)"
       ],
       "reasons_zh": [],
@@ -195,7 +195,7 @@
           "team-collaboration",
           "usage-analytics"
         ],
-        "incumbent_health": 62,
+        "incumbent_health": 63,
         "challenger_health": 93,
         "incumbent_setup_score": 27,
         "challenger_setup_score": 23

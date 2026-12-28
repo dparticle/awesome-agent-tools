@@ -6,9 +6,9 @@
   "url": "https://github.com/flyhero/antumi",
   "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
   "homepage": "https://antumi.top",
-  "stars": 1446,
-  "forks": 218,
-  "open_issues": 43,
+  "stars": 1479,
+  "forks": 223,
+  "open_issues": 95,
   "language": "TypeScript",
   "license": "AGPL-3.0",
   "topics": [
@@ -27,33 +27,33 @@
     "multi-agent"
   ],
   "created_at": "2026-09-25T08:18:28Z",
-  "updated_at": "2026-12-27T09:08:22Z",
-  "pushed_at": "2026-12-27T11:08:54Z",
+  "updated_at": "2026-12-28T11:46:54Z",
+  "pushed_at": "2026-12-28T12:52:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 93,
+  "age_days": 94,
   "days_since_push": 0,
-  "health_score": 57,
+  "health_score": 58,
   "health_components": {
-    "popularity": 63.2,
-    "momentum": 12.5,
+    "popularity": 63.4,
+    "momentum": 16.0,
     "maintenance": 100.0,
     "documentation": 51.0,
     "accessibility": 66.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 75,
+    "stars_gained": 96,
     "days_span": 5,
-    "stars_per_day": 15.0,
-    "lifetime_stars_per_day": 15.55,
+    "stars_per_day": 19.2,
+    "lifetime_stars_per_day": 15.73,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "flyhero/antumi",
-    "readme_chars": 9911,
+    "readme_chars": 9392,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -69,7 +69,7 @@
       "mobile-access": "",
       "multi-agent-orchestration": "",
       "worktree-isolation": "",
-      "gui-desktop": "下载 · 无缝衔接 · 团队 · 手机端 · 使用指南 · English 桌面分屏 · Claude Code 正在跑测试，Codex 等你批准升级 React。",
+      "gui-desktop": "桌面分屏 · 左边把审查、测试和排查分给三个智能体，右边把功能交给团队并行开发。",
       "cross-agent-support": "Mentions Claude Code, Codex"
     },
     "capability_hits": {
@@ -130,7 +130,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.816
+      "external_link_ratio": 2.023
     },
     "highlights": [
       "Agent 自动检测。 启动后识别电脑上已装、已登录的 Claude Code、Codex 等，沿用原来的账号，无需注册 Antumi 账号。",
@@ -147,10 +147,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:11:58+00:00",
+  "fetched_at": "2026-12-28T13:09:33+00:00",
   "categories": [
     "billing",
-    "isolation-parallelism"
+    "isolation-parallelism",
+    "parallelism"
   ],
   "primary_category": "billing",
   "lifecycle": {

@@ -14,15 +14,15 @@
 | --- | --- |
 | Stars | 502 |
 | Star velocity | 0.0/day (history basis, 5d span) |
-| Health score | 48/100 |
+| Health score | 50/100 |
 | Documentation | 38/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | GPL-3.0 |
 | Language | TypeScript |
 | Created | 2026-09-28 |
-| Last push | 2026-12-08 (18 days ago) |
-| Analyzed README | 20,390 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-28 (0 days ago) |
+| Analyzed README | 20,380 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [callstack/agent-device](https://github.com/callstack/agent-device)** — Superseded by callstack/agent-device: covers 100% of capabilities (8/8).
 
@@ -82,7 +82,7 @@ Score **38/100**, based on these detected signals:
 | --- | ---: |
 | popularity | 54.0 |
 | momentum | 0.0 |
-| maintenance | 92.0 |
+| maintenance | 100.0 |
 | documentation | 38.0 |
 | accessibility | 73.0 |
 

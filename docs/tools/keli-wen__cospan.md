@@ -2,7 +2,7 @@
 
 # keli-wen/cospan
 
-> Unified orchestration across coding agents — call Codex, Claude Code, Antigravity, DeepSeek Harness, and Grok Build from one another.
+> Unified orchestration across coding agents — call Codex, Claude Code, Antigravity, DeepSeek Harness, Grok Build, and Kiro CLI from one another.
 
 [Repository](https://github.com/keli-wen/cospan) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 347 |
-| Star velocity | 4.8/day (history basis, 5d span) |
+| Stars | 348 |
+| Star velocity | 3.8/day (history basis, 5d span) |
 | Health score | 58/100 |
-| Documentation | 75/100 |
+| Documentation | 74/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-11-15 |
-| Last push | 2026-12-27 (0 days ago) |
-| Analyzed README | 26,830 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-28 (0 days ago) |
+| Analyzed README | 23,228 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,7 +32,7 @@
 
 ### Workspace isolation
 
-> ar panel—tracking live background runs across all five harnesses with a two-tab **Session All** view (cross-repo session tracking, pinned multi-root workspaces, lazy-loaded repo accordions, sibling Git worktrees), adjus…
+> sidebar panel—tracking live background runs across harnesses with a two-tab **Session All** view (cross-repo session tracking, pinned multi-root workspaces, lazy-loaded repo accordions, sibling Git worktrees), adjustabl…
 
 ### Model / provider routing
 
@@ -40,7 +40,7 @@
 
 ### Session persistence
 
-> ests; staggered async findings merge cleanly on wakeup:
+> skill and receive regular compatibility checks.
 
 ### Skills & plugins
 
@@ -77,7 +77,7 @@
 
 ## Documentation quality
 
-Score **75/100**, based on these detected signals:
+Score **74/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -99,9 +99,9 @@ Score **75/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 50.8 |
-| momentum | 4.0 |
+| momentum | 3.2 |
 | maintenance | 100.0 |
-| documentation | 75.0 |
+| documentation | 74.0 |
 | accessibility | 90.0 |
 
 ---

@@ -6,9 +6,9 @@
   "url": "https://github.com/openfilm/openfilm",
   "description": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
   "homepage": "https://openfilm.dev",
-  "stars": 11404,
-  "forks": 1179,
-  "open_issues": 28,
+  "stars": 11504,
+  "forks": 1197,
+  "open_issues": 11,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -22,27 +22,27 @@
     "video-editor"
   ],
   "created_at": "2026-10-04T09:29:07Z",
-  "updated_at": "2026-12-27T10:44:51Z",
-  "pushed_at": "2026-12-26T13:14:27Z",
+  "updated_at": "2026-12-28T13:04:08Z",
+  "pushed_at": "2026-12-28T01:34:53Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 84,
+  "age_days": 85,
   "days_since_push": 0,
-  "health_score": 75,
+  "health_score": 77,
   "health_components": {
-    "popularity": 81.1,
-    "momentum": 55.2,
+    "popularity": 81.2,
+    "momentum": 61.3,
     "maintenance": 100.0,
     "documentation": 47.0,
     "accessibility": 100.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 331,
+    "stars_gained": 368,
     "days_span": 5,
-    "stars_per_day": 66.2,
-    "lifetime_stars_per_day": 135.76,
+    "stars_per_day": 73.6,
+    "lifetime_stars_per_day": 135.34,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -106,7 +106,7 @@
     "summary_en": "OpenFilm turns any coding agent into a video agent, with editors to change anything it makes.",
     "summary_zh": "",
     "install_hint": "npx skills add openfilm/openfilm",
-    "source": "raw:HEAD/README.md",
+    "source": "raw:master/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
@@ -130,13 +130,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:11:17+00:00",
+  "fetched_at": "2026-12-28T13:07:40+00:00",
   "categories": [
-    "desktop-ui",
-    "memory-sessions",
-    "parallelism"
+    "agent-runtime",
+    "desktop-ui"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "agent-runtime",
   "lifecycle": {
     "state": "active",
     "note_en": "",

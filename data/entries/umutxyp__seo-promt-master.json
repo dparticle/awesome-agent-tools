@@ -8,7 +8,7 @@
   "homepage": "https://codeshare.me",
   "stars": 616,
   "forks": 323,
-  "open_issues": 1,
+  "open_issues": 0,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -35,32 +35,32 @@
   ],
   "created_at": "2022-03-18T13:08:50Z",
   "updated_at": "2026-12-26T19:10:17Z",
-  "pushed_at": "2026-12-16T06:54:36Z",
+  "pushed_at": "2026-12-27T15:07:54Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1744,
-  "days_since_push": 11,
-  "health_score": 53,
+  "age_days": 1746,
+  "days_since_push": 0,
+  "health_score": 55,
   "health_components": {
     "popularity": 55.8,
-    "momentum": 0.7,
-    "maintenance": 92.0,
+    "momentum": 0.8,
+    "maintenance": 100.0,
     "documentation": 63.0,
     "accessibility": 72.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 4,
+    "stars_gained": 5,
     "days_span": 5,
-    "stars_per_day": 0.8,
+    "stars_per_day": 1.0,
     "lifetime_stars_per_day": 0.35,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "umutxyp/Seo-Promt-Master",
-    "readme_chars": 25630,
+    "readme_chars": 25608,
     "capabilities": [
       "memory-context",
       "agent-runtime",
@@ -131,7 +131,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.131
+      "external_link_ratio": 1.132
     },
     "highlights": [
       "2.4.1 — Bing's new ai-training/ai-grounding controls (from 1 Feb 2027; noarchive/nocache stop counting after 1 Mar 2027) and Google-Extended's grounding role, carried through every doc, pro…",
@@ -148,23 +148,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:12:16+00:00",
+  "fetched_at": "2026-12-28T13:10:36+00:00",
   "categories": [
-    "desktop-ui",
     "sessions"
   ],
   "primary_category": "sessions",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by riponcm/projectmem: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 riponcm/projectmem 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "riponcm/projectmem",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
     "challenger": "",
     "supersede": {
       "incumbent": "umutxyp/seo-promt-master",
-      "challenger": "riponcm/projectmem",
+      "challenger": "cheaper-inference/omniroute",
       "incumbent_name": "umutxyp/Seo-Promt-Master",
-      "challenger_name": "riponcm/projectmem",
+      "challenger_name": "cheaper-inference/OmniRoute",
       "kind": "supersede",
       "source": "auto",
       "confidence": "medium",
@@ -175,15 +174,15 @@
         "gui-desktop",
         "memory-context"
       ],
-      "star_ratio": 1.476,
-      "momentum_ratio": 2.0,
-      "setup_delta": -20,
-      "dominance": 0.725,
+      "star_ratio": 157.755,
+      "momentum_ratio": 275.4,
+      "setup_delta": 4,
+      "dominance": 0.98,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "1.48x the stars (909 vs 616)",
-        "2.00x the star velocity (1.6/day vs 0.8/day)",
-        "no harder to set up (8 vs 28 friction)"
+        "157.75x the stars (97,177 vs 616)",
+        "275.40x the star velocity (275.4/day vs 1.0/day)",
+        "slightly heavier setup (+4 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -195,16 +194,28 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
-          "usage-analytics"
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics",
+          "worktree-isolation"
         ],
-        "incumbent_health": 53,
-        "challenger_health": 60,
+        "incumbent_health": 55,
+        "challenger_health": 94,
         "incumbent_setup_score": 28,
-        "challenger_setup_score": 8
+        "challenger_setup_score": 32
       }
     }
   }

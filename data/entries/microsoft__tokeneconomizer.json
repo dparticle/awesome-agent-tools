@@ -6,9 +6,9 @@
   "url": "https://github.com/microsoft/TokenEconomizer",
   "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
   "homepage": "",
-  "stars": 9728,
-  "forks": 713,
-  "open_issues": 55,
+  "stars": 9759,
+  "forks": 718,
+  "open_issues": 58,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -33,27 +33,27 @@
     "token-optimization"
   ],
   "created_at": "2026-10-13T04:16:50Z",
-  "updated_at": "2026-12-27T08:05:49Z",
+  "updated_at": "2026-12-28T12:18:08Z",
   "pushed_at": "2026-12-18T23:52:36Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 75,
-  "days_since_push": 8,
-  "health_score": 65,
+  "age_days": 76,
+  "days_since_push": 9,
+  "health_score": 64,
   "health_components": {
     "popularity": 79.8,
-    "momentum": 21.3,
+    "momentum": 18.2,
     "maintenance": 92.0,
     "documentation": 66.0,
     "accessibility": 72.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 128,
+    "stars_gained": 109,
     "days_span": 5,
-    "stars_per_day": 25.6,
-    "lifetime_stars_per_day": 129.71,
+    "stars_per_day": 21.8,
+    "lifetime_stars_per_day": 128.41,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -165,11 +165,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:11:18+00:00",
+  "fetched_at": "2026-12-28T13:07:46+00:00",
   "categories": [
     "desktop-ui",
-    "parallelism",
-    "sessions"
+    "parallelism"
   ],
   "primary_category": "parallelism",
   "lifecycle": {

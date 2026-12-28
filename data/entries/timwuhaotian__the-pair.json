@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 279,
-  "days_since_push": 1,
+  "age_days": 280,
+  "days_since_push": 3,
   "health_score": 57,
   "health_components": {
     "popularity": 51.6,
@@ -54,7 +54,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 1.36,
+    "lifetime_stars_per_day": 1.35,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -159,24 +159,20 @@
       "Four languages — English, 简体中文, 日本語 and 한국어",
       "Usage tracking — tokens per turn and per run, estimated cost, request count and last output"
     ],
-    "summary_zh_native": "两个 AI Agent 做同一个任务：一个写代码，另一个审查。",
-    "highlights_zh": [
-      "自带端点 — 导入其他 Agent 的配置（opencode、codex、claude、kimi、pi、omp、gemini、killi）、手动添加密钥，或用 ChatGPT、Command Code、OpenCode Go、Muse Code 订阅登录",
-      "卡顿检测 — 120 秒无输出时警告，600 秒后标记为卡住",
-      "Worktree — 每个任务可以在独立的 git worktree 和 the-pair/… 分支上运行，然后直接在检查器里提交和推送",
-      "统一的会话控制台 — 任务、计划、结果、审查和实时轮次都在同一条可滚动的信息流里，支持搜索和按角色筛选"
-    ],
-    "chinese_readme": "README.zh.md"
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
   },
   "discovery": {
     "source": "search",
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:12:31+00:00",
+  "fetched_at": "2026-12-28T13:11:58+00:00",
   "categories": [
-    "billing-2",
-    "isolation-parallelism"
+    "agent-runtime",
+    "isolation-parallelism",
+    "parallelism"
   ],
   "primary_category": "isolation-parallelism",
   "lifecycle": {

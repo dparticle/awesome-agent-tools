@@ -6,9 +6,9 @@
   "url": "https://github.com/KKKKhazix/agent-autoloop",
   "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
   "homepage": "",
-  "stars": 7653,
+  "stars": 7674,
   "forks": 1383,
-  "open_issues": 9,
+  "open_issues": 13,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -25,33 +25,33 @@
     "workflow"
   ],
   "created_at": "2026-11-03T08:02:11Z",
-  "updated_at": "2026-12-27T10:07:03Z",
-  "pushed_at": "2026-12-26T12:13:54Z",
+  "updated_at": "2026-12-28T11:45:09Z",
+  "pushed_at": "2026-12-27T21:24:43Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 54,
+  "age_days": 55,
   "days_since_push": 0,
-  "health_score": 62,
+  "health_score": 63,
   "health_components": {
     "popularity": 77.7,
-    "momentum": 14.0,
+    "momentum": 14.5,
     "maintenance": 100.0,
-    "documentation": 59.0,
+    "documentation": 60.0,
     "accessibility": 66.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 84,
+    "stars_gained": 87,
     "days_span": 5,
-    "stars_per_day": 16.8,
-    "lifetime_stars_per_day": 141.72,
+    "stars_per_day": 17.4,
+    "lifetime_stars_per_day": 139.53,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "KKKKhazix/agent-autoloop",
-    "readme_chars": 12453,
+    "readme_chars": 12651,
     "capabilities": [
       "quota-management",
       "api-gateway",
@@ -66,8 +66,8 @@
       "api-gateway": "了提问、回答后接回原会话；Agentica 1.6.1 用 use: \"acp\" 跑通了多轮问答和跨进程会话续接；飞书跑通了发送、按钮回调和卡片更新；四种 Webhook 模板只在本地模拟服务上验证过，GitLab Webhook 按官方文档的格式测试，没连过真实 GitLab。",
       "usage-analytics": "上验证过，GitLab Webhook 按官方文档的格式测试，没连过真实 GitLab。",
       "session-persistence": "下面的性能数字 npm run benchmark ### 实测性能 Apple M5 Pro、24 GB、Node 24.21.0。",
-      "mcp-support": "进到上线：审代码 → 等 CI → 合并 PR → 等部署 → 核对线上版本。",
-      "notifications": "一次几点恢复；给它写了替补（fallback）的，这期间活先交给替补。",
+      "mcp-support": "",
+      "notifications": "间停止给它派活，排着的和新来的事件都留着，到点自动接着派，并通知你一次几点恢复；给它写了替补（fallback）的，这期间活先交给替补。",
       "cross-agent-support": "Mentions Claude Code, Codex, Cursor, Gemini CLI"
     },
     "capability_hits": {
@@ -76,7 +76,7 @@
       "usage-analytics": 2,
       "session-persistence": 1,
       "mcp-support": 1,
-      "notifications": 6,
+      "notifications": 7,
       "cross-agent-support": 5
     },
     "friction": {
@@ -102,7 +102,7 @@
       "note_en": "Easy. install via curl | sh installer; configure API key configuration, config.json/yaml/toml",
       "note_zh": "较易上手。可通过 curl | sh installer 安装；需配置 API key configuration、config.json/yaml/toml"
     },
-    "doc_score": 59,
+    "doc_score": 60,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -133,7 +133,7 @@
       "signals": [
         "Chinese: directory framing"
       ],
-      "external_link_ratio": 0.883
+      "external_link_ratio": 0.869
     },
     "highlights": [
       "一台电脑、一条命令就能跑。 装在你的 Windows、Mac 或 Linux 上，不用买云服务器，也不用开放公网端口。",
@@ -150,10 +150,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:11:21+00:00",
+  "fetched_at": "2026-12-28T13:07:59+00:00",
   "categories": [
     "billing",
-    "sessions"
+    "sessions-2"
   ],
   "primary_category": "billing",
   "lifecycle": {
@@ -180,14 +180,14 @@
         "session-persistence",
         "usage-analytics"
       ],
-      "star_ratio": 2.981,
-      "momentum_ratio": 5.393,
+      "star_ratio": 2.984,
+      "momentum_ratio": 4.977,
       "setup_delta": -2,
-      "dominance": 0.999,
+      "dominance": 0.998,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "2.98x the stars (22,817 vs 7,653)",
-        "5.39x the star velocity (90.6/day vs 16.8/day)",
+        "2.98x the stars (22,902 vs 7,674)",
+        "4.98x the star velocity (86.6/day vs 17.4/day)",
         "no harder to set up (32 vs 34 friction)"
       ],
       "reasons_zh": [],
@@ -221,8 +221,8 @@
           "voice-input",
           "worktree-isolation"
         ],
-        "incumbent_health": 62,
-        "challenger_health": 82,
+        "incumbent_health": 63,
+        "challenger_health": 81,
         "incumbent_setup_score": 34,
         "challenger_setup_score": 32
       }

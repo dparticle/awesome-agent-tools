@@ -2,7 +2,7 @@
 
 # lymvista/DeskDive
 
-> description: Native Rust desktop control for any AI model or coding agent on Linux, macOS, and Windows.
+> description: Native Rust open-source alternative to OpenAI Skydive for Linux, macOS, and Windows.
 
 [Repository](https://github.com/lymvista/DeskDive) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 6,598 |
-| Star velocity | 549.8/day (lifetime basis, 12d span) |
+| Stars | 6,799 |
+| Star velocity | 523.0/day (lifetime basis, 13d span) |
 | Health score | 89/100 |
 | Documentation | 70/100 |
 | Tier | 🏆 Flagship |
@@ -21,26 +21,24 @@
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-12-15 |
-| Last push | 2026-12-27 (0 days ago) |
-| Analyzed README | 14,299 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-28 (0 days ago) |
+| Analyzed README | 14,725 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Agent runtime
 
-> for any AI model or coding agent on Linux, macOS, and Windows.
+> pen-source alternative to OpenAI Skydive for Linux, macOS, and Windows.
 
 ### MCP support
 
-> ialog, and Stop responds in ~11 ms.
+> Signing status: SECURITY.md
 
 ### Self-hostable
 
 > Launch an installed foreground agent from DeskDive**: configure agentshell across 14 named CLIs + custom (each CLI keeps its own auth and permissions; see docs/host-protocol.md for per-CLI notes).
 
 ### GUI / desktop app
-
-> 5 roles OpenAI models only
 
 ### Cross-agent support
 
@@ -55,9 +53,7 @@
 
 **Signals that make it easy:** npx one-liner, cargo install, curl | sh installer, PowerShell irm | iex installer
 
-**Configuration required:** API key configuration
-
-*Turnkey. install via npx one-liner, cargo install; configure API key configuration; GUI application*
+*Turnkey. install via npx one-liner, cargo install; GUI application*
 
 ## Documentation quality
 
@@ -80,7 +76,7 @@ Score **70/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 76.4 |
+| popularity | 76.6 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 70.0 |

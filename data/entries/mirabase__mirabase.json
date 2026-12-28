@@ -6,9 +6,9 @@
   "url": "https://github.com/mirabase/mirabase",
   "description": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
   "homepage": "https://mirabase.io",
-  "stars": 1763,
-  "forks": 127,
-  "open_issues": 90,
+  "stars": 1901,
+  "forks": 138,
+  "open_issues": 153,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,33 +34,33 @@
     "versioning"
   ],
   "created_at": "2026-12-07T09:34:39Z",
-  "updated_at": "2026-12-27T10:30:43Z",
-  "pushed_at": "2026-12-27T07:27:14Z",
+  "updated_at": "2026-12-28T12:49:05Z",
+  "pushed_at": "2026-12-28T13:02:09Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 20,
+  "age_days": 21,
   "days_since_push": 0,
   "health_score": 80,
   "health_components": {
-    "popularity": 64.9,
-    "momentum": 97.7,
+    "popularity": 65.6,
+    "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 81.0,
     "accessibility": 43.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 586,
+    "stars_gained": 641,
     "days_span": 5,
-    "stars_per_day": 117.2,
-    "lifetime_stars_per_day": 88.15,
+    "stars_per_day": 128.2,
+    "lifetime_stars_per_day": 90.52,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "mirabase/mirabase",
-    "readme_chars": 98447,
+    "readme_chars": 98459,
     "capabilities": [
       "multi-agent-orchestration",
       "parallel-execution",
@@ -198,13 +198,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:11:56+00:00",
+  "fetched_at": "2026-12-28T13:09:28+00:00",
   "categories": [
-    "gateways",
+    "agent-runtime",
     "isolation-parallelism",
-    "parallelism"
+    "sessions"
   ],
-  "primary_category": "gateways",
+  "primary_category": "sessions",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (12/12).",
@@ -234,14 +234,14 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 187.195,
-      "momentum_ratio": 5.881,
+      "star_ratio": 173.987,
+      "momentum_ratio": 5.607,
       "setup_delta": 0,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (12/12)",
-        "187.20x the stars (330,025 vs 1,763)",
-        "5.88x the star velocity (689.2/day vs 117.2/day)",
+        "173.99x the stars (330,749 vs 1,901)",
+        "5.61x the star velocity (718.8/day vs 128.2/day)",
         "no harder to set up (57 vs 57 friction)"
       ],
       "reasons_zh": [],

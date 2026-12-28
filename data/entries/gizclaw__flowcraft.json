@@ -34,8 +34,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 257,
-  "days_since_push": 11,
+  "age_days": 258,
+  "days_since_push": 12,
   "health_score": 52,
   "health_components": {
     "popularity": 51.4,
@@ -121,7 +121,7 @@
     "summary_en": "A Go platform for building AI agents: model calls, tools, sandboxed execution, and declarative graphs — assembled from YAML and owned by your process.",
     "summary_zh": "",
     "install_hint": "",
-    "source": "raw:HEAD/README.md",
+    "source": "raw:main/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 1,
@@ -142,16 +142,71 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:12:31+00:00",
+  "fetched_at": "2026-12-28T13:12:01+00:00",
   "categories": [
     "sessions"
   ],
   "primary_category": "sessions",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by GoogleCloudPlatform/knowledge-compiler: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 GoogleCloudPlatform/knowledge-compiler 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "GoogleCloudPlatform/knowledge-compiler",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "gizclaw/flowcraft",
+      "challenger": "googlecloudplatform/knowledge-compiler",
+      "incumbent_name": "GizClaw/flowcraft",
+      "challenger_name": "GoogleCloudPlatform/knowledge-compiler",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "cross-agent-support",
+        "mcp-support",
+        "memory-context",
+        "skills-plugins",
+        "worktree-isolation"
+      ],
+      "star_ratio": 2.954,
+      "momentum_ratio": 2676.0,
+      "setup_delta": -10,
+      "dominance": 0.997,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "2.95x the stars (1,102 vs 373)",
+        "2676.00x the star velocity (133.8/day vs 0.0/day)",
+        "no harder to set up (18 vs 28 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "cross-agent-support",
+          "mcp-support",
+          "memory-context",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "auto-failover",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "multi-agent-orchestration",
+          "notifications",
+          "self-hosted",
+          "skills-plugins",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 52,
+        "challenger_health": 82,
+        "incumbent_setup_score": 28,
+        "challenger_setup_score": 18
+      }
+    }
   }
 }

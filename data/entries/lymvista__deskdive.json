@@ -4,11 +4,11 @@
   "name": "DeskDive",
   "owner": "lymvista",
   "url": "https://github.com/lymvista/DeskDive",
-  "description": "Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, any model + MCP.",
+  "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
   "homepage": "https://deskdive.dev/",
-  "stars": 6598,
-  "forks": 750,
-  "open_issues": 49,
+  "stars": 6799,
+  "forks": 768,
+  "open_issues": 30,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -34,16 +34,16 @@
     "windows"
   ],
   "created_at": "2026-12-15T09:45:49Z",
-  "updated_at": "2026-12-27T11:10:00Z",
-  "pushed_at": "2026-12-27T09:04:51Z",
+  "updated_at": "2026-12-28T13:03:34Z",
+  "pushed_at": "2026-12-28T13:02:00Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 12,
+  "age_days": 13,
   "days_since_push": 0,
   "health_score": 89,
   "health_components": {
-    "popularity": 76.4,
+    "popularity": 76.6,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 70.0,
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 6598,
-    "days_span": 12,
-    "stars_per_day": 549.83,
-    "lifetime_stars_per_day": 549.83,
+    "stars_gained": 6799,
+    "days_span": 13,
+    "stars_per_day": 523.0,
+    "lifetime_stars_per_day": 523.0,
     "basis": "lifetime",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "lymvista/DeskDive",
-    "readme_chars": 14299,
+    "readme_chars": 14725,
     "capabilities": [
       "agent-runtime",
       "mcp-support",
@@ -69,15 +69,15 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "agent-runtime": "for any AI model or coding agent on Linux, macOS, and Windows.",
-      "mcp-support": "ialog, and Stop responds in ~11 ms.",
+      "agent-runtime": "pen-source alternative to OpenAI Skydive for Linux, macOS, and Windows.",
+      "mcp-support": "Signing status: SECURITY.md",
       "self-hosted": "Launch an installed foreground agent from DeskDive**: configure agentshell across 14 named CLIs + custom (each CLI keeps its own auth and permissions; see docs/host-protocol.md for per-CLI notes).",
-      "gui-desktop": "5 roles OpenAI models only",
+      "gui-desktop": "",
       "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Cursor"
     },
     "capability_hits": {
-      "agent-runtime": 6,
-      "mcp-support": 6,
+      "agent-runtime": 3,
+      "mcp-support": 3,
       "self-hosted": 1,
       "gui-desktop": 1,
       "cross-agent-support": 5
@@ -94,20 +94,17 @@
         "PowerShell irm | iex installer"
       ],
       "hard_signals": [],
-      "config_signals": [
-        "API key configuration"
-      ],
+      "config_signals": [],
       "friendliness_signals": [
         "GUI application"
       ],
       "platforms": [
         "macOS",
         "Windows",
-        "Linux",
-        "Web"
+        "Linux"
       ],
-      "note_en": "Turnkey. install via npx one-liner, cargo install; configure API key configuration; GUI application",
-      "note_zh": "开箱即用。可通过 npx one-liner、cargo install 安装；需配置 API key configuration；GUI application"
+      "note_en": "Turnkey. install via npx one-liner, cargo install; GUI application",
+      "note_zh": "开箱即用。可通过 npx one-liner、cargo install 安装；GUI application"
     },
     "doc_score": 70,
     "doc_signals": [
@@ -131,7 +128,7 @@
       "Cursor",
       "Copilot"
     ],
-    "summary_en": "description: Native Rust desktop control for any AI model or coding agent on Linux, macOS, and Windows.",
+    "summary_en": "description: Native Rust open-source alternative to OpenAI Skydive for Linux, macOS, and Windows.",
     "summary_zh": "",
     "install_hint": "curl -fsSL https://deskdive.dev/install.sh | sh",
     "source": "raw:HEAD/README.md",
@@ -139,20 +136,20 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.399
+      "external_link_ratio": 1.358
     },
     "highlights": [
       "Run locally with Ollama: route brain to http://127.0.0.1:11434, set maxsessionmicro_usd = 0 to block metered cloud calls, and keep default local motor/verify (local-first · cost caps).",
-      "Live voice, annotations, or Guide mode: highlight targets on screen without clicking a thing (Guide never clicks unless you switch modes).",
-      "Launch an installed foreground agent from DeskDive: configure agent_shell across 14 named CLIs + custom (each CLI keeps its own auth and permissions; see docs/host-protocol.md for per-CLI n…",
-      "Plugs into your existing workflow."
+      "Built for your coding agent and any model.",
+      "Native Rust speed, zero Electron bloat.",
+      "Live voice, annotations, or Guide mode: highlight targets on screen without clicking a thing (Guide never clicks unless you switch modes)."
     ],
-    "summary_zh_native": "description: 原生 Rust 跨平台桌面操控工具，支持 Linux、macOS 和 Windows。单个精简二进制小于 25 MiB，物理键鼠优先接管，高风险操作仅限本机确认，内置 stdio MCP。",
+    "summary_zh_native": "description: OpenAI Skydive 的原生 Rust 开源替代方案，支持 Linux、macOS 和 Windows。单个精简二进制小于 25 MiB，支持 <6 ms 截屏、编程 Agent stdio MCP、物理键鼠优先接管与本机 Confirm 确认。",
     "highlights_zh": [
+      "直接接入现有编程 Agent 与任意模型。",
       "本地 Ollama 离线零成本运行：把 brain 指向 http://127.0.0.1:11434，设 maxsessionmicro_usd = 0 禁止计费云端请求，保持默认本地 motor/verify（离线配置 · 成本与预算上限）。",
-      "给现有编程 Agent 加上桌面工具（MCP）：deskdive connect claude-code（也支持 codex、opencode、cursor、antigravity、github-copilot；共 6 个 stdio 工具，workflow_v1 最多 12 步且逐步准入）。",
-      "由 DeskDive 拉起本机前景 Agent CLI：在 agent_shell 配置 14 款命名预设或 custom（各 CLI 保留自身账号与权限；单个 CLI 兼容说明见 docs/host-protocol.md）。",
-      "直接接入你现有工作流。 可通过 stdio MCP 接入 6 款编程 Agent，也能由 DeskDive 拉起本机已装 Agent CLI，或配合本地 Ollama 离线运行。"
+      "原生 Rust 速度，零浏览器壳体。 单个不到 25 MiB 的精简二进制直接调用 Linux、macOS 与 Windows 原生接口（Linux X11 1080p 截图 <6 ms，停止响应约 11 ms，无 Electron 体积负担，默认不依赖显卡）。",
+      "给现有编程 Agent 加上桌面工具（MCP）：deskdive connect claude-code（也支持 codex、opencode、cursor、antigravity、github-copilot；共 6 个 stdio 工具，workflow_v1 最多 12 步且逐步准入）。"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -161,12 +158,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:11:22+00:00",
+  "fetched_at": "2026-12-28T13:08:03+00:00",
   "categories": [
-    "desktop-ui",
-    "parallelism"
+    "agent-runtime"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "agent-runtime",
   "lifecycle": {
     "state": "active",
     "note_en": "",

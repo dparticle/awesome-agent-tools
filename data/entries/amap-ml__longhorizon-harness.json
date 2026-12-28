@@ -36,22 +36,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 145,
-  "days_since_push": 26,
+  "age_days": 146,
+  "days_since_push": 27,
   "health_score": 57,
   "health_components": {
     "popularity": 65.8,
-    "momentum": 1.2,
+    "momentum": 1.0,
     "maintenance": 92.0,
     "documentation": 75.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 7,
+    "stars_gained": 6,
     "days_span": 5,
-    "stars_per_day": 1.4,
-    "lifetime_stars_per_day": 13.41,
+    "stars_per_day": 1.2,
+    "lifetime_stars_per_day": 13.32,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -161,13 +161,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:11:55+00:00",
+  "fetched_at": "2026-12-28T13:09:28+00:00",
   "categories": [
-    "billing-2",
+    "agent-runtime",
     "failover",
-    "gateways"
+    "sessions"
   ],
-  "primary_category": "gateways",
+  "primary_category": "sessions",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (8/8).",
@@ -193,14 +193,14 @@
         "security-isolation",
         "self-hosted"
       ],
-      "star_ratio": 49.815,
-      "momentum_ratio": 179.429,
+      "star_ratio": 49.988,
+      "momentum_ratio": 229.5,
       "setup_delta": 2,
       "dominance": 0.99,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "49.81x the stars (96,840 vs 1,944)",
-        "179.43x the star velocity (251.2/day vs 1.4/day)",
+        "49.99x the stars (97,177 vs 1,944)",
+        "229.50x the star velocity (275.4/day vs 1.2/day)",
         "slightly heavier setup (+2 friction, within tolerance)"
       ],
       "reasons_zh": [],

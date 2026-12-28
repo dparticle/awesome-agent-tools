@@ -6,9 +6,9 @@
   "url": "https://github.com/HarnessRouter/harnessrouter",
   "description": "HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Run Codex, Claude Code, Hermes, PI, DSH, and more through one API, with sessions, streaming, files, cancellation, and failure handling. Implements the Unified Harness Protocol (UHP), an open standard. Your keys, your infrastructure.",
   "homepage": "https://harnessrouter.ai/",
-  "stars": 4835,
+  "stars": 4837,
   "forks": 550,
-  "open_issues": 67,
+  "open_issues": 63,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,33 +34,33 @@
     "unified-interface"
   ],
   "created_at": "2026-08-09T20:19:14Z",
-  "updated_at": "2026-12-27T10:57:17Z",
-  "pushed_at": "2026-12-27T07:56:20Z",
+  "updated_at": "2026-12-28T09:23:20Z",
+  "pushed_at": "2026-12-28T12:33:39Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 139,
+  "age_days": 140,
   "days_since_push": 0,
   "health_score": 58,
   "health_components": {
     "popularity": 73.7,
-    "momentum": 7.8,
+    "momentum": 5.8,
     "maintenance": 100.0,
     "documentation": 65.0,
     "accessibility": 43.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 47,
+    "stars_gained": 35,
     "days_span": 5,
-    "stars_per_day": 9.4,
-    "lifetime_stars_per_day": 34.78,
+    "stars_per_day": 7.0,
+    "lifetime_stars_per_day": 34.55,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "HarnessRouter/harnessrouter",
-    "readme_chars": 25074,
+    "readme_chars": 25081,
     "capabilities": [
       "model-routing",
       "provider-aggregation",
@@ -152,11 +152,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:11:24+00:00",
+  "fetched_at": "2026-12-28T13:08:08+00:00",
   "categories": [
-    "billing-2",
-    "providers",
-    "sessions"
+    "agent-runtime",
+    "providers"
   ],
   "primary_category": "providers",
   "lifecycle": {

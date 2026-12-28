@@ -6,9 +6,9 @@
   "url": "https://github.com/rohitg00/agentmemory",
   "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
   "homepage": "https://www.agent-memory.dev",
-  "stars": 31142,
-  "forks": 2800,
-  "open_issues": 317,
+  "stars": 31159,
+  "forks": 2807,
+  "open_issues": 274,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -33,33 +33,33 @@
     "rex-plugin"
   ],
   "created_at": "2026-02-25T07:32:52Z",
-  "updated_at": "2026-12-27T11:02:05Z",
-  "pushed_at": "2026-12-27T10:18:55Z",
+  "updated_at": "2026-12-28T12:20:35Z",
+  "pushed_at": "2026-12-28T13:02:45Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 305,
+  "age_days": 306,
   "days_since_push": 0,
-  "health_score": 67,
+  "health_score": 68,
   "health_components": {
     "popularity": 89.9,
-    "momentum": 14.7,
+    "momentum": 16.0,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 59.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 88,
+    "stars_gained": 96,
     "days_span": 5,
-    "stars_per_day": 17.6,
-    "lifetime_stars_per_day": 102.1,
+    "stars_per_day": 19.2,
+    "lifetime_stars_per_day": 101.83,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "rohitg00/agentmemory",
-    "readme_chars": 124087,
+    "readme_chars": 127215,
     "capabilities": [
       "quota-management",
       "multi-agent-orchestration",
@@ -85,7 +85,7 @@
       "api-gateway": "UTOCOMPRESS=true; it can make a request for each captured observation, so check your provider's current pricing before enabling it.",
       "billing-metering": "",
       "session-persistence": "s and lessons searchable from the agent you are using now.",
-      "memory-context": "changed, only new ones need summarizing.",
+      "memory-context": "raph results to their sources.** See which observations support a relationship.",
       "skills-plugins": "Memory is listed in the OpenAI plugin directory.",
       "agent-runtime": "hit in default keyless mode through BM25.",
       "mcp-support": "torage for memory locations and separate instances.",
@@ -106,7 +106,7 @@
       "memory-context": 5,
       "skills-plugins": 3,
       "agent-runtime": 1,
-      "mcp-support": 81,
+      "mcp-support": 80,
       "security-isolation": 1,
       "self-hosted": 3,
       "team-collaboration": 1,
@@ -187,13 +187,13 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.21
+      "external_link_ratio": 0.204
     },
     "highlights": [
       "It accepts stateless requests from MCP revision 2026-07-28 (including server/discover) and the initialize handshake from revisions 2025-03-26 to 2025-11-25.",
       "Only 2025-03-26 clients can send JSON-RPC batches.",
       "It uses the bearer secret and the Origin check of the REST API.",
-      "Build large knowledge graphs. The viewer continues the build in batches and skips observations already in the graph. API clients can resume with the returned cursor."
+      "The path accepts POST and returns 405 for GET and DELETE."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -204,10 +204,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:11:41+00:00",
+  "fetched_at": "2026-12-28T13:08:47+00:00",
   "categories": [
-    "billing-2",
-    "gateways",
+    "agent-runtime",
+    "desktop-ui",
     "sessions"
   ],
   "primary_category": "sessions",

@@ -6,9 +6,9 @@
   "url": "https://github.com/Leonxlnx/cinetic",
   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
   "homepage": "",
-  "stars": 14000,
-  "forks": 880,
-  "open_issues": 72,
+  "stars": 14929,
+  "forks": 941,
+  "open_issues": 76,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -20,16 +20,16 @@
     "remotion"
   ],
   "created_at": "2026-09-28T22:57:22Z",
-  "updated_at": "2026-12-27T11:10:08Z",
+  "updated_at": "2026-12-28T13:05:51Z",
   "pushed_at": "2026-12-26T18:28:23Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 89,
-  "days_since_push": 0,
+  "age_days": 90,
+  "days_since_push": 1,
   "health_score": 85,
   "health_components": {
-    "popularity": 82.9,
+    "popularity": 83.5,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 36.0,
@@ -37,11 +37,11 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 14000,
-    "days_span": 89,
-    "stars_per_day": 157.3,
-    "lifetime_stars_per_day": 157.3,
-    "basis": "lifetime",
+    "stars_gained": 3873,
+    "days_span": 5,
+    "stars_per_day": 774.6,
+    "lifetime_stars_per_day": 165.88,
+    "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
@@ -114,11 +114,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:11:15+00:00",
+  "fetched_at": "2026-12-28T13:07:26+00:00",
   "categories": [
-    "memory-sessions"
+    "desktop-ui"
   ],
-  "primary_category": "memory-sessions",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

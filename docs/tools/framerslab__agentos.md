@@ -12,17 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 700 |
-| Star velocity | 0.2/day (history basis, 5d span) |
+| Stars | 701 |
+| Star velocity | 0.4/day (history basis, 5d span) |
 | Health score | 50/100 |
-| Documentation | 70/100 |
+| Documentation | 71/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2025-10-28 |
-| Last push | 2026-12-27 (0 days ago) |
-| Analyzed README | 25,283 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-28 (0 days ago) |
+| Analyzed README | 29,408 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [future-agi/omega](https://github.com/future-agi/omega)** — Superseded by future-agi/omega: covers 100% of capabilities (5/5).
 
 ## What it solves
 
@@ -38,7 +40,7 @@
 
 ### Memory & context
 
-> se-premise checks, and multi-agent teams under spend caps.
+> 27 of 32 false prior-claim traps in our paired ablation (2 of 32 with the guard off; 28 of 32 in our 4-library persona run, compared with 0 of 32 on standalone Mastra, ElizaOS, and plain Dense Vector RAG and 2 to 3 of 3…
 
 ### Self-hostable
 
@@ -59,7 +61,7 @@
 
 ## Documentation quality
 
-Score **70/100**, based on these detected signals:
+Score **71/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -79,9 +81,9 @@ Score **70/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 56.9 |
-| momentum | 0.2 |
+| momentum | 0.3 |
 | maintenance | 100.0 |
-| documentation | 70.0 |
+| documentation | 71.0 |
 | accessibility | 25.0 |
 
 ---

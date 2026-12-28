@@ -6,9 +6,9 @@
   "url": "https://github.com/qybaihe/bla",
   "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
   "homepage": "https://bla.tools",
-  "stars": 9328,
-  "forks": 1118,
-  "open_issues": 4,
+  "stars": 9374,
+  "forks": 1121,
+  "open_issues": 0,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -33,27 +33,27 @@
     "webassembly"
   ],
   "created_at": "2026-10-25T05:25:45Z",
-  "updated_at": "2026-12-27T11:05:44Z",
-  "pushed_at": "2026-12-26T15:10:46Z",
+  "updated_at": "2026-12-28T12:14:30Z",
+  "pushed_at": "2026-12-28T06:28:46Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 63,
+  "age_days": 64,
   "days_since_push": 0,
-  "health_score": 73,
+  "health_score": 71,
   "health_components": {
     "popularity": 79.4,
-    "momentum": 40.3,
+    "momentum": 33.3,
     "maintenance": 100.0,
     "documentation": 81.0,
     "accessibility": 65.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 242,
+    "stars_gained": 200,
     "days_span": 5,
-    "stars_per_day": 48.4,
-    "lifetime_stars_per_day": 148.06,
+    "stars_per_day": 40.0,
+    "lifetime_stars_per_day": 146.47,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -131,8 +131,8 @@
     "agents": [],
     "summary_en": "English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Türkçe · Русский · Tiếng Việt · ไทย · Deutsch · Español · Français · Українська · Polski · Português (Brasil) · العربية · فارسی · Bahasa Indonesia · Italiano · Ελληνικά · മലയാളം · Roman Urdu · Română",
     "summary_zh": "",
-    "install_hint": "npx -y bla-agents@3.14.0 harden . --dry-run",
-    "source": "raw:HEAD/README.md",
+    "install_hint": "npx -y bla-agents@3.15.0 harden . --dry-run",
+    "source": "raw:main/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
@@ -153,13 +153,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:11:18+00:00",
+  "fetched_at": "2026-12-28T13:07:48+00:00",
   "categories": [
-    "desktop-ui",
-    "memory-sessions",
-    "parallelism"
+    "agent-runtime",
+    "desktop-ui"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "agent-runtime",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -29,8 +29,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 298,
-  "days_since_push": 57,
+  "age_days": 299,
+  "days_since_push": 58,
   "health_score": 47,
   "health_components": {
     "popularity": 54.0,
@@ -42,7 +42,7 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 499,
-    "days_span": 298,
+    "days_span": 299,
     "stars_per_day": 1.67,
     "lifetime_stars_per_day": 1.67,
     "basis": "lifetime",
@@ -139,7 +139,7 @@
     "summary_en": "Every tool call.",
     "summary_zh": "",
     "install_hint": "curl -fsSL https://aegistraces.com/install | sh",
-    "source": "raw:HEAD/README.md",
+    "source": "contents-api",
     "list_assessment": {
       "is_list": false,
       "score": 0,
@@ -161,10 +161,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:12:23+00:00",
+  "fetched_at": "2026-12-28T13:11:19+00:00",
   "categories": [
+    "agent-runtime",
     "billing-2",
-    "gateways",
     "security"
   ],
   "primary_category": "security",

@@ -6,8 +6,8 @@
   "url": "https://github.com/deusyu/translate-book",
   "description": "Open-source Agent Skill and CLI toolkit for translating entire books with AI. Use Claude Code, Codex, Cursor, OpenClaw or your own agent. Import EPUB, PDF, DOCX or Markdown and compare each paragraph with its translation in bilingual HTML.",
   "homepage": "https://translate.dyu.sh/en/",
-  "stars": 2636,
-  "forks": 302,
+  "stars": 2642,
+  "forks": 304,
   "open_issues": 4,
   "language": "Python",
   "license": "MIT",
@@ -32,33 +32,33 @@
     "translation"
   ],
   "created_at": "2026-03-15T12:04:50Z",
-  "updated_at": "2026-12-27T10:52:47Z",
-  "pushed_at": "2026-12-27T09:29:42Z",
+  "updated_at": "2026-12-28T12:03:05Z",
+  "pushed_at": "2026-12-28T12:37:01Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 286,
+  "age_days": 288,
   "days_since_push": 0,
   "health_score": 62,
   "health_components": {
     "popularity": 68.4,
-    "momentum": 7.7,
+    "momentum": 7.6,
     "maintenance": 100.0,
     "documentation": 59.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 2636,
-    "days_span": 286,
-    "stars_per_day": 9.22,
-    "lifetime_stars_per_day": 9.22,
+    "stars_gained": 2642,
+    "days_span": 288,
+    "stars_per_day": 9.17,
+    "lifetime_stars_per_day": 9.17,
     "basis": "lifetime",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "deusyu/translate-book",
-    "readme_chars": 6462,
+    "readme_chars": 6802,
     "capabilities": [
       "multi-agent-orchestration",
       "parallel-execution",
@@ -66,13 +66,13 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "multi-agent-orchestration": "run so the converter can mark paragraph boundaries.",
-      "parallel-execution": "n so the converter can mark paragraph boundaries.",
+      "multi-agent-orchestration": "rst run so the converter can mark paragraph boundaries.",
+      "parallel-execution": "run so the converter can mark paragraph boundaries.",
       "skills-plugins": "",
       "cross-agent-support": "Mentions Claude Code, Codex, Cursor"
     },
     "capability_hits": {
-      "multi-agent-orchestration": 1,
+      "multi-agent-orchestration": 2,
       "parallel-execution": 1,
       "skills-plugins": 1,
       "cross-agent-support": 3
@@ -122,7 +122,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 3.559
+      "external_link_ratio": 3.234
     },
     "highlights": [],
     "summary_zh_native": "translate-book 提供开源的 Agent Skill 和 CLI 工具，让你用 AI 翻译整本书。",
@@ -139,10 +139,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-27T11:11:53+00:00",
+  "fetched_at": "2026-12-28T13:09:22+00:00",
   "categories": [
-    "isolation-parallelism",
-    "memory-sessions"
+    "desktop-ui",
+    "isolation-parallelism"
   ],
   "primary_category": "isolation-parallelism",
   "lifecycle": {
@@ -166,14 +166,14 @@
         "parallel-execution",
         "skills-plugins"
       ],
-      "star_ratio": 13.294,
-      "momentum_ratio": 1.518,
+      "star_ratio": 13.271,
+      "momentum_ratio": 1.614,
       "setup_delta": -14,
-      "dominance": 0.852,
+      "dominance": 0.859,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "13.29x the stars (35,042 vs 2,636)",
-        "1.52x the star velocity (14.0/day vs 9.2/day)",
+        "13.27x the stars (35,062 vs 2,642)",
+        "1.61x the star velocity (14.8/day vs 9.2/day)",
         "no harder to set up (2 vs 16 friction)"
       ],
       "reasons_zh": [],
