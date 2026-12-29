@@ -6,9 +6,9 @@
   "url": "https://github.com/mnemon-dev/mnemon",
   "description": "LLM-supervised persistent memory for AI agents — graph-based recall, cross-session knowledge, single binary. Works with DeepSeek Harness, Claude Code, OpenClaw, and any agent runtime.",
   "homepage": "https://mnemon.dev",
-  "stars": 809,
+  "stars": 813,
   "forks": 91,
-  "open_issues": 11,
+  "open_issues": 21,
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [
@@ -31,27 +31,27 @@
     "persistent-memory"
   ],
   "created_at": "2026-02-20T02:26:17Z",
-  "updated_at": "2026-12-28T01:51:10Z",
-  "pushed_at": "2026-12-28T13:03:26Z",
+  "updated_at": "2026-12-29T06:54:32Z",
+  "pushed_at": "2026-12-28T14:05:23Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 311,
+  "age_days": 312,
   "days_since_push": 0,
-  "health_score": 51,
+  "health_score": 52,
   "health_components": {
     "popularity": 58.2,
-    "momentum": 1.2,
+    "momentum": 1.5,
     "maintenance": 100.0,
     "documentation": 66.0,
     "accessibility": 36.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 7,
+    "stars_gained": 9,
     "days_span": 5,
-    "stars_per_day": 1.4,
-    "lifetime_stars_per_day": 2.6,
+    "stars_per_day": 1.8,
+    "lifetime_stars_per_day": 2.61,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -171,13 +171,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:10:15+00:00",
+  "fetched_at": "2026-12-29T12:34:05+00:00",
   "categories": [
     "desktop-ui",
     "failover",
-    "sessions"
+    "gateways"
   ],
-  "primary_category": "sessions",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (10/10).",
@@ -205,14 +205,14 @@
         "self-hosted",
         "skills-plugins"
       ],
-      "star_ratio": 408.837,
-      "momentum_ratio": 513.429,
+      "star_ratio": 407.647,
+      "momentum_ratio": 417.222,
       "setup_delta": -7,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (10/10)",
-        "408.84x the stars (330,749 vs 809)",
-        "513.43x the star velocity (718.8/day vs 1.4/day)",
+        "407.65x the stars (331,417 vs 813)",
+        "417.22x the star velocity (751.0/day vs 1.8/day)",
         "no harder to set up (57 vs 64 friction)"
       ],
       "reasons_zh": [],
@@ -247,7 +247,7 @@
           "skills-plugins",
           "worktree-isolation"
         ],
-        "incumbent_health": 51,
+        "incumbent_health": 52,
         "challenger_health": 89,
         "incumbent_setup_score": 64,
         "challenger_setup_score": 57

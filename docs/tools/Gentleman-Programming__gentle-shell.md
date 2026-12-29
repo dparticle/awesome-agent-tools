@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 3,573 |
-| Star velocity | 8.4/day (history basis, 5d span) |
-| Health score | 62/100 |
-| Documentation | 67/100 |
-| Tier | ✅ Recommended |
+| Stars | 3,580 |
+| Star velocity | 6.8/day (history basis, 5d span) |
+| Health score | 61/100 |
+| Documentation | 62/100 |
+| Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-05-10 |
-| Last push | 2026-12-28 (0 days ago) |
-| Analyzed README | 71,979 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-29 (0 days ago) |
+| Analyzed README | 68,817 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -36,7 +36,7 @@
 
 ### Multi-agent orchestration
 
-> Understanding that outgrows one inline batch (about 3 calls and 10k tokens) gets one read-only explorer; two or more independent units of behavior, each big enough to outweigh a subagent's start-up and with disjoint edi…
+> ### gentle-shell — Your coding agent, in the workspace you lead
 
 ### Parallel execution
 
@@ -95,14 +95,13 @@
 
 ## Documentation quality
 
-Score **67/100**, based on these detected signals:
+Score **62/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
 - has a quick-start section
 - documents installation
 - documents configuration
-- has troubleshooting/FAQ
 - has contribution guidance
 - mentions licensing
 - publishes a roadmap
@@ -115,9 +114,9 @@ Score **67/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 71.1 |
-| momentum | 7.0 |
+| momentum | 5.7 |
 | maintenance | 100.0 |
-| documentation | 67.0 |
+| documentation | 62.0 |
 | accessibility | 78.0 |
 
 ---

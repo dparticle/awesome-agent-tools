@@ -6,9 +6,9 @@
   "url": "https://github.com/tigerless-labs/agent-memory",
   "description": "Long-term memory runtime for AI agents — plain Markdown as the source of truth, local ranked retrieval, and an independent sleep-time Manage layer. Claude Code and Codex share one store. No API key.",
   "homepage": "",
-  "stars": 3074,
-  "forks": 220,
-  "open_issues": 25,
+  "stars": 3090,
+  "forks": 225,
+  "open_issues": 26,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -26,27 +26,27 @@
     "sqlite"
   ],
   "created_at": "2026-09-01T21:52:29Z",
-  "updated_at": "2026-12-28T11:02:03Z",
+  "updated_at": "2026-12-29T11:02:07Z",
   "pushed_at": "2026-12-16T21:12:58Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 117,
-  "days_since_push": 11,
-  "health_score": 57,
+  "age_days": 118,
+  "days_since_push": 12,
+  "health_score": 71,
   "health_components": {
     "popularity": 69.8,
-    "momentum": 9.2,
+    "momentum": 68.8,
     "maintenance": 92.0,
     "documentation": 66.0,
     "accessibility": 51.0
   },
-  "tier": "notable",
+  "tier": "recommended",
   "momentum": {
-    "stars_gained": 55,
+    "stars_gained": 413,
     "days_span": 5,
-    "stars_per_day": 11.0,
-    "lifetime_stars_per_day": 26.27,
+    "stars_per_day": 82.6,
+    "lifetime_stars_per_day": 26.19,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -140,11 +140,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:09:13+00:00",
+  "fetched_at": "2026-12-29T12:33:43+00:00",
   "categories": [
-    "sessions"
+    "gateways"
   ],
-  "primary_category": "sessions",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (6/6).",
@@ -168,14 +168,14 @@
         "model-routing",
         "worktree-isolation"
       ],
-      "star_ratio": 31.613,
-      "momentum_ratio": 25.036,
+      "star_ratio": 31.57,
+      "momentum_ratio": 3.695,
       "setup_delta": -17,
-      "dominance": 1.0,
+      "dominance": 0.962,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "31.61x the stars (97,177 vs 3,074)",
-        "25.04x the star velocity (275.4/day vs 11.0/day)",
+        "31.57x the stars (97,552 vs 3,090)",
+        "3.69x the star velocity (305.2/day vs 82.6/day)",
         "no harder to set up (32 vs 49 friction)"
       ],
       "reasons_zh": [],
@@ -208,7 +208,7 @@
           "usage-analytics",
           "worktree-isolation"
         ],
-        "incumbent_health": 57,
+        "incumbent_health": 71,
         "challenger_health": 94,
         "incumbent_setup_score": 49,
         "challenger_setup_score": 32

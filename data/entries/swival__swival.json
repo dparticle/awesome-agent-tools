@@ -30,8 +30,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 306,
-  "days_since_push": 6,
+  "age_days": 307,
+  "days_since_push": 7,
   "health_score": 53,
   "health_components": {
     "popularity": 51.3,
@@ -45,7 +45,7 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 1.21,
+    "lifetime_stars_per_day": 1.2,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -94,7 +94,7 @@
     "summary_en": "A coding agent for any model.",
     "summary_zh": "",
     "install_hint": "brew trust swival/tap",
-    "source": "raw:master/README.md",
+    "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
@@ -111,7 +111,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:12:06+00:00",
+  "fetched_at": "2026-12-29T12:34:28+00:00",
   "categories": [
     "agent-runtime"
   ],

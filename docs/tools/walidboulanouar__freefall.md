@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 45,934 |
-| Star velocity | 986.4/day (history basis, 5d span) |
-| Health score | 88/100 |
+| Stars | 46,700 |
+| Star velocity | 896.6/day (history basis, 5d span) |
+| Health score | 89/100 |
 | Documentation | 69/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-12-15 |
-| Last push | 2026-12-28 (0 days ago) |
-| Analyzed README | 60,646 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-29 (0 days ago) |
+| Analyzed README | 61,978 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -35,6 +35,8 @@
 > and in the app), and which models answer, then lists what to fix in plain words, with the exact System Settings page to open:
 
 ### API gateway / proxy
+
+> openai/gpt-6.1-terra, or openai:gpt-6.1-terra with a direct OpenAI key).
 
 ### Skills & plugins
 
@@ -75,7 +77,7 @@
 
 **Signals that add work:** git clone (build from source), cmake build
 
-**Configuration required:** environment variables, API key configuration, config.json/yaml/toml, sign-in required, server/reverse-proxy setup
+**Configuration required:** environment variables, API key configuration, config file, config.json/yaml/toml, sign-in required, server/reverse-proxy setup
 
 *Some setup. install via pip install, curl | sh installer; needs git clone (build from source), cmake build; configure environment variables, API key configuration; one-click setup*
 
@@ -100,7 +102,7 @@ Score **69/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 93.2 |
+| popularity | 93.4 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 69.0 |

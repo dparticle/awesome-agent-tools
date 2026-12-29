@@ -6,9 +6,9 @@
   "url": "https://github.com/NousResearch/hermes-agent",
   "description": "The agent that grows with you",
   "homepage": "https://hermesagent.com",
-  "stars": 276835,
-  "forks": 63641,
-  "open_issues": 59095,
+  "stars": 277170,
+  "forks": 63752,
+  "open_issues": 58417,
   "language": "Python",
   "license": "NOASSERTION",
   "topics": [
@@ -27,12 +27,12 @@
     "openai"
   ],
   "created_at": "2025-07-22T22:22:28Z",
-  "updated_at": "2026-12-28T13:03:47Z",
-  "pushed_at": "2026-12-28T13:03:36Z",
+  "updated_at": "2026-12-29T12:29:10Z",
+  "pushed_at": "2026-12-29T12:29:34Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 523,
+  "age_days": 524,
   "days_since_push": 0,
   "health_score": 93,
   "health_components": {
@@ -44,10 +44,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1221,
+    "stars_gained": 1311,
     "days_span": 5,
-    "stars_per_day": 244.2,
-    "lifetime_stars_per_day": 529.32,
+    "stars_per_day": 262.2,
+    "lifetime_stars_per_day": 528.95,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -169,11 +169,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:08:18+00:00",
+  "fetched_at": "2026-12-29T12:33:19+00:00",
   "categories": [
     "isolation-parallelism",
     "mobile",
-    "parallelism"
+    "sessions"
   ],
   "primary_category": "mobile",
   "lifecycle": {

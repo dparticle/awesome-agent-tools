@@ -1,0 +1,159 @@
+{
+  "schema": 1,
+  "full_name": "wangzan101/Mika",
+  "name": "Mika",
+  "owner": "wangzan101",
+  "url": "https://github.com/wangzan101/Mika",
+  "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+  "homepage": "https://mikaphone.com",
+  "stars": 12307,
+  "forks": 2745,
+  "open_issues": 74,
+  "language": "Kotlin",
+  "license": "Apache-2.0",
+  "topics": [
+    "accessibility",
+    "ai-agent",
+    "android",
+    "automation",
+    "jetpack-compose",
+    "kotlin",
+    "llm",
+    "mobile-agent"
+  ],
+  "created_at": "2026-10-29T14:34:07Z",
+  "updated_at": "2026-12-29T12:24:22Z",
+  "pushed_at": "2026-12-29T00:28:06Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 60,
+  "days_since_push": 0,
+  "health_score": 69,
+  "health_components": {
+    "popularity": 81.8,
+    "momentum": 36.5,
+    "maintenance": 100.0,
+    "documentation": 50.0,
+    "accessibility": 80.0
+  },
+  "tier": "recommended",
+  "momentum": {
+    "stars_gained": 219,
+    "days_span": 5,
+    "stars_per_day": 43.8,
+    "lifetime_stars_per_day": 205.12,
+    "basis": "history",
+    "is_fast_riser": true
+  },
+  "analysis": {
+    "full_name": "wangzan101/Mika",
+    "readme_chars": 23785,
+    "capabilities": [
+      "remote-control",
+      "mobile-access",
+      "model-routing",
+      "billing-metering",
+      "memory-context",
+      "mcp-support",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "remote-control": "a water-intake tracker\", \"How much water did I drink this week?\" (little tools Mika builds in chat, each with its own data and screen; scheduled tasks and reminders can write into them)",
+      "mobile-access": "China: WeChat is the main messaging app there, Meituan is for food delivery, and Xiaohongshu (RED) and Dianping are for finding places to go.",
+      "model-routing": "火山方舟, 火山方舟 Coding Plan, 火山方舟 Agent Plan, MiniMax, 阶跃星辰, 腾讯混元, 百度千帆, OpenRouter, OpenCode Go, Anthropic, Gemini, OpenAI, xAI, Mistral, Groq, Cloudflare Workers AI, Ollama, LM Studio and more; for any other provider pick…",
+      "billing-metering": "Apps 阿里巴巴, 支付宝, Amazon, Android 设置, 百度, 百家号, 哔哩哔哩, BOSS直聘, ChatGPT, Chrome, 得到, 大众点评, Discord, 抖音, 飞书, GitHub, Gmail, Google Calendar, Google Drive, Google Maps, Instagram, 京东, 即刻, 快手, 领英, 美团, 美团外卖, Netflix, 拼多多,",
+      "memory-context": "",
+      "mcp-support": "often as templates with blanks; chain several steps and it does them in order.",
+      "cross-agent-support": "Mentions Claude Code, Codex, OpenCode"
+    },
+    "capability_hits": {
+      "remote-control": 1,
+      "mobile-access": 2,
+      "model-routing": 1,
+      "billing-metering": 1,
+      "memory-context": 1,
+      "mcp-support": 1,
+      "cross-agent-support": 3
+    },
+    "friction": {
+      "level": "low",
+      "score": 28,
+      "out_of_the_box": false,
+      "non_programmer_friendly": true,
+      "easy_signals": [],
+      "hard_signals": [],
+      "config_signals": [
+        "API key configuration",
+        "sign-in required"
+      ],
+      "friendliness_signals": [
+        "explicitly no coding required",
+        "no-code positioning"
+      ],
+      "platforms": [
+        "Linux",
+        "iOS",
+        "Android",
+        "Web"
+      ],
+      "note_en": "Easy. configure API key configuration, sign-in required; explicitly no coding required",
+      "note_zh": "较易上手。需配置 API key configuration、sign-in required；explicitly no coding required"
+    },
+    "doc_score": 50,
+    "doc_signals": [
+      "contains code blocks",
+      "has section headings",
+      "documents installation",
+      "has troubleshooting/FAQ",
+      "has contribution guidance",
+      "mentions licensing",
+      "has a Chinese translation",
+      "explains architecture",
+      "long, detailed README"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "OpenCode"
+    ],
+    "summary_en": "The AI assistant that lives in your phone: say one sentence, and it gets the job done in the background.",
+    "summary_zh": "",
+    "install_hint": "",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.252
+    },
+    "highlights": [
+      "Automation: \"Do my daily check-ins in these shopping apps, and every day at 8 from now on\", \"Tell me when this drops by more than $50\"",
+      "Phone data: \"Move tomorrow's meeting to 4 and text everyone invited\", \"What was that verification code just now?\", \"Turn on Do Not Disturb and turn it off at 7 tomorrow\"",
+      "Extensions: MCP servers (Notion, GitHub and more, with guided setup) and plugins; a Feishu bot (Feishu).",
+      "Create: send a photo, \"change the background to a beach\"; \"make a 5-second video from this photo\" (images with OpenAI or Gemini, videos with Volcengine Ark Seedance or OpenAI, all on your o…"
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "rising",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-29T12:33:08+00:00",
+  "categories": [
+    "failover",
+    "mobile",
+    "security"
+  ],
+  "primary_category": "mobile",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

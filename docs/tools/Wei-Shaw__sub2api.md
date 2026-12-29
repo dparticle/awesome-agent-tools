@@ -12,16 +12,16 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 48,279 |
-| Star velocity | 55.8/day (history basis, 5d span) |
-| Health score | 72/100 |
+| Stars | 48,324 |
+| Star velocity | 51.2/day (history basis, 5d span) |
+| Health score | 71/100 |
 | Documentation | 61/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | LGPL-3.0 |
 | Language | Go |
 | Created | 2025-12-18 |
-| Last push | 2026-12-28 (0 days ago) |
+| Last push | 2026-12-29 (0 days ago) |
 | Analyzed README | 35,975 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -90,7 +90,7 @@ Score **61/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 93.7 |
-| momentum | 46.5 |
+| momentum | 42.7 |
 | maintenance | 100.0 |
 | documentation | 61.0 |
 | accessibility | 43.0 |

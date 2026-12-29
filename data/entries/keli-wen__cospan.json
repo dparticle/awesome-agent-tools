@@ -6,7 +6,7 @@
   "url": "https://github.com/keli-wen/cospan",
   "description": "Unified coding agent orchestration — CLI, plugin & MCP for async delegation and programmable workflows across Antigravity, Codex, Claude Code, DeepSeek Harness, and Grok.",
   "homepage": "https://lastwhisper.dev/en/zen-of-harness-engineering/cospan-intro/",
-  "stars": 348,
+  "stars": 354,
   "forks": 35,
   "open_issues": 7,
   "language": "JavaScript",
@@ -34,27 +34,27 @@
     "workflow-orchestration"
   ],
   "created_at": "2026-11-15T18:09:13Z",
-  "updated_at": "2026-12-28T10:20:22Z",
+  "updated_at": "2026-12-29T11:30:26Z",
   "pushed_at": "2026-12-28T08:46:40Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 42,
-  "days_since_push": 0,
+  "age_days": 43,
+  "days_since_push": 1,
   "health_score": 58,
   "health_components": {
-    "popularity": 50.8,
-    "momentum": 3.2,
+    "popularity": 51.0,
+    "momentum": 3.0,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 90.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 19,
+    "stars_gained": 18,
     "days_span": 5,
-    "stars_per_day": 3.8,
-    "lifetime_stars_per_day": 8.29,
+    "stars_per_day": 3.6,
+    "lifetime_stars_per_day": 8.23,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -156,22 +156,27 @@
       "Live browser & GUI testing via a computer-use harness (Claude Code → Codex) — Keep code edits and unit tests in claude (sonnet), while codex (terra) drives a real browser viewport to catch…",
       "Parallel slice review without blocking your host (Antigravity → 2× Codex) — Fan out independent codex (sol) harness sessions across modules while agy (carbon) keeps running local tests; sta…"
     ],
-    "summary_zh_native": "",
-    "highlights_zh": [],
-    "chinese_readme": ""
+    "summary_zh_native": "跨 Coding Agent 的统一后台协作——让 Claude Code、Codex、Antigravity、DeepSeek Harness、Grok Build 和 Kiro CLI 互相调用。",
+    "highlights_zh": [
+      "后台并发拆单查代码，主窗口照常干活 （Antigravity → 2× Codex） — 把 webhook/ 和 retry/ 两个模块分别派给两个独立的 codex（sol）后台会话并行深挖，主窗口里的 agy（carbon）照常跑单测改代码，两边查完自动合并唤醒：",
+      "把打开真实浏览器测页面的活交给专长端 （Claude Code → Codex） — 主线留在 claude（sonnet）写代码、跑单测，把“打开本地应用、实际点一遍结账优惠券流程、检查窄屏下按钮有没有遮挡”交给带原生浏览器操控能力的 codex（terra）：",
+      "跨家族“第二大脑”多轮切磋方案 （Codex ⇄ Antigravity） — 用 codex（astra）推进需求时，请独立的 agy（carbon）会话帮着给 docs/plan.md 挑盲点，并直接在同一段上下文里续接追问（send → continue）崩溃恢复细节，主窗口全程不干等：",
+      "定时无人值守的跨家族巡检与自愈 （定时触发 → cospan-flow） — 把客户端自带的 Automation、cron 或 CI 定时任务指向 cospan-flow，空转时零 Token 退出，有变更时自动跨生态盲审、修复并交叉复核，早上直接收结论："
+    ],
+    "chinese_readme": "README.zh-CN.md"
   },
   "discovery": {
     "source": "search",
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:12:09+00:00",
+  "fetched_at": "2026-12-29T12:34:29+00:00",
   "categories": [
+    "agent-runtime",
     "desktop-ui",
-    "isolation-parallelism",
-    "parallelism"
+    "isolation-parallelism"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "isolation-parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

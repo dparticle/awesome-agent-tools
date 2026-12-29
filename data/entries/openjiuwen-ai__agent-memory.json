@@ -6,36 +6,36 @@
   "url": "https://github.com/openJiuwen-ai/agent-memory",
   "description": "Memory is a long-term memory module for AI agents, providing capabilities for memory extraction, storage, retrieval, and migration for agents running on the openJiuwen framework.",
   "homepage": "",
-  "stars": 370,
+  "stars": 373,
   "forks": 40,
-  "open_issues": 193,
+  "open_issues": 185,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [],
   "created_at": "2026-06-18T02:33:51Z",
-  "updated_at": "2026-12-28T12:33:36Z",
-  "pushed_at": "2026-12-28T09:35:44Z",
+  "updated_at": "2026-12-29T12:16:47Z",
+  "pushed_at": "2026-12-29T10:07:05Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "mem2.0",
-  "age_days": 193,
+  "age_days": 194,
   "days_since_push": 0,
-  "health_score": 54,
+  "health_score": 52,
   "health_components": {
     "popularity": 51.4,
-    "momentum": 7.3,
+    "momentum": 2.0,
     "maintenance": 100.0,
     "documentation": 71.0,
     "accessibility": 52.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 44,
+    "stars_gained": 12,
     "days_span": 5,
-    "stars_per_day": 8.8,
+    "stars_per_day": 2.4,
     "lifetime_stars_per_day": 1.92,
     "basis": "history",
-    "is_fast_riser": true
+    "is_fast_riser": false
   },
   "analysis": {
     "full_name": "openJiuwen-ai/agent-memory",
@@ -140,8 +140,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:12:02+00:00",
+  "fetched_at": "2026-12-29T12:34:27+00:00",
   "categories": [
+    "agent-runtime",
+    "desktop-ui-2",
     "security"
   ],
   "primary_category": "security",

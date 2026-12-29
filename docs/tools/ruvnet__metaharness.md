@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 795 |
-| Star velocity | 0.6/day (history basis, 5d span) |
+| Stars | 797 |
+| Star velocity | 0.8/day (history basis, 5d span) |
 | Health score | 52/100 |
 | Documentation | 69/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-06-13 |
-| Last push | 2026-12-28 (0 days ago) |
-| Analyzed README | 34,096 chars from `raw:main/README.md` |
+| Last push | 2026-12-29 (0 days ago) |
+| Analyzed README | 34,096 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [future-agi/omega](https://github.com/future-agi/omega)** — Superseded by future-agi/omega: covers 100% of capabilities (6/6).
 
@@ -89,7 +89,7 @@ Score **69/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 58.0 |
-| momentum | 0.5 |
+| momentum | 0.7 |
 | maintenance | 100.0 |
 | documentation | 69.0 |
 | accessibility | 42.0 |

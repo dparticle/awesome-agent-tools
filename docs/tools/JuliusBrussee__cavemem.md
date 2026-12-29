@@ -13,18 +13,16 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 682 |
-| Star velocity | 0.4/day (history basis, 5d span) |
+| Star velocity | 0.2/day (history basis, 5d span) |
 | Health score | 50/100 |
 | Documentation | 43/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-04-18 |
-| Last push | 2026-11-17 (40 days ago) |
+| Last push | 2026-11-17 (41 days ago) |
 | Analyzed README | 13,159 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [GoogleCloudPlatform/knowledge-compiler](https://github.com/GoogleCloudPlatform/knowledge-compiler)** — Superseded by GoogleCloudPlatform/knowledge-compiler: covers 100% of capabilities (6/6).
 
 ## What it solves
 
@@ -81,7 +79,7 @@ Score **43/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 56.7 |
-| momentum | 0.3 |
+| momentum | 0.2 |
 | maintenance | 78.0 |
 | documentation | 43.0 |
 | accessibility | 99.0 |

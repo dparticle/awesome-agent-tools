@@ -6,9 +6,9 @@
   "url": "https://github.com/clipy-recorder/clipy",
   "description": "Open-source AI screen recorder and Loom alternative for Mac, Windows and Linux. Record your screen and talk: AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
   "homepage": "https://clipy.online",
-  "stars": 6186,
-  "forks": 5277,
-  "open_issues": 126,
+  "stars": 6468,
+  "forks": 5346,
+  "open_issues": 132,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -34,16 +34,16 @@
     "windows"
   ],
   "created_at": "2026-11-22T16:08:49Z",
-  "updated_at": "2026-12-28T13:01:25Z",
+  "updated_at": "2026-12-29T12:21:16Z",
   "pushed_at": "2026-12-28T04:04:24Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 35,
-  "days_since_push": 0,
-  "health_score": 83,
+  "age_days": 36,
+  "days_since_push": 1,
+  "health_score": 84,
   "health_components": {
-    "popularity": 75.8,
+    "popularity": 76.2,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 65.0,
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 994,
+    "stars_gained": 1238,
     "days_span": 5,
-    "stars_per_day": 198.8,
-    "lifetime_stars_per_day": 176.74,
+    "stars_per_day": 247.6,
+    "lifetime_stars_per_day": 179.67,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -186,13 +186,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:08:57+00:00",
+  "fetched_at": "2026-12-29T12:33:37+00:00",
   "categories": [
     "agent-runtime",
     "failover",
-    "sessions"
+    "gateways"
   ],
-  "primary_category": "sessions",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "active",
     "note_en": "",

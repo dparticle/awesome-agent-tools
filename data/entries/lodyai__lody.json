@@ -6,9 +6,9 @@
   "url": "https://github.com/LodyAI/Lody",
   "description": "Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing.",
   "homepage": "https://lody.ai",
-  "stars": 2240,
-  "forks": 257,
-  "open_issues": 418,
+  "stars": 2255,
+  "forks": 259,
+  "open_issues": 422,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -33,25 +33,25 @@
     "vibe-coding"
   ],
   "created_at": "2026-08-07T02:09:16Z",
-  "updated_at": "2026-12-28T12:38:27Z",
-  "pushed_at": "2026-12-28T12:57:23Z",
+  "updated_at": "2026-12-29T12:19:24Z",
+  "pushed_at": "2026-12-29T12:20:44Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 143,
+  "age_days": 144,
   "days_since_push": 0,
   "health_score": 61,
   "health_components": {
-    "popularity": 67.0,
-    "momentum": 13.1,
+    "popularity": 67.1,
+    "momentum": 13.0,
     "maintenance": 100.0,
     "documentation": 45.0,
     "accessibility": 96.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2240,
-    "days_span": 143,
+    "stars_gained": 2255,
+    "days_span": 144,
     "stars_per_day": 15.66,
     "lifetime_stars_per_day": 15.66,
     "basis": "lifetime",
@@ -166,9 +166,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:09:26+00:00",
+  "fetched_at": "2026-12-29T12:33:46+00:00",
   "categories": [
-    "agent-runtime",
+    "gateways",
     "isolation-parallelism",
     "mobile"
   ],
@@ -198,14 +198,14 @@
         "self-hosted",
         "worktree-isolation"
       ],
-      "star_ratio": 12.992,
-      "momentum_ratio": 4.955,
+      "star_ratio": 12.938,
+      "momentum_ratio": 4.968,
       "setup_delta": 12,
       "dominance": 0.939,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "12.99x the stars (29,101 vs 2,240)",
-        "4.96x the star velocity (77.6/day vs 15.7/day)",
+        "12.94x the stars (29,175 vs 2,255)",
+        "4.97x the star velocity (77.8/day vs 15.7/day)",
         "slightly heavier setup (+12 friction, within tolerance)"
       ],
       "reasons_zh": [],

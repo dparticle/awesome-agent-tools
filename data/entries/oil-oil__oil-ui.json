@@ -6,7 +6,7 @@
   "url": "https://github.com/oil-oil/oil-ui",
   "description": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。",
   "homepage": "https://ui.oiloil.org",
-  "stars": 4933,
+  "stars": 4949,
   "forks": 289,
   "open_issues": 4,
   "language": "Python",
@@ -27,27 +27,27 @@
     "ux-design"
   ],
   "created_at": "2026-09-30T03:55:35Z",
-  "updated_at": "2026-12-28T13:05:47Z",
+  "updated_at": "2026-12-29T10:15:02Z",
   "pushed_at": "2026-12-22T15:58:07Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 89,
-  "days_since_push": 5,
+  "age_days": 90,
+  "days_since_push": 6,
   "health_score": 65,
   "health_components": {
     "popularity": 73.9,
-    "momentum": 21.0,
+    "momentum": 17.8,
     "maintenance": 100.0,
     "documentation": 51.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 126,
+    "stars_gained": 107,
     "days_span": 5,
-    "stars_per_day": 25.2,
-    "lifetime_stars_per_day": 55.43,
+    "stars_per_day": 21.4,
+    "lifetime_stars_per_day": 54.99,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -142,75 +142,18 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:08:08+00:00",
+  "fetched_at": "2026-12-29T12:33:14+00:00",
   "categories": [
     "agent-runtime",
-    "desktop-ui"
+    "desktop-ui",
+    "desktop-ui-2"
   ],
   "primary_category": "desktop-ui",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "sickn33/agentic-awesome-skills",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "oil-oil/oil-ui",
-      "challenger": "sickn33/agentic-awesome-skills",
-      "incumbent_name": "oil-oil/oil-ui",
-      "challenger_name": "sickn33/agentic-awesome-skills",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "gui-desktop",
-        "self-hosted",
-        "skills-plugins"
-      ],
-      "star_ratio": 11.279,
-      "momentum_ratio": 9.079,
-      "setup_delta": 7,
-      "dominance": 0.965,
-      "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "11.28x the stars (55,637 vs 4,933)",
-        "9.08x the star velocity (228.8/day vs 25.2/day)",
-        "slightly heavier setup (+7 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "self-hosted",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "team-collaboration",
-          "usage-analytics"
-        ],
-        "incumbent_health": 65,
-        "challenger_health": 93,
-        "incumbent_setup_score": 16,
-        "challenger_setup_score": 23
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

@@ -6,9 +6,9 @@
   "url": "https://github.com/ruvnet/metaharness",
   "description": "🛠️ The meta-harness for AI agents — scaffold your own focused, branded agent harness with its own npx CLI, MCP server, memory, learning loop, and witness-signed releases. Works with Claude Code, Codex, pi.dev, Hermes, OpenClaw, and RVM (hardware-isolated sandbox).",
   "homepage": "https://ruv.io",
-  "stars": 795,
+  "stars": 797,
   "forks": 104,
-  "open_issues": 265,
+  "open_issues": 267,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,27 +34,27 @@
     "sandboxing"
   ],
   "created_at": "2026-06-13T18:29:11Z",
-  "updated_at": "2026-12-28T02:51:18Z",
-  "pushed_at": "2026-12-28T09:41:05Z",
+  "updated_at": "2026-12-28T19:18:01Z",
+  "pushed_at": "2026-12-29T09:36:54Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 197,
+  "age_days": 198,
   "days_since_push": 0,
   "health_score": 52,
   "health_components": {
     "popularity": 58.0,
-    "momentum": 0.5,
+    "momentum": 0.7,
     "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 42.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 4.04,
+    "stars_per_day": 0.8,
+    "lifetime_stars_per_day": 4.03,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -136,7 +136,7 @@
     "summary_en": "npx metaharness · open the Studio →",
     "summary_zh": "",
     "install_hint": "npx metaharness my-bot --template vertical:coding --host claude-code",
-    "source": "raw:main/README.md",
+    "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 1,
@@ -160,13 +160,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:10:25+00:00",
+  "fetched_at": "2026-12-29T12:34:06+00:00",
   "categories": [
     "agent-runtime",
     "desktop-ui",
-    "sessions"
+    "gateways"
   ],
-  "primary_category": "sessions",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by future-agi/omega: covers 100% of capabilities (6/6).",
@@ -190,14 +190,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 8.816,
-      "momentum_ratio": 648.983,
+      "star_ratio": 9.437,
+      "momentum_ratio": 494.8,
       "setup_delta": -1,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "8.82x the stars (7,009 vs 795)",
-        "648.98x the star velocity (389.4/day vs 0.6/day)",
+        "9.44x the stars (7,521 vs 797)",
+        "494.80x the star velocity (395.8/day vs 0.8/day)",
         "no harder to set up (57 vs 58 friction)"
       ],
       "reasons_zh": [],

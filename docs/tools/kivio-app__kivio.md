@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 695 |
-| Star velocity | 0.4/day (history basis, 5d span) |
+| Stars | 702 |
+| Star velocity | 1.8/day (history basis, 5d span) |
 | Health score | 60/100 |
 | Documentation | 75/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Rust |
 | Created | 2025-12-17 |
-| Last push | 2026-12-28 (0 days ago) |
-| Analyzed README | 9,222 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-29 (0 days ago) |
+| Analyzed README | 9,309 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,7 +32,7 @@
 
 ### Mobile access
 
-> 侧栏「任务」同时提供类 n8n 的可视化 自动化 画布（串联触发器、Bot / Agent 节点、HTTP、命令与条件分支）与按日历 / Cron / 文件变更 / 本机 Webhook 向绑定对话投递消息的 定时任务。
+> gent 节点、HTTP、命令与条件分支）与按日历 / Cron / 文件变更 / 本机 Webhook 向绑定对话投递消息的 定时任务。
 
 ### Multi-agent orchestration
 
@@ -44,7 +44,7 @@
 
 ### Multi-provider aggregation
 
-> 「任务」同时提供类 n8n 的可视化 自动化 画布（串联触发器、Bot / Agent 节点、HTTP、命令与条件分支）与按日历 / Cron / 文件变更 / 本机 Webhook 向绑定对话投递消息的 定时任务。
+> t 节点、HTTP、命令与条件分支）与按日历 / Cron / 文件变更 / 本机 Webhook 向绑定对话投递消息的 定时任务。
 
 ### API gateway / proxy
 
@@ -55,6 +55,8 @@
 > - 数字员工（Bots）与多平台消息渠道（IM） — 为专项角色创建拥有独立家目录、长期记忆与事项看板的数字员工，并可在「设置 → 消息渠道」一键挂载 13 大免公网 IP 平台（飞书 / 企业微信 / 个人微信 / QQ 官方 & OneBot 个人号 / Telegram / 钉钉 / Discord / Slack / KOOK / Mattermost / Matrix / macOS iMessage），支持扫码接入、智能私…
 
 ### Skills & plugins
+
+> 可按需启用宿主机内置远程网页网关或无头服务 kivio up，通过局域网、Tailscale、SSH 隧道或 Kivio Link（支持官方托管与 kivio-app/kivio-link Docker 配对码自建）在多台电脑与手机端统一管理项目、对话、Bot 与待处理事项。
 
 ### Agent runtime
 
@@ -118,8 +120,8 @@ Score **75/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 56.8 |
-| momentum | 0.3 |
+| popularity | 56.9 |
+| momentum | 1.5 |
 | maintenance | 100.0 |
 | documentation | 75.0 |
 | accessibility | 100.0 |

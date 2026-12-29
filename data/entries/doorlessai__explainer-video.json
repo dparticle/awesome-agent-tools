@@ -6,9 +6,9 @@
   "url": "https://github.com/doorlessai/explainer-video",
   "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
   "homepage": "https://doorlessai.github.io/explainer-video/",
-  "stars": 7309,
-  "forks": 1158,
-  "open_issues": 4,
+  "stars": 7630,
+  "forks": 1226,
+  "open_issues": 1,
   "language": "HTML",
   "license": "MIT",
   "topics": [
@@ -34,16 +34,16 @@
     "youtube-automation"
   ],
   "created_at": "2026-12-06T11:32:02Z",
-  "updated_at": "2026-12-28T13:04:36Z",
-  "pushed_at": "2026-12-28T10:02:44Z",
+  "updated_at": "2026-12-29T12:18:05Z",
+  "pushed_at": "2026-12-29T02:31:01Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 22,
+  "age_days": 23,
   "days_since_push": 0,
   "health_score": 82,
   "health_components": {
-    "popularity": 77.3,
+    "popularity": 77.7,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 56.0,
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1710,
+    "stars_gained": 1625,
     "days_span": 5,
-    "stars_per_day": 342.0,
-    "lifetime_stars_per_day": 332.23,
+    "stars_per_day": 325.0,
+    "lifetime_stars_per_day": 331.74,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -146,12 +146,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:08:01+00:00",
+  "fetched_at": "2026-12-29T12:33:12+00:00",
   "categories": [
-    "billing-2",
-    "desktop-ui"
+    "desktop-ui",
+    "sessions-2"
   ],
-  "primary_category": "billing-2",
+  "primary_category": "sessions-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

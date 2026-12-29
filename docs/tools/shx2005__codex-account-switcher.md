@@ -2,7 +2,7 @@
 
 # shx2005/codex-account-switcher
 
-> Tired of switching back and forth between multiple Codex accounts?
+> 你是否厌倦了 Codex 多个账号之间来回切换？
 
 [Repository](https://github.com/shx2005/codex-account-switcher) · [Back to index](../../README.md) · Category: **None**
 
@@ -15,40 +15,36 @@
 | Stars | 984 |
 | Star velocity | 0.2/day (history basis, 5d span) |
 | Health score | 45/100 |
-| Documentation | 58/100 |
+| Documentation | 59/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-10-03 |
-| Last push | 2026-10-20 (69 days ago) |
-| Analyzed README | 12,096 chars from `raw:HEAD/README.en.md` |
-
-> ⚠️ **Superseded by [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools)** — Superseded by WhiteBr1ck/agy-powertools: covers 100% of capabilities (6/6).
+| Last push | 2026-10-20 (70 days ago) |
+| Analyzed README | 6,869 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-account switching
 
-> rary CODEXHOME; cancellation or failure leaves the current account unchanged.
-
 ### Quota & usage management
 
-> ccount in a temporary directory while keeping your current login available.
+> 命名账号管理：保存 ChatGPT OAuth 或 OpenAI API key 登录，标记当前账号，默认脱敏邮箱。
 
-### Model / provider routing
-
-> matching and display, not signature verification or online validation.
+### Automatic failover
 
 ### Billing & metering
 
-> Profiles stay on your machine; the official Codex CLI handles authentication.
+> -json 仅输出筛选后的账号与额度字段，不包含 token、key 或完整凭据。
 
 ### Security & isolation
 
-### GUI / desktop app
+### Self-hostable
 
-> file storage, run codex-account add main to sign in and save a profile.
+> 实时额度查询：查看当前、指定或全部存档账号的窗口用量、剩余比例、重置时间和服务返回的 Credits。
+
+### GUI / desktop app
 
 ## Setup reality check
 
@@ -65,7 +61,7 @@
 
 ## Documentation quality
 
-Score **58/100**, based on these detected signals:
+Score **59/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -75,6 +71,7 @@ Score **58/100**, based on these detected signals:
 - documents configuration
 - has contribution guidance
 - mentions licensing
+- has a table of contents
 - has a Chinese translation
 
 ## Score breakdown
@@ -84,7 +81,7 @@ Score **58/100**, based on these detected signals:
 | popularity | 59.9 |
 | momentum | 0.2 |
 | maintenance | 78.0 |
-| documentation | 58.0 |
+| documentation | 59.0 |
 | accessibility | 25.0 |
 
 ---

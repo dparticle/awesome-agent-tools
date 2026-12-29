@@ -6,11 +6,11 @@
   "url": "https://github.com/AIDotNet/Octopus",
   "description": "Open-Source Agentic Development Environment (ADE) & Native AI Coding Workbench — 64 coding agents (Claude Code, Codex, Gemini, OpenCode), ACP GUI, Git worktrees, sandboxes, SSH tunnels & E2E encrypted mobile remote control. Built with .NET 11 + AwAUI + NativeAOT.",
   "homepage": "https://octoterm.si/",
-  "stars": 330,
-  "forks": 58,
-  "open_issues": 31,
+  "stars": 337,
+  "forks": 62,
+  "open_issues": 22,
   "language": "C#",
-  "license": "MIT",
+  "license": "NOASSERTION",
   "topics": [
     "acp",
     "ade",
@@ -34,16 +34,16 @@
     "terminal"
   ],
   "created_at": "2026-11-12T03:14:28Z",
-  "updated_at": "2026-12-28T07:15:25Z",
-  "pushed_at": "2026-12-28T10:21:15Z",
+  "updated_at": "2026-12-29T09:58:58Z",
+  "pushed_at": "2026-12-29T03:53:34Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 46,
+  "age_days": 47,
   "days_since_push": 0,
-  "health_score": 56,
+  "health_score": 57,
   "health_components": {
-    "popularity": 50.4,
+    "popularity": 50.6,
     "momentum": 6.0,
     "maintenance": 100.0,
     "documentation": 73.0,
@@ -51,8 +51,8 @@
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 330,
-    "days_span": 46,
+    "stars_gained": 337,
+    "days_span": 47,
     "stars_per_day": 7.17,
     "lifetime_stars_per_day": 7.17,
     "basis": "lifetime",
@@ -60,7 +60,7 @@
   },
   "analysis": {
     "full_name": "AIDotNet/Octopus",
-    "readme_chars": 34789,
+    "readme_chars": 34863,
     "capabilities": [
       "multi-account-switching",
       "auto-failover",
@@ -84,15 +84,15 @@
       "auto-failover": "",
       "mobile-access": "file tree with active refresh and change-driven auto-refresh, cross-machine file copy, and visual Local (-L) / Remote (-R) port forwarding tunnels with live logs.",
       "multi-agent-orchestration": "DE (Agentic Development Environment) built for orchestrating multiple AI coding agents in parallel — with 64 built-in agents, seamless ACP Visual GUI ⇄ PTY Terminal switching (51 ACP-capable agents), multi-agent collabo…",
-      "parallel-execution": "Octopus is an open-source, cross-platform ADE (Agentic Development Environment) built for orchestrating multiple AI coding agents in parallel — with 64 built-in agents, seamless ACP Visual GUI ⇄ PTY Terminal switching (…",
-      "worktree-isolation": "Source Agentic Development Environment (ADE) & Native AI Coding Workbench",
+      "parallel-execution": "Octopus is a source-available, cross-platform ADE (Agentic Development Environment) built for orchestrating multiple AI coding agents in parallel — with 64 built-in agents, seamless ACP Visual GUI ⇄ PTY Terminal switchi…",
+      "worktree-isolation": "ilable Agentic Development Environment (ADE) & Native AI Coding Workbench",
       "model-routing": "apsible tool calls with inline code diffs and zoomable image results, Prompt Enhancer with one-click undo, quote cards & side quests, queued prompts with Immediate Send, bundled model/provider icons, third-party API mod…",
       "billing-metering": "us.Host): Headless cloud container runtime (ghcr.io/aidotnet/octopus-cloud-host) powering cloud workspaces, cloud bots, cloud browser handoff, and ODP/VNC Cloud Desktops.",
       "agent-runtime": "Organize terminals, 64 AI coding agents (Claude Code, Codex CLI, Gemini CLI, OpenCode & more), Bots, IM channels, files, Git worktrees, multi-backend sandboxes, SSH tunnels, cloud desktops, and remote devices — built na…",
       "mcp-support": "- Headless MCP collaboration tools (delegatetask, awaitevents, workspacestatus, fetchworkspace, removeworkspace, listpeers, replythread) support **shared**, **isolated Git worktree** (built from verified source sna",
       "security-isolation": "OpenCode & more), Bots, IM channels, files, Git worktrees, multi-backend sandboxes, SSH tunnels, cloud desktops, and remote devices — built natively with .NET 11, AwAUI, and NativeAOT, protected with end-to-end encrypti…",
       "self-hosted": "## Remote Access, Cloud Desktop & Mobile Companions",
-      "gui-desktop": "Octopus is an open-source, cross-platform ADE (Agentic Development Environment) built for orchestrating multiple AI coding agents in parallel — with 64 built-in agents, seamless ACP Visual GUI ⇄ PTY Terminal switching (…",
+      "gui-desktop": "Octopus is a source-available, cross-platform ADE (Agentic Development Environment) built for orchestrating multiple AI coding agents in parallel — with 64 built-in agents, seamless ACP Visual GUI ⇄ PTY Terminal switchi…",
       "notifications": "",
       "voice-input": "k undo, quote cards & side quests, queued prompts with Immediate Send, bundled model/provider icons, third-party API model discovery, octopus://provider/import (OPIP v1) deep-link import, and desktop voice input (OS nat…",
       "cross-agent-support": "Mentions Aider, Amp, Claude Code, Cline"
@@ -176,7 +176,7 @@
       "Crush",
       "Droid"
     ],
-    "summary_en": "Open-Source Agentic Development Environment (ADE) & Native AI Coding Workbench",
+    "summary_en": "Source-Available Agentic Development Environment (ADE) & Native AI Coding Workbench",
     "summary_zh": "",
     "install_hint": "",
     "source": "raw:HEAD/README.md",
@@ -184,7 +184,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.517
+      "external_link_ratio": 0.516
     },
     "highlights": [
       "9 Built-in IM Channel Bridges: Connect Bots directly to Feishu / Lark (CardKit 2.0 streaming), DingTalk (Stream Mode AI Card), WeCom Intelligent Bot, WeChat ClawBot, QQ Bot, Telegram, Disco…",
@@ -192,7 +192,7 @@
       "Zero-Knowledge End-to-End Encryption: Every device generates a local ECDSA P-256 identity key (private keys never leave the device).",
       "Cline runs in the terminal during takeover."
     ],
-    "summary_zh_native": "开源跨平台 ADE（智能体开发环境）与原生 AI 编码工作台",
+    "summary_zh_native": "源码可用跨平台 ADE（智能体开发环境）与原生 AI 编码工作台",
     "highlights_zh": [
       "9 大内置 IM 渠道桥接：原生对接飞书 / Lark（CardKit 2.0 流式卡片）、钉钉（Stream 模式 AI 卡片）、企业微信智能机器人、微信 ClawBot、QQ 机器人、Telegram、Discord、Slack（Socket Mode 与 Block Kit 审批），以及支持自定义 Node/Python/Go 适配器的本地桥接（ws://127.0.0…",
       "Cline 接管使用终端模式。Cline 3.0.77 的 ACP 接口要求单独登录，不使用终端里的自定义提供商。解除接管后，原账户仍可使用 ACP。",
@@ -206,7 +206,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:12:10+00:00",
+  "fetched_at": "2026-12-29T12:34:30+00:00",
   "categories": [
     "agent-runtime",
     "isolation-parallelism",

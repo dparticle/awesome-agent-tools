@@ -7,8 +7,8 @@
   "description": "Persistent project knowledge graph for coding agents. MCP server with semantic search, in-process embeddings, and web explorer.",
   "homepage": "",
   "stars": 962,
-  "forks": 110,
-  "open_issues": 4,
+  "forks": 111,
+  "open_issues": 5,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,8 +34,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 325,
-  "days_since_push": 1,
+  "age_days": 326,
+  "days_since_push": 2,
   "health_score": 53,
   "health_components": {
     "popularity": 59.7,
@@ -47,9 +47,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 230,
-    "days_span": 59,
-    "stars_per_day": 3.9,
-    "lifetime_stars_per_day": 2.96,
+    "days_span": 60,
+    "stars_per_day": 3.83,
+    "lifetime_stars_per_day": 2.95,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -139,16 +139,64 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:10:11+00:00",
+  "fetched_at": "2026-12-29T12:34:03+00:00",
   "categories": [
     "sessions"
   ],
   "primary_category": "sessions",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by Gentleman-Programming/engram: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 Gentleman-Programming/engram 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "Gentleman-Programming/engram",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "0xk3vin/megamemory",
+      "challenger": "gentleman-programming/engram",
+      "incumbent_name": "0xK3vin/MegaMemory",
+      "challenger_name": "Gentleman-Programming/engram",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "mcp-support",
+        "memory-context",
+        "session-persistence"
+      ],
+      "star_ratio": 9.076,
+      "momentum_ratio": 3.394,
+      "setup_delta": 6,
+      "dominance": 0.922,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "9.08x the stars (8,731 vs 962)",
+        "3.39x the star velocity (13.0/day vs 3.8/day)",
+        "slightly heavier setup (+6 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "memory-context",
+          "session-persistence"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "memory-context",
+          "session-persistence"
+        ],
+        "incumbent_health": 53,
+        "challenger_health": 63,
+        "incumbent_setup_score": 28,
+        "challenger_setup_score": 34
+      }
+    }
   }
 }

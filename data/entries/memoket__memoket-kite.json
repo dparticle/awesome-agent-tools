@@ -6,8 +6,8 @@
   "url": "https://github.com/memoket/memoket-kite",
   "description": "KITE by Memoket: the memory engine that governs itself. It turns your conversations into interoperable context: symbolic, vector-free long-term memory that cites its sources, shared by Claude Code, Codex and your other agents over MCP. Memory governance comes built in.",
   "homepage": "https://memoket.ai",
-  "stars": 327,
-  "forks": 30,
+  "stars": 344,
+  "forks": 32,
   "open_issues": 6,
   "language": "Python",
   "license": "Apache-2.0",
@@ -31,27 +31,27 @@
     "memory-management"
   ],
   "created_at": "2026-08-12T03:19:07Z",
-  "updated_at": "2026-12-28T12:45:10Z",
-  "pushed_at": "2026-12-28T11:53:54Z",
+  "updated_at": "2026-12-29T08:47:11Z",
+  "pushed_at": "2026-12-28T13:17:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 138,
+  "age_days": 139,
   "days_since_push": 0,
   "health_score": 52,
   "health_components": {
-    "popularity": 50.3,
-    "momentum": 2.0,
+    "popularity": 50.7,
+    "momentum": 2.1,
     "maintenance": 100.0,
     "documentation": 53.0,
     "accessibility": 72.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 327,
-    "days_span": 138,
-    "stars_per_day": 2.37,
-    "lifetime_stars_per_day": 2.37,
+    "stars_gained": 344,
+    "days_span": 139,
+    "stars_per_day": 2.47,
+    "lifetime_stars_per_day": 2.47,
     "basis": "lifetime",
     "is_fast_riser": false
   },
@@ -149,80 +149,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:12:11+00:00",
+  "fetched_at": "2026-12-29T12:34:30+00:00",
   "categories": [
-    "agent-runtime",
+    "gateways",
     "sessions"
   ],
   "primary_category": "sessions",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (6/6).",
-    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (6/6)。",
-    "superseded_by": "cheaper-inference/OmniRoute",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "memoket/memoket-kite",
-      "challenger": "cheaper-inference/omniroute",
-      "incumbent_name": "memoket/memoket-kite",
-      "challenger_name": "cheaper-inference/OmniRoute",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "cross-agent-support",
-        "mcp-support",
-        "memory-context",
-        "model-routing",
-        "self-hosted",
-        "skills-plugins"
-      ],
-      "star_ratio": 297.177,
-      "momentum_ratio": 116.203,
-      "setup_delta": 4,
-      "dominance": 0.98,
-      "reasons": [
-        "covers 100% of capabilities (6/6)",
-        "297.18x the stars (97,177 vs 327)",
-        "116.20x the star velocity (275.4/day vs 2.4/day)",
-        "slightly heavier setup (+4 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "cross-agent-support",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "self-hosted",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "quota-management",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "usage-analytics",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 52,
-        "challenger_health": 94,
-        "incumbent_setup_score": 28,
-        "challenger_setup_score": 32
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

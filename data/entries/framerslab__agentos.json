@@ -7,8 +7,8 @@
   "description": "Open-source TypeScript AI agent framework. Agents with long-term cognitive memory, multi-agent orchestration, runtime tool forging, RAG, guardrails and voice, across 14 LLM providers through one API.",
   "homepage": "https://docs.agentos.sh",
   "stars": 701,
-  "forks": 111,
-  "open_issues": 21,
+  "forks": 112,
+  "open_issues": 16,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -35,11 +35,11 @@
   ],
   "created_at": "2025-10-28T04:35:14Z",
   "updated_at": "2026-12-28T00:50:05Z",
-  "pushed_at": "2026-12-28T10:38:47Z",
+  "pushed_at": "2026-12-29T08:04:09Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 426,
+  "age_days": 427,
   "days_since_push": 0,
   "health_score": 50,
   "health_components": {
@@ -54,7 +54,7 @@
     "stars_gained": 2,
     "days_span": 5,
     "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 1.65,
+    "lifetime_stars_per_day": 1.64,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -139,24 +139,23 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:10:31+00:00",
+  "fetched_at": "2026-12-29T12:34:08+00:00",
   "categories": [
-    "agent-runtime",
     "failover",
     "sessions"
   ],
   "primary_category": "sessions",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by future-agi/omega: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 future-agi/omega 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "future-agi/omega",
+    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "HKUDS/DeepTutor",
     "challenger": "",
     "supersede": {
       "incumbent": "framerslab/agentos",
-      "challenger": "future-agi/omega",
+      "challenger": "hkuds/deeptutor",
       "incumbent_name": "framerslab/agentos",
-      "challenger_name": "future-agi/omega",
+      "challenger_name": "HKUDS/DeepTutor",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -168,15 +167,15 @@
         "multi-agent-orchestration",
         "self-hosted"
       ],
-      "star_ratio": 9.999,
-      "momentum_ratio": 973.475,
-      "setup_delta": -18,
+      "star_ratio": 99.602,
+      "momentum_ratio": 409.0,
+      "setup_delta": -14,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "10.00x the stars (7,009 vs 701)",
-        "973.47x the star velocity (389.4/day vs 0.4/day)",
-        "no harder to set up (57 vs 75 friction)"
+        "99.60x the stars (69,821 vs 701)",
+        "409.00x the star velocity (163.6/day vs 0.4/day)",
+        "no harder to set up (61 vs 75 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -195,17 +194,18 @@
           "mcp-support",
           "memory-context",
           "model-routing",
+          "multi-account-switching",
           "multi-agent-orchestration",
-          "notifications",
+          "security-isolation",
           "self-hosted",
+          "session-persistence",
           "skills-plugins",
-          "team-collaboration",
-          "worktree-isolation"
+          "team-collaboration"
         ],
         "incumbent_health": 50,
-        "challenger_health": 83,
+        "challenger_health": 88,
         "incumbent_setup_score": 75,
-        "challenger_setup_score": 57
+        "challenger_setup_score": 61
       }
     }
   }

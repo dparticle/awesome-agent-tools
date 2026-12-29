@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 498 |
-| Star velocity | 0.2/day (history basis, 5d span) |
+| Stars | 500 |
+| Star velocity | 0.8/day (history basis, 5d span) |
 | Health score | 54/100 |
 | Documentation | 61/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | UPL-1.0 |
 | Language | Python |
 | Created | 2025-07-27 |
-| Last push | 2026-12-23 (5 days ago) |
-| Analyzed README | 30,799 chars from `raw:master/README.md` |
+| Last push | 2026-12-23 (6 days ago) |
+| Analyzed README | 30,799 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** — Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (6/6).
 
@@ -80,8 +80,8 @@ Score **61/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 53.9 |
-| momentum | 0.2 |
+| popularity | 54.0 |
+| momentum | 0.7 |
 | maintenance | 100.0 |
 | documentation | 61.0 |
 | accessibility | 72.0 |

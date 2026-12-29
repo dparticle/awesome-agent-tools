@@ -39,21 +39,21 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 649,
-  "days_since_push": 105,
+  "age_days": 650,
+  "days_since_push": 106,
   "health_score": 41,
   "health_components": {
     "popularity": 54.2,
-    "momentum": 0.5,
+    "momentum": 0.2,
     "maintenance": 55.0,
     "documentation": 43.0,
     "accessibility": 64.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 3,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.6,
+    "stars_per_day": 0.2,
     "lifetime_stars_per_day": 0.79,
     "basis": "history",
     "is_fast_riser": false
@@ -114,7 +114,7 @@
     "summary_en": "arXiv Review Paper Harness is an agentic harness for writing machine-learning and AI review papers in LaTeX.",
     "summary_zh": "",
     "install_hint": "",
-    "source": "raw:main/README.md",
+    "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
@@ -133,67 +133,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:11:08+00:00",
+  "fetched_at": "2026-12-29T12:34:16+00:00",
   "categories": [
     "agent-runtime",
     "desktop-ui"
   ],
   "primary_category": "agent-runtime",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by langfuse/langfuse: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 langfuse/langfuse 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "langfuse/langfuse",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "appautomaton/latex-arxiv-skill",
-      "challenger": "langfuse/langfuse",
-      "incumbent_name": "appautomaton/latex-arxiv-SKILL",
-      "challenger_name": "langfuse/langfuse",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "model-routing",
-        "skills-plugins"
-      ],
-      "star_ratio": 76.447,
-      "momentum_ratio": 56.333,
-      "setup_delta": -12,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (4/4)",
-        "76.45x the stars (39,141 vs 512)",
-        "56.33x the star velocity (33.8/day vs 0.6/day)",
-        "no harder to set up (24 vs 36 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "model-routing",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "model-routing",
-          "multi-agent-orchestration",
-          "self-hosted",
-          "skills-plugins",
-          "usage-analytics"
-        ],
-        "incumbent_health": 41,
-        "challenger_health": 76,
-        "incumbent_setup_score": 36,
-        "challenger_setup_score": 24
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

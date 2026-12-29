@@ -31,8 +31,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 199,
-  "days_since_push": 106,
+  "age_days": 200,
+  "days_since_push": 107,
   "health_score": 40,
   "health_components": {
     "popularity": 55.5,
@@ -46,7 +46,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 2.98,
+    "lifetime_stars_per_day": 2.96,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -120,16 +120,20 @@
     "highlights": [
       "Daemon (:8081) - registers the machine and manages agent subprocesses."
     ],
-    "summary_zh_native": "",
-    "highlights_zh": [],
-    "chinese_readme": ""
+    "summary_zh_native": "通过频道、讨论串、任务看板和频道团队协调多个智能体。",
+    "highlights_zh": [
+      "Server（:8080）- Go API、WebSocket hub、认证和 PostgreSQL 持久化。",
+      "Daemon（:8081）- 注册当前机器并管理智能体子进程。",
+      "Agent CLI - 已安装的编码智能体通过 stdin/stdout 运行，Solo 提供提示词、记忆和协作工具。"
+    ],
+    "chinese_readme": "README.zh-CN.md"
   },
   "discovery": {
     "source": "search",
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:10:41+00:00",
+  "fetched_at": "2026-12-29T12:34:11+00:00",
   "categories": [
     "desktop-ui",
     "providers",

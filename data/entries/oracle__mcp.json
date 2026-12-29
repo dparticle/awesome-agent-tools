@@ -6,33 +6,33 @@
   "url": "https://github.com/oracle/mcp",
   "description": "Repository containing MCP (Model Context Protocol) servers that provides a suite of tools for managing and interacting with Oracle products.",
   "homepage": "",
-  "stars": 498,
+  "stars": 500,
   "forks": 166,
   "open_issues": 50,
   "language": "Python",
   "license": "UPL-1.0",
   "topics": [],
   "created_at": "2025-07-27T08:02:34Z",
-  "updated_at": "2026-12-28T12:09:09Z",
+  "updated_at": "2026-12-29T04:59:03Z",
   "pushed_at": "2026-12-23T05:51:11Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 519,
-  "days_since_push": 5,
+  "age_days": 520,
+  "days_since_push": 6,
   "health_score": 54,
   "health_components": {
-    "popularity": 53.9,
-    "momentum": 0.2,
+    "popularity": 54.0,
+    "momentum": 0.7,
     "maintenance": 100.0,
     "documentation": 61.0,
     "accessibility": 72.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 0.2,
+    "stars_per_day": 0.8,
     "lifetime_stars_per_day": 0.96,
     "basis": "history",
     "is_fast_riser": false
@@ -115,7 +115,7 @@
     "summary_en": "Repository containing reference implementations of MCP (Model Context Protocol) servers for managing and interacting with Oracle products.",
     "summary_zh": "",
     "install_hint": "uvx oracle.oci-cloud-mcp-server@latest",
-    "source": "raw:master/README.md",
+    "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 1,
@@ -139,13 +139,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:11:23+00:00",
+  "fetched_at": "2026-12-29T12:34:17+00:00",
   "categories": [
     "agent-runtime",
     "desktop-ui",
-    "sessions"
+    "gateways"
   ],
-  "primary_category": "sessions",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (6/6).",
@@ -169,14 +169,14 @@
         "multi-agent-orchestration",
         "security-isolation"
       ],
-      "star_ratio": 195.135,
-      "momentum_ratio": 1377.0,
+      "star_ratio": 195.104,
+      "momentum_ratio": 381.5,
       "setup_delta": 4,
       "dominance": 0.98,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "195.13x the stars (97,177 vs 498)",
-        "1377.00x the star velocity (275.4/day vs 0.2/day)",
+        "195.10x the stars (97,552 vs 500)",
+        "381.50x the star velocity (305.2/day vs 0.8/day)",
         "slightly heavier setup (+4 friction, within tolerance)"
       ],
       "reasons_zh": [],

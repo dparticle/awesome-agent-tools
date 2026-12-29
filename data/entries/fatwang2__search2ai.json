@@ -28,13 +28,13 @@
     "web-search"
   ],
   "created_at": "2023-12-18T02:02:46Z",
-  "updated_at": "2026-12-28T10:28:42Z",
+  "updated_at": "2026-12-28T22:18:37Z",
   "pushed_at": "2026-12-23T08:40:38Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1106,
-  "days_since_push": 5,
+  "age_days": 1107,
+  "days_since_push": 6,
   "health_score": 53,
   "health_components": {
     "popularity": 62.3,
@@ -48,7 +48,7 @@
     "stars_gained": 4,
     "days_span": 5,
     "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 1.18,
+    "lifetime_stars_per_day": 1.17,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -149,12 +149,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:09:41+00:00",
+  "fetched_at": "2026-12-29T12:33:56+00:00",
   "categories": [
-    "agent-runtime",
-    "sessions"
+    "gateways"
   ],
-  "primary_category": "sessions",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (5/5).",
@@ -177,14 +176,14 @@
         "parallel-execution",
         "self-hosted"
       ],
-      "star_ratio": 254.422,
-      "momentum_ratio": 898.5,
+      "star_ratio": 254.936,
+      "momentum_ratio": 938.75,
       "setup_delta": -9,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "254.42x the stars (330,749 vs 1,300)",
-        "898.50x the star velocity (718.8/day vs 0.8/day)",
+        "254.94x the stars (331,417 vs 1,300)",
+        "938.75x the star velocity (751.0/day vs 0.8/day)",
         "no harder to set up (57 vs 66 friction)"
       ],
       "reasons_zh": [],

@@ -6,9 +6,9 @@
   "url": "https://github.com/flyhero/antumi",
   "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
   "homepage": "https://antumi.top",
-  "stars": 1479,
-  "forks": 223,
-  "open_issues": 95,
+  "stars": 1559,
+  "forks": 228,
+  "open_issues": 73,
   "language": "TypeScript",
   "license": "AGPL-3.0",
   "topics": [
@@ -27,65 +27,65 @@
     "multi-agent"
   ],
   "created_at": "2026-09-25T08:18:28Z",
-  "updated_at": "2026-12-28T11:46:54Z",
-  "pushed_at": "2026-12-28T12:52:12Z",
+  "updated_at": "2026-12-29T12:08:29Z",
+  "pushed_at": "2026-12-29T11:42:13Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 94,
+  "age_days": 95,
   "days_since_push": 0,
-  "health_score": 58,
+  "health_score": 64,
   "health_components": {
-    "popularity": 63.4,
-    "momentum": 16.0,
+    "popularity": 63.9,
+    "momentum": 26.5,
     "maintenance": 100.0,
-    "documentation": 51.0,
-    "accessibility": 66.0
+    "documentation": 55.0,
+    "accessibility": 88.0
   },
-  "tier": "notable",
+  "tier": "recommended",
   "momentum": {
-    "stars_gained": 96,
+    "stars_gained": 159,
     "days_span": 5,
-    "stars_per_day": 19.2,
-    "lifetime_stars_per_day": 15.73,
+    "stars_per_day": 31.8,
+    "lifetime_stars_per_day": 16.41,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "flyhero/antumi",
-    "readme_chars": 9392,
+    "readme_chars": 12842,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
       "mobile-access",
-      "multi-agent-orchestration",
-      "worktree-isolation",
+      "agent-runtime",
+      "self-hosted",
       "gui-desktop",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "multi-account-switching": "",
-      "quota-management": "插件把 GitHub、Jira、Linear 或禅道接入收件箱。",
-      "mobile-access": "",
-      "multi-agent-orchestration": "",
-      "worktree-isolation": "",
-      "gui-desktop": "桌面分屏 · 左边把审查、测试和排查分给三个智能体，右边把功能交给团队并行开发。",
+      "multi-account-switching": "ack, Feishu, Lark, DingTalk or WeCom.",
+      "quota-management": "",
+      "mobile-access": "tester checks the result.",
+      "agent-runtime": "",
+      "self-hosted": "provals, tasks awaiting review, saved agents and routines",
+      "gui-desktop": "",
       "cross-agent-support": "Mentions Claude Code, Codex"
     },
     "capability_hits": {
       "multi-account-switching": 1,
-      "quota-management": 3,
-      "mobile-access": 1,
-      "multi-agent-orchestration": 1,
-      "worktree-isolation": 1,
+      "quota-management": 1,
+      "mobile-access": 2,
+      "agent-runtime": 1,
+      "self-hosted": 1,
       "gui-desktop": 1,
       "cross-agent-support": 2
     },
     "friction": {
       "level": "low",
-      "score": 34,
+      "score": 20,
       "out_of_the_box": false,
-      "non_programmer_friendly": false,
+      "non_programmer_friendly": true,
       "easy_signals": [
         "native installer / package"
       ],
@@ -94,7 +94,10 @@
         "pnpm install/build"
       ],
       "config_signals": [],
-      "friendliness_signals": [],
+      "friendliness_signals": [
+        "one-click setup",
+        "GUI application"
+      ],
       "platforms": [
         "macOS",
         "Windows",
@@ -103,10 +106,10 @@
         "Android",
         "Web"
       ],
-      "note_en": "Easy. install via native installer / package; needs git clone (build from source), pnpm install/build",
-      "note_zh": "较易上手。可通过 native installer / package 安装；需要 git clone (build from source)、pnpm install/build"
+      "note_en": "Easy. install via native installer / package; needs git clone (build from source), pnpm install/build; one-click setup",
+      "note_zh": "较易上手。可通过 native installer / package 安装；需要 git clone (build from source)、pnpm install/build；one-click setup"
     },
-    "doc_score": 51,
+    "doc_score": 55,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -114,7 +117,7 @@
       "documents installation",
       "has troubleshooting/FAQ",
       "has contribution guidance",
-      "has a table of contents",
+      "has a Chinese translation",
       "documents changes",
       "explains architecture"
     ],
@@ -122,7 +125,7 @@
       "Claude Code",
       "Codex"
     ],
-    "summary_en": "让 Claude Code、Codex 分头写代码，在电脑或手机上验收。",
+    "summary_en": "Build in parallel.",
     "summary_zh": "",
     "install_hint": "",
     "source": "raw:HEAD/README.md",
@@ -130,28 +133,31 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 2.023
+      "external_link_ratio": 1.557
     },
     "highlights": [
+      "Agents are detected. On launch, Antumi finds the Claude Code, Codex and other CLIs already installed and signed in on your computer, and uses your existing accounts. No Antumi account is re…",
+      "Keep going when quota runs out."
+    ],
+    "summary_zh_native": "Antumi 是开源的多智能体工作台，让 Claude Code、Codex 等 24 种 Agent 分头写代码。",
+    "highlights_zh": [
       "Agent 自动检测。 启动后识别电脑上已装、已登录的 Claude Code、Codex 等，沿用原来的账号，无需注册 Antumi 账号。",
       "额度用完，接着跑。 支持多账号的 Agent 检测到额度耗尽后，可以自动切到有额度的账号。也可以把当前会话移交给其他 Agent。",
       "会话接着聊。 终端里聊到一半的会话，一键接着聊，也可以在「设置 → 会话」导入全部历史会话。",
       "在群里回答项目问题。 接入飞书、Lark、钉钉、企业微信或 Slack，同事在群里 @ 智能体，它默认只读你指定的项目，在原处回答。"
     ],
-    "summary_zh_native": "",
-    "highlights_zh": [],
-    "chinese_readme": ""
+    "chinese_readme": "README.zh-CN.md"
   },
   "discovery": {
     "source": "search",
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:09:33+00:00",
+  "fetched_at": "2026-12-29T12:33:49+00:00",
   "categories": [
+    "agent-runtime",
     "billing",
-    "isolation-parallelism",
-    "parallelism"
+    "desktop-ui-2"
   ],
   "primary_category": "billing",
   "lifecycle": {

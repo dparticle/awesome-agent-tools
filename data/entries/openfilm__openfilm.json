@@ -6,8 +6,8 @@
   "url": "https://github.com/openfilm/openfilm",
   "description": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
   "homepage": "https://openfilm.dev",
-  "stars": 11504,
-  "forks": 1197,
+  "stars": 11856,
+  "forks": 1223,
   "open_issues": 11,
   "language": "JavaScript",
   "license": "MIT",
@@ -22,49 +22,52 @@
     "video-editor"
   ],
   "created_at": "2026-10-04T09:29:07Z",
-  "updated_at": "2026-12-28T13:04:08Z",
-  "pushed_at": "2026-12-28T01:34:53Z",
+  "updated_at": "2026-12-29T12:27:52Z",
+  "pushed_at": "2026-12-29T05:46:04Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 85,
+  "age_days": 86,
   "days_since_push": 0,
-  "health_score": 77,
+  "health_score": 86,
   "health_components": {
-    "popularity": 81.2,
-    "momentum": 61.3,
+    "popularity": 81.5,
+    "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 47.0,
     "accessibility": 100.0
   },
-  "tier": "recommended",
+  "tier": "flagship",
   "momentum": {
-    "stars_gained": 368,
+    "stars_gained": 648,
     "days_span": 5,
-    "stars_per_day": 73.6,
-    "lifetime_stars_per_day": 135.34,
+    "stars_per_day": 129.6,
+    "lifetime_stars_per_day": 137.86,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "openfilm/openfilm",
-    "readme_chars": 8117,
+    "readme_chars": 9105,
     "capabilities": [
       "skills-plugins",
       "agent-runtime",
+      "mcp-support",
       "gui-desktop",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "skills-plugins": "d ffmpeg), then ask for a film:",
+      "skills-plugins": "t opens projects, reads the",
       "agent-runtime": "",
-      "gui-desktop": "",
+      "mcp-support": "e is nothing to install: Settings → MCP has the sentence to send your agent,",
+      "gui-desktop": "Code or Codex if you already use them.",
       "cross-agent-support": "Mentions Claude Code, Codex"
     },
     "capability_hits": {
       "skills-plugins": 1,
       "agent-runtime": 3,
-      "gui-desktop": 1,
+      "mcp-support": 3,
+      "gui-desktop": 2,
       "cross-agent-support": 2
     },
     "friction": {
@@ -106,12 +109,12 @@
     "summary_en": "OpenFilm turns any coding agent into a video agent, with editors to change anything it makes.",
     "summary_zh": "",
     "install_hint": "npx skills add openfilm/openfilm",
-    "source": "raw:master/README.md",
+    "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.493
+      "external_link_ratio": 0.439
     },
     "highlights": [
       "Canvas: a board for planning, with notes, images, clips and voices side by side."
@@ -130,10 +133,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:07:40+00:00",
+  "fetched_at": "2026-12-29T12:33:08+00:00",
   "categories": [
     "agent-runtime",
-    "desktop-ui"
+    "desktop-ui",
+    "desktop-ui-2"
   ],
   "primary_category": "agent-runtime",
   "lifecycle": {

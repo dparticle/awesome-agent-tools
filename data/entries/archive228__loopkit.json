@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 181,
-  "days_since_push": 166,
+  "age_days": 182,
+  "days_since_push": 167,
   "health_score": 46,
   "health_components": {
     "popularity": 57.6,
@@ -33,7 +33,7 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 4.2,
+    "lifetime_stars_per_day": 4.18,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -115,8 +115,8 @@
     },
     "highlights": [
       "A wrapper CLI. No daemon, no server, no runtime state. run.sh is 8 lines.",
-      "sql-review — indexes, N+1, plan → any non-trivial query",
       "feature-list-json — enumerate every feature as strict JSON, passes:false, editable-passes-only → multi-session builds",
+      "sql-review — indexes, N+1, plan → any non-trivial query",
       "planner-spec-expand — 1–4 sentence brief → full ambitious spec with design language and ordered feature list → starting a fresh project or major feature"
     ],
     "summary_zh_native": "",
@@ -128,22 +128,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:10:29+00:00",
+  "fetched_at": "2026-12-29T12:34:07+00:00",
   "categories": [
     "desktop-ui"
   ],
   "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "sickn33/agentic-awesome-skills",
+    "note_en": "Superseded by thedivergentai/Game-Dev-Agentic-Skills: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 thedivergentai/Game-Dev-Agentic-Skills 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "thedivergentai/Game-Dev-Agentic-Skills",
     "challenger": "",
     "supersede": {
       "incumbent": "archive228/loopkit",
-      "challenger": "sickn33/agentic-awesome-skills",
+      "challenger": "thedivergentai/game-dev-agentic-skills",
       "incumbent_name": "Archive228/loopkit",
-      "challenger_name": "sickn33/agentic-awesome-skills",
+      "challenger_name": "thedivergentai/Game-Dev-Agentic-Skills",
       "kind": "supersede",
       "source": "auto",
       "confidence": "medium",
@@ -155,15 +155,15 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 73.207,
-      "momentum_ratio": 1144.0,
-      "setup_delta": 4,
-      "dominance": 0.98,
+      "star_ratio": 1.476,
+      "momentum_ratio": 22.0,
+      "setup_delta": 2,
+      "dominance": 0.829,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "73.21x the stars (55,637 vs 760)",
-        "1144.00x the star velocity (228.8/day vs 0.2/day)",
-        "slightly heavier setup (+4 friction, within tolerance)"
+        "1.48x the stars (1,122 vs 760)",
+        "22.00x the star velocity (4.4/day vs 0.2/day)",
+        "slightly heavier setup (+2 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -176,25 +176,18 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
-          "mobile-access",
-          "model-routing",
           "multi-agent-orchestration",
-          "notifications",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "team-collaboration",
-          "usage-analytics"
+          "parallel-execution",
+          "skills-plugins"
         ],
         "incumbent_health": 46,
-        "challenger_health": 93,
+        "challenger_health": 54,
         "incumbent_setup_score": 19,
-        "challenger_setup_score": 23
+        "challenger_setup_score": 21
       }
     }
   }

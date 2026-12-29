@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 18,989 |
-| Star velocity | 83.6/day (history basis, 5d span) |
-| Health score | 81/100 |
+| Stars | 19,076 |
+| Star velocity | 86.8/day (history basis, 5d span) |
+| Health score | 79/100 |
 | Documentation | 51/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
-| License | MIT |
+| License | NOASSERTION |
 | Language | Rust |
 | Created | 2026-09-03 |
-| Last push | 2026-12-28 (0 days ago) |
-| Analyzed README | 18,236 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-29 (0 days ago) |
+| Analyzed README | 19,349 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -36,16 +36,16 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 15/100)
-- **Out of the box:** yes
-- **Non-programmer friendly:** yes
+- **Difficulty:** 🟢 Easy (friction score 21/100)
+- **Out of the box:** no
+- **Non-programmer friendly:** no
 - **Quickest install:** `npx ffmpeg-skill setup`
 
 **Signals that make it easy:** npx one-liner
 
-**Configuration required:** environment variables
+**Configuration required:** environment variables, server/reverse-proxy setup
 
-*Turnkey. install via npx one-liner; configure environment variables; GUI application*
+*Easy. install via npx one-liner; configure environment variables, server/reverse-proxy setup; GUI application*
 
 ## Documentation quality
 
@@ -65,10 +65,10 @@ Score **51/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 85.6 |
-| momentum | 69.7 |
+| momentum | 72.3 |
 | maintenance | 100.0 |
 | documentation | 51.0 |
-| accessibility | 100.0 |
+| accessibility | 79.0 |
 
 ---
 

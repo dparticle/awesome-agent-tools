@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 19,931 |
-| Star velocity | 204.4/day (history basis, 5d span) |
+| Stars | 20,236 |
+| Star velocity | 221.6/day (history basis, 5d span) |
 | Health score | 86/100 |
 | Documentation | 73/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | NOASSERTION |
 | Language | TypeScript |
 | Created | 2026-08-12 |
-| Last push | 2026-12-28 (0 days ago) |
-| Analyzed README | 82,297 chars from `raw:master/README.md` |
+| Last push | 2026-12-29 (0 days ago) |
+| Analyzed README | 84,697 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -45,6 +45,8 @@
 > to .openbot-build/workspace-only-smoke/.
 
 ### Billing & metering
+
+> uild fails until it matches.
 
 ### Session persistence
 
@@ -117,7 +119,7 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 86.0 |
+| popularity | 86.1 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 73.0 |

@@ -6,8 +6,8 @@
   "url": "https://github.com/AMAP-ML/LongHorizon-Harness",
   "description": "The long-horizon computer-use harness. Run AI agents across desktop apps and the CLI for extended periods while preserving task state and making reliable progress on complex workflows. Features fresh-context execution, durable verified state, independent auditing, recoverable progress, and native Claude Code / Codex / OpenClaw integration.",
   "homepage": "https://lh-harness.pages.dev",
-  "stars": 1944,
-  "forks": 206,
+  "stars": 1945,
+  "forks": 207,
   "open_issues": 34,
   "language": "Python",
   "license": "MIT",
@@ -31,27 +31,27 @@
     "loop-engineering"
   ],
   "created_at": "2026-08-04T04:30:58Z",
-  "updated_at": "2026-12-27T03:20:31Z",
+  "updated_at": "2026-12-29T04:33:34Z",
   "pushed_at": "2026-12-01T07:50:15Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 146,
-  "days_since_push": 27,
+  "age_days": 147,
+  "days_since_push": 28,
   "health_score": 57,
   "health_components": {
     "popularity": 65.8,
-    "momentum": 1.0,
+    "momentum": 1.2,
     "maintenance": 92.0,
     "documentation": 75.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 6,
+    "stars_gained": 7,
     "days_span": 5,
-    "stars_per_day": 1.2,
-    "lifetime_stars_per_day": 13.32,
+    "stars_per_day": 1.4,
+    "lifetime_stars_per_day": 13.23,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -161,13 +161,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:09:28+00:00",
+  "fetched_at": "2026-12-29T12:33:48+00:00",
   "categories": [
     "agent-runtime",
     "failover",
-    "sessions"
+    "gateways"
   ],
-  "primary_category": "sessions",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (8/8).",
@@ -193,14 +193,14 @@
         "security-isolation",
         "self-hosted"
       ],
-      "star_ratio": 49.988,
-      "momentum_ratio": 229.5,
+      "star_ratio": 50.155,
+      "momentum_ratio": 218.0,
       "setup_delta": 2,
       "dominance": 0.99,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "49.99x the stars (97,177 vs 1,944)",
-        "229.50x the star velocity (275.4/day vs 1.2/day)",
+        "50.16x the stars (97,552 vs 1,945)",
+        "218.00x the star velocity (305.2/day vs 1.4/day)",
         "slightly heavier setup (+2 friction, within tolerance)"
       ],
       "reasons_zh": [],

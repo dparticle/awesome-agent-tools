@@ -6,9 +6,9 @@
   "url": "https://github.com/lymvista/DeskDive",
   "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
   "homepage": "https://deskdive.dev/",
-  "stars": 6799,
-  "forks": 768,
-  "open_issues": 30,
+  "stars": 6986,
+  "forks": 787,
+  "open_issues": 26,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -34,16 +34,16 @@
     "windows"
   ],
   "created_at": "2026-12-15T09:45:49Z",
-  "updated_at": "2026-12-28T13:03:34Z",
-  "pushed_at": "2026-12-28T13:02:00Z",
+  "updated_at": "2026-12-29T12:32:41Z",
+  "pushed_at": "2026-12-29T09:25:20Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 13,
+  "age_days": 14,
   "days_since_push": 0,
   "health_score": 89,
   "health_components": {
-    "popularity": 76.6,
+    "popularity": 76.9,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 70.0,
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 6799,
-    "days_span": 13,
-    "stars_per_day": 523.0,
-    "lifetime_stars_per_day": 523.0,
+    "stars_gained": 6986,
+    "days_span": 14,
+    "stars_per_day": 499.0,
+    "lifetime_stars_per_day": 499.0,
     "basis": "lifetime",
     "is_fast_riser": true
   },
@@ -158,9 +158,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:08:03+00:00",
+  "fetched_at": "2026-12-29T12:33:12+00:00",
   "categories": [
-    "agent-runtime"
+    "agent-runtime",
+    "desktop-ui-2",
+    "gateways"
   ],
   "primary_category": "agent-runtime",
   "lifecycle": {

@@ -2,7 +2,7 @@
 
 # wrong-nebula/sculta
 
-> A compact pure-Rust headless 3D polyhedral modeling engine built for AI agents — native CLI, ~2.96 MB WASM, and 4-tool MCP server.
+> 3D modeling for AI agents.
 
 [Repository](https://github.com/wrong-nebula/sculta) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,25 +12,23 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 40,930 |
-| Star velocity | 888.4/day (history basis, 5d span) |
-| Health score | 89/100 |
-| Documentation | 65/100 |
+| Stars | 41,625 |
+| Star velocity | 884.4/day (history basis, 5d span) |
+| Health score | 87/100 |
+| Documentation | 47/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
-| License | GPL-3.0 |
+| License | MIT |
 | Language | Rust |
 | Created | 2026-12-02 |
-| Last push | 2026-12-28 (0 days ago) |
-| Analyzed README | 31,795 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-29 (0 days ago) |
+| Analyzed README | 6,256 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
-### Agent runtime
-
 ### MCP support
 
-> ea, volume / sizex/y/z, deterministic features(part) geometric fact extraction (planes, bores/bosses, symmetry, min/p01/med wall thickness — cached lazily per part and available via sculta inspect or MCP inspect(part=..…
+> AI agents, including sandboxes without internet access
 
 ### Cross-agent support
 
@@ -38,44 +36,40 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 31/100)
+- **Difficulty:** 🟢 Turnkey (friction score 16/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `npx -y sculta-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'`
+- **Quickest install:** `npx -y sculta-3d eval --out flange.glb --render flange.png <<'EOF'`
 
 **Signals that make it easy:** npx one-liner, curl | sh installer, PowerShell irm | iex installer
 
-**Signals that add work:** git clone (build from source), npm install/build, cargo build
+**Signals that add work:** npm install/build, cargo build
 
-**Configuration required:** API token/secret
-
-*Easy. install via npx one-liner, curl | sh installer; needs git clone (build from source), npm install/build; configure API token/secret*
+*Turnkey. install via npx one-liner, curl | sh installer; needs npm install/build, cargo build*
 
 ## Documentation quality
 
-Score **65/100**, based on these detected signals:
+Score **47/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
 - has section headings
-- has a quick-start section
 - documents installation
 - has contribution guidance
 - mentions licensing
 - publishes a roadmap
 - reports benchmarks
 - explains architecture
-- long, detailed README
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
-| popularity | 92.2 |
+| popularity | 92.4 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 65.0 |
-| accessibility | 69.0 |
+| documentation | 47.0 |
+| accessibility | 84.0 |
 
 ---
 

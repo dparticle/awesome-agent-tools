@@ -6,34 +6,34 @@
   "url": "https://github.com/grapeot/context-infrastructure",
   "description": "A context and memory system for AI coding agents. Persistent memory, personal rules, skills, and scheduled observations",
   "homepage": "",
-  "stars": 920,
+  "stars": 923,
   "forks": 201,
   "open_issues": 2,
   "language": "Python",
   "license": "",
   "topics": [],
   "created_at": "2026-03-16T05:12:45Z",
-  "updated_at": "2026-12-28T02:51:58Z",
+  "updated_at": "2026-12-29T01:07:58Z",
   "pushed_at": "2026-12-23T18:05:50Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 287,
-  "days_since_push": 4,
+  "age_days": 288,
+  "days_since_push": 5,
   "health_score": 50,
   "health_components": {
     "popularity": 59.3,
-    "momentum": 0.3,
+    "momentum": 0.8,
     "maintenance": 100.0,
     "documentation": 42.0,
     "accessibility": 56.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 5,
     "days_span": 5,
-    "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 3.21,
+    "stars_per_day": 1.0,
+    "lifetime_stars_per_day": 3.2,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -105,11 +105,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:10:12+00:00",
+  "fetched_at": "2026-12-29T12:34:04+00:00",
   "categories": [
-    "billing-2"
+    "sessions-2"
   ],
-  "primary_category": "billing-2",
+  "primary_category": "sessions-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

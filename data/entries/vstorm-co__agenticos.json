@@ -6,9 +6,9 @@
   "url": "https://github.com/vstorm-co/agenticos",
   "description": "Open-source, self-hosted AI agent platform for your company's AI teammates. Build, run and govern agents on your own servers and models: shared chat, RAG, skills, a real browser, 4,700+ MCP servers, budgets, approvals and an audit trail. An alternative to ChatGPT Enterprise and Grok Bot. Apache-2.0, built on Pydantic AI.",
   "homepage": "https://agenticos.co",
-  "stars": 1107,
-  "forks": 257,
-  "open_issues": 68,
+  "stars": 1112,
+  "forks": 261,
+  "open_issues": 106,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,33 +34,33 @@
     "self-hosted"
   ],
   "created_at": "2026-07-31T09:53:01Z",
-  "updated_at": "2026-12-28T12:18:49Z",
-  "pushed_at": "2026-12-28T12:44:36Z",
+  "updated_at": "2026-12-29T10:36:35Z",
+  "pushed_at": "2026-12-29T12:20:42Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 150,
+  "age_days": 151,
   "days_since_push": 0,
   "health_score": 60,
   "health_components": {
     "popularity": 60.9,
-    "momentum": 3.5,
+    "momentum": 3.2,
     "maintenance": 100.0,
     "documentation": 68.0,
     "accessibility": 96.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 21,
+    "stars_gained": 19,
     "days_span": 5,
-    "stars_per_day": 4.2,
-    "lifetime_stars_per_day": 7.38,
+    "stars_per_day": 3.8,
+    "lifetime_stars_per_day": 7.36,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "vstorm-co/agenticos",
-    "readme_chars": 53115,
+    "readme_chars": 53656,
     "capabilities": [
       "mobile-access",
       "multi-agent-orchestration",
@@ -86,7 +86,7 @@
       "memory-context": "n them once and reuse them across agents.",
       "skills-plugins": "ups define who you share with.",
       "agent-runtime": "detail, open the 47-slide product tour.",
-      "mcp-support": "e-2.0 &middot; built on Pydantic AI",
+      "mcp-support": "company, $29 per person a month.",
       "security-isolation": "ted AgenticOS, your team can build and share agents in the browser, search company documents with RAG and connect business tools through MCP.",
       "self-hosted": "ll it, open it and enter your team’s workspace address.",
       "gui-desktop": "orkflows to connect typed steps, agent calls and MCP tools on a visual canvas.",
@@ -172,7 +172,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.807
+      "external_link_ratio": 1.808
     },
     "highlights": [
       "Files, code and output: calculations in Python, a sandbox with files and a shell, a coding agent that hands work to Claude Code or Codex, charts, drawings (diagrams, calculators, 3D scenes)…",
@@ -189,13 +189,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:09:53+00:00",
+  "fetched_at": "2026-12-29T12:33:59+00:00",
   "categories": [
     "agent-runtime",
-    "desktop-ui",
-    "sessions"
+    "desktop-ui-2",
+    "gateways"
   ],
-  "primary_category": "sessions",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "active",
     "note_en": "",

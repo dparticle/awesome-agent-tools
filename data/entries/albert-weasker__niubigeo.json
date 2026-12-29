@@ -6,7 +6,7 @@
   "url": "https://github.com/Albert-Weasker/niubigeo",
   "description": "Open-source GEO & AI visibility CLI, TypeScript SDK, GitHub Action & B2B lead finder for ChatGPT, Perplexity, Claude, Gemini & Asian AI (niubigeo.ai).",
   "homepage": "https://niubigeo.ai",
-  "stars": 11468,
+  "stars": 11521,
   "forks": 827,
   "open_issues": 63,
   "language": "TypeScript",
@@ -32,33 +32,33 @@
     "perplexity"
   ],
   "created_at": "2026-09-03T15:55:54Z",
-  "updated_at": "2026-12-28T12:57:57Z",
-  "pushed_at": "2026-12-28T09:28:56Z",
+  "updated_at": "2026-12-29T07:38:36Z",
+  "pushed_at": "2026-12-28T14:18:19Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 115,
+  "age_days": 116,
   "days_since_push": 0,
   "health_score": 80,
   "health_components": {
     "popularity": 81.2,
-    "momentum": 83.1,
+    "momentum": 82.8,
     "maintenance": 100.0,
     "documentation": 65.0,
     "accessibility": 57.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 11468,
-    "days_span": 115,
-    "stars_per_day": 99.72,
-    "lifetime_stars_per_day": 99.72,
+    "stars_gained": 11521,
+    "days_span": 116,
+    "stars_per_day": 99.32,
+    "lifetime_stars_per_day": 99.32,
     "basis": "lifetime",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "Albert-Weasker/niubigeo",
-    "readme_chars": 19597,
+    "readme_chars": 19844,
     "capabilities": [
       "agent-runtime",
       "mcp-support",
@@ -137,29 +137,34 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.48
+      "external_link_ratio": 1.512
     },
     "highlights": [
-      "GEO Library: AI Visibility Research (75 Brands) · Awesome GEO Benchmarks · CERN Zenodo DOI 10.5281/zenodo.25710420 · Principles · Methods · Glossary · Compare",
+      "GEO Library: AI Visibility Research (75 Brands) · Awesome GEO Benchmarks · Hugging Face Dataset (niubigeo/ai-visibility-benchmark-2026) · CERN Zenodo DOI 10.5281/zenodo.25710420 · Principle…",
       "Distribution: GitHub Marketplace Action · Docker Hub (herche/niubigeo-cli) · GHCR Package · MCP AI Catalog · CHANGELOG.md · GitHub Releases",
       "high (15 cr/lead): Decision-Maker Leads — Standard + founder/team contact + growth signals",
       "standard (5 cr/lead): Standard Leads — Verified website + public business email + match evidence"
     ],
-    "summary_zh_native": "",
-    "highlights_zh": [],
-    "chinese_readme": ""
+    "summary_zh_native": "看清 ChatGPT、Perplexity 与 DeepSeek 究竟把你的客户推给了谁，精准锁定压制你的每一条第三方引用 URL，同时直接挖掘高匹配 B2B 潜在客户并完成 1v1 触达，配合全球真机实测与母语信源交付赢回首推席位。",
+    "highlights_zh": [
+      "GEO 知识库： AI 可见性实测库 (75 品牌) · Awesome GEO Benchmarks · Hugging Face 数据集 (niubigeo/ai-visibility-benchmark-2026) · CERN Zenodo DOI 10.5281/zenodo.25710420 · GEO 原理 · 实操方法 · 术语表 · 方案对比",
+      "官方分发与版本： GitHub Marketplace Action · Docker Hub (herche/niubigeo-cli) · GHCR 容器页 · MCP AI Catalog · CHANGELOG.md · GitHub Releases",
+      "平台与文档： niubigeo.ai · 开发者控制台 · API 文档 · 定价与全球执行",
+      "high (15 cr/lead): Decision-Maker Leads — Standard + founder/team contact + growth signals"
+    ],
+    "chinese_readme": "README.zh-CN.md"
   },
   "discovery": {
     "source": "rising",
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:07:40+00:00",
+  "fetched_at": "2026-12-29T12:33:08+00:00",
   "categories": [
-    "agent-runtime",
-    "sessions"
+    "desktop-ui-2",
+    "gateways"
   ],
-  "primary_category": "sessions",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "active",
     "note_en": "",

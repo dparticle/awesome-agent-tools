@@ -6,9 +6,9 @@
   "url": "https://github.com/RooAGI/Membrick",
   "description": "Persistent memory layer for AI coding agents — current-state retrieval that knows what is still true. Claude Code, Codex, Gemini CLI.",
   "homepage": "https://rooagi.github.io/Membrick/",
-  "stars": 600,
+  "stars": 602,
   "forks": 10,
-  "open_issues": 1,
+  "open_issues": 0,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -34,12 +34,12 @@
     "rust"
   ],
   "created_at": "2026-04-05T18:48:23Z",
-  "updated_at": "2026-12-28T00:50:16Z",
-  "pushed_at": "2026-12-28T06:27:15Z",
+  "updated_at": "2026-12-29T06:57:22Z",
+  "pushed_at": "2026-12-29T04:33:38Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 266,
+  "age_days": 267,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
@@ -54,13 +54,13 @@
     "stars_gained": 4,
     "days_span": 5,
     "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 2.26,
+    "lifetime_stars_per_day": 2.25,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "RooAGI/Membrick",
-    "readme_chars": 9036,
+    "readme_chars": 9123,
     "capabilities": [
       "memory-context",
       "agent-runtime",
@@ -71,13 +71,13 @@
       "memory-context": "nd inspectable: a dashboard shows what is in memory",
       "agent-runtime": "",
       "mcp-support": "terminology drift, and orphan pages",
-      "cross-agent-support": "Mentions Claude Code, Codex, Gemini CLI"
+      "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Gemini CLI"
     },
     "capability_hits": {
       "memory-context": 2,
       "agent-runtime": 1,
       "mcp-support": 5,
-      "cross-agent-support": 3
+      "cross-agent-support": 4
     },
     "friction": {
       "level": "low",
@@ -115,7 +115,8 @@
     "agents": [
       "Claude Code",
       "Codex",
-      "Gemini CLI"
+      "Gemini CLI",
+      "Copilot"
     ],
     "summary_en": "MCP Registry name: mcp-name: io.github.RooAGI/membrick",
     "summary_zh": "",
@@ -127,7 +128,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.885
+      "external_link_ratio": 0.877
     },
     "highlights": [
       "Ranks current evidence ahead of superseded guidance, with sources",
@@ -144,22 +145,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:10:39+00:00",
+  "fetched_at": "2026-12-29T12:34:11+00:00",
   "categories": [
     "sessions"
   ],
   "primary_category": "sessions",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "cheaper-inference/OmniRoute",
+    "note_en": "Superseded by Gentleman-Programming/engram: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 Gentleman-Programming/engram 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "Gentleman-Programming/engram",
     "challenger": "",
     "supersede": {
       "incumbent": "rooagi/membrick",
-      "challenger": "cheaper-inference/omniroute",
+      "challenger": "gentleman-programming/engram",
       "incumbent_name": "RooAGI/Membrick",
-      "challenger_name": "cheaper-inference/OmniRoute",
+      "challenger_name": "Gentleman-Programming/engram",
       "kind": "supersede",
       "source": "auto",
       "confidence": "medium",
@@ -170,15 +171,15 @@
         "mcp-support",
         "memory-context"
       ],
-      "star_ratio": 161.962,
-      "momentum_ratio": 344.25,
-      "setup_delta": 1,
-      "dominance": 0.995,
+      "star_ratio": 14.503,
+      "momentum_ratio": 16.25,
+      "setup_delta": 3,
+      "dominance": 0.985,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "161.96x the stars (97,177 vs 600)",
-        "344.25x the star velocity (275.4/day vs 0.8/day)",
-        "slightly heavier setup (+1 friction, within tolerance)"
+        "14.50x the stars (8,731 vs 602)",
+        "16.25x the star velocity (13.0/day vs 0.8/day)",
+        "slightly heavier setup (+3 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -190,28 +191,15 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "billing-metering",
           "cross-agent-support",
-          "gui-desktop",
           "mcp-support",
           "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "quota-management",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "usage-analytics",
-          "worktree-isolation"
+          "session-persistence"
         ],
         "incumbent_health": 53,
-        "challenger_health": 94,
+        "challenger_health": 63,
         "incumbent_setup_score": 31,
-        "challenger_setup_score": 32
+        "challenger_setup_score": 34
       }
     }
   }

@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 551 |
-| Star velocity | 3.0/day (history basis, 5d span) |
+| Star velocity | 2.8/day (history basis, 5d span) |
 | Health score | 54/100 |
 | Documentation | 47/100 |
 | Tier | 🔹 Notable |
@@ -21,12 +21,16 @@
 | License | MIT |
 | Language | Rust |
 | Created | 2026-06-10 |
-| Last push | 2026-12-28 (0 days ago) |
-| Analyzed README | 9,191 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-29 (0 days ago) |
+| Analyzed README | 9,930 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Quota & usage management
+
+### Mobile access
+
+> s for quotas, with the sign-ins already on the computer, and for model prices and updates.
 
 ### Multi-agent orchestration
 
@@ -73,7 +77,7 @@ Score **47/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 54.8 |
-| momentum | 2.5 |
+| momentum | 2.3 |
 | maintenance | 100.0 |
 | documentation | 47.0 |
 | accessibility | 90.0 |

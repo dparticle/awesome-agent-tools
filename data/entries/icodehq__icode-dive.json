@@ -1,0 +1,214 @@
+{
+  "schema": 1,
+  "full_name": "icodehq/icode-dive",
+  "name": "icode-dive",
+  "owner": "icodehq",
+  "url": "https://github.com/icodehq/icode-dive",
+  "description": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
+  "homepage": "https://icodehq.github.io/icode-dive/",
+  "stars": 621,
+  "forks": 28,
+  "open_issues": 5,
+  "language": "Go",
+  "license": "Apache-2.0",
+  "topics": [
+    "chatgpt",
+    "claude-code",
+    "codex",
+    "computer-use",
+    "desktop-agent",
+    "desktop-automation",
+    "electron",
+    "gemini-live",
+    "hyprland",
+    "linux",
+    "macos",
+    "ollama",
+    "omarchy",
+    "openai-skydive",
+    "openrouter",
+    "skydive",
+    "skydive-alternative",
+    "voice-assistant",
+    "voice-control",
+    "windows"
+  ],
+  "created_at": "2026-12-15T07:17:07Z",
+  "updated_at": "2026-12-29T11:27:10Z",
+  "pushed_at": "2026-12-27T09:56:48Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "master",
+  "age_days": 14,
+  "days_since_push": 2,
+  "health_score": 57,
+  "health_components": {
+    "popularity": 55.9,
+    "momentum": 2.8,
+    "maintenance": 100.0,
+    "documentation": 84.0,
+    "accessibility": 64.0
+  },
+  "tier": "notable",
+  "momentum": {
+    "stars_gained": 17,
+    "days_span": 5,
+    "stars_per_day": 3.4,
+    "lifetime_stars_per_day": 44.36,
+    "basis": "history",
+    "is_fast_riser": false
+  },
+  "analysis": {
+    "full_name": "icodehq/icode-dive",
+    "readme_chars": 71567,
+    "capabilities": [
+      "auto-failover",
+      "mobile-access",
+      "multi-agent-orchestration",
+      "worktree-isolation",
+      "model-routing",
+      "session-persistence",
+      "skills-plugins",
+      "agent-runtime",
+      "mcp-support",
+      "gui-desktop",
+      "notifications",
+      "voice-input",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "auto-failover": "D, approval box and result marks) plus model mark labels.",
+      "mobile-access": "",
+      "multi-agent-orchestration": "me or Gemini Live), a separate continuous-session loop over the same execution core.",
+      "worktree-isolation": "",
+      "model-routing": ", passed only to the sidecar process, and never returned to the renderer or logs.",
+      "session-persistence": "dinate mapping, mouse / keyboard / scroll / drag input, and URL/app launching.",
+      "skills-plugins": "r deny by voice or on the target-anchored Confirm Pill.",
+      "agent-runtime": "asks a turn-based planning model what to do, checks every action against your policy, speaks the result, and hands confirmed prompts plus visuals to Claude Code, Codex, Gemini CLI, Cursor, and other coding agents.",
+      "mcp-support": "ce-confirms a grounded prompt with captured visuals; your coding agent keeps its own loop in a structured headless session.",
+      "gui-desktop": "cy, approvals, journal and replay cover desktop actions and handoffs to 12 coding agents.",
+      "notifications": "",
+      "voice-input": "",
+      "cross-agent-support": "Mentions Amp, Claude Code, Cline, Codex"
+    },
+    "capability_hits": {
+      "auto-failover": 2,
+      "mobile-access": 1,
+      "multi-agent-orchestration": 2,
+      "worktree-isolation": 1,
+      "model-routing": 5,
+      "session-persistence": 1,
+      "skills-plugins": 1,
+      "agent-runtime": 26,
+      "mcp-support": 1,
+      "gui-desktop": 9,
+      "notifications": 1,
+      "voice-input": 2,
+      "cross-agent-support": 10
+    },
+    "friction": {
+      "level": "low",
+      "score": 36,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
+      "easy_signals": [
+        "download a release binary",
+        "native installer / package"
+      ],
+      "hard_signals": [
+        "npm install/build",
+        "go build"
+      ],
+      "config_signals": [
+        "API key configuration",
+        "OAuth login flow",
+        "server/reverse-proxy setup"
+      ],
+      "friendliness_signals": [
+        "GUI application"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "note_en": "Easy. install via download a release binary, native installer / package; needs npm install/build, go build; configure API key configuration, OAuth login flow; GUI application",
+      "note_zh": "较易上手。可通过 download a release binary、native installer / package 安装；需要 npm install/build、go build；需配置 API key configuration、OAuth login flow；GUI application"
+    },
+    "doc_score": 84,
+    "doc_signals": [
+      "contains code blocks",
+      "contains screenshots/diagrams",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "documents configuration",
+      "has troubleshooting/FAQ",
+      "has contribution guidance",
+      "mentions licensing",
+      "has a Chinese translation",
+      "documents changes",
+      "publishes a roadmap",
+      "reports benchmarks",
+      "explains architecture",
+      "long, detailed README"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Gemini CLI",
+      "OpenCode",
+      "Cursor",
+      "Copilot",
+      "Cline / Roo",
+      "Qwen Code",
+      "Goose"
+    ],
+    "summary_en": "iCode Dive is an open-source alternative to OpenAI Skydive: a voice-first computer-use harness that transcribes your voice, asks a turn-based planning model what to do, checks every action against your policy, speaks the result, and hands…",
+    "summary_zh": "",
+    "install_hint": "npm install",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 1,
+      "signals": [
+        "bullet list of external links"
+      ],
+      "external_link_ratio": 0.363
+    },
+    "highlights": [
+      "OSWorld 2.1 (Dec 2026; turn-based, partial credit, mostly vendor-reported): Claude Opus 5.5 81.8%, Claude Fable 5.1 80.7%, Claude Sonnet 5.5 80.1%, MiniMax M4 80.0%, Kimi K3.1 Pro 79.6%.",
+      "DuplexCUA-Bench (Dec 2026; full-duplex voice computer use): API realtime systems complete only 47–52% of English Web tasks and 11–23% of macOS tasks on their own; Skydive's native streaming…",
+      "DeepSeek preset (experimental) — OpenAI-compatible deepseek-flash planner with thinking mode and vision, plus DeepSeek ASR (/v1/tools/asr) and TTS (/v1/tools/tts, 24 kHz PCM).",
+      "Go sidecar, thin UI. Runtime logic lives in a platform-neutral Go sidecar over JSON-RPC 2.0 / NDJSON stdio; Electron is a disposable shell. No account, no telemetry, no listening network po…"
+    ],
+    "summary_zh_native": "iCode Dive 是 OpenAI Skydive 的开源替代：语音优先的 computer-use harness。它把语音转写成文字，交给回合制规划模型判断下一步，按你的策略检查动作，合成语音回复，并把确认后的 Prompt 和视觉上下文交给 Claude Code、Codex、Gemini CLI、Cursor 等 coding agent。",
+    "highlights_zh": [
+      "DuplexCUA-Bench（arXiv 2612.32416）：英文 Web 最高的 API 系统是 Gemini 4 Live 51.8% 和 Qwen3.8-Omni-Flash-Realtime 47.3%；macOS 最高 API 是 GPT-Live 1.1 Astra 47.8%，Qwen 23.0%，Gemini 11.3%。",
+      "OSWorld 2.1 完整集（回合制、partial credit、多为厂商自报）：Claude Opus 5.5 81.8%、Claude Fable 5.1 80.7%、Claude Sonnet 5.5 80.1%、MiniMax M4 80.0%、Kimi K3.1 Pro 79.6%、GPT-6 Astra 75.8%。",
+      "OSWorld 2.1（2026 年 12 月；回合制、partial credit、多为厂商自报）：Claude Opus 5.5 81.8%、Claude Fable 5.1 80.7%、Claude Sonnet 5.5 80.1%、MiniMax M4 80.0%、Kimi K3.1 Pro 79.6%。",
+      "Qwen 预设（实验性，质量优先） — 使用 workspace 作用域端点上的 OpenAI 兼容 qwen3.8-max planner（视觉、工具、强制思考，reasoningeffort 可选 low/medium/xhigh，默认最大输出 32768），以及 Qwen Audio qwen-audio-3.1-asr-flash ASR 和 qwen-audio-3…"
+    ],
+    "chinese_readme": "README.zh-CN.md"
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-29T12:34:10+00:00",
+  "categories": [
+    "agent-runtime",
+    "desktop-ui-2",
+    "mobile"
+  ],
+  "primary_category": "mobile",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

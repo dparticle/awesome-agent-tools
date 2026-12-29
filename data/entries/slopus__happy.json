@@ -6,9 +6,9 @@
   "url": "https://github.com/slopus/happy",
   "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
   "homepage": "https://happy.engineering/",
-  "stars": 25218,
+  "stars": 25230,
   "forks": 2189,
-  "open_issues": 1160,
+  "open_issues": 1159,
   "language": "Swift",
   "license": "MIT",
   "topics": [
@@ -23,27 +23,27 @@
     "hacktoberfest"
   ],
   "created_at": "2025-07-18T05:53:18Z",
-  "updated_at": "2026-12-28T12:21:07Z",
-  "pushed_at": "2026-12-28T11:37:56Z",
+  "updated_at": "2026-12-29T12:03:40Z",
+  "pushed_at": "2026-12-29T12:24:13Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 528,
+  "age_days": 529,
   "days_since_push": 0,
   "health_score": 62,
   "health_components": {
     "popularity": 88.0,
-    "momentum": 6.5,
+    "momentum": 6.7,
     "maintenance": 100.0,
     "documentation": 29.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 39,
+    "stars_gained": 40,
     "days_span": 5,
-    "stars_per_day": 7.8,
-    "lifetime_stars_per_day": 47.76,
+    "stars_per_day": 8.0,
+    "lifetime_stars_per_day": 47.69,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -130,8 +130,8 @@
     },
     "highlights": [
       "End-to-end encrypted mobile app.",
-      "Reuse your subscriptions. Sign in with the Claude, Codex, and Grok",
       "Natively multiplayer. Invite a colleague or a friend into the session.",
+      "Reuse your subscriptions. Sign in with the Claude, Codex, and Grok",
       "happy-android: native Kotlin/Jetpack Compose Android app"
     ],
     "summary_zh_native": "",
@@ -143,8 +143,9 @@
     "seed_reason": "Drive Claude Code / Codex from a phone with end-to-end encryption.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-28T13:06:44+00:00",
+  "fetched_at": "2026-12-29T12:32:56+00:00",
   "categories": [
+    "desktop-ui-2",
     "mobile",
     "security"
   ],

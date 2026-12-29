@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,422 |
-| Star velocity | 29.2/day (history basis, 5d span) |
+| Stars | 5,441 |
+| Star velocity | 21.2/day (history basis, 5d span) |
 | Health score | 68/100 |
 | Documentation | 67/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | NOASSERTION |
 | Language | JavaScript |
 | Created | 2026-08-15 |
-| Last push | 2026-12-22 (6 days ago) |
-| Analyzed README | 36,203 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-29 (0 days ago) |
+| Analyzed README | 37,182 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -38,15 +38,13 @@
 
 ### Workspace isolation
 
-> - **支柱 4 · OS 级 Unicorn 沙箱 + 桌面 Frida + Windows PE-sieve** — ig5emulate(mode="osemulate") 构建真实 Windows TEB/PEB/LDR + 导出表与 45+ Win32 API 沙箱及 Linux ELF64 系统调用沙箱；ig5dbg(backend="frida") 支持桌面级 Frida 实时 API 监控（防重入护栏）；ig5dbg(…
-
 ### API gateway / proxy
 
 > /汇编联动（Split ASM）、ImHex 风格多进制字节检视器、节段熵光谱条（Entropy Ribbon）与 Unpack Studio 交互面板
 
 ### Quota sharing / splitting
 
-> 、dsh-tool-registry-native、ToolsService.getAll 与 sessionProjections.getProjections。
+> 标签专业工作台（双栏伪代码/ASM、ImHex 检视、熵光谱条、Unpack Studio）；Scoped Agent 按需展开工具面保持 94%–97% KV Prefix Cache；/ig5-data 192 项 dbRevision LRU 缓存与 /ig5-jobs 自适应降频；原生 openView 跳转与非破坏式草稿插入；默认 approvalMode="auto" 全自动闭环与无限共享额度 首次安装请双击 instal…
 
 ### Session persistence
 
@@ -72,15 +70,15 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 14/100)
-- **Out of the box:** no
-- **Non-programmer friendly:** no
+- **Difficulty:** 🟢 Turnkey (friction score 8/100)
+- **Out of the box:** yes
+- **Non-programmer friendly:** yes
 
 **Signals that make it easy:** native installer / package
 
-**Configuration required:** config.json/yaml/toml, database dependency
+**Configuration required:** config.json/yaml/toml
 
-*Turnkey. install via native installer / package; configure config.json/yaml/toml, database dependency; GUI application*
+*Turnkey. install via native installer / package; configure config.json/yaml/toml; GUI application*
 
 ## Documentation quality
 
@@ -104,10 +102,10 @@ Score **67/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 74.7 |
-| momentum | 24.3 |
+| momentum | 17.7 |
 | maintenance | 100.0 |
 | documentation | 67.0 |
-| accessibility | 86.0 |
+| accessibility | 100.0 |
 
 ---
 

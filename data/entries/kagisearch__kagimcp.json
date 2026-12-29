@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 745,
-  "days_since_push": 19,
+  "age_days": 746,
+  "days_since_push": 20,
   "health_score": 46,
   "health_components": {
     "popularity": 55.4,
@@ -124,23 +124,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:10:42+00:00",
+  "fetched_at": "2026-12-29T12:34:12+00:00",
   "categories": [
-    "agent-runtime",
-    "sessions"
+    "gateways"
   ],
-  "primary_category": "sessions",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by nexu-io/open-design: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 nexu-io/open-design 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "nexu-io/open-design",
+    "note_en": "Superseded by nexu-io/opengame: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 nexu-io/opengame 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "nexu-io/opengame",
     "challenger": "",
     "supersede": {
       "incumbent": "kagisearch/kagimcp",
-      "challenger": "nexu-io/open-design",
+      "challenger": "nexu-io/opengame",
       "incumbent_name": "kagisearch/kagimcp",
-      "challenger_name": "nexu-io/open-design",
+      "challenger_name": "nexu-io/opengame",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -151,15 +150,15 @@
         "model-routing",
         "self-hosted"
       ],
-      "star_ratio": 193.202,
-      "momentum_ratio": 615.0,
-      "setup_delta": -17,
+      "star_ratio": 13.603,
+      "momentum_ratio": 428.0,
+      "setup_delta": -23,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "193.20x the stars (113,796 vs 589)",
-        "615.00x the star velocity (123.0/day vs 0.2/day)",
-        "no harder to set up (29 vs 46 friction)"
+        "13.60x the stars (8,012 vs 589)",
+        "428.00x the star velocity (85.6/day vs 0.2/day)",
+        "no harder to set up (23 vs 46 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -171,21 +170,17 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "api-gateway",
+          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
-          "mobile-access",
           "model-routing",
-          "quota-distribution",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins"
+          "self-hosted"
         ],
         "incumbent_health": 46,
-        "challenger_health": 95,
+        "challenger_health": 78,
         "incumbent_setup_score": 46,
-        "challenger_setup_score": 29
+        "challenger_setup_score": 23
       }
     }
   }

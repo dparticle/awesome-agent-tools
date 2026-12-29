@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 600 |
+| Stars | 602 |
 | Star velocity | 0.8/day (history basis, 5d span) |
 | Health score | 53/100 |
 | Documentation | 55/100 |
@@ -21,10 +21,10 @@
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-04-05 |
-| Last push | 2026-12-28 (0 days ago) |
-| Analyzed README | 9,036 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-29 (0 days ago) |
+| Analyzed README | 9,123 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** — Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram)** — Superseded by Gentleman-Programming/engram: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -40,7 +40,7 @@
 
 ### Cross-agent support
 
-> Mentions Claude Code, Codex, Gemini CLI
+> Mentions Claude Code, Codex, Copilot, Gemini CLI
 
 ## Setup reality check
 

@@ -6,9 +6,9 @@
   "url": "https://github.com/RealZST/HarnessKit",
   "description": "More than a skill manager — manage skills, MCP servers, plugins, hooks, CLIs, configs, memory & rules across every AI coding agent. 🌟 Star if you like it!",
   "homepage": "https://harness-kit.dev/",
-  "stars": 532,
+  "stars": 534,
   "forks": 62,
-  "open_issues": 10,
+  "open_issues": 9,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -22,33 +22,33 @@
     "skill-manager"
   ],
   "created_at": "2026-03-27T15:37:08Z",
-  "updated_at": "2026-12-28T01:52:08Z",
-  "pushed_at": "2026-12-28T06:40:40Z",
+  "updated_at": "2026-12-29T10:16:09Z",
+  "pushed_at": "2026-12-29T08:55:40Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 275,
+  "age_days": 276,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
-    "popularity": 54.5,
-    "momentum": 0.8,
+    "popularity": 54.6,
+    "momentum": 0.7,
     "maintenance": 100.0,
     "documentation": 56.0,
     "accessibility": 98.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 5,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 1.0,
+    "stars_per_day": 0.8,
     "lifetime_stars_per_day": 1.93,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "RealZST/HarnessKit",
-    "readme_chars": 19014,
+    "readme_chars": 19059,
     "capabilities": [
       "multi-agent-orchestration",
       "worktree-isolation",
@@ -126,14 +126,14 @@
     "summary_en": "A free, open-source app to manage all your AI coding agents — desktop, CLI, or web.",
     "summary_zh": "",
     "install_hint": "curl -fsSL https://raw.githubusercontent.com/RealZST/HarnessKit/main/install.sh | sh",
-    "source": "raw:main/README.md",
+    "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 1,
       "signals": [
         "invites project submissions"
       ],
-      "external_link_ratio": 0.263
+      "external_link_ratio": 0.262
     },
     "highlights": [
       "Cross-agent deployment — See which agents have the extension and which don't — deploy to any missing agent with one click.",
@@ -155,13 +155,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:11:02+00:00",
+  "fetched_at": "2026-12-29T12:34:15+00:00",
   "categories": [
-    "desktop-ui",
-    "isolation-parallelism",
-    "parallelism"
+    "agent-runtime",
+    "desktop-ui-2",
+    "isolation-parallelism"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "desktop-ui-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -6,9 +6,9 @@
   "url": "https://github.com/Lampese/codex-switcher",
   "description": "A Desktop Application for Managing Multiple OpenAI Codex CLI Accounts",
   "homepage": "",
-  "stars": 1005,
-  "forks": 175,
-  "open_issues": 66,
+  "stars": 1010,
+  "forks": 176,
+  "open_issues": 82,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -21,26 +21,26 @@
     "vibe-coding"
   ],
   "created_at": "2026-01-14T02:44:13Z",
-  "updated_at": "2026-12-28T12:05:53Z",
-  "pushed_at": "2026-12-24T22:13:38Z",
+  "updated_at": "2026-12-29T09:42:50Z",
+  "pushed_at": "2026-12-29T06:23:20Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 348,
-  "days_since_push": 3,
+  "age_days": 349,
+  "days_since_push": 0,
   "health_score": 52,
   "health_components": {
-    "popularity": 60.0,
-    "momentum": 2.5,
+    "popularity": 60.1,
+    "momentum": 2.3,
     "maintenance": 100.0,
     "documentation": 39.0,
     "accessibility": 72.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 15,
+    "stars_gained": 14,
     "days_span": 5,
-    "stars_per_day": 3.0,
+    "stars_per_day": 2.8,
     "lifetime_stars_per_day": 2.89,
     "basis": "history",
     "is_fast_riser": false
@@ -141,7 +141,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:09:57+00:00",
+  "fetched_at": "2026-12-29T12:34:01+00:00",
   "categories": [
     "billing"
   ],
@@ -169,14 +169,14 @@
         "multi-agent-orchestration",
         "quota-management"
       ],
-      "star_ratio": 22.788,
-      "momentum_ratio": 28.867,
+      "star_ratio": 22.737,
+      "momentum_ratio": 27.286,
       "setup_delta": -4,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "22.79x the stars (22,902 vs 1,005)",
-        "28.87x the star velocity (86.6/day vs 3.0/day)",
+        "22.74x the stars (22,964 vs 1,010)",
+        "27.29x the star velocity (76.4/day vs 2.8/day)",
         "no harder to set up (32 vs 36 friction)"
       ],
       "reasons_zh": [],
@@ -210,7 +210,7 @@
           "worktree-isolation"
         ],
         "incumbent_health": 52,
-        "challenger_health": 81,
+        "challenger_health": 79,
         "incumbent_setup_score": 36,
         "challenger_setup_score": 32
       }

@@ -13,18 +13,16 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 512 |
-| Star velocity | 0.6/day (history basis, 5d span) |
+| Star velocity | 0.2/day (history basis, 5d span) |
 | Health score | 41/100 |
 | Documentation | 43/100 |
 | Tier | 👀 Watchlist |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TeX |
 | Created | 2025-03-18 |
-| Last push | 2026-09-13 (105 days ago) |
-| Analyzed README | 7,515 chars from `raw:main/README.md` |
-
-> ⚠️ **Superseded by [langfuse/langfuse](https://github.com/langfuse/langfuse)** — Superseded by langfuse/langfuse: covers 100% of capabilities (4/4).
+| Last push | 2026-09-13 (106 days ago) |
+| Analyzed README | 7,515 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -70,7 +68,7 @@ Score **43/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 54.2 |
-| momentum | 0.5 |
+| momentum | 0.2 |
 | maintenance | 55.0 |
 | documentation | 43.0 |
 | accessibility | 64.0 |

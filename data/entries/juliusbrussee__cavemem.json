@@ -27,22 +27,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 254,
-  "days_since_push": 40,
+  "age_days": 255,
+  "days_since_push": 41,
   "health_score": 50,
   "health_components": {
     "popularity": 56.7,
-    "momentum": 0.3,
+    "momentum": 0.2,
     "maintenance": 78.0,
     "documentation": 43.0,
     "accessibility": 99.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 2.69,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 2.67,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -142,73 +142,16 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:10:31+00:00",
+  "fetched_at": "2026-12-29T12:34:09+00:00",
   "categories": [
     "sessions"
   ],
   "primary_category": "sessions",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by GoogleCloudPlatform/knowledge-compiler: covers 100% of capabilities (6/6).",
-    "note_zh": "已被 GoogleCloudPlatform/knowledge-compiler 取代：covers 100% of capabilities (6/6)。",
-    "superseded_by": "GoogleCloudPlatform/knowledge-compiler",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "juliusbrussee/cavemem",
-      "challenger": "googlecloudplatform/knowledge-compiler",
-      "incumbent_name": "JuliusBrussee/cavemem",
-      "challenger_name": "GoogleCloudPlatform/knowledge-compiler",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "auto-failover",
-        "cross-agent-support",
-        "gui-desktop",
-        "mcp-support",
-        "memory-context",
-        "multi-agent-orchestration"
-      ],
-      "star_ratio": 1.616,
-      "momentum_ratio": 334.5,
-      "setup_delta": 5,
-      "dominance": 0.834,
-      "reasons": [
-        "covers 100% of capabilities (6/6)",
-        "1.62x the stars (1,102 vs 682)",
-        "334.50x the star velocity (133.8/day vs 0.4/day)",
-        "slightly heavier setup (+5 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "auto-failover",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "multi-agent-orchestration"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "multi-agent-orchestration",
-          "notifications",
-          "self-hosted",
-          "skills-plugins",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 50,
-        "challenger_health": 82,
-        "incumbent_setup_score": 13,
-        "challenger_setup_score": 18
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

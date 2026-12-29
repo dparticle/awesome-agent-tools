@@ -8,7 +8,7 @@
   "homepage": "https://mem.rglens.com",
   "stars": 1019,
   "forks": 100,
-  "open_issues": 1,
+  "open_issues": 7,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -35,26 +35,26 @@
   ],
   "created_at": "2026-02-14T06:53:17Z",
   "updated_at": "2026-12-28T12:55:48Z",
-  "pushed_at": "2026-12-28T05:29:49Z",
+  "pushed_at": "2026-12-28T13:46:33Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 317,
+  "age_days": 318,
   "days_since_push": 0,
   "health_score": 54,
   "health_components": {
     "popularity": 60.2,
-    "momentum": 1.8,
+    "momentum": 1.5,
     "maintenance": 100.0,
     "documentation": 77.0,
     "accessibility": 34.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 11,
+    "stars_gained": 9,
     "days_span": 5,
-    "stars_per_day": 2.2,
-    "lifetime_stars_per_day": 3.21,
+    "stars_per_day": 1.8,
+    "lifetime_stars_per_day": 3.2,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -165,75 +165,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:09:56+00:00",
+  "fetched_at": "2026-12-29T12:34:01+00:00",
   "categories": [
-    "sessions"
+    "agent-runtime",
+    "desktop-ui-2"
   ],
-  "primary_category": "sessions",
+  "primary_category": "agent-runtime",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "affaan-m/ECC",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "avids2/memorix",
-      "challenger": "affaan-m/ecc",
-      "incumbent_name": "AVIDS2/memorix",
-      "challenger_name": "affaan-m/ECC",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "gui-desktop",
-        "mcp-support",
-        "memory-context"
-      ],
-      "star_ratio": 324.582,
-      "momentum_ratio": 326.727,
-      "setup_delta": -9,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "324.58x the stars (330,749 vs 1,019)",
-        "326.73x the star velocity (718.8/day vs 2.2/day)",
-        "no harder to set up (57 vs 66 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "parallel-execution",
-          "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 54,
-        "challenger_health": 89,
-        "incumbent_setup_score": 66,
-        "challenger_setup_score": 57
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

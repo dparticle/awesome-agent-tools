@@ -2,7 +2,7 @@
 
 # flyhero/antumi
 
-> 让 Claude Code、Codex 分头写代码，在电脑或手机上验收。
+> Build in parallel.
 
 [Repository](https://github.com/flyhero/antumi) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,35 +12,37 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,479 |
-| Star velocity | 19.2/day (history basis, 5d span) |
-| Health score | 58/100 |
-| Documentation | 51/100 |
-| Tier | 🔹 Notable |
+| Stars | 1,559 |
+| Star velocity | 31.8/day (history basis, 5d span) |
+| Health score | 64/100 |
+| Documentation | 55/100 |
+| Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | AGPL-3.0 |
 | Language | TypeScript |
 | Created | 2026-09-25 |
-| Last push | 2026-12-28 (0 days ago) |
-| Analyzed README | 9,392 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-29 (0 days ago) |
+| Analyzed README | 12,842 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-account switching
 
-### Quota & usage management
+> ack, Feishu, Lark, DingTalk or WeCom.
 
-> 插件把 GitHub、Jira、Linear 或禅道接入收件箱。
+### Quota & usage management
 
 ### Mobile access
 
-### Multi-agent orchestration
+> tester checks the result.
 
-### Workspace isolation
+### Agent runtime
+
+### Self-hostable
+
+> provals, tasks awaiting review, saved agents and routines
 
 ### GUI / desktop app
-
-> 桌面分屏 · 左边把审查、测试和排查分给三个智能体，右边把功能交给团队并行开发。
 
 ### Cross-agent support
 
@@ -48,19 +50,19 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 34/100)
+- **Difficulty:** 🟢 Easy (friction score 20/100)
 - **Out of the box:** no
-- **Non-programmer friendly:** no
+- **Non-programmer friendly:** yes
 
 **Signals that make it easy:** native installer / package
 
 **Signals that add work:** git clone (build from source), pnpm install/build
 
-*Easy. install via native installer / package; needs git clone (build from source), pnpm install/build*
+*Easy. install via native installer / package; needs git clone (build from source), pnpm install/build; one-click setup*
 
 ## Documentation quality
 
-Score **51/100**, based on these detected signals:
+Score **55/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -68,7 +70,7 @@ Score **51/100**, based on these detected signals:
 - documents installation
 - has troubleshooting/FAQ
 - has contribution guidance
-- has a table of contents
+- has a Chinese translation
 - documents changes
 - explains architecture
 
@@ -76,11 +78,11 @@ Score **51/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 63.4 |
-| momentum | 16.0 |
+| popularity | 63.9 |
+| momentum | 26.5 |
 | maintenance | 100.0 |
-| documentation | 51.0 |
-| accessibility | 66.0 |
+| documentation | 55.0 |
+| accessibility | 88.0 |
 
 ---
 

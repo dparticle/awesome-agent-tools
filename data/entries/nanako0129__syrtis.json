@@ -28,34 +28,35 @@
   ],
   "created_at": "2026-06-10T05:08:47Z",
   "updated_at": "2026-12-28T02:48:15Z",
-  "pushed_at": "2026-12-28T11:32:37Z",
+  "pushed_at": "2026-12-29T10:59:38Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 201,
+  "age_days": 202,
   "days_since_push": 0,
   "health_score": 54,
   "health_components": {
     "popularity": 54.8,
-    "momentum": 2.5,
+    "momentum": 2.3,
     "maintenance": 100.0,
     "documentation": 47.0,
     "accessibility": 90.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 15,
+    "stars_gained": 14,
     "days_span": 5,
-    "stars_per_day": 3.0,
-    "lifetime_stars_per_day": 2.74,
+    "stars_per_day": 2.8,
+    "lifetime_stars_per_day": 2.73,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "Nanako0129/syrtis",
-    "readme_chars": 9191,
+    "readme_chars": 9930,
     "capabilities": [
       "quota-management",
+      "mobile-access",
       "multi-agent-orchestration",
       "memory-context",
       "gui-desktop",
@@ -63,6 +64,7 @@
     ],
     "capability_evidence": {
       "quota-management": "",
+      "mobile-access": "s for quotas, with the sign-ins already on the computer, and for model prices and updates.",
       "multi-agent-orchestration": "",
       "memory-context": "",
       "gui-desktop": "macOS 11–13? The final Tauri build stays as tokenbar@legacy.",
@@ -70,6 +72,7 @@
     },
     "capability_hits": {
       "quota-management": 1,
+      "mobile-access": 1,
       "multi-agent-orchestration": 1,
       "memory-context": 1,
       "gui-desktop": 3,
@@ -99,7 +102,8 @@
       ],
       "platforms": [
         "macOS",
-        "Windows"
+        "Windows",
+        "iOS"
       ],
       "note_en": "Turnkey. install via Homebrew install, scoop install; needs cargo build; configure OAuth login flow, sign-in required; GUI application",
       "note_zh": "开箱即用。可通过 Homebrew install、scoop install 安装；需要 cargo build；需配置 OAuth login flow、sign-in required；GUI application"
@@ -131,10 +135,10 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.306
+      "external_link_ratio": 1.41
     },
     "highlights": [],
-    "summary_zh_native": "Syrtis 是一款免费、基于 MIT 协议的开源软件，常驻在 macOS 菜单栏或 Windows 系统托盘，直接读取电脑上 AI 编程工具已有的会话日志，实时显示 token 用量、花费与订阅额度。它支持超过 25 款工具——包括 Claude Code、Codex、Cursor、OpenCode、Gemini CLI、Copilot、Kiro 与 Antigravity——完全在本地设备完成解析，不收集遥测数据、无需注册账户，亦不同步至云端。",
+    "summary_zh_native": "Syrtis 是一款免费、基于 MIT 协议的开源软件，常驻在 macOS 菜单栏或 Windows 系统托盘，直接读取电脑上 AI 编程工具已有的会话日志，实时显示 token 用量、花费与订阅额度。它支持超过 25 款工具——包括 Claude Code、Codex、Cursor、OpenCode、Gemini CLI、Copilot、Kiro 与 Antigravity——不收集遥测数据，也无需注册 Syrtis 账户。日志在你的电脑上解析。Syrtis 默认只为三件…",
     "highlights_zh": [],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -143,7 +147,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:10:52+00:00",
+  "fetched_at": "2026-12-29T12:34:14+00:00",
   "categories": [
     "billing"
   ],

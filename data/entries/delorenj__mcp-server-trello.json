@@ -7,7 +7,7 @@
   "description": "A Model Context Protocol (MCP) server that provides tools for interacting with Trello boards.",
   "homepage": "",
   "stars": 448,
-  "forks": 142,
+  "forks": 141,
   "open_issues": 27,
   "language": "TypeScript",
   "license": "MIT",
@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 723,
-  "days_since_push": 13,
+  "age_days": 724,
+  "days_since_push": 14,
   "health_score": 51,
   "health_components": {
     "popularity": 53.0,
@@ -127,11 +127,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:11:42+00:00",
+  "fetched_at": "2026-12-29T12:34:23+00:00",
   "categories": [
-    "sessions"
+    "gateways"
   ],
-  "primary_category": "sessions",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (5/5).",
@@ -154,14 +154,14 @@
         "notifications",
         "skills-plugins"
       ],
-      "star_ratio": 216.913,
-      "momentum_ratio": 5508.0,
+      "star_ratio": 217.75,
+      "momentum_ratio": 6104.0,
       "setup_delta": -2,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "216.91x the stars (97,177 vs 448)",
-        "5508.00x the star velocity (275.4/day vs 0.0/day)",
+        "217.75x the stars (97,552 vs 448)",
+        "6104.00x the star velocity (305.2/day vs 0.0/day)",
         "no harder to set up (32 vs 34 friction)"
       ],
       "reasons_zh": [],

@@ -6,9 +6,9 @@
   "url": "https://github.com/walidboulanouar/freefall",
   "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
   "homepage": "freefall.run",
-  "stars": 45934,
-  "forks": 7529,
-  "open_issues": 2561,
+  "stars": 46700,
+  "forks": 7650,
+  "open_issues": 2323,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -32,16 +32,16 @@
     "windows"
   ],
   "created_at": "2026-12-15T00:03:35Z",
-  "updated_at": "2026-12-28T13:05:20Z",
-  "pushed_at": "2026-12-28T03:57:50Z",
+  "updated_at": "2026-12-29T12:27:41Z",
+  "pushed_at": "2026-12-29T08:37:34Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 13,
+  "age_days": 14,
   "days_since_push": 0,
-  "health_score": 88,
+  "health_score": 89,
   "health_components": {
-    "popularity": 93.2,
+    "popularity": 93.4,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 69.0,
@@ -49,16 +49,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 4932,
+    "stars_gained": 4483,
     "days_span": 5,
-    "stars_per_day": 986.4,
-    "lifetime_stars_per_day": 3533.38,
+    "stars_per_day": 896.6,
+    "lifetime_stars_per_day": 3335.71,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "walidboulanouar/freefall",
-    "readme_chars": 60646,
+    "readme_chars": 61978,
     "capabilities": [
       "auto-failover",
       "model-routing",
@@ -74,7 +74,7 @@
     "capability_evidence": {
       "auto-failover": "uit and reopen Freefall, since macOS applies the permission only to a new launch.",
       "model-routing": "and in the app), and which models answer, then lists what to fix in plain words, with the exact System Settings page to open:",
-      "api-gateway": "",
+      "api-gateway": "openai/gpt-6.1-terra, or openai:gpt-6.1-terra with a direct OpenAI key).",
       "skills-plugins": "se assets at https://github.com/walidboulanouar/freefall/releases, the one-line installer from https://walidboulanouar.github.io/freefall (the install.sh command below) or freefall.run, and the other install commands in…",
       "agent-runtime": "ans steps on your real screen and shows where it would act, and clicks nothing.",
       "mcp-support": "Every action logs observation, transport, inference, dispatch, app response and feedback time to local JSONL.",
@@ -112,6 +112,7 @@
       "config_signals": [
         "environment variables",
         "API key configuration",
+        "config file",
         "config.json/yaml/toml",
         "sign-in required",
         "server/reverse-proxy setup"
@@ -156,12 +157,12 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.297
+      "external_link_ratio": 0.29
     },
     "highlights": [
       "MCP stays local. HTTP binds to 127.0.0.1 and requires a bearer token. Anyone with the token can use the same brain and see screen images. Share it only with trusted clients.",
-      "Any model. One vendor:model string picks the planner: OpenAI, Anthropic, Gemini, OpenRouter, Ollama, LM Studio, vLLM or any OpenAI-compatible server. Or your ChatGPT plan, with no API key,…",
       "Voice that stays on your Mac. --stt whisper-local (Settings > Voice > \"Voice stays on this Mac\") turns speech into text on a local Whisper server on 127.0.0.1; other hosts, redirects and pr…",
+      "Safe first-run model selection.",
       "MCP server. freefall mcp lets other agents (Claude Code, Codex, Cursor) watch the screen, start tasks and send commands through the same safety gate. See Use it from other agents."
     ],
     "summary_zh_native": "",
@@ -173,10 +174,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:07:01+00:00",
+  "fetched_at": "2026-12-29T12:33:02+00:00",
   "categories": [
     "agent-runtime",
-    "failover",
+    "gateways",
     "mobile"
   ],
   "primary_category": "mobile",

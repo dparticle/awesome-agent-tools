@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 28,
-  "days_since_push": 27,
+  "age_days": 29,
+  "days_since_push": 28,
   "health_score": 49,
   "health_components": {
     "popularity": 53.3,
@@ -54,7 +54,7 @@
     "stars_gained": 3,
     "days_span": 5,
     "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 16.5,
+    "lifetime_stars_per_day": 15.93,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -157,10 +157,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:11:32+00:00",
+  "fetched_at": "2026-12-29T12:34:20+00:00",
   "categories": [
-    "agent-runtime",
-    "billing"
+    "billing",
+    "gateways"
   ],
   "primary_category": "billing",
   "lifecycle": {

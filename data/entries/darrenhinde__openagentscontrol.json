@@ -6,7 +6,7 @@
   "url": "https://github.com/darrenhinde/OpenAgentsControl",
   "description": "AI agent framework for plan-first development workflows with approval-based execution. Multi-language support (TypeScript, Python, Go, Rust) with automatic testing, code review, and validation built for OpenCode",
   "homepage": "",
-  "stars": 5010,
+  "stars": 5011,
   "forks": 393,
   "open_issues": 69,
   "language": "TypeScript",
@@ -23,86 +23,103 @@
     "prompt-engineering"
   ],
   "created_at": "2025-08-14T21:44:01Z",
-  "updated_at": "2026-12-28T02:39:01Z",
+  "updated_at": "2026-12-29T11:12:39Z",
   "pushed_at": "2026-11-24T23:27:35Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 500,
-  "days_since_push": 33,
-  "health_score": 51,
+  "age_days": 501,
+  "days_since_push": 34,
+  "health_score": 60,
   "health_components": {
     "popularity": 74.0,
-    "momentum": 0.3,
+    "momentum": 0.5,
     "maintenance": 78.0,
-    "documentation": 44.0,
-    "accessibility": 64.0
+    "documentation": 72.0,
+    "accessibility": 100.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 10.02,
+    "stars_per_day": 0.6,
+    "lifetime_stars_per_day": 10.0,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "darrenhinde/OpenAgentsControl",
-    "readme_chars": 4489,
+    "readme_chars": 30172,
     "capabilities": [
-      "multi-agent-orchestration"
+      "multi-agent-orchestration",
+      "worktree-isolation",
+      "memory-context",
+      "cross-agent-support"
     ],
     "capability_evidence": {
-      "multi-agent-orchestration": ""
+      "multi-agent-orchestration": "",
+      "worktree-isolation": "engineer, code-reviewer, external-scout)",
+      "memory-context": "",
+      "cross-agent-support": "Mentions Claude Code, OpenCode"
     },
     "capability_hits": {
-      "multi-agent-orchestration": 1
+      "multi-agent-orchestration": 1,
+      "worktree-isolation": 1,
+      "memory-context": 1,
+      "cross-agent-support": 2
     },
     "friction": {
-      "level": "low",
-      "score": 36,
-      "out_of_the_box": false,
+      "level": "turnkey",
+      "score": 0,
+      "out_of_the_box": true,
       "non_programmer_friendly": false,
-      "easy_signals": [],
-      "hard_signals": [],
-      "config_signals": [
-        "server/reverse-proxy setup"
+      "easy_signals": [
+        "curl | sh installer",
+        "native installer / package"
       ],
-      "friendliness_signals": [],
+      "hard_signals": [],
+      "config_signals": [],
+      "friendliness_signals": [
+        "tutorial-style docs"
+      ],
       "platforms": [],
-      "note_en": "Easy. configure server/reverse-proxy setup",
-      "note_zh": "较易上手。需配置 server/reverse-proxy setup"
+      "note_en": "Turnkey. install via curl | sh installer, native installer / package; tutorial-style docs",
+      "note_zh": "开箱即用。可通过 curl | sh installer、native installer / package 安装；tutorial-style docs"
     },
-    "doc_score": 44,
+    "doc_score": 72,
     "doc_signals": [
       "contains code blocks",
+      "contains screenshots/diagrams",
       "has section headings",
       "has a quick-start section",
       "documents installation",
+      "documents configuration",
+      "has troubleshooting/FAQ",
       "has contribution guidance",
       "mentions licensing",
-      "documents changes",
-      "explains architecture"
+      "publishes a roadmap",
+      "explains architecture",
+      "long, detailed README"
     ],
     "agents": [
+      "Claude Code",
       "OpenCode"
     ],
-    "summary_en": "Welcome to the OpenAgents Control documentation!",
+    "summary_en": "AI agents that learn YOUR coding patterns and generate matching code every time.",
     "summary_zh": "",
-    "install_hint": "",
-    "source": "raw:HEAD/docs/README.md",
+    "install_hint": "curl -fsSL https://raw.githubusercontent.com/darrenhinde/OpenAgentsControl/main/install.sh | bash -s developer",
+    "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.337
+      "external_link_ratio": 0.663
     },
     "highlights": [
-      "Complete Guide - Detailed documentation and examples",
-      "ExternalScout subagent for fetching live library documentation (18+ libraries)",
-      "System Builder - Build complete AI systems tailored to your domain",
-      "OpenCode CLI Docs: https://opencode.ai/docs"
+      "80% of tasks use isolation context (minimal overhead)",
+      "External libraries - Integration guides (18+ libraries supported)",
+      "Cursor/Copilot: Quick prototypes, don't care about patterns",
+      "✅ 9 workflow skills + 6 user commands"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -113,11 +130,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:09:04+00:00",
+  "fetched_at": "2026-12-29T12:33:40+00:00",
   "categories": [
-    "desktop-ui"
+    "isolation-parallelism"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "isolation-parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

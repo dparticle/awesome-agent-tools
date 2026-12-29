@@ -24,12 +24,12 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 565,
-  "days_since_push": 0,
+  "age_days": 566,
+  "days_since_push": 1,
   "health_score": 51,
   "health_components": {
     "popularity": 55.1,
-    "momentum": 0.3,
+    "momentum": 0.2,
     "maintenance": 100.0,
     "documentation": 70.0,
     "accessibility": 34.0
@@ -37,8 +37,8 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 2,
-    "days_span": 6,
-    "stars_per_day": 0.33,
+    "days_span": 7,
+    "stars_per_day": 0.29,
     "lifetime_stars_per_day": 1.01,
     "basis": "history",
     "is_fast_riser": false
@@ -145,7 +145,7 @@
     "summary_en": "One proxy.",
     "summary_zh": "",
     "install_hint": "docker run -d \\",
-    "source": "raw:main/README.md",
+    "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
@@ -167,10 +167,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:10:46+00:00",
+  "fetched_at": "2026-12-29T12:34:13+00:00",
   "categories": [
     "agent-runtime",
-    "failover"
+    "failover",
+    "gateways"
   ],
   "primary_category": "failover",
   "lifecycle": {

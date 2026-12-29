@@ -12,19 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 19,863 |
-| Star velocity | 96.8/day (history basis, 5d span) |
-| Health score | 75/100 |
+| Stars | 19,901 |
+| Star velocity | 85.2/day (history basis, 5d span) |
+| Health score | 73/100 |
 | Documentation | 68/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🔻 Superseded |
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2026-08-13 |
-| Last push | 2026-10-01 (87 days ago) |
+| Last push | 2026-10-01 (88 days ago) |
 | Analyzed README | 17,747 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)** — Superseded by msitarzewski/agency-agents: covers 100% of capabilities (6/6).
+> ⚠️ **Superseded by [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** — Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (6/6).
 
 ## What it solves
 
@@ -82,7 +82,7 @@ Score **68/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 86.0 |
-| momentum | 80.7 |
+| momentum | 71.0 |
 | maintenance | 78.0 |
 | documentation | 68.0 |
 | accessibility | 44.0 |

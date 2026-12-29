@@ -24,14 +24,14 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 85,
-  "days_since_push": 69,
+  "age_days": 86,
+  "days_since_push": 70,
   "health_score": 45,
   "health_components": {
     "popularity": 59.9,
     "momentum": 0.2,
     "maintenance": 78.0,
-    "documentation": 58.0,
+    "documentation": 59.0,
     "accessibility": 25.0
   },
   "tier": "notable",
@@ -39,35 +39,38 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 11.58,
+    "lifetime_stars_per_day": 11.44,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "shx2005/codex-account-switcher",
-    "readme_chars": 12096,
+    "readme_chars": 6869,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
-      "model-routing",
+      "auto-failover",
       "billing-metering",
       "security-isolation",
+      "self-hosted",
       "gui-desktop"
     ],
     "capability_evidence": {
-      "multi-account-switching": "rary CODEXHOME; cancellation or failure leaves the current account unchanged.",
-      "quota-management": "ccount in a temporary directory while keeping your current login available.",
-      "model-routing": "matching and display, not signature verification or online validation.",
-      "billing-metering": "Profiles stay on your machine; the official Codex CLI handles authentication.",
+      "multi-account-switching": "",
+      "quota-management": "命名账号管理：保存 ChatGPT OAuth 或 OpenAI API key 登录，标记当前账号，默认脱敏邮箱。",
+      "auto-failover": "",
+      "billing-metering": "-json 仅输出筛选后的账号与额度字段，不包含 token、key 或完整凭据。",
       "security-isolation": "",
-      "gui-desktop": "file storage, run codex-account add main to sign in and save a profile."
+      "self-hosted": "实时额度查询：查看当前、指定或全部存档账号的窗口用量、剩余比例、重置时间和服务返回的 Credits。",
+      "gui-desktop": ""
     },
     "capability_hits": {
       "multi-account-switching": 2,
-      "quota-management": 1,
-      "model-routing": 1,
-      "billing-metering": 1,
+      "quota-management": 9,
+      "auto-failover": 1,
+      "billing-metering": 4,
       "security-isolation": 1,
+      "self-hosted": 1,
       "gui-desktop": 1
     },
     "friction": {
@@ -89,13 +92,12 @@
       "platforms": [
         "macOS",
         "Windows",
-        "Linux",
-        "Web"
+        "Linux"
       ],
       "note_en": "Involved setup. needs git clone (build from source); configure API key configuration, config.json/yaml/toml",
       "note_zh": "配置较重。需要 git clone (build from source)；需配置 API key configuration、config.json/yaml/toml"
     },
-    "doc_score": 58,
+    "doc_score": 59,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -105,26 +107,27 @@
       "documents configuration",
       "has contribution guidance",
       "mentions licensing",
+      "has a table of contents",
       "has a Chinese translation"
     ],
     "agents": [
       "Codex"
     ],
-    "summary_en": "Tired of switching back and forth between multiple Codex accounts?",
+    "summary_en": "你是否厌倦了 Codex 多个账号之间来回切换？",
     "summary_zh": "",
     "install_hint": "pipx install 'git+https://github.com/shx2005/codex-account-switcher.git@v0.3.0'",
-    "source": "raw:HEAD/README.en.md",
+    "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.661
+      "external_link_ratio": 1.165
     },
     "highlights": [
-      "Small local tool: macOS/Linux, Python 3.11+, no third-party Python runtime dependencies, directory mode 700, and credential file mode 600.",
-      "Official login: browser authentication, device codes, API key input, and token refresh are handled by your installed official codex CLI.",
-      "Named profiles: save ChatGPT OAuth or OpenAI API key logins, mark the active account, and mask email addresses.",
-      "Scriptable: JSON, per-account timeouts, meaningful exit codes, and batch checks that continue after individual failures."
+      "轻量本地运行：macOS/Linux、Python 3.11+，运行时无第三方 Python 依赖；凭据目录 700、文件 600。",
+      "官方登录流程：浏览器授权、设备码、API key 输入和 token 续期由本机官方 codex 处理。",
+      "支持脚本调用：JSON 输出、每账号超时、明确退出码；批量查询失败后继续处理其余账号。",
+      "切换保留备份：同步较新凭据、原子替换当前登录、保留切换前副本，自动备份未命名的当前账号。"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -135,79 +138,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:10:03+00:00",
+  "fetched_at": "2026-12-29T12:34:02+00:00",
   "categories": [
     "billing",
-    "billing-2",
     "failover"
   ],
   "primary_category": "billing",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by WhiteBr1ck/agy-powertools: covers 100% of capabilities (6/6).",
-    "note_zh": "已被 WhiteBr1ck/agy-powertools 取代：covers 100% of capabilities (6/6)。",
-    "superseded_by": "WhiteBr1ck/agy-powertools",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "shx2005/codex-account-switcher",
-      "challenger": "whitebr1ck/agy-powertools",
-      "incumbent_name": "shx2005/codex-account-switcher",
-      "challenger_name": "WhiteBr1ck/agy-powertools",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "billing-metering",
-        "gui-desktop",
-        "model-routing",
-        "multi-account-switching",
-        "quota-management",
-        "security-isolation"
-      ],
-      "star_ratio": 7.62,
-      "momentum_ratio": 232.0,
-      "setup_delta": -37,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (6/6)",
-        "7.62x the stars (7,498 vs 984)",
-        "232.00x the star velocity (46.4/day vs 0.2/day)",
-        "no harder to set up (38 vs 75 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "billing-metering",
-          "gui-desktop",
-          "model-routing",
-          "multi-account-switching",
-          "quota-management",
-          "security-isolation"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "auto-failover",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "model-routing",
-          "multi-account-switching",
-          "multi-agent-orchestration",
-          "notifications",
-          "quota-distribution",
-          "quota-management",
-          "remote-control",
-          "security-isolation",
-          "usage-analytics",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 45,
-        "challenger_health": 69,
-        "incumbent_setup_score": 75,
-        "challenger_setup_score": 38
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

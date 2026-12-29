@@ -6,9 +6,9 @@
   "url": "https://github.com/getpaseo/paseo",
   "description": "Orchestrate multiple coding agents from desktop and mobile",
   "homepage": "https://paseo.sh",
-  "stars": 29101,
-  "forks": 3653,
-  "open_issues": 2132,
+  "stars": 29175,
+  "forks": 3669,
+  "open_issues": 2156,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -29,27 +29,27 @@
     "windows"
   ],
   "created_at": "2025-10-13T12:27:02Z",
-  "updated_at": "2026-12-28T12:59:28Z",
-  "pushed_at": "2026-12-28T13:02:25Z",
+  "updated_at": "2026-12-29T12:08:15Z",
+  "pushed_at": "2026-12-29T12:32:54Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 441,
+  "age_days": 442,
   "days_since_push": 0,
   "health_score": 79,
   "health_components": {
     "popularity": 89.3,
-    "momentum": 64.7,
+    "momentum": 64.8,
     "maintenance": 100.0,
     "documentation": 52.0,
     "accessibility": 84.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 388,
+    "stars_gained": 389,
     "days_span": 5,
-    "stars_per_day": 77.6,
-    "lifetime_stars_per_day": 65.99,
+    "stars_per_day": 77.8,
+    "lifetime_stars_per_day": 66.01,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -150,7 +150,7 @@
     "summary_en": "Run many coding agents at once, on any machine.",
     "summary_zh": "",
     "install_hint": "npm install -g @getpaseo/cli",
-    "source": "raw:main/README.md",
+    "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 1,
@@ -165,16 +165,21 @@
       "Native mobile apps: Start agents, use terminals, review changes, and merge from iOS or Android, wherever you are.",
       "Orchestration: An agent in Paseo can create worktrees, start other agents, and send them messages, across providers."
     ],
-    "summary_zh_native": "",
-    "highlights_zh": [],
-    "chinese_readme": ""
+    "summary_zh_native": "在你自己的机器上并行运行 agents。无论在手机上还是桌前，都能推进交付。",
+    "highlights_zh": [
+      "跨设备： 支持 iOS、Android、桌面端、Web 和 CLI。",
+      "多提供商： 通过同一个界面使用 Claude Code、Codex、Copilot、OpenCode 和 Pi。",
+      "packages/cli：用于 daemon 和 agent 工作流的 paseo CLI",
+      "/paseo-handoff — 在 agents 之间交接工作。"
+    ],
+    "chinese_readme": "README.zh-CN.md"
   },
   "discovery": {
     "source": "seed",
     "seed_reason": "Orchestrate several coding agents from desktop and mobile; easier on-ramp than Orca.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-28T13:06:48+00:00",
+  "fetched_at": "2026-12-29T12:32:57+00:00",
   "categories": [
     "agent-runtime",
     "desktop-ui",

@@ -6,9 +6,9 @@
   "url": "https://github.com/cathrynlavery/diagram-design",
   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
   "homepage": "https://diagramdesign.dev",
-  "stars": 84432,
-  "forks": 5708,
-  "open_issues": 39,
+  "stars": 84643,
+  "forks": 5721,
+  "open_issues": 33,
   "language": "HTML",
   "license": "MIT",
   "topics": [
@@ -22,16 +22,16 @@
     "svg"
   ],
   "created_at": "2026-04-16T18:01:16Z",
-  "updated_at": "2026-12-28T12:53:27Z",
-  "pushed_at": "2026-12-26T19:29:46Z",
+  "updated_at": "2026-12-29T12:25:51Z",
+  "pushed_at": "2026-12-28T19:39:37Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 255,
-  "days_since_push": 1,
+  "age_days": 256,
+  "days_since_push": 0,
   "health_score": 93,
   "health_components": {
-    "popularity": 98.5,
+    "popularity": 98.6,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 73.0,
@@ -39,16 +39,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 716,
+    "stars_gained": 772,
     "days_span": 5,
-    "stars_per_day": 143.2,
-    "lifetime_stars_per_day": 331.11,
+    "stars_per_day": 154.4,
+    "lifetime_stars_per_day": 330.64,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "cathrynlavery/diagram-design",
-    "readme_chars": 68022,
+    "readme_chars": 68576,
     "capabilities": [
       "parallel-execution",
       "billing-metering",
@@ -141,7 +141,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.279
+      "external_link_ratio": 0.277
     },
     "highlights": [
       "python3 skills/diagram-design/scripts/verify_geometry.py reports 0 findings.",
@@ -157,11 +157,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:08:32+00:00",
+  "fetched_at": "2026-12-29T12:33:26+00:00",
   "categories": [
-    "billing-2"
+    "sessions-2"
   ],
-  "primary_category": "billing-2",
+  "primary_category": "sessions-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

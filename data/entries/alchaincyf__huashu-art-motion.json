@@ -6,8 +6,8 @@
   "url": "https://github.com/alchaincyf/huashu-art-motion",
   "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
   "homepage": "https://www.huasheng.ai/skills/huashu-art-motion/",
-  "stars": 9226,
-  "forks": 899,
+  "stars": 9264,
+  "forks": 903,
   "open_issues": 2,
   "language": "JavaScript",
   "license": "MIT",
@@ -26,27 +26,27 @@
     "video"
   ],
   "created_at": "2026-10-06T04:49:37Z",
-  "updated_at": "2026-12-28T11:38:13Z",
+  "updated_at": "2026-12-29T11:50:38Z",
   "pushed_at": "2026-12-27T09:20:34Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 83,
-  "days_since_push": 1,
+  "age_days": 84,
+  "days_since_push": 2,
   "health_score": 73,
   "health_components": {
     "popularity": 79.3,
-    "momentum": 36.2,
+    "momentum": 37.8,
     "maintenance": 100.0,
     "documentation": 64.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 217,
+    "stars_gained": 227,
     "days_span": 5,
-    "stars_per_day": 43.4,
-    "lifetime_stars_per_day": 111.16,
+    "stars_per_day": 45.4,
+    "lifetime_stars_per_day": 110.29,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -137,72 +137,16 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:07:49+00:00",
+  "fetched_at": "2026-12-29T12:33:09+00:00",
   "categories": [
     "desktop-ui"
   ],
   "primary_category": "desktop-ui",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by sickn33/agentic-awesome-skills: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 sickn33/agentic-awesome-skills 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "sickn33/agentic-awesome-skills",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "alchaincyf/huashu-art-motion",
-      "challenger": "sickn33/agentic-awesome-skills",
-      "incumbent_name": "alchaincyf/huashu-art-motion",
-      "challenger_name": "sickn33/agentic-awesome-skills",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "cross-agent-support",
-        "mcp-support",
-        "skills-plugins"
-      ],
-      "star_ratio": 6.03,
-      "momentum_ratio": 5.272,
-      "setup_delta": 7,
-      "dominance": 0.965,
-      "reasons": [
-        "covers 100% of capabilities (4/4)",
-        "6.03x the stars (55,637 vs 9,226)",
-        "5.27x the star velocity (228.8/day vs 43.4/day)",
-        "slightly heavier setup (+7 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "cross-agent-support",
-          "mcp-support",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "team-collaboration",
-          "usage-analytics"
-        ],
-        "incumbent_health": 73,
-        "challenger_health": 93,
-        "incumbent_setup_score": 16,
-        "challenger_setup_score": 23
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

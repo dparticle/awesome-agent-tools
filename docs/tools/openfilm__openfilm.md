@@ -12,27 +12,33 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 11,504 |
-| Star velocity | 73.6/day (history basis, 5d span) |
-| Health score | 77/100 |
+| Stars | 11,856 |
+| Star velocity | 129.6/day (history basis, 5d span) |
+| Health score | 86/100 |
 | Documentation | 47/100 |
-| Tier | ✅ Recommended |
+| Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-10-04 |
-| Last push | 2026-12-28 (0 days ago) |
-| Analyzed README | 8,117 chars from `raw:master/README.md` |
+| Last push | 2026-12-29 (0 days ago) |
+| Analyzed README | 9,105 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Skills & plugins
 
-> d ffmpeg), then ask for a film:
+> t opens projects, reads the
 
 ### Agent runtime
 
+### MCP support
+
+> e is nothing to install: Settings → MCP has the sentence to send your agent,
+
 ### GUI / desktop app
+
+> Code or Codex if you already use them.
 
 ### Cross-agent support
 
@@ -66,8 +72,8 @@ Score **47/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 81.2 |
-| momentum | 61.3 |
+| popularity | 81.5 |
+| momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 47.0 |
 | accessibility | 100.0 |

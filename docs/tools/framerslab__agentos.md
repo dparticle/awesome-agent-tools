@@ -21,10 +21,10 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2025-10-28 |
-| Last push | 2026-12-28 (0 days ago) |
+| Last push | 2026-12-29 (0 days ago) |
 | Analyzed README | 29,408 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [future-agi/omega](https://github.com/future-agi/omega)** — Superseded by future-agi/omega: covers 100% of capabilities (5/5).
+> ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (5/5).
 
 ## What it solves
 

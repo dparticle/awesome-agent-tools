@@ -7,8 +7,8 @@
   "description": "route Claude Code requests through multiple upstream providers (OpenCode Go, OpenCode Zen, and AWS Bedrock) with automatic model selection and format transformation.",
   "homepage": "https://deepwiki.com/routatic/proxy/1-overview",
   "stars": 983,
-  "forks": 134,
-  "open_issues": 21,
+  "forks": 135,
+  "open_issues": 22,
   "language": "Go",
   "license": "AGPL-3.0",
   "topics": [
@@ -27,8 +27,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 255,
-  "days_since_push": 10,
+  "age_days": 256,
+  "days_since_push": 11,
   "health_score": 54,
   "health_components": {
     "popularity": 59.9,
@@ -40,9 +40,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 30,
+    "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 3.85,
+    "lifetime_stars_per_day": 3.84,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -118,7 +118,7 @@
     "summary_en": "route Claude Code requests through multiple upstream providers (OpenCode Go, OpenCode Zen, and AWS Bedrock) with automatic model selection and format transformation.",
     "summary_zh": "",
     "install_hint": "brew tap routatic/tap && brew install routatic-proxy",
-    "source": "raw:main/README.md",
+    "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
@@ -140,8 +140,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:10:07+00:00",
+  "fetched_at": "2026-12-29T12:34:02+00:00",
   "categories": [
+    "agent-runtime",
     "failover",
     "providers"
   ],

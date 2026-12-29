@@ -13,18 +13,16 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 350 |
-| Star velocity | 1.0/day (history basis, 5d span) |
+| Star velocity | 0.6/day (history basis, 5d span) |
 | Health score | 53/100 |
 | Documentation | 62/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-05-29 |
 | Last push | 2026-12-23 (5 days ago) |
 | Analyzed README | 27,498 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [GoogleCloudPlatform/knowledge-compiler](https://github.com/GoogleCloudPlatform/knowledge-compiler)** — Superseded by GoogleCloudPlatform/knowledge-compiler: covers 100% of capabilities (6/6).
 
 ## What it solves
 
@@ -88,7 +86,7 @@ Score **62/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 50.9 |
-| momentum | 0.8 |
+| momentum | 0.5 |
 | maintenance | 100.0 |
 | documentation | 62.0 |
 | accessibility | 70.0 |

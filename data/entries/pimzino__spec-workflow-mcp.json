@@ -6,34 +6,34 @@
   "url": "https://github.com/Pimzino/spec-workflow-mcp",
   "description": "A Model Context Protocol (MCP) server that provides structured spec-driven development workflow tools for AI-assisted software development, featuring a real-time web dashboard and VSCode extension for monitoring and managing your project's progress directly in your development environment.",
   "homepage": "",
-  "stars": 4303,
+  "stars": 4302,
   "forks": 357,
   "open_issues": 10,
   "language": "TypeScript",
   "license": "GPL-3.0",
   "topics": [],
   "created_at": "2025-08-07T13:18:06Z",
-  "updated_at": "2026-12-28T04:16:51Z",
+  "updated_at": "2026-12-29T12:10:22Z",
   "pushed_at": "2026-07-03T19:19:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 507,
-  "days_since_push": 177,
+  "age_days": 508,
+  "days_since_push": 178,
   "health_score": 45,
   "health_components": {
     "popularity": 72.7,
-    "momentum": 0.2,
+    "momentum": 0.0,
     "maintenance": 55.0,
     "documentation": 58.0,
     "accessibility": 36.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
-    "days_span": 5,
-    "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 8.49,
+    "stars_gained": 0,
+    "days_span": 6,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 8.47,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -128,21 +128,25 @@
       "Task Progress Tracking - Visual progress bars and detailed status",
       "Real-Time Web Dashboard - Monitor specs, tasks, and progress with live updates"
     ],
-    "summary_zh_native": "",
-    "highlights_zh": [],
-    "chinese_readme": ""
+    "summary_zh_native": "一个 Model Context Protocol (MCP) 服务器，用于结构化的规格驱动开发，配备实时仪表板和 VSCode 扩展。",
+    "highlights_zh": [
+      "VSCode 扩展 - 为 VSCode 用户提供集成侧边栏仪表板",
+      "实时 Web 仪表板 - 通过实时更新监控规格、任务和进度",
+      "实现日志 - 所有任务实现的可搜索日志，包含代码统计",
+      "结构化开发工作流 - 顺序规格创建（需求 → 设计 → 任务）"
+    ],
+    "chinese_readme": "README.zh.md"
   },
   "discovery": {
     "source": "search",
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:09:05+00:00",
+  "fetched_at": "2026-12-29T12:33:40+00:00",
   "categories": [
-    "parallelism",
-    "sessions"
+    "gateways"
   ],
-  "primary_category": "sessions",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (6/6).",
@@ -166,14 +170,14 @@
         "security-isolation",
         "worktree-isolation"
       ],
-      "star_ratio": 76.865,
-      "momentum_ratio": 3594.0,
+      "star_ratio": 77.038,
+      "momentum_ratio": 15020.0,
       "setup_delta": -7,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "76.86x the stars (330,749 vs 4,303)",
-        "3594.00x the star velocity (718.8/day vs 0.2/day)",
+        "77.04x the stars (331,417 vs 4,302)",
+        "15020.00x the star velocity (751.0/day vs 0.0/day)",
         "no harder to set up (57 vs 64 friction)"
       ],
       "reasons_zh": [],

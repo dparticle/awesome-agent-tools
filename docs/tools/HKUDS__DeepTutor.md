@@ -2,7 +2,7 @@
 
 # HKUDS/DeepTutor
 
-> 2026-10-28 🚀 DeepTutor v1.7.0 is here!
+> DeepTutor is an agent-native learning workspace where tutoring, research, and practice share one context.
 
 [Repository](https://github.com/HKUDS/DeepTutor) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,83 +12,69 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 69,624 |
-| Star velocity | 150.6/day (history basis, 5d span) |
-| Health score | 89/100 |
-| Documentation | 81/100 |
+| Stars | 69,821 |
+| Star velocity | 163.6/day (history basis, 5d span) |
+| Health score | 88/100 |
+| Documentation | 76/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2025-12-28 |
-| Last push | 2026-12-28 (0 days ago) |
-| Analyzed README | 97,088 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-29 (0 days ago) |
+| Analyzed README | 42,668 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-account switching
 
-> v1.5.8 — Memory: a real heap ceiling for the dev server, source installs serve a production build, bounded LLM client and index caches, and a keep-alive fix for stray 500s.
+> 02 v1.5.8 — Memory: a real heap ceiling for the dev server, source installs serve a production build, bounded LLM client and index caches, and a keep-alive fix for stray 500s.
 
 ### Automatic failover
 
-> new speech, media, search, and parsing providers.
+> bute EduHub skills by pull request, and use new speech, media, search, and parsing providers.
 
 ### Multi-agent orchestration
 
-> ld versioned libraries with LlamaIndex, PageIndex, GraphRAG, or LightRAG, connect external knowledge sources, and learn beside documents, video, and audio with source-linked citations.
-
-### Workspace isolation
-
-> icy, adds an adaptive profile, and supports revocable device credentials with expiry and daily limits; authorized guardians can view reports, approve materials, and reset credentials.
-
 ### Model / provider routing
 
-> Docker CORS recovery, DISABLESSLVERIFY across SDK providers, safer code-block citations, and optional Matrix E2EE add-on.
+> e Docker CORS recovery, DISABLESSLVERIFY across SDK providers, safer code-block citations, and optional Matrix E2EE add-on.
 
 ### Billing & metering
 
-> engine, visible truncation, and unfiltered provider choices.
-
-### Usage analytics
-
-> Its searchable navigator links to independent pages: Personal covers Workspaces, Data migration, Appearance, and Usage statistics; Learning & conversation covers starting points, attachments, Video Learning, learner and…
+> g engine, visible truncation, and unfiltered provider choices.
 
 ### Session persistence
 
-> arer streaming conversations, persistent usage accounting, and recoverable archives with explicit permanent deletion.
+> learer streaming conversations, persistent usage accounting, and recoverable archives with explicit permanent deletion.
 
 ### Memory & context
 
-> inese, and book creation no longer times out.
+> Chinese, and book creation no longer times out.
 
 ### Skills & plugins
 
-> "a chat that has a personality and a phone number." Its SOUL.md, model selection, tool policy, and library remain editable after creation.
+> o any registry that speaks the format becomes a source for your library.
 
 ### Agent runtime
 
-> EduHub to browse the catalog and download a skill straight into your library.
+> and ideas behind DeepTutor.
 
 ### MCP support
 
-> and home starter suggestions drawn from memory.
+> -12-29 v1.8.0 — Focused layout with top tabs, rebuilt Quick setup & Model configuration, more image/video/voice/search providers, context limits & compaction, interactive HTML pages & EduHub in chat, MCP & Zotero KBs, Q…
 
 ### Security & isolation
 
-> x-only RAG, and a unified Settings + Capabilities surface.
+> dex-only RAG, and a unified Settings + Capabilities surface.
 
 ### Self-hostable
 
-> **LlamaIndex** (the default, hybrid vector + BM25 with optional cross-encoder reranking and exact-flat or HNSW FAISS indexes), **PageIndex** (reasoning retrieval with page-level citations, hosted or self-hosted OSS), **…
+> Partners Persistent companions in your IM apps
 
 ### Team collaboration
 
-> y short JWE ticket in a POST body, consumes the ticket once, and receives the normal HttpOnly session cookie.
-
-### GUI / desktop app
-
-> d drag **Open DeepTutor** into **Applications**.
+> In multi-user deployments, browser imports land in the authenticated caller's skill layer, while CLI and admin-console installs target the owner/admin workspace; admin skills stay hidden and read-only for ordinary
 
 ### Cross-agent support
 
@@ -96,32 +82,31 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 57/100)
+- **Difficulty:** 🔴 Involved (friction score 61/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `docker run --rm --name deeptutor \`
 
-**Signals that make it easy:** pip install, native installer / package
+**Signals that make it easy:** pip install
 
 **Signals that add work:** docker run, git clone (build from source), pip install -r requirements
 
-**Configuration required:** environment variables, API key configuration, OAuth login flow, sign-in required, database migration, server/reverse-proxy setup
+**Configuration required:** environment variables, OAuth login flow, sign-in required
 
-*Some setup. install via pip install, native installer / package; needs docker run, git clone (build from source); configure environment variables, API key configuration; one-click setup*
+*Involved setup. install via pip install; needs docker run, git clone (build from source); configure environment variables, OAuth login flow*
 
 ## Documentation quality
 
-Score **81/100**, based on these detected signals:
+Score **76/100**, based on these detected signals:
 
 - contains code blocks
-- contains screenshots/diagrams
 - has section headings
+- has a quick-start section
 - documents installation
 - documents configuration
 - has troubleshooting/FAQ
 - has contribution guidance
 - mentions licensing
-- links to dedicated docs
 - has a Chinese translation
 - documents changes
 - publishes a roadmap
@@ -136,8 +121,8 @@ Score **81/100**, based on these detected signals:
 | popularity | 96.9 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 81.0 |
-| accessibility | 43.0 |
+| documentation | 76.0 |
+| accessibility | 39.0 |
 
 ---
 

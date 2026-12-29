@@ -6,9 +6,9 @@
   "url": "https://github.com/QuantumNous/new-api",
   "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
   "homepage": "https://www.newapi.ai",
-  "stars": 54323,
-  "forks": 13294,
-  "open_issues": 1292,
+  "stars": 54392,
+  "forks": 13313,
+  "open_issues": 1300,
   "language": "Go",
   "license": "AGPL-3.0",
   "topics": [
@@ -25,27 +25,27 @@
     "self-hosted"
   ],
   "created_at": "2023-11-10T19:33:36Z",
-  "updated_at": "2026-12-28T12:38:18Z",
-  "pushed_at": "2026-12-28T12:50:59Z",
+  "updated_at": "2026-12-29T12:19:29Z",
+  "pushed_at": "2026-12-28T13:56:18Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1143,
+  "age_days": 1144,
   "days_since_push": 0,
   "health_score": 69,
   "health_components": {
     "popularity": 94.7,
-    "momentum": 42.0,
+    "momentum": 41.8,
     "maintenance": 100.0,
     "documentation": 75.0,
     "accessibility": 0.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 252,
+    "stars_gained": 251,
     "days_span": 5,
-    "stars_per_day": 50.4,
-    "lifetime_stars_per_day": 47.53,
+    "stars_per_day": 50.2,
+    "lifetime_stars_per_day": 47.55,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -147,12 +147,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:08:39+00:00",
+  "fetched_at": "2026-12-29T12:33:29+00:00",
   "categories": [
     "agent-runtime",
-    "sessions"
+    "gateways"
   ],
-  "primary_category": "sessions",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (7/7).",
@@ -177,14 +177,14 @@
         "skills-plugins",
         "usage-analytics"
       ],
-      "star_ratio": 1.789,
-      "momentum_ratio": 5.464,
+      "star_ratio": 1.793,
+      "momentum_ratio": 6.08,
       "setup_delta": -68,
-      "dominance": 0.882,
+      "dominance": 0.883,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "1.79x the stars (97,177 vs 54,323)",
-        "5.46x the star velocity (275.4/day vs 50.4/day)",
+        "1.79x the stars (97,552 vs 54,392)",
+        "6.08x the star velocity (305.2/day vs 50.2/day)",
         "no harder to set up (32 vs 100 friction)"
       ],
       "reasons_zh": [],

@@ -21,27 +21,27 @@
     "openclaw-skills"
   ],
   "created_at": "2026-01-31T10:11:52Z",
-  "updated_at": "2026-12-23T14:38:50Z",
+  "updated_at": "2026-12-29T03:25:06Z",
   "pushed_at": "2026-10-22T12:32:45Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 331,
-  "days_since_push": 67,
-  "health_score": 45,
+  "age_days": 332,
+  "days_since_push": 68,
+  "health_score": 44,
   "health_components": {
     "popularity": 58.1,
-    "momentum": 0.2,
+    "momentum": 0.0,
     "maintenance": 78.0,
     "documentation": 27.0,
     "accessibility": 69.0
   },
-  "tier": "notable",
+  "tier": "watchlist",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 0,
     "days_span": 5,
-    "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 2.44,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 2.43,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -114,7 +114,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:10:16+00:00",
+  "fetched_at": "2026-12-29T12:34:05+00:00",
   "categories": [
     "desktop-ui"
   ],

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,005 |
-| Star velocity | 3.0/day (history basis, 5d span) |
+| Stars | 1,010 |
+| Star velocity | 2.8/day (history basis, 5d span) |
 | Health score | 52/100 |
 | Documentation | 39/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Rust |
 | Created | 2026-01-14 |
-| Last push | 2026-12-24 (3 days ago) |
+| Last push | 2026-12-29 (0 days ago) |
 | Analyzed README | 23,472 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [jlcodes99/cockpit-tools](https://github.com/jlcodes99/cockpit-tools)** — Superseded by jlcodes99/cockpit-tools: covers 100% of capabilities (6/6).
@@ -80,8 +80,8 @@ Score **39/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 60.0 |
-| momentum | 2.5 |
+| popularity | 60.1 |
+| momentum | 2.3 |
 | maintenance | 100.0 |
 | documentation | 39.0 |
 | accessibility | 72.0 |

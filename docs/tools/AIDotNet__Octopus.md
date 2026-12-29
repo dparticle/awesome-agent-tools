@@ -2,7 +2,7 @@
 
 # AIDotNet/Octopus
 
-> Open-Source Agentic Development Environment (ADE) & Native AI Coding Workbench
+> Source-Available Agentic Development Environment (ADE) & Native AI Coding Workbench
 
 [Repository](https://github.com/AIDotNet/Octopus) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 330 |
-| Star velocity | 7.2/day (lifetime basis, 46d span) |
-| Health score | 56/100 |
+| Stars | 337 |
+| Star velocity | 7.2/day (lifetime basis, 47d span) |
+| Health score | 57/100 |
 | Documentation | 73/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
-| License | MIT |
+| License | NOASSERTION |
 | Language | C# |
 | Created | 2026-11-12 |
-| Last push | 2026-12-28 (0 days ago) |
-| Analyzed README | 34,789 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-29 (0 days ago) |
+| Analyzed README | 34,863 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -42,11 +42,11 @@
 
 ### Parallel execution
 
-> Octopus is an open-source, cross-platform ADE (Agentic Development Environment) built for orchestrating multiple AI coding agents in parallel — with 64 built-in agents, seamless ACP Visual GUI ⇄ PTY Terminal switching (…
+> Octopus is a source-available, cross-platform ADE (Agentic Development Environment) built for orchestrating multiple AI coding agents in parallel — with 64 built-in agents, seamless ACP Visual GUI ⇄ PTY Terminal switchi…
 
 ### Workspace isolation
 
-> Source Agentic Development Environment (ADE) & Native AI Coding Workbench
+> ilable Agentic Development Environment (ADE) & Native AI Coding Workbench
 
 ### Model / provider routing
 
@@ -74,7 +74,7 @@
 
 ### GUI / desktop app
 
-> Octopus is an open-source, cross-platform ADE (Agentic Development Environment) built for orchestrating multiple AI coding agents in parallel — with 64 built-in agents, seamless ACP Visual GUI ⇄ PTY Terminal switching (…
+> Octopus is a source-available, cross-platform ADE (Agentic Development Environment) built for orchestrating multiple AI coding agents in parallel — with 64 built-in agents, seamless ACP Visual GUI ⇄ PTY Terminal switchi…
 
 ### Notifications
 
@@ -119,7 +119,7 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 50.4 |
+| popularity | 50.6 |
 | momentum | 6.0 |
 | maintenance | 100.0 |
 | documentation | 73.0 |

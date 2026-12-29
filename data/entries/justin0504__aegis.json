@@ -29,23 +29,23 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 299,
-  "days_since_push": 58,
+  "age_days": 300,
+  "days_since_push": 59,
   "health_score": 47,
   "health_components": {
     "popularity": 54.0,
-    "momentum": 1.4,
+    "momentum": 0.0,
     "maintenance": 78.0,
     "documentation": 59.0,
     "accessibility": 56.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 499,
-    "days_span": 299,
-    "stars_per_day": 1.67,
-    "lifetime_stars_per_day": 1.67,
-    "basis": "lifetime",
+    "stars_gained": 0,
+    "days_span": 5,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 1.66,
+    "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
@@ -139,7 +139,7 @@
     "summary_en": "Every tool call.",
     "summary_zh": "",
     "install_hint": "curl -fsSL https://aegistraces.com/install | sh",
-    "source": "contents-api",
+    "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
@@ -161,11 +161,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:11:19+00:00",
+  "fetched_at": "2026-12-29T12:34:18+00:00",
   "categories": [
-    "agent-runtime",
-    "billing-2",
-    "security"
+    "gateways",
+    "security",
+    "sessions-2"
   ],
   "primary_category": "security",
   "lifecycle": {

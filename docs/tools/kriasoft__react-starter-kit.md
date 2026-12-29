@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 23,751 |
-| Star velocity | 0.2/day (history basis, 5d span) |
+| Stars | 23,754 |
+| Star velocity | 0.8/day (history basis, 5d span) |
 | Health score | 56/100 |
-| Documentation | 54/100 |
+| Documentation | 55/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2014-04-16 |
-| Last push | 2026-12-28 (0 days ago) |
-| Analyzed README | 14,743 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-29 (0 days ago) |
+| Analyzed README | 15,155 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -70,7 +70,7 @@
 
 ## Documentation quality
 
-Score **54/100**, based on these detected signals:
+Score **55/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -87,9 +87,9 @@ Score **54/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 87.5 |
-| momentum | 0.2 |
+| momentum | 0.7 |
 | maintenance | 100.0 |
-| documentation | 54.0 |
+| documentation | 55.0 |
 | accessibility | 25.0 |
 
 ---

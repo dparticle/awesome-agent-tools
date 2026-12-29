@@ -7,8 +7,8 @@
   "description": "✨ The open-source multi-agent platform. Every agent gets its own computer, desktop, network, and long-term memory.  You can bring your own key, or host your coding agent like Claude Code, Codex and so on.",
   "homepage": "https://memoh.ai",
   "stars": 2863,
-  "forks": 276,
-  "open_issues": 71,
+  "forks": 277,
+  "open_issues": 75,
   "language": "Go",
   "license": "AGPL-3.0",
   "topics": [
@@ -20,11 +20,11 @@
   ],
   "created_at": "2026-01-12T09:27:39Z",
   "updated_at": "2026-12-28T02:39:19Z",
-  "pushed_at": "2026-12-28T09:07:56Z",
+  "pushed_at": "2026-12-29T12:20:29Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 350,
+  "age_days": 351,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
@@ -39,7 +39,7 @@
     "stars_gained": 6,
     "days_span": 5,
     "stars_per_day": 1.2,
-    "lifetime_stars_per_day": 8.18,
+    "lifetime_stars_per_day": 8.16,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -122,7 +122,7 @@
     "summary_en": "Desktop, browser, network, and long-term memory — always on, even when your laptop is closed.",
     "summary_zh": "",
     "install_hint": "curl -fsSL https://memoh.sh | sh",
-    "source": "raw:main/README.md",
+    "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 1,
@@ -149,13 +149,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-28T13:09:21+00:00",
+  "fetched_at": "2026-12-29T12:33:44+00:00",
   "categories": [
+    "gateways",
     "isolation-parallelism",
-    "parallelism",
     "sessions"
   ],
-  "primary_category": "sessions",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "active",
     "note_en": "",
