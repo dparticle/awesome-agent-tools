@@ -12,11 +12,11 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 8,116 |
-| Star velocity | 28.6/day (history basis, 5d span) |
-| Health score | 62/100 |
+| Stars | 8,136 |
+| Star velocity | 26.2/day (history basis, 5d span) |
+| Health score | 61/100 |
 | Documentation | 38/100 |
-| Tier | ✅ Recommended |
+| Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | JavaScript |
@@ -63,7 +63,7 @@ Score **38/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 78.2 |
-| momentum | 23.8 |
+| momentum | 21.8 |
 | maintenance | 100.0 |
 | documentation | 38.0 |
 | accessibility | 69.0 |

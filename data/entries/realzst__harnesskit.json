@@ -27,8 +27,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 276,
-  "days_since_push": 0,
+  "age_days": 277,
+  "days_since_push": 1,
   "health_score": 56,
   "health_components": {
     "popularity": 54.6,
@@ -155,13 +155,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:34:15+00:00",
+  "fetched_at": "2026-12-30T11:55:44+00:00",
   "categories": [
     "agent-runtime",
-    "desktop-ui-2",
-    "isolation-parallelism"
+    "desktop-ui"
   ],
-  "primary_category": "desktop-ui-2",
+  "primary_category": "agent-runtime",
   "lifecycle": {
     "state": "active",
     "note_en": "",

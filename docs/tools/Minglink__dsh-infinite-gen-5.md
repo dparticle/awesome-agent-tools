@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,441 |
-| Star velocity | 21.2/day (history basis, 5d span) |
+| Stars | 5,460 |
+| Star velocity | 20.4/day (history basis, 5d span) |
 | Health score | 68/100 |
 | Documentation | 67/100 |
 | Tier | ✅ Recommended |
@@ -22,7 +22,7 @@
 | Language | JavaScript |
 | Created | 2026-08-15 |
 | Last push | 2026-12-29 (0 days ago) |
-| Analyzed README | 37,182 chars from `raw:HEAD/README.md` |
+| Analyzed README | 38,772 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -40,13 +40,17 @@
 
 ### API gateway / proxy
 
-> /汇编联动（Split ASM）、ImHex 风格多进制字节检视器、节段熵光谱条（Entropy Ribbon）与 Unpack Studio 交互面板
+> 栏伪代码/汇编联动（Split ASM）、ImHex 风格多进制字节检视器、节段熵光谱条（Entropy Ribbon）与 Unpack Studio 交互面板
 
 ### Quota sharing / splitting
 
 > 标签专业工作台（双栏伪代码/ASM、ImHex 检视、熵光谱条、Unpack Studio）；Scoped Agent 按需展开工具面保持 94%–97% KV Prefix Cache；/ig5-data 192 项 dbRevision LRU 缓存与 /ig5-jobs 自适应降频；原生 openView 跳转与非破坏式草稿插入；默认 approvalMode="auto" 全自动闭环与无限共享额度 首次安装请双击 instal…
 
 ### Session persistence
+
+### Agent runtime
+
+> macOS 用户亦可通过仓库根目录 bash ./install.sh --targets all 一键配置 Lite Core 五宿主）。
 
 ### MCP support
 
@@ -102,7 +106,7 @@ Score **67/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 74.7 |
-| momentum | 17.7 |
+| momentum | 17.0 |
 | maintenance | 100.0 |
 | documentation | 67.0 |
 | accessibility | 100.0 |

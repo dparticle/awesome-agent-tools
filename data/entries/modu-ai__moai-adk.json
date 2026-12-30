@@ -8,7 +8,7 @@
   "homepage": "https://adk.mo.ai.kr",
   "stars": 1285,
   "forks": 226,
-  "open_issues": 5,
+  "open_issues": 6,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 468,
-  "days_since_push": 1,
+  "age_days": 469,
+  "days_since_push": 2,
   "health_score": 60,
   "health_components": {
     "popularity": 62.2,
@@ -54,7 +54,7 @@
     "stars_gained": 3,
     "days_span": 5,
     "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 2.75,
+    "lifetime_stars_per_day": 2.74,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -143,11 +143,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:33:56+00:00",
+  "fetched_at": "2026-12-30T11:55:21+00:00",
   "categories": [
-    "isolation-parallelism"
+    "isolation-parallelism",
+    "parallelism"
   ],
-  "primary_category": "isolation-parallelism",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

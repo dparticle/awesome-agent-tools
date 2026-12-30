@@ -6,9 +6,9 @@
   "url": "https://github.com/max-sixty/worktrunk",
   "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
   "homepage": "https://worktrunk.dev",
-  "stars": 13179,
-  "forks": 549,
-  "open_issues": 33,
+  "stars": 13195,
+  "forks": 550,
+  "open_issues": 28,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -20,27 +20,27 @@
     "worktrees"
   ],
   "created_at": "2025-10-17T22:13:14Z",
-  "updated_at": "2026-12-29T11:15:14Z",
-  "pushed_at": "2026-12-29T11:25:10Z",
+  "updated_at": "2026-12-30T11:32:10Z",
+  "pushed_at": "2026-12-30T11:07:39Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 437,
+  "age_days": 438,
   "days_since_push": 0,
   "health_score": 66,
   "health_components": {
     "popularity": 82.4,
-    "momentum": 10.0,
+    "momentum": 9.8,
     "maintenance": 100.0,
     "documentation": 55.0,
     "accessibility": 100.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 60,
+    "stars_gained": 59,
     "days_span": 5,
-    "stars_per_day": 12.0,
-    "lifetime_stars_per_day": 30.16,
+    "stars_per_day": 11.8,
+    "lifetime_stars_per_day": 30.13,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -123,7 +123,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:33:34+00:00",
+  "fetched_at": "2026-12-30T11:54:54+00:00",
   "categories": [
     "isolation-parallelism"
   ],

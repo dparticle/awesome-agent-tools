@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 337 |
-| Star velocity | 7.2/day (lifetime basis, 47d span) |
-| Health score | 57/100 |
+| Stars | 338 |
+| Star velocity | 7.0/day (lifetime basis, 48d span) |
+| Health score | 56/100 |
 | Documentation | 73/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | NOASSERTION |
 | Language | C# |
 | Created | 2026-11-12 |
-| Last push | 2026-12-29 (0 days ago) |
-| Analyzed README | 34,863 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-30 (0 days ago) |
+| Analyzed README | 36,926 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -52,6 +52,10 @@
 
 > apsible tool calls with inline code diffs and zoomable image results, Prompt Enhancer with one-click undo, quote cards & side quests, queued prompts with Immediate Send, bundled model/provider icons, third-party API mod…
 
+### Quota sharing / splitting
+
+> k a member to start a numbered task, such as @Coder JOB-2 please start testing.
+
 ### Billing & metering
 
 > us.Host): Headless cloud container runtime (ghcr.io/aidotnet/octopus-cloud-host) powering cloud workspaces, cloud bots, cloud browser handoff, and ODP/VNC Cloud Desktops.
@@ -71,6 +75,10 @@
 ### Self-hostable
 
 > ## Remote Access, Cloud Desktop & Mobile Companions
+
+### Team collaboration
+
+> k a member to start a numbered task, such as @Coder JOB-2 please start testing.
 
 ### GUI / desktop app
 
@@ -120,7 +128,7 @@ Score **73/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 50.6 |
-| momentum | 6.0 |
+| momentum | 5.9 |
 | maintenance | 100.0 |
 | documentation | 73.0 |
 | accessibility | 77.0 |

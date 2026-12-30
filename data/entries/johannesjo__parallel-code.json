@@ -6,7 +6,7 @@
   "url": "https://github.com/johannesjo/parallel-code",
   "description": "Run Claude Code, Codex, Copilot and other agent CLIs in parallel worktrees, then check what each one did before you merge.",
   "homepage": "https://parallelcode.app",
-  "stars": 1141,
+  "stars": 1144,
   "forks": 160,
   "open_issues": 55,
   "language": "TypeScript",
@@ -24,26 +24,26 @@
     "terminal"
   ],
   "created_at": "2026-02-18T09:53:27Z",
-  "updated_at": "2026-12-28T03:55:11Z",
-  "pushed_at": "2026-12-29T10:10:23Z",
+  "updated_at": "2026-12-30T09:07:48Z",
+  "pushed_at": "2026-12-30T09:24:30Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 314,
+  "age_days": 315,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
-    "popularity": 61.1,
-    "momentum": 0.3,
+    "popularity": 61.2,
+    "momentum": 0.5,
     "maintenance": 100.0,
     "documentation": 57.0,
     "accessibility": 84.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 0.4,
+    "stars_per_day": 0.6,
     "lifetime_stars_per_day": 3.63,
     "basis": "history",
     "is_fast_riser": false
@@ -150,7 +150,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:33:58+00:00",
+  "fetched_at": "2026-12-30T11:55:24+00:00",
   "categories": [
     "agent-runtime",
     "desktop-ui-2",
@@ -181,14 +181,14 @@
         "remote-control",
         "worktree-isolation"
       ],
-      "star_ratio": 2.478,
-      "momentum_ratio": 18.0,
+      "star_ratio": 2.489,
+      "momentum_ratio": 14.667,
       "setup_delta": -15,
-      "dominance": 0.956,
+      "dominance": 0.957,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "2.48x the stars (2,827 vs 1,141)",
-        "18.00x the star velocity (7.2/day vs 0.4/day)",
+        "2.49x the stars (2,847 vs 1,144)",
+        "14.67x the star velocity (8.8/day vs 0.6/day)",
         "no harder to set up (9 vs 24 friction)"
       ],
       "reasons_zh": [],

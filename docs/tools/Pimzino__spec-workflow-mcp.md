@@ -13,24 +13,20 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 4,302 |
-| Star velocity | 0.0/day (history basis, 6d span) |
-| Health score | 45/100 |
+| Star velocity | 0.0/day (history basis, 7d span) |
+| Health score | 54/100 |
 | Documentation | 58/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | GPL-3.0 |
 | Language | TypeScript |
 | Created | 2025-08-07 |
-| Last push | 2026-07-03 (178 days ago) |
-| Analyzed README | 11,227 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (6/6).
+| Last push | 2026-12-30 (0 days ago) |
+| Analyzed README | 11,783 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Workspace isolation
-
-> he as a reverse proxy with:
 
 ### API gateway / proxy
 
@@ -83,7 +79,7 @@ Score **58/100**, based on these detected signals:
 | --- | ---: |
 | popularity | 72.7 |
 | momentum | 0.0 |
-| maintenance | 55.0 |
+| maintenance | 100.0 |
 | documentation | 58.0 |
 | accessibility | 36.0 |
 

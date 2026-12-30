@@ -6,9 +6,9 @@
   "url": "https://github.com/career-ops-hq/career-ops",
   "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
   "homepage": "https://career-ops.org",
-  "stars": 91487,
-  "forks": 16475,
-  "open_issues": 947,
+  "stars": 91677,
+  "forks": 16505,
+  "open_issues": 872,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "resume"
   ],
   "created_at": "2026-04-04T18:21:18Z",
-  "updated_at": "2026-12-29T12:25:20Z",
-  "pushed_at": "2026-12-29T12:29:15Z",
+  "updated_at": "2026-12-30T11:50:22Z",
+  "pushed_at": "2026-12-30T11:46:00Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 268,
+  "age_days": 269,
   "days_since_push": 0,
   "health_score": 90,
   "health_components": {
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1083,
+    "stars_gained": 1123,
     "days_span": 5,
-    "stars_per_day": 216.6,
-    "lifetime_stars_per_day": 341.37,
+    "stars_per_day": 224.6,
+    "lifetime_stars_per_day": 340.81,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -159,9 +159,8 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:33:25+00:00",
+  "fetched_at": "2026-12-30T11:54:43+00:00",
   "categories": [
-    "agent-runtime",
     "gateways"
   ],
   "primary_category": "gateways",
@@ -187,14 +186,14 @@
         "model-routing",
         "skills-plugins"
       ],
-      "star_ratio": 3.623,
-      "momentum_ratio": 3.467,
+      "star_ratio": 3.621,
+      "momentum_ratio": 3.13,
       "setup_delta": 8,
-      "dominance": 0.885,
+      "dominance": 0.872,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "3.62x the stars (331,417 vs 91,487)",
-        "3.47x the star velocity (751.0/day vs 216.6/day)",
+        "3.62x the stars (331,957 vs 91,677)",
+        "3.13x the star velocity (703.0/day vs 224.6/day)",
         "slightly heavier setup (+8 friction, within tolerance)"
       ],
       "reasons_zh": [],

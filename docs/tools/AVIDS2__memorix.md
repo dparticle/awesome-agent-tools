@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,019 |
-| Star velocity | 1.8/day (history basis, 5d span) |
+| Stars | 1,020 |
+| Star velocity | 1.4/day (history basis, 5d span) |
 | Health score | 54/100 |
-| Documentation | 77/100 |
+| Documentation | 78/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-02-14 |
-| Last push | 2026-12-28 (0 days ago) |
-| Analyzed README | 29,770 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-30 (0 days ago) |
+| Analyzed README | 31,287 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -36,7 +36,7 @@
 
 ### MCP support
 
-> ct selection and topic restoration
+> rows.** The assistant ranks across more than 512 active notes.
 
 ### GUI / desktop app
 
@@ -63,7 +63,7 @@
 
 ## Documentation quality
 
-Score **77/100**, based on these detected signals:
+Score **78/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -85,9 +85,9 @@ Score **77/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 60.2 |
-| momentum | 1.5 |
+| momentum | 1.2 |
 | maintenance | 100.0 |
-| documentation | 77.0 |
+| documentation | 78.0 |
 | accessibility | 34.0 |
 
 ---

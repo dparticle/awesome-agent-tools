@@ -8,38 +8,38 @@
   "homepage": "",
   "stars": 4302,
   "forks": 357,
-  "open_issues": 10,
+  "open_issues": 8,
   "language": "TypeScript",
   "license": "GPL-3.0",
   "topics": [],
   "created_at": "2025-08-07T13:18:06Z",
-  "updated_at": "2026-12-29T12:10:22Z",
-  "pushed_at": "2026-07-03T19:19:12Z",
+  "updated_at": "2026-12-30T10:31:17Z",
+  "pushed_at": "2026-12-30T11:49:48Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 508,
-  "days_since_push": 178,
-  "health_score": 45,
+  "age_days": 509,
+  "days_since_push": 0,
+  "health_score": 54,
   "health_components": {
     "popularity": 72.7,
     "momentum": 0.0,
-    "maintenance": 55.0,
+    "maintenance": 100.0,
     "documentation": 58.0,
     "accessibility": 36.0
   },
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 6,
+    "days_span": 7,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 8.47,
+    "lifetime_stars_per_day": 8.45,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "Pimzino/spec-workflow-mcp",
-    "readme_chars": 11227,
+    "readme_chars": 11783,
     "capabilities": [
       "worktree-isolation",
       "api-gateway",
@@ -49,7 +49,7 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "worktree-isolation": "he as a reverse proxy with:",
+      "worktree-isolation": "",
       "api-gateway": "",
       "mcp-support": "KEN A SMALL BREAK FROM THIS REPO FOR PERSONAL REASONS BUT I WILL BE BACK WITH SOME UPDATES IN THE NEAR FUTURE",
       "security-isolation": "",
@@ -120,7 +120,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.267
+      "external_link_ratio": 0.339
     },
     "highlights": [
       "Keep dashboard on localhost (127.0.0.1)",
@@ -142,77 +142,16 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:33:40+00:00",
+  "fetched_at": "2026-12-30T11:55:02+00:00",
   "categories": [
-    "gateways"
+    "isolation-parallelism"
   ],
-  "primary_category": "gateways",
+  "primary_category": "isolation-parallelism",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (6/6).",
-    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (6/6)。",
-    "superseded_by": "affaan-m/ECC",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "pimzino/spec-workflow-mcp",
-      "challenger": "affaan-m/ecc",
-      "incumbent_name": "Pimzino/spec-workflow-mcp",
-      "challenger_name": "affaan-m/ECC",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "api-gateway",
-        "cross-agent-support",
-        "gui-desktop",
-        "mcp-support",
-        "security-isolation",
-        "worktree-isolation"
-      ],
-      "star_ratio": 77.038,
-      "momentum_ratio": 15020.0,
-      "setup_delta": -7,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (6/6)",
-        "77.04x the stars (331,417 vs 4,302)",
-        "15020.00x the star velocity (751.0/day vs 0.0/day)",
-        "no harder to set up (57 vs 64 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "api-gateway",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "security-isolation",
-          "worktree-isolation"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "parallel-execution",
-          "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 45,
-        "challenger_health": 89,
-        "incumbent_setup_score": 64,
-        "challenger_setup_score": 57
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

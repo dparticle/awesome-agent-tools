@@ -32,27 +32,27 @@
     "persistent-memory"
   ],
   "created_at": "2026-09-05T21:26:04Z",
-  "updated_at": "2026-12-28T00:49:29Z",
+  "updated_at": "2026-12-30T00:54:17Z",
   "pushed_at": "2026-12-10T20:45:29Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "develop",
-  "age_days": 114,
-  "days_since_push": 18,
+  "age_days": 115,
+  "days_since_push": 19,
   "health_score": 53,
   "health_components": {
     "popularity": 59.2,
-    "momentum": 0.8,
+    "momentum": 0.7,
     "maintenance": 92.0,
     "documentation": 70.0,
     "accessibility": 55.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 5,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 1.0,
-    "lifetime_stars_per_day": 8.0,
+    "stars_per_day": 0.8,
+    "lifetime_stars_per_day": 7.93,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -146,7 +146,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:34:04+00:00",
+  "fetched_at": "2026-12-30T11:55:32+00:00",
   "categories": [
     "desktop-ui",
     "sessions"
@@ -174,14 +174,14 @@
         "memory-context",
         "multi-agent-orchestration"
       ],
-      "star_ratio": 1.785,
-      "momentum_ratio": 2.8,
+      "star_ratio": 1.788,
+      "momentum_ratio": 3.5,
       "setup_delta": -2,
-      "dominance": 0.81,
+      "dominance": 0.838,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "1.79x the stars (1,628 vs 912)",
-        "2.80x the star velocity (2.8/day vs 1.0/day)",
+        "1.79x the stars (1,631 vs 912)",
+        "3.50x the star velocity (2.8/day vs 0.8/day)",
         "no harder to set up (43 vs 45 friction)"
       ],
       "reasons_zh": [],

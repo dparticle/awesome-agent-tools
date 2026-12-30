@@ -6,9 +6,9 @@
   "url": "https://github.com/Leonxlnx/earshot",
   "description": "Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source.",
   "homepage": "https://leonxlnx.github.io/earshot-site/",
-  "stars": 8110,
-  "forks": 688,
-  "open_issues": 24,
+  "stars": 8196,
+  "forks": 705,
+  "open_issues": 25,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -21,27 +21,27 @@
     "sound-effects"
   ],
   "created_at": "2026-10-15T06:52:46Z",
-  "updated_at": "2026-12-29T12:28:31Z",
+  "updated_at": "2026-12-30T11:51:28Z",
   "pushed_at": "2026-12-19T21:49:33Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 75,
-  "days_since_push": 9,
-  "health_score": 70,
+  "age_days": 76,
+  "days_since_push": 10,
+  "health_score": 71,
   "health_components": {
-    "popularity": 78.2,
-    "momentum": 59.2,
+    "popularity": 78.3,
+    "momentum": 63.0,
     "maintenance": 92.0,
     "documentation": 57.0,
     "accessibility": 51.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 355,
+    "stars_gained": 378,
     "days_span": 5,
-    "stars_per_day": 71.0,
-    "lifetime_stars_per_day": 108.13,
+    "stars_per_day": 75.6,
+    "lifetime_stars_per_day": 107.84,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -135,77 +135,16 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:33:11+00:00",
+  "fetched_at": "2026-12-30T11:54:24+00:00",
   "categories": [
-    "desktop-ui",
-    "desktop-ui-2",
-    "gateways"
+    "desktop-ui"
   ],
-  "primary_category": "gateways",
+  "primary_category": "desktop-ui",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "cheaper-inference/OmniRoute",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "leonxlnx/earshot",
-      "challenger": "cheaper-inference/omniroute",
-      "incumbent_name": "Leonxlnx/earshot",
-      "challenger_name": "cheaper-inference/OmniRoute",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "mcp-support",
-        "notifications",
-        "skills-plugins"
-      ],
-      "star_ratio": 12.029,
-      "momentum_ratio": 4.299,
-      "setup_delta": -17,
-      "dominance": 0.981,
-      "reasons": [
-        "covers 100% of capabilities (4/4)",
-        "12.03x the stars (97,552 vs 8,110)",
-        "4.30x the star velocity (305.2/day vs 71.0/day)",
-        "no harder to set up (32 vs 49 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "mcp-support",
-          "notifications",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "billing-metering",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "quota-management",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins",
-          "usage-analytics",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 70,
-        "challenger_health": 94,
-        "incumbent_setup_score": 49,
-        "challenger_setup_score": 32
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

@@ -13,18 +13,16 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 590 |
-| Star velocity | 0.2/day (history basis, 5d span) |
+| Star velocity | 0.0/day (history basis, 5d span) |
 | Health score | 51/100 |
 | Documentation | 51/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2025-08-12 |
-| Last push | 2026-12-14 (15 days ago) |
+| Last push | 2026-12-14 (16 days ago) |
 | Analyzed README | 27,245 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [pedrohcgs/claude-code-my-workflow](https://github.com/pedrohcgs/claude-code-my-workflow)** — Superseded by pedrohcgs/claude-code-my-workflow: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -75,7 +73,7 @@ Score **51/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 55.4 |
-| momentum | 0.2 |
+| momentum | 0.0 |
 | maintenance | 92.0 |
 | documentation | 51.0 |
 | accessibility | 75.0 |

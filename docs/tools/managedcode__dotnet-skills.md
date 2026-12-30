@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 539 |
-| Star velocity | 0.4/day (history basis, 5d span) |
-| Health score | 57/100 |
+| Stars | 540 |
+| Star velocity | 0.6/day (history basis, 5d span) |
+| Health score | 55/100 |
 | Documentation | 64/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-03-15 |
-| Last push | 2026-12-29 (0 days ago) |
-| Analyzed README | 35,129 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-30 (0 days ago) |
+| Analyzed README | 35,765 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -40,7 +40,7 @@
 
 ### Agent runtime
 
-> c Studio and the Remotion kit
+> ing, indexes, and lock checks
 
 ### MCP support
 
@@ -52,15 +52,15 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 13/100)
-- **Out of the box:** yes
+- **Difficulty:** 🟢 Easy (friction score 19/100)
+- **Out of the box:** no
 - **Non-programmer friendly:** no
 
 **Signals that make it easy:** npx one-liner, native installer / package
 
-**Configuration required:** database migration
+**Configuration required:** database dependency, database migration
 
-*Turnkey. install via npx one-liner, native installer / package; configure database migration*
+*Easy. install via npx one-liner, native installer / package; configure database dependency, database migration*
 
 ## Documentation quality
 
@@ -82,10 +82,10 @@ Score **64/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 54.6 |
-| momentum | 0.3 |
+| momentum | 0.5 |
 | maintenance | 100.0 |
 | documentation | 64.0 |
-| accessibility | 99.0 |
+| accessibility | 81.0 |
 
 ---
 

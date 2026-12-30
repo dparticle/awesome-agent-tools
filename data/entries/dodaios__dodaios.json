@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "full_name": "Dodaios/Dodaios",
+  "name": "Dodaios",
+  "owner": "Dodaios",
+  "url": "https://github.com/Dodaios/Dodaios",
+  "description": "Open-source desktop assistant & Agentic IDE for Claude Code, Codex, Cursor CLI & 7 more coding agents on your own plans, keys, or Ollama. Official: dodaios.ai",
+  "homepage": "https://dodaios.ai",
+  "stars": 527,
+  "forks": 229,
+  "open_issues": 138,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "agent-orchestration",
+    "agentic-ide",
+    "ai-agent",
+    "ai-agents",
+    "ai-coding-assistant",
+    "claude-code",
+    "codex",
+    "coding-agent",
+    "computer-use",
+    "cursor-cli",
+    "desktop-app",
+    "local-first",
+    "mcp",
+    "multi-agent",
+    "ollama",
+    "open-source",
+    "opencode",
+    "self-hosted",
+    "voice-assistant",
+    "voice-coding"
+  ],
+  "created_at": "2026-05-31T11:52:56Z",
+  "updated_at": "2026-12-30T08:34:36Z",
+  "pushed_at": "2026-12-30T11:48:14Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 213,
+  "days_since_push": 0,
+  "health_score": 58,
+  "health_components": {
+    "popularity": 54.4,
+    "momentum": 2.1,
+    "maintenance": 100.0,
+    "documentation": 66.0,
+    "accessibility": 97.0
+  },
+  "tier": "notable",
+  "momentum": {
+    "stars_gained": 527,
+    "days_span": 213,
+    "stars_per_day": 2.47,
+    "lifetime_stars_per_day": 2.47,
+    "basis": "lifetime",
+    "is_fast_riser": false
+  },
+  "analysis": {
+    "full_name": "Dodaios/Dodaios",
+    "readme_chars": 19504,
+    "capabilities": [
+      "auto-failover",
+      "mobile-access",
+      "worktree-isolation",
+      "model-routing",
+      "api-gateway",
+      "agent-runtime",
+      "mcp-support",
+      "self-hosted",
+      "gui-desktop",
+      "voice-input",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "auto-failover": "aios drives each coding CLI through its own official binary, keeping its native tools, skills, MCP servers, and logins.",
+      "mobile-access": "coding threads Threads and workspaces · Team threads",
+      "worktree-isolation": "Full Agentic IDE in the same window.",
+      "model-routing": "opy-pasting between models.",
+      "api-gateway": "Grok Build, Antigravity, DeepSeek Harness, Devin",
+      "agent-runtime": "starts a parallel Gemini 4 Neon agent for inline reply quotes, and brings both summaries back to the main chat.",
+      "mcp-support": "pproves, with no manual copy-pasting between models.",
+      "self-hosted": "hrough its own official binary, keeping its native tools, skills, MCP servers, and logins.",
+      "gui-desktop": "Scripted walkthrough in the Dodaios desktop app: the assistant sends a repo-grounded brief to a GPT-6.3 Astra coding thread on its own branch to audit speed modes across ten runners, starts a parallel Gemini 4 Neon agen…",
+      "voice-input": "Dictate with optional offline local speech recognition (NVIDIA Parakeet), pair your phone via QR code with the mobile web app to approve commands and follow progress on the go, or hand off uncommitted work o",
+      "cross-agent-support": "Mentions Claude Code, Codex, Cursor, OpenCode"
+    },
+    "capability_hits": {
+      "auto-failover": 1,
+      "mobile-access": 1,
+      "worktree-isolation": 1,
+      "model-routing": 1,
+      "api-gateway": 1,
+      "agent-runtime": 4,
+      "mcp-support": 1,
+      "self-hosted": 1,
+      "gui-desktop": 4,
+      "voice-input": 1,
+      "cross-agent-support": 4
+    },
+    "friction": {
+      "level": "turnkey",
+      "score": 11,
+      "out_of_the_box": false,
+      "non_programmer_friendly": true,
+      "easy_signals": [
+        "curl | sh installer",
+        "PowerShell irm | iex installer",
+        "native installer / package"
+      ],
+      "hard_signals": [
+        "git clone (build from source)"
+      ],
+      "config_signals": [
+        "API key configuration",
+        "OAuth login flow",
+        "sign-in required"
+      ],
+      "friendliness_signals": [
+        "one-click setup",
+        "GUI application"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "note_en": "Turnkey. install via curl | sh installer, PowerShell irm | iex installer; needs git clone (build from source); configure API key configuration, OAuth login flow; one-click setup",
+      "note_zh": "开箱即用。可通过 curl | sh installer、PowerShell irm | iex installer 安装；需要 git clone (build from source)；需配置 API key configuration、OAuth login flow；one-click setup"
+    },
+    "doc_score": 66,
+    "doc_signals": [
+      "contains code blocks",
+      "contains screenshots/diagrams",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "has troubleshooting/FAQ",
+      "has contribution guidance",
+      "mentions licensing",
+      "links to dedicated docs",
+      "has a Chinese translation"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "OpenCode",
+      "Cursor"
+    ],
+    "summary_en": "Describe what you need by text or voice.",
+    "summary_zh": "",
+    "install_hint": "curl -fsSL https://raw.githubusercontent.com/Dodaios/Dodaios/main/install/install.sh | bash",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.564
+    },
+    "highlights": [
+      "Your subscriptions, API keys, or local models.",
+      "Multi-model Team Threads. Give one prompt to 2–8 coding agents across different model families in a Team Thread. An app-level coordinator runs independent plans, mutual critiques, a shared…",
+      "Full Agentic IDE in the same window."
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-30T11:55:44+00:00",
+  "categories": [
+    "agent-runtime",
+    "failover",
+    "mobile"
+  ],
+  "primary_category": "mobile",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

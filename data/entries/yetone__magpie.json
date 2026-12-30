@@ -6,9 +6,9 @@
   "url": "https://github.com/yetone/magpie",
   "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
   "homepage": "https://usemagpie.ai",
-  "stars": 53278,
-  "forks": 5116,
-  "open_issues": 7904,
+  "stars": 53588,
+  "forks": 5145,
+  "open_issues": 7960,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -29,33 +29,33 @@
     "windows"
   ],
   "created_at": "2026-09-23T16:22:35Z",
-  "updated_at": "2026-12-29T12:28:56Z",
-  "pushed_at": "2026-12-29T12:17:11Z",
+  "updated_at": "2026-12-30T11:53:32Z",
+  "pushed_at": "2026-12-30T11:44:36Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 96,
+  "age_days": 97,
   "days_since_push": 0,
-  "health_score": 92,
+  "health_score": 90,
   "health_components": {
-    "popularity": 94.5,
+    "popularity": 94.6,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 64.0,
-    "accessibility": 97.0
+    "accessibility": 79.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1432,
+    "stars_gained": 1424,
     "days_span": 5,
-    "stars_per_day": 286.4,
-    "lifetime_stars_per_day": 554.98,
+    "stars_per_day": 284.8,
+    "lifetime_stars_per_day": 552.45,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "yetone/magpie",
-    "readme_chars": 27011,
+    "readme_chars": 27413,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -87,15 +87,16 @@
       "cross-agent-support": 11
     },
     "friction": {
-      "level": "turnkey",
-      "score": 11,
+      "level": "low",
+      "score": 29,
       "out_of_the_box": false,
       "non_programmer_friendly": true,
       "easy_signals": [
-        "go install",
         "curl | sh installer"
       ],
-      "hard_signals": [],
+      "hard_signals": [
+        "git clone (build from source)"
+      ],
       "config_signals": [
         "API key configuration",
         "config file",
@@ -111,8 +112,8 @@
         "Linux",
         "Web"
       ],
-      "note_en": "Turnkey. install via go install, curl | sh installer; configure API key configuration, config file; one-click setup",
-      "note_zh": "开箱即用。可通过 go install、curl | sh installer 安装；需配置 API key configuration、config file；one-click setup"
+      "note_en": "Easy. install via curl | sh installer; needs git clone (build from source); configure API key configuration, config file; one-click setup",
+      "note_zh": "较易上手。可通过 curl | sh installer 安装；需要 git clone (build from source)；需配置 API key configuration、config file；one-click setup"
     },
     "doc_score": 64,
     "doc_signals": [
@@ -148,7 +149,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.37
+      "external_link_ratio": 1.35
     },
     "highlights": [
       "WSL: on Windows, agents inside WSL distros are wired too, and their sessions counted.",
@@ -168,11 +169,9 @@
     "seed_reason": "One place for every agent's model; pools accounts and reroutes models.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-29T12:32:58+00:00",
+  "fetched_at": "2026-12-30T11:54:06+00:00",
   "categories": [
-    "agent-runtime",
-    "billing",
-    "gateways"
+    "billing"
   ],
   "primary_category": "billing",
   "lifecycle": {

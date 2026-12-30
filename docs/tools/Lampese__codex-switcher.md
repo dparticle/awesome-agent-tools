@@ -12,19 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,010 |
-| Star velocity | 2.8/day (history basis, 5d span) |
-| Health score | 52/100 |
-| Documentation | 39/100 |
+| Stars | 1,015 |
+| Star velocity | 3.8/day (history basis, 5d span) |
+| Health score | 51/100 |
+| Documentation | 42/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Rust |
 | Created | 2026-01-14 |
-| Last push | 2026-12-29 (0 days ago) |
-| Analyzed README | 23,472 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-30 (0 days ago) |
+| Analyzed README | 32,374 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [jlcodes99/cockpit-tools](https://github.com/jlcodes99/cockpit-tools)** — Superseded by jlcodes99/cockpit-tools: covers 100% of capabilities (6/6).
+> ⚠️ **Superseded by [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools)** — Superseded by WhiteBr1ck/agy-powertools: covers 100% of capabilities (6/6).
 
 ## What it solves
 
@@ -38,11 +38,11 @@
 
 ### Automatic failover
 
-> restore the window’s position and size.
+> to restore the window’s position and size.
 
 ### Multi-agent orchestration
 
-> e **Auto-resume interrupted conversations after switching** in Settings or the close-and-switch confirmation dialog.
+> nable Auto-resume interrupted conversations after switching in Settings or the close-and-switch confirmation dialog.
 
 ### GUI / desktop app
 
@@ -54,21 +54,21 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 36/100)
+- **Difficulty:** 🟡 Some setup (friction score 42/100)
 - **Out of the box:** no
-- **Non-programmer friendly:** yes
+- **Non-programmer friendly:** no
 
 **Signals that make it easy:** download a release binary, native installer / package
 
 **Signals that add work:** git clone (build from source), pnpm install/build
 
-**Configuration required:** environment variables, OAuth login flow, sign-in required
+**Configuration required:** environment variables, OAuth login flow, sign-in required, server/reverse-proxy setup
 
-*Easy. install via download a release binary, native installer / package; needs git clone (build from source), pnpm install/build; configure environment variables, OAuth login flow; GUI application*
+*Some setup. install via download a release binary, native installer / package; needs git clone (build from source), pnpm install/build; configure environment variables, OAuth login flow; GUI application*
 
 ## Documentation quality
 
-Score **39/100**, based on these detected signals:
+Score **42/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -81,10 +81,10 @@ Score **39/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 60.1 |
-| momentum | 2.3 |
+| momentum | 3.2 |
 | maintenance | 100.0 |
-| documentation | 39.0 |
-| accessibility | 72.0 |
+| documentation | 42.0 |
+| accessibility | 58.0 |
 
 ---
 

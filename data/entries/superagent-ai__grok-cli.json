@@ -6,7 +6,7 @@
   "url": "https://github.com/superagent-ai/grok-cli",
   "description": "An open-source coding agent for the Grok API",
   "homepage": "",
-  "stars": 3531,
+  "stars": 3529,
   "forks": 427,
   "open_issues": 36,
   "language": "TypeScript",
@@ -21,13 +21,13 @@
     "xai"
   ],
   "created_at": "2025-07-14T07:57:39Z",
-  "updated_at": "2026-12-28T17:47:24Z",
+  "updated_at": "2026-12-30T10:00:47Z",
   "pushed_at": "2026-07-06T14:05:33Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 533,
-  "days_since_push": 175,
+  "age_days": 534,
+  "days_since_push": 176,
   "health_score": 51,
   "health_components": {
     "popularity": 71.0,
@@ -39,9 +39,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 5,
+    "days_span": 18,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 6.62,
+    "lifetime_stars_per_day": 6.61,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -144,11 +144,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:33:42+00:00",
+  "fetched_at": "2026-12-30T11:55:04+00:00",
   "categories": [
-    "agent-runtime",
-    "isolation-parallelism",
-    "mobile"
+    "desktop-ui",
+    "mobile",
+    "model-routing"
   ],
   "primary_category": "mobile",
   "lifecycle": {

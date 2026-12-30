@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 962 |
-| Star velocity | 3.8/day (history basis, 60d span) |
+| Star velocity | 3.8/day (history basis, 61d span) |
 | Health score | 53/100 |
 | Documentation | 44/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-02-06 |
-| Last push | 2026-12-27 (2 days ago) |
+| Last push | 2026-12-27 (3 days ago) |
 | Analyzed README | 9,017 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram)** — Superseded by Gentleman-Programming/engram: covers 100% of capabilities (5/5).
@@ -78,7 +78,7 @@ Score **44/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 59.7 |
-| momentum | 3.2 |
+| momentum | 3.1 |
 | maintenance | 100.0 |
 | documentation | 44.0 |
 | accessibility | 72.0 |

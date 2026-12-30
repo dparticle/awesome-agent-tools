@@ -6,9 +6,9 @@
   "url": "https://github.com/flyhero/antumi",
   "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
   "homepage": "https://antumi.top",
-  "stars": 1559,
-  "forks": 228,
-  "open_issues": 73,
+  "stars": 1628,
+  "forks": 234,
+  "open_issues": 100,
   "language": "TypeScript",
   "license": "AGPL-3.0",
   "topics": [
@@ -27,27 +27,27 @@
     "multi-agent"
   ],
   "created_at": "2026-09-25T08:18:28Z",
-  "updated_at": "2026-12-29T12:08:29Z",
-  "pushed_at": "2026-12-29T11:42:13Z",
+  "updated_at": "2026-12-30T11:50:05Z",
+  "pushed_at": "2026-12-30T09:07:32Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 95,
+  "age_days": 96,
   "days_since_push": 0,
-  "health_score": 64,
+  "health_score": 66,
   "health_components": {
-    "popularity": 63.9,
-    "momentum": 26.5,
+    "popularity": 64.2,
+    "momentum": 34.0,
     "maintenance": 100.0,
     "documentation": 55.0,
     "accessibility": 88.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 159,
+    "stars_gained": 204,
     "days_span": 5,
-    "stars_per_day": 31.8,
-    "lifetime_stars_per_day": 16.41,
+    "stars_per_day": 40.8,
+    "lifetime_stars_per_day": 16.96,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -153,11 +153,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:33:49+00:00",
+  "fetched_at": "2026-12-30T11:55:13+00:00",
   "categories": [
     "agent-runtime",
-    "billing",
-    "desktop-ui-2"
+    "billing"
   ],
   "primary_category": "billing",
   "lifecycle": {

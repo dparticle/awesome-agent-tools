@@ -6,8 +6,8 @@
   "url": "https://github.com/deusyu/translate-book",
   "description": "Open-source Agent Skill and CLI toolkit for translating entire books with AI. Use Claude Code, Codex, Cursor, OpenClaw or your own agent. Import EPUB, PDF, DOCX or Markdown and compare each paragraph with its translation in bilingual HTML.",
   "homepage": "https://translate.dyu.sh/en/",
-  "stars": 2655,
-  "forks": 305,
+  "stars": 2807,
+  "forks": 319,
   "open_issues": 3,
   "language": "Python",
   "license": "MIT",
@@ -32,27 +32,27 @@
     "translation"
   ],
   "created_at": "2026-03-15T12:04:50Z",
-  "updated_at": "2026-12-29T10:07:21Z",
+  "updated_at": "2026-12-30T11:50:39Z",
   "pushed_at": "2026-12-28T16:10:59Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
   "age_days": 289,
-  "days_since_push": 0,
-  "health_score": 62,
+  "days_since_push": 1,
+  "health_score": 68,
   "health_components": {
-    "popularity": 68.5,
-    "momentum": 5.3,
+    "popularity": 69.0,
+    "momentum": 29.8,
     "maintenance": 100.0,
     "documentation": 60.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 32,
+    "stars_gained": 179,
     "days_span": 5,
-    "stars_per_day": 6.4,
-    "lifetime_stars_per_day": 9.19,
+    "stars_per_day": 35.8,
+    "lifetime_stars_per_day": 9.71,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -140,70 +140,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:33:45+00:00",
+  "fetched_at": "2026-12-30T11:55:07+00:00",
   "categories": [
     "desktop-ui",
-    "isolation-parallelism"
+    "parallelism"
   ],
-  "primary_category": "isolation-parallelism",
+  "primary_category": "parallelism",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by iOfficeAI/AionUi: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 iOfficeAI/AionUi 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "iOfficeAI/AionUi",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "deusyu/translate-book",
-      "challenger": "iofficeai/aionui",
-      "incumbent_name": "deusyu/translate-book",
-      "challenger_name": "iOfficeAI/AionUi",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "cross-agent-support",
-        "multi-agent-orchestration",
-        "parallel-execution",
-        "skills-plugins"
-      ],
-      "star_ratio": 13.211,
-      "momentum_ratio": 2.219,
-      "setup_delta": -14,
-      "dominance": 0.899,
-      "reasons": [
-        "covers 100% of capabilities (4/4)",
-        "13.21x the stars (35,075 vs 2,655)",
-        "2.22x the star velocity (14.2/day vs 6.4/day)",
-        "no harder to set up (2 vs 16 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "cross-agent-support",
-          "multi-agent-orchestration",
-          "parallel-execution",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "multi-agent-orchestration",
-          "notifications",
-          "parallel-execution",
-          "remote-control",
-          "skills-plugins",
-          "team-collaboration",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 62,
-        "challenger_health": 66,
-        "incumbent_setup_score": 16,
-        "challenger_setup_score": 2
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

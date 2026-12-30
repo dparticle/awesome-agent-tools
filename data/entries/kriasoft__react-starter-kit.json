@@ -6,9 +6,9 @@
   "url": "https://github.com/kriasoft/react-starter-kit",
   "description": "Full-stack React starter kit for multi-tenant SaaS. TypeScript, Bun, tRPC, PostgreSQL, Stripe, and Cloudflare Workers. Run AI coding agents in parallel with a separate database and ports per Git worktree.",
   "homepage": "https://reactstarter.com",
-  "stars": 23754,
+  "stars": 23752,
   "forks": 4189,
-  "open_issues": 18,
+  "open_issues": 16,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "vite"
   ],
   "created_at": "2014-04-16T13:08:18Z",
-  "updated_at": "2026-12-29T09:45:29Z",
-  "pushed_at": "2026-12-29T12:24:14Z",
+  "updated_at": "2026-12-30T09:53:23Z",
+  "pushed_at": "2026-12-30T09:41:06Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 4639,
+  "age_days": 4640,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
     "popularity": 87.5,
-    "momentum": 0.7,
+    "momentum": 0.3,
     "maintenance": 100.0,
     "documentation": 55.0,
     "accessibility": 25.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 4,
+    "stars_gained": 2,
     "days_span": 5,
-    "stars_per_day": 0.8,
+    "stars_per_day": 0.4,
     "lifetime_stars_per_day": 5.12,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "kriasoft/react-starter-kit",
-    "readme_chars": 15155,
+    "readme_chars": 15327,
     "capabilities": [
       "parallel-execution",
       "worktree-isolation",
@@ -68,17 +68,19 @@
       "quota-distribution",
       "billing-metering",
       "agent-runtime",
+      "mcp-support",
       "team-collaboration",
       "cross-agent-support"
     ],
     "capability_evidence": {
       "parallel-execution": "",
-      "worktree-isolation": "mplate for multi-tenant SaaS with sign-in, organizations, and Stripe subscriptions.",
+      "worktree-isolation": "late for multi-tenant SaaS with sign-in, team workspaces, and Stripe subscriptions.",
       "model-routing": "in .env expect PostgreSQL on localhost:5432 with user and password postgres.",
-      "quota-distribution": "an run AI coding agents in parallel.",
-      "billing-metering": "- **Sign-in** – Email codes, passkeys, and Google OAuth through Better Auth - **Organizations** – Switch between organizations, invite members by email, and manage owner, admin, and member roles - **Billing** – Free, St…",
+      "quota-distribution": "",
+      "billing-metering": "codes, passkeys, and Google OAuth through Better Auth",
       "agent-runtime": "One domain** – A single public Worker serves the Astro marketing site and routes to the app and API",
-      "team-collaboration": "an run AI coding agents in parallel.",
+      "mcp-support": "members by email, and manage owner, admin, and member roles",
+      "team-collaboration": "",
       "cross-agent-support": "Mentions Claude Code, Codex"
     },
     "capability_hits": {
@@ -88,6 +90,7 @@
       "quota-distribution": 1,
       "billing-metering": 2,
       "agent-runtime": 5,
+      "mcp-support": 1,
       "team-collaboration": 1,
       "cross-agent-support": 2
     },
@@ -129,7 +132,7 @@
       "Claude Code",
       "Codex"
     ],
-    "summary_en": "A full-stack React template for multi-tenant SaaS with sign-in, organizations, and Stripe subscriptions.",
+    "summary_en": "A full-stack React template for multi-tenant SaaS with sign-in, team workspaces, and Stripe subscriptions.",
     "summary_zh": "",
     "install_hint": "",
     "source": "raw:HEAD/README.md",
@@ -139,11 +142,11 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 3.299
+      "external_link_ratio": 3.327
     },
     "highlights": [
       "Typed end to end – Drizzle types the database queries, and the React app infers its API types from the tRPC router, with no client to generate",
-      "Tests and CI – Database tests run on in-process PostgreSQL, and GitHub Actions runs the sign-up, organization, and invitation flows in a real browser",
+      "Tests and CI – Database tests run on in-process PostgreSQL, and GitHub Actions runs the sign-up, workspace, and invitation flows in a real browser",
       "One domain – A single public Worker serves the Astro marketing site and routes to the app and API",
       "Parallel development – Each worktree also keeps its own sign-in sessions, and AGENTS.md gives coding agents the project's commands and conventions"
     ],
@@ -156,13 +159,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:33:32+00:00",
+  "fetched_at": "2026-12-30T11:54:52+00:00",
   "categories": [
-    "agent-runtime",
-    "failover",
-    "isolation-parallelism"
+    "isolation-parallelism",
+    "parallelism",
+    "sessions-2"
   ],
-  "primary_category": "isolation-parallelism",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

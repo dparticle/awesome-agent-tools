@@ -6,7 +6,7 @@
   "url": "https://github.com/Lyellr88/marm-memory",
   "description": "Local-first 3-in-1 AI memory layer & MCP server for Claude Code, Codex, Grok, Gemini, VS Code and Cursor. Fuses session history, codebase indexing & concept graphs in SQLite. Enables zero-cloud, privacy-first context & instant recall, supports multi-agent swarms.",
   "homepage": "https://lyellr88.github.io/marm-memory",
-  "stars": 442,
+  "stars": 441,
   "forks": 95,
   "open_issues": 21,
   "language": "Python",
@@ -34,26 +34,26 @@
     "sqlite"
   ],
   "created_at": "2025-06-10T06:36:49Z",
-  "updated_at": "2026-12-28T00:52:22Z",
+  "updated_at": "2026-12-30T07:52:29Z",
   "pushed_at": "2026-12-24T01:24:06Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "MARM-main",
-  "age_days": 567,
-  "days_since_push": 5,
+  "age_days": 568,
+  "days_since_push": 6,
   "health_score": 54,
   "health_components": {
     "popularity": 52.9,
-    "momentum": 0.2,
+    "momentum": 0.0,
     "maintenance": 100.0,
     "documentation": 82.0,
     "accessibility": 52.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 0,
     "days_span": 5,
-    "stars_per_day": 0.2,
+    "stars_per_day": 0.0,
     "lifetime_stars_per_day": 0.78,
     "basis": "history",
     "is_fast_riser": false
@@ -196,10 +196,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:34:23+00:00",
+  "fetched_at": "2026-12-30T11:55:54+00:00",
   "categories": [
     "gateways",
-    "security",
+    "model-routing",
     "sessions"
   ],
   "primary_category": "sessions",

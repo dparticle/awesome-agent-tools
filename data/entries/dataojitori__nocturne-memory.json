@@ -31,27 +31,27 @@
     "sqlite"
   ],
   "created_at": "2025-12-25T08:45:54Z",
-  "updated_at": "2026-12-28T00:51:53Z",
+  "updated_at": "2026-12-30T09:04:04Z",
   "pushed_at": "2026-12-14T10:59:00Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 369,
-  "days_since_push": 15,
+  "age_days": 370,
+  "days_since_push": 16,
   "health_score": 52,
   "health_components": {
     "popularity": 63.3,
-    "momentum": 0.3,
+    "momentum": 0.2,
     "maintenance": 92.0,
     "documentation": 74.0,
     "accessibility": 34.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 3.95,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 3.94,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -176,10 +176,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:33:50+00:00",
+  "fetched_at": "2026-12-30T11:55:14+00:00",
   "categories": [
-    "agent-runtime",
-    "security",
+    "desktop-ui-2",
+    "model-routing",
     "sessions"
   ],
   "primary_category": "sessions",

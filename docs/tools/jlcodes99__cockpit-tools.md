@@ -2,7 +2,7 @@
 
 # jlcodes99/cockpit-tools
 
-> English · Portuguese (BR) · 한국어 · 简体中文
+> 🚀 通用 AI IDE 账号管理工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy，多账号切换、配额监控、自动唤醒与多开实例管理。
 
 [Repository](https://github.com/jlcodes99/cockpit-tools) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,27 +12,25 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 22,964 |
-| Star velocity | 76.4/day (history basis, 5d span) |
-| Health score | 79/100 |
+| Stars | 23,032 |
+| Star velocity | 70.2/day (history basis, 5d span) |
+| Health score | 82/100 |
 | Documentation | 69/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | not declared |
 | Language | Rust |
 | Created | 2026-01-16 |
-| Last push | 2026-12-28 (0 days ago) |
-| Analyzed README | 31,433 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-30 (0 days ago) |
+| Analyzed README | 9,729 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-account switching
 
-> dy、CodeBuddy CN、Qoder、Qoder CN、Trae、TraeWork、Trae CN、TraeWork CN、Zed、ZCode、T3 Code、Orca 和 WorkBuddy AI，并支持多账号多实例并行运行。
-
 ### Quota & usage management
 
-> Copilot、Windsurf、Kiro、Cursor、Grok CLI、CodeBuddy、CodeBuddy CN、Qoder、Qoder CN、Trae、TraeWork、Trae CN、TraeWork CN、Zed、ZCode、T3 Code、Orca 和 WorkBuddy AI，并支持多账号多实例并行运行。
+> Desktop (仅 macOS) · WorkBuddy · WorkBuddy AI (macOS 和 Windows) · MiniMax Code
 
 ### Automatic failover
 
@@ -40,51 +38,17 @@
 
 ### Multi-agent orchestration
 
-### Parallel execution
-
-> E 账号管理工具，目前支持 Antigravity IDE、Codex、GitHub Copilot、Windsurf、Kiro、Cursor、Grok CLI、CodeBuddy、CodeBuddy CN、Qoder、Qoder CN、Trae、TraeWork、Trae CN、TraeWork CN、Zed、ZCode、T3 Code、Orca 和 WorkBuddy AI，并支持多账号多实例并行运行。
-
-### Workspace isolation
-
-### Model / provider routing
-
-> Codex API 服务**：在 **Grok CLI** 页面完成 OAuth 授权，再打开 **Codex → API 服务 → 添加账号**，按 **Grok** 筛选、勾选账号并保存。
-
-### Multi-provider aggregation
-
-> 어 · 🇧🇷 Português · 🇷🇺 Русский · 🇹🇷 Türkçe · 🇵🇱 Polski · 🇨🇿 Čeština · 🇸🇦 العربية · 🇻🇳 Tiếng Việt · 🇮🇩 Bahasa Indonesia
-
 ### API gateway / proxy
 
-> d，保留客户端 Thread；增量请求继续使用有效上游状态、完整检查点或 WebSocket 历史，缺失上下文或上游明确拒绝时仍可能失败并保留原历史。
+> avity 账号切号逻辑参考：Antigravity-Manager
 
 ### Billing & metering
 
-> tom 工具、客户端工具发现和结果回传；工具由客户端执行，网关不代为执行本地操作。
-
-### Usage analytics
-
-### Session persistence
-
 ### MCP support
-
-> rer 鉴权；可从剪贴板导入 Claude Code settings 或桌面端 Gateway 配置，获取或手动填写模型目录。
-
-### Security & isolation
-
-> 加账号**，按 **Grok** 筛选、勾选账号并保存。
 
 ### GUI / desktop app
 
-> gravity IDE 或官方 CLI（agy）。
-
-### Notifications
-
-> 权作为原账号的附加能力，列表只保留“授权/管理授权”，管理操作打开独立弹框；管理与重新授权不会自动加入服务。
-
-### Voice input
-
-> 使用 gpt-4o-mini-transcribe。
+> uth、Grok apply_patch 协议兼容，以及账号池错误分类与状态恢复边界参考其开源实现：router-for-me/CLIProxyAPI（MIT）
 
 ### Cross-agent support
 
@@ -92,18 +56,16 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 32/100)
-- **Out of the box:** no
-- **Non-programmer friendly:** no
+- **Difficulty:** 🟢 Turnkey (friction score 6/100)
+- **Out of the box:** yes
+- **Non-programmer friendly:** yes
 - **Quickest install:** `brew tap jlcodes99/cockpit-tools https://github.com/jlcodes99/cockpit-tools`
 
 **Signals that make it easy:** Homebrew install, native installer / package
 
-**Signals that add work:** npm install/build
+**Configuration required:** OAuth login flow
 
-**Configuration required:** API key configuration, config.json/yaml/toml, OAuth login flow, sign-in required, database dependency
-
-*Easy. install via Homebrew install, native installer / package; needs npm install/build; configure API key configuration, config.json/yaml/toml; GUI application*
+*Turnkey. install via Homebrew install, native installer / package; configure OAuth login flow; GUI application*
 
 ## Documentation quality
 
@@ -112,6 +74,7 @@ Score **69/100**, based on these detected signals:
 - contains code blocks
 - contains screenshots/diagrams
 - has section headings
+- has a quick-start section
 - documents installation
 - documents configuration
 - has troubleshooting/FAQ
@@ -119,18 +82,17 @@ Score **69/100**, based on these detected signals:
 - mentions licensing
 - has a table of contents
 - has a Chinese translation
-- explains architecture
-- long, detailed README
+- documents changes
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
 | popularity | 87.2 |
-| momentum | 63.7 |
+| momentum | 58.5 |
 | maintenance | 100.0 |
 | documentation | 69.0 |
-| accessibility | 68.0 |
+| accessibility | 100.0 |
 
 ---
 

@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 16,963 |
-| Star velocity | 39.2/day (history basis, 5d span) |
-| Health score | 68/100 |
+| Stars | 17,134 |
+| Star velocity | 63.6/day (history basis, 5d span) |
+| Health score | 73/100 |
 | Documentation | 74/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-08-17 |
-| Last push | 2026-12-29 (0 days ago) |
-| Analyzed README | 59,276 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-30 (0 days ago) |
+| Analyzed README | 61,292 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (10/10).
 
@@ -69,7 +69,7 @@
 
 **Signals that add work:** docker run, helm install, git clone (build from source)
 
-**Configuration required:** API key configuration, .env file, OAuth login flow, sign-in required, database dependency, database migration, server/reverse-proxy setup, process manager
+**Configuration required:** API key configuration, .env file, OAuth login flow, sign-in required, database dependency, server/reverse-proxy setup, process manager
 
 *Involved setup. install via npx one-liner, native installer / package; needs docker run, helm install; configure API key configuration, .env file*
 
@@ -94,8 +94,8 @@ Score **74/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 84.6 |
-| momentum | 32.7 |
+| popularity | 84.7 |
+| momentum | 53.0 |
 | maintenance | 100.0 |
 | documentation | 74.0 |
 | accessibility | 36.0 |

@@ -36,22 +36,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 147,
-  "days_since_push": 28,
+  "age_days": 148,
+  "days_since_push": 29,
   "health_score": 57,
   "health_components": {
     "popularity": 65.8,
-    "momentum": 1.2,
+    "momentum": 0.7,
     "maintenance": 92.0,
     "documentation": 75.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 7,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 1.4,
-    "lifetime_stars_per_day": 13.23,
+    "stars_per_day": 0.8,
+    "lifetime_stars_per_day": 13.14,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -161,11 +161,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:33:48+00:00",
+  "fetched_at": "2026-12-30T11:55:11+00:00",
   "categories": [
-    "agent-runtime",
     "failover",
-    "gateways"
+    "gateways",
+    "model-routing"
   ],
   "primary_category": "gateways",
   "lifecycle": {
@@ -193,14 +193,14 @@
         "security-isolation",
         "self-hosted"
       ],
-      "star_ratio": 50.155,
-      "momentum_ratio": 218.0,
+      "star_ratio": 50.325,
+      "momentum_ratio": 405.25,
       "setup_delta": 2,
       "dominance": 0.99,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "50.16x the stars (97,552 vs 1,945)",
-        "218.00x the star velocity (305.2/day vs 1.4/day)",
+        "50.33x the stars (97,883 vs 1,945)",
+        "405.25x the star velocity (324.2/day vs 0.8/day)",
         "slightly heavier setup (+2 friction, within tolerance)"
       ],
       "reasons_zh": [],

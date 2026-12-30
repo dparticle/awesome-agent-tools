@@ -6,9 +6,9 @@
   "url": "https://github.com/LodyAI/Lody",
   "description": "Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing.",
   "homepage": "https://lody.ai",
-  "stars": 2255,
-  "forks": 259,
-  "open_issues": 422,
+  "stars": 2276,
+  "forks": 263,
+  "open_issues": 437,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -33,29 +33,29 @@
     "vibe-coding"
   ],
   "created_at": "2026-08-07T02:09:16Z",
-  "updated_at": "2026-12-29T12:19:24Z",
-  "pushed_at": "2026-12-29T12:20:44Z",
+  "updated_at": "2026-12-30T10:17:40Z",
+  "pushed_at": "2026-12-30T11:50:56Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 144,
+  "age_days": 145,
   "days_since_push": 0,
-  "health_score": 61,
+  "health_score": 64,
   "health_components": {
     "popularity": 67.1,
-    "momentum": 13.0,
+    "momentum": 27.0,
     "maintenance": 100.0,
     "documentation": 45.0,
     "accessibility": 96.0
   },
-  "tier": "notable",
+  "tier": "recommended",
   "momentum": {
-    "stars_gained": 2255,
-    "days_span": 144,
-    "stars_per_day": 15.66,
-    "lifetime_stars_per_day": 15.66,
-    "basis": "lifetime",
-    "is_fast_riser": false
+    "stars_gained": 162,
+    "days_span": 5,
+    "stars_per_day": 32.4,
+    "lifetime_stars_per_day": 15.7,
+    "basis": "history",
+    "is_fast_riser": true
   },
   "analysis": {
     "full_name": "LodyAI/Lody",
@@ -166,10 +166,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:33:46+00:00",
+  "fetched_at": "2026-12-30T11:55:09+00:00",
   "categories": [
-    "gateways",
-    "isolation-parallelism",
+    "agent-runtime",
+    "desktop-ui",
     "mobile"
   ],
   "primary_category": "mobile",
@@ -198,14 +198,14 @@
         "self-hosted",
         "worktree-isolation"
       ],
-      "star_ratio": 12.938,
-      "momentum_ratio": 4.968,
+      "star_ratio": 12.909,
+      "momentum_ratio": 3.13,
       "setup_delta": 12,
-      "dominance": 0.939,
+      "dominance": 0.882,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "12.94x the stars (29,175 vs 2,255)",
-        "4.97x the star velocity (77.8/day vs 15.7/day)",
+        "12.91x the stars (29,382 vs 2,276)",
+        "3.13x the star velocity (101.4/day vs 32.4/day)",
         "slightly heavier setup (+12 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -235,8 +235,8 @@
           "voice-input",
           "worktree-isolation"
         ],
-        "incumbent_health": 61,
-        "challenger_health": 79,
+        "incumbent_health": 64,
+        "challenger_health": 84,
         "incumbent_setup_score": 12,
         "challenger_setup_score": 24
       }

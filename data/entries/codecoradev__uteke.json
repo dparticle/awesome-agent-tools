@@ -35,12 +35,12 @@
   ],
   "created_at": "2026-05-29T00:27:31Z",
   "updated_at": "2026-12-28T00:52:30Z",
-  "pushed_at": "2026-12-23T12:54:07Z",
+  "pushed_at": "2026-12-29T18:53:56Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "develop",
-  "age_days": 214,
-  "days_since_push": 5,
+  "age_days": 215,
+  "days_since_push": 0,
   "health_score": 53,
   "health_components": {
     "popularity": 50.9,
@@ -54,7 +54,7 @@
     "stars_gained": 3,
     "days_span": 5,
     "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 1.64,
+    "lifetime_stars_per_day": 1.63,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -160,9 +160,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:34:29+00:00",
+  "fetched_at": "2026-12-30T11:56:01+00:00",
   "categories": [
-    "gateways",
+    "agent-runtime",
+    "desktop-ui-2",
     "sessions"
   ],
   "primary_category": "sessions",

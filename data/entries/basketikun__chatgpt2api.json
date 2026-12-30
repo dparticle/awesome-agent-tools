@@ -6,8 +6,8 @@
   "url": "https://github.com/basketikun/chatgpt2api",
   "description": "ChatGPT 官网接口纯协议逆向实现，Go 语言编写，高并发、低内存、高性能。指纹级请求还原，支持 GPT-Image-2.6 生图/改图、GIF 动图、文本模型与语音合成/转写，兼容 OpenAI 接口协议，在线批量生图，号池管理，支持导入 CPA、sub2api 号池，可接入 Cherry Studio、New API 等软件",
   "homepage": "https://linux.do",
-  "stars": 7246,
-  "forks": 1826,
+  "stars": 7248,
+  "forks": 1825,
   "open_issues": 3,
   "language": "Go",
   "license": "MIT",
@@ -19,27 +19,27 @@
     "gpt2api"
   ],
   "created_at": "2026-04-19T14:53:01Z",
-  "updated_at": "2026-12-29T08:50:28Z",
+  "updated_at": "2026-12-30T10:35:33Z",
   "pushed_at": "2026-12-20T01:52:32Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 253,
-  "days_since_push": 9,
+  "age_days": 254,
+  "days_since_push": 10,
   "health_score": 52,
   "health_components": {
     "popularity": 77.2,
-    "momentum": 6.3,
+    "momentum": 5.0,
     "maintenance": 92.0,
     "documentation": 47.0,
     "accessibility": 28.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 38,
+    "stars_gained": 30,
     "days_span": 5,
-    "stars_per_day": 7.6,
-    "lifetime_stars_per_day": 28.64,
+    "stars_per_day": 6.0,
+    "lifetime_stars_per_day": 28.54,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -126,7 +126,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:33:36+00:00",
+  "fetched_at": "2026-12-30T11:54:57+00:00",
   "categories": [
     "billing"
   ],
@@ -152,14 +152,14 @@
         "quota-management",
         "self-hosted"
       ],
-      "star_ratio": 4.657,
-      "momentum_ratio": 2.658,
+      "star_ratio": 4.66,
+      "momentum_ratio": 3.5,
       "setup_delta": 1,
-      "dominance": 0.916,
+      "dominance": 0.951,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "4.66x the stars (33,743 vs 7,246)",
-        "2.66x the star velocity (20.2/day vs 7.6/day)",
+        "4.66x the stars (33,774 vs 7,248)",
+        "3.50x the star velocity (21.0/day vs 6.0/day)",
         "slightly heavier setup (+1 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -182,7 +182,7 @@
           "usage-analytics"
         ],
         "incumbent_health": 52,
-        "challenger_health": 64,
+        "challenger_health": 63,
         "incumbent_setup_score": 72,
         "challenger_setup_score": 73
       }

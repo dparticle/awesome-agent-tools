@@ -6,7 +6,7 @@
   "url": "https://github.com/MemTensor/memmy-agent",
   "description": "🍙  A personal AI agent & local memory hub for all AI agents, gives every AI one shared, fully controlled memory and persistent context — all AI remember the same you. Now supports Claude Code, Codex, OpenClaw and Hermes Agent etc. SideDive is an open-source Mac experiment inspired by OpenAI Skydive. Use voice or text with a compatible LLM.",
   "homepage": "https://memmy.bot",
-  "stars": 2428,
+  "stars": 2427,
   "forks": 243,
   "open_issues": 47,
   "language": "TypeScript",
@@ -34,27 +34,27 @@
     "tui"
   ],
   "created_at": "2026-07-16T07:57:45Z",
-  "updated_at": "2026-12-28T13:50:34Z",
-  "pushed_at": "2026-12-29T08:28:20Z",
+  "updated_at": "2026-12-29T17:28:56Z",
+  "pushed_at": "2026-12-30T06:05:42Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 166,
+  "age_days": 167,
   "days_since_push": 0,
   "health_score": 57,
   "health_components": {
     "popularity": 67.7,
-    "momentum": 2.0,
+    "momentum": 0.8,
     "maintenance": 100.0,
     "documentation": 65.0,
     "accessibility": 58.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 12,
+    "stars_gained": 5,
     "days_span": 5,
-    "stars_per_day": 2.4,
-    "lifetime_stars_per_day": 14.63,
+    "stars_per_day": 1.0,
+    "lifetime_stars_per_day": 14.53,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -164,27 +164,27 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:33:45+00:00",
+  "fetched_at": "2026-12-30T11:55:08+00:00",
   "categories": [
-    "agent-runtime",
     "desktop-ui-2",
-    "sessions"
+    "gateways",
+    "model-routing"
   ],
-  "primary_category": "sessions",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by akitaonrails/ai-memory: covers 100% of capabilities (7/7).",
-    "note_zh": "已被 akitaonrails/ai-memory 取代：covers 100% of capabilities (7/7)。",
-    "superseded_by": "akitaonrails/ai-memory",
+    "note_en": "Superseded by rohitg00/agentmemory: covers 100% of capabilities (7/7).",
+    "note_zh": "已被 rohitg00/agentmemory 取代：covers 100% of capabilities (7/7)。",
+    "superseded_by": "rohitg00/agentmemory",
     "challenger": "",
     "supersede": {
       "incumbent": "memtensor/memmy-agent",
-      "challenger": "akitaonrails/ai-memory",
+      "challenger": "rohitg00/agentmemory",
       "incumbent_name": "MemTensor/memmy-agent",
-      "challenger_name": "akitaonrails/ai-memory",
+      "challenger_name": "rohitg00/agentmemory",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "medium",
+      "confidence": "high",
       "coverage": 1.0,
       "covered": [
         "agent-runtime",
@@ -195,15 +195,15 @@
         "model-routing",
         "team-collaboration"
       ],
-      "star_ratio": 7.173,
-      "momentum_ratio": 10.583,
-      "setup_delta": 4,
-      "dominance": 0.98,
+      "star_ratio": 12.853,
+      "momentum_ratio": 15.8,
+      "setup_delta": -1,
+      "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "7.17x the stars (17,417 vs 2,428)",
-        "10.58x the star velocity (25.4/day vs 2.4/day)",
-        "slightly heavier setup (+4 friction, within tolerance)"
+        "12.85x the stars (31,195 vs 2,427)",
+        "15.80x the star velocity (15.8/day vs 1.0/day)",
+        "no harder to set up (41 vs 42 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -219,20 +219,25 @@
         "challenger_capabilities": [
           "agent-runtime",
           "api-gateway",
+          "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
           "memory-context",
           "model-routing",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
           "security-isolation",
+          "self-hosted",
+          "session-persistence",
           "skills-plugins",
-          "team-collaboration",
-          "worktree-isolation"
+          "team-collaboration"
         ],
         "incumbent_health": 57,
         "challenger_health": 67,
         "incumbent_setup_score": 42,
-        "challenger_setup_score": 46
+        "challenger_setup_score": 41
       }
     }
   }

@@ -6,9 +6,9 @@
   "url": "https://github.com/jlcodes99/cockpit-tools",
   "description": " 🚀 通用 AI IDE 账号管理工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy，多账号切换、配额监控、自动唤醒与多开实例管理。 🚀 Universal AI IDE account manager for Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy, with multi-account switching, quota monitoring, wake-up automation, and multi-insta",
   "homepage": "https://github.com/jlcodes99/cockpit-tools#readme",
-  "stars": 22964,
-  "forks": 2121,
-  "open_issues": 83,
+  "stars": 23032,
+  "forks": 2127,
+  "open_issues": 85,
   "language": "Rust",
   "license": "",
   "topics": [
@@ -23,129 +23,96 @@
     "windsurf"
   ],
   "created_at": "2026-01-16T07:09:32Z",
-  "updated_at": "2026-12-29T12:30:20Z",
-  "pushed_at": "2026-12-28T14:38:16Z",
+  "updated_at": "2026-12-30T11:39:33Z",
+  "pushed_at": "2026-12-30T11:50:58Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 347,
+  "age_days": 348,
   "days_since_push": 0,
-  "health_score": 79,
+  "health_score": 82,
   "health_components": {
     "popularity": 87.2,
-    "momentum": 63.7,
+    "momentum": 58.5,
     "maintenance": 100.0,
     "documentation": 69.0,
-    "accessibility": 68.0
+    "accessibility": 100.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 382,
+    "stars_gained": 351,
     "days_span": 5,
-    "stars_per_day": 76.4,
+    "stars_per_day": 70.2,
     "lifetime_stars_per_day": 66.18,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "jlcodes99/cockpit-tools",
-    "readme_chars": 31433,
+    "readme_chars": 9729,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
       "auto-failover",
       "multi-agent-orchestration",
-      "parallel-execution",
-      "worktree-isolation",
-      "model-routing",
-      "provider-aggregation",
       "api-gateway",
       "billing-metering",
-      "usage-analytics",
-      "session-persistence",
       "mcp-support",
-      "security-isolation",
       "gui-desktop",
-      "notifications",
-      "voice-input",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "multi-account-switching": "dy、CodeBuddy CN、Qoder、Qoder CN、Trae、TraeWork、Trae CN、TraeWork CN、Zed、ZCode、T3 Code、Orca 和 WorkBuddy AI，并支持多账号多实例并行运行。",
-      "quota-management": "Copilot、Windsurf、Kiro、Cursor、Grok CLI、CodeBuddy、CodeBuddy CN、Qoder、Qoder CN、Trae、TraeWork、Trae CN、TraeWork CN、Zed、ZCode、T3 Code、Orca 和 WorkBuddy AI，并支持多账号多实例并行运行。",
+      "multi-account-switching": "",
+      "quota-management": "Desktop (仅 macOS) · WorkBuddy · WorkBuddy AI (macOS 和 Windows) · MiniMax Code",
       "auto-failover": "aude CLI 与 Claude Desktop Gateway 第三方供应商预设、模型映射，以及从会话 JSONL 汇总真实用量的方向参考：CC Switch",
       "multi-agent-orchestration": "",
-      "parallel-execution": "E 账号管理工具，目前支持 Antigravity IDE、Codex、GitHub Copilot、Windsurf、Kiro、Cursor、Grok CLI、CodeBuddy、CodeBuddy CN、Qoder、Qoder CN、Trae、TraeWork、Trae CN、TraeWork CN、Zed、ZCode、T3 Code、Orca 和 WorkBuddy AI，并支持多账号多实例并行运行。",
-      "worktree-isolation": "",
-      "model-routing": "Codex API 服务**：在 **Grok CLI** 页面完成 OAuth 授权，再打开 **Codex → API 服务 → 添加账号**，按 **Grok** 筛选、勾选账号并保存。",
-      "provider-aggregation": "어 · 🇧🇷 Português · 🇷🇺 Русский · 🇹🇷 Türkçe · 🇵🇱 Polski · 🇨🇿 Čeština · 🇸🇦 العربية · 🇻🇳 Tiếng Việt · 🇮🇩 Bahasa Indonesia",
-      "api-gateway": "d，保留客户端 Thread；增量请求继续使用有效上游状态、完整检查点或 WebSocket 历史，缺失上下文或上游明确拒绝时仍可能失败并保留原历史。",
-      "billing-metering": "tom 工具、客户端工具发现和结果回传；工具由客户端执行，网关不代为执行本地操作。",
-      "usage-analytics": "",
-      "session-persistence": "",
-      "mcp-support": "rer 鉴权；可从剪贴板导入 Claude Code settings 或桌面端 Gateway 配置，获取或手动填写模型目录。",
-      "security-isolation": "加账号**，按 **Grok** 筛选、勾选账号并保存。",
-      "gui-desktop": "gravity IDE 或官方 CLI（agy）。",
-      "notifications": "权作为原账号的附加能力，列表只保留“授权/管理授权”，管理操作打开独立弹框；管理与重新授权不会自动加入服务。",
-      "voice-input": "使用 gpt-4o-mini-transcribe。",
+      "api-gateway": "avity 账号切号逻辑参考：Antigravity-Manager",
+      "billing-metering": "",
+      "mcp-support": "",
+      "gui-desktop": "uth、Grok apply_patch 协议兼容，以及账号池错误分类与状态恢复边界参考其开源实现：router-for-me/CLIProxyAPI（MIT）",
       "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Cursor"
     },
     "capability_hits": {
-      "multi-account-switching": 16,
-      "quota-management": 29,
+      "multi-account-switching": 1,
+      "quota-management": 4,
       "auto-failover": 1,
       "multi-agent-orchestration": 1,
-      "parallel-execution": 4,
-      "worktree-isolation": 1,
-      "model-routing": 1,
-      "provider-aggregation": 1,
-      "api-gateway": 14,
-      "billing-metering": 12,
-      "usage-analytics": 1,
-      "session-persistence": 1,
-      "mcp-support": 9,
-      "security-isolation": 3,
-      "gui-desktop": 15,
-      "notifications": 2,
-      "voice-input": 2,
-      "cross-agent-support": 5
+      "api-gateway": 1,
+      "billing-metering": 1,
+      "mcp-support": 1,
+      "gui-desktop": 1,
+      "cross-agent-support": 4
     },
     "friction": {
-      "level": "low",
-      "score": 32,
-      "out_of_the_box": false,
-      "non_programmer_friendly": false,
+      "level": "turnkey",
+      "score": 6,
+      "out_of_the_box": true,
+      "non_programmer_friendly": true,
       "easy_signals": [
         "Homebrew install",
         "native installer / package"
       ],
-      "hard_signals": [
-        "npm install/build"
-      ],
+      "hard_signals": [],
       "config_signals": [
-        "API key configuration",
-        "config.json/yaml/toml",
-        "OAuth login flow",
-        "sign-in required",
-        "database dependency"
+        "OAuth login flow"
       ],
       "friendliness_signals": [
-        "GUI application",
-        "Chinese: beginner/one-click framing"
+        "GUI application"
       ],
       "platforms": [
         "macOS",
         "Windows",
         "Linux"
       ],
-      "note_en": "Easy. install via Homebrew install, native installer / package; needs npm install/build; configure API key configuration, config.json/yaml/toml; GUI application",
-      "note_zh": "较易上手。可通过 Homebrew install、native installer / package 安装；需要 npm install/build；需配置 API key configuration、config.json/yaml/toml；GUI application"
+      "note_en": "Turnkey. install via Homebrew install, native installer / package; configure OAuth login flow; GUI application",
+      "note_zh": "开箱即用。可通过 Homebrew install、native installer / package 安装；需配置 OAuth login flow；GUI application"
     },
     "doc_score": 69,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
       "has section headings",
+      "has a quick-start section",
       "documents installation",
       "documents configuration",
       "has troubleshooting/FAQ",
@@ -153,17 +120,15 @@
       "mentions licensing",
       "has a table of contents",
       "has a Chinese translation",
-      "explains architecture",
-      "long, detailed README"
+      "documents changes"
     ],
     "agents": [
       "Claude Code",
       "Codex",
-      "OpenCode",
       "Cursor",
       "Copilot"
     ],
-    "summary_en": "English · Portuguese (BR) · 한국어 · 简体中文",
+    "summary_en": "🚀 通用 AI IDE 账号管理工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy，多账号切换、配额监控、自动唤醒与多开实例管理。",
     "summary_zh": "",
     "install_hint": "brew tap jlcodes99/cockpit-tools https://github.com/jlcodes99/cockpit-tools",
     "source": "raw:HEAD/README.md",
@@ -173,13 +138,13 @@
       "signals": [
         "Chinese: directory framing"
       ],
-      "external_link_ratio": 0.509
+      "external_link_ratio": 0.925
     },
     "highlights": [
       "Codex API 服务集成 CLIProxyAPI，Codex Live WebRTC/sideband、Responses WebSocket 状态安全、canonical token accounting v2、Multi-Agent V2 兼容、Grok CLI 账号与 OAuth、Grok apply_patch 协议兼容，以及账号池错误分类与状态恢复边界参考其开源…",
-      "WebSocket 默认仅本机访问：监听 127.0.0.1，默认端口 19528，可在设置中关闭或改端口。",
-      "runtimetarget: \"antigravity\"：复用桌面版切号认证规则；2.0 及以上版本写入系统凭据，并同步桌面版的本地回退文件 ~/.gemini/jetski-standalone-oauth-token，并同步已初始化的 agy 会话。",
-      "API 服务：统一由宿主内的 Rust 引擎运行，支持 Responses HTTP/SSE/WebSocket、上下文压缩及 Chat Completions、Claude、Gemini、Ollama 协议兼容。"
+      "Codex、Claude CLI 与 Claude Desktop Gateway 第三方供应商预设、模型映射，以及从会话 JSONL 汇总真实用量的方向参考：CC Switch",
+      "Antigravity 账号切号逻辑参考：Antigravity-Manager",
+      "Codex 账号代理使用 Mihomo 独立进程处理受支持的 Clash 节点与分组，节点参数、嵌套分组与内置阻断策略的配置语义、本地连接日志接口以及健康检查与故障转移设计参考其官方源码和文档；内核由用户主动下载或导入，宿主安装包不内置，不代表官方合作关系。"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -190,11 +155,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:33:33+00:00",
+  "fetched_at": "2026-12-30T11:54:52+00:00",
   "categories": [
-    "billing",
-    "isolation-parallelism",
-    "sessions-2"
+    "billing"
   ],
   "primary_category": "billing",
   "lifecycle": {

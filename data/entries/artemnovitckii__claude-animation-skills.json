@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "full_name": "artemnovitckii/claude-animation-skills",
+  "name": "claude-animation-skills",
+  "owner": "artemnovitckii",
+  "url": "https://github.com/artemnovitckii/claude-animation-skills",
+  "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
+  "homepage": "https://novitckii.com/resources/animation-skills/",
+  "stars": 4549,
+  "forks": 710,
+  "open_issues": 15,
+  "language": "HTML",
+  "license": "MIT",
+  "topics": [
+    "animation",
+    "claude-code",
+    "claude-skills",
+    "hyperframes",
+    "low-poly",
+    "motion-graphics",
+    "reels",
+    "threejs",
+    "voxel"
+  ],
+  "created_at": "2026-11-01T02:53:31Z",
+  "updated_at": "2026-12-30T11:43:23Z",
+  "pushed_at": "2026-12-14T01:59:55Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 59,
+  "days_since_push": 16,
+  "health_score": 68,
+  "health_components": {
+    "popularity": 73.2,
+    "momentum": 64.3,
+    "maintenance": 92.0,
+    "documentation": 35.0,
+    "accessibility": 69.0
+  },
+  "tier": "recommended",
+  "momentum": {
+    "stars_gained": 4549,
+    "days_span": 59,
+    "stars_per_day": 77.1,
+    "lifetime_stars_per_day": 77.1,
+    "basis": "lifetime",
+    "is_fast_riser": true
+  },
+  "analysis": {
+    "full_name": "artemnovitckii/claude-animation-skills",
+    "readme_chars": 6779,
+    "capabilities": [
+      "skills-plugins"
+    ],
+    "capability_evidence": {
+      "skills-plugins": ""
+    },
+    "capability_hits": {
+      "skills-plugins": 1
+    },
+    "friction": {
+      "level": "low",
+      "score": 31,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
+      "easy_signals": [
+        "Homebrew install"
+      ],
+      "hard_signals": [
+        "git clone (build from source)"
+      ],
+      "config_signals": [
+        "server/reverse-proxy setup"
+      ],
+      "friendliness_signals": [],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "note_en": "Easy. install via Homebrew install; needs git clone (build from source); configure server/reverse-proxy setup",
+      "note_zh": "较易上手。可通过 Homebrew install 安装；需要 git clone (build from source)；需配置 server/reverse-proxy setup"
+    },
+    "doc_score": 35,
+    "doc_signals": [
+      "contains code blocks",
+      "contains screenshots/diagrams",
+      "has section headings",
+      "documents installation",
+      "mentions licensing"
+    ],
+    "agents": [
+      "Claude Code"
+    ],
+    "summary_en": "Type /ps2 grandma outruns the cops in Claude Code and get a finished vertical animation.",
+    "summary_zh": "",
+    "install_hint": "brew install ffmpeg node        # if you don't have them",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 1.328
+    },
+    "highlights": [
+      "Most skills are quick. You get an mp4 (1080x1920, 30 fps, no sound) and a contact sheet with Instagram's safe area marked. The 2D ones render in about 10 seconds, the 3D ones in about 1.5 t…"
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "rising",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-30T11:54:31+00:00",
+  "categories": [
+    "desktop-ui"
+  ],
+  "primary_category": "desktop-ui",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

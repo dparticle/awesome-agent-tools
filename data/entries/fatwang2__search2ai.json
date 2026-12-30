@@ -7,8 +7,8 @@
   "description": "Self-hosted search gateway for AI agents. Unified search, news and page extraction with provider fallback. REST API, MCP server and TypeScript library.",
   "homepage": "https://s1.dev/open-source/search2ai",
   "stars": 1300,
-  "forks": 211,
-  "open_issues": 20,
+  "forks": 212,
+  "open_issues": 17,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -29,32 +29,32 @@
   ],
   "created_at": "2023-12-18T02:02:46Z",
   "updated_at": "2026-12-28T22:18:37Z",
-  "pushed_at": "2026-12-23T08:40:38Z",
+  "pushed_at": "2026-12-29T14:19:20Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1107,
-  "days_since_push": 6,
+  "age_days": 1108,
+  "days_since_push": 0,
   "health_score": 53,
   "health_components": {
     "popularity": 62.3,
-    "momentum": 0.7,
+    "momentum": 0.3,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 34.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 4,
+    "stars_gained": 2,
     "days_span": 5,
-    "stars_per_day": 0.8,
+    "stars_per_day": 0.4,
     "lifetime_stars_per_day": 1.17,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "fatwang2/search2ai",
-    "readme_chars": 28503,
+    "readme_chars": 28983,
     "capabilities": [
       "parallel-execution",
       "model-routing",
@@ -132,13 +132,13 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.281
+      "external_link_ratio": 0.276
     },
     "highlights": [
-      "Google returns at most 10 results per query; the current Brave, Tavily, Outcrawl and Sofya adapters cap results at 20, the cloro adapter at 20 (two pages), or 10 (one page) when a time filt…",
       "Client API compatibility: v0.3.1 includes the first SearXNG, Exa, Tavily, Search1API and Firecrawl single-page adapters.",
       "Existing API clients: supported Exa, Tavily, Search1API, SearXNG and Firecrawl single-page calls can use dedicated HTTP API / SDK compatibility endpoints.",
-      "API Base URL to http://localhost:3014/v1, or your deployment URL plus /v1."
+      "API Base URL to http://localhost:3014/v1, or your deployment URL plus /v1.",
+      "Client tools are merged, and parameters such as temperature and responseformat are preserved."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -149,75 +149,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:33:56+00:00",
+  "fetched_at": "2026-12-30T11:55:21+00:00",
   "categories": [
-    "gateways"
+    "gateways",
+    "parallelism"
   ],
-  "primary_category": "gateways",
+  "primary_category": "parallelism",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "affaan-m/ECC",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "fatwang2/search2ai",
-      "challenger": "affaan-m/ecc",
-      "incumbent_name": "fatwang2/search2ai",
-      "challenger_name": "affaan-m/ECC",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "api-gateway",
-        "mcp-support",
-        "model-routing",
-        "parallel-execution",
-        "self-hosted"
-      ],
-      "star_ratio": 254.936,
-      "momentum_ratio": 938.75,
-      "setup_delta": -9,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "254.94x the stars (331,417 vs 1,300)",
-        "938.75x the star velocity (751.0/day vs 0.8/day)",
-        "no harder to set up (57 vs 66 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "api-gateway",
-          "mcp-support",
-          "model-routing",
-          "parallel-execution",
-          "self-hosted"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "parallel-execution",
-          "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 53,
-        "challenger_health": 89,
-        "incumbent_setup_score": 66,
-        "challenger_setup_score": 57
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

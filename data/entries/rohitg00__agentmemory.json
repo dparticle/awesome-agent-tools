@@ -6,9 +6,9 @@
   "url": "https://github.com/rohitg00/agentmemory",
   "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
   "homepage": "https://www.agent-memory.dev",
-  "stars": 31178,
-  "forks": 2807,
-  "open_issues": 280,
+  "stars": 31195,
+  "forks": 2808,
+  "open_issues": 281,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -33,27 +33,27 @@
     "rex-plugin"
   ],
   "created_at": "2026-02-25T07:32:52Z",
-  "updated_at": "2026-12-29T12:10:40Z",
-  "pushed_at": "2026-12-29T12:16:44Z",
+  "updated_at": "2026-12-30T11:10:47Z",
+  "pushed_at": "2026-12-30T11:36:24Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 307,
+  "age_days": 308,
   "days_since_push": 0,
   "health_score": 67,
   "health_components": {
     "popularity": 89.9,
-    "momentum": 14.8,
+    "momentum": 13.2,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 59.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 89,
+    "stars_gained": 79,
     "days_span": 5,
-    "stars_per_day": 17.8,
-    "lifetime_stars_per_day": 101.56,
+    "stars_per_day": 15.8,
+    "lifetime_stars_per_day": 101.28,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -204,7 +204,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:33:32+00:00",
+  "fetched_at": "2026-12-30T11:54:52+00:00",
   "categories": [
     "desktop-ui",
     "gateways",

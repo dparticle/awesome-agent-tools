@@ -7,8 +7,8 @@
   "description": "Unified coding agent orchestration — CLI, plugin & MCP for async delegation and programmable workflows across Antigravity, Codex, Claude Code, DeepSeek Harness, and Grok.",
   "homepage": "https://lastwhisper.dev/en/zen-of-harness-engineering/cospan-intro/",
   "stars": 354,
-  "forks": 35,
-  "open_issues": 7,
+  "forks": 36,
+  "open_issues": 11,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "workflow-orchestration"
   ],
   "created_at": "2026-11-15T18:09:13Z",
-  "updated_at": "2026-12-29T11:30:26Z",
-  "pushed_at": "2026-12-28T08:46:40Z",
+  "updated_at": "2026-12-29T13:24:39Z",
+  "pushed_at": "2026-12-29T14:13:37Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 43,
-  "days_since_push": 1,
-  "health_score": 58,
+  "age_days": 44,
+  "days_since_push": 0,
+  "health_score": 57,
   "health_components": {
     "popularity": 51.0,
-    "momentum": 3.0,
+    "momentum": 1.8,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 90.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 18,
+    "stars_gained": 11,
     "days_span": 5,
-    "stars_per_day": 3.6,
-    "lifetime_stars_per_day": 8.23,
+    "stars_per_day": 2.2,
+    "lifetime_stars_per_day": 8.05,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "keli-wen/cospan",
-    "readme_chars": 23228,
+    "readme_chars": 23809,
     "capabilities": [
       "multi-agent-orchestration",
       "worktree-isolation",
@@ -150,7 +150,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.431
+      "external_link_ratio": 0.42
     },
     "highlights": [
       "Live browser & GUI testing via a computer-use harness (Claude Code → Codex) — Keep code edits and unit tests in claude (sonnet), while codex (terra) drives a real browser viewport to catch…",
@@ -170,13 +170,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:34:29+00:00",
+  "fetched_at": "2026-12-30T11:56:00+00:00",
   "categories": [
     "agent-runtime",
     "desktop-ui",
-    "isolation-parallelism"
+    "model-routing"
   ],
-  "primary_category": "isolation-parallelism",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

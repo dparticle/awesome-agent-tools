@@ -6,7 +6,7 @@
   "url": "https://github.com/josstei/maestro-orchestrate",
   "description": "Multi-agent orchestration platform for Gemini CLI, Claude Code, Codex, and Qwen Code — 39 specialists, parallel subagents, persistent sessions, and built-in code review, debugging, security, SEO, accessibility, and compliance tools",
   "homepage": "https://josstei.github.io/maestro-orchestrate/",
-  "stars": 495,
+  "stars": 496,
   "forks": 41,
   "open_issues": 6,
   "language": "JavaScript",
@@ -34,26 +34,26 @@
     "subagents"
   ],
   "created_at": "2026-02-09T06:49:37Z",
-  "updated_at": "2026-12-26T10:48:57Z",
+  "updated_at": "2026-12-30T11:35:32Z",
   "pushed_at": "2026-11-02T04:41:58Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 323,
-  "days_since_push": 57,
+  "age_days": 324,
+  "days_since_push": 58,
   "health_score": 46,
   "health_components": {
     "popularity": 53.9,
-    "momentum": 0.0,
+    "momentum": 0.2,
     "maintenance": 78.0,
     "documentation": 61.0,
     "accessibility": 49.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.0,
+    "stars_per_day": 0.2,
     "lifetime_stars_per_day": 1.53,
     "basis": "history",
     "is_fast_riser": false
@@ -135,22 +135,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:34:18+00:00",
+  "fetched_at": "2026-12-30T11:55:48+00:00",
   "categories": [
-    "sessions"
+    "desktop-ui"
   ],
-  "primary_category": "sessions",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by microsoft/TokenEconomizer: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 microsoft/TokenEconomizer 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "microsoft/TokenEconomizer",
+    "note_en": "Superseded by hoangsonww/Claude-Code-Agent-Monitor: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 hoangsonww/Claude-Code-Agent-Monitor 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "hoangsonww/Claude-Code-Agent-Monitor",
     "challenger": "",
     "supersede": {
       "incumbent": "josstei/maestro-orchestrate",
-      "challenger": "microsoft/tokeneconomizer",
+      "challenger": "hoangsonww/claude-code-agent-monitor",
       "incumbent_name": "josstei/maestro-orchestrate",
-      "challenger_name": "microsoft/TokenEconomizer",
+      "challenger_name": "hoangsonww/Claude-Code-Agent-Monitor",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -161,15 +161,15 @@
         "multi-agent-orchestration",
         "session-persistence"
       ],
-      "star_ratio": 19.756,
-      "momentum_ratio": 408.0,
-      "setup_delta": -15,
-      "dominance": 1.0,
+      "star_ratio": 2.599,
+      "momentum_ratio": 12.0,
+      "setup_delta": -21,
+      "dominance": 0.967,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "19.76x the stars (9,779 vs 495)",
-        "408.00x the star velocity (20.4/day vs 0.0/day)",
-        "no harder to set up (36 vs 51 friction)"
+        "2.60x the stars (1,289 vs 496)",
+        "12.00x the star velocity (2.4/day vs 0.2/day)",
+        "no harder to set up (30 vs 51 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -186,13 +186,13 @@
           "mcp-support",
           "multi-agent-orchestration",
           "notifications",
-          "security-isolation",
-          "session-persistence"
+          "session-persistence",
+          "skills-plugins"
         ],
         "incumbent_health": 46,
-        "challenger_health": 64,
+        "challenger_health": 56,
         "incumbent_setup_score": 51,
-        "challenger_setup_score": 36
+        "challenger_setup_score": 30
       }
     }
   }

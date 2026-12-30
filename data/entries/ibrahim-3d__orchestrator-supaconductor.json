@@ -28,8 +28,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 314,
-  "days_since_push": 92,
+  "age_days": 315,
+  "days_since_push": 93,
   "health_score": 40,
   "health_components": {
     "popularity": 51.6,
@@ -41,7 +41,7 @@
   "tier": "watchlist",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 50,
+    "days_span": 51,
     "stars_per_day": 0.0,
     "lifetime_stars_per_day": 1.21,
     "basis": "history",
@@ -136,7 +136,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:34:26+00:00",
+  "fetched_at": "2026-12-30T11:55:57+00:00",
   "categories": [
     "desktop-ui",
     "isolation-parallelism"
@@ -144,15 +144,15 @@
   "primary_category": "isolation-parallelism",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by iOfficeAI/AionUi: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 iOfficeAI/AionUi 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "iOfficeAI/AionUi",
+    "note_en": "Superseded by chen9965/shift: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 chen9965/shift 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "chen9965/shift",
     "challenger": "",
     "supersede": {
       "incumbent": "ibrahim-3d/orchestrator-supaconductor",
-      "challenger": "iofficeai/aionui",
+      "challenger": "chen9965/shift",
       "incumbent_name": "Ibrahim-3d/orchestrator-supaconductor",
-      "challenger_name": "iOfficeAI/AionUi",
+      "challenger_name": "chen9965/shift",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -164,15 +164,15 @@
         "parallel-execution",
         "worktree-isolation"
       ],
-      "star_ratio": 92.06,
-      "momentum_ratio": 284.0,
-      "setup_delta": -70,
+      "star_ratio": 3.727,
+      "momentum_ratio": 20.0,
+      "setup_delta": -42,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "92.06x the stars (35,075 vs 381)",
-        "284.00x the star velocity (14.2/day vs 0.0/day)",
-        "no harder to set up (2 vs 72 friction)"
+        "3.73x the stars (1,420 vs 381)",
+        "20.00x the star velocity (1.0/day vs 0.0/day)",
+        "no harder to set up (30 vs 72 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -185,22 +185,24 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "api-gateway",
+          "auto-failover",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
+          "multi-account-switching",
           "multi-agent-orchestration",
           "notifications",
           "parallel-execution",
-          "remote-control",
+          "security-isolation",
+          "self-hosted",
           "skills-plugins",
-          "team-collaboration",
+          "usage-analytics",
           "worktree-isolation"
         ],
         "incumbent_health": 40,
-        "challenger_health": 66,
+        "challenger_health": 58,
         "incumbent_setup_score": 72,
-        "challenger_setup_score": 2
+        "challenger_setup_score": 30
       }
     }
   }

@@ -18,21 +18,21 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 746,
-  "days_since_push": 20,
+  "age_days": 747,
+  "days_since_push": 21,
   "health_score": 46,
   "health_components": {
     "popularity": 55.4,
-    "momentum": 0.2,
+    "momentum": 0.0,
     "maintenance": 92.0,
     "documentation": 35.0,
     "accessibility": 54.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 0,
     "days_span": 5,
-    "stars_per_day": 0.2,
+    "stars_per_day": 0.0,
     "lifetime_stars_per_day": 0.79,
     "basis": "history",
     "is_fast_riser": false
@@ -124,22 +124,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:34:12+00:00",
+  "fetched_at": "2026-12-30T11:55:40+00:00",
   "categories": [
     "gateways"
   ],
   "primary_category": "gateways",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by nexu-io/opengame: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 nexu-io/opengame 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "nexu-io/opengame",
+    "note_en": "Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 cheaper-inference/OmniRoute 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "cheaper-inference/OmniRoute",
     "challenger": "",
     "supersede": {
       "incumbent": "kagisearch/kagimcp",
-      "challenger": "nexu-io/opengame",
+      "challenger": "cheaper-inference/omniroute",
       "incumbent_name": "kagisearch/kagimcp",
-      "challenger_name": "nexu-io/opengame",
+      "challenger_name": "cheaper-inference/OmniRoute",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -150,15 +150,15 @@
         "model-routing",
         "self-hosted"
       ],
-      "star_ratio": 13.603,
-      "momentum_ratio": 428.0,
-      "setup_delta": -23,
+      "star_ratio": 166.185,
+      "momentum_ratio": 6484.0,
+      "setup_delta": -14,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "13.60x the stars (8,012 vs 589)",
-        "428.00x the star velocity (85.6/day vs 0.2/day)",
-        "no harder to set up (23 vs 46 friction)"
+        "166.19x the stars (97,883 vs 589)",
+        "6484.00x the star velocity (324.2/day vs 0.0/day)",
+        "no harder to set up (32 vs 46 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -170,17 +170,28 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "api-gateway",
+          "auto-failover",
           "billing-metering",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
+          "memory-context",
+          "mobile-access",
           "model-routing",
-          "self-hosted"
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-management",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "usage-analytics",
+          "worktree-isolation"
         ],
         "incumbent_health": 46,
-        "challenger_health": 78,
+        "challenger_health": 94,
         "incumbent_setup_score": 46,
-        "challenger_setup_score": 23
+        "challenger_setup_score": 32
       }
     }
   }

@@ -12,16 +12,16 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 54,392 |
-| Star velocity | 50.2/day (history basis, 5d span) |
-| Health score | 69/100 |
+| Stars | 54,441 |
+| Star velocity | 46.4/day (history basis, 5d span) |
+| Health score | 68/100 |
 | Documentation | 75/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🔻 Superseded |
 | License | AGPL-3.0 |
 | Language | Go |
 | Created | 2023-11-10 |
-| Last push | 2026-12-28 (0 days ago) |
+| Last push | 2026-12-30 (0 days ago) |
 | Analyzed README | 17,992 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** — Superseded by cheaper-inference/OmniRoute: covers 100% of capabilities (7/7).
@@ -87,7 +87,7 @@ Score **75/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 94.7 |
-| momentum | 41.8 |
+| momentum | 38.7 |
 | maintenance | 100.0 |
 | documentation | 75.0 |
 | accessibility | 0.0 |

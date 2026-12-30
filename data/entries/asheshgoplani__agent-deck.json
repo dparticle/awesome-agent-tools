@@ -6,9 +6,9 @@
   "url": "https://github.com/asheshgoplani/agent-deck",
   "description": "Terminal session manager for AI coding agents. One TUI for Claude, Gemini, OpenCode, Codex, and more.",
   "homepage": "https://discord.gg/e4xSs6NBN8",
-  "stars": 1471,
-  "forks": 279,
-  "open_issues": 51,
+  "stars": 1476,
+  "forks": 281,
+  "open_issues": 43,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -32,12 +32,12 @@
     "tui"
   ],
   "created_at": "2025-12-03T17:08:12Z",
-  "updated_at": "2026-12-29T09:24:19Z",
-  "pushed_at": "2026-12-29T12:24:41Z",
+  "updated_at": "2026-12-30T09:55:41Z",
+  "pushed_at": "2026-12-30T11:27:11Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 390,
+  "age_days": 391,
   "days_since_push": 0,
   "health_score": 60,
   "health_components": {
@@ -162,7 +162,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:33:50+00:00",
+  "fetched_at": "2026-12-30T11:55:14+00:00",
   "categories": [
     "desktop-ui",
     "isolation-parallelism",

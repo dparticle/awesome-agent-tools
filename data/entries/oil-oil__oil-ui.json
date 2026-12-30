@@ -6,7 +6,7 @@
   "url": "https://github.com/oil-oil/oil-ui",
   "description": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。",
   "homepage": "https://ui.oiloil.org",
-  "stars": 4949,
+  "stars": 4966,
   "forks": 289,
   "open_issues": 4,
   "language": "Python",
@@ -27,33 +27,33 @@
     "ux-design"
   ],
   "created_at": "2026-09-30T03:55:35Z",
-  "updated_at": "2026-12-29T10:15:02Z",
-  "pushed_at": "2026-12-22T15:58:07Z",
+  "updated_at": "2026-12-30T11:26:02Z",
+  "pushed_at": "2026-12-30T09:37:21Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 90,
-  "days_since_push": 6,
+  "age_days": 91,
+  "days_since_push": 0,
   "health_score": 65,
   "health_components": {
     "popularity": 73.9,
-    "momentum": 17.8,
+    "momentum": 18.7,
     "maintenance": 100.0,
     "documentation": 51.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 107,
+    "stars_gained": 112,
     "days_span": 5,
-    "stars_per_day": 21.4,
-    "lifetime_stars_per_day": 54.99,
+    "stars_per_day": 22.4,
+    "lifetime_stars_per_day": 54.57,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "oil-oil/oil-ui",
-    "readme_chars": 19544,
+    "readme_chars": 19672,
     "capabilities": [
       "skills-plugins",
       "agent-runtime",
@@ -120,7 +120,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.535
+      "external_link_ratio": 1.525
     },
     "highlights": [
       "Agent & scenario guides: Claude Code · OpenAI Codex · SaaS Landing Pages · Dashboards & Workspaces · Interactive Walkthrough",
@@ -142,11 +142,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:33:14+00:00",
+  "fetched_at": "2026-12-30T11:54:30+00:00",
   "categories": [
     "agent-runtime",
-    "desktop-ui",
-    "desktop-ui-2"
+    "desktop-ui"
   ],
   "primary_category": "desktop-ui",
   "lifecycle": {

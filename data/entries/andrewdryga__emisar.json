@@ -39,22 +39,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 224,
-  "days_since_push": 0,
+  "age_days": 225,
+  "days_since_push": 1,
   "health_score": 52,
   "health_components": {
     "popularity": 53.4,
-    "momentum": 0.0,
+    "momentum": 0.2,
     "maintenance": 100.0,
     "documentation": 53.0,
     "accessibility": 75.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 2.1,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 2.09,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -145,16 +145,73 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:34:20+00:00",
+  "fetched_at": "2026-12-30T11:55:50+00:00",
   "categories": [
-    "security"
+    "mobile",
+    "model-routing"
   ],
-  "primary_category": "security",
+  "primary_category": "mobile",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by getpaseo/paseo: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 getpaseo/paseo 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "getpaseo/paseo",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "andrewdryga/emisar",
+      "challenger": "getpaseo/paseo",
+      "incumbent_name": "AndrewDryga/emisar",
+      "challenger_name": "getpaseo/paseo",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "mcp-support",
+        "remote-control",
+        "security-isolation"
+      ],
+      "star_ratio": 62.515,
+      "momentum_ratio": 507.0,
+      "setup_delta": -1,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "62.51x the stars (29,382 vs 470)",
+        "507.00x the star velocity (101.4/day vs 0.2/day)",
+        "no harder to set up (24 vs 25 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "remote-control",
+          "security-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "remote-control",
+          "security-isolation",
+          "self-hosted",
+          "skills-plugins",
+          "voice-input",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 52,
+        "challenger_health": 84,
+        "incumbent_setup_score": 25,
+        "challenger_setup_score": 24
+      }
+    }
   }
 }

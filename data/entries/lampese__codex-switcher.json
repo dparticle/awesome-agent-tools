@@ -6,9 +6,9 @@
   "url": "https://github.com/Lampese/codex-switcher",
   "description": "A Desktop Application for Managing Multiple OpenAI Codex CLI Accounts",
   "homepage": "",
-  "stars": 1010,
-  "forks": 176,
-  "open_issues": 82,
+  "stars": 1015,
+  "forks": 178,
+  "open_issues": 42,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -21,33 +21,33 @@
     "vibe-coding"
   ],
   "created_at": "2026-01-14T02:44:13Z",
-  "updated_at": "2026-12-29T09:42:50Z",
-  "pushed_at": "2026-12-29T06:23:20Z",
+  "updated_at": "2026-12-30T08:41:10Z",
+  "pushed_at": "2026-12-30T08:11:18Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 349,
+  "age_days": 350,
   "days_since_push": 0,
-  "health_score": 52,
+  "health_score": 51,
   "health_components": {
     "popularity": 60.1,
-    "momentum": 2.3,
+    "momentum": 3.2,
     "maintenance": 100.0,
-    "documentation": 39.0,
-    "accessibility": 72.0
+    "documentation": 42.0,
+    "accessibility": 58.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 14,
+    "stars_gained": 19,
     "days_span": 5,
-    "stars_per_day": 2.8,
-    "lifetime_stars_per_day": 2.89,
+    "stars_per_day": 3.8,
+    "lifetime_stars_per_day": 2.9,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "Lampese/codex-switcher",
-    "readme_chars": 23472,
+    "readme_chars": 32374,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -59,24 +59,24 @@
     "capability_evidence": {
       "multi-account-switching": "ew real-time 5-hour session and weekly usage, reset timing, credits, and subscription expiry",
       "quota-management": "import, export, and manage multiple Codex accounts in one place",
-      "auto-failover": "restore the window’s position and size.",
-      "multi-agent-orchestration": "e **Auto-resume interrupted conversations after switching** in Settings or the close-and-switch confirmation dialog.",
+      "auto-failover": "to restore the window’s position and size.",
+      "multi-agent-orchestration": "nable Auto-resume interrupted conversations after switching in Settings or the close-and-switch confirmation dialog.",
       "gui-desktop": "update package is available, the app shows an update prompt and can install it from inside the app. ### Build from Source #### Prerequisites - Node.js (v18+) - pnpm - Rust > Windows: the pnpm tauri script runs through a…",
       "cross-agent-support": "Mentions Claude Code, Codex"
     },
     "capability_hits": {
       "multi-account-switching": 5,
-      "quota-management": 6,
+      "quota-management": 5,
       "auto-failover": 4,
       "multi-agent-orchestration": 1,
-      "gui-desktop": 8,
+      "gui-desktop": 9,
       "cross-agent-support": 2
     },
     "friction": {
-      "level": "low",
-      "score": 36,
+      "level": "moderate",
+      "score": 42,
       "out_of_the_box": false,
-      "non_programmer_friendly": true,
+      "non_programmer_friendly": false,
       "easy_signals": [
         "download a release binary",
         "native installer / package"
@@ -88,7 +88,8 @@
       "config_signals": [
         "environment variables",
         "OAuth login flow",
-        "sign-in required"
+        "sign-in required",
+        "server/reverse-proxy setup"
       ],
       "friendliness_signals": [
         "GUI application"
@@ -99,10 +100,10 @@
         "Linux",
         "Web"
       ],
-      "note_en": "Easy. install via download a release binary, native installer / package; needs git clone (build from source), pnpm install/build; configure environment variables, OAuth login flow; GUI application",
-      "note_zh": "较易上手。可通过 download a release binary、native installer / package 安装；需要 git clone (build from source)、pnpm install/build；需配置 environment variables、OAuth login flow；GUI application"
+      "note_en": "Some setup. install via download a release binary, native installer / package; needs git clone (build from source), pnpm install/build; configure environment variables, OAuth login flow; GUI application",
+      "note_zh": "需要一些配置。可通过 download a release binary、native installer / package 安装；需要 git clone (build from source)、pnpm install/build；需配置 environment variables、OAuth login flow；GUI application"
     },
-    "doc_score": 39,
+    "doc_score": 42,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -124,7 +125,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.341
+      "external_link_ratio": 0.309
     },
     "highlights": [
       "Timed – pick specific times of day (e.g.",
@@ -141,22 +142,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:34:01+00:00",
+  "fetched_at": "2026-12-30T11:55:28+00:00",
   "categories": [
     "billing"
   ],
   "primary_category": "billing",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by jlcodes99/cockpit-tools: covers 100% of capabilities (6/6).",
-    "note_zh": "已被 jlcodes99/cockpit-tools 取代：covers 100% of capabilities (6/6)。",
-    "superseded_by": "jlcodes99/cockpit-tools",
+    "note_en": "Superseded by WhiteBr1ck/agy-powertools: covers 100% of capabilities (6/6).",
+    "note_zh": "已被 WhiteBr1ck/agy-powertools 取代：covers 100% of capabilities (6/6)。",
+    "superseded_by": "WhiteBr1ck/agy-powertools",
     "challenger": "",
     "supersede": {
       "incumbent": "lampese/codex-switcher",
-      "challenger": "jlcodes99/cockpit-tools",
+      "challenger": "whitebr1ck/agy-powertools",
       "incumbent_name": "Lampese/codex-switcher",
-      "challenger_name": "jlcodes99/cockpit-tools",
+      "challenger_name": "WhiteBr1ck/agy-powertools",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -169,15 +170,15 @@
         "multi-agent-orchestration",
         "quota-management"
       ],
-      "star_ratio": 22.737,
-      "momentum_ratio": 27.286,
-      "setup_delta": -4,
+      "star_ratio": 7.461,
+      "momentum_ratio": 9.632,
+      "setup_delta": -18,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "22.74x the stars (22,964 vs 1,010)",
-        "27.29x the star velocity (76.4/day vs 2.8/day)",
-        "no harder to set up (32 vs 36 friction)"
+        "7.46x the stars (7,573 vs 1,015)",
+        "9.63x the star velocity (36.6/day vs 3.8/day)",
+        "no harder to set up (24 vs 42 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -190,7 +191,7 @@
           "quota-management"
         ],
         "challenger_capabilities": [
-          "api-gateway",
+          "agent-runtime",
           "auto-failover",
           "billing-metering",
           "cross-agent-support",
@@ -200,19 +201,17 @@
           "multi-account-switching",
           "multi-agent-orchestration",
           "notifications",
-          "parallel-execution",
-          "provider-aggregation",
+          "quota-distribution",
           "quota-management",
+          "remote-control",
           "security-isolation",
-          "session-persistence",
           "usage-analytics",
-          "voice-input",
           "worktree-isolation"
         ],
-        "incumbent_health": 52,
-        "challenger_health": 79,
-        "incumbent_setup_score": 36,
-        "challenger_setup_score": 32
+        "incumbent_health": 51,
+        "challenger_health": 70,
+        "incumbent_setup_score": 42,
+        "challenger_setup_score": 24
       }
     }
   }

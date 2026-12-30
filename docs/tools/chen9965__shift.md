@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,421 |
-| Star velocity | 1.4/day (history basis, 5d span) |
+| Stars | 1,420 |
+| Star velocity | 1.0/day (history basis, 6d span) |
 | Health score | 58/100 |
 | Documentation | 73/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-11-30 |
-| Last push | 2026-12-27 (2 days ago) |
-| Analyzed README | 20,469 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-29 (0 days ago) |
+| Analyzed README | 21,474 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,7 +32,7 @@
 
 ### Automatic failover
 
-> in OS encrypted storage (DPAPI / Keychain), web mode reads env vars — never plaintext config.
+> v0.4.0 · Run shiftconnections before starting work.
 
 ### Multi-agent orchestration
 
@@ -113,8 +113,8 @@ Score **73/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 63.1 |
-| momentum | 1.2 |
+| popularity | 63.0 |
+| momentum | 0.8 |
 | maintenance | 100.0 |
 | documentation | 73.0 |
 | accessibility | 70.0 |

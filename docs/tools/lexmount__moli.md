@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 25,671 |
-| Star velocity | 39.4/day (history basis, 5d span) |
-| Health score | 73/100 |
-| Documentation | 50/100 |
+| Stars | 25,720 |
+| Star velocity | 32.8/day (history basis, 5d span) |
+| Health score | 71/100 |
+| Documentation | 49/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-08-10 |
-| Last push | 2026-12-29 (0 days ago) |
-| Analyzed README | 22,551 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-30 (0 days ago) |
+| Analyzed README | 21,810 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -45,7 +45,7 @@
 
 ## Documentation quality
 
-Score **50/100**, based on these detected signals:
+Score **49/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -61,9 +61,9 @@ Score **50/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 88.2 |
-| momentum | 32.8 |
+| momentum | 27.3 |
 | maintenance | 100.0 |
-| documentation | 50.0 |
+| documentation | 49.0 |
 | accessibility | 100.0 |
 
 ---

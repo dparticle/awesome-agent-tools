@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 7,542 |
-| Star velocity | 39.4/day (history basis, 5d span) |
-| Health score | 67/100 |
-| Documentation | 58/100 |
+| Stars | 7,573 |
+| Star velocity | 36.6/day (history basis, 5d span) |
+| Health score | 70/100 |
+| Documentation | 59/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-11-16 |
-| Last push | 2026-12-28 (1 days ago) |
-| Analyzed README | 29,954 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-29 (0 days ago) |
+| Analyzed README | 30,788 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -44,7 +44,7 @@
 
 ### Multi-agent orchestration
 
-> ll Request 在 plugins/registry.json 提交收录申请。
+> - macos 修复 macOS 和 Linux 上自动重启时，可能把刚打开的新窗口一起关掉的问题 (#934)
 
 ### Workspace isolation
 
@@ -86,19 +86,21 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 38/100)
-- **Out of the box:** no
+- **Difficulty:** 🟢 Easy (friction score 24/100)
+- **Out of the box:** yes
 - **Non-programmer friendly:** yes
+
+**Signals that make it easy:** native installer / package
 
 **Signals that add work:** npm install/build
 
 **Configuration required:** API key configuration
 
-*Some setup. needs npm install/build; configure API key configuration; GUI application*
+*Easy. install via native installer / package; needs npm install/build; configure API key configuration; GUI application*
 
 ## Documentation quality
 
-Score **58/100**, based on these detected signals:
+Score **59/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -115,11 +117,11 @@ Score **58/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 77.5 |
-| momentum | 32.8 |
+| popularity | 77.6 |
+| momentum | 30.5 |
 | maintenance | 100.0 |
-| documentation | 58.0 |
-| accessibility | 70.0 |
+| documentation | 59.0 |
+| accessibility | 96.0 |
 
 ---
 

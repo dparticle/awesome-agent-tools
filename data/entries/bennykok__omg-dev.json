@@ -29,8 +29,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 195,
-  "days_since_push": 6,
+  "age_days": 196,
+  "days_since_push": 7,
   "health_score": 50,
   "health_components": {
     "popularity": 55.0,
@@ -44,7 +44,7 @@
     "stars_gained": 2,
     "days_span": 5,
     "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 2.9,
+    "lifetime_stars_per_day": 2.88,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -146,10 +146,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:34:13+00:00",
+  "fetched_at": "2026-12-30T11:55:41+00:00",
   "categories": [
     "agent-runtime",
-    "desktop-ui-2",
+    "desktop-ui",
     "mobile"
   ],
   "primary_category": "mobile",
@@ -178,14 +178,14 @@
         "remote-control",
         "self-hosted"
       ],
-      "star_ratio": 1.411,
-      "momentum_ratio": 22.0,
+      "star_ratio": 1.416,
+      "momentum_ratio": 22.5,
       "setup_delta": -2,
-      "dominance": 0.828,
+      "dominance": 0.829,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "1.41x the stars (797 vs 565)",
-        "22.00x the star velocity (8.8/day vs 0.4/day)",
+        "1.42x the stars (800 vs 565)",
+        "22.50x the star velocity (9.0/day vs 0.4/day)",
         "no harder to set up (29 vs 31 friction)"
       ],
       "reasons_zh": [],

@@ -2,7 +2,7 @@
 
 # BaaRai/ARTEX
 
-> Autonomous penetration testing that keeps its receipts.
+> English · Bahasa Indonesia · Deutsch · 简体中文
 
 [Repository](https://github.com/BaaRai/ARTEX) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 57,313 |
-| Star velocity | 1217.4/day (history basis, 5d span) |
-| Health score | 86/100 |
-| Documentation | 78/100 |
+| Stars | 59,025 |
+| Star velocity | 1396.8/day (history basis, 5d span) |
+| Health score | 87/100 |
+| Documentation | 83/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | AGPL-3.0 |
 | Language | Go |
 | Created | 2026-10-08 |
-| Last push | 2026-12-29 (0 days ago) |
-| Analyzed README | 77,264 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-30 (0 days ago) |
+| Analyzed README | 80,936 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -85,7 +85,7 @@
 
 ## Documentation quality
 
-Score **78/100**, based on these detected signals:
+Score **83/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -97,6 +97,7 @@ Score **78/100**, based on these detected signals:
 - has contribution guidance
 - mentions licensing
 - links to dedicated docs
+- has a Chinese translation
 - documents changes
 - explains architecture
 - long, detailed README
@@ -105,10 +106,10 @@ Score **78/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 95.2 |
+| popularity | 95.4 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 78.0 |
+| documentation | 83.0 |
 | accessibility | 25.0 |
 
 ---

@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 292,
-  "days_since_push": 103,
+  "age_days": 293,
+  "days_since_push": 104,
   "health_score": 37,
   "health_components": {
     "popularity": 50.2,
@@ -118,7 +118,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-29T12:34:33+00:00",
+  "fetched_at": "2026-12-30T11:56:05+00:00",
   "categories": [
     "billing"
   ],
@@ -144,15 +144,15 @@
         "multi-account-switching",
         "quota-management"
       ],
-      "star_ratio": 23.422,
-      "momentum_ratio": 788.0,
-      "setup_delta": -3,
+      "star_ratio": 23.519,
+      "momentum_ratio": 732.0,
+      "setup_delta": -17,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "23.42x the stars (7,542 vs 322)",
-        "788.00x the star velocity (39.4/day vs 0.0/day)",
-        "no harder to set up (38 vs 41 friction)"
+        "23.52x the stars (7,573 vs 322)",
+        "732.00x the star velocity (36.6/day vs 0.0/day)",
+        "no harder to set up (24 vs 41 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -181,9 +181,9 @@
           "worktree-isolation"
         ],
         "incumbent_health": 37,
-        "challenger_health": 67,
+        "challenger_health": 70,
         "incumbent_setup_score": 41,
-        "challenger_setup_score": 38
+        "challenger_setup_score": 24
       }
     }
   }

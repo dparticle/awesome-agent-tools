@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,143 |
-| Star velocity | 141.2/day (history basis, 5d span) |
-| Health score | 82/100 |
+| Stars | 1,159 |
+| Star velocity | 141.6/day (history basis, 5d span) |
+| Health score | 83/100 |
 | Documentation | 72/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2026-11-04 |
-| Last push | 2026-12-28 (0 days ago) |
-| Analyzed README | 50,601 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-29 (0 days ago) |
+| Analyzed README | 52,050 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -56,7 +56,7 @@
 
 ### MCP support
 
-> nest lexical abstention caveats (20% lexical vs.
+> ical abstention caveats (20% lexical vs.
 
 ### Self-hostable
 
@@ -79,6 +79,7 @@
 - **Difficulty:** 🟢 Turnkey (friction score 18/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
+- **Quickest install:** `npx skills add GoogleCloudPlatform/knowledge-compiler -g -a hermes-agent --yes`
 
 **Signals that make it easy:** npx one-liner, pip install, native installer / package
 
@@ -109,7 +110,7 @@ Score **72/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 61.2 |
+| popularity | 61.3 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 72.0 |

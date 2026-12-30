@@ -2,7 +2,7 @@
 
 # kriasoft/react-starter-kit
 
-> A full-stack React template for multi-tenant SaaS with sign-in, organizations, and Stripe subscriptions.
+> A full-stack React template for multi-tenant SaaS with sign-in, team workspaces, and Stripe subscriptions.
 
 [Repository](https://github.com/kriasoft/react-starter-kit) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 23,754 |
-| Star velocity | 0.8/day (history basis, 5d span) |
+| Stars | 23,752 |
+| Star velocity | 0.4/day (history basis, 5d span) |
 | Health score | 56/100 |
 | Documentation | 55/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2014-04-16 |
-| Last push | 2026-12-29 (0 days ago) |
-| Analyzed README | 15,155 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-30 (0 days ago) |
+| Analyzed README | 15,327 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -30,7 +30,7 @@
 
 ### Workspace isolation
 
-> mplate for multi-tenant SaaS with sign-in, organizations, and Stripe subscriptions.
+> late for multi-tenant SaaS with sign-in, team workspaces, and Stripe subscriptions.
 
 ### Model / provider routing
 
@@ -38,19 +38,19 @@
 
 ### Quota sharing / splitting
 
-> an run AI coding agents in parallel.
-
 ### Billing & metering
 
-> - **Sign-in** – Email codes, passkeys, and Google OAuth through Better Auth - **Organizations** – Switch between organizations, invite members by email, and manage owner, admin, and member roles - **Billing** – Free, St…
+> codes, passkeys, and Google OAuth through Better Auth
 
 ### Agent runtime
 
 > One domain** – A single public Worker serves the Astro marketing site and routes to the app and API
 
-### Team collaboration
+### MCP support
 
-> an run AI coding agents in parallel.
+> members by email, and manage owner, admin, and member roles
+
+### Team collaboration
 
 ### Cross-agent support
 
@@ -87,7 +87,7 @@ Score **55/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 87.5 |
-| momentum | 0.7 |
+| momentum | 0.3 |
 | maintenance | 100.0 |
 | documentation | 55.0 |
 | accessibility | 25.0 |
