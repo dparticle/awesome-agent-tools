@@ -28,8 +28,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 502,
-  "days_since_push": 35,
+  "age_days": 503,
+  "days_since_push": 36,
   "health_score": 60,
   "health_components": {
     "popularity": 74.0,
@@ -43,7 +43,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 9.98,
+    "lifetime_stars_per_day": 9.96,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -130,9 +130,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:01+00:00",
+  "fetched_at": "2026-12-31T12:21:24+00:00",
   "categories": [
-    "isolation-parallelism"
+    "isolation-parallelism",
+    "sessions"
   ],
   "primary_category": "isolation-parallelism",
   "lifecycle": {

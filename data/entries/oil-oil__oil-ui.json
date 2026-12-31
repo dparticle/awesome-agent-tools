@@ -6,7 +6,7 @@
   "url": "https://github.com/oil-oil/oil-ui",
   "description": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。",
   "homepage": "https://ui.oiloil.org",
-  "stars": 4966,
+  "stars": 4995,
   "forks": 289,
   "open_issues": 4,
   "language": "Python",
@@ -27,27 +27,27 @@
     "ux-design"
   ],
   "created_at": "2026-09-30T03:55:35Z",
-  "updated_at": "2026-12-30T11:26:02Z",
+  "updated_at": "2026-12-31T09:10:00Z",
   "pushed_at": "2026-12-30T09:37:21Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 91,
-  "days_since_push": 0,
+  "age_days": 92,
+  "days_since_push": 1,
   "health_score": 65,
   "health_components": {
-    "popularity": 73.9,
-    "momentum": 18.7,
+    "popularity": 74.0,
+    "momentum": 20.8,
     "maintenance": 100.0,
     "documentation": 51.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 112,
+    "stars_gained": 125,
     "days_span": 5,
-    "stars_per_day": 22.4,
-    "lifetime_stars_per_day": 54.57,
+    "stars_per_day": 25.0,
+    "lifetime_stars_per_day": 54.29,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -142,9 +142,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:54:30+00:00",
+  "fetched_at": "2026-12-31T12:20:54+00:00",
   "categories": [
-    "agent-runtime",
+    "agent-runtime-desktop-ui",
     "desktop-ui"
   ],
   "primary_category": "desktop-ui",

@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 16,210 |
-| Star velocity | 61.2/day (history basis, 5d span) |
-| Health score | 75/100 |
+| Stars | 16,325 |
+| Star velocity | 73.0/day (history basis, 5d span) |
+| Health score | 78/100 |
 | Documentation | 61/100 |
-| Tier | ✅ Recommended |
+| Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-07-31 |
-| Last push | 2026-12-30 (0 days ago) |
-| Analyzed README | 59,998 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-31 (0 days ago) |
+| Analyzed README | 63,712 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -50,15 +50,15 @@
 
 ### Skills & plugins
 
-> "make a three-slide deck from this" or "undo that" and
+> itles and a pointer on what
 
 ### Agent runtime
 
-> , through the provider you chose.
+> des that present themselves.
 
 ### MCP support
 
-> لعربية · Русский · Italiano · Nederlands · Polski · Čeština · Bahasa Indonesia · Bahasa Melayu · ไทย · हिन्दी · עברית · Tiếng Việt · Türkçe · Magyar
+> Italiano · Nederlands · Polski · Čeština · Bahasa Indonesia · Bahasa Melayu · ไทย · हिन्दी · עברית · Tiếng Việt · Türkçe · Magyar
 
 ### Self-hostable
 
@@ -110,8 +110,8 @@ Score **61/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 84.2 |
-| momentum | 51.0 |
+| popularity | 84.3 |
+| momentum | 60.8 |
 | maintenance | 100.0 |
 | documentation | 61.0 |
 | accessibility | 80.0 |

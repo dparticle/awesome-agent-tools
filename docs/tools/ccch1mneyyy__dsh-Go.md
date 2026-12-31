@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 85,475 |
-| Star velocity | 1812.6/day (history basis, 5d span) |
+| Stars | 86,810 |
+| Star velocity | 1577.6/day (history basis, 5d span) |
 | Health score | 87/100 |
-| Documentation | 46/100 |
+| Documentation | 47/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | AGPL-3.0 |
 | Language | Dart |
 | Created | 2026-10-25 |
 | Last push | 2026-12-30 (0 days ago) |
-| Analyzed README | 14,729 chars from `raw:HEAD/README.md` |
+| Analyzed README | 16,957 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -54,6 +54,10 @@
 
 > &emsp; &emsp; Android arm64 APK (in-app updates) · iOS unsigned IPA · HarmonyOS unsigned HAP · Windows x64 installer & zip · macOS dmg (Apple silicon & Intel) · Linux x64 AppImage & tar.gz.
 
+### Notifications
+
+> at --no-companion to build **DSH Go Chat**.
+
 ### Voice input
 
 > SH or DSHarness Remote anytime.
@@ -78,7 +82,7 @@
 
 ## Documentation quality
 
-Score **46/100**, based on these detected signals:
+Score **47/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -93,10 +97,10 @@ Score **46/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 98.6 |
+| popularity | 98.8 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 46.0 |
+| documentation | 47.0 |
 | accessibility | 69.0 |
 
 ---

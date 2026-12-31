@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 800 |
-| Star velocity | 9.0/day (history basis, 5d span) |
-| Health score | 57/100 |
+| Stars | 803 |
+| Star velocity | 9.6/day (history basis, 5d span) |
+| Health score | 58/100 |
 | Documentation | 62/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | NOASSERTION |
 | Language | TypeScript |
 | Created | 2026-02-27 |
-| Last push | 2026-12-30 (0 days ago) |
-| Analyzed README | 59,132 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-31 (0 days ago) |
+| Analyzed README | 59,083 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -68,7 +68,7 @@
 
 ### GUI / desktop app
 
-> o each machine counts once however many Pane installs read it.
+> s its run script can use.
 
 ### Notifications
 
@@ -117,7 +117,7 @@ Score **62/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 58.1 |
-| momentum | 7.5 |
+| momentum | 8.0 |
 | maintenance | 100.0 |
 | documentation | 62.0 |
 | accessibility | 79.0 |

@@ -17,14 +17,12 @@
 | Health score | 55/100 |
 | Documentation | 69/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | JavaScript |
 | Created | 2026-08-16 |
-| Last push | 2026-12-06 (23 days ago) |
+| Last push | 2026-12-06 (24 days ago) |
 | Analyzed README | 14,672 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram)** — Superseded by Gentleman-Programming/engram: covers 100% of capabilities (4/4).
 
 ## What it solves
 

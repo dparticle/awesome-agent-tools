@@ -2,7 +2,7 @@
 
 # Albert-Weasker/niubigeo
 
-> See exactly who AI search recommends over you, trace every third-party URL driving competitor rankings, discover verified B2B customers with 1v1 outreach, and close citation gaps with global real-device testing.
+> NiubiGEO is an open-source GEO monitoring tool and AI visibility platform.
 
 [Repository](https://github.com/Albert-Weasker/niubigeo) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 11,569 |
-| Star velocity | 98.9/day (lifetime basis, 117d span) |
+| Stars | 11,619 |
+| Star velocity | 98.5/day (lifetime basis, 118d span) |
 | Health score | 80/100 |
 | Documentation | 65/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-09-03 |
-| Last push | 2026-12-28 (1 days ago) |
-| Analyzed README | 19,844 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-31 (0 days ago) |
+| Analyzed README | 19,920 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -85,7 +85,7 @@ Score **65/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 81.3 |
-| momentum | 82.4 |
+| momentum | 82.1 |
 | maintenance | 100.0 |
 | documentation | 65.0 |
 | accessibility | 57.0 |

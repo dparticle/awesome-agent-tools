@@ -29,8 +29,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 301,
-  "days_since_push": 60,
+  "age_days": 302,
+  "days_since_push": 61,
   "health_score": 47,
   "health_components": {
     "popularity": 54.0,
@@ -44,7 +44,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 1.66,
+    "lifetime_stars_per_day": 1.65,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -161,11 +161,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:47+00:00",
+  "fetched_at": "2026-12-31T12:22:11+00:00",
   "categories": [
-    "analytics",
+    "billing-2",
     "gateways",
-    "sessions-2"
+    "model-routing"
   ],
   "primary_category": "gateways",
   "lifecycle": {

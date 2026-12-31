@@ -6,7 +6,7 @@
   "url": "https://github.com/INK-Q/agy-fast",
   "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
   "homepage": "",
-  "stars": 6598,
+  "stars": 6643,
   "forks": 336,
   "open_issues": 16,
   "language": "TypeScript",
@@ -34,27 +34,27 @@
     "token-optimization"
   ],
   "created_at": "2026-11-19T04:58:46Z",
-  "updated_at": "2026-12-30T11:13:20Z",
+  "updated_at": "2026-12-31T11:27:46Z",
   "pushed_at": "2026-12-26T14:36:11Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 41,
-  "days_since_push": 3,
-  "health_score": 73,
+  "age_days": 42,
+  "days_since_push": 4,
+  "health_score": 74,
   "health_components": {
     "popularity": 76.4,
-    "momentum": 44.7,
+    "momentum": 47.0,
     "maintenance": 100.0,
     "documentation": 78.0,
     "accessibility": 72.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 268,
+    "stars_gained": 282,
     "days_span": 5,
-    "stars_per_day": 53.6,
-    "lifetime_stars_per_day": 160.93,
+    "stars_per_day": 56.4,
+    "lifetime_stars_per_day": 158.17,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -174,10 +174,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:54:29+00:00",
+  "fetched_at": "2026-12-31T12:20:52+00:00",
   "categories": [
-    "agent-runtime",
-    "isolation-parallelism"
+    "isolation-parallelism",
+    "model-routing"
   ],
   "primary_category": "isolation-parallelism",
   "lifecycle": {

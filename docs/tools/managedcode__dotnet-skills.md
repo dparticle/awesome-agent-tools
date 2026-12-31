@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-03-15 |
-| Last push | 2026-12-30 (0 days ago) |
-| Analyzed README | 35,765 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-31 (0 days ago) |
+| Analyzed README | 36,395 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -40,7 +40,7 @@
 
 ### Agent runtime
 
-> ing, indexes, and lock checks
+> k to 20 game design mechanics
 
 ### MCP support
 

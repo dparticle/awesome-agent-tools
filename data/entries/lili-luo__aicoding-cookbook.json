@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "full_name": "lili-luo/aicoding-cookbook",
+  "name": "aicoding-cookbook",
+  "owner": "lili-luo",
+  "url": "https://github.com/lili-luo/aicoding-cookbook",
+  "description": "Practical cookbook of reusable Agent Skills, composable Rules, and MCP setup assets across harnesses (DeepSeek Harness, Codex CLI, Claude Code) and model families.",
+  "homepage": "",
+  "stars": 675,
+  "forks": 44,
+  "open_issues": 0,
+  "language": "JavaScript",
+  "license": "",
+  "topics": [
+    "agent-skills",
+    "ai-coding",
+    "claude-code",
+    "codex-cli",
+    "deepseek-harness",
+    "developer-tools",
+    "mcp"
+  ],
+  "created_at": "2025-12-28T02:38:18Z",
+  "updated_at": "2026-12-31T10:21:40Z",
+  "pushed_at": "2026-12-31T10:21:27Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 368,
+  "days_since_push": 0,
+  "health_score": 53,
+  "health_components": {
+    "popularity": 56.6,
+    "momentum": 1.5,
+    "maintenance": 100.0,
+    "documentation": 46.0,
+    "accessibility": 79.0
+  },
+  "tier": "notable",
+  "momentum": {
+    "stars_gained": 675,
+    "days_span": 368,
+    "stars_per_day": 1.83,
+    "lifetime_stars_per_day": 1.83,
+    "basis": "lifetime",
+    "is_fast_riser": false
+  },
+  "analysis": {
+    "full_name": "lili-luo/aicoding-cookbook",
+    "readme_chars": 8520,
+    "capabilities": [
+      "skills-plugins",
+      "agent-runtime",
+      "mcp-support",
+      "gui-desktop",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "skills-plugins": "",
+      "agent-runtime": "",
+      "mcp-support": "按「归属对象（Scope）正交分层」组织，避免 Harness × 模型 × 资产类型 交叉带来的目录爆炸：",
+      "gui-desktop": "ex CLI 通用 Augment Context Engine MCP 与 Codex MCP 自动配置教程及 augment.mjs",
+      "cross-agent-support": "Mentions Claude Code, Codex, Cursor"
+    },
+    "capability_hits": {
+      "skills-plugins": 1,
+      "agent-runtime": 1,
+      "mcp-support": 8,
+      "gui-desktop": 1,
+      "cross-agent-support": 3
+    },
+    "friction": {
+      "level": "low",
+      "score": 29,
+      "out_of_the_box": false,
+      "non_programmer_friendly": true,
+      "easy_signals": [],
+      "hard_signals": [],
+      "config_signals": [
+        "API token/secret"
+      ],
+      "friendliness_signals": [
+        "GUI application"
+      ],
+      "platforms": [
+        "Linux",
+        "Web"
+      ],
+      "note_en": "Easy. configure API token/secret; GUI application",
+      "note_zh": "较易上手。需配置 API token/secret；GUI application"
+    },
+    "doc_score": 46,
+    "doc_signals": [
+      "contains code blocks",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "documents configuration",
+      "has a table of contents",
+      "has a Chinese translation"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Cursor"
+    ],
+    "summary_en": "aicoding-cookbook 是一个面向 AI Coding 工作流的实用资料仓库，收集可直接复用的 Agent Skills、全局 Rules、MCP 配置与辅助脚本。",
+    "summary_zh": "",
+    "install_hint": "",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 2,
+      "signals": [
+        "bullet list of external links",
+        "has an index/catalogue section"
+      ],
+      "external_link_ratio": 1.174
+    },
+    "highlights": [
+      "Augment / Codex MCP 配置：打开 universal/configs/augment-mcp/，按 Augment-MCP配置教程.md 执行。",
+      "harnesses/ — Harness 专用区：绑定特定客户端/框架（DeepSeek Harness、Codex CLI 等）自身机制的 Skills 与 Rules",
+      "models/ — 单模型调优层（Overlay）：针对特定模型家族（GPT / DeepSeek / Claude / GLM 等）行为特征的跨 Harness 规则补丁与技能",
+      "切勿向本仓库提交真实 API Token、私钥、账号邮箱或本机敏感路径"
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-31T12:22:00+00:00",
+  "categories": [
+    "agent-runtime-desktop-ui",
+    "desktop-ui"
+  ],
+  "primary_category": "agent-runtime-desktop-ui",
+  "lifecycle": {
+    "state": "superseded",
+    "note_en": "Superseded by openfilm/openfilm: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 openfilm/openfilm 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "openfilm/openfilm",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "lili-luo/aicoding-cookbook",
+      "challenger": "openfilm/openfilm",
+      "incumbent_name": "lili-luo/aicoding-cookbook",
+      "challenger_name": "openfilm/openfilm",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "gui-desktop",
+        "mcp-support",
+        "skills-plugins"
+      ],
+      "star_ratio": 18.81,
+      "momentum_ratio": 147.869,
+      "setup_delta": -20,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "18.81x the stars (12,697 vs 675)",
+        "147.87x the star velocity (270.6/day vs 1.8/day)",
+        "no harder to set up (9 vs 29 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "skills-plugins"
+        ],
+        "incumbent_health": 53,
+        "challenger_health": 87,
+        "incumbent_setup_score": 29,
+        "challenger_setup_score": 9
+      }
+    }
+  }
+}

@@ -7,8 +7,8 @@
   "description": "Model Context Protocol (MCP) server that enables AI assistants to securely interact with Odoo ERP systems through standardized resources and tools for data retrieval and manipulation.",
   "homepage": "",
   "stars": 428,
-  "forks": 191,
-  "open_issues": 15,
+  "forks": 192,
+  "open_issues": 16,
   "language": "Python",
   "license": "MPL-2.0",
   "topics": [
@@ -28,8 +28,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 647,
-  "days_since_push": 3,
+  "age_days": 648,
+  "days_since_push": 4,
   "health_score": 51,
   "health_components": {
     "popularity": 52.6,
@@ -155,12 +155,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:56+00:00",
+  "fetched_at": "2026-12-31T12:22:19+00:00",
   "categories": [
-    "failover",
-    "sessions-2"
+    "billing-2",
+    "model-routing"
   ],
-  "primary_category": "sessions-2",
+  "primary_category": "billing-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

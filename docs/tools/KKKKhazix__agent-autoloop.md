@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 7,708 |
-| Star velocity | 16.4/day (history basis, 5d span) |
+| Stars | 7,725 |
+| Star velocity | 18.2/day (history basis, 5d span) |
 | Health score | 63/100 |
 | Documentation | 60/100 |
 | Tier | ✅ Recommended |
@@ -21,12 +21,14 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-11-03 |
-| Last push | 2026-12-27 (2 days ago) |
-| Analyzed README | 12,651 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-30 (0 days ago) |
+| Analyzed README | 13,039 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Quota & usage management
+
+> tatus --min-free-mib 2048 --json，退出码 2 表示低于 2 GiB，1 表示检查失败。
 
 ### API gateway / proxy
 
@@ -83,8 +85,8 @@ Score **60/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 77.7 |
-| momentum | 13.7 |
+| popularity | 77.8 |
+| momentum | 15.2 |
 | maintenance | 100.0 |
 | documentation | 60.0 |
 | accessibility | 66.0 |

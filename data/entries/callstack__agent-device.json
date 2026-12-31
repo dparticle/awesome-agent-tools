@@ -6,9 +6,9 @@
   "url": "https://github.com/callstack/agent-device",
   "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, wearables, and desktop apps on devices and simulators, locally or in the cloud.",
   "homepage": "https://agent-device.dev",
-  "stars": 5946,
-  "forks": 506,
-  "open_issues": 180,
+  "stars": 5953,
+  "forks": 507,
+  "open_issues": 184,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -31,27 +31,27 @@
     "xcuitest"
   ],
   "created_at": "2026-01-30T18:41:54Z",
-  "updated_at": "2026-12-30T11:36:01Z",
-  "pushed_at": "2026-12-30T10:00:43Z",
+  "updated_at": "2026-12-31T10:24:35Z",
+  "pushed_at": "2026-12-31T11:44:22Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 333,
+  "age_days": 334,
   "days_since_push": 0,
-  "health_score": 65,
+  "health_score": 64,
   "health_components": {
     "popularity": 75.5,
-    "momentum": 9.5,
+    "momentum": 9.0,
     "maintenance": 100.0,
     "documentation": 60.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 57,
+    "stars_gained": 54,
     "days_span": 5,
-    "stars_per_day": 11.4,
-    "lifetime_stars_per_day": 17.86,
+    "stars_per_day": 10.8,
+    "lifetime_stars_per_day": 17.82,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -162,9 +162,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:54:59+00:00",
+  "fetched_at": "2026-12-31T12:21:22+00:00",
   "categories": [
-    "agent-runtime",
+    "agent-runtime-desktop-ui",
     "isolation-parallelism",
     "mobile"
   ],

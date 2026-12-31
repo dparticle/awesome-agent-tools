@@ -6,9 +6,9 @@
   "url": "https://github.com/future-agi/omega",
   "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
   "homepage": "https://futureagi.com",
-  "stars": 7916,
-  "forks": 174,
-  "open_issues": 136,
+  "stars": 8340,
+  "forks": 181,
+  "open_issues": 139,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -22,16 +22,16 @@
     "typescript"
   ],
   "created_at": "2026-12-10T07:24:56Z",
-  "updated_at": "2026-12-30T11:51:41Z",
-  "pushed_at": "2026-12-30T11:21:07Z",
+  "updated_at": "2026-12-31T12:12:51Z",
+  "pushed_at": "2026-12-31T09:54:42Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 20,
+  "age_days": 21,
   "days_since_push": 0,
   "health_score": 83,
   "health_components": {
-    "popularity": 78.0,
+    "popularity": 78.4,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 76.0,
@@ -39,16 +39,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 7916,
-    "days_span": 20,
-    "stars_per_day": 395.8,
-    "lifetime_stars_per_day": 395.8,
+    "stars_gained": 8340,
+    "days_span": 21,
+    "stars_per_day": 397.14,
+    "lifetime_stars_per_day": 397.14,
     "basis": "lifetime",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "future-agi/omega",
-    "readme_chars": 79420,
+    "readme_chars": 79774,
     "capabilities": [
       "auto-failover",
       "multi-agent-orchestration",
@@ -73,7 +73,7 @@
       "memory-context": "10) require opting into active reconstructive retrieval (reconstructive: true in packages/core/src/contexts.ts).",
       "skills-plugins": "y You build agents in code: Build in TypeScript",
       "agent-runtime": "## Give your coding agent the docs via MCP",
-      "mcp-support": "- Complete, unified stack — native Omega Memory (30 pluggable stores, 10M+-token horizon with opt-in reconstructive memory reconstructive: true, zero vector DB), 400 OSS connectors + virtual MCP router (-82.04% prompt t…",
+      "mcp-support": "- Complete, unified stack — native Omega Memory ( 32 pluggable stores, 10M+-token horizon with opt-in reconstructive memory reconstructive: true, zero vector DB), 400 OSS connectors + virtual MCP router (-82.04% prompt…",
       "self-hosted": "ee sources: docs/public-docs",
       "team-collaboration": "rvers; 27,058 native typed tools)",
       "notifications": "ission into parallel tracks, delegates to specialists, adapts around obstacles, and keeps pushing until the goal is achieved.",
@@ -164,12 +164,12 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.176
+      "external_link_ratio": 0.175
     },
     "highlights": [
       "Matched-model speed vs Stock Codex (k16 same model & containers): With Omega's sticky KV-cache prefixing (94.30% KV cache hit rate), Omega runs 2.19× faster than Stock Codex (973.5 s vs 2,1…",
       "Runtime & SDKs: Core runtime is TypeScript on Node.js (>=22.18.0); Python applications connect via the zero-dependency sdks/python/omega_client against omega serve (docker compose up).",
-      "Memory store matrix: 21 of 30 memory stores run conformance tests against real servers/engines/emulators and 9 hosted SaaS stores run against API test harnesses (store matrix).",
+      "Memory store matrix: 21 of 32 memory stores run conformance tests against real servers/engines/emulators and 9 hosted SaaS stores run against API test harnesses (store matrix).",
       "Same-Model 6-Harness Comparison & SHA-256 Receipts: 6-harness protocol →"
     ],
     "summary_zh_native": "",
@@ -181,11 +181,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:54:26+00:00",
+  "fetched_at": "2026-12-31T12:20:48+00:00",
   "categories": [
     "desktop-ui",
     "gateways",
-    "sessions-2"
+    "model-routing"
   ],
   "primary_category": "gateways",
   "lifecycle": {

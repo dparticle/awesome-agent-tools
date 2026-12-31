@@ -6,7 +6,7 @@
   "url": "https://github.com/tickernelz/opencode-mem",
   "description": "OpenCode plugin that gives coding agents persistent memory using local vector database",
   "homepage": "https://opencode-mem.zhafron.my.id",
-  "stars": 1990,
+  "stars": 1994,
   "forks": 226,
   "open_issues": 5,
   "language": "TypeScript",
@@ -21,33 +21,33 @@
     "vector-database"
   ],
   "created_at": "2026-01-10T08:13:56Z",
-  "updated_at": "2026-12-30T09:59:17Z",
-  "pushed_at": "2026-12-28T18:46:24Z",
+  "updated_at": "2026-12-31T11:09:17Z",
+  "pushed_at": "2026-12-30T21:34:36Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 354,
-  "days_since_push": 1,
+  "age_days": 355,
+  "days_since_push": 0,
   "health_score": 55,
   "health_components": {
     "popularity": 66.0,
-    "momentum": 2.5,
+    "momentum": 3.0,
     "maintenance": 100.0,
     "documentation": 64.0,
     "accessibility": 46.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 15,
+    "stars_gained": 18,
     "days_span": 5,
-    "stars_per_day": 3.0,
+    "stars_per_day": 3.6,
     "lifetime_stars_per_day": 5.62,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "tickernelz/opencode-mem",
-    "readme_chars": 36859,
+    "readme_chars": 37446,
     "capabilities": [
       "auto-failover",
       "parallel-execution",
@@ -125,7 +125,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.271
+      "external_link_ratio": 0.267
     },
     "highlights": [
       "In later sessions, relevant memories are injected into context (see chatMessage / compaction settings).",
@@ -142,10 +142,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:11+00:00",
+  "fetched_at": "2026-12-31T12:21:34+00:00",
   "categories": [
-    "desktop-ui",
-    "desktop-ui-2",
+    "agent-runtime",
+    "agent-runtime-desktop-ui",
     "sessions"
   ],
   "primary_category": "sessions",

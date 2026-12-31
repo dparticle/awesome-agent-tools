@@ -6,9 +6,9 @@
   "url": "https://github.com/genspark-ai/genoffice",
   "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
   "homepage": "https://genoffice.ai/",
-  "stars": 16210,
-  "forks": 2156,
-  "open_issues": 109,
+  "stars": 16325,
+  "forks": 2169,
+  "open_issues": 115,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,33 +34,33 @@
     "xlsx"
   ],
   "created_at": "2026-07-31T09:40:58Z",
-  "updated_at": "2026-12-30T10:53:37Z",
-  "pushed_at": "2026-12-30T03:43:14Z",
+  "updated_at": "2026-12-31T12:06:03Z",
+  "pushed_at": "2026-12-31T02:11:48Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 152,
+  "age_days": 153,
   "days_since_push": 0,
-  "health_score": 75,
+  "health_score": 78,
   "health_components": {
-    "popularity": 84.2,
-    "momentum": 51.0,
+    "popularity": 84.3,
+    "momentum": 60.8,
     "maintenance": 100.0,
     "documentation": 61.0,
     "accessibility": 80.0
   },
-  "tier": "recommended",
+  "tier": "flagship",
   "momentum": {
-    "stars_gained": 306,
+    "stars_gained": 365,
     "days_span": 5,
-    "stars_per_day": 61.2,
-    "lifetime_stars_per_day": 106.64,
+    "stars_per_day": 73.0,
+    "lifetime_stars_per_day": 106.7,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "genspark-ai/genoffice",
-    "readme_chars": 59998,
+    "readme_chars": 63712,
     "capabilities": [
       "parallel-execution",
       "model-routing",
@@ -83,9 +83,9 @@
       "billing-metering": "export as PDF or a native editable Word document.",
       "usage-analytics": "ub Copilot, OpenCode and Windsurf",
       "memory-context": "he top hits leave the device; the index itself never does.",
-      "skills-plugins": "\"make a three-slide deck from this\" or \"undo that\" and",
-      "agent-runtime": ", through the provider you chose.",
-      "mcp-support": "لعربية · Русский · Italiano · Nederlands · Polski · Čeština · Bahasa Indonesia · Bahasa Melayu · ไทย · हिन्दी · עברית · Tiếng Việt · Türkçe · Magyar",
+      "skills-plugins": "itles and a pointer on what",
+      "agent-runtime": "des that present themselves.",
+      "mcp-support": "Italiano · Nederlands · Polski · Čeština · Bahasa Indonesia · Bahasa Melayu · ไทย · हिन्दी · עברית · Tiếng Việt · Türkçe · Magyar",
       "self-hosted": "he same entry exists in every app.",
       "gui-desktop": "MIT) — font parsing for metrics",
       "voice-input": "çais · 简体中文 · 繁體中文 · 한국어 · 日本語 · العربية · Русский · Italiano · Nederlands · Polski · Čeština · Bahasa Indonesia · Bahasa Melayu · ไทย · हिन्दी · עברית · Tiếng Việt · Türkçe · Magyar",
@@ -103,7 +103,7 @@
       "mcp-support": 17,
       "self-hosted": 2,
       "gui-desktop": 3,
-      "voice-input": 7,
+      "voice-input": 6,
       "cross-agent-support": 6
     },
     "friction": {
@@ -167,7 +167,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.7
+      "external_link_ratio": 0.659
     },
     "highlights": [
       "Yours to run. Native apps for macOS, Windows and Linux; files stay on your",
@@ -182,11 +182,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:54:53+00:00",
+  "fetched_at": "2026-12-31T12:21:16+00:00",
   "categories": [
-    "agent-runtime",
-    "analytics",
-    "mobile"
+    "agent-runtime-desktop-ui",
+    "mobile",
+    "parallelism"
   ],
   "primary_category": "mobile",
   "lifecycle": {

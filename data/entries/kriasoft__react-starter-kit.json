@@ -6,9 +6,9 @@
   "url": "https://github.com/kriasoft/react-starter-kit",
   "description": "Full-stack React starter kit for multi-tenant SaaS. TypeScript, Bun, tRPC, PostgreSQL, Stripe, and Cloudflare Workers. Run AI coding agents in parallel with a separate database and ports per Git worktree.",
   "homepage": "https://reactstarter.com",
-  "stars": 23752,
-  "forks": 4189,
-  "open_issues": 16,
+  "stars": 23754,
+  "forks": 4188,
+  "open_issues": 9,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,26 +34,26 @@
     "vite"
   ],
   "created_at": "2014-04-16T13:08:18Z",
-  "updated_at": "2026-12-30T09:53:23Z",
-  "pushed_at": "2026-12-30T09:41:06Z",
+  "updated_at": "2026-12-31T10:03:32Z",
+  "pushed_at": "2026-12-31T09:58:24Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 4640,
+  "age_days": 4641,
   "days_since_push": 0,
-  "health_score": 56,
+  "health_score": 57,
   "health_components": {
     "popularity": 87.5,
-    "momentum": 0.3,
+    "momentum": 0.8,
     "maintenance": 100.0,
     "documentation": 55.0,
     "accessibility": 25.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 5,
     "days_span": 5,
-    "stars_per_day": 0.4,
+    "stars_per_day": 1.0,
     "lifetime_stars_per_day": 5.12,
     "basis": "history",
     "is_fast_riser": false
@@ -159,13 +159,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:54:52+00:00",
+  "fetched_at": "2026-12-31T12:21:15+00:00",
   "categories": [
+    "gateways",
     "isolation-parallelism",
-    "parallelism",
-    "sessions-2"
+    "parallelism"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "isolation-parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

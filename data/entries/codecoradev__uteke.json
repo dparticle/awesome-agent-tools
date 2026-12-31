@@ -6,9 +6,9 @@
   "url": "https://github.com/codecoradev/uteke",
   "description": "Long-term memory for AI agents (MCP). One Rust binary, offline, 98.2% recall@5 on LongMemEval-S. Works with Claude Code, Cursor, Codex. Self-host free or use Uteke Cloud.",
   "homepage": "https://uteke.app",
-  "stars": 350,
-  "forks": 34,
-  "open_issues": 30,
+  "stars": 351,
+  "forks": 35,
+  "open_issues": 14,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -34,33 +34,33 @@
     "vector-database"
   ],
   "created_at": "2026-05-29T00:27:31Z",
-  "updated_at": "2026-12-28T00:52:30Z",
-  "pushed_at": "2026-12-29T18:53:56Z",
+  "updated_at": "2026-12-30T18:10:00Z",
+  "pushed_at": "2026-12-31T09:28:14Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "develop",
-  "age_days": 215,
+  "age_days": 216,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
     "popularity": 50.9,
-    "momentum": 0.5,
+    "momentum": 0.7,
     "maintenance": 100.0,
-    "documentation": 62.0,
+    "documentation": 63.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
+    "stars_gained": 4,
     "days_span": 5,
-    "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 1.63,
+    "stars_per_day": 0.8,
+    "lifetime_stars_per_day": 1.62,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "codecoradev/uteke",
-    "readme_chars": 27498,
+    "readme_chars": 28214,
     "capabilities": [
       "multi-agent-orchestration",
       "memory-context",
@@ -71,7 +71,7 @@
     ],
     "capability_evidence": {
       "multi-agent-orchestration": "ch, merged by Reciprocal Rank Fusion (RRF).",
-      "memory-context": "web, desktop or mobile add https://uteke.app/mcp as a connector, sign in (Uteke Cloud)",
+      "memory-context": "## Why Uteke On Monday you tell your agent how you deploy.",
       "mcp-support": "Self-host (this repo) Uteke Cloud",
       "self-hosted": "op app + server) that uses Uteke as its default knowledge engine: search by meaning, similar notes, and the memory of its workspace agent.",
       "gui-desktop": "eys are masked before a memory is stored.",
@@ -114,7 +114,7 @@
       "note_en": "Easy. install via Homebrew install, cargo install; needs docker run, cargo build; configure sign-in required, database dependency; GUI application",
       "note_zh": "较易上手。可通过 Homebrew install、cargo install 安装；需要 docker run、cargo build；需配置 sign-in required、database dependency；GUI application"
     },
-    "doc_score": 62,
+    "doc_score": 63,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
@@ -143,7 +143,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 0.327
+      "external_link_ratio": 0.319
     },
     "highlights": [
       "Fusion merges the vector ranking (weight 1.7) with the hybrid ranking (weight 1), then adds small salience and recency boosts.",
@@ -160,13 +160,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:56:01+00:00",
+  "fetched_at": "2026-12-31T12:22:25+00:00",
   "categories": [
     "agent-runtime",
-    "desktop-ui-2",
+    "agent-runtime-desktop-ui",
     "sessions"
   ],
-  "primary_category": "sessions",
+  "primary_category": "agent-runtime",
   "lifecycle": {
     "state": "active",
     "note_en": "",

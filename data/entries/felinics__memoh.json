@@ -6,9 +6,9 @@
   "url": "https://github.com/felinics/Memoh",
   "description": "✨ The open-source multi-agent platform. Every agent gets its own computer, desktop, network, and long-term memory.  You can bring your own key, or host your coding agent like Claude Code, Codex and so on.",
   "homepage": "https://memoh.ai",
-  "stars": 2863,
+  "stars": 2864,
   "forks": 277,
-  "open_issues": 75,
+  "open_issues": 77,
   "language": "Go",
   "license": "AGPL-3.0",
   "topics": [
@@ -19,12 +19,12 @@
     "personal-assistant"
   ],
   "created_at": "2026-01-12T09:27:39Z",
-  "updated_at": "2026-12-30T10:09:23Z",
-  "pushed_at": "2026-12-30T11:08:27Z",
+  "updated_at": "2026-12-31T07:36:09Z",
+  "pushed_at": "2026-12-31T11:18:21Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 352,
+  "age_days": 353,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
@@ -39,7 +39,7 @@
     "stars_gained": 5,
     "days_span": 5,
     "stars_per_day": 1.0,
-    "lifetime_stars_per_day": 8.13,
+    "lifetime_stars_per_day": 8.11,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -149,11 +149,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:07+00:00",
+  "fetched_at": "2026-12-31T12:21:30+00:00",
   "categories": [
-    "agent-runtime",
-    "desktop-ui-2",
-    "gateways"
+    "agent-runtime-desktop-ui",
+    "gateways",
+    "sessions"
   ],
   "primary_category": "gateways",
   "lifecycle": {

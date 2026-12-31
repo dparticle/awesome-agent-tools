@@ -6,8 +6,8 @@
   "url": "https://github.com/PopostAI/popost",
   "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
   "homepage": "https://popost.ai",
-  "stars": 13495,
-  "forks": 875,
+  "stars": 13906,
+  "forks": 925,
   "open_issues": 4,
   "language": "TypeScript",
   "license": "NOASSERTION",
@@ -34,33 +34,33 @@
     "youtube"
   ],
   "created_at": "2026-11-19T07:20:33Z",
-  "updated_at": "2026-12-30T11:45:57Z",
-  "pushed_at": "2026-12-30T09:47:16Z",
+  "updated_at": "2026-12-31T12:19:49Z",
+  "pushed_at": "2026-12-31T05:14:07Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 41,
+  "age_days": 42,
   "days_since_push": 0,
   "health_score": 86,
   "health_components": {
-    "popularity": 82.6,
+    "popularity": 82.9,
     "momentum": 100.0,
     "maintenance": 100.0,
-    "documentation": 45.0,
+    "documentation": 40.0,
     "accessibility": 100.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 2548,
+    "stars_gained": 2470,
     "days_span": 5,
-    "stars_per_day": 509.6,
-    "lifetime_stars_per_day": 329.15,
+    "stars_per_day": 494.0,
+    "lifetime_stars_per_day": 331.1,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "PopostAI/popost",
-    "readme_chars": 40619,
+    "readme_chars": 41021,
     "capabilities": [
       "auto-failover",
       "model-routing",
@@ -110,14 +110,13 @@
       "note_en": "Turnkey. install via global npm install, native installer / package; needs npm install/build; configure API key configuration; one-click setup",
       "note_zh": "开箱即用。可通过 global npm install、native installer / package 安装；需要 npm install/build；需配置 API key configuration；one-click setup"
     },
-    "doc_score": 45,
+    "doc_score": 40,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
       "documents installation",
       "has contribution guidance",
       "mentions licensing",
-      "has a Chinese translation",
       "long, detailed README"
     ],
     "agents": [
@@ -137,7 +136,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.256
+      "external_link_ratio": 1.243
     },
     "highlights": [],
     "summary_zh_native": "Popost 是社媒内容复刻与创作 Skill，支持包括 Codex、Claude Code（CC）、DSH、WorkBuddy 在内的 20+ AI Agent。你可以直接在 Agent 里提出需求，把参考链接、主题和素材交给 Agent，支持视频和图文类型的复刻。它会基于你的要求完成参考分析与制作，交付成品和可继续修改的工程。",
@@ -149,12 +148,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:54:18+00:00",
+  "fetched_at": "2026-12-31T12:20:43+00:00",
   "categories": [
-    "failover",
-    "sessions-2"
+    "model-routing"
   ],
-  "primary_category": "sessions-2",
+  "primary_category": "model-routing",
   "lifecycle": {
     "state": "active",
     "note_en": "",

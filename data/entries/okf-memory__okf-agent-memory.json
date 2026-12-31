@@ -7,8 +7,8 @@
   "description": "Git-native persistent memory for AI coding agents. Implements Google OKF v0.3 with sub-300µs in-memory BM25 search, embedded MCP server, and progressive disclosure. Slashes token bloat by 80% with zero external databases or dependencies. Built in pure Go.",
   "homepage": "https://okf-memory.dev",
   "stars": 912,
-  "forks": 76,
-  "open_issues": 10,
+  "forks": 78,
+  "open_issues": 11,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -37,22 +37,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "develop",
-  "age_days": 115,
-  "days_since_push": 19,
+  "age_days": 116,
+  "days_since_push": 20,
   "health_score": 53,
   "health_components": {
     "popularity": 59.2,
-    "momentum": 0.7,
+    "momentum": 0.5,
     "maintenance": 92.0,
     "documentation": 70.0,
     "accessibility": 55.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 4,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 7.93,
+    "stars_per_day": 0.6,
+    "lifetime_stars_per_day": 7.86,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -146,12 +146,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:32+00:00",
+  "fetched_at": "2026-12-31T12:21:54+00:00",
   "categories": [
+    "agent-runtime",
     "desktop-ui",
     "sessions"
   ],
-  "primary_category": "sessions",
+  "primary_category": "agent-runtime",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by huytieu/COG-second-brain: covers 100% of capabilities (5/5).",
@@ -174,14 +175,14 @@
         "memory-context",
         "multi-agent-orchestration"
       ],
-      "star_ratio": 1.788,
-      "momentum_ratio": 3.5,
+      "star_ratio": 1.792,
+      "momentum_ratio": 4.333,
       "setup_delta": -2,
-      "dominance": 0.838,
+      "dominance": 0.865,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "1.79x the stars (1,631 vs 912)",
-        "3.50x the star velocity (2.8/day vs 0.8/day)",
+        "1.79x the stars (1,634 vs 912)",
+        "4.33x the star velocity (2.6/day vs 0.6/day)",
         "no harder to set up (43 vs 45 friction)"
       ],
       "reasons_zh": [],

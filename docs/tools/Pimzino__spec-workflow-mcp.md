@@ -2,7 +2,7 @@
 
 # Pimzino/spec-workflow-mcp
 
-> I HAVE TAKEN A SMALL BREAK FROM THIS REPO FOR PERSONAL REASONS BUT I WILL BE BACK WITH SOME UPDATES IN THE NEAR FUTURE THANK YOU FOR YOUR UNDERSTANDING
+> Spec Workflow is an MCP server that makes your AI coding agent write a plan before it writes code.
 
 [Repository](https://github.com/Pimzino/spec-workflow-mcp) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,66 +12,54 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 4,302 |
-| Star velocity | 0.0/day (history basis, 7d span) |
-| Health score | 54/100 |
-| Documentation | 58/100 |
+| Stars | 4,301 |
+| Star velocity | 0.0/day (history basis, 39d span) |
+| Health score | 56/100 |
+| Documentation | 52/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | GPL-3.0 |
 | Language | TypeScript |
 | Created | 2025-08-07 |
-| Last push | 2026-12-30 (0 days ago) |
-| Analyzed README | 11,783 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-31 (0 days ago) |
+| Analyzed README | 6,008 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
-### Workspace isolation
-
-### API gateway / proxy
+### Agent runtime
 
 ### MCP support
 
-> KEN A SMALL BREAK FROM THIS REPO FOR PERSONAL REASONS BUT I WILL BE BACK WITH SOME UPDATES IN THE NEAR FUTURE
-
-### Security & isolation
-
-### GUI / desktop app
-
-> rogress, navigate documents, and monitor your development workflow.*
+> The task list follows the agent while it works: Search finds every spec, document, task and review with Ctrl+K: ## Install You need Node.js 26 or newer and an AI tool that supports MCP, such as Claude Code, Codex or Cur…
 
 ### Cross-agent support
 
-> Mentions Claude Code, Cline, Codex, Cursor
+> Mentions Claude Code, Codex, Cursor
 
 ## Setup reality check
 
-- **Difficulty:** 🔴 Involved (friction score 64/100)
+- **Difficulty:** 🟢 Easy (friction score 36/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `npx -y @pimzino/spec-workflow-mcp@latest --dashboard`
 
-**Signals that make it easy:** npx one-liner, native installer / package
+**Configuration required:** environment variables
 
-**Signals that add work:** docker compose up, docker run, npm install/build
-
-**Configuration required:** environment variables, config file, config.json/yaml/toml, config file, server/reverse-proxy setup
-
-*Involved setup. install via npx one-liner, native installer / package; needs docker compose up, docker run; configure environment variables, config file*
+*Easy. configure environment variables*
 
 ## Documentation quality
 
-Score **58/100**, based on these detected signals:
+Score **52/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
 - has section headings
-- has a quick-start section
 - documents installation
 - documents configuration
 - has troubleshooting/FAQ
 - has contribution guidance
 - mentions licensing
+- documents changes
 
 ## Score breakdown
 
@@ -80,8 +68,8 @@ Score **58/100**, based on these detected signals:
 | popularity | 72.7 |
 | momentum | 0.0 |
 | maintenance | 100.0 |
-| documentation | 58.0 |
-| accessibility | 36.0 |
+| documentation | 52.0 |
+| accessibility | 64.0 |
 
 ---
 

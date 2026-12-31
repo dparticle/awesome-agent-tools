@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 15,317 |
-| Star velocity | 142.8/day (history basis, 5d span) |
+| Stars | 15,497 |
+| Star velocity | 152.4/day (history basis, 5d span) |
 | Health score | 87/100 |
-| Documentation | 65/100 |
+| Documentation | 66/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-11-17 |
-| Last push | 2026-12-30 (0 days ago) |
-| Analyzed README | 19,937 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-31 (0 days ago) |
+| Analyzed README | 20,147 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -59,7 +59,7 @@
 
 ## Documentation quality
 
-Score **65/100**, based on these detected signals:
+Score **66/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -72,15 +72,16 @@ Score **65/100**, based on these detected signals:
 - has a Chinese translation
 - documents changes
 - reports benchmarks
+- long, detailed README
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
-| popularity | 83.7 |
+| popularity | 83.8 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 65.0 |
+| documentation | 66.0 |
 | accessibility | 75.0 |
 
 ---

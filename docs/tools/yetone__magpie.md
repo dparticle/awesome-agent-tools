@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 53,588 |
-| Star velocity | 284.8/day (history basis, 5d span) |
+| Stars | 53,942 |
+| Star velocity | 298.8/day (history basis, 5d span) |
 | Health score | 90/100 |
-| Documentation | 64/100 |
+| Documentation | 65/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Go |
 | Created | 2026-09-23 |
-| Last push | 2026-12-30 (0 days ago) |
-| Analyzed README | 27,413 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-31 (0 days ago) |
+| Analyzed README | 27,814 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -75,7 +75,7 @@
 
 ## Documentation quality
 
-Score **64/100**, based on these detected signals:
+Score **65/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -95,7 +95,7 @@ Score **64/100**, based on these detected signals:
 | popularity | 94.6 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 64.0 |
+| documentation | 65.0 |
 | accessibility | 79.0 |
 
 ---

@@ -6,9 +6,9 @@
   "url": "https://github.com/yanstd888/9routerx",
   "description": "Self-hosted LLM gateway in one Go binary: 416 providers, 248 free models. Use Claude Code, Cursor, Codex & Cline: auto-failover, token saver, reversible compaction, per-key budgets. 9Router / LiteLLM alternative.",
   "homepage": "https://9routerx.yanstd.dev/",
-  "stars": 431,
-  "forks": 216,
-  "open_issues": 3,
+  "stars": 440,
+  "forks": 218,
+  "open_issues": 9,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -34,27 +34,27 @@
     "token-saver"
   ],
   "created_at": "2026-11-07T11:54:33Z",
-  "updated_at": "2026-12-30T10:56:05Z",
-  "pushed_at": "2026-12-29T21:40:33Z",
+  "updated_at": "2026-12-31T07:22:19Z",
+  "pushed_at": "2026-12-31T11:54:42Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 53,
+  "age_days": 54,
   "days_since_push": 0,
   "health_score": 54,
   "health_components": {
-    "popularity": 52.7,
-    "momentum": 2.0,
+    "popularity": 52.9,
+    "momentum": 3.0,
     "maintenance": 100.0,
     "documentation": 76.0,
     "accessibility": 52.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 12,
+    "stars_gained": 18,
     "days_span": 5,
-    "stars_per_day": 2.4,
-    "lifetime_stars_per_day": 8.13,
+    "stars_per_day": 3.6,
+    "lifetime_stars_per_day": 8.15,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -195,11 +195,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:54+00:00",
+  "fetched_at": "2026-12-31T12:22:18+00:00",
   "categories": [
-    "agent-runtime",
-    "failover",
-    "gateways"
+    "billing",
+    "gateways",
+    "model-routing"
   ],
   "primary_category": "gateways",
   "lifecycle": {

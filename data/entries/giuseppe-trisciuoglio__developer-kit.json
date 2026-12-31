@@ -6,7 +6,7 @@
   "url": "https://github.com/giuseppe-trisciuoglio/developer-kit",
   "description": " Modular plugin marketplace for Claude Code and agentic CLIs, with validated, spec-driven skills, agents, commands, and workflows for Java, TypeScript, Python, PHP, AWS, and AI.",
   "homepage": "",
-  "stars": 383,
+  "stars": 384,
   "forks": 44,
   "open_issues": 18,
   "language": "Python",
@@ -31,26 +31,26 @@
     "typescript"
   ],
   "created_at": "2025-10-21T08:08:21Z",
-  "updated_at": "2026-12-25T09:37:30Z",
+  "updated_at": "2026-12-30T15:49:24Z",
   "pushed_at": "2026-09-10T11:05:54Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 435,
-  "days_since_push": 111,
+  "age_days": 436,
+  "days_since_push": 112,
   "health_score": 39,
   "health_components": {
     "popularity": 51.7,
-    "momentum": 0.0,
+    "momentum": 0.2,
     "maintenance": 55.0,
     "documentation": 59.0,
     "accessibility": 34.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 0,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.0,
+    "stars_per_day": 0.2,
     "lifetime_stars_per_day": 0.88,
     "basis": "history",
     "is_fast_riser": false
@@ -147,22 +147,24 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:57+00:00",
+  "fetched_at": "2026-12-31T12:22:20+00:00",
   "categories": [
-    "desktop-ui"
+    "agent-runtime",
+    "desktop-ui",
+    "sessions"
   ],
   "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by thedivergentai/Game-Dev-Agentic-Skills: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 thedivergentai/Game-Dev-Agentic-Skills 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "thedivergentai/Game-Dev-Agentic-Skills",
+    "note_en": "Superseded by breferrari/obsidian-mind: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 breferrari/obsidian-mind 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "breferrari/obsidian-mind",
     "challenger": "",
     "supersede": {
       "incumbent": "giuseppe-trisciuoglio/developer-kit",
-      "challenger": "thedivergentai/game-dev-agentic-skills",
+      "challenger": "breferrari/obsidian-mind",
       "incumbent_name": "giuseppe-trisciuoglio/developer-kit",
-      "challenger_name": "thedivergentai/Game-Dev-Agentic-Skills",
+      "challenger_name": "breferrari/obsidian-mind",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -174,15 +176,15 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 2.95,
-      "momentum_ratio": 104.0,
-      "setup_delta": -45,
-      "dominance": 0.996,
+      "star_ratio": 14.688,
+      "momentum_ratio": 5.0,
+      "setup_delta": -8,
+      "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "2.95x the stars (1,130 vs 383)",
-        "104.00x the star velocity (5.2/day vs 0.0/day)",
-        "no harder to set up (21 vs 66 friction)"
+        "14.69x the stars (5,640 vs 384)",
+        "5.00x the star velocity (1.0/day vs 0.2/day)",
+        "no harder to set up (58 vs 66 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -195,18 +197,17 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "auto-failover",
           "cross-agent-support",
-          "gui-desktop",
           "mcp-support",
           "memory-context",
           "multi-agent-orchestration",
-          "parallel-execution",
           "skills-plugins"
         ],
         "incumbent_health": 39,
-        "challenger_health": 54,
+        "challenger_health": 58,
         "incumbent_setup_score": 66,
-        "challenger_setup_score": 21
+        "challenger_setup_score": 58
       }
     }
   }

@@ -6,9 +6,9 @@
   "url": "https://github.com/WhiteBr1ck/agy-powertools",
   "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
   "homepage": "",
-  "stars": 7573,
-  "forks": 457,
-  "open_issues": 31,
+  "stars": 7600,
+  "forks": 458,
+  "open_issues": 23,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -19,33 +19,33 @@
     "ui-enhancement"
   ],
   "created_at": "2026-11-16T21:35:31Z",
-  "updated_at": "2026-12-30T10:30:32Z",
-  "pushed_at": "2026-12-29T17:47:52Z",
+  "updated_at": "2026-12-31T11:18:01Z",
+  "pushed_at": "2026-12-31T11:16:00Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 43,
+  "age_days": 44,
   "days_since_push": 0,
-  "health_score": 70,
+  "health_score": 69,
   "health_components": {
     "popularity": 77.6,
-    "momentum": 30.5,
+    "momentum": 27.5,
     "maintenance": 100.0,
     "documentation": 59.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 183,
+    "stars_gained": 165,
     "days_span": 5,
-    "stars_per_day": 36.6,
-    "lifetime_stars_per_day": 176.12,
+    "stars_per_day": 33.0,
+    "lifetime_stars_per_day": 172.73,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "WhiteBr1ck/agy-powertools",
-    "readme_chars": 30788,
+    "readme_chars": 31409,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -69,7 +69,7 @@
       "quota-management": "ertools 管理页（也可从标题栏快捷浮窗打开），汇总桌面端与 agy CLI 用量，支持 16 种显示币种实时汇率与中文 万/亿 单位；可选通过共享目录或 SSH 汇总多台设备的统计数据，不同步聊天正文。",
       "auto-failover": "），顶部可选显示当前项目与 Git 分支栏（Beta）。",
       "remote-control": "名或重打包的 Antigravity.app，不再仅按文件名匹配 (PR #786)",
-      "multi-agent-orchestration": "- macos 修复 macOS 和 Linux 上自动重启时，可能把刚打开的新窗口一起关掉的问题 (#934)",
+      "multi-agent-orchestration": "y-powertools 平级并排安装在 ~/.gemini/config/plugins/ 下（不修改本体文件），为自定义注入根节点添加 data-agy-ext-root 标记并只读复用主题 CSS 变量与供应商元数据；完成后可通过 Pull Request 在 plugins/registry.json 提交收录申请。",
       "worktree-isolation": "",
       "model-routing": "配置 HTTP 或 SOCKS5 代理（无需全局 TUN），支持自动检测本机代理、连通性测试以及 Windows 桌面直启快捷方式。",
       "quota-distribution": "",
@@ -87,7 +87,7 @@
       "quota-management": 39,
       "auto-failover": 2,
       "remote-control": 2,
-      "multi-agent-orchestration": 13,
+      "multi-agent-orchestration": 15,
       "worktree-isolation": 1,
       "model-routing": 8,
       "quota-distribution": 1,
@@ -155,7 +155,7 @@
       "signals": [
         "Chinese: directory framing"
       ],
-      "external_link_ratio": 0.487
+      "external_link_ratio": 0.478
     },
     "highlights": [
       "v2.20.0-beta.16 - beta.19：新增单会话上下文切换（#417）、伴生子智能体适配器协议（#406）、Orca ACP 来源（PR #413）、模型统计路由变体对照（#392、PR #402）与意图预测行内刷新按钮（PR #404）；加固 Windows 更新器与免 TUN 代理（#399、PR #418），优化侧栏样式、SSH 流量与原生分支菜单 13…",
@@ -172,10 +172,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:54:27+00:00",
+  "fetched_at": "2026-12-31T12:20:51+00:00",
   "categories": [
-    "analytics",
     "billing",
+    "isolation-parallelism",
     "model-routing"
   ],
   "primary_category": "billing",

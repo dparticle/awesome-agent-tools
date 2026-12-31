@@ -8,7 +8,7 @@
   "homepage": "https://lnyo-cly.github.io/ai4j/",
   "stars": 443,
   "forks": 59,
-  "open_issues": 7,
+  "open_issues": 4,
   "language": "Java",
   "license": "Apache-2.0",
   "topics": [
@@ -34,11 +34,11 @@
   ],
   "created_at": "2024-08-17T08:59:56Z",
   "updated_at": "2026-12-26T14:32:05Z",
-  "pushed_at": "2026-12-30T09:48:15Z",
+  "pushed_at": "2026-12-31T09:40:00Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 865,
+  "age_days": 866,
   "days_since_push": 0,
   "health_score": 52,
   "health_components": {
@@ -51,7 +51,7 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 20,
+    "days_span": 21,
     "stars_per_day": 0.0,
     "lifetime_stars_per_day": 0.51,
     "basis": "history",
@@ -156,79 +156,18 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:53+00:00",
+  "fetched_at": "2026-12-31T12:22:16+00:00",
   "categories": [
-    "desktop-ui",
-    "desktop-ui-2",
-    "gateways"
+    "agent-runtime",
+    "agent-runtime-desktop-ui",
+    "desktop-ui"
   ],
-  "primary_category": "gateways",
+  "primary_category": "agent-runtime",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by vstorm-co/agenticos: covers 100% of capabilities (7/7).",
-    "note_zh": "已被 vstorm-co/agenticos 取代：covers 100% of capabilities (7/7)。",
-    "superseded_by": "vstorm-co/agenticos",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "lnyo-cly/ai4j",
-      "challenger": "vstorm-co/agenticos",
-      "incumbent_name": "LnYo-Cly/ai4j",
-      "challenger_name": "vstorm-co/agenticos",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "api-gateway",
-        "gui-desktop",
-        "mcp-support",
-        "memory-context",
-        "multi-agent-orchestration",
-        "skills-plugins"
-      ],
-      "star_ratio": 2.526,
-      "momentum_ratio": 84.0,
-      "setup_delta": -4,
-      "dominance": 0.961,
-      "reasons": [
-        "covers 100% of capabilities (7/7)",
-        "2.53x the stars (1,119 vs 443)",
-        "84.00x the star velocity (4.2/day vs 0.0/day)",
-        "no harder to set up (4 vs 8 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "multi-agent-orchestration",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "mobile-access",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "quota-distribution",
-          "security-isolation",
-          "self-hosted",
-          "skills-plugins"
-        ],
-        "incumbent_health": 52,
-        "challenger_health": 60,
-        "incumbent_setup_score": 8,
-        "challenger_setup_score": 4
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

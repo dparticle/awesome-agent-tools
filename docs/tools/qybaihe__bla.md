@@ -12,9 +12,9 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 9,433 |
-| Star velocity | 37.8/day (history basis, 5d span) |
-| Health score | 71/100 |
+| Stars | 9,460 |
+| Star velocity | 34.4/day (history basis, 5d span) |
+| Health score | 70/100 |
 | Documentation | 81/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
@@ -49,7 +49,7 @@
 - **Difficulty:** 🟢 Easy (friction score 35/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `npx -y bla-agents@3.15.2 harden . --dry-run`
+- **Quickest install:** `npx -y bla-agents@3.16.0 harden . --dry-run`
 
 **Signals that make it easy:** npx one-liner
 
@@ -83,7 +83,7 @@ Score **81/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 79.5 |
-| momentum | 31.5 |
+| momentum | 28.7 |
 | maintenance | 100.0 |
 | documentation | 81.0 |
 | accessibility | 65.0 |

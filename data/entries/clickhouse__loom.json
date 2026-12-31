@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "full_name": "ClickHouse/loom",
+  "name": "loom",
+  "owner": "ClickHouse",
+  "url": "https://github.com/ClickHouse/loom",
+  "description": "The context plane for coding agents: shared memory, code graph and docs linked on one self-hosted ClickHouse server, for Claude Code, Codex and Cursor. Lessons follow your code and get flagged when it changes.",
+  "homepage": "https://loom.clickhouse.com/docs",
+  "stars": 414,
+  "forks": 113,
+  "open_issues": 571,
+  "language": "Python",
+  "license": "Apache-2.0",
+  "topics": [
+    "agent-memory",
+    "agentic-memory",
+    "claude-code",
+    "claude-code-plugin",
+    "clickhouse",
+    "code-graph",
+    "code-intelligence",
+    "code-search",
+    "codex",
+    "coding-agents",
+    "context-engineering",
+    "context-layer",
+    "context-plane",
+    "cursor",
+    "enterprise-ai",
+    "gemini-cli-extension",
+    "knowledge-base",
+    "mcp-server",
+    "ontology",
+    "self-hosted"
+  ],
+  "created_at": "2026-10-08T12:50:03Z",
+  "updated_at": "2026-12-31T12:01:24Z",
+  "pushed_at": "2026-12-31T12:19:16Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 83,
+  "days_since_push": 0,
+  "health_score": 56,
+  "health_components": {
+    "popularity": 52.3,
+    "momentum": 4.2,
+    "maintenance": 100.0,
+    "documentation": 80.0,
+    "accessibility": 63.0
+  },
+  "tier": "notable",
+  "momentum": {
+    "stars_gained": 86,
+    "days_span": 17,
+    "stars_per_day": 5.06,
+    "lifetime_stars_per_day": 4.99,
+    "basis": "history",
+    "is_fast_riser": true
+  },
+  "analysis": {
+    "full_name": "ClickHouse/loom",
+    "readme_chars": 34606,
+    "capabilities": [
+      "multi-agent-orchestration",
+      "session-persistence",
+      "memory-context",
+      "skills-plugins",
+      "agent-runtime",
+      "mcp-support",
+      "self-hosted",
+      "team-collaboration",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "multi-agent-orchestration": "ser, from the Python or TypeScript SDK.",
+      "session-persistence": "",
+      "memory-context": "P, HTTP, Python or TypeScript, and memory and the code index are",
+      "skills-plugins": "command and the Codespaces button are in Try it.",
+      "agent-runtime": "ClickHouse Loom: the context plane for coding agents",
+      "mcp-support": "ClickHouse Loom: the context plane for coding agents",
+      "self-hosted": "ClickHouse Loom is an open-source, self-hosted context plane for coding agents: persistent, symbol-linked memory with automatic stale-memory detection tied to AST and code changes, plus a code index, document search, de…",
+      "team-collaboration": "rch with citations, including PDF, .docx and .pptx files the",
+      "cross-agent-support": "Mentions Claude Code, Cline, Codex, Copilot"
+    },
+    "capability_hits": {
+      "multi-agent-orchestration": 4,
+      "session-persistence": 1,
+      "memory-context": 2,
+      "skills-plugins": 3,
+      "agent-runtime": 11,
+      "mcp-support": 15,
+      "self-hosted": 4,
+      "team-collaboration": 3,
+      "cross-agent-support": 7
+    },
+    "friction": {
+      "level": "moderate",
+      "score": 37,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
+      "easy_signals": [
+        "npx one-liner",
+        "native installer / package"
+      ],
+      "hard_signals": [],
+      "config_signals": [
+        "API key configuration",
+        "config file",
+        "sign-in required",
+        "database dependency",
+        "server/reverse-proxy setup"
+      ],
+      "friendliness_signals": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "note_en": "Some setup. install via npx one-liner, native installer / package; configure API key configuration, config file",
+      "note_zh": "需要一些配置。可通过 npx one-liner、native installer / package 安装；需配置 API key configuration、config file"
+    },
+    "doc_score": 80,
+    "doc_signals": [
+      "contains code blocks",
+      "contains screenshots/diagrams",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "documents configuration",
+      "has troubleshooting/FAQ",
+      "has contribution guidance",
+      "mentions licensing",
+      "has a Chinese translation",
+      "publishes a roadmap",
+      "reports benchmarks",
+      "explains architecture",
+      "long, detailed README"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Gemini CLI",
+      "OpenCode",
+      "Cursor",
+      "Copilot",
+      "Cline / Roo",
+      "Droid"
+    ],
+    "summary_en": "Persistent, symbol-linked memory and code intelligence for Claude Code, Codex, Cursor, and any MCP client.",
+    "summary_zh": "",
+    "install_hint": "curl -fsSL https://github.com/ClickHouse/loom/releases/latest/download/install.sh -o loom-install.sh && sh lo…",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.751
+    },
+    "highlights": [
+      "loom says how an agent uses ClickHouse Loom for memory, documents, working state, runs and the code index."
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2026-12-31T12:22:20+00:00",
+  "categories": [
+    "desktop-ui",
+    "gateways",
+    "sessions"
+  ],
+  "primary_category": "gateways",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

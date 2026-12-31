@@ -6,9 +6,9 @@
   "url": "https://github.com/nexu-io/open-design",
   "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
   "homepage": "https://open-design.ai",
-  "stars": 114096,
-  "forks": 12733,
-  "open_issues": 1537,
+  "stars": 114217,
+  "forks": 12740,
+  "open_issues": 1506,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,12 +34,12 @@
     "vibe-coding"
   ],
   "created_at": "2026-04-28T04:25:20Z",
-  "updated_at": "2026-12-30T11:49:38Z",
-  "pushed_at": "2026-12-30T11:51:00Z",
+  "updated_at": "2026-12-31T12:09:59Z",
+  "pushed_at": "2026-12-31T12:13:47Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 246,
+  "age_days": 247,
   "days_since_push": 0,
   "health_score": 95,
   "health_components": {
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 605,
+    "stars_gained": 635,
     "days_span": 5,
-    "stars_per_day": 121.0,
-    "lifetime_stars_per_day": 463.8,
+    "stars_per_day": 127.0,
+    "lifetime_stars_per_day": 462.42,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "nexu-io/open-design",
-    "readme_chars": 55847,
+    "readme_chars": 56069,
     "capabilities": [
       "mobile-access",
       "model-routing",
@@ -76,13 +76,13 @@
     ],
     "capability_evidence": {
       "mobile-access": "read your DESIGN.md and render in a sandboxed iframe.",
-      "model-routing": "**No CLI installed?** The BYOK proxy at POST /api/proxy/{anthropic,openai,azure,google,ollama,senseaudio}/stream gives you the same loop (no process spawn) — paste baseUrl + apiKey + model, with presets for OpenAI, Atla…",
+      "model-routing": "No CLI installed? The BYOK proxy at POST /api/proxy/{anthropic,openai,azure,google,ollama,senseaudio}/stream gives you the same loop (no process spawn) — paste baseUrl + apiKey + model, with presets for OpenAI, Atlas Cl…",
       "api-gateway": "udio}/stream gives you the same loop (no process spawn) — paste baseUrl + apiKey + model, with presets for OpenAI, Atlas Cloud, Anthropic, Azure OpenAI, Google Gemini, Ollama, LM Studio, vLLM, or any OpenAI-compatible e…",
       "quota-distribution": "",
-      "session-persistence": "e runtime adapters** for agents that OD launches directly.",
-      "skills-plugins": "euse it for your next release, campaign, or update.",
+      "session-persistence": "ive runtime adapters for agents that OD launches directly.",
+      "skills-plugins": "reuse it for your next release, campaign, or update.",
       "agent-runtime": "the generated project, then reuse it for your next release, campaign, or update.",
-      "mcp-support": "next release, campaign, or update.",
+      "mcp-support": "r next release, campaign, or update.",
       "self-hosted": "one can author and publish.",
       "gui-desktop": "may be DESIGN.md-only, while newer packages can add manifest.json, tokens.css, components, assets, and provenance.",
       "cross-agent-support": "Mentions Claude Code, Cline, Codex, Copilot"
@@ -169,7 +169,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.985
+      "external_link_ratio": 1.017
     },
     "highlights": [
       "🤖 Agent-native, model-agnostic.",
@@ -185,13 +185,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:54:39+00:00",
+  "fetched_at": "2026-12-31T12:21:02+00:00",
   "categories": [
-    "agent-runtime",
-    "gateways",
-    "model-routing"
+    "agent-runtime-desktop-ui",
+    "desktop-ui",
+    "gateways"
   ],
-  "primary_category": "model-routing",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "active",
     "note_en": "",

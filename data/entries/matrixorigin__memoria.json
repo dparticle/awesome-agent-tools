@@ -6,9 +6,9 @@
   "url": "https://github.com/matrixorigin/memoria",
   "description": "Secure memory management for AI Agents • Ensures data integrity • Reduces hallucinations • Maintains consistent long-term context",
   "homepage": "https://thememoria.ai/",
-  "stars": 638,
-  "forks": 81,
-  "open_issues": 43,
+  "stars": 640,
+  "forks": 82,
+  "open_issues": 53,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -20,26 +20,26 @@
     "storage"
   ],
   "created_at": "2026-03-09T23:44:24Z",
-  "updated_at": "2026-12-29T12:59:08Z",
+  "updated_at": "2026-12-31T08:56:01Z",
   "pushed_at": "2026-12-29T06:30:50Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 295,
-  "days_since_push": 1,
+  "age_days": 296,
+  "days_since_push": 2,
   "health_score": 51,
   "health_components": {
     "popularity": 56.1,
-    "momentum": 0.5,
+    "momentum": 0.8,
     "maintenance": 100.0,
     "documentation": 68.0,
     "accessibility": 37.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 3,
+    "stars_gained": 5,
     "days_span": 5,
-    "stars_per_day": 0.6,
+    "stars_per_day": 1.0,
     "lifetime_stars_per_day": 2.16,
     "basis": "history",
     "is_fast_riser": false
@@ -139,10 +139,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:38+00:00",
+  "fetched_at": "2026-12-31T12:22:01+00:00",
   "categories": [
-    "gateways",
-    "sessions"
+    "agent-runtime",
+    "gateways"
   ],
   "primary_category": "gateways",
   "lifecycle": {
@@ -168,14 +168,14 @@
         "self-hosted",
         "worktree-isolation"
       ],
-      "star_ratio": 520.309,
-      "momentum_ratio": 1171.667,
+      "star_ratio": 519.495,
+      "momentum_ratio": 644.8,
       "setup_delta": -6,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "520.31x the stars (331,957 vs 638)",
-        "1171.67x the star velocity (703.0/day vs 0.6/day)",
+        "519.50x the stars (332,477 vs 640)",
+        "644.80x the star velocity (644.8/day vs 1.0/day)",
         "no harder to set up (57 vs 63 friction)"
       ],
       "reasons_zh": [],

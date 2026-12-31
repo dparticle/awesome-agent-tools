@@ -6,9 +6,9 @@
   "url": "https://github.com/ccch1mneyyy/dsh-Go",
   "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
   "homepage": "go.chimneys.ai",
-  "stars": 85475,
-  "forks": 3534,
-  "open_issues": 2257,
+  "stars": 86810,
+  "forks": 3578,
+  "open_issues": 2297,
   "language": "Dart",
   "license": "AGPL-3.0",
   "topics": [
@@ -25,33 +25,33 @@
     "llm"
   ],
   "created_at": "2026-10-25T08:09:52Z",
-  "updated_at": "2026-12-30T11:51:37Z",
-  "pushed_at": "2026-12-30T11:47:12Z",
+  "updated_at": "2026-12-31T12:18:32Z",
+  "pushed_at": "2026-12-30T18:43:01Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 66,
+  "age_days": 67,
   "days_since_push": 0,
   "health_score": 87,
   "health_components": {
-    "popularity": 98.6,
+    "popularity": 98.8,
     "momentum": 100.0,
     "maintenance": 100.0,
-    "documentation": 46.0,
+    "documentation": 47.0,
     "accessibility": 69.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 9063,
+    "stars_gained": 7888,
     "days_span": 5,
-    "stars_per_day": 1812.6,
-    "lifetime_stars_per_day": 1295.08,
+    "stars_per_day": 1577.6,
+    "lifetime_stars_per_day": 1295.67,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "ccch1mneyyy/dsh-Go",
-    "readme_chars": 14729,
+    "readme_chars": 16957,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -60,6 +60,7 @@
       "security-isolation",
       "self-hosted",
       "gui-desktop",
+      "notifications",
       "voice-input",
       "cross-agent-support"
     ],
@@ -71,6 +72,7 @@
       "security-isolation": "roid Accessibility / Shizuku, iOS CoreDevice / XCTest, HarmonyOS system actions).",
       "self-hosted": "he DSH Go name, logo, and mascots (Deepy and Whale girl) are not covered by AGPL-3.0; please use your own name and assets when shipping modified builds (ASSETS.md).",
       "gui-desktop": "&emsp; &emsp; Android arm64 APK (in-app updates) · iOS unsigned IPA · HarmonyOS unsigned HAP · Windows x64 installer & zip · macOS dmg (Apple silicon & Intel) · Linux x64 AppImage & tar.gz.",
+      "notifications": "at --no-companion to build **DSH Go Chat**.",
       "voice-input": "SH or DSHarness Remote anytime.",
       "cross-agent-support": "Mentions Claude Code, Codex, Gemini CLI, Goose"
     },
@@ -81,8 +83,9 @@
       "mcp-support": 2,
       "security-isolation": 1,
       "self-hosted": 1,
-      "gui-desktop": 6,
-      "voice-input": 1,
+      "gui-desktop": 9,
+      "notifications": 2,
+      "voice-input": 2,
       "cross-agent-support": 6
     },
     "friction": {
@@ -111,7 +114,7 @@
       "note_en": "Easy. install via native installer / package; needs git clone (build from source); configure API key configuration",
       "note_zh": "较易上手。可通过 native installer / package 安装；需要 git clone (build from source)；需配置 API key configuration"
     },
-    "doc_score": 46,
+    "doc_score": 47,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
@@ -138,7 +141,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.951
+      "external_link_ratio": 0.944
     },
     "highlights": [
       "Local or remote: Bundles DSH 0.3.0-rc.2 locally on Android (Ubuntu), iOS (NodeMobile + optional Alpine Linux), and HarmonyOS (Node + optional Linux), plus Windows / macOS / Linux Desktop (b…",
@@ -159,11 +162,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:54:10+00:00",
+  "fetched_at": "2026-12-31T12:20:34+00:00",
   "categories": [
     "agent-runtime",
-    "mobile",
-    "model-routing"
+    "agent-runtime-desktop-ui",
+    "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {

@@ -6,9 +6,9 @@
   "url": "https://github.com/liguobao/ds-harness-remote",
   "description": "基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.)",
   "homepage": "https://dsh.r2049.cn/",
-  "stars": 5385,
-  "forks": 403,
-  "open_issues": 59,
+  "stars": 5424,
+  "forks": 405,
+  "open_issues": 46,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -16,27 +16,27 @@
     "dsh-plugin"
   ],
   "created_at": "2026-08-14T15:33:53Z",
-  "updated_at": "2026-12-30T11:40:58Z",
-  "pushed_at": "2026-12-30T09:44:21Z",
+  "updated_at": "2026-12-31T12:12:16Z",
+  "pushed_at": "2026-12-31T12:15:55Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 137,
+  "age_days": 138,
   "days_since_push": 0,
   "health_score": 69,
   "health_components": {
-    "popularity": 74.6,
-    "momentum": 34.8,
+    "popularity": 74.7,
+    "momentum": 34.3,
     "maintenance": 100.0,
     "documentation": 67.0,
     "accessibility": 72.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 209,
+    "stars_gained": 206,
     "days_span": 5,
-    "stars_per_day": 41.8,
-    "lifetime_stars_per_day": 39.31,
+    "stars_per_day": 41.2,
+    "lifetime_stars_per_day": 39.3,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -151,11 +151,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:01+00:00",
+  "fetched_at": "2026-12-31T12:21:23+00:00",
   "categories": [
-    "failover",
-    "gateways",
-    "mobile"
+    "mobile",
+    "model-routing",
+    "parallelism"
   ],
   "primary_category": "mobile",
   "lifecycle": {

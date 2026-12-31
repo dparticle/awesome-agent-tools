@@ -14,14 +14,14 @@
 | --- | --- |
 | Stars | 986 |
 | Star velocity | 0.4/day (history basis, 5d span) |
-| Health score | 47/100 |
+| Health score | 45/100 |
 | Documentation | 33/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-04-08 |
-| Last push | 2026-12-23 (7 days ago) |
+| Last push | 2026-12-23 (8 days ago) |
 | Analyzed README | 5,881 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -75,7 +75,7 @@ Score **33/100**, based on these detected signals:
 | --- | ---: |
 | popularity | 59.9 |
 | momentum | 0.3 |
-| maintenance | 100.0 |
+| maintenance | 92.0 |
 | documentation | 33.0 |
 | accessibility | 41.0 |
 

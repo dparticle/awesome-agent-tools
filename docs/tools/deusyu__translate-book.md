@@ -12,27 +12,27 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,807 |
-| Star velocity | 35.8/day (history basis, 5d span) |
-| Health score | 68/100 |
+| Stars | 3,071 |
+| Star velocity | 87.8/day (history basis, 5d span) |
+| Health score | 78/100 |
 | Documentation | 60/100 |
-| Tier | ✅ Recommended |
+| Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-03-15 |
-| Last push | 2026-12-28 (1 days ago) |
-| Analyzed README | 7,534 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-31 (0 days ago) |
+| Analyzed README | 7,770 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-agent orchestration
 
-> rst run so the converter can mark paragraph boundaries.
+> anslation is ready, open the file ending in bilingual.html in journeytranslated/.
 
 ### Parallel execution
 
-> run so the converter can mark paragraph boundaries.
+> lation is ready, open the file ending in bilingual.html in journeytranslated/.
 
 ### Skills & plugins
 
@@ -70,8 +70,8 @@ Score **60/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 69.0 |
-| momentum | 29.8 |
+| popularity | 69.7 |
+| momentum | 73.2 |
 | maintenance | 100.0 |
 | documentation | 60.0 |
 | accessibility | 96.0 |

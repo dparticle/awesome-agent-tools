@@ -18,22 +18,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 183,
-  "days_since_push": 168,
-  "health_score": 46,
+  "age_days": 184,
+  "days_since_push": 169,
+  "health_score": 45,
   "health_components": {
     "popularity": 57.6,
-    "momentum": 0.2,
+    "momentum": 0.0,
     "maintenance": 55.0,
     "documentation": 54.0,
     "accessibility": 81.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
+    "stars_gained": 0,
     "days_span": 5,
-    "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 4.15,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 4.13,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -115,9 +115,9 @@
     },
     "highlights": [
       "A wrapper CLI. No daemon, no server, no runtime state. run.sh is 8 lines.",
-      "sql-review — indexes, N+1, plan → any non-trivial query",
+      "feature-list-json — enumerate every feature as strict JSON, passes:false, editable-passes-only → multi-session builds",
       "planner-spec-expand — 1–4 sentence brief → full ambitious spec with design language and ordered feature list → starting a fresh project or major feature",
-      "feature-list-json — enumerate every feature as strict JSON, passes:false, editable-passes-only → multi-session builds"
+      "sql-review — indexes, N+1, plan → any non-trivial query"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -128,7 +128,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:34+00:00",
+  "fetched_at": "2026-12-31T12:21:57+00:00",
   "categories": [
     "desktop-ui"
   ],
@@ -155,14 +155,14 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 1.487,
-      "momentum_ratio": 26.0,
+      "star_ratio": 1.516,
+      "momentum_ratio": 188.0,
       "setup_delta": 2,
-      "dominance": 0.83,
+      "dominance": 0.835,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "1.49x the stars (1,130 vs 760)",
-        "26.00x the star velocity (5.2/day vs 0.2/day)",
+        "1.52x the stars (1,152 vs 760)",
+        "188.00x the star velocity (9.4/day vs 0.0/day)",
         "slightly heavier setup (+2 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -184,8 +184,8 @@
           "parallel-execution",
           "skills-plugins"
         ],
-        "incumbent_health": 46,
-        "challenger_health": 54,
+        "incumbent_health": 45,
+        "challenger_health": 55,
         "incumbent_setup_score": 19,
         "challenger_setup_score": 21
       }

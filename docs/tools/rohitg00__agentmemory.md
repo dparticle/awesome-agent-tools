@@ -2,7 +2,7 @@
 
 # rohitg00/agentmemory
 
-> Save a decision in Claude Code and recall it in Codex.
+> Save a decision in Claude Code.
 
 [Repository](https://github.com/rohitg00/agentmemory) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,69 +12,45 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 31,195 |
-| Star velocity | 15.8/day (history basis, 5d span) |
-| Health score | 67/100 |
+| Stars | 31,211 |
+| Star velocity | 17.4/day (history basis, 5d span) |
+| Health score | 66/100 |
 | Documentation | 73/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-02-25 |
-| Last push | 2026-12-30 (0 days ago) |
-| Analyzed README | 127,215 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-31 (0 days ago) |
+| Analyzed README | 37,155 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
-### Quota & usage management
-
-### Multi-agent orchestration
-
-> er's current pricing before enabling it.
-
-### Model / provider routing
-
-### API gateway / proxy
-
-> UTOCOMPRESS=true; it can make a request for each captured observation, so check your provider's current pricing before enabling it.
-
-### Billing & metering
-
 ### Session persistence
 
-> s and lessons searchable from the agent you are using now.
+> he counts · Inspect the configurations · Reproduce the comparison
 
 ### Memory & context
 
-> raph results to their sources.** See which observations support a relationship.
+> a token budget and follow it back to the source.
 
 ### Skills & plugins
 
-> Memory is listed in the OpenAI plugin directory.
-
 ### Agent runtime
 
-> hit in default keyless mode through BM25.
+> Persistent, local-first memory for coding agents.
 
 ### MCP support
 
-> torage for memory locations and separate instances.
+> scored the same search results at different cutoffs to see which sources survived.
 
 ### Security & isolation
 
+> eneration; retain observations and memories
+
 ### Self-hostable
 
-> d is deleted when the sandbox is removed.
-
-### Team collaboration
-
-### GUI / desktop app
-
-> path and can install the pinned engine automatically.
-
-### Notifications
-
-> hook engine injects CLAUDEPLUGINROOT into hook subprocesses (per codex-rs/hooks/src/engine/discovery.rs), so the same hook scripts work across both hosts without duplication.
+> ombines keyword matches with graph results when available.
 
 ### Cross-agent support
 
@@ -82,18 +58,16 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 41/100)
+- **Difficulty:** 🟡 Some setup (friction score 51/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `npx -y @agentmemory/agentmemory@latest`
 
-**Signals that make it easy:** npx one-liner, global npm install, native installer / package
+**Signals that add work:** npm install/build
 
-**Signals that add work:** docker run, git clone (build from source), npm install/build
+**Configuration required:** database dependency, database migration
 
-**Configuration required:** environment variables, API key configuration, config file, config.json/yaml/toml, database dependency, database migration
-
-*Some setup. install via npx one-liner, global npm install; needs docker run, git clone (build from source); configure environment variables, API key configuration; no code needed*
+*Some setup. needs npm install/build; configure database dependency, database migration*
 
 ## Documentation quality
 
@@ -104,9 +78,9 @@ Score **73/100**, based on these detected signals:
 - has a quick-start section
 - documents installation
 - documents configuration
+- has troubleshooting/FAQ
 - has contribution guidance
 - mentions licensing
-- links to dedicated docs
 - has a Chinese translation
 - documents changes
 - reports benchmarks
@@ -118,10 +92,10 @@ Score **73/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 89.9 |
-| momentum | 13.2 |
+| momentum | 14.5 |
 | maintenance | 100.0 |
 | documentation | 73.0 |
-| accessibility | 59.0 |
+| accessibility | 49.0 |
 
 ---
 

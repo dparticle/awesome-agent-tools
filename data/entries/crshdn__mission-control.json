@@ -22,8 +22,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 332,
-  "days_since_push": 29,
+  "age_days": 333,
+  "days_since_push": 30,
   "health_score": 53,
   "health_components": {
     "popularity": 66.7,
@@ -35,9 +35,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 5,
+    "days_span": 6,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 6.53,
+    "lifetime_stars_per_day": 6.51,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -149,11 +149,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:09+00:00",
+  "fetched_at": "2026-12-31T12:21:33+00:00",
   "categories": [
+    "agent-runtime",
     "analytics",
-    "isolation-parallelism",
-    "sessions"
+    "isolation-parallelism"
   ],
   "primary_category": "analytics",
   "lifecycle": {

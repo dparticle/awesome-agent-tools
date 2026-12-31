@@ -2,7 +2,7 @@
 
 # EL4CTEO/fast-anything
 
-> Give Fast Anything a command that feels slow.
+> Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost.
 
 [Repository](https://github.com/EL4CTEO/fast-anything) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,64 +12,62 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 8,643 |
-| Star velocity | 75.8/day (history basis, 5d span) |
+| Stars | 8,735 |
+| Star velocity | 86.4/day (history basis, 5d span) |
 | Health score | 74/100 |
-| Documentation | 50/100 |
+| Documentation | 46/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-11-21 |
-| Last push | 2026-12-24 (5 days ago) |
-| Analyzed README | 5,500 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-30 (0 days ago) |
+| Analyzed README | 10,054 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
-### Agent runtime
+### Billing & metering
 
-> un, tries a change in a private copy and shows you the diff, the time saved and the memory cost.
+> Build from source and run the invoice example From the 4.5 checkout, with Rust 1.101+ and a native linker installed, run the following commands.
+
+### Agent runtime
 
 ### MCP support
 
-> ff, the time saved and the memory cost.
+> vidence is inconclusive, Fast Anything can finish without a winner.
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 25/100)
+- **Difficulty:** 🟡 Some setup (friction score 39/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `npm install -g @el4cteo/fast-anything`
+- **Quickest install:** `npm install --global @el4cteo/fast-anything`
 
-**Signals that make it easy:** cargo install, global npm install
+**Signals that add work:** npm install/build
 
-**Signals that add work:** git clone (build from source), npm install/build
-
-*Easy. install via cargo install, global npm install; needs git clone (build from source), npm install/build*
+*Some setup. needs npm install/build*
 
 ## Documentation quality
 
-Score **50/100**, based on these detected signals:
+Score **46/100**, based on these detected signals:
 
 - contains code blocks
-- contains screenshots/diagrams
 - has section headings
+- has a quick-start section
 - documents installation
 - documents configuration
-- has contribution guidance
 - mentions licensing
 - documents changes
-- reports benchmarks
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
-| popularity | 78.7 |
-| momentum | 63.2 |
+| popularity | 78.8 |
+| momentum | 72.0 |
 | maintenance | 100.0 |
-| documentation | 50.0 |
-| accessibility | 75.0 |
+| documentation | 46.0 |
+| accessibility | 61.0 |
 
 ---
 

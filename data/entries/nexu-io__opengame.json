@@ -6,9 +6,9 @@
   "url": "https://github.com/nexu-io/opengame",
   "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
   "homepage": "https://open-design.ai/studio/game",
-  "stars": 8135,
-  "forks": 1198,
-  "open_issues": 238,
+  "stars": 8245,
+  "forks": 1218,
+  "open_issues": 236,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,27 +34,27 @@
     "wechat-minigame"
   ],
   "created_at": "2026-11-25T10:35:45Z",
-  "updated_at": "2026-12-30T11:42:45Z",
-  "pushed_at": "2026-12-30T09:15:16Z",
+  "updated_at": "2026-12-31T12:18:05Z",
+  "pushed_at": "2026-12-31T11:06:15Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 35,
+  "age_days": 36,
   "days_since_push": 0,
-  "health_score": 78,
+  "health_score": 80,
   "health_components": {
-    "popularity": 78.2,
-    "momentum": 70.5,
+    "popularity": 78.3,
+    "momentum": 78.3,
     "maintenance": 100.0,
     "documentation": 64.0,
     "accessibility": 77.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 423,
+    "stars_gained": 470,
     "days_span": 5,
-    "stars_per_day": 84.6,
-    "lifetime_stars_per_day": 232.43,
+    "stars_per_day": 94.0,
+    "lifetime_stars_per_day": 229.03,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -166,13 +166,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:54:25+00:00",
+  "fetched_at": "2026-12-31T12:20:49+00:00",
   "categories": [
-    "agent-runtime",
-    "model-routing",
-    "sessions-2"
+    "agent-runtime-desktop-ui",
+    "billing-2"
   ],
-  "primary_category": "sessions-2",
+  "primary_category": "billing-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -6,9 +6,9 @@
   "url": "https://github.com/career-ops-hq/career-ops",
   "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
   "homepage": "https://career-ops.org",
-  "stars": 91677,
-  "forks": 16505,
-  "open_issues": 872,
+  "stars": 91903,
+  "forks": 16549,
+  "open_issues": 920,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,16 +34,16 @@
     "resume"
   ],
   "created_at": "2026-04-04T18:21:18Z",
-  "updated_at": "2026-12-30T11:50:22Z",
-  "pushed_at": "2026-12-30T11:46:00Z",
+  "updated_at": "2026-12-31T12:15:02Z",
+  "pushed_at": "2026-12-31T12:13:51Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 269,
+  "age_days": 270,
   "days_since_push": 0,
   "health_score": 90,
   "health_components": {
-    "popularity": 99.2,
+    "popularity": 99.3,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 77.0,
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1123,
+    "stars_gained": 1176,
     "days_span": 5,
-    "stars_per_day": 224.6,
-    "lifetime_stars_per_day": 340.81,
+    "stars_per_day": 235.2,
+    "lifetime_stars_per_day": 340.38,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "career-ops-hq/career-ops",
-    "readme_chars": 53368,
+    "readme_chars": 53401,
     "capabilities": [
       "model-routing",
       "api-gateway",
@@ -159,7 +159,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:54:43+00:00",
+  "fetched_at": "2026-12-31T12:21:06+00:00",
   "categories": [
     "gateways"
   ],
@@ -186,14 +186,14 @@
         "model-routing",
         "skills-plugins"
       ],
-      "star_ratio": 3.621,
-      "momentum_ratio": 3.13,
+      "star_ratio": 3.618,
+      "momentum_ratio": 2.741,
       "setup_delta": 8,
-      "dominance": 0.872,
+      "dominance": 0.855,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "3.62x the stars (331,957 vs 91,677)",
-        "3.13x the star velocity (703.0/day vs 224.6/day)",
+        "3.62x the stars (332,477 vs 91,903)",
+        "2.74x the star velocity (644.8/day vs 235.2/day)",
         "slightly heavier setup (+8 friction, within tolerance)"
       ],
       "reasons_zh": [],

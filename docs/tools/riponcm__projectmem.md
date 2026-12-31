@@ -2,7 +2,7 @@
 
 # riponcm/projectmem
 
-> hand-edited files no longer break your memory, and pjm brief is faster.
+> please update, then run pjm init --agent <client> once for each AI client.
 
 [Repository](https://github.com/riponcm/projectmem) · [Back to index](../../README.md) · Category: **None**
 
@@ -13,18 +13,20 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 913 |
-| Star velocity | 1.4/day (history basis, 5d span) |
-| Health score | 60/100 |
+| Star velocity | 1.2/day (history basis, 5d span) |
+| Health score | 59/100 |
 | Documentation | 68/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Python |
 | Created | 2026-05-09 |
-| Last push | 2026-12-25 (5 days ago) |
-| Analyzed README | 33,611 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-30 (0 days ago) |
+| Analyzed README | 34,785 chars from `raw:HEAD/README.md` |
 
 ## What it solves
+
+### Model / provider routing
 
 ### Usage analytics
 
@@ -52,16 +54,16 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 8/100)
-- **Out of the box:** yes
-- **Non-programmer friendly:** yes
+- **Difficulty:** 🟢 Turnkey (friction score 7/100)
+- **Out of the box:** no
+- **Non-programmer friendly:** no
 - **Quickest install:** `pipx install projectmem          # or: pip install projectmem`
 
 **Signals that make it easy:** pip install
 
-**Configuration required:** config.json/yaml/toml
+**Configuration required:** config.json/yaml/toml, database dependency
 
-*Turnkey. install via pip install; configure config.json/yaml/toml; one-click setup*
+*Turnkey. install via pip install; configure config.json/yaml/toml, database dependency; no-code positioning*
 
 ## Documentation quality
 
@@ -85,10 +87,10 @@ Score **68/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 59.2 |
-| momentum | 1.2 |
+| momentum | 1.0 |
 | maintenance | 100.0 |
 | documentation | 68.0 |
-| accessibility | 100.0 |
+| accessibility | 93.0 |
 
 ---
 

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,460 |
-| Star velocity | 20.4/day (history basis, 5d span) |
+| Stars | 5,476 |
+| Star velocity | 20.8/day (history basis, 5d span) |
 | Health score | 68/100 |
 | Documentation | 67/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | NOASSERTION |
 | Language | JavaScript |
 | Created | 2026-08-15 |
-| Last push | 2026-12-29 (0 days ago) |
-| Analyzed README | 38,772 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-31 (0 days ago) |
+| Analyzed README | 39,133 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,6 +32,8 @@
 
 ### Mobile access
 
+> ux_x64_runtime.mjs 从本机 Ghidra 12.1.4 + Python 3.12（pyghidra/JPype）+ JDK 21+ 组装 runtimes/linux-x64；不支持 x64dbg 与 Windows 专属原生内核。
+
 ### Multi-agent orchestration
 
 > 截中指令断点）；Electron UI/IPC 或多进程链可直接用 ig5appobserve 采集真实进程血缘与输出。
@@ -40,7 +42,7 @@
 
 ### API gateway / proxy
 
-> 栏伪代码/汇编联动（Split ASM）、ImHex 风格多进制字节检视器、节段熵光谱条（Entropy Ribbon）与 Unpack Studio 交互面板
+> /汇编联动（Split ASM）、ImHex 风格多进制字节检视器、节段熵光谱条（Entropy Ribbon）与 Unpack Studio 交互面板
 
 ### Quota sharing / splitting
 
@@ -105,8 +107,8 @@ Score **67/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 74.7 |
-| momentum | 17.0 |
+| popularity | 74.8 |
+| momentum | 17.3 |
 | maintenance | 100.0 |
 | documentation | 67.0 |
 | accessibility | 100.0 |

@@ -6,9 +6,9 @@
   "url": "https://github.com/cathrynlavery/diagram-design",
   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
   "homepage": "https://diagramdesign.dev",
-  "stars": 84807,
-  "forks": 5729,
-  "open_issues": 31,
+  "stars": 84946,
+  "forks": 5740,
+  "open_issues": 19,
   "language": "HTML",
   "license": "MIT",
   "topics": [
@@ -22,12 +22,12 @@
     "svg"
   ],
   "created_at": "2026-04-16T18:01:16Z",
-  "updated_at": "2026-12-30T11:50:43Z",
-  "pushed_at": "2026-12-30T05:47:11Z",
+  "updated_at": "2026-12-31T12:04:47Z",
+  "pushed_at": "2026-12-30T22:48:43Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 257,
+  "age_days": 258,
   "days_since_push": 0,
   "health_score": 93,
   "health_components": {
@@ -39,16 +39,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 823,
+    "stars_gained": 833,
     "days_span": 5,
-    "stars_per_day": 164.6,
-    "lifetime_stars_per_day": 329.99,
+    "stars_per_day": 166.6,
+    "lifetime_stars_per_day": 329.25,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "cathrynlavery/diagram-design",
-    "readme_chars": 68576,
+    "readme_chars": 68605,
     "capabilities": [
       "parallel-execution",
       "billing-metering",
@@ -60,7 +60,7 @@
     ],
     "capability_evidence": {
       "parallel-execution": "board a brand once, save the result as a named profile, then add a .diagram-design marker containing profile: to each client project.",
-      "billing-metering": "ram and problem investigation; Timeline covers route strip.",
+      "billing-metering": "; Timeline covers route strip; Unit Grid covers punch card.",
       "skills-plugins": "skills/diagram-design/SKILL.md, and installs the whole skill (references/, assets/, scripts/) into every host root you select, including Cursor's:",
       "mcp-support": "arding can update references/style-guide.md; profile commands can read and save profiles under ~/.diagram-design/profiles/; and a project can contain a .diagram-design marker selecting a profile.",
       "team-collaboration": "",
@@ -157,11 +157,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:54:44+00:00",
+  "fetched_at": "2026-12-31T12:21:07+00:00",
   "categories": [
-    "parallelism"
+    "billing-2"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "billing-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

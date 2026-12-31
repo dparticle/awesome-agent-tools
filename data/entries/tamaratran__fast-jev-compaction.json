@@ -7,7 +7,7 @@
   "description": "Claude Code plugin that replaces the compaction summary with Jev decisions: every tool call and result is scored in one fast request, stale ones are dropped or truncated, everything kept stays verbatim.",
   "homepage": "",
   "stars": 8081,
-  "forks": 598,
+  "forks": 599,
   "open_issues": 126,
   "language": "TypeScript",
   "license": "MIT",
@@ -18,22 +18,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 104,
-  "days_since_push": 103,
+  "age_days": 105,
+  "days_since_push": 104,
   "health_score": 44,
   "health_components": {
     "popularity": 78.1,
-    "momentum": 0.7,
+    "momentum": 0.3,
     "maintenance": 55.0,
     "documentation": 30.0,
     "accessibility": 49.0
   },
   "tier": "watchlist",
   "momentum": {
-    "stars_gained": 4,
+    "stars_gained": 2,
     "days_span": 5,
-    "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 77.7,
+    "stars_per_day": 0.4,
+    "lifetime_stars_per_day": 76.96,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -105,11 +105,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:54:25+00:00",
+  "fetched_at": "2026-12-31T12:20:50+00:00",
   "categories": [
-    "failover"
+    "model-routing"
   ],
-  "primary_category": "failover",
+  "primary_category": "model-routing",
   "lifecycle": {
     "state": "active",
     "note_en": "",

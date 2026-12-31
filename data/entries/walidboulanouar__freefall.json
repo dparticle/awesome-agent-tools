@@ -6,9 +6,9 @@
   "url": "https://github.com/walidboulanouar/freefall",
   "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
   "homepage": "freefall.run",
-  "stars": 47393,
-  "forks": 7744,
-  "open_issues": 1921,
+  "stars": 48064,
+  "forks": 7838,
+  "open_issues": 1926,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -32,16 +32,16 @@
     "windows"
   ],
   "created_at": "2026-12-15T00:03:35Z",
-  "updated_at": "2026-12-30T11:52:11Z",
-  "pushed_at": "2026-12-30T06:58:55Z",
+  "updated_at": "2026-12-31T12:17:49Z",
+  "pushed_at": "2026-12-30T17:25:09Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 15,
+  "age_days": 16,
   "days_since_push": 0,
   "health_score": 89,
   "health_components": {
-    "popularity": 93.5,
+    "popularity": 93.6,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 69.0,
@@ -49,16 +49,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 4163,
+    "stars_gained": 4062,
     "days_span": 5,
-    "stars_per_day": 832.6,
-    "lifetime_stars_per_day": 3159.53,
+    "stars_per_day": 812.4,
+    "lifetime_stars_per_day": 3004.0,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "walidboulanouar/freefall",
-    "readme_chars": 62554,
+    "readme_chars": 62819,
     "capabilities": [
       "auto-failover",
       "model-routing",
@@ -157,7 +157,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.288
+      "external_link_ratio": 0.287
     },
     "highlights": [
       "MCP stays local. HTTP binds to 127.0.0.1 and requires a bearer token. Anyone with the token can use the same brain and see screen images. Share it only with trusted clients.",
@@ -174,11 +174,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:54:11+00:00",
+  "fetched_at": "2026-12-31T12:20:36+00:00",
   "categories": [
-    "agent-runtime",
-    "gateways",
-    "mobile"
+    "agent-runtime-desktop-ui",
+    "mobile",
+    "model-routing"
   ],
   "primary_category": "mobile",
   "lifecycle": {

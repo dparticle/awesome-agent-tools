@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 7,916 |
-| Star velocity | 395.8/day (lifetime basis, 20d span) |
+| Stars | 8,340 |
+| Star velocity | 397.1/day (lifetime basis, 21d span) |
 | Health score | 83/100 |
 | Documentation | 76/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-12-10 |
-| Last push | 2026-12-30 (0 days ago) |
-| Analyzed README | 79,420 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-31 (0 days ago) |
+| Analyzed README | 79,774 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -58,7 +58,7 @@
 
 ### MCP support
 
-> - Complete, unified stack — native Omega Memory (30 pluggable stores, 10M+-token horizon with opt-in reconstructive memory reconstructive: true, zero vector DB), 400 OSS connectors + virtual MCP router (-82.04% prompt t…
+> - Complete, unified stack — native Omega Memory ( 32 pluggable stores, 10M+-token horizon with opt-in reconstructive memory reconstructive: true, zero vector DB), 400 OSS connectors + virtual MCP router (-82.04% prompt…
 
 ### Self-hostable
 
@@ -113,7 +113,7 @@ Score **76/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 78.0 |
+| popularity | 78.4 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
 | documentation | 76.0 |

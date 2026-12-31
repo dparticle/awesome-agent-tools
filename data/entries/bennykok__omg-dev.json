@@ -6,7 +6,7 @@
   "url": "https://github.com/BennyKok/omg.dev",
   "description": "omg.dev — Remote control for claude, codex, cursor, opencode, pi, grok, jcode with mobile client",
   "homepage": "https://omg.dev",
-  "stars": 565,
+  "stars": 566,
   "forks": 42,
   "open_issues": 1,
   "language": "TypeScript",
@@ -24,27 +24,27 @@
     "self-hosted"
   ],
   "created_at": "2026-06-17T07:33:04Z",
-  "updated_at": "2026-12-29T07:43:42Z",
+  "updated_at": "2026-12-31T07:58:10Z",
   "pushed_at": "2026-12-22T19:46:11Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 196,
-  "days_since_push": 7,
-  "health_score": 50,
+  "age_days": 197,
+  "days_since_push": 8,
+  "health_score": 49,
   "health_components": {
-    "popularity": 55.0,
-    "momentum": 0.3,
-    "maintenance": 100.0,
+    "popularity": 55.1,
+    "momentum": 0.5,
+    "maintenance": 92.0,
     "documentation": 42.0,
     "accessibility": 69.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 2.88,
+    "stars_per_day": 0.6,
+    "lifetime_stars_per_day": 2.87,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -146,9 +146,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:41+00:00",
+  "fetched_at": "2026-12-31T12:22:05+00:00",
   "categories": [
-    "agent-runtime",
+    "agent-runtime-desktop-ui",
     "desktop-ui",
     "mobile"
   ],
@@ -178,14 +178,14 @@
         "remote-control",
         "self-hosted"
       ],
-      "star_ratio": 1.416,
-      "momentum_ratio": 22.5,
+      "star_ratio": 1.419,
+      "momentum_ratio": 16.0,
       "setup_delta": -2,
-      "dominance": 0.829,
+      "dominance": 0.83,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "1.42x the stars (800 vs 565)",
-        "22.50x the star velocity (9.0/day vs 0.4/day)",
+        "1.42x the stars (803 vs 566)",
+        "16.00x the star velocity (9.6/day vs 0.6/day)",
         "no harder to set up (29 vs 31 friction)"
       ],
       "reasons_zh": [],
@@ -216,8 +216,8 @@
           "voice-input",
           "worktree-isolation"
         ],
-        "incumbent_health": 50,
-        "challenger_health": 57,
+        "incumbent_health": 49,
+        "challenger_health": 58,
         "incumbent_setup_score": 31,
         "challenger_setup_score": 29
       }

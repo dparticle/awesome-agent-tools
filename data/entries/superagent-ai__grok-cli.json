@@ -26,8 +26,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 534,
-  "days_since_push": 176,
+  "age_days": 535,
+  "days_since_push": 177,
   "health_score": 51,
   "health_components": {
     "popularity": 71.0,
@@ -39,9 +39,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 18,
+    "days_span": 19,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 6.61,
+    "lifetime_stars_per_day": 6.6,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -144,11 +144,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:04+00:00",
+  "fetched_at": "2026-12-31T12:21:26+00:00",
   "categories": [
     "desktop-ui",
     "mobile",
-    "model-routing"
+    "sessions"
   ],
   "primary_category": "mobile",
   "lifecycle": {

@@ -6,9 +6,9 @@
   "url": "https://github.com/pierridotite/mobile-agent-testers",
   "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
   "homepage": "https://pierridotite.github.io/explore-compile-replay/",
-  "stars": 5871,
-  "forks": 695,
-  "open_issues": 19,
+  "stars": 5957,
+  "forks": 700,
+  "open_issues": 13,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "ui-testing"
   ],
   "created_at": "2026-11-16T19:11:44Z",
-  "updated_at": "2026-12-30T10:50:15Z",
-  "pushed_at": "2026-12-25T18:05:15Z",
+  "updated_at": "2026-12-31T12:13:33Z",
+  "pushed_at": "2026-12-31T03:04:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 43,
-  "days_since_push": 4,
-  "health_score": 81,
+  "age_days": 44,
+  "days_since_push": 0,
+  "health_score": 82,
   "health_components": {
-    "popularity": 75.4,
-    "momentum": 81.8,
+    "popularity": 75.5,
+    "momentum": 86.5,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 70.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 491,
+    "stars_gained": 519,
     "days_span": 5,
-    "stars_per_day": 98.2,
-    "lifetime_stars_per_day": 136.53,
+    "stars_per_day": 103.8,
+    "lifetime_stars_per_day": 135.39,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "pierridotite/mobile-agent-testers",
-    "readme_chars": 18195,
+    "readme_chars": 18222,
     "capabilities": [
       "api-gateway",
       "skills-plugins",
@@ -121,7 +121,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.484
+      "external_link_ratio": 1.482
     },
     "highlights": [
       "Repeated runs: the same 10 personas run twice cost $2.19 and $2.08; kept paths replayed on an unchanged build gave what they recorded 137 times out of 140; reports that came from the test s…",
@@ -138,7 +138,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:54:29+00:00",
+  "fetched_at": "2026-12-31T12:20:53+00:00",
   "categories": [
     "gateways"
   ],

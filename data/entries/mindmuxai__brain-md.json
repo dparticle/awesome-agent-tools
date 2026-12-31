@@ -32,8 +32,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 195,
-  "days_since_push": 47,
+  "age_days": 196,
+  "days_since_push": 48,
   "health_score": 52,
   "health_components": {
     "popularity": 57.5,
@@ -47,7 +47,7 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 3.86,
+    "lifetime_stars_per_day": 3.84,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -144,13 +144,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:35+00:00",
+  "fetched_at": "2026-12-31T12:21:57+00:00",
   "categories": [
     "agent-runtime",
-    "desktop-ui",
-    "desktop-ui-2"
+    "agent-runtime-desktop-ui",
+    "desktop-ui"
   ],
-  "primary_category": "agent-runtime",
+  "primary_category": "agent-runtime-desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

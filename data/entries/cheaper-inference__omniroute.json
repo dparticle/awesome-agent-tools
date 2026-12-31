@@ -6,9 +6,9 @@
   "url": "https://github.com/cheaper-inference/OmniRoute",
   "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
   "homepage": "https://omniroute.online",
-  "stars": 97883,
-  "forks": 15733,
-  "open_issues": 574,
+  "stars": 98243,
+  "forks": 15783,
+  "open_issues": 361,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "token-saver"
   ],
   "created_at": "2026-02-13T12:38:31Z",
-  "updated_at": "2026-12-30T11:45:52Z",
-  "pushed_at": "2026-12-30T11:48:01Z",
+  "updated_at": "2026-12-31T12:17:46Z",
+  "pushed_at": "2026-12-31T12:18:16Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "release/v3.8.57",
-  "age_days": 319,
+  "age_days": 320,
   "days_since_push": 0,
   "health_score": 94,
   "health_components": {
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1621,
+    "stars_gained": 1682,
     "days_span": 5,
-    "stars_per_day": 324.2,
-    "lifetime_stars_per_day": 306.84,
+    "stars_per_day": 336.4,
+    "lifetime_stars_per_day": 307.01,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -221,13 +221,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:54:42+00:00",
+  "fetched_at": "2026-12-31T12:21:05+00:00",
   "categories": [
-    "analytics",
-    "failover",
-    "gateways"
+    "agent-runtime",
+    "mobile",
+    "model-routing"
   ],
-  "primary_category": "gateways",
+  "primary_category": "mobile",
   "lifecycle": {
     "state": "active",
     "note_en": "",

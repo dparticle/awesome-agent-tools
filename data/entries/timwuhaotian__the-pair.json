@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 282,
-  "days_since_push": 5,
+  "age_days": 283,
+  "days_since_push": 6,
   "health_score": 57,
   "health_components": {
     "popularity": 51.6,
@@ -173,9 +173,8 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:58+00:00",
+  "fetched_at": "2026-12-31T12:22:21+00:00",
   "categories": [
-    "agent-runtime",
     "isolation-parallelism"
   ],
   "primary_category": "isolation-parallelism",

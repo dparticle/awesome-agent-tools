@@ -8,7 +8,7 @@
   "homepage": "https://www.projectmem.dev",
   "stars": 913,
   "forks": 66,
-  "open_issues": 15,
+  "open_issues": 2,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,34 @@
   ],
   "created_at": "2026-05-09T20:28:36Z",
   "updated_at": "2026-12-29T19:30:21Z",
-  "pushed_at": "2026-12-25T06:44:00Z",
+  "pushed_at": "2026-12-30T21:25:10Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 234,
-  "days_since_push": 5,
-  "health_score": 60,
+  "age_days": 235,
+  "days_since_push": 0,
+  "health_score": 59,
   "health_components": {
     "popularity": 59.2,
-    "momentum": 1.2,
+    "momentum": 1.0,
     "maintenance": 100.0,
     "documentation": 68.0,
-    "accessibility": 100.0
+    "accessibility": 93.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 7,
+    "stars_gained": 6,
     "days_span": 5,
-    "stars_per_day": 1.4,
-    "lifetime_stars_per_day": 3.9,
+    "stars_per_day": 1.2,
+    "lifetime_stars_per_day": 3.89,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "riponcm/projectmem",
-    "readme_chars": 33611,
+    "readme_chars": 34785,
     "capabilities": [
+      "model-routing",
       "usage-analytics",
       "memory-context",
       "agent-runtime",
@@ -69,6 +70,7 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
+      "model-routing": "",
       "usage-analytics": "ooks, or the edit hook for an agent",
       "memory-context": "es the Memory-as-Governance framing, memory that acts on the",
       "agent-runtime": "projectmem: memory for AI coding agents",
@@ -77,6 +79,7 @@
       "cross-agent-support": "Mentions Claude Code, Codex, Cursor"
     },
     "capability_hits": {
+      "model-routing": 2,
       "usage-analytics": 1,
       "memory-context": 1,
       "agent-runtime": 5,
@@ -86,17 +89,19 @@
     },
     "friction": {
       "level": "turnkey",
-      "score": 8,
-      "out_of_the_box": true,
-      "non_programmer_friendly": true,
+      "score": 7,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
       "easy_signals": [
         "pip install"
       ],
       "hard_signals": [],
       "config_signals": [
-        "config.json/yaml/toml"
+        "config.json/yaml/toml",
+        "database dependency"
       ],
       "friendliness_signals": [
+        "no-code positioning",
         "one-click setup",
         "GUI application"
       ],
@@ -105,8 +110,8 @@
         "Windows",
         "Linux"
       ],
-      "note_en": "Turnkey. install via pip install; configure config.json/yaml/toml; one-click setup",
-      "note_zh": "开箱即用。可通过 pip install 安装；需配置 config.json/yaml/toml；one-click setup"
+      "note_en": "Turnkey. install via pip install; configure config.json/yaml/toml, database dependency; no-code positioning",
+      "note_zh": "开箱即用。可通过 pip install 安装；需配置 config.json/yaml/toml、database dependency；no-code positioning"
     },
     "doc_score": 68,
     "doc_signals": [
@@ -128,7 +133,7 @@
       "Codex",
       "Cursor"
     ],
-    "summary_en": "hand-edited files no longer break your memory, and pjm brief is faster.",
+    "summary_en": "please update, then run pjm init --agent <client> once for each AI client.",
     "summary_zh": "",
     "install_hint": "pipx install projectmem          # or: pip install projectmem",
     "source": "raw:HEAD/README.md",
@@ -136,7 +141,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.952
+      "external_link_ratio": 0.862
     },
     "highlights": [
       "Small at session start: about 3,700 to 7,600 tokens, measured on nine real",
@@ -153,11 +158,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:31+00:00",
+  "fetched_at": "2026-12-31T12:21:54+00:00",
   "categories": [
     "agent-runtime",
-    "analytics",
-    "desktop-ui-2"
+    "agent-runtime-desktop-ui",
+    "analytics"
   ],
   "primary_category": "analytics",
   "lifecycle": {

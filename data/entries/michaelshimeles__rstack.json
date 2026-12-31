@@ -6,7 +6,7 @@
   "url": "https://github.com/michaelshimeles/rstack",
   "description": "Agent skills and an AGENTS.md workflow template — isolate in worktrees, build to a service layer, prove with evidence, ship with before/after proof and Greptile review loops. For Claude Code, Cursor, and Codex.",
   "homepage": "",
-  "stars": 1670,
+  "stars": 1672,
   "forks": 275,
   "open_issues": 5,
   "language": "Python",
@@ -22,27 +22,27 @@
     "greptile"
   ],
   "created_at": "2026-03-05T17:40:23Z",
-  "updated_at": "2026-12-30T08:41:15Z",
+  "updated_at": "2026-12-31T08:09:08Z",
   "pushed_at": "2026-12-24T14:34:29Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 299,
-  "days_since_push": 5,
+  "age_days": 300,
+  "days_since_push": 6,
   "health_score": 54,
   "health_components": {
     "popularity": 64.5,
-    "momentum": 2.0,
+    "momentum": 2.3,
     "maintenance": 100.0,
     "documentation": 39.0,
     "accessibility": 75.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 12,
+    "stars_gained": 14,
     "days_span": 5,
-    "stars_per_day": 2.4,
-    "lifetime_stars_per_day": 5.59,
+    "stars_per_day": 2.8,
+    "lifetime_stars_per_day": 5.57,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -126,7 +126,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:12+00:00",
+  "fetched_at": "2026-12-31T12:21:35+00:00",
   "categories": [
     "desktop-ui",
     "isolation-parallelism"

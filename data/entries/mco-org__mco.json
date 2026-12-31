@@ -6,7 +6,7 @@
   "url": "https://github.com/mco-org/mco",
   "description": "CLI-first orchestration for AI coding agents: run selected agents and models in parallel, compare raw answers, and coordinate review or implementation workflows.",
   "homepage": "",
-  "stars": 578,
+  "stars": 579,
   "forks": 62,
   "open_issues": 4,
   "language": "Python",
@@ -32,26 +32,26 @@
     "windsurf"
   ],
   "created_at": "2026-02-26T07:25:48Z",
-  "updated_at": "2026-12-28T02:40:19Z",
+  "updated_at": "2026-12-30T16:51:48Z",
   "pushed_at": "2026-11-06T17:41:00Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 307,
-  "days_since_push": 53,
+  "age_days": 308,
+  "days_since_push": 54,
   "health_score": 52,
   "health_components": {
-    "popularity": 55.2,
-    "momentum": 0.3,
+    "popularity": 55.3,
+    "momentum": 0.5,
     "maintenance": 78.0,
     "documentation": 61.0,
     "accessibility": 93.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 0.4,
+    "stars_per_day": 0.6,
     "lifetime_stars_per_day": 1.88,
     "basis": "history",
     "is_fast_riser": false
@@ -143,12 +143,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:41+00:00",
+  "fetched_at": "2026-12-31T12:22:04+00:00",
   "categories": [
-    "agent-runtime",
+    "agent-runtime-desktop-ui",
     "desktop-ui"
   ],
-  "primary_category": "agent-runtime",
+  "primary_category": "agent-runtime-desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

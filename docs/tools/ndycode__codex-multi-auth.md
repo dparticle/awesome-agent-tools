@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 591 |
-| Star velocity | 0.8/day (history basis, 5d span) |
+| Stars | 592 |
+| Star velocity | 1.0/day (history basis, 5d span) |
 | Health score | 54/100 |
 | Documentation | 66/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-02-22 |
-| Last push | 2026-12-28 (1 days ago) |
+| Last push | 2026-12-28 (2 days ago) |
 | Analyzed README | 14,457 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [nejib1/Free-LLM](https://github.com/nejib1/Free-LLM)** — Superseded by nejib1/Free-LLM: covers 100% of capabilities (7/7).
@@ -86,7 +86,7 @@ Score **66/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 55.4 |
-| momentum | 0.7 |
+| momentum | 0.8 |
 | maintenance | 100.0 |
 | documentation | 66.0 |
 | accessibility | 67.0 |

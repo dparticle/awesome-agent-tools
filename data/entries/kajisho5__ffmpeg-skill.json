@@ -6,9 +6,9 @@
   "url": "https://github.com/kajisho5/ffmpeg-skill",
   "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
   "homepage": "https://kajisho5.github.io/ffmpeg-skill/",
-  "stars": 19241,
-  "forks": 1505,
-  "open_issues": 54,
+  "stars": 19535,
+  "forks": 1547,
+  "open_issues": 42,
   "language": "Rust",
   "license": "NOASSERTION",
   "topics": [
@@ -34,33 +34,33 @@
     "whisper"
   ],
   "created_at": "2026-09-03T14:33:38Z",
-  "updated_at": "2026-12-30T11:53:18Z",
-  "pushed_at": "2026-12-30T11:32:58Z",
+  "updated_at": "2026-12-31T12:19:26Z",
+  "pushed_at": "2026-12-31T12:03:24Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 117,
+  "age_days": 118,
   "days_since_push": 0,
-  "health_score": 84,
+  "health_score": 86,
   "health_components": {
-    "popularity": 85.7,
-    "momentum": 90.7,
+    "popularity": 85.8,
+    "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 52.0,
     "accessibility": 79.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 544,
+    "stars_gained": 761,
     "days_span": 5,
-    "stars_per_day": 108.8,
-    "lifetime_stars_per_day": 164.45,
+    "stars_per_day": 152.2,
+    "lifetime_stars_per_day": 165.55,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "kajisho5/ffmpeg-skill",
-    "readme_chars": 20447,
+    "readme_chars": 21393,
     "capabilities": [
       "parallel-execution",
       "gui-desktop",
@@ -127,7 +127,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.245
+      "external_link_ratio": 0.234
     },
     "highlights": [
       "Behind it: Kajiyama, S. (2026). What Is Verification-Driven Coding? A Discipline for Not Trusting Generation."
@@ -145,7 +145,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:54:15+00:00",
+  "fetched_at": "2026-12-31T12:20:40+00:00",
   "categories": [
     "parallelism"
   ],

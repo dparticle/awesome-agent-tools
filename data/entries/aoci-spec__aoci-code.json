@@ -6,9 +6,9 @@
   "url": "https://github.com/aoci-spec/aoci-code",
   "description": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.",
   "homepage": "www.aoci.ai",
-  "stars": 3437,
+  "stars": 3442,
   "forks": 306,
-  "open_issues": 22,
+  "open_issues": 23,
   "language": "Go",
   "license": "NOASSERTION",
   "topics": [
@@ -34,33 +34,33 @@
     "repo-map"
   ],
   "created_at": "2026-08-08T11:33:08Z",
-  "updated_at": "2026-12-30T10:57:05Z",
-  "pushed_at": "2026-12-30T10:38:12Z",
+  "updated_at": "2026-12-31T10:59:21Z",
+  "pushed_at": "2026-12-30T15:40:05Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 144,
+  "age_days": 145,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
     "popularity": 70.7,
-    "momentum": 3.3,
+    "momentum": 3.7,
     "maintenance": 100.0,
-    "documentation": 74.0,
+    "documentation": 77.0,
     "accessibility": 27.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 20,
+    "stars_gained": 22,
     "days_span": 5,
-    "stars_per_day": 4.0,
-    "lifetime_stars_per_day": 23.87,
+    "stars_per_day": 4.4,
+    "lifetime_stars_per_day": 23.74,
     "basis": "history",
-    "is_fast_riser": false
+    "is_fast_riser": true
   },
   "analysis": {
     "full_name": "aoci-spec/aoci-code",
-    "readme_chars": 83326,
+    "readme_chars": 83422,
     "capabilities": [
       "auto-failover",
       "multi-agent-orchestration",
@@ -124,7 +124,7 @@
       "note_en": "Involved setup. install via native installer / package; needs git clone (build from source), make build; configure environment variables, config.json/yaml/toml",
       "note_zh": "配置较重。可通过 native installer / package 安装；需要 git clone (build from source)、make build；需配置 environment variables、config.json/yaml/toml"
     },
-    "doc_score": 74,
+    "doc_score": 77,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -136,6 +136,7 @@
       "has contribution guidance",
       "mentions licensing",
       "has a Chinese translation",
+      "reports benchmarks",
       "explains architecture",
       "long, detailed README"
     ],
@@ -175,10 +176,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:04+00:00",
+  "fetched_at": "2026-12-31T12:21:27+00:00",
   "categories": [
     "agent-runtime",
-    "failover",
+    "agent-runtime-desktop-ui",
     "sessions"
   ],
   "primary_category": "sessions",

@@ -8,32 +8,32 @@
   "homepage": "",
   "stars": 375,
   "forks": 40,
-  "open_issues": 163,
+  "open_issues": 149,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [],
   "created_at": "2026-06-18T02:33:51Z",
   "updated_at": "2026-12-30T09:22:47Z",
-  "pushed_at": "2026-12-30T11:39:57Z",
+  "pushed_at": "2026-12-31T10:04:35Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "mem2.0",
-  "age_days": 195,
+  "age_days": 196,
   "days_since_push": 0,
   "health_score": 52,
   "health_components": {
     "popularity": 51.5,
-    "momentum": 2.0,
+    "momentum": 1.8,
     "maintenance": 100.0,
     "documentation": 71.0,
     "accessibility": 52.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 12,
+    "stars_gained": 11,
     "days_span": 5,
-    "stars_per_day": 2.4,
-    "lifetime_stars_per_day": 1.92,
+    "stars_per_day": 2.2,
+    "lifetime_stars_per_day": 1.91,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -140,13 +140,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:58+00:00",
+  "fetched_at": "2026-12-31T12:22:22+00:00",
   "categories": [
     "agent-runtime",
-    "desktop-ui-2",
-    "sessions"
+    "agent-runtime-desktop-ui"
   ],
-  "primary_category": "sessions",
+  "primary_category": "agent-runtime",
   "lifecycle": {
     "state": "active",
     "note_en": "",

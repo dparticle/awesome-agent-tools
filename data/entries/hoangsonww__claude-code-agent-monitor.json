@@ -6,8 +6,8 @@
   "url": "https://github.com/hoangsonww/Claude-Code-Agent-Monitor",
   "description": "🚀 A real-time monitoring dashboard for Claude Code & Codex, built with SQLite3, Node.js, Express, React, Vite, TailwindCSS, & WebSockets. It tracks sessions, agent activity, tool usage, and subagent orchestration, providing live analytics, a Kanban status board, status notifications, a cute buddy, & an interactive web UI/MacOS/Windows native app.",
   "homepage": "https://hoangsonww.github.io/Claude-Code-Agent-Monitor/",
-  "stars": 1289,
-  "forks": 296,
+  "stars": 1294,
+  "forks": 295,
   "open_issues": 59,
   "language": "TypeScript",
   "license": "MIT",
@@ -34,26 +34,26 @@
     "websocket"
   ],
   "created_at": "2026-03-05T18:52:21Z",
-  "updated_at": "2026-12-30T09:57:43Z",
+  "updated_at": "2026-12-31T09:32:49Z",
   "pushed_at": "2026-12-28T20:57:06Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 299,
-  "days_since_push": 1,
+  "age_days": 300,
+  "days_since_push": 2,
   "health_score": 56,
   "health_components": {
     "popularity": 62.2,
-    "momentum": 2.0,
+    "momentum": 2.3,
     "maintenance": 100.0,
     "documentation": 58.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 12,
+    "stars_gained": 14,
     "days_span": 5,
-    "stars_per_day": 2.4,
+    "stars_per_day": 2.8,
     "lifetime_stars_per_day": 4.31,
     "basis": "history",
     "is_fast_riser": false
@@ -160,13 +160,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:21+00:00",
+  "fetched_at": "2026-12-31T12:21:44+00:00",
   "categories": [
-    "agent-runtime",
+    "agent-runtime-desktop-ui",
     "desktop-ui",
-    "desktop-ui-2"
+    "sessions"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "sessions",
   "lifecycle": {
     "state": "active",
     "note_en": "",

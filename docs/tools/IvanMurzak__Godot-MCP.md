@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 478 |
+| Stars | 480 |
 | Star velocity | 2.8/day (history basis, 5d span) |
 | Health score | 53/100 |
 | Documentation | 64/100 |
@@ -21,10 +21,10 @@
 | License | Apache-2.0 |
 | Language | C# |
 | Created | 2026-06-04 |
-| Last push | 2026-12-29 (1 days ago) |
+| Last push | 2026-12-31 (0 days ago) |
 | Analyzed README | 22,465 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [wshobson/agents](https://github.com/wshobson/agents)** — Superseded by wshobson/agents: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [nexu-io/open-design](https://github.com/nexu-io/open-design)** — Superseded by nexu-io/open-design: covers 100% of capabilities (4/4).
 
 ## What it solves
 

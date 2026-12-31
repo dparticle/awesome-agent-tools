@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 114,096 |
-| Star velocity | 121.0/day (history basis, 5d span) |
+| Stars | 114,217 |
+| Star velocity | 127.0/day (history basis, 5d span) |
 | Health score | 95/100 |
 | Documentation | 92/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-04-28 |
-| Last push | 2026-12-30 (0 days ago) |
-| Analyzed README | 55,847 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-31 (0 days ago) |
+| Analyzed README | 56,069 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,7 +32,7 @@
 
 ### Model / provider routing
 
-> **No CLI installed?** The BYOK proxy at POST /api/proxy/{anthropic,openai,azure,google,ollama,senseaudio}/stream gives you the same loop (no process spawn) — paste baseUrl + apiKey + model, with presets for OpenAI, Atla…
+> No CLI installed? The BYOK proxy at POST /api/proxy/{anthropic,openai,azure,google,ollama,senseaudio}/stream gives you the same loop (no process spawn) — paste baseUrl + apiKey + model, with presets for OpenAI, Atlas Cl…
 
 ### API gateway / proxy
 
@@ -42,11 +42,11 @@
 
 ### Session persistence
 
-> e runtime adapters** for agents that OD launches directly.
+> ive runtime adapters for agents that OD launches directly.
 
 ### Skills & plugins
 
-> euse it for your next release, campaign, or update.
+> reuse it for your next release, campaign, or update.
 
 ### Agent runtime
 
@@ -54,7 +54,7 @@
 
 ### MCP support
 
-> next release, campaign, or update.
+> r next release, campaign, or update.
 
 ### Self-hostable
 

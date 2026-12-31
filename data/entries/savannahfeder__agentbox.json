@@ -6,9 +6,9 @@
   "url": "https://github.com/savannahfeder/agentbox",
   "description": "A desktop GUI for running dozens of Claude Code and Codex agents in parallel, each in its own git worktree. Answer them like email, or use the board view. Free, open source, on the plan you already pay for.",
   "homepage": "https://agentbox.ac",
-  "stars": 500,
-  "forks": 51,
-  "open_issues": 21,
+  "stars": 501,
+  "forks": 52,
+  "open_issues": 22,
   "language": "TypeScript",
   "license": "GPL-3.0",
   "topics": [
@@ -34,27 +34,27 @@
     "worktree-manager"
   ],
   "created_at": "2026-09-28T02:35:07Z",
-  "updated_at": "2026-12-29T22:08:50Z",
+  "updated_at": "2026-12-30T19:59:37Z",
   "pushed_at": "2026-12-28T15:09:59Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 93,
-  "days_since_push": 1,
+  "age_days": 94,
+  "days_since_push": 2,
   "health_score": 50,
   "health_components": {
     "popularity": 54.0,
-    "momentum": 0.1,
+    "momentum": 0.0,
     "maintenance": 100.0,
     "documentation": 38.0,
     "accessibility": 73.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 1,
-    "days_span": 12,
-    "stars_per_day": 0.08,
-    "lifetime_stars_per_day": 5.38,
+    "stars_gained": 0,
+    "days_span": 10,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 5.33,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -158,9 +158,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:47+00:00",
+  "fetched_at": "2026-12-31T12:22:10+00:00",
   "categories": [
-    "agent-runtime",
+    "agent-runtime-desktop-ui",
     "isolation-parallelism",
     "mobile"
   ],
@@ -190,14 +190,14 @@
         "remote-control",
         "worktree-isolation"
       ],
-      "star_ratio": 11.892,
-      "momentum_ratio": 142.5,
+      "star_ratio": 11.882,
+      "momentum_ratio": 216.0,
       "setup_delta": -3,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "11.89x the stars (5,946 vs 500)",
-        "142.50x the star velocity (11.4/day vs 0.1/day)",
+        "11.88x the stars (5,953 vs 501)",
+        "216.00x the star velocity (10.8/day vs 0.0/day)",
         "no harder to set up (24 vs 27 friction)"
       ],
       "reasons_zh": [],
@@ -224,7 +224,7 @@
           "worktree-isolation"
         ],
         "incumbent_health": 50,
-        "challenger_health": 65,
+        "challenger_health": 64,
         "incumbent_setup_score": 27,
         "challenger_setup_score": 24
       }

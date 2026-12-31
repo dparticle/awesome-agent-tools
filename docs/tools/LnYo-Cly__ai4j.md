@@ -13,18 +13,16 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 443 |
-| Star velocity | 0.0/day (history basis, 20d span) |
+| Star velocity | 0.0/day (history basis, 21d span) |
 | Health score | 52/100 |
 | Documentation | 41/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Java |
 | Created | 2024-08-17 |
-| Last push | 2026-12-30 (0 days ago) |
+| Last push | 2026-12-31 (0 days ago) |
 | Analyzed README | 7,075 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [vstorm-co/agenticos](https://github.com/vstorm-co/agenticos)** — Superseded by vstorm-co/agenticos: covers 100% of capabilities (7/7).
 
 ## What it solves
 

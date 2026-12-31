@@ -6,8 +6,8 @@
   "url": "https://github.com/deusyu/translate-book",
   "description": "Open-source Agent Skill and CLI toolkit for translating entire books with AI. Use Claude Code, Codex, Cursor, OpenClaw or your own agent. Import EPUB, PDF, DOCX or Markdown and compare each paragraph with its translation in bilingual HTML.",
   "homepage": "https://translate.dyu.sh/en/",
-  "stars": 2807,
-  "forks": 319,
+  "stars": 3071,
+  "forks": 338,
   "open_issues": 3,
   "language": "Python",
   "license": "MIT",
@@ -32,33 +32,33 @@
     "translation"
   ],
   "created_at": "2026-03-15T12:04:50Z",
-  "updated_at": "2026-12-30T11:50:39Z",
-  "pushed_at": "2026-12-28T16:10:59Z",
+  "updated_at": "2026-12-31T12:06:26Z",
+  "pushed_at": "2026-12-31T09:31:06Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 289,
-  "days_since_push": 1,
-  "health_score": 68,
+  "age_days": 291,
+  "days_since_push": 0,
+  "health_score": 78,
   "health_components": {
-    "popularity": 69.0,
-    "momentum": 29.8,
+    "popularity": 69.7,
+    "momentum": 73.2,
     "maintenance": 100.0,
     "documentation": 60.0,
     "accessibility": 96.0
   },
-  "tier": "recommended",
+  "tier": "flagship",
   "momentum": {
-    "stars_gained": 179,
+    "stars_gained": 439,
     "days_span": 5,
-    "stars_per_day": 35.8,
-    "lifetime_stars_per_day": 9.71,
+    "stars_per_day": 87.8,
+    "lifetime_stars_per_day": 10.55,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "deusyu/translate-book",
-    "readme_chars": 7534,
+    "readme_chars": 7770,
     "capabilities": [
       "multi-agent-orchestration",
       "parallel-execution",
@@ -66,8 +66,8 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "multi-agent-orchestration": "rst run so the converter can mark paragraph boundaries.",
-      "parallel-execution": "run so the converter can mark paragraph boundaries.",
+      "multi-agent-orchestration": "anslation is ready, open the file ending in bilingual.html in journeytranslated/.",
+      "parallel-execution": "lation is ready, open the file ending in bilingual.html in journeytranslated/.",
       "skills-plugins": "",
       "cross-agent-support": "Mentions Claude Code, Codex, Cursor"
     },
@@ -123,7 +123,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 3.053
+      "external_link_ratio": 3.218
     },
     "highlights": [],
     "summary_zh_native": "translate-book 提供开源的 Agent Skill 和 CLI 工具，让你用 AI 翻译整本书。",
@@ -140,7 +140,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:07+00:00",
+  "fetched_at": "2026-12-31T12:21:28+00:00",
   "categories": [
     "desktop-ui",
     "parallelism"

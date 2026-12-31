@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 3,437 |
-| Star velocity | 4.0/day (history basis, 5d span) |
+| Stars | 3,442 |
+| Star velocity | 4.4/day (history basis, 5d span) |
 | Health score | 56/100 |
-| Documentation | 74/100 |
+| Documentation | 77/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | NOASSERTION |
 | Language | Go |
 | Created | 2026-08-08 |
 | Last push | 2026-12-30 (0 days ago) |
-| Analyzed README | 83,326 chars from `raw:HEAD/README.md` |
+| Analyzed README | 83,422 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -74,7 +74,7 @@
 
 ## Documentation quality
 
-Score **74/100**, based on these detected signals:
+Score **77/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -86,6 +86,7 @@ Score **74/100**, based on these detected signals:
 - has contribution guidance
 - mentions licensing
 - has a Chinese translation
+- reports benchmarks
 - explains architecture
 - long, detailed README
 
@@ -94,9 +95,9 @@ Score **74/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 70.7 |
-| momentum | 3.3 |
+| momentum | 3.7 |
 | maintenance | 100.0 |
-| documentation | 74.0 |
+| documentation | 77.0 |
 | accessibility | 27.0 |
 
 ---

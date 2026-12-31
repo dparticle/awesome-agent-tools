@@ -6,113 +6,91 @@
   "url": "https://github.com/Pimzino/spec-workflow-mcp",
   "description": "A Model Context Protocol (MCP) server that provides structured spec-driven development workflow tools for AI-assisted software development, featuring a real-time web dashboard and VSCode extension for monitoring and managing your project's progress directly in your development environment.",
   "homepage": "",
-  "stars": 4302,
+  "stars": 4301,
   "forks": 357,
-  "open_issues": 8,
+  "open_issues": 1,
   "language": "TypeScript",
   "license": "GPL-3.0",
   "topics": [],
   "created_at": "2025-08-07T13:18:06Z",
-  "updated_at": "2026-12-30T10:31:17Z",
-  "pushed_at": "2026-12-30T11:49:48Z",
+  "updated_at": "2026-12-31T01:14:15Z",
+  "pushed_at": "2026-12-31T11:17:16Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 509,
+  "age_days": 510,
   "days_since_push": 0,
-  "health_score": 54,
+  "health_score": 56,
   "health_components": {
     "popularity": 72.7,
     "momentum": 0.0,
     "maintenance": 100.0,
-    "documentation": 58.0,
-    "accessibility": 36.0
+    "documentation": 52.0,
+    "accessibility": 64.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
-    "days_span": 7,
-    "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 8.45,
+    "stars_gained": 1,
+    "days_span": 39,
+    "stars_per_day": 0.03,
+    "lifetime_stars_per_day": 8.43,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "Pimzino/spec-workflow-mcp",
-    "readme_chars": 11783,
+    "readme_chars": 6008,
     "capabilities": [
-      "worktree-isolation",
-      "api-gateway",
+      "agent-runtime",
       "mcp-support",
-      "security-isolation",
-      "gui-desktop",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "worktree-isolation": "",
-      "api-gateway": "",
-      "mcp-support": "KEN A SMALL BREAK FROM THIS REPO FOR PERSONAL REASONS BUT I WILL BE BACK WITH SOME UPDATES IN THE NEAR FUTURE",
-      "security-isolation": "",
-      "gui-desktop": "rogress, navigate documents, and monitor your development workflow.*",
-      "cross-agent-support": "Mentions Claude Code, Cline, Codex, Cursor"
+      "agent-runtime": "",
+      "mcp-support": "The task list follows the agent while it works: Search finds every spec, document, task and review with Ctrl+K: ## Install You need Node.js 26 or newer and an AI tool that supports MCP, such as Claude Code, Codex or Cur…",
+      "cross-agent-support": "Mentions Claude Code, Codex, Cursor"
     },
     "capability_hits": {
-      "worktree-isolation": 2,
-      "api-gateway": 1,
-      "mcp-support": 9,
-      "security-isolation": 1,
-      "gui-desktop": 2,
-      "cross-agent-support": 5
+      "agent-runtime": 1,
+      "mcp-support": 4,
+      "cross-agent-support": 3
     },
     "friction": {
-      "level": "high",
-      "score": 64,
+      "level": "low",
+      "score": 36,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
-      "easy_signals": [
-        "npx one-liner",
-        "native installer / package"
-      ],
-      "hard_signals": [
-        "docker compose up",
-        "docker run",
-        "npm install/build"
-      ],
+      "easy_signals": [],
+      "hard_signals": [],
       "config_signals": [
-        "environment variables",
-        "config file",
-        "config.json/yaml/toml",
-        "config file",
-        "server/reverse-proxy setup"
+        "environment variables"
       ],
       "friendliness_signals": [],
       "platforms": [
-        "Windows",
+        "Linux",
         "Web"
       ],
-      "note_en": "Involved setup. install via npx one-liner, native installer / package; needs docker compose up, docker run; configure environment variables, config file",
-      "note_zh": "配置较重。可通过 npx one-liner、native installer / package 安装；需要 docker compose up、docker run；需配置 environment variables、config file"
+      "note_en": "Easy. configure environment variables",
+      "note_zh": "较易上手。需配置 environment variables"
     },
-    "doc_score": 58,
+    "doc_score": 52,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
       "has section headings",
-      "has a quick-start section",
       "documents installation",
       "documents configuration",
       "has troubleshooting/FAQ",
       "has contribution guidance",
-      "mentions licensing"
+      "mentions licensing",
+      "documents changes"
     ],
     "agents": [
       "Claude Code",
       "Codex",
-      "OpenCode",
-      "Cursor",
-      "Cline / Roo"
+      "Cursor"
     ],
-    "summary_en": "I HAVE TAKEN A SMALL BREAK FROM THIS REPO FOR PERSONAL REASONS BUT I WILL BE BACK WITH SOME UPDATES IN THE NEAR FUTURE THANK YOU FOR YOUR UNDERSTANDING",
+    "summary_en": "Spec Workflow is an MCP server that makes your AI coding agent write a plan before it writes code.",
     "summary_zh": "",
     "install_hint": "npx -y @pimzino/spec-workflow-mcp@latest --dashboard",
     "source": "raw:HEAD/README.md",
@@ -120,20 +98,14 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.339
+      "external_link_ratio": 1.165
     },
-    "highlights": [
-      "Keep dashboard on localhost (127.0.0.1)",
-      "Multi-Language Support - Available in 11 languages",
-      "Task Progress Tracking - Visual progress bars and detailed status",
-      "Real-Time Web Dashboard - Monitor specs, tasks, and progress with live updates"
-    ],
-    "summary_zh_native": "一个 Model Context Protocol (MCP) 服务器，用于结构化的规格驱动开发，配备实时仪表板和 VSCode 扩展。",
+    "highlights": [],
+    "summary_zh_native": "Spec Workflow 是一个 MCP 服务器，它让您的 AI 编程代理先写计划，再写代码。您在自己电脑上的仪表板中审阅计划的每个部分，只有在您批准后，代理才会继续。",
     "highlights_zh": [
-      "VSCode 扩展 - 为 VSCode 用户提供集成侧边栏仪表板",
-      "实时 Web 仪表板 - 通过实时更新监控规格、任务和进度",
-      "实现日志 - 所有任务实现的可搜索日志，包含代码统计",
-      "结构化开发工作流 - 顺序规格创建（需求 → 设计 → 任务）"
+      "代理逐个完成任务。 仪表板会显示进度，以及已完成工作的日志。",
+      "您在仪表板中审阅每份文档。 您可以批准，也可以添加评论并要求修改。代理会等待您的决定，然后再继续。",
+      "您提出要一份规范。 例如：\"为通过电子邮件重置密码创建一份规范。\""
     ],
     "chinese_readme": "README.zh.md"
   },
@@ -142,11 +114,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:02+00:00",
+  "fetched_at": "2026-12-31T12:21:24+00:00",
   "categories": [
-    "isolation-parallelism"
+    "agent-runtime-desktop-ui"
   ],
-  "primary_category": "isolation-parallelism",
+  "primary_category": "agent-runtime-desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

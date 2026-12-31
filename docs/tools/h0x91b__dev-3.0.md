@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 352 |
+| Stars | 353 |
 | Star velocity | 1.2/day (history basis, 5d span) |
 | Health score | 57/100 |
 | Documentation | 66/100 |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-02-18 |
-| Last push | 2026-12-30 (0 days ago) |
-| Analyzed README | 23,353 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-31 (0 days ago) |
+| Analyzed README | 23,998 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,7 +32,7 @@
 
 ### Automatic failover
 
-> are sent — the local log file keeps the untouched text.
+> hey are sent — the local log file keeps the untouched text.
 
 ### Remote control
 
@@ -46,11 +46,11 @@
 
 ### Workspace isolation
 
-> e the work and choose the agent.
+> ▶ See it work nine short clips on the website Every card is a real git worktree, a real terminal and a real branch.
 
 ### Usage analytics
 
-> g Setup, the pre-PR checklist, and what review looks like here
+> tup, the pre-PR checklist, and what review looks like here
 
 ### Session persistence
 
@@ -58,15 +58,11 @@
 
 ### Agent runtime
 
-> your SSD dev3 doctor --worktrees shows exactly what is reclaimable, and only deletes on your say-so
-
 ### MCP support
 
 > uly need it — and the goal is to need it less.
 
 ### GUI / desktop app
-
-> d arm64), with the UI in your browser:
 
 ### Notifications
 
@@ -107,7 +103,7 @@ Score **66/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 50.9 |
+| popularity | 51.0 |
 | momentum | 1.0 |
 | maintenance | 100.0 |
 | documentation | 66.0 |

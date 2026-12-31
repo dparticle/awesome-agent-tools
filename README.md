@@ -13,7 +13,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-**226 tools** across **14 categories** · **44 retired** into the [graveyard](#-the-graveyard) · last rebuilt **2026-12-30 11:56 UTC**
+**232 tools** across **13 categories** · **39 retired** into the [graveyard](#-the-graveyard) · last rebuilt **2026-12-31 12:22 UTC**
 
 ---
 
@@ -35,20 +35,19 @@ Every entry was scored from its **README**, not its tagline. The columns mean so
 
 ## Contents
 
-- [Desktop UI](#desktop-ui) — 40 tools
-- [Mobile](#mobile) — 34 tools
-- [Gateways](#gateways) — 24 tools
-- [Sessions](#sessions) — 21 tools
+- [Desktop UI](#desktop-ui) — 42 tools
+- [Mobile](#mobile) — 33 tools
+- [Gateways](#gateways) — 26 tools
+- [Agent Runtime](#agent-runtime) — 22 tools
 - [Billing](#billing) — 20 tools
 - [Isolation & Parallelism](#isolation-parallelism) — 17 tools
-- [Agent Runtime](#agent-runtime) — 17 tools
-- [Parallelism](#parallelism) — 13 tools
-- [Sessions](#sessions) — 11 tools
-- [Model Routing](#model-routing) — 7 tools
+- [Sessions](#sessions) — 16 tools
+- [Agent Runtime & Desktop UI](#agent-runtime-desktop-ui) — 16 tools
+- [Billing](#billing) — 10 tools
 - [Analytics](#analytics) — 7 tools
-- [Failover](#failover) — 7 tools
-- [Desktop UI](#desktop-ui) — 5 tools
-- [Providers](#providers) — 3 tools
+- [Model Routing](#model-routing) — 9 tools
+- [Parallelism](#parallelism) — 9 tools
+- [Providers](#providers) — 5 tools
 - [Cross-listed tools](#cross-listed-tools) — tools that span several categories
 - [Challengers](#-challengers) — newer tools that may overtake an incumbent
 - [The Graveyard](#-the-graveyard) — retired tools and why
@@ -64,40 +63,40 @@ The base agent lacks your workflows; you need to extend it.
 
 | Tool | What it does | Setup | OOTB | Non-dev | Stars | Score |
 | --- | --- | --- | --- | :---: | --- | :---: |
-| 🏆 **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** | Small and portable. Native programs under 9 MB each, or 3 MB of WebAssembly for Node.js, browsers and edge workers. Reference: language and formats, command line, MCP, JavaScript and HTTP | 🟢 Turnkey | — | — | 42.2k 🚀 +858/d | **88** |
-| 🏆 **[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)** | tap clicks or taps the center of one visible target, scrolling it into view if needed. type inserts sample text in a focused search field, text input or textarea. | 🟢 Easy | — | — | 135.2k 🚀 +362/d | **88** |
-| 🏆 **[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)** | Cinetic Studio is a motion design skill for coding agents. | 🟢 Turnkey · OOTB | ✅ | — | 16.1k 🚀 +698/d | **85** |
-| 🏆 **[EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)** | Give your coding agent 28 Blender skills and 45 headless tools to build scenes, animate, render and verify exports in Blender 5.2 LTS and 5.3. | 🟢 Turnkey · OOTB | ✅ | — | 8.4k 🚀 +191/d | **84** |
-| 🏆 **[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)** | A coding-agent skill that turns your agent into a security auditor. A full audit of a medium repository takes about 1-2.5 hours and $17-51 at effort medium; a small one 20-40 minutes. | 🟡 Some setup | — | — | 91.3k 🚀 +221/d | **83** |
-| 🏆 **[google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)** | Develop ideas with context and review documents with fresh eyes. | 🟡 Some setup | — | — | 28.7k 🚀 +95/d | **78** |
-| ✅ **[wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)** | Ask Claude for a figure that explains a technical idea, and Anatomy has it invent a physical thing whose working is the concept. | 🟡 Some setup | — | — | 33.5k 🚀 +89/d | **75** |
+| 🏆 **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** | Small and portable. Native programs under 9 MB each, or 3 MB of WebAssembly for Node.js, browsers and edge workers. Reference: language and formats, command line, MCP, JavaScript and HTTP | 🟢 Turnkey | — | — | 42.9k 🚀 +788/d | **88** |
+| 🏆 **[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)** | tap clicks or taps the center of one visible target, scrolling it into view if needed. For foldout, link paper.css and defer paper.js. | 🟢 Easy | — | — | 135.7k 🚀 +405/d | **88** |
+| 🏆 **[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)** | Cinetic Studio is a motion design skill for coding agents. | 🟢 Turnkey · OOTB | ✅ | — | 16.7k 🚀 +674/d | **85** |
+| 🏆 **[EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)** | Give your coding agent 28 Blender skills and 45 headless tools to build scenes, animate, render and verify exports in Blender 5.2 LTS and 5.3. | 🟢 Turnkey · OOTB | ✅ | — | 8.6k 🚀 +195/d | **84** |
+| 🏆 **[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)** | A coding-agent skill that turns your agent into a security auditor. A full audit of a medium repository takes about 1-2.5 hours and $17-51 at effort medium; a small one 20-40 minutes. | 🟡 Some setup | — | — | 91.5k 🚀 +232/d | **83** |
+| 🏆 **[google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)** | Develop ideas with context and review documents with fresh eyes. | 🟡 Some setup | — | — | 28.8k 🚀 +92/d | **78** |
+| ✅ **[wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)** | Ask Claude for a figure that explains a technical idea, and Anatomy has it invent a physical thing whose working is the concept. | 🟡 Some setup | — | — | 33.6k 🚀 +92/d | **76** |
+| ✅ **[kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill)** | A reference library of 1,400+ real-world SVG logos, each visually classified by mark type, technique, | 🟡 Some setup | — | — | 10.5k 🚀 +89/d | **73** |
 | ✅ **[alchaincyf/huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion)** | Voice and private configuration: configure only when needed, or skip it; the legacy koubo entry point remains compatible. Image-tool integration: create a plan first, let the agent call the tools, then validate and coll… | 🟢 Turnkey · OOTB | ✅ | — | 9.3k 🚀 +44/d | **73** |
-| ✅ **[lexmount/moli](https://github.com/lexmount/moli)** | Extraction-optimized outputs — the CLI directly produces HTML, Markdown, Unified automation binary — CDP, WebDriver Classic, and WebDriver BiDi | 🟢 Turnkey · OOTB | ✅ | ✅ | 25.7k 🚀 +33/d | **71** |
-| ✅ **[Leonxlnx/earshot](https://github.com/Leonxlnx/earshot)** | earshot makes sound effects for a coding agent, which cannot hear them. Understanding requests. | 🟡 Some setup | — | — | 8.2k 🚀 +76/d | **71** |
-| ✅ **[wshobson/agents](https://github.com/wshobson/agents)** | New: A deterministic judge scored the Verified versions of two workflows. | 🟢 Easy | — | — | 44.3k 🚀 +34/d | **71** |
-| ✅ **[miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop)** | antislop is a rulebook an AI coding agent reads when a task generates, edits, or reviews UI, web pages, user-facing copy, or code comments. | 🟢 Turnkey | — | — | 12.1k 🚀 +44/d | **70** |
-| ✅ **[kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill)** | A reference library of 1,400+ real-world SVG logos, each visually classified by mark type, technique, | 🟡 Some setup | — | — | 10.4k 🚀 +77/d | **70** |
-| ✅ **[artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills)** | Type /ps2 grandma outruns the cops in Claude Code and get a finished vertical animation. | 🟢 Easy | — | — | 4.5k 🚀 +77/d | **68** |
-| ✅ **[Gentleman-Programming/gentle-ai](https://github.com/Gentleman-Programming/gentle-ai)** | Your agent writes code, then forgets everything. | 🟢 Turnkey · OOTB | ✅ | — | 10.2k 🚀 +10/d | **67** |
-| ✅ **[oil-oil/oil-ui](https://github.com/oil-oil/oil-ui)** | Agent & scenario guides: Claude Code · OpenAI Codex · SaaS Landing Pages · Dashboards & Workspaces · Interactive Walkthrough 3-direction comparison (reproduces the hero above): | 🟢 Turnkey · OOTB | ✅ | — | 5k 🚀 +22/d | **65** |
-| ✅ **[Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill)** | Eleven Claude skills that clone any app. | 🔴 Involved | — | — | 13.3k 🚀 +68/d | **62** |
-| 🔹 **[eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills)** | Style bleed. The five reports share 57 class names, 13 of which mean different things in different reports (.copy, .kpis, .badge, .chip…), so every selector gets a scope prefix Asset paths. Each report's images are rela… | 🟢 Easy | — | — | 8.1k 🚀 +26/d | **61** |
+| ✅ **[Leonxlnx/earshot](https://github.com/Leonxlnx/earshot)** | earshot makes sound effects for a coding agent, which cannot hear them. Understanding requests. | 🟡 Some setup | — | — | 8.3k 🚀 +80/d | **72** |
+| ✅ **[wshobson/agents](https://github.com/wshobson/agents)** | New: A deterministic judge scored the Verified versions of two workflows. | 🟢 Easy | — | — | 44.3k 🚀 +36/d | **72** |
+| ✅ **[lexmount/moli](https://github.com/lexmount/moli)** | Extraction-optimized outputs — the CLI directly produces HTML, Markdown, Unified automation binary — CDP, WebDriver Classic, and WebDriver BiDi | 🟢 Turnkey · OOTB | ✅ | ✅ | 25.8k 🚀 +34/d | **71** |
+| ✅ **[miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop)** | antislop is a rulebook an AI coding agent reads when a task generates, edits, or reviews UI, web pages, user-facing copy, or code comments. | 🟢 Turnkey | — | — | 12.2k 🚀 +50/d | **71** |
+| ✅ **[artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills)** | Type /ps2 grandma outruns the cops in Claude Code and get a finished vertical animation. | 🟢 Easy | — | — | 4.7k 🚀 +78/d | **69** |
+| ✅ **[Gentleman-Programming/gentle-ai](https://github.com/Gentleman-Programming/gentle-ai)** | Your agent writes code, then forgets everything. | 🟢 Turnkey · OOTB | ✅ | — | 10.2k 🚀 +12/d | **68** |
+| ✅ **[oil-oil/oil-ui](https://github.com/oil-oil/oil-ui)** | Agent & scenario guides: Claude Code · OpenAI Codex · SaaS Landing Pages · Dashboards & Workspaces · Interactive Walkthrough 3-direction comparison (reproduces the hero above): | 🟢 Turnkey · OOTB | ✅ | — | 5k 🚀 +25/d | **65** |
+| ✅ **[Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill)** | Eleven Claude skills that clone any app. | 🔴 Involved | — | — | 13.4k 🚀 +73/d | **63** |
+| 🔹 **[eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills)** | Style bleed. The five reports share 57 class names, 13 of which mean different things in different reports (.copy, .kpis, .badge, .chip…), so every selector gets a scope prefix Asset paths. Each report's images are rela… | 🟢 Easy | — | — | 8.2k 🚀 +24/d | **61** |
+| 🔹 **[breferrari/obsidian-mind](https://github.com/breferrari/obsidian-mind)** | Each hook is approved. Codex stores each approval as a trusted_hash under [hooks.state]. Approving them in an interactive codex session is expected to write these (inferred: the #345 check… Subagents get sharper context… | 🟡 Some setup | — | — | 5.6k | **58** |
 | 🔹 **[davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude)** | A plugin marketplace and discovery platform for Claude Code. Discover MCP servers and community plugins | 🟡 Some setup | — | — | 3.9k | **57** |
-| 🔹 **[keli-wen/cospan](https://github.com/keli-wen/cospan)** | Unified orchestration across coding agents — call Codex, Claude Code, Antigravity, DeepSeek Harness, Grok Build, and Kiro CLI from one another. | 🟢 Turnkey | — | ✅ | 354 | **57** |
-| 🔹 **[hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor)** | Monitor Claude Code, Cursor, and Codex sessions in real time. Run and resume agents: Launch Claude Code or Codex, stream output, send follow-ups, resume previous work, and reattach to background runs. | 🟢 Easy | — | — | 1.3k | **56** |
 | 🔹 **[data-goblin/power-bi-agentic-development](https://github.com/data-goblin/power-bi-agentic-development)** | The best source for Power BI AI skills and agentic development resources in one marketplace | 🟢 Easy | — | — | 1.1k | **56** |
 | 🔹 **[gotalab/cc-sdd](https://github.com/gotalab/cc-sdd)** | Claude Codeは仕様駆動の夢を見ない (Speaker Deck, Japanese) Kiroの仕様書駆動開発プロセスをClaude Codeで徹底的に再現した (Zenn, Japanese) | 🟢 Easy | — | — | 3.8k | **55** |
 | 🔹 **[jeremylongshore/tons-of-skills-marketplace](https://github.com/jeremylongshore/tons-of-skills-marketplace)** | Intent Solutions is a Claude Partner Network Select Services Partner. By job to be done — tonsofskills.com/cowork, curated bundles as one-click downloads. | 🟢 Easy | — | — | 3k | **55** |
+| 🔹 **[thedivergentai/Game-Dev-Agentic-Skills](https://github.com/thedivergentai/Game-Dev-Agentic-Skills)** | Game Dev Agentic Skills (GDAS) - agent library for Godot 4.7+ and Bevy 0.20+ Godot 4.7 Director's Cut: Full library upgrade to Godot 4.7+ - AreaLight3D, HDR output, Asset Store, built-in virtual joystick, and a version… | 🟢 Easy | — | — | 1.2k 🚀 +9/d | **55** |
+| 🔹 **[1llu50ry/Decompile](https://github.com/1llu50ry/Decompile)** | the decompile server + CLI (16 platform bundles, SHA-256 verified) and agent registration (setup -i, 42 agents); "BM25 search 'battleye shellcode detection'." → bm25_search ranks 4,230 docs by BM25 relevance | 🟢 Easy | — | — | 678 | **55** |
 | 🔹 **[managedcode/dotnet-skills](https://github.com/managedcode/dotnet-skills)** | the current dotnet-skills CLI remains skill-first; repo-owned agents can evolve and ship on their own track. | 🟢 Easy | — | — | 540 | **55** |
-| 🔹 **[thedivergentai/Game-Dev-Agentic-Skills](https://github.com/thedivergentai/Game-Dev-Agentic-Skills)** | Game Dev Agentic Skills (GDAS) - agent library for Godot 4.7+ and Bevy 0.20+ Godot 4.7 Director's Cut: Full library upgrade to Godot 4.7+ - AreaLight3D, HDR output, Asset Store, built-in virtual joystick, and a version… | 🟢 Easy | — | — | 1.1k 🚀 +5/d | **54** |
-| 🔹 **[claesbackman/AI-research-feedback](https://github.com/claesbackman/AI-research-feedback)** | A collection of Claude Code skills for academic research. Python 3.8 or later. No extra packages. | 🟢 Turnkey | — | ✅ | 715 | **54** |
-| 🔹 **[nurettincoban/ai-prd-workflow](https://github.com/nurettincoban/ai-prd-workflow)** | The review prompts do not beat a plain agent. todo-cli is a ten-line idea taken to reviewed code and 91 tests by Claude Sonnet 5.5, with nobody answering its questions. | 🟢 Turnkey | — | ✅ | 323 | **53** |
+| 🔹 **[claesbackman/AI-research-feedback](https://github.com/claesbackman/AI-research-feedback)** | A collection of Claude Code skills for academic research. Python 3.8 or later. No extra packages. | 🟢 Turnkey | — | ✅ | 724 | **54** |
+| 🔹 **[nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft)** | An agent skill for building premium, scroll-driven websites, with a real design standard. | 🟢 Easy | — | — | 6.8k 🚀 +21/d | **53** |
+| 🔹 **[athola/night-market-flow](https://github.com/athola/night-market-flow)** | /prepare-pr runs the checks and drafts the pull request. /full-review reviews the change. | 🟢 Easy | — | — | 363 | **52** |
 | 🔹 **[nykooi1/vibe-wise](https://github.com/nykooi1/vibe-wise)** | “Pause learning.” Resume with /vibe-wise:learn. | 🟢 Easy | — | ✅ | 4.6k | **51** |
-| 🔹 **[jiweiyeah/Skills-Manager](https://github.com/jiweiyeah/Skills-Manager)** | Skills Manager is a modern desktop application designed to solve the fragmentation of AI assistant skills configurations. | 🟢 Turnkey · OOTB | ✅ | ✅ | 1.1k | **51** |
 
-**Also does this:** [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent), [anomalyco/opencode](https://github.com/anomalyco/opencode), [affaan-m/ECC](https://github.com/affaan-m/ECC), [paperclipai/paperclip](https://github.com/paperclipai/paperclip), [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor), [openfilm/openfilm](https://github.com/openfilm/openfilm), [future-agi/omega](https://github.com/future-agi/omega), [GoogleCloudPlatform/knowledge-compiler](https://github.com/GoogleCloudPlatform/knowledge-compiler), [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video), [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx), [VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills), [qybaihe/bla](https://github.com/qybaihe/bla) *(+41 more)*
+**Also does this:** [nexu-io/open-design](https://github.com/nexu-io/open-design), [anomalyco/opencode](https://github.com/anomalyco/opencode), [paperclipai/paperclip](https://github.com/paperclipai/paperclip), [openfilm/openfilm](https://github.com/openfilm/openfilm), [getpaseo/paseo](https://github.com/getpaseo/paseo), [future-agi/omega](https://github.com/future-agi/omega), [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video), [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything), [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx), [deusyu/translate-book](https://github.com/deusyu/translate-book), [langfuse/langfuse](https://github.com/langfuse/langfuse), [GoogleCloudPlatform/knowledge-compiler](https://github.com/GoogleCloudPlatform/knowledge-compiler) *(+42 more)*
 
-*…and 10 more in [the full index](data/index.json).*
+*…and 12 more in [the full index](data/index.json).*
 
 <details>
 <summary><b>Why these tools — 5 detailed breakdowns</b></summary>
@@ -122,7 +121,7 @@ The base agent lacks your workflows; you need to extend it.
 
 **Facts**
 
-- Stars: **42,232** (+858.2/day over 5d)
+- Stars: **42,891** (+787.6/day over 5d)
 - Health score: **88/100**
 - Documentation score: **47/100**
 - License: MIT
@@ -151,7 +150,7 @@ The base agent lacks your workflows; you need to extend it.
 
 **Facts**
 
-- Stars: **135,238** (+362.2/day over 5d)
+- Stars: **135,737** (+404.6/day over 5d)
 - Health score: **88/100**
 - Documentation score: **46/100**
 - License: MIT
@@ -180,7 +179,7 @@ The base agent lacks your workflows; you need to extend it.
 
 **Facts**
 
-- Stars: **16,099** (+697.8/day over 5d)
+- Stars: **16,679** (+673.8/day over 5d)
 - Health score: **85/100**
 - Documentation score: **36/100**
 - License: MIT
@@ -208,12 +207,12 @@ The base agent lacks your workflows; you need to extend it.
 
 **Facts**
 
-- Stars: **8,435** (+191.2/day over 5d)
+- Stars: **8,590** (+195.4/day over 5d)
 - Health score: **84/100**
 - Documentation score: **39/100**
 - License: MIT
 - Language: Python
-- Last push: 2026-12-26
+- Last push: 2026-12-30
 - Works with: Claude Code, Codex, Gemini CLI, OpenCode, Cursor, Copilot
 
 #### [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)
@@ -239,7 +238,7 @@ The base agent lacks your workflows; you need to extend it.
 
 **Facts**
 
-- Stars: **91,274** (+221.2/day over 5d)
+- Stars: **91,473** (+231.6/day over 5d)
 - Health score: **83/100**
 - Documentation score: **48/100**
 - License: MIT
@@ -257,40 +256,40 @@ Typing long prompts on a phone is painful.
 
 | Tool | What it does | Setup | OOTB | Non-dev | Stars | Score |
 | --- | --- | --- | --- | :---: | --- | :---: |
-| 🏆 **[msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)** | The Agency is free and MIT licensed, maintained by Michael Sitarzewski and a community of contributors. | 🟢 Turnkey | — | — | 179.1k 🚀 +223/d | **98** |
-| 🏆 **[stablyai/orca](https://github.com/stablyai/orca)** | Bot Schedules & Triggers: run a bot every weekday at 9, or when a pull request opens, a check fails, or a webhook fires. Mobile Emulator: run an iOS Simulator or Android emulator beside your agent, and let it tap, type,… | 🟢 Turnkey · OOTB | ✅ | ✅ | 224.8k 🚀 +2460/d | **93** |
-| 🏆 **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | Hermes remembers your preferences, searches past conversations, and turns complex tasks into reusable skills. | 🟢 Turnkey | — | ✅ | 277.9k 🚀 +352/d | **93** |
-| 🏆 **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** | Freefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine. | 🟡 Some setup | — | — | 47.4k 🚀 +833/d | **89** |
-| 🏆 **[paperclipai/paperclip](https://github.com/paperclipai/paperclip)** | ✅ You have 20 simultaneous Claude Code terminals open and lose track of what everyone is doing ✅ You want agents running autonomously 24/7, but still want to audit work and chime in when needed | 🟡 Some setup | — | — | 125.5k 🚀 +249/d | **89** |
-| 🏆 **[amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness)** | LearnHarness uses AI agents to plan and teach lessons from your current understanding to your goal. | 🟢 Turnkey · OOTB | ✅ | ✅ | 19.9k 🚀 +137/d | **88** |
-| 🏆 **[ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** | A community client for DeepSeek Harness and other coding agents, on Android · iOS · HarmonyOS · Windows · macOS · Linux ( user guide · architecture ). | 🟢 Easy | — | — | 85.5k 🚀 +1813/d | **87** |
-| 🏆 **[getpaseo/paseo](https://github.com/getpaseo/paseo)** | Automation: Use the CLI, the TypeScript SDK, or the MCP server. Any machine: Run agents on your laptop, a server at home, or the cloud. | 🟢 Easy | — | ✅ | 29.4k 🚀 +101/d | **84** |
-| ✅ **[milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)** | The open-source Grok Bot alternative: your own team of AI bots, in a chat app. Local first. | 🟢 Easy | — | — | 33.6k 🚀 +61/d | **77** |
-| ✅ **[simplexai-labs/linger](https://github.com/simplexai-labs/linger)** | 🚀 2026-11: Added PolyStrata v0.2.20-poly.6 with Inkling 2 Mini support — up to 53 tok/s on an 8 GB laptop GPU, 68 tok/s on a 12 GB RTX 3060, and 196 tok/s on an RTX 5090. Desktop and browser: Your apps, your Chrome, alr… | 🟢 Easy | — | ✅ | 7.5k 🚀 +73/d | **76** |
-| ✅ **[genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)** | Word, Excel, PowerPoint and PDF files, edited by you and your AI, saved back in the real formats. | 🟢 Easy | — | — | 16.2k 🚀 +61/d | **75** |
-| ✅ **[VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills)** | postgres-ai/postgres-migrations - Zero-downtime PostgreSQL 17-19 schema migrations, lock-safe DDL, batched backfills, and major upgrades garrytan/plan-design-review - Senior Designer review: rates each design dimension… | 🟢 Easy | — | — | 38.7k 🚀 +32/d | **73** |
-| ✅ **[wangzan101/Mika](https://github.com/wangzan101/Mika)** | The AI assistant that lives in your phone: say one sentence, and it gets the job done in the background. | 🟢 Easy | — | ✅ | 12.3k 🚀 +42/d | **69** |
-| ✅ **[davila7/claude-code-templates](https://github.com/davila7/claude-code-templates)** | Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods | 🟢 Easy | — | — | 35.3k 🚀 +22/d | **69** |
-| ✅ **[liguobao/ds-harness-remote](https://github.com/liguobao/ds-harness-remote)** | Continue using your DeepSeek Harness instance from a phone, computer, or browser. | 🟢 Easy | — | — | 5.4k 🚀 +42/d | **69** |
-| ✅ **[Minglink/dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5)** | DeepSeek Harness 版本兼容 — 声明范围为 >=0.3.0-rc.2 <0.5.0-0（同时写入 engines.dsh 与可选 peerDependencies），已在真实 v0.4.0-rc.1 与 v0.3.0-rc.5 SDK 双版本通过全量验证，见 兼容记录 DeepSeek Harness 0.3.0-rc.2 兼容适配 — engines.dsh 与可选 peerDependencies["@deepse… | 🟢 Turnkey · OOTB | ✅ | ✅ | 5.5k 🚀 +20/d | **68** |
-| ✅ **[callstack/agent-device](https://github.com/callstack/agent-device)** | "Implement the onboarding screen, run it on the iOS simulator and Android emulator, and attach screenshots." Agent Device: iOS & Android automation for AI agents | 🟢 Easy · OOTB | ✅ | ✅ | 5.9k 🚀 +11/d | **65** |
-| ✅ **[Louis-CFM/coucou](https://github.com/Louis-CFM/coucou)** | A tiny friend that lives in your Mac's notch — or at the top of your screen on Windows and Linux — and keeps an eye on your AI coding agent sessions. | 🟢 Easy | — | — | 7.8k 🚀 +8/d | **64** |
-| ✅ **[eugeniughelbur/obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain)** | Talk to Claude as usual. | 🟢 Easy | — | — | 5.8k 🚀 +8/d | **64** |
-| ✅ **[slopus/happy](https://github.com/slopus/happy)** | End-to-end encrypted mobile app. Reuse your subscriptions. Sign in with the Claude, Codex, and Grok | 🟢 Easy · OOTB | ✅ | ✅ | 25.2k 🚀 +7/d | **62** |
-| ✅ **[NanmiCoder/cc-haha](https://github.com/NanmiCoder/cc-haha)** | agent-desktop（Vercel Labs）：Windows / Linux Computer Use 参考并直接复用其原生实现。 Computer Use：macOS / Windows / Linux 原生桌面控制，无需 Python；一次确认授权所有受支持应用。 | 🟢 Easy | — | ✅ | 16k 🚀 +6/d | **62** |
-| ✅ **[leepokai/Codync](https://github.com/leepokai/Codync)** | codync-host (Rust, macOS, Windows and Linux) runs on your computer. Built in Rust. | 🟢 Turnkey | — | — | 2.8k 🚀 +9/d | **62** |
-| ✅ **[cloveric/tarobird](https://github.com/cloveric/tarobird)** | Open in a browser on the host itself: run tarobot pair --browser, open the printed http://127.0.0.1: /#pair=... 1.11.5. | 🟢 Easy | — | — | 1k 🚀 +21/d | **62** |
-| 🔹 **[Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell)** | One prompt, from idea to reviewed commit: memory, workflow, and evidence in a real session. | 🟢 Easy | — | ✅ | 3.6k 🚀 +8/d | **61** |
+| 🏆 **[msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)** | The Agency is free and MIT licensed, maintained by Michael Sitarzewski and a community of contributors. | 🟢 Turnkey | — | — | 179.2k 🚀 +217/d | **98** |
+| 🏆 **[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** | Claude 5.6 models. Claude Opus 5.6 and Claude Sonnet 5.6 are available on Anthropic, Claude Code, Amazon Bedrock and Vertex AI. The default models stay the same. PR #23794 MCP over HTTP starts disabled. Turn it on with… | 🟢 Easy | — | — | 98.2k 🚀 +336/d | **94** |
+| 🏆 **[stablyai/orca](https://github.com/stablyai/orca)** | Bot Schedules & Triggers: run a bot every weekday at 9, or when a pull request opens, a check fails, or a webhook fires. Mobile Emulator: run an iOS Simulator or Android emulator beside your agent, and let it tap, type,… | 🟢 Turnkey · OOTB | ✅ | ✅ | 227.6k 🚀 +2649/d | **93** |
+| 🏆 **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** | Freefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine. | 🟡 Some setup | — | — | 48.1k 🚀 +812/d | **89** |
+| 🏆 **[paperclipai/paperclip](https://github.com/paperclipai/paperclip)** | ✅ You have 20 simultaneous Claude Code terminals open and lose track of what everyone is doing ✅ You want agents running autonomously 24/7, but still want to audit work and chime in when needed | 🟡 Some setup | — | — | 125.8k 🚀 +273/d | **89** |
+| 🏆 **[amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness)** | LearnHarness uses AI agents to plan and teach lessons from your current understanding to your goal. | 🟢 Turnkey · OOTB | ✅ | ✅ | 20k 🚀 +138/d | **88** |
+| 🏆 **[ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** | A community client for DeepSeek Harness and other coding agents, on Android · iOS · HarmonyOS · Windows · macOS · Linux ( user guide · architecture ). | 🟢 Easy | — | — | 86.8k 🚀 +1578/d | **87** |
+| 🏆 **[getpaseo/paseo](https://github.com/getpaseo/paseo)** | Automation: Use the CLI, the TypeScript SDK, or the MCP server. Any machine: Run agents on your laptop, a server at home, or the cloud. | 🟢 Easy | — | ✅ | 29.5k 🚀 +108/d | **85** |
+| 🏆 **[milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)** | The open-source Grok Bot alternative: your own team of AI bots, in a chat app. Local first. | 🟢 Easy | — | — | 33.8k 🚀 +82/d | **81** |
+| 🏆 **[genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)** | Word, Excel, PowerPoint and PDF files, edited by you and your AI, saved back in the real formats. | 🟢 Easy | — | — | 16.3k 🚀 +73/d | **78** |
+| ✅ **[simplexai-labs/linger](https://github.com/simplexai-labs/linger)** | 🚀 2026-11: Added PolyStrata v0.2.20-poly.6 with Inkling 2 Mini support — up to 53 tok/s on an 8 GB laptop GPU, 68 tok/s on a 12 GB RTX 3060, and 196 tok/s on an RTX 5090. Desktop and browser: Your apps, your Chrome, alr… | 🟢 Easy | — | ✅ | 7.6k 🚀 +75/d | **77** |
+| ✅ **[onehumanbeing/esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent)** | ESP32 iPhone Agent by Henry Yuan · Official repository · Manina AI USB or Bluetooth HID (App 1.0.8+, fw v0.2.7+). | 🟢 Turnkey · OOTB | ✅ | ✅ | 6.6k 🚀 +38/d | **72** |
+| ✅ **[VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills)** | postgres-ai/postgres-migrations - Zero-downtime PostgreSQL 17-19 schema migrations, lock-safe DDL, batched backfills, and major upgrades garrytan/plan-design-review - Senior Designer review: rates each design dimension… | 🟢 Easy | — | — | 38.7k 🚀 +29/d | **72** |
+| ✅ **[leepokai/Codync](https://github.com/leepokai/Codync)** | codync-host (Rust, macOS, Windows and Linux) runs on your computer. Built in Rust. | 🟢 Turnkey | — | — | 3.1k 🚀 +51/d | **71** |
+| ✅ **[wangzan101/Mika](https://github.com/wangzan101/Mika)** | The AI assistant that lives in your phone: say one sentence, and it gets the job done in the background. | 🟢 Easy | — | ✅ | 12.4k 🚀 +42/d | **69** |
+| ✅ **[liguobao/ds-harness-remote](https://github.com/liguobao/ds-harness-remote)** | Continue using your DeepSeek Harness instance from a phone, computer, or browser. | 🟢 Easy | — | — | 5.4k 🚀 +41/d | **69** |
+| ✅ **[Louis-CFM/coucou](https://github.com/Louis-CFM/coucou)** | A tiny friend that lives in your Mac's notch — or at the top of your screen on Windows and Linux — and keeps an eye on your AI coding agent sessions. | 🟢 Easy | — | — | 7.8k 🚀 +9/d | **64** |
+| ✅ **[callstack/agent-device](https://github.com/callstack/agent-device)** | "Implement the onboarding screen, run it on the iOS simulator and Android emulator, and attach screenshots." Agent Device: iOS & Android automation for AI agents | 🟢 Easy · OOTB | ✅ | ✅ | 6k 🚀 +11/d | **64** |
+| ✅ **[slopus/happy](https://github.com/slopus/happy)** | End-to-end encrypted mobile app. Reuse your subscriptions. Sign in with the Claude, Codex, and Grok | 🟢 Easy · OOTB | ✅ | ✅ | 25.2k 🚀 +10/d | **63** |
+| ✅ **[NanmiCoder/cc-haha](https://github.com/NanmiCoder/cc-haha)** | agent-desktop（Vercel Labs）：Windows / Linux Computer Use 参考并直接复用其原生实现。 Computer Use：macOS / Windows / Linux 原生桌面控制，无需 Python；一次确认授权所有受支持应用。 | 🟢 Easy | — | ✅ | 16k 🚀 +7/d | **63** |
+| ✅ **[eugeniughelbur/obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain)** | Talk to Claude as usual. | 🟢 Easy | — | — | 5.8k 🚀 +8/d | **63** |
+| 🔹 **[Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell)** | One prompt, from idea to reviewed commit: memory, workflow, and evidence in a real session. | 🟢 Easy | — | ✅ | 3.6k 🚀 +9/d | **61** |
+| 🔹 **[cloveric/tarobird](https://github.com/cloveric/tarobird)** | Open in a browser on the host itself: run tarobot pair --browser, open the printed http://127.0.0.1: /#pair=... 1.11.5. | 🟢 Easy | — | — | 1k 🚀 +18/d | **61** |
 | 🔹 **[asheshgoplani/agent-deck](https://github.com/asheshgoplani/agent-deck)** | Run many AI agent harnesses side by side, jump between them, and hand work from one to another. | 🟢 Turnkey · OOTB | ✅ | — | 1.5k 🚀 +4/d | **60** |
-| 🔹 **[Dodaios/Dodaios](https://github.com/Dodaios/Dodaios)** | Your subscriptions, API keys, or local models. Multi-model Team Threads. | 🟢 Turnkey | — | ✅ | 527 | **58** |
-| 🔹 **[greenfield-inc/Pane](https://github.com/greenfield-inc/Pane)** | Pane is a free, open-source app for running coding agents. Developers on any OS: Pane has desktop apps for Windows, macOS and Linux, and opens repos inside WSL | 🟢 Easy | — | ✅ | 800 🚀 +9/d | **57** |
-| 🔹 **[icodehq/icode-dive](https://github.com/icodehq/icode-dive)** | iCode Dive is an open-source alternative to OpenAI Skydive: a voice-first computer-use harness that transcribes your voice, asks a turn-based planning model what to do, checks every action against your policy, speaks th… | 🟢 Easy | — | — | 622 | **57** |
-| 🔹 **[AIDotNet/Octopus](https://github.com/AIDotNet/Octopus)** | Source-Available Agentic Development Environment (ADE) & Native AI Coding Workbench | 🟢 Easy | — | — | 338 🚀 +7/d | **56** |
+| 🔹 **[greenfield-inc/Pane](https://github.com/greenfield-inc/Pane)** | Pane is a free, open-source app for running coding agents. Developers on any OS: Pane has desktop apps for Windows, macOS and Linux, and opens repos inside WSL | 🟢 Easy | — | ✅ | 803 🚀 +10/d | **58** |
+| 🔹 **[Dodaios/Dodaios](https://github.com/Dodaios/Dodaios)** | Your subscriptions, API keys, or local models. Multi-model Team Threads. | 🟢 Turnkey | — | ✅ | 530 | **58** |
+| 🔹 **[icodehq/icode-dive](https://github.com/icodehq/icode-dive)** | iCode Dive is an open-source alternative to OpenAI Skydive: a voice-first computer-use harness that transcribes your voice, asks a turn-based planning model what to do, checks every action against your policy, speaks th… | 🟢 Easy | — | — | 624 | **57** |
+| 🔹 **[AIDotNet/Octopus](https://github.com/AIDotNet/Octopus)** | Source-Available Agentic Development Environment (ADE) & Native AI Coding Workbench | 🟢 Easy | — | — | 342 | **56** |
 | 🔹 **[Nexting-ai/nexting](https://github.com/Nexting-ai/nexting)** | Companion clients · You can build the web and iOS clients. Desktop · Verified on macOS. Linux and Windows support is in progress. | 🟡 Some setup | — | — | 2.3k | **55** |
+| 🔹 **[Xpropel/Pi-Remote](https://github.com/Xpropel/Pi-Remote)** | Remote File Viewer with 5-Minute Ephemeral Cache — Click Markdown links (label, file:///...#L10-L20), inline code paths with line ranges (bridge.ts:160-170), or bare file path mentions in m… In-memory file previews. The… | 🟢 Easy | — | — | 349 | **55** |
 
-**Also does this:** [openbot-hub/openbot](https://github.com/openbot-hub/openbot), [h0x91b/dev-3.0](https://github.com/h0x91b/dev-3.0), [golutra/golutra](https://github.com/golutra/golutra), [uwuclxdy/clauth](https://github.com/uwuclxdy/clauth)
+**Also does this:** [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent), [openbot-hub/openbot](https://github.com/openbot-hub/openbot), [h0x91b/dev-3.0](https://github.com/h0x91b/dev-3.0)
 
-*…and 4 more in [the full index](data/index.json).*
+*…and 3 more in [the full index](data/index.json).*
 
 <details>
 <summary><b>Why these tools — 5 detailed breakdowns</b></summary>
@@ -321,12 +320,46 @@ Typing long prompts on a phone is painful.
 
 **Facts**
 
-- Stars: **179,072** (+223.4/day over 5d)
+- Stars: **179,248** (+217.4/day over 5d)
 - Health score: **98/100**
 - Documentation score: **86/100**
 - License: MIT
 - Language: Shell
 - Last push: 2026-12-29
+- Works with: Claude Code, Codex, Gemini CLI, OpenCode, Cursor, Copilot
+
+#### [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
+
+> Created by Diego Souza
+
+**Core problems it solves**
+
+- **Quota & usage management** — *ons docs/OMNIROUTEPROVIDERFAILOVER.md*
+- **Automatic failover** — *de Code, Cline, Continue, Cursor, Aider, OpenCode and more*
+- **Mobile access** — *ed runtime.** A best-effort compatibility path lets bun install -g omniroute start on bun:sqlite, without the same support guarantee.*
+- **Multi-agent orchestration** — *overy filters, per-key model pinning, the Nadir router and the LLMLingua compression sidecar.*
+- **Workspace isolation** — *th The smallest reliable development loop for a PR docs/ops/CONTRIBUTIONGOLDENPATH.md*
+- **Model / provider routing** — *ns also need a signed-in Copilot plan.*
+- **API gateway / proxy** — *ps with an invite code get $50 more (checked 2026-11-28; free server, expect higher latency — best for testing, not production).*
+- **Billing & metering** — *ded and reported docs/guides/COSTTRACKING.md*
+
+**Getting it running**
+
+- Setup: 🟢 **Easy** (friction 32/100)
+- Out of the box: no
+- Non-programmer friendly: no
+- Quickest install: `curl http://localhost:20128/v1/chat/completions \`
+- Platforms mentioned: macOS, Windows, Linux, iOS, Android, Web
+- Easy. install via Homebrew install, global npm install; needs docker run, npm install/build; configure environment variables, API key configuration; one-click setup
+
+**Facts**
+
+- Stars: **98,243** (+336.4/day over 5d)
+- Health score: **94/100**
+- Documentation score: **84/100**
+- License: MIT
+- Language: TypeScript
+- Last push: 2026-12-31
 - Works with: Claude Code, Codex, Gemini CLI, OpenCode, Cursor, Copilot
 
 #### [stablyai/orca](https://github.com/stablyai/orca)
@@ -355,48 +388,14 @@ Typing long prompts on a phone is painful.
 
 **Facts**
 
-- Stars: **224,808** (+2459.6/day over 5d)
+- Stars: **227,555** (+2649.4/day over 5d)
 - Health score: **93/100**
 - Documentation score: **57/100**
 - License: MIT
 - Language: TypeScript
-- Last push: 2026-12-30
+- Last push: 2026-12-31
 - Works with: Claude Code, Codex, OpenCode, Cursor, Copilot, Aider
 - *Why it is seeded: Run a fleet of parallel agents, each on your own subscription.*
-
-#### [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
-
-> Hermes remembers your preferences, searches past conversations, and turns complex tasks into reusable skills.
-
-**Core problems it solves**
-
-- **Remote control**
-- **Mobile access**
-- **Multi-agent orchestration** — *mations Built-in cron scheduler with delivery to any platform.*
-- **Parallel execution** — *in cron scheduler with delivery to any platform.*
-- **Model / provider routing** — *at logs you in via OAuth, sets Nous as your provider, and turns on the Tool Gateway.*
-- **Session persistence** — *nRouter, OpenAI, your own endpoint, and many others.*
-- **Memory & context** — *Command approval, DM pairing, container isolation*
-- **Skills & plugins** — *y Telegram, Discord, Slack, WhatsApp, Signal, Home Assistant*
-
-**Getting it running**
-
-- Setup: 🟢 **Turnkey** (friction 15/100)
-- Out of the box: no
-- Non-programmer friendly: **yes**
-- Quickest install: `curl -fsSL https://hermesagent.com/install.sh | bash`
-- Platforms mentioned: macOS, Windows, Linux, iOS, Android, Web
-- Turnkey. install via winget install, curl | sh installer; configure environment variables, config file; no-code positioning
-
-**Facts**
-
-- Stars: **277,862** (+352.4/day over 5d)
-- Health score: **93/100**
-- Documentation score: **61/100**
-- License: NOASSERTION
-- Language: Python
-- Last push: 2026-12-30
-- Works with: Claude Code, Codex, Cursor
 
 #### [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
 
@@ -424,7 +423,7 @@ Typing long prompts on a phone is painful.
 
 **Facts**
 
-- Stars: **47,393** (+832.6/day over 5d)
+- Stars: **48,064** (+812.4/day over 5d)
 - Health score: **89/100**
 - Documentation score: **69/100**
 - License: MIT
@@ -458,12 +457,12 @@ Typing long prompts on a phone is painful.
 
 **Facts**
 
-- Stars: **125,525** (+249.4/day over 5d)
+- Stars: **125,849** (+273.0/day over 5d)
 - Health score: **89/100**
 - Documentation score: **66/100**
 - License: MIT
 - Language: TypeScript
-- Last push: 2026-12-30
+- Last push: 2026-12-31
 - Works with: Claude Code, Codex, Gemini CLI, OpenCode, Cursor, Copilot
 
 </details>
@@ -476,69 +475,71 @@ Several people must share one agent setup, with roles and boundaries.
 
 | Tool | What it does | Setup | OOTB | Non-dev | Stars | Score |
 | --- | --- | --- | --- | :---: | --- | :---: |
-| 🏆 **[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** | Claude 5.6 models. Claude Opus 5.6 and Claude Sonnet 5.6 are available on Anthropic, Claude Code, Amazon Bedrock and Vertex AI. The default models stay the same. PR #23794 MCP over HTTP starts disabled. Turn it on with… | 🟢 Easy | — | — | 97.9k 🚀 +324/d | **94** |
-| 🏆 **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | Skills format (SKILL.md with YAML frontmatter) works across Claude Code, Codex, OpenCode, and GitHub Copilot CLI AGENTS.md at root is the universal cross-tool file (read by Claude Code, Cursor, Codex, and OpenCode; GitH… | 🟡 Some setup | — | — | 332k 🚀 +703/d | **89** |
-| 🏆 **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** | nginx and ARTEX both on the host (binary, ./start.sh): the peer is 127.0.0.1; start ARTEX Recording MITM proxy (:8788) with a generated CA: every Bash/HTTP tool call is traced, and | 🔴 Involved | — | — | 59k 🚀 +1397/d | **87** |
-| 🏆 **[openbot-hub/openbot](https://github.com/openbot-hub/openbot)** | Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace. | 🟡 Some setup | — | — | 20.5k 🚀 +238/d | **86** |
-| 🏆 **[future-agi/future-agi](https://github.com/future-agi/future-agi)** | Future AGI turns an agent's traces, evaluations and simulations into improvements to the agent, and is open source and self-hostable. | 🟢 Easy | — | — | 8k 🚀 +552/d | **86** |
-| 🏆 **[clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)** | Everywhere you record. macOS, Windows, Linux (the desktop app on X11, Share in seconds. Clipy uploads while you record, so the link is ready | 🟢 Easy | — | — | 6.6k 🚀 +180/d | **84** |
-| 🏆 **[future-agi/omega](https://github.com/future-agi/omega)** | Many agent frameworks are built around a single request and response: you prompt, the agent answers, and the process ends. | 🟡 Some setup | — | — | 7.9k 🚀 +396/d | **83** |
-| 🏆 **[GoogleCloudPlatform/knowledge-compiler](https://github.com/GoogleCloudPlatform/knowledge-compiler)** | Turn slide decks, PDFs, Office docs, and long working sessions into a clean, local-first Markdown library ( OKF v0.3 ) with a built-in 60 FPS 3D WebGL graph viewer. | 🟢 Turnkey | — | — | 1.2k 🚀 +142/d | **83** |
-| 🏆 **[pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers)** | 20 AI testers on 20 different phones, in parallel, on GitHub's free runners. Repeated runs: the same 10 personas run twice cost $2.19 and $2.08; kept paths replayed on an unchanged build gave what they recorded 137 time… | 🟢 Easy | — | — | 5.9k 🚀 +98/d | **81** |
-| 🏆 **[Albert-Weasker/niubigeo](https://github.com/Albert-Weasker/niubigeo)** | See exactly who AI search recommends over you, trace every third-party URL driving competitor rankings, discover verified B2B customers with 1v1 outreach, and close citation gaps with global real-device testing. | 🟡 Some setup | — | — | 11.6k 🚀 +99/d | **80** |
-| ✅ **[rohitg00/agentmemory](https://github.com/rohitg00/agentmemory)** | It accepts stateless requests from MCP revision 2026-07-28 (including server/discover) and the initialize handshake from revisions 2025-03-26 to 2025-11-25. Only 2025-03-26 clients can send JSON-RPC batches. | 🟡 Some setup | — | — | 31.2k 🚀 +16/d | **67** |
-| ✅ **[akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory)** | Investigate Claude Code, Codex, OpenCode 2 (aimemoryusagecalls), and Trim MCP tool context across any client with the 12-tool core profile | 🟡 Some setup | — | — | 17.4k 🚀 +29/d | **67** |
+| 🏆 **[nexu-io/open-design](https://github.com/nexu-io/open-design)** | OpenDesign is the 1st collaborative AI design agent workspace. 🤖 Agent-native, model-agnostic. | 🟢 Easy | — | — | 114.2k 🚀 +127/d | **95** |
+| 🏆 **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | Skills format (SKILL.md with YAML frontmatter) works across Claude Code, Codex, OpenCode, and GitHub Copilot CLI AGENTS.md at root is the universal cross-tool file (read by Claude Code, Cursor, Codex, and OpenCode; GitH… | 🟡 Some setup | — | — | 332.5k 🚀 +645/d | **89** |
+| 🏆 **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** | nginx and ARTEX both on the host (binary, ./start.sh): the peer is 127.0.0.1; start ARTEX Recording MITM proxy (:8788) with a generated CA: every Bash/HTTP tool call is traced, and | 🔴 Involved | — | — | 60.5k 🚀 +1452/d | **87** |
+| 🏆 **[future-agi/future-agi](https://github.com/future-agi/future-agi)** | Future AGI turns an agent's traces, evaluations and simulations into improvements to the agent, and is open source and self-hostable. | 🟢 Easy | — | — | 8.4k 🚀 +461/d | **86** |
+| 🏆 **[clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)** | Everywhere you record. macOS, Windows, Linux (the desktop app on X11, Share in seconds. Clipy uploads while you record, so the link is ready | 🟢 Easy | — | — | 6.7k 🚀 +135/d | **84** |
+| 🏆 **[future-agi/omega](https://github.com/future-agi/omega)** | Many agent frameworks are built around a single request and response: you prompt, the agent answers, and the process ends. | 🟡 Some setup | — | — | 8.3k 🚀 +397/d | **83** |
+| 🏆 **[pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers)** | 20 AI testers on 20 different phones, in parallel, on GitHub's free runners. Repeated runs: the same 10 personas run twice cost $2.19 and $2.08; kept paths replayed on an unchanged build gave what they recorded 137 time… | 🟢 Easy | — | — | 6k 🚀 +104/d | **82** |
+| 🏆 **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** | Rust Anything records what a program does, replays the same inputs against Rust and shows you where the two differ. | 🟢 Easy | — | — | 19k 🚀 +105/d | **81** |
+| 🏆 **[Albert-Weasker/niubigeo](https://github.com/Albert-Weasker/niubigeo)** | NiubiGEO is an open-source GEO monitoring tool and AI visibility platform. GEO Library: AI Visibility Research (105 Brands) · Awesome GEO Benchmarks · Hugging Face Dataset (niubigeo/ai-visibility-benchmark-2026) · CERN… | 🟡 Some setup | — | — | 11.6k 🚀 +98/d | **80** |
+| ✅ **[langfuse/langfuse](https://github.com/langfuse/langfuse)** | Comprehensive API: Langfuse is frequently used to power bespoke AI engineering workflows while using the building blocks provided by Langfuse via the API. Topics (beta) continuously clusters production traces into named… | 🟢 Easy | — | ✅ | 39.3k 🚀 +38/d | **76** |
+| ✅ **[GoogleCloudPlatform/knowledge-compiler](https://github.com/GoogleCloudPlatform/knowledge-compiler)** | Turn slide decks, PDFs, Office docs, and long working sessions into a clean, local-first Markdown library ( OKF v0.3 ) with a built-in 60 FPS 3D WebGL graph viewer. | 🟢 Turnkey | — | — | 1.2k 🚀 +86/d | **76** |
+| ✅ **[QuantumNous/new-api](https://github.com/QuantumNous/new-api)** | Set your client's base URL to http://localhost:3000/v1 for OpenAI-compatible clients and use the New API-issued key. Add a channel with your upstream API key, available models, and group assignment; run a channel test. | 🔴 Involved | — | — | 54.5k 🚀 +49/d | **68** |
+| ✅ **[akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory)** | Investigate Claude Code, Codex, OpenCode 2 (aimemoryusagecalls), and Trim MCP tool context across any client with the 12-tool core profile | 🟡 Some setup | — | — | 17.5k 🚀 +29/d | **67** |
 | ✅ **[vAPI-Network/vapi-network](https://github.com/vAPI-Network/vapi-network)** | The open-source client that lets AI agents work on vAPI. Payments go straight to the API. | 🟢 Easy · OOTB | ✅ | — | 6.9k 🚀 +26/d | **66** |
 | ✅ **[mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork)** | A chat ends with an answer. | 🟡 Some setup | — | — | 10.4k | **63** |
-| 🔹 **[vstorm-co/agenticos](https://github.com/vstorm-co/agenticos)** | Files, code and output: calculations in Python, a sandbox with files and a shell, a coding agent that hands work to Claude Code or Codex, charts, drawings (diagrams, calculators, 3D scenes)… HIPAA profile: deploy/profil… | 🟢 Turnkey | — | — | 1.1k | **60** |
+| 🔹 **[vstorm-co/agenticos](https://github.com/vstorm-co/agenticos)** | Files, code and output: calculations in Python, a sandbox with files and a shell, a coding agent that hands work to Claude Code or Codex, charts, drawings (diagrams, calculators, 3D scenes)… HIPAA profile: deploy/profil… | 🟢 Turnkey | — | — | 1.1k 🚀 +6/d | **61** |
+| 🔹 **[AMAP-ML/LongHorizon-Harness](https://github.com/AMAP-ML/LongHorizon-Harness)** | Give Claude Code, Codex, OpenCode, or DeepSeek Harness a goal once. | 🟢 Easy | — | — | 1.9k | **57** |
 | 🔹 **[felinics/Memoh](https://github.com/felinics/Memoh)** | Desktop, browser, network, and long-term memory — always on, even when your laptop is closed. | 🟡 Some setup | — | — | 2.9k | **56** |
-| 🔹 **[yanstd888/9routerx](https://github.com/yanstd888/9routerx)** | 9RouterX is a self-hosted LLM gateway and token saver in a single Go binary that routes Claude Code, Cursor and Codex across hundreds of providers with automatic failover. | 🟡 Some setup | — | — | 431 | **54** |
-| 🔹 **[labsai/EDDI](https://github.com/labsai/EDDI)** | Authentication: OAuth 2.0 with Keycloak, role-based access, and enforced token audience. Open protocols. | 🟡 Some setup | — | — | 431 | **53** |
+| 🔹 **[ClickHouse/loom](https://github.com/ClickHouse/loom)** | Persistent, symbol-linked memory and code intelligence for Claude Code, Codex, Cursor, and any MCP client. | 🟡 Some setup | — | — | 414 🚀 +5/d | **56** |
+| 🔹 **[yanstd888/9routerx](https://github.com/yanstd888/9routerx)** | 9RouterX is a self-hosted LLM gateway and token saver in a single Go binary that routes Claude Code, Cursor and Codex across hundreds of providers with automatic failover. | 🟡 Some setup | — | — | 440 | **54** |
+| 🔹 **[labsai/EDDI](https://github.com/labsai/EDDI)** | Authentication: OAuth 2.0 with Keycloak, role-based access, and enforced token audience. Open protocols. | 🟡 Some setup | — | — | 432 | **53** |
 | 🔹 **[cordum-io/cordum](https://github.com/cordum-io/cordum)** | The Source-Available Agent Control Plane for policy checks, approvals, and audit of the agent actions it mediates. | 🔴 Involved | — | — | 503 | **52** |
 | 🔹 **[Mirrowel/LLM-API-Key-Proxy](https://github.com/Mirrowel/LLM-API-Key-Proxy)** | 2.5-Flash: gemini-2.0-flash, gemini-2.5-flash, gemini-2.5-flash-lite Set start command: uvicorn src.proxy_app.main:app --host 0.0.0.0 --port $PORT | 🔴 Involved | — | — | 569 | **51** |
 | 🔹 **[Justin0504/Aegis](https://github.com/Justin0504/Aegis)** | Cost Tracking — token usage and USD cost across 40+ models Press: USC Viterbi News — Giving AI Agents the Keys? | 🟡 Some setup | — | — | 499 | **47** |
-| 🔹 **[deepagent-ltd/deepagent-code](https://github.com/deepagent-ltd/deepagent-code)** | DeepAgent Code (DAC) combines a desktop coding workspace and a terminal agent with a shared execution core. | 🟢 Easy | — | — | 393 | **46** |
+| 🔹 **[harishkotra/agent-office](https://github.com/harishkotra/agent-office)** | Self-growing AI teams in a pixel-art virtual office — powered by local LLMs. | 🔴 Involved | — | — | 452 | **47** |
 | 🔹 **[seanbabalala/SiftGate](https://github.com/seanbabalala/SiftGate)** | One control point for every AI call your company makes. | 🔴 Involved | — | — | 596 | **45** |
-| 👀 **[harishkotra/agent-office](https://github.com/harishkotra/agent-office)** | Self-growing AI teams in a pixel-art virtual office — powered by local LLMs. | 🔴 Involved | — | — | 452 | **38** |
 
-**Also does this:** [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents), [nexu-io/open-design](https://github.com/nexu-io/open-design), [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall), [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot), [liguobao/ds-harness-remote](https://github.com/liguobao/ds-harness-remote), [nejib1/Free-LLM](https://github.com/nejib1/Free-LLM), [cita-777/metapi](https://github.com/cita-777/metapi), [Lyellr88/marm-memory](https://github.com/Lyellr88/marm-memory), [fatwang2/search2ai](https://github.com/fatwang2/search2ai), [yan-labs/yan-skills](https://github.com/yan-labs/yan-skills), [xuliang2024/wechat-notify-agent](https://github.com/xuliang2024/wechat-notify-agent), [newsnowlabs/dockside](https://github.com/newsnowlabs/dockside)
+**Also does this:** [openbot-hub/openbot](https://github.com/openbot-hub/openbot), [Minglink/dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5), [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi), [kriasoft/react-starter-kit](https://github.com/kriasoft/react-starter-kit)
 
 <details>
 <summary><b>Why these tools — 5 detailed breakdowns</b></summary>
 
-#### [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
+#### [nexu-io/open-design](https://github.com/nexu-io/open-design)
 
-> Created by Diego Souza
+> OpenDesign is the 1st collaborative AI design agent workspace.
 
 **Core problems it solves**
 
-- **Quota & usage management** — *ons docs/OMNIROUTEPROVIDERFAILOVER.md*
-- **Automatic failover** — *de Code, Cline, Continue, Cursor, Aider, OpenCode and more*
-- **Mobile access** — *ed runtime.** A best-effort compatibility path lets bun install -g omniroute start on bun:sqlite, without the same support guarantee.*
-- **Multi-agent orchestration** — *overy filters, per-key model pinning, the Nadir router and the LLMLingua compression sidecar.*
-- **Workspace isolation** — *th The smallest reliable development loop for a PR docs/ops/CONTRIBUTIONGOLDENPATH.md*
-- **Model / provider routing** — *ns also need a signed-in Copilot plan.*
-- **API gateway / proxy** — *ps with an invite code get $50 more (checked 2026-11-28; free server, expect higher latency — best for testing, not production).*
-- **Billing & metering** — *ded and reported docs/guides/COSTTRACKING.md*
+- **Mobile access** — *read your DESIGN.md and render in a sandboxed iframe.*
+- **Model / provider routing** — *No CLI installed? The BYOK proxy at POST /api/proxy/{anthropic,openai,azure,google,ollama,senseaudio}/stream gives you the same loop (no process spaw…*
+- **API gateway / proxy** — *udio}/stream gives you the same loop (no process spawn) — paste baseUrl + apiKey + model, with presets for OpenAI, Atlas Cloud, Anthropic, Azure Open…*
+- **Quota sharing / splitting**
+- **Session persistence** — *ive runtime adapters for agents that OD launches directly.*
+- **Skills & plugins** — *reuse it for your next release, campaign, or update.*
+- **Agent runtime** — *the generated project, then reuse it for your next release, campaign, or update.*
+- **MCP support** — *r next release, campaign, or update.*
 
 **Getting it running**
 
-- Setup: 🟢 **Easy** (friction 32/100)
+- Setup: 🟢 **Easy** (friction 29/100)
 - Out of the box: no
 - Non-programmer friendly: no
-- Quickest install: `curl http://localhost:20128/v1/chat/completions \`
-- Platforms mentioned: macOS, Windows, Linux, iOS, Android, Web
-- Easy. install via Homebrew install, global npm install; needs docker run, npm install/build; configure environment variables, API key configuration; one-click setup
+- Quickest install: `curl -fsSL https://open-design.ai/install.sh | sh -s <agent>`
+- Platforms mentioned: macOS, Windows, Linux, iOS, Web
+- Easy. install via npx one-liner, curl | sh installer; needs docker compose up, git clone (build from source); configure database dependency, database migration; one-click setup
 
 **Facts**
 
-- Stars: **97,883** (+324.2/day over 5d)
-- Health score: **94/100**
-- Documentation score: **84/100**
-- License: MIT
+- Stars: **114,217** (+127.0/day over 5d)
+- Health score: **95/100**
+- Documentation score: **92/100**
+- License: Apache-2.0
 - Language: TypeScript
-- Last push: 2026-12-30
-- Works with: Claude Code, Codex, Gemini CLI, OpenCode, Cursor, Copilot
+- Last push: 2026-12-31
+- Works with: Claude Code, Codex, OpenCode, Cursor, Copilot, Cline / Roo
 
 #### [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
@@ -566,12 +567,12 @@ Several people must share one agent setup, with roles and boundaries.
 
 **Facts**
 
-- Stars: **331,957** (+703.0/day over 5d)
+- Stars: **332,477** (+644.8/day over 5d)
 - Health score: **89/100**
 - Documentation score: **73/100**
 - License: MIT
 - Language: JavaScript
-- Last push: 2026-12-30
+- Last push: 2026-12-31
 - Works with: Claude Code, Codex, Gemini CLI, OpenCode, Cursor, Copilot
 
 #### [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
@@ -600,47 +601,13 @@ Several people must share one agent setup, with roles and boundaries.
 
 **Facts**
 
-- Stars: **59,025** (+1396.8/day over 5d)
+- Stars: **60,476** (+1452.4/day over 5d)
 - Health score: **87/100**
 - Documentation score: **83/100**
 - License: AGPL-3.0
 - Language: Go
-- Last push: 2026-12-30
+- Last push: 2026-12-31
 - Works with: Cursor
-
-#### [openbot-hub/openbot](https://github.com/openbot-hub/openbot)
-
-> Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.
-
-**Core problems it solves**
-
-- **Remote control**
-- **Mobile access** — *municates with local CLI processes*
-- **Workspace isolation** — *codex:doctor checks the CLI version, App Server handshake, and ChatGPT login without starting a model turn.*
-- **Model / provider routing** — *ter and gives it only to the local CLI.*
-- **API gateway / proxy** — *to .openbot-build/workspace-only-smoke/.*
-- **Billing & metering** — *uild fails until it matches.*
-- **Session persistence** — *ta-dir keeps the store in that directory*
-- **Skills & plugins** — *r separately through the marketplace.*
-
-**Getting it running**
-
-- Setup: 🟡 **Some setup** (friction 48/100)
-- Out of the box: no
-- Non-programmer friendly: no
-- Quickest install: `curl -fsSL https://raw.githubusercontent.com/openbot-hub/openbot/main/scripts/install-server.sh | sudo bash`
-- Platforms mentioned: macOS, Windows, Linux, iOS, Web
-- Some setup. install via curl | sh installer, native installer / package; needs docker run, git clone (build from source); configure API key configuration, config.json/yaml/toml; GUI application
-
-**Facts**
-
-- Stars: **20,509** (+238.2/day over 5d)
-- Health score: **86/100**
-- Documentation score: **73/100**
-- License: NOASSERTION
-- Language: TypeScript
-- Last push: 2026-12-30
-- Works with: Claude Code, Codex, Gemini CLI, OpenCode, Cursor, Copilot
 
 #### [future-agi/future-agi](https://github.com/future-agi/future-agi)
 
@@ -668,16 +635,50 @@ Several people must share one agent setup, with roles and boundaries.
 
 **Facts**
 
-- Stars: **8,010** (+552.4/day over 5d)
+- Stars: **8,398** (+460.8/day over 5d)
 - Health score: **86/100**
 - Documentation score: **75/100**
 - License: Apache-2.0
 - Language: Python
-- Last push: 2026-12-30
+- Last push: 2026-12-31
+
+#### [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)
+
+> The open-source, AI-native screen recorder.
+
+**Core problems it solves**
+
+- **Automatic failover** — *i@latest setup --on-device*
+- **Mobile access**
+- **Model / provider routing** — *he Gemini CLI extension with the same /watch command, generated from the Claude watch skill.*
+- **API gateway / proxy** — *he Gemini CLI extension with the same /watch command, generated from the Claude watch skill.*
+- **Billing & metering** — *Then show your AI agent how it's done: record your screen, talk it through, press Enter, and Claude Code opens with the recording and gets to work.*
+- **Agent runtime** — *ew, if you have it With winget, which asks you to accept its terms With apt, dnf or pacman, which asks for your password*
+- **MCP support** — *dex, or only the Clipy skill with --skill-only.*
+- **Self-hostable**
+
+**Getting it running**
+
+- Setup: 🟢 **Easy** (friction 35/100)
+- Out of the box: no
+- Non-programmer friendly: no
+- Quickest install: `npx -y @clipy/cli@latest setup`
+- Platforms mentioned: macOS, Windows, Linux, iOS, Android, Web
+- Easy. install via npx one-liner, Homebrew install; needs git clone (build from source), pnpm install/build; configure config file, sign-in required; one-click setup
+
+**Facts**
+
+- Stars: **6,661** (+134.8/day over 5d)
+- Health score: **84/100**
+- Documentation score: **65/100**
+- License: Apache-2.0
+- Language: Rust
+- Last push: 2026-12-28
+- Works with: Claude Code, Codex, Gemini CLI, OpenCode, Cursor
 
 </details>
 
-## Sessions
+## Agent Runtime
 
 *Memory & context*
 
@@ -685,29 +686,30 @@ Every new session starts from zero and forgets your project's conventions.
 
 | Tool | What it does | Setup | OOTB | Non-dev | Stars | Score |
 | --- | --- | --- | --- | :---: | --- | :---: |
-| 🏆 **[HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** | DeepTutor is an agent-native learning workspace where tutoring, research, and practice share one context. | 🔴 Involved | — | — | 70k 🚀 +163/d | **88** |
-| ✅ **[Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram)** | Your AI coding agent forgets everything when the session ends. | 🟢 Easy | — | — | 8.8k 🚀 +15/d | **63** |
-| 🔹 **[scope-recall/scope-recall-hermes](https://github.com/scope-recall/scope-recall-hermes)** | Local-first, source-backed long-term memory for AI coding and desktop assistants. | 🟢 Easy · OOTB | ✅ | — | 552 | **58** |
+| 🏆 **[HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** | DeepTutor is an agent-native learning workspace where tutoring, research, and practice share one context. | 🔴 Involved | — | — | 70.1k 🚀 +170/d | **88** |
+| ✅ **[NevaMind-AI/memU](https://github.com/NevaMind-AI/memU)** | Open-source personal memory for AI agents. One long-term memory shared by Claude Code, Codex, Cursor, OpenClaw and more. | 🟡 Some setup | — | — | 14.7k (+28/d) | **65** |
+| 🔹 **[haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan)** | Questions on the map go to your own account, through the Claude Code CLI or Codex, which can read your code but not change it. | 🟢 Easy | — | — | 8.8k 🚀 +18/d | **60** |
 | 🔹 **[huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain)** | Cognition + Obsidian + Git - A self-evolving second brain powered by AI agents, markdown files, and version control. | 🟡 Some setup | — | — | 1.6k | **57** |
-| 🔹 **[ai-driven-dev/framework](https://github.com/ai-driven-dev/framework)** | Unify engineering teams around standardized workflows and shared best practices, across modern stacks and legacy systems, while reducing technical debt. | 🟢 Turnkey · OOTB | ✅ | — | 614 | **57** |
-| 🔹 **[aoci-spec/aoci-code](https://github.com/aoci-spec/aoci-code)** | A persistent, Git-versioned map of your entire codebase — written by your coding agent, governed by a local MCP server. | 🔴 Involved | — | — | 3.4k | **56** |
-| 🔹 **[memvid/memvid](https://github.com/memvid/memvid)** | src="https://github.com/user-attachments/assets/cf66f045-c8be-494b-b696-b8d7e4fb709c" /> | 🟡 Some setup | — | — | 17.6k 🚀 +16/d | **55** |
-| 🔹 **[tickernelz/opencode-mem](https://github.com/tickernelz/opencode-mem)** | In later sessions, relevant memories are injected into context (see chatMessage / compaction settings). Embeddings: 12+ local embedding models on CPU (no GPU needed) or any OpenAI-compatible embeddings API. | 🟡 Some setup | — | — | 2k | **55** |
+| 🔹 **[ai-driven-dev/framework](https://github.com/ai-driven-dev/framework)** | Unify engineering teams around standardized workflows and shared best practices, across modern stacks and legacy systems, while reducing technical debt. | 🟢 Turnkey · OOTB | ✅ | — | 615 | **57** |
+| 🔹 **[scope-recall/scope-recall-hermes](https://github.com/scope-recall/scope-recall-hermes)** | Local-first, source-backed long-term memory for AI coding and desktop assistants. | 🟢 Easy · OOTB | ✅ | — | 553 | **57** |
+| 🔹 **[memvid/memvid](https://github.com/memvid/memvid)** | src="https://github.com/user-attachments/assets/cf66f045-c8be-494b-b696-b8d7e4fb709c" /> | 🟡 Some setup | — | — | 17.6k 🚀 +15/d | **55** |
 | 🔹 **[winstonkoh87/Athena-Public](https://github.com/winstonkoh87/Athena-Public)** | Local-first memory, decision engine, and governance harness for AI agents — portable across any IDE. | 🟡 Some setup | — | — | 665 | **55** |
 | 🔹 **[umutxyp/Seo-Promt-Master](https://github.com/umutxyp/Seo-Promt-Master)** | 2.4.1 — Bing's new ai-training/ai-grounding controls (from 1 Feb 2027; noarchive/nocache stop counting after 1 Mar 2027) and Google-Extended's grounding role, carried through every doc, pro… 2.2.1 — what Google publishe… | 🟢 Easy | — | — | 619 | **55** |
-| 🔹 **[Lyellr88/marm-memory](https://github.com/Lyellr88/marm-memory)** | Concurrent recall: 10 gathered recalls completed in 151.5ms vs 176.0ms serial (gather/serial = 0.86). Both HTTP and STDIO expose 16 tools: 8 core memory/logging/notebook/compaction tools, 6 bundled code-graph tools, and… | 🟡 Some setup | — | — | 441 | **54** |
-| 🔹 **[codecoradev/uteke](https://github.com/codecoradev/uteke)** | Fusion merges the vector ranking (weight 1.7) with the hybrid ranking (weight 1), then adds small salience and recency boosts. Verifiable recall. | 🟢 Easy | — | — | 350 | **53** |
+| 🔹 **[grpcer/ownmem](https://github.com/grpcer/ownmem)** | Decomposed retrieval evaluation: ARES (NAACL 2024), RAGChecker (2024) Memory and knowledge-base poisoning: AgentPoison (NeurIPS 2024), PoisonedRAG (USENIX Security 2025) | 🟢 Easy · OOTB | ✅ | — | 430 | **55** |
+| 🔹 **[0xK3vin/MegaMemory](https://github.com/0xK3vin/MegaMemory)** | An MCP server that lets your coding agent build and query a graph of concepts, architecture, and decisions — so it remembers across sessions. | 🟢 Easy | — | — | 962 | **53** |
+| 🔹 **[codecoradev/uteke](https://github.com/codecoradev/uteke)** | Fusion merges the vector ranking (weight 1.7) with the hybrid ranking (weight 1), then adds small salience and recency boosts. Verifiable recall. | 🟢 Easy | — | — | 351 | **53** |
 | 🔹 **[rohitg00/pro-workflow](https://github.com/rohitg00/pro-workflow)** | Pro Workflow gives Claude Code a searchable record of your coding decisions. Run /pro-workflow:learn save in Claude Code. | 🟡 Some setup | — | — | 3k | **52** |
 | 🔹 **[Dataojitori/nocturne_memory](https://github.com/Dataojitori/nocturne_memory)** | When an MCP client (Cursor, Claude, etc.) connects to Nocturne Memory, the system automatically detects any pending migration scripts. Set an API Token (click Generate to create one automatically) | 🔴 Involved | — | — | 1.5k | **52** |
+| 🔹 **[LnYo-Cly/ai4j](https://github.com/LnYo-Cly/ai4j)** | 面向 JDK 8+ 的 Java AI 开发框架，与开箱即用的跨平台桌面 / 终端 Agent 工作台 在 Java / Spring Boot 项目中，每个插件都是标准的 Java 8 Maven 依赖，遵循 ServiceLoader 发现与显式 enable / allow / expose 安全门禁。 | 🟢 Turnkey | — | — | 443 | **52** |
 | 🔹 **[openJiuwen-ai/agent-memory](https://github.com/openJiuwen-ai/agent-memory)** | openJiuwen agent-memory (also known as Jiuwen Memory) is an open-source long-term memory system for AI agents, delivering persistent, searchable, and self-evolving memory across sessions. | 🟡 Some setup | — | — | 375 | **52** |
-| 🔹 **[memoket/memoket-kite](https://github.com/memoket/memoket-kite)** | Windows. The same memory runs natively on Windows, macOS and Linux. On Windows the Time limits. A local read has a 10-second deadline by default. When KITE detects a | 🟢 Easy | — | — | 346 | **52** |
+| 🔹 **[memoket/memoket-kite](https://github.com/memoket/memoket-kite)** | Windows. The same memory runs natively on Windows, macOS and Linux. On Windows the Time limits. A local read has a 10-second deadline by default. When KITE detects a | 🟢 Easy | — | — | 366 | **52** |
 | 🔹 **[JuliusBrussee/cavemem](https://github.com/JuliusBrussee/cavemem)** | Cross-IDE installers. Claude Code, OpenCode, Codex, GitHub Copilot, Augment Code capture observations; Cursor, Gemini CLI, Antigravity, IBM Bob are query-only (MCP search over memory captur… Web viewer. Read-only UI at… | 🟢 Turnkey · OOTB | ✅ | — | 682 | **50** |
-| 🔹 **[hex/claude-council](https://github.com/hex/claude-council)** | A Claude Code plugin that asks AI coding agents the same question in parallel. kill -0 to check a council run is still alive. | 🟡 Some setup | — | — | 1k | **49** |
-| 🔹 **[chandra447/pi-hermes-memory](https://github.com/chandra447/pi-hermes-memory)** | Persistent memory, session search and reusable skills for the Pi coding agent | 🔴 Involved | — | — | 563 | **49** |
+| 🔹 **[chandra447/pi-hermes-memory](https://github.com/chandra447/pi-hermes-memory)** | Persistent memory, session search and reusable skills for the Pi coding agent | 🔴 Involved | — | — | 565 | **49** |
 | 🔹 **[LeoYeAI/talewell](https://github.com/LeoYeAI/talewell)** | Plugin-first long-term memory for every agent platform. Corrections that stick. | 🟢 Easy | — | ✅ | 548 | **47** |
-| 👀 **[vercel-labs/personal-agent-template](https://github.com/vercel-labs/personal-agent-template)** | Internal API: Agent reads Slack and phone links via authenticated Nitro routes | 🔴 Involved | — | — | 518 | **42** |
+| 👀 **[linxidnju/OpenTag](https://github.com/linxidnju/OpenTag)** | Tag local AI agents into Slack threads, with local execution, visible progress, approvals, audit trails, and pluggable agent runtimes. | 🟡 Some setup | — | — | 449 | **41** |
+| 👀 **[Autoloops/greplica](https://github.com/Autoloops/greplica)** | Does your coding agent spend 5 minutes just grepping around when you give it a complex task? | 🟡 Some setup | — | — | 443 | **41** |
 
-**Also does this:** [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent), [affaan-m/ECC](https://github.com/affaan-m/ECC), [paperclipai/paperclip](https://github.com/paperclipai/paperclip), [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates), [Minglink/dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5), [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory), [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory), [NanmiCoder/cc-haha](https://github.com/NanmiCoder/cc-haha), [pedrohcgs/claude-code-my-workflow](https://github.com/pedrohcgs/claude-code-my-workflow), [golutra/golutra](https://github.com/golutra/golutra), [crshdn/mission-control](https://github.com/crshdn/mission-control), [labsai/EDDI](https://github.com/labsai/EDDI) *(+4 more)*
+**Also does this:** [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents), [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute), [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [future-agi/future-agi](https://github.com/future-agi/future-agi), [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot), [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp), [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory), [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory), [Louis-CFM/coucou](https://github.com/Louis-CFM/coucou), [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram), [duriantaco/skylos](https://github.com/duriantaco/skylos), [vstorm-co/agenticos](https://github.com/vstorm-co/agenticos) *(+15 more)*
 
 <details>
 <summary><b>Why these tools — 5 detailed breakdowns</b></summary>
@@ -738,71 +740,71 @@ Every new session starts from zero and forgets your project's conventions.
 
 **Facts**
 
-- Stars: **69,984** (+163.2/day over 5d)
+- Stars: **70,129** (+170.2/day over 5d)
 - Health score: **88/100**
 - Documentation score: **76/100**
 - License: Apache-2.0
 - Language: Python
-- Last push: 2026-12-30
+- Last push: 2026-12-31
 - Works with: Claude Code, Codex, OpenCode, Copilot
 
-#### [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram)
+#### [NevaMind-AI/memU](https://github.com/NevaMind-AI/memU)
 
-> Your AI coding agent forgets everything when the session ends.
+> Across Sessions.
 
 **Core problems it solves**
 
-- **Session persistence** — *ns, discoveries, accomplished work, next steps, and relevant files.*
-- **Memory & context**
-- **Agent runtime**
-- **MCP support** — *-response failures remain safely blocked with distinct diagnostics; read-only and non-Engram calls are unaffected.*
+- **Memory & context** — *existing knowledge as preferences, decisions, and experience evolve.*
+- **Skills & plugins** — *emU handles the memory infrastructure.*
+- **Agent runtime** — *intain character backgrounds, narrative decisions, and writing preferences across drafts.*
+- **Cross-agent support** — *Mentions Claude Code, Codex, Cursor*
+
+**Getting it running**
+
+- Setup: 🟡 **Some setup** (friction 42/100)
+- Out of the box: no
+- Non-programmer friendly: no
+- Platforms mentioned: Linux
+- Some setup. configure database dependency, database migration
+
+**Facts**
+
+- Stars: **14,702** (~28.3/day lifetime average)
+- Health score: **65/100**
+- Documentation score: **54/100**
+- License: NOASSERTION
+- Language: Python
+- Last push: 2026-12-31
+- Works with: Claude Code, Codex, Cursor
+
+#### [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan)
+
+> See how your app actually fits together.
+
+**Core problems it solves**
+
+- **Memory & context** — *en frontend and backend (even across repos), and outside services A polished diagram in one of 10 types (architecture, sequence, ERD…) or a one-page…*
+- **GUI / desktop app** — *p, or ask for a new one to be traced.*
+- **Notifications** — *a step-by-step walkthrough.*
 - **Cross-agent support** — *Mentions Claude Code, Codex, Copilot, Cursor*
 
 **Getting it running**
 
-- Setup: 🟢 **Easy** (friction 34/100)
+- Setup: 🟢 **Easy** (friction 27/100)
 - Out of the box: no
 - Non-programmer friendly: no
-- Quickest install: `brew install gentleman-programming/tap/engram`
-- Platforms mentioned: macOS, Windows, Linux, Web
-- Easy. install via Homebrew install; configure environment variables, database dependency
+- Platforms mentioned: Linux, Web
+- Easy. configure sign-in required, database dependency; no-code positioning
 
 **Facts**
 
-- Stars: **8,755** (+15.0/day over 5d)
-- Health score: **63/100**
-- Documentation score: **63/100**
+- Stars: **8,791** (+18.4/day over 5d)
+- Health score: **60/100**
+- Documentation score: **64/100**
 - License: MIT
-- Language: Go
-- Last push: 2026-12-29
+- Language: JavaScript
+- Last push: 2026-11-16
 - Works with: Claude Code, Codex, Gemini CLI, OpenCode, Cursor, Copilot
-
-#### [scope-recall/scope-recall-hermes](https://github.com/scope-recall/scope-recall-hermes)
-
-> Local-first, source-backed long-term memory for AI coding and desktop assistants.
-
-**Core problems it solves**
-
-- **Workspace isolation** — *s and timed recording pauses*
-- **Memory & context** — *Across 2,094 strictly sealed blind questions on three public benchmarks, single-pass automatic recall beats Naive RAG Top-6 by +23.5pp on MemoryAgent…*
-- **GUI / desktop app** — *current drops to 0.0% on the synthetic dev gate, negated distractors stay at 0.0%, and strict causal timestamps (occurredat ...*
-
-**Getting it running**
-
-- Setup: 🟢 **Easy** (friction 22/100)
-- Out of the box: **yes**
-- Non-programmer friendly: no
-- Platforms mentioned: Web
-- Easy. install via pip install; configure database dependency
-
-**Facts**
-
-- Stars: **552** (+1.8/day over 5d)
-- Health score: **58/100**
-- Documentation score: **69/100**
-- License: MIT
-- Language: Python
-- Last push: 2026-12-24
 
 #### [huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain)
 
@@ -830,7 +832,7 @@ Every new session starts from zero and forgets your project's conventions.
 
 **Facts**
 
-- Stars: **1,631** (+2.8/day over 5d)
+- Stars: **1,634** (+2.6/day over 5d)
 - Health score: **57/100**
 - Documentation score: **73/100**
 - License: MIT
@@ -859,12 +861,12 @@ Every new session starts from zero and forgets your project's conventions.
 
 **Facts**
 
-- Stars: **614** (+0.2/day over 5d)
+- Stars: **615** (+0.4/day over 5d)
 - Health score: **57/100**
 - Documentation score: **63/100**
 - License: MIT
 - Language: TypeScript
-- Last push: 2026-12-30
+- Last push: 2026-12-31
 - Works with: Claude Code, Codex, OpenCode, Cursor, Copilot
 
 </details>
@@ -877,28 +879,28 @@ You cannot see how much quota is left, so you get blocked mid-task.
 
 | Tool | What it does | Setup | OOTB | Non-dev | Stars | Score |
 | --- | --- | --- | --- | :---: | --- | :---: |
-| 🏆 **[yetone/magpie](https://github.com/yetone/magpie)** | WSL: on Windows, agents inside WSL distros are wired too, and their sessions counted. GitHub Copilot, Gemini (Code Assist), Antigravity (through your own agy CLI), Grok (SuperGrok) and more | 🟢 Easy | — | ✅ | 53.6k 🚀 +285/d | **90** |
-| 🏆 **[openai/codex](https://github.com/openai/codex)** | Coding agent that runs in your terminal | 🟢 Turnkey | — | ✅ | 140.7k 🚀 +135/d | **89** |
-| 🏆 **[jlcodes99/cockpit-tools](https://github.com/jlcodes99/cockpit-tools)** | 🚀 通用 AI IDE 账号管理工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy，多账号切换、配额监控、自动唤醒与多开实例管理。 | 🟢 Turnkey · OOTB | ✅ | ✅ | 23k 🚀 +70/d | **82** |
-| ✅ **[WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools)** | v2.20.0-beta.16 - beta.19：新增单会话上下文切换（#417）、伴生子智能体适配器协议（#406）、Orca ACP 来源（PR #413）、模型统计路由变体对照（#392、PR #402）与意图预测行内刷新按钮（PR #404）；加固 Windows 更新器与免 TUN 代理（#399、PR #418），优化侧栏样式、SSH 流量与原生分支菜单 13… v2.20.0-beta.13：新增 WebDAV 第一阶… | 🟢 Easy · OOTB | ✅ | ✅ | 7.6k 🚀 +37/d | **70** |
-| ✅ **[flyhero/antumi](https://github.com/flyhero/antumi)** | Agents are detected. On launch, Antumi finds the Claude Code, Codex and other CLIs already installed and signed in on your computer, and uses your existing accounts. No Antumi account is re… Keep going when quota runs o… | 🟢 Easy | — | ✅ | 1.6k 🚀 +41/d | **66** |
-| ✅ **[KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop)** | 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。 | 🟢 Easy | — | — | 7.7k 🚀 +16/d | **63** |
-| ✅ **[decolua/9router](https://github.com/decolua/9router)** | glm/glm-5.1 (Cheap backup, $0.6/1M) glm/glm-4.7 (cheap backup, $0.6/1M) | 🔴 Involved | — | — | 33.8k 🚀 +21/d | **63** |
-| 🔹 **[nejib1/Free-LLM](https://github.com/nejib1/Free-LLM)** | 2026-12-27 🆕 KRAFTON Raon — new free provider 2026-12-27 🆕 EdgeOne Makers Models — new free provider | 🟢 Easy | — | — | 1.5k 🚀 +11/d | **61** |
-| 🔹 **[qixing-jk/all-api-hub](https://github.com/qixing-jk/all-api-hub)** | One-stop management for New API-compatible relay accounts: balances, usage, model prices, check-ins, API credentials, in-page testing, and channel/model sync & redirects | 🟡 Some setup | — | — | 5.6k 🚀 +11/d | **60** |
-| 🔹 **[cita-777/metapi](https://github.com/cita-777/metapi)** | A relay for relays — aggregate scattered AI relay stations into one unified gateway | 🔴 Involved | — | — | 3.3k | **55** |
+| 🏆 **[yetone/magpie](https://github.com/yetone/magpie)** | WSL: on Windows, agents inside WSL distros are wired too, and their sessions counted. GitHub Copilot, Gemini (Code Assist), Antigravity (through your own agy CLI), Grok (SuperGrok) and more | 🟢 Easy | — | ✅ | 53.9k 🚀 +299/d | **90** |
+| 🏆 **[openai/codex](https://github.com/openai/codex)** | Coding agent that runs in your terminal | 🟢 Turnkey | — | ✅ | 140.8k 🚀 +139/d | **89** |
+| 🏆 **[jlcodes99/cockpit-tools](https://github.com/jlcodes99/cockpit-tools)** | 🚀 通用 AI IDE 账号管理工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy，多账号切换、配额监控、自动唤醒与多开实例管理。 | 🟢 Turnkey · OOTB | ✅ | ✅ | 23.1k 🚀 +68/d | **81** |
+| ✅ **[WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools)** | v2.20.0-beta.16 - beta.19：新增单会话上下文切换（#417）、伴生子智能体适配器协议（#406）、Orca ACP 来源（PR #413）、模型统计路由变体对照（#392、PR #402）与意图预测行内刷新按钮（PR #404）；加固 Windows 更新器与免 TUN 代理（#399、PR #418），优化侧栏样式、SSH 流量与原生分支菜单 13… v2.20.0-beta.13：新增 WebDAV 第一阶… | 🟢 Easy · OOTB | ✅ | ✅ | 7.6k 🚀 +33/d | **69** |
+| ✅ **[Minglink/dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5)** | DeepSeek Harness 版本兼容 — 声明范围为 >=0.3.0-rc.2 <0.5.0-0（同时写入 engines.dsh 与可选 peerDependencies），已在真实 v0.4.0-rc.1 与 v0.3.0-rc.5 SDK 双版本通过全量验证，见 兼容记录 DeepSeek Harness 0.3.0-rc.2 兼容适配 — engines.dsh 与可选 peerDependencies["@deepse… | 🟢 Turnkey · OOTB | ✅ | ✅ | 5.5k 🚀 +21/d | **68** |
+| ✅ **[flyhero/antumi](https://github.com/flyhero/antumi)** | Agents are detected. On launch, Antumi finds the Claude Code, Codex and other CLIs already installed and signed in on your computer, and uses your existing accounts. No Antumi account is re… Keep going when quota runs o… | 🟢 Easy | — | ✅ | 1.7k 🚀 +50/d | **67** |
+| ✅ **[decolua/9router](https://github.com/decolua/9router)** | glm/glm-5.1 (Cheap backup, $0.6/1M) glm/glm-4.7 (cheap backup, $0.6/1M) | 🔴 Involved | — | — | 33.8k 🚀 +23/d | **65** |
+| ✅ **[KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop)** | 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。 | 🟢 Easy | — | — | 7.7k 🚀 +18/d | **63** |
+| 🔹 **[nejib1/Free-LLM](https://github.com/nejib1/Free-LLM)** | 2026-12-30 🆕 Anti-Refusal — new free provider 2026-12-27 ⛔ CheapLLM — free tier ended | 🟢 Easy | — | — | 1.5k 🚀 +11/d | **61** |
+| 🔹 **[qixing-jk/all-api-hub](https://github.com/qixing-jk/all-api-hub)** | One-stop management for New API-compatible relay accounts: balances, usage, model prices, check-ins, API credentials, in-page testing, and channel/model sync & redirects | 🟡 Some setup | — | — | 5.6k 🚀 +5/d | **59** |
+| 🔹 **[cita-777/metapi](https://github.com/cita-777/metapi)** | A relay for relays — aggregate scattered AI relay stations into one unified gateway | 🔴 Involved | — | — | 3.4k | **55** |
 | 🔹 **[Loongphy/codex-auth](https://github.com/Loongphy/codex-auth)** | codex-auth is a command-line tool for switching Codex accounts. Local-only: With per-command --skip-api, the tool scans local ~/.codex/sessions//rollout-.jsonl files for usage data and skips team name refresh API calls. | 🟢 Easy | — | ✅ | 3k | **55** |
 | 🔹 **[Draculabo/AntigravityManager](https://github.com/Draculabo/AntigravityManager)** | Antigravity Manager is a desktop application for managing the Google accounts used by Antigravity clients (including Classic, Antigravity IDE and agy CLI). | 🟡 Some setup | — | — | 2.7k | **55** |
 | 🔹 **[Nanako0129/syrtis](https://github.com/Nanako0129/syrtis)** | Syrtis is a free, open-source app for the macOS menu bar and the Windows system tray that reads the session logs your AI coding tools already write to disk and displays your tokens, costs, and subscription quotas. | 🟢 Turnkey | — | ✅ | 552 | **54** |
 | 🔹 **[XiaoDuoYa/codex-with-chatgpt](https://github.com/XiaoDuoYa/codex-with-chatgpt)** | 中文 — ChatGPT 付费订阅的网页版额度大量闲置，Codex 却在消耗紧张的 API 额度做规划和 Review。 本项目把"思考"交给你已付费的网页版 ChatGPT， Codex 只负责执行。 | 🔴 Involved | — | — | 7.8k | **53** |
-| 🔹 **[uwuclxdy/clauth](https://github.com/uwuclxdy/clauth)** | Juggle every Claude Code account from one terminal: switch in a keypress, track live 5h / 7d usage, auto-switch before a limit stops you, even hand a task to another account from inside Claude. | 🟢 Easy | — | — | 373 | **53** |
-| 🔹 **[Licoy/Quosparr](https://github.com/Licoy/Quosparr)** | English · 简体中文 · 繁體中文 · 한국어 · 日本語 · Русский · Français Local token usage, API-equivalent cost (anthropic-builtin-2026-10-14), recent sessions, and output speed from Claude Code session logs. | 🟢 Easy | — | — | 356 | **52** |
-| 🔹 **[sv3nbeast/agent-manager-lite](https://github.com/sv3nbeast/agent-manager-lite)** | 本地 API：为 Codex 连接提供多账号、调度策略及独立访问密钥，支持模型范围和 Token 上限控制。 模型与配置：按客户端能力选择模型。 | 🟡 Some setup | — | — | 547 | **51** |
-| 🔹 **[yan-labs/yan-skills](https://github.com/yan-labs/yan-skills)** | 超标文档拆分（主文件留入口与判据，旧文件名都保留为入口）：lifecycle.md → lifecycle/stage-1…7，另有 provider-capabilities/、demand-sources/、playbooks/research/、playbooks/selection/、integrations/、cloudflare/ 子目录。 aaron-he-zhu/seo-geo-claude-skills（Apache… | 🟢 Easy | — | — | 329 | **51** |
+| 🔹 **[uwuclxdy/clauth](https://github.com/uwuclxdy/clauth)** | Juggle every Claude Code account from one terminal: switch in a keypress, track live 5h / 7d usage, auto-switch before a limit stops you, even hand a task to another account from inside Claude. | 🟢 Easy | — | — | 375 | **53** |
+| 🔹 **[Licoy/Quosparr](https://github.com/Licoy/Quosparr)** | English · 简体中文 · 繁體中文 · 한국어 · 日本語 · Русский · Français Local token usage, API-equivalent cost (anthropic-builtin-2026-10-14), recent sessions, and output speed from Claude Code session logs. | 🟢 Easy | — | — | 357 | **52** |
+| 🔹 **[yan-labs/yan-skills](https://github.com/yan-labs/yan-skills)** | 超标文档拆分（主文件留入口与判据，旧文件名都保留为入口）：lifecycle.md → lifecycle/stage-1…7，另有 provider-capabilities/、demand-sources/、playbooks/research/、playbooks/selection/、integrations/、cloudflare/ 子目录。 aaron-he-zhu/seo-geo-claude-skills（Apache… | 🟢 Easy | — | — | 328 | **51** |
 | 🔹 **[xuliang2024/wechat-notify-agent](https://github.com/xuliang2024/wechat-notify-agent)** | 免费开源的企业微信推送与个人微信通知网关（Server酱 / PushPlus 自托管替代）—— 一条 HTTP 请求，让 AI Agent 与自动化脚本的消息推送直达个人微信 | 🟡 Some setup | — | — | 463 | **49** |
 | 🔹 **[shx2005/codex-account-switcher](https://github.com/shx2005/codex-account-switcher)** | 轻量本地运行：macOS/Linux、Python 3.11+，运行时无第三方 Python 依赖；凭据目录 700、文件 600。 官方登录流程：浏览器授权、设备码、API key 输入和 token 续期由本机官方 codex 处理。 | 🔴 Involved | — | — | 984 | **45** |
 
-**Also does this:** [farion1231/cc-switch](https://github.com/farion1231/cc-switch), [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api), [xiaodou-official/xiaodou-open-platform](https://github.com/xiaodou-official/xiaodou-open-platform), [marcusquinn/aidevops](https://github.com/marcusquinn/aidevops)
+**Also does this:** [farion1231/cc-switch](https://github.com/farion1231/cc-switch), [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api), [chen9965/shift](https://github.com/chen9965/shift), [yanstd888/9routerx](https://github.com/yanstd888/9routerx), [Mirrowel/LLM-API-Key-Proxy](https://github.com/Mirrowel/LLM-API-Key-Proxy), [sv3nbeast/agent-manager-lite](https://github.com/sv3nbeast/agent-manager-lite)
 
 <details>
 <summary><b>Why these tools — 5 detailed breakdowns</b></summary>
@@ -929,12 +931,12 @@ You cannot see how much quota is left, so you get blocked mid-task.
 
 **Facts**
 
-- Stars: **53,588** (+284.8/day over 5d)
+- Stars: **53,942** (+298.8/day over 5d)
 - Health score: **90/100**
-- Documentation score: **64/100**
+- Documentation score: **65/100**
 - License: MIT
 - Language: Go
-- Last push: 2026-12-30
+- Last push: 2026-12-31
 - Works with: Claude Code, Codex, Gemini CLI, OpenCode, Cursor, Copilot
 - *Why it is seeded: One place for every agent's model; pools accounts and reroutes models.*
 
@@ -961,7 +963,7 @@ You cannot see how much quota is left, so you get blocked mid-task.
 
 **Facts**
 
-- Stars: **140,682** (+134.8/day over 5d)
+- Stars: **140,803** (+138.6/day over 5d)
 - Health score: **89/100**
 - Documentation score: **37/100**
 - License: Apache-2.0
@@ -996,8 +998,8 @@ You cannot see how much quota is left, so you get blocked mid-task.
 
 **Facts**
 
-- Stars: **23,032** (+70.2/day over 5d)
-- Health score: **82/100**
+- Stars: **23,100** (+68.0/day over 5d)
+- Health score: **81/100**
 - Documentation score: **69/100**
 - Language: Rust
 - Last push: 2026-12-30
@@ -1013,7 +1015,7 @@ You cannot see how much quota is left, so you get blocked mid-task.
 - **Quota & usage management** — *ertools 管理页（也可从标题栏快捷浮窗打开），汇总桌面端与 agy CLI 用量，支持 16 种显示币种实时汇率与中文 万/亿 单位；可选通过共享目录或 SSH 汇总多台设备的统计数据，不同步聊天正文。*
 - **Automatic failover** — *），顶部可选显示当前项目与 Git 分支栏（Beta）。*
 - **Remote control** — *名或重打包的 Antigravity.app，不再仅按文件名匹配 (PR #786)*
-- **Multi-agent orchestration** — *- macos 修复 macOS 和 Linux 上自动重启时，可能把刚打开的新窗口一起关掉的问题 (#934)*
+- **Multi-agent orchestration** — *y-powertools 平级并排安装在 ~/.gemini/config/plugins/ 下（不修改本体文件），为自定义注入根节点添加 data-agy-ext-root 标记并只读复用主题 CSS 变量与供应商元数据；完成后可通过 Pull Request 在 plugins/registr…*
 - **Workspace isolation**
 - **Model / provider routing** — *配置 HTTP 或 SOCKS5 代理（无需全局 TUN），支持自动检测本机代理、连通性测试以及 Windows 桌面直启快捷方式。*
 - **Quota sharing / splitting**
@@ -1028,45 +1030,46 @@ You cannot see how much quota is left, so you get blocked mid-task.
 
 **Facts**
 
-- Stars: **7,573** (+36.6/day over 5d)
-- Health score: **70/100**
+- Stars: **7,600** (+33.0/day over 5d)
+- Health score: **69/100**
 - Documentation score: **59/100**
 - License: MIT
 - Language: JavaScript
-- Last push: 2026-12-29
+- Last push: 2026-12-31
 - Works with: Claude Code, Codex, Gemini CLI, OpenCode
 
-#### [flyhero/antumi](https://github.com/flyhero/antumi)
+#### [Minglink/dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5)
 
-> Build in parallel.
+> 一核四端 · 全自动 AI 开源逆向工程工作台
 
 **Core problems it solves**
 
-- **Multi-account switching** — *ack, Feishu, Lark, DingTalk or WeCom.*
-- **Quota & usage management**
-- **Mobile access** — *tester checks the result.*
-- **Agent runtime**
-- **Self-hostable** — *provals, tasks awaiting review, saved agents and routines*
-- **GUI / desktop app**
-- **Cross-agent support** — *Mentions Claude Code, Codex*
+- **Quota & usage management** — *Electron UI/IPC 或多进程链可直接用 ig5appobserve 采集真实进程血缘与输出。*
+- **Mobile access** — *ux_x64_runtime.mjs 从本机 Ghidra 12.1.4 + Python 3.12（pyghidra/JPype）+ JDK 21+ 组装 runtimes/linux-x64；不支持 x64dbg 与 Windows 专属原生内核。*
+- **Multi-agent orchestration** — *截中指令断点）；Electron UI/IPC 或多进程链可直接用 ig5appobserve 采集真实进程血缘与输出。*
+- **Workspace isolation**
+- **API gateway / proxy** — */汇编联动（Split ASM）、ImHex 风格多进制字节检视器、节段熵光谱条（Entropy Ribbon）与 Unpack Studio 交互面板*
+- **Quota sharing / splitting** — *标签专业工作台（双栏伪代码/ASM、ImHex 检视、熵光谱条、Unpack Studio）；Scoped Agent 按需展开工具面保持 94%–97% KV Prefix Cache；/ig5-data 192 项 dbRevision LRU 缓存与 /ig5-jobs 自适应降频；原生 o…*
+- **Session persistence**
+- **Agent runtime** — *macOS 用户亦可通过仓库根目录 bash ./install.sh --targets all 一键配置 Lite Core 五宿主）。*
 
 **Getting it running**
 
-- Setup: 🟢 **Easy** (friction 20/100)
-- Out of the box: no
+- Setup: 🟢 **Turnkey** (friction 8/100)
+- Out of the box: **yes**
 - Non-programmer friendly: **yes**
-- Platforms mentioned: macOS, Windows, Linux, iOS, Android, Web
-- Easy. install via native installer / package; needs git clone (build from source), pnpm install/build; one-click setup
+- Platforms mentioned: macOS, Windows, Linux, iOS, Android
+- Turnkey. install via native installer / package; configure config.json/yaml/toml; GUI application
 
 **Facts**
 
-- Stars: **1,628** (+40.8/day over 5d)
-- Health score: **66/100**
-- Documentation score: **55/100**
-- License: AGPL-3.0
-- Language: TypeScript
-- Last push: 2026-12-30
-- Works with: Claude Code, Codex
+- Stars: **5,476** (+20.8/day over 5d)
+- Health score: **68/100**
+- Documentation score: **67/100**
+- License: NOASSERTION
+- Language: JavaScript
+- Last push: 2026-12-31
+- Works with: Claude Code, Codex, Cursor, Cline / Roo
 
 </details>
 
@@ -1078,25 +1081,25 @@ Parallel agents overwrite each other's files unless each gets its own checkout.
 
 | Tool | What it does | Setup | OOTB | Non-dev | Stars | Score |
 | --- | --- | --- | --- | :---: | --- | :---: |
-| ✅ **[INK-Q/agy-fast](https://github.com/INK-Q/agy-fast)** | Latency, Token-Quota & Tool-Call Accelerator Plugin for Google Antigravity Small vs. multi-file tasks: On tiny 1–2 file tasks (5–6 tool calls), the rules intentionally stay on zero-check readfile and single native tools… | 🟢 Easy | — | ✅ | 6.6k 🚀 +54/d | **73** |
-| ✅ **[DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)** | Understand your repository, from source code to the systems around it. Choose a local model. | 🔴 Involved | — | — | 50.5k 🚀 +23/d | **67** |
-| ✅ **[max-sixty/worktrunk](https://github.com/max-sixty/worktrunk)** | PR checkout — wt switch pr:123 to jump straight to a PR's branch Dev server per worktree — hash_port template filter gives each worktree a unique port | 🟢 Turnkey · OOTB | ✅ | — | 13.2k 🚀 +12/d | **66** |
+| ✅ **[INK-Q/agy-fast](https://github.com/INK-Q/agy-fast)** | Latency, Token-Quota & Tool-Call Accelerator Plugin for Google Antigravity Small vs. multi-file tasks: On tiny 1–2 file tasks (5–6 tool calls), the rules intentionally stay on zero-check readfile and single native tools… | 🟢 Easy | — | ✅ | 6.6k 🚀 +56/d | **74** |
+| ✅ **[DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)** | Understand your repository, from source code to the systems around it. Choose a local model. | 🔴 Involved | — | — | 50.5k 🚀 +26/d | **68** |
+| ✅ **[max-sixty/worktrunk](https://github.com/max-sixty/worktrunk)** | PR checkout — wt switch pr:123 to jump straight to a PR's branch Dev server per worktree — hash_port template filter gives each worktree a unique port | 🟢 Turnkey · OOTB | ✅ | — | 13.2k 🚀 +13/d | **66** |
 | 🔹 **[generalaction/emdash](https://github.com/generalaction/emdash)** | Emdash Classic is the open-source desktop app for running coding agents in parallel. | 🟢 Turnkey · OOTB | ✅ | — | 6.4k | **61** |
 | 🔹 **[darrenhinde/OpenAgentsControl](https://github.com/darrenhinde/OpenAgentsControl)** | AI agents that learn YOUR coding patterns and generate matching code every time. | 🟢 Turnkey · OOTB | ✅ | — | 5k | **60** |
-| 🔹 **[kivio-app/kivio](https://github.com/kivio-app/kivio)** | macOS / Windows 本地多 CLI 编排工作台 · 纯 Rust Agent 引擎 · 数字员工与自动化 完整桌面 GUI 比纯终端 CLI 更轻量 — 独立 kivio-agent-sdk 引擎仅 12.0 MiB，含完整桌面界面、Rust 核心与 OCR 的 macOS 安装包仅 32.6 MiB（解包 .app 82.0 MiB），体积不足 OpenCode 终端单文件（138 MiB）的 1/4、不足 Pi + N… | 🟢 Turnkey · OOTB | ✅ | ✅ | 704 | **60** |
 | 🔹 **[pedrohcgs/claude-code-my-workflow](https://github.com/pedrohcgs/claude-code-my-workflow)** | Cost-Conscious Composition — prompt-cache TTL (5-min default on API keys; on Claude subscriptions 1 hour for the main conversation but 5 minutes for subagents, unless you set subagentPrompt… Worktree base ref (v1.9.0; A… | 🟢 Turnkey | — | — | 1.8k | **58** |
 | 🔹 **[chen9965/shift](https://github.com/chen9965/shift)** | An open-source coding agent harness for Claude Code, Codex, your terminal or a local workspace. | 🟢 Easy | — | — | 1.4k | **58** |
+| 🔹 **[kriasoft/react-starter-kit](https://github.com/kriasoft/react-starter-kit)** | A full-stack React template for multi-tenant SaaS with sign-in, team workspaces, and Stripe subscriptions. | 🔴 Involved | — | — | 23.8k | **57** |
 | 🔹 **[timwuhaotian/the-pair](https://github.com/timwuhaotian/the-pair)** | Stall detection — a warning after 120 s without output, stalled after 600 s Worktrees — run each task in its own git worktree on a the-pair/… branch, then commit and push from the inspector | 🟢 Easy | — | ✅ | 379 | **57** |
-| 🔹 **[h0x91b/dev-3.0](https://github.com/h0x91b/dev-3.0)** | Each task gets its own git worktree, its own terminal and its own agent — so a dozen of them can run at the same time without ever touching each other's files. | 🟢 Turnkey | — | — | 352 | **57** |
-| 🔹 **[automagik-si/genie](https://github.com/automagik-si/genie)** | Big plans. Plan size predicts delivery. In an observational sample of 50 wishes, the share merged within 8h fell from 100% (n=9) for the smallest plans to 95% (n=19), 67% (n=12) and 30% (n=… Small, obvious edits. The ru… | 🟢 Turnkey · OOTB | ✅ | — | 354 | **56** |
-| 🔹 **[wainmann/agent-manager](https://github.com/wainmann/agent-manager)** | English · 简体中文 · 日本語 | 🟢 Turnkey | — | — | 749 | **55** |
+| 🔹 **[h0x91b/dev-3.0](https://github.com/h0x91b/dev-3.0)** | Each task gets its own git worktree, its own terminal and its own agent — so a dozen of them can run at the same time without ever touching each other's files. | 🟢 Turnkey | — | — | 353 | **57** |
+| 🔹 **[wainmann/agent-manager](https://github.com/wainmann/agent-manager)** | English · 简体中文 · 日本語 | 🟢 Turnkey | — | — | 751 | **56** |
+| 🔹 **[automagik-si/genie](https://github.com/automagik-si/genie)** | Big plans. Plan size predicts delivery. In an observational sample of 50 wishes, the share merged within 8h fell from 100% (n=9) for the smallest plans to 95% (n=19), 67% (n=12) and 30% (n=… Small, obvious edits. The ru… | 🟢 Turnkey · OOTB | ✅ | — | 355 | **56** |
 | 🔹 **[styler-ai/ProjectAtlas](https://github.com/styler-ai/ProjectAtlas)** | A coding agent needs to know where to look before it can make a change. | 🟢 Turnkey · OOTB | ✅ | — | 518 | **55** |
-| 🔹 **[Pimzino/spec-workflow-mcp](https://github.com/Pimzino/spec-workflow-mcp)** | I HAVE TAKEN A SMALL BREAK FROM THIS REPO FOR PERSONAL REASONS BUT I WILL BE BACK WITH SOME UPDATES IN THE NEAR FUTURE THANK YOU FOR YOUR UNDERSTANDING | 🔴 Involved | — | — | 4.3k | **54** |
 | 🔹 **[michaelshimeles/rstack](https://github.com/michaelshimeles/rstack)** | rstack is @michaelshimeles's agent development stack: seven agent skills, the external stageshow skill, and an AGENTS.md workflow that tells a coding agent how to take a change from a clean branch to a reviewed pull req… | 🟢 Easy | — | — | 1.7k | **54** |
+| 🔹 **[marcusquinn/aidevops](https://github.com/marcusquinn/aidevops)** | aidevops.sh is a free, open-source AI DevOps framework and multi-harness operating layer — shipping a native OpenCode plugin alongside first-class integrations for Google Antigravity, Claude Code, Codex CLI, Grok Build… | 🟡 Some setup | — | — | 493 | **54** |
 | 🔹 **[tigicion/dao-code](https://github.com/tigicion/dao-code)** | Dao Code (command dao) is a terminal-native AI coding assistant: it reads code, writes code, runs commands, and fixes bugs right in your terminal — streaming its reasoning and tool calls while executing safely behind an… | 🟢 Easy | — | — | 606 | **53** |
-| 🔹 **[caveman-ai/caveman-code](https://github.com/caveman-ai/caveman-code)** | Give Claude and Codex the same repo and let them try different fixes in separate Git worktrees. | 🔴 Involved | — | — | 986 | **47** |
+| 🔹 **[caveman-ai/caveman-code](https://github.com/caveman-ai/caveman-code)** | Give Claude and Codex the same repo and let them try different fixes in separate Git worktrees. | 🔴 Involved | — | — | 986 | **45** |
 
-**Also does this:** [stablyai/orca](https://github.com/stablyai/orca), [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi), [callstack/agent-device](https://github.com/callstack/agent-device), [NanmiCoder/cc-haha](https://github.com/NanmiCoder/cc-haha), [leepokai/Codync](https://github.com/leepokai/Codync), [asheshgoplani/agent-deck](https://github.com/asheshgoplani/agent-deck), [modu-ai/moai-adk](https://github.com/modu-ai/moai-adk), [greenfield-inc/Pane](https://github.com/greenfield-inc/Pane), [kriasoft/react-starter-kit](https://github.com/kriasoft/react-starter-kit), [marcusquinn/aidevops](https://github.com/marcusquinn/aidevops), [crshdn/mission-control](https://github.com/crshdn/mission-control), [uwuclxdy/clauth](https://github.com/uwuclxdy/clauth) *(+2 more)*
+**Also does this:** [stablyai/orca](https://github.com/stablyai/orca), [VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills), [leepokai/Codync](https://github.com/leepokai/Codync), [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools), [callstack/agent-device](https://github.com/callstack/agent-device), [asheshgoplani/agent-deck](https://github.com/asheshgoplani/agent-deck), [modu-ai/moai-adk](https://github.com/modu-ai/moai-adk), [greenfield-inc/Pane](https://github.com/greenfield-inc/Pane), [AIDotNet/Octopus](https://github.com/AIDotNet/Octopus), [crshdn/mission-control](https://github.com/crshdn/mission-control), [automazeio/ccpm](https://github.com/automazeio/ccpm)
 
 <details>
 <summary><b>Why these tools — 5 detailed breakdowns</b></summary>
@@ -1127,8 +1130,8 @@ Parallel agents overwrite each other's files unless each gets its own checkout.
 
 **Facts**
 
-- Stars: **6,598** (+53.6/day over 5d)
-- Health score: **73/100**
+- Stars: **6,643** (+56.4/day over 5d)
+- Health score: **74/100**
 - Documentation score: **78/100**
 - License: MIT
 - Language: TypeScript
@@ -1161,8 +1164,8 @@ Parallel agents overwrite each other's files unless each gets its own checkout.
 
 **Facts**
 
-- Stars: **50,486** (+23.0/day over 5d)
-- Health score: **67/100**
+- Stars: **50,516** (+26.4/day over 5d)
+- Health score: **68/100**
 - Documentation score: **76/100**
 - License: MIT
 - Language: C
@@ -1190,12 +1193,12 @@ Parallel agents overwrite each other's files unless each gets its own checkout.
 
 **Facts**
 
-- Stars: **13,195** (+11.8/day over 5d)
+- Stars: **13,214** (+13.0/day over 5d)
 - Health score: **66/100**
 - Documentation score: **55/100**
 - License: Apache-2.0
 - Language: Rust
-- Last push: 2026-12-30
+- Last push: 2026-12-31
 - Works with: Claude Code, Codex
 
 #### [generalaction/emdash](https://github.com/generalaction/emdash)
@@ -1222,12 +1225,12 @@ Parallel agents overwrite each other's files unless each gets its own checkout.
 
 **Facts**
 
-- Stars: **6,425** (+3.6/day over 5d)
+- Stars: **6,426** (+3.6/day over 5d)
 - Health score: **61/100**
 - Documentation score: **43/100**
 - License: Apache-2.0
 - Language: TypeScript
-- Last push: 2026-12-30
+- Last push: 2026-12-31
 - Works with: Claude Code, Codex, OpenCode, Cursor, Copilot, Qwen Code
 
 #### [darrenhinde/OpenAgentsControl](https://github.com/darrenhinde/OpenAgentsControl)
@@ -1261,7 +1264,208 @@ Parallel agents overwrite each other's files unless each gets its own checkout.
 
 </details>
 
-## Agent Runtime
+## Sessions
+
+*Session persistence*
+
+Closing the laptop or losing connection kills a long-running agent session.
+
+| Tool | What it does | Setup | OOTB | Non-dev | Stars | Score |
+| --- | --- | --- | --- | :---: | --- | :---: |
+| 🏆 **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | Hermes remembers your preferences, searches past conversations, and turns complex tasks into reusable skills. | 🟢 Turnkey | — | ✅ | 278.5k 🚀 +430/d | **93** |
+| 🏆 **[openbot-hub/openbot](https://github.com/openbot-hub/openbot)** | Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace. | 🟡 Some setup | — | — | 20.8k 🚀 +248/d | **86** |
+| ✅ **[davila7/claude-code-templates](https://github.com/davila7/claude-code-templates)** | Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods | 🟢 Easy | — | — | 35.4k 🚀 +25/d | **70** |
+| ✅ **[rohitg00/agentmemory](https://github.com/rohitg00/agentmemory)** | Docker Sandboxes can run Claude Code or Codex with the sbx/agentmemory kit. Docker Hub offers a standalone server image. | 🟡 Some setup | — | — | 31.2k 🚀 +17/d | **66** |
+| ✅ **[microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer)** | Antigravity CLI support is experimental: it was tested against agy 1.5.1 and 1.5.2 on Windows 11, opencode support is experimental: it was tested on 1.19.5 and 2.2.0 only, and not in the | 🟢 Easy | — | ✅ | 9.8k 🚀 +20/d | **64** |
+| ✅ **[Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram)** | Your AI coding agent forgets everything when the session ends. | 🟢 Easy | — | — | 8.8k 🚀 +16/d | **63** |
+| 🔹 **[keli-wen/cospan](https://github.com/keli-wen/cospan)** | Unified orchestration across coding agents — call Codex, Claude Code, Antigravity, DeepSeek Harness, Grok Build, and Kiro CLI from one another. | 🟢 Turnkey | — | ✅ | 358 | **58** |
+| 🔹 **[aoci-spec/aoci-code](https://github.com/aoci-spec/aoci-code)** | A persistent, Git-versioned map of your entire codebase — written by your coding agent, governed by a local MCP server. | 🔴 Involved | — | — | 3.4k 🚀 +4/d | **56** |
+| 🔹 **[hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor)** | Monitor Claude Code, Cursor, and Codex sessions in real time. Run and resume agents: Launch Claude Code or Codex, stream output, send follow-ups, resume previous work, and reattach to background runs. | 🟢 Easy | — | — | 1.3k | **56** |
+| 🔹 **[tickernelz/opencode-mem](https://github.com/tickernelz/opencode-mem)** | In later sessions, relevant memories are injected into context (see chatMessage / compaction settings). Embeddings: 12+ local embedding models on CPU (no GPU needed) or any OpenAI-compatible embeddings API. | 🟡 Some setup | — | — | 2k | **55** |
+| 🔹 **[EschatiaLabs/reevesagents](https://github.com/EschatiaLabs/reevesagents)** | Run Claude Code, Codex, Kimi, OpenCode, Hermes and 22 other coding agents from each other from MCP. | 🟢 Easy | — | — | 418 | **55** |
+| 🔹 **[Lyellr88/marm-memory](https://github.com/Lyellr88/marm-memory)** | Concurrent recall: 10 gathered recalls completed in 151.5ms vs 176.0ms serial (gather/serial = 0.86). Both HTTP and STDIO expose 16 tools: 8 core memory/logging/notebook/compaction tools, 6 bundled code-graph tools, and… | 🟡 Some setup | — | — | 442 | **54** |
+| 🔹 **[zhnt/loushang](https://github.com/zhnt/loushang)** | Loushang is a method-native AI work system for running complex work from intent to verified delivery. | 🟡 Some setup | — | — | 2.1k | **53** |
+| 🔹 **[hex/claude-council](https://github.com/hex/claude-council)** | A Claude Code plugin that asks AI coding agents the same question in parallel. kill -0 to check a council run is still alive. | 🟡 Some setup | — | — | 1k | **49** |
+| 🔹 **[deepagent-ltd/deepagent-code](https://github.com/deepagent-ltd/deepagent-code)** | DeepAgent Code (DAC) combines a desktop coding workspace and a terminal agent with a shared execution core. | 🟢 Easy | — | — | 393 | **46** |
+| 👀 **[vercel-labs/personal-agent-template](https://github.com/vercel-labs/personal-agent-template)** | Internal API: Agent reads Slack and phone links via authenticated Nitro routes | 🔴 Involved | — | — | 518 | **42** |
+
+**Also does this:** [affaan-m/ECC](https://github.com/affaan-m/ECC), [paperclipai/paperclip](https://github.com/paperclipai/paperclip), [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor), [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot), [simplexai-labs/linger](https://github.com/simplexai-labs/linger), [Minglink/dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5), [NanmiCoder/cc-haha](https://github.com/NanmiCoder/cc-haha), [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell), [darrenhinde/OpenAgentsControl](https://github.com/darrenhinde/OpenAgentsControl), [breferrari/obsidian-mind](https://github.com/breferrari/obsidian-mind), [icodehq/icode-dive](https://github.com/icodehq/icode-dive), [ai-driven-dev/framework](https://github.com/ai-driven-dev/framework) *(+17 more)*
+
+<details>
+<summary><b>Why these tools — 5 detailed breakdowns</b></summary>
+
+#### [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+
+> Hermes remembers your preferences, searches past conversations, and turns complex tasks into reusable skills.
+
+**Core problems it solves**
+
+- **Remote control**
+- **Mobile access**
+- **Multi-agent orchestration** — *mations Built-in cron scheduler with delivery to any platform.*
+- **Parallel execution** — *in cron scheduler with delivery to any platform.*
+- **Model / provider routing** — *at logs you in via OAuth, sets Nous as your provider, and turns on the Tool Gateway.*
+- **Session persistence** — *nRouter, OpenAI, your own endpoint, and many others.*
+- **Memory & context** — *Command approval, DM pairing, container isolation*
+- **Skills & plugins** — *y Telegram, Discord, Slack, WhatsApp, Signal, Home Assistant*
+
+**Getting it running**
+
+- Setup: 🟢 **Turnkey** (friction 15/100)
+- Out of the box: no
+- Non-programmer friendly: **yes**
+- Quickest install: `curl -fsSL https://hermesagent.com/install.sh | bash`
+- Platforms mentioned: macOS, Windows, Linux, iOS, Android, Web
+- Turnkey. install via winget install, curl | sh installer; configure environment variables, config file; no-code positioning
+
+**Facts**
+
+- Stars: **278,479** (+430.2/day over 5d)
+- Health score: **93/100**
+- Documentation score: **61/100**
+- License: NOASSERTION
+- Language: Python
+- Last push: 2026-12-31
+- Works with: Claude Code, Codex, Cursor
+
+#### [openbot-hub/openbot](https://github.com/openbot-hub/openbot)
+
+> Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.
+
+**Core problems it solves**
+
+- **Remote control**
+- **Mobile access** — *municates with local CLI processes*
+- **Workspace isolation** — *codex:doctor checks the CLI version, App Server handshake, and ChatGPT login without starting a model turn.*
+- **Model / provider routing** — *ter and gives it only to the local CLI.*
+- **API gateway / proxy** — *to .openbot-build/workspace-only-smoke/.*
+- **Billing & metering** — *uild fails until it matches.*
+- **Session persistence** — *ta-dir keeps the store in that directory*
+- **Skills & plugins** — *r separately through the marketplace.*
+
+**Getting it running**
+
+- Setup: 🟡 **Some setup** (friction 48/100)
+- Out of the box: no
+- Non-programmer friendly: no
+- Quickest install: `curl -fsSL https://raw.githubusercontent.com/openbot-hub/openbot/main/scripts/install-server.sh | sudo bash`
+- Platforms mentioned: macOS, Windows, Linux, iOS, Web
+- Some setup. install via curl | sh installer, native installer / package; needs docker run, git clone (build from source); configure API key configuration, config.json/yaml/toml; GUI application
+
+**Facts**
+
+- Stars: **20,754** (+248.2/day over 5d)
+- Health score: **86/100**
+- Documentation score: **73/100**
+- License: NOASSERTION
+- Language: TypeScript
+- Last push: 2026-12-31
+- Works with: Claude Code, Codex, Gemini CLI, OpenCode, Cursor, Copilot
+
+#### [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates)
+
+> Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods
+
+**Core problems it solves**
+
+- **Multi-account switching**
+- **Remote control** — *versations in a mobile-friendly UI at localhost:9876*
+- **Multi-agent orchestration** — *e session per account for cleaner IP isolation.*
+- **Workspace isolation** — *ndition Docs sweep, build-test-fix, adversarial review*
+- **Session persistence** — *pl marketplace Champion Kit*
+- **Skills & plugins** — *alidator and scanned by NVIDIA SkillSpector.*
+- **MCP support** — *open the conversation browser from another device, forward the port over SSH: ssh -L 9876:localhost:9876 .*
+- **Security & isolation** — *Timeouts, permissions, status lines*
+
+**Getting it running**
+
+- Setup: 🟢 **Easy** (friction 28/100)
+- Out of the box: no
+- Non-programmer friendly: no
+- Quickest install: `npx claude-code-templates@latest`
+- Platforms mentioned: Linux, Web
+- Easy. install via npx one-liner; configure database dependency, server/reverse-proxy setup
+
+**Facts**
+
+- Stars: **35,362** (+25.0/day over 5d)
+- Health score: **70/100**
+- Documentation score: **67/100**
+- License: MIT
+- Language: Python
+- Last push: 2026-12-31
+- Works with: Claude Code
+
+#### [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory)
+
+> Save a decision in Claude Code.
+
+**Core problems it solves**
+
+- **Session persistence** — *he counts · Inspect the configurations · Reproduce the comparison*
+- **Memory & context** — *a token budget and follow it back to the source.*
+- **Skills & plugins**
+- **Agent runtime** — *Persistent, local-first memory for coding agents.*
+- **MCP support** — *scored the same search results at different cutoffs to see which sources survived.*
+- **Security & isolation** — *eneration; retain observations and memories*
+- **Self-hostable** — *ombines keyword matches with graph results when available.*
+- **Cross-agent support** — *Mentions Aider, Claude Code, Cline, Codex*
+
+**Getting it running**
+
+- Setup: 🟡 **Some setup** (friction 51/100)
+- Out of the box: no
+- Non-programmer friendly: no
+- Quickest install: `npx -y @agentmemory/agentmemory@latest`
+- Platforms mentioned: macOS, Windows, Linux, Web
+- Some setup. needs npm install/build; configure database dependency, database migration
+
+**Facts**
+
+- Stars: **31,211** (+17.4/day over 5d)
+- Health score: **66/100**
+- Documentation score: **73/100**
+- License: Apache-2.0
+- Language: TypeScript
+- Last push: 2026-12-31
+- Works with: Claude Code, Codex, OpenCode, Cursor, Copilot, Aider
+
+#### [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer)
+
+> Aaron J.
+
+**Core problems it solves**
+
+- **Multi-agent orchestration** — *-stuck notice reaching a person is not.*
+- **Session persistence**
+- **Agent runtime** — *# TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents*
+- **MCP support** — *Agent Tool pruning leaves out Written to --- --- --- Claude Code single tools .claude/settings.local.json Codex capability packages .codex/config.tom…*
+- **Security & isolation** — *in did here, only if you choose Share (Feedback)*
+- **GUI / desktop app** — *priced from the usage Droid writes beside each log.*
+- **Notifications** — *s reply Esc in the final reply Ctrl+C*
+- **Cross-agent support** — *Mentions Claude Code, Codex, Copilot, Cursor*
+
+**Getting it running**
+
+- Setup: 🟢 **Easy** (friction 36/100)
+- Out of the box: no
+- Non-programmer friendly: **yes**
+- Platforms mentioned: macOS, Windows, Linux, Web
+- Easy. install via npx one-liner; needs git clone (build from source); configure environment variables, config.json/yaml/toml; GUI application
+
+**Facts**
+
+- Stars: **9,812** (+19.6/day over 5d)
+- Health score: **64/100**
+- Documentation score: **66/100**
+- License: MIT
+- Language: Python
+- Last push: 2026-12-18
+- Works with: Claude Code, Codex, OpenCode, Cursor, Copilot, Droid
+
+</details>
+
+## Agent Runtime & Desktop UI
 
 *Agent runtime*
 
@@ -1269,25 +1473,24 @@ This IS the agent — the thing you run and talk to — rather than an add-on bo
 
 | Tool | What it does | Setup | OOTB | Non-dev | Stars | Score |
 | --- | --- | --- | --- | :---: | --- | :---: |
-| 🏆 **[anomalyco/opencode](https://github.com/anomalyco/opencode)** | The open source coding agent. | 🟢 Turnkey · OOTB | ✅ | ✅ | 237.8k 🚀 +331/d | **90** |
-| 🏆 **[anthropics/claude-code](https://github.com/anthropics/claude-code)** | Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natur… | 🟢 Turnkey · OOTB | ✅ | — | 161k 🚀 +114/d | **89** |
-| 🏆 **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** | description: Native Rust open-source alternative to OpenAI Skydive for Linux, macOS, and Windows. | 🟢 Turnkey · OOTB | ✅ | ✅ | 7.2k 🚀 +480/d | **89** |
-| 🏆 **[openfilm/openfilm](https://github.com/openfilm/openfilm)** | OpenFilm turns any coding agent into a video agent, with editors to change anything it makes. | 🟢 Turnkey · OOTB | ✅ | ✅ | 12.4k 🚀 +216/d | **86** |
-| ✅ **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** | Give Fast Anything a command that feels slow. | 🟢 Easy | — | — | 8.6k 🚀 +76/d | **74** |
-| ✅ **[qybaihe/bla](https://github.com/qybaihe/bla)** | English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Türkçe · Русский · Tiếng Việt · ไทย · Deutsch · Español · Français · Українська · Polski · Português (Brasil) · العربية · فارسی · Bahasa Indonesia · Italiano · Ελληνικά · മലയാളം · Rom… | 🟢 Easy | — | — | 9.4k 🚀 +38/d | **71** |
-| ✅ **[microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer)** | Antigravity CLI support is experimental: it was tested against agy 1.5.1 and 1.5.2 on Windows 11, opencode support is experimental: it was tested on 1.19.5 and 2.2.0 only, and not in the | 🟢 Easy | — | ✅ | 9.8k 🚀 +19/d | **64** |
-| ✅ **[getsentry/MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP)** | A Model Context Protocol (MCP) server and CLI that provides tools for agent use when working on iOS and macOS projects. | 🟢 Turnkey · OOTB | ✅ | — | 6.7k 🚀 +4/d | **62** |
+| 🏆 **[anomalyco/opencode](https://github.com/anomalyco/opencode)** | The open source coding agent. | 🟢 Turnkey · OOTB | ✅ | ✅ | 238.2k 🚀 +342/d | **90** |
+| 🏆 **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** | description: Native Rust open-source alternative to OpenAI Skydive for Linux, macOS, and Windows. | 🟢 Turnkey · OOTB | ✅ | ✅ | 7.4k 🚀 +194/d | **89** |
+| 🏆 **[anthropics/claude-code](https://github.com/anthropics/claude-code)** | Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natur… | 🟢 Turnkey · OOTB | ✅ | — | 161.1k 🚀 +111/d | **88** |
+| 🏆 **[microsoft/FreeHand](https://github.com/microsoft/FreeHand)** | An agent harness that leaves the decisions to the model. | 🟢 Easy | — | ✅ | 15.5k 🚀 +152/d | **87** |
+| 🏆 **[openfilm/openfilm](https://github.com/openfilm/openfilm)** | OpenFilm turns any coding agent into a video agent, with editors to change anything it makes. | 🟢 Turnkey · OOTB | ✅ | ✅ | 12.7k 🚀 +271/d | **87** |
+| 🏆 **[l0ng-ai/openidea](https://github.com/l0ng-ai/openidea)** | The IDE you know, rebuilt in Rust. | 🟢 Turnkey · OOTB | ✅ | — | 18.3k 🚀 +215/d | **85** |
+| ✅ **[qybaihe/bla](https://github.com/qybaihe/bla)** | English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Türkçe · Русский · Tiếng Việt · ไทย · Deutsch · Español · Français · Українська · Polski · Português (Brasil) · العربية · فارسی · Bahasa Indonesia · Italiano · Ελληνικά · മലയാളം · Rom… | 🟢 Easy | — | — | 9.5k 🚀 +34/d | **70** |
+| ✅ **[getsentry/MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP)** | A Model Context Protocol (MCP) server and CLI that provides tools for agent use when working on iOS and macOS projects. | 🟢 Turnkey · OOTB | ✅ | — | 6.7k 🚀 +5/d | **62** |
 | ✅ **[kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net)** | Shares policy through git. Commit .cc-safety-net/ so clones and cloud sessions get the same rules. See Team setup. Embeds in your own tools. Call checkCommand from Node.js without installing the hook. See Library API. | 🟢 Turnkey · OOTB | ✅ | ✅ | 2.3k 🚀 +8/d | **62** |
-| 🔹 **[nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft)** | An agent skill for building premium, scroll-driven websites, with a real design standard. | 🟢 Easy | — | — | 6.8k 🚀 +19/d | **57** |
-| 🔹 **[deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)** | dsh-superagent is a proactive coding agent for one GitHub repository, packaged as a bundle for DeepSeek Harness. | 🟢 Easy | — | — | 25.9k 🚀 +24/d | **56** |
+| 🔹 **[deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)** | dsh-superagent is a proactive coding agent for one GitHub repository, packaged as a bundle for DeepSeek Harness. | 🟢 Easy | — | — | 25.9k 🚀 +22/d | **56** |
+| 🔹 **[Pimzino/spec-workflow-mcp](https://github.com/Pimzino/spec-workflow-mcp)** | Spec Workflow is an MCP server that makes your AI coding agent write a plan before it writes code. | 🟢 Easy | — | — | 4.3k | **56** |
 | 🔹 **[RealZST/HarnessKit](https://github.com/RealZST/HarnessKit)** | A free, open-source app to manage all your AI coding agents — desktop, CLI, or web. | 🟢 Turnkey | — | — | 534 | **56** |
 | 🔹 **[AVIDS2/memorix](https://github.com/AVIDS2/memorix)** | Save a decision in Claude Code. | 🔴 Involved | — | — | 1k | **54** |
-| 🔹 **[zhinkgit/embeddedskills](https://github.com/zhinkgit/embeddedskills)** | 让 AI 编码助手直接操控编译器、调试器和通信总线，实现从代码生成到硬件验证的完整闭环。 | 🟢 Easy | — | — | 873 | **52** |
+| 🔹 **[zhinkgit/embeddedskills](https://github.com/zhinkgit/embeddedskills)** | 让 AI 编码助手直接操控编译器、调试器和通信总线，实现从代码生成到硬件验证的完整闭环。 | 🟢 Easy | — | — | 875 | **52** |
 | 🔹 **[mindmuxai/brain.md](https://github.com/mindmuxai/brain.md)** | An open, agent-agnostic standard for capturing a project's durable knowledge as plain Markdown — read and written through one small CLI. | 🟢 Turnkey · OOTB | ✅ | ✅ | 752 | **52** |
-| 🔹 **[mco-org/mco](https://github.com/mco-org/mco)** | MCO is a lightweight, CLI-first orchestration layer for AI coding agents. | 🟢 Turnkey | — | — | 578 | **52** |
-| 👀 **[Autoloops/greplica](https://github.com/Autoloops/greplica)** | Does your coding agent spend 5 minutes just grepping around when you give it a complex task? | 🟡 Some setup | — | — | 442 | **41** |
+| 🔹 **[mco-org/mco](https://github.com/mco-org/mco)** | MCO is a lightweight, CLI-first orchestration layer for AI coding agents. | 🟢 Turnkey | — | — | 579 | **52** |
 
-**Also does this:** [nexu-io/open-design](https://github.com/nexu-io/open-design), [stablyai/orca](https://github.com/stablyai/orca), [openai/codex](https://github.com/openai/codex), [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall), [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director), [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [getpaseo/paseo](https://github.com/getpaseo/paseo), [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy), [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill), [GoogleCloudPlatform/knowledge-compiler](https://github.com/GoogleCloudPlatform/knowledge-compiler), [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar), [Albert-Weasker/niubigeo](https://github.com/Albert-Weasker/niubigeo) *(+34 more)*
+**Also does this:** [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents), [nexu-io/open-design](https://github.com/nexu-io/open-design), [stablyai/orca](https://github.com/stablyai/orca), [openai/codex](https://github.com/openai/codex), [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall), [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness), [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [getpaseo/paseo](https://github.com/getpaseo/paseo), [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy), [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill), [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar), [nexu-io/opengame](https://github.com/nexu-io/opengame) *(+52 more)*
 
 <details>
 <summary><b>Why these tools — 5 detailed breakdowns</b></summary>
@@ -1313,41 +1516,14 @@ This IS the agent — the thing you run and talk to — rather than an add-on bo
 
 **Facts**
 
-- Stars: **237,826** (+331.0/day over 5d)
+- Stars: **238,182** (+342.2/day over 5d)
 - Health score: **90/100**
 - Documentation score: **39/100**
 - License: MIT
 - Language: Rust
-- Last push: 2026-12-30
+- Last push: 2026-12-31
 - Works with: OpenCode
 - *Why it is seeded: Open-source terminal agent with broad provider support.*
-
-#### [anthropics/claude-code](https://github.com/anthropics/claude-code)
-
-> Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
-
-**Core problems it solves**
-
-- **Agent runtime** — *Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, e…*
-
-**Getting it running**
-
-- Setup: 🟢 **Turnkey** (friction 7/100)
-- Out of the box: **yes**
-- Non-programmer friendly: no
-- Quickest install: `curl -fsSL https://claude.ai/install.sh | bash`
-- Platforms mentioned: macOS, Windows, Linux
-- Turnkey. install via Homebrew install, winget install; needs npm install/build
-
-**Facts**
-
-- Stars: **160,971** (+114.4/day over 5d)
-- Health score: **89/100**
-- Documentation score: **36/100**
-- Language: TypeScript
-- Last push: 2026-12-30
-- Works with: Claude Code
-- *Why it is seeded: The reference agentic coding tool.*
 
 #### [lymvista/DeskDive](https://github.com/lymvista/DeskDive)
 
@@ -1372,13 +1548,71 @@ This IS the agent — the thing you run and talk to — rather than an add-on bo
 
 **Facts**
 
-- Stars: **7,200** (~480.0/day lifetime average)
+- Stars: **7,412** (+194.2/day over 5d)
 - Health score: **89/100**
 - Documentation score: **70/100**
 - License: Apache-2.0
 - Language: Rust
 - Last push: 2026-12-29
 - Works with: Claude Code, Codex, OpenCode, Cursor, Copilot
+
+#### [anthropics/claude-code](https://github.com/anthropics/claude-code)
+
+> Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
+
+**Core problems it solves**
+
+- **Agent runtime** — *Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, e…*
+
+**Getting it running**
+
+- Setup: 🟢 **Turnkey** (friction 7/100)
+- Out of the box: **yes**
+- Non-programmer friendly: no
+- Quickest install: `curl -fsSL https://claude.ai/install.sh | bash`
+- Platforms mentioned: macOS, Windows, Linux
+- Turnkey. install via Homebrew install, winget install; needs npm install/build
+
+**Facts**
+
+- Stars: **161,071** (+111.4/day over 5d)
+- Health score: **88/100**
+- Documentation score: **36/100**
+- Language: TypeScript
+- Last push: 2026-12-31
+- Works with: Claude Code
+- *Why it is seeded: The reference agentic coding tool.*
+
+#### [microsoft/FreeHand](https://github.com/microsoft/FreeHand)
+
+> An agent harness that leaves the decisions to the model.
+
+**Core problems it solves**
+
+- **Model / provider routing**
+- **Skills & plugins**
+- **MCP support** — *ner or VM: docs/container.md.*
+- **GUI / desktop app** — *and itself, see Development.*
+- **Cross-agent support** — *Mentions Claude Code, Codex, Copilot, Gemini CLI*
+
+**Getting it running**
+
+- Setup: 🟢 **Easy** (friction 33/100)
+- Out of the box: no
+- Non-programmer friendly: **yes**
+- Quickest install: `curl -LsSf https://raw.githubusercontent.com/microsoft/FreeHand/main/install.sh | sh`
+- Platforms mentioned: macOS, Windows, Linux, Web
+- Easy. install via pip install, curl | sh installer; needs git clone (build from source), npm install/build; configure environment variables, API key configuration; GUI application
+
+**Facts**
+
+- Stars: **15,497** (+152.4/day over 5d)
+- Health score: **87/100**
+- Documentation score: **66/100**
+- License: MIT
+- Language: Python
+- Last push: 2026-12-31
+- Works with: Claude Code, Codex, Gemini CLI, OpenCode, Copilot
 
 #### [openfilm/openfilm](https://github.com/openfilm/openfilm)
 
@@ -1403,66 +1637,36 @@ This IS the agent — the thing you run and talk to — rather than an add-on bo
 
 **Facts**
 
-- Stars: **12,377** (+215.6/day over 5d)
-- Health score: **86/100**
+- Stars: **12,697** (+270.6/day over 5d)
+- Health score: **87/100**
 - Documentation score: **47/100**
 - License: MIT
 - Language: JavaScript
-- Last push: 2026-12-30
+- Last push: 2026-12-31
 - Works with: Claude Code, Codex
-
-#### [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)
-
-> Give Fast Anything a command that feels slow.
-
-**Core problems it solves**
-
-- **Agent runtime** — *un, tries a change in a private copy and shows you the diff, the time saved and the memory cost.*
-- **MCP support** — *ff, the time saved and the memory cost.*
-
-**Getting it running**
-
-- Setup: 🟢 **Easy** (friction 25/100)
-- Out of the box: no
-- Non-programmer friendly: no
-- Quickest install: `npm install -g @el4cteo/fast-anything`
-- Platforms mentioned: Linux
-- Easy. install via cargo install, global npm install; needs git clone (build from source), npm install/build
-
-**Facts**
-
-- Stars: **8,643** (+75.8/day over 5d)
-- Health score: **74/100**
-- Documentation score: **50/100**
-- License: Apache-2.0
-- Language: Rust
-- Last push: 2026-12-24
 
 </details>
 
-## Parallelism
+## Billing
 
-*Parallel execution*
+*Billing & metering*
 
-Tasks run one at a time and you wait; parallelism cuts wall-clock time.
+When several people share capacity, usage must be measured and charged accurately.
 
 | Tool | What it does | Setup | OOTB | Non-dev | Stars | Score |
 | --- | --- | --- | --- | :---: | --- | :---: |
-| 🏆 **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** | An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand. | 🟢 Easy | — | — | 84.8k 🚀 +165/d | **93** |
-| 🏆 **[kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** | Behind it: Kajiyama, S. (2026). What Is Verification-Driven Coding? A Discipline for Not Trusting Generation. | 🟢 Easy | — | — | 19.2k 🚀 +109/d | **84** |
-| ✅ **[deusyu/translate-book](https://github.com/deusyu/translate-book)** | translate-book is an open-source Agent Skill and CLI toolkit for translating entire books with AI. | 🟢 Turnkey · OOTB | ✅ | — | 2.8k 🚀 +36/d | **68** |
-| ✅ **[iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)** | 🎁 AionUi × Kimi Partnership : Free premium Kimi "Allegretto" plans ($39/mo · ¥199/mo value) for our contributors! | 🟢 Turnkey | — | — | 35.1k 🚀 +12/d | **65** |
-| 🔹 **[modu-ai/moai-adk](https://github.com/modu-ai/moai-adk)** | MoAI ADK is an open-source development kit that runs one workflow (read → plan → run → verify → audit → sync) inside Claude Code through a single shared moai skill, with local cards (moai card) as the work ledger. | 🟢 Turnkey · OOTB | ✅ | — | 1.3k | **60** |
-| 🔹 **[mark3labs/mcp-go](https://github.com/mark3labs/mcp-go)** | Complete*: MCP Go aims to provide a full implementation of the core MCP specification Simple: Build MCP servers with minimal boilerplate | 🟡 Some setup | — | — | 9.3k | **58** |
-| 🔹 **[kriasoft/react-starter-kit](https://github.com/kriasoft/react-starter-kit)** | A full-stack React template for multi-tenant SaaS with sign-in, team workspaces, and Stripe subscriptions. | 🔴 Involved | — | — | 23.8k | **56** |
-| 🔹 **[golutra/golutra](https://github.com/golutra/golutra)** | CLI 兼容：golutra-agent、Claude Code、Antigravity CLI、Codex CLI、Grok CLI、PI、DeepSeek Harness、Hermes Agent、Gemini CLI、Cursor CLI、GitHub Copilot CLI、OpenCode、Qwen Code、OpenClaw，以及自定义 CLI DeepSeek Harness（命令 dsh-tui；官方 @deepsee… | 🟢 Easy | — | ✅ | 3.9k | **54** |
-| 🔹 **[fatwang2/search2ai](https://github.com/fatwang2/search2ai)** | A self-hosted search gateway for AI agents and AI clients. Client API compatibility: v0.3.1 includes the first SearXNG, Exa, Tavily, Search1API and Firecrawl single-page adapters. | 🔴 Involved | — | — | 1.3k | **53** |
-| 🔹 **[rsmdt/the-startup](https://github.com/rsmdt/the-startup)** | At startup — Only skill names and descriptions are loaded (~100 tokens each) One Implementation Loop — /implement runs the plan's tasks through a barriered code→eval retry loop on Claude Code's dynamic-workflow runtime | 🟢 Easy | — | — | 590 | **51** |
-| 🔹 **[automazeio/ccpm](https://github.com/automazeio/ccpm)** | 5–8 parallel tasks vs 1 previously 75% reduction in bug rates — due to detailed task breakdown before coding | 🔴 Involved | — | — | 8.5k | **50** |
-| 🔹 **[newsnowlabs/dockside](https://github.com/newsnowlabs/dockside)** | Dockside is a self-hosted platform for teams who want a devcontainer for every branch — isolated, browser-accessible, HTTPS-secured, and ready in seconds, on your own infrastructure. | 🔴 Involved | — | — | 325 | **47** |
-| 👀 **[hkcanan/katmer-code](https://github.com/hkcanan/katmer-code)** | Multi-provider AI chat inside Obsidian — Claude, Gemini, Codex, and Antigravity in one sidebar, with per-tab routing, inline diff editing, academic research skills, and MCP support. | 🟡 Some setup | — | — | 482 | **41** |
+| 🏆 **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** | An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand. | 🟢 Easy | — | — | 84.9k 🚀 +167/d | **93** |
+| 🏆 **[nexu-io/opengame](https://github.com/nexu-io/opengame)** | Automated Gameplay Trailer (openmotion_game_trailer) — Records three real 5-second headless gameplay clips at 1280×720 (or 720×1280 for portrait games), composes an editable ~19-second titl… Headless Chromium Playtestin… | 🟢 Easy | — | — | 8.2k 🚀 +94/d | **80** |
+| 🏆 **[patch-gg/pixelfx](https://github.com/patch-gg/pixelfx)** | 244 pixel art effects and animations, every one a small piece of code. Seeded everything. | 🟢 Turnkey · OOTB | ✅ | — | 14.7k 🚀 +102/d | **78** |
+| ✅ **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** | Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. | 🟡 Some setup | — | — | 8.7k 🚀 +86/d | **74** |
+| ✅ **[Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api)** | AI API Gateway Platform for Subscription Quota Distribution Models: for TypeSafe accounts, public models are the keys of credentials.model_mapping (an empty mapping defaults to jev-latest, which /v1/models also returns… | 🟡 Some setup | — | — | 48.4k 🚀 +53/d | **72** |
+| ✅ **[duriantaco/skylos](https://github.com/duriantaco/skylos)** | Go uses the bundled skylos-go engine (included in Linux, macOS 12+, and Windows wheels; elsewhere skylos doctor prints the build command). CLI Output Modes — formats, TUI, and exit codes | 🟡 Some setup | — | — | 1.1k 🚀 +28/d | **62** |
+| 🔹 **[xiaodou-official/xiaodou-open-platform](https://github.com/xiaodou-official/xiaodou-open-platform)** | 直接找：接口一览 ｜ 五分钟上手 ｜ 易支付协议兼容接入 ｜ 到账账号与收款分配 ｜ 微信支付开通与拉起 ｜ 文档目录 ｜ 常见问题 | 🟢 Easy | — | — | 740 | **54** |
+| 🔹 **[ivnvxd/mcp-server-odoo](https://github.com/ivnvxd/mcp-server-odoo)** | An MCP server that enables AI assistants like Claude to interact with Odoo ERP systems. | 🟡 Some setup | — | — | 428 | **51** |
+| 🔹 **[grapeot/context-infrastructure](https://github.com/grapeot/context-infrastructure)** | 这是一个运行了一年的 context infrastructure 系统的完整结构。主要价值是作为 reference implementation，让你看到系统长什么样、数据如何流动、记忆如何积累。 | 🟡 Some setup | — | — | 925 | **50** |
+| 🔹 **[intuit/quickbooks-online-mcp-server](https://github.com/intuit/quickbooks-online-mcp-server)** | A comprehensive Model Context Protocol (MCP) server for QuickBooks Online OAuth 2.0 Authentication - Secure token-based authentication | 🔴 Involved | — | — | 486 | **48** |
 
-**Also does this:** [AIDotNet/Octopus](https://github.com/AIDotNet/Octopus)
+**Also does this:** [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX), [nejib1/Free-LLM](https://github.com/nejib1/Free-LLM), [qixing-jk/all-api-hub](https://github.com/qixing-jk/all-api-hub), [cita-777/metapi](https://github.com/cita-777/metapi), [LeoYeAI/agent-master-skills](https://github.com/LeoYeAI/agent-master-skills), [sv3nbeast/agent-manager-lite](https://github.com/sv3nbeast/agent-manager-lite), [yan-labs/yan-skills](https://github.com/yan-labs/yan-skills), [Justin0504/Aegis](https://github.com/Justin0504/Aegis), [seanbabalala/SiftGate](https://github.com/seanbabalala/SiftGate)
 
 <details>
 <summary><b>Why these tools — 5 detailed breakdowns</b></summary>
@@ -1474,7 +1678,7 @@ Tasks run one at a time and you wait; parallelism cuts wall-clock time.
 **Core problems it solves**
 
 - **Parallel execution** — *board a brand once, save the result as a named profile, then add a .diagram-design marker containing profile: to each client project.*
-- **Billing & metering** — *ram and problem investigation; Timeline covers route strip.*
+- **Billing & metering** — *; Timeline covers route strip; Unit Grid covers punch card.*
 - **Skills & plugins** — *skills/diagram-design/SKILL.md, and installs the whole skill (references/, assets/, scripts/) into every host root you select, including Cursor's:*
 - **MCP support** — *arding can update references/style-guide.md; profile commands can read and save profiles under ~/.diagram-design/profiles/; and a project can contain…*
 - **Team collaboration**
@@ -1492,254 +1696,13 @@ Tasks run one at a time and you wait; parallelism cuts wall-clock time.
 
 **Facts**
 
-- Stars: **84,807** (+164.6/day over 5d)
+- Stars: **84,946** (+166.6/day over 5d)
 - Health score: **93/100**
 - Documentation score: **73/100**
 - License: MIT
 - Language: HTML
 - Last push: 2026-12-30
 - Works with: Claude Code, Codex, Gemini CLI, OpenCode, Cursor, Copilot
-
-#### [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
-
-> You say what should change.
-
-**Core problems it solves**
-
-- **Parallel execution**
-- **GUI / desktop app**
-- **Cross-agent support** — *Mentions Claude Code, Codex, Copilot, Cursor*
-
-**Getting it running**
-
-- Setup: 🟢 **Easy** (friction 21/100)
-- Out of the box: no
-- Non-programmer friendly: no
-- Quickest install: `npx ffmpeg-skill setup`
-- Platforms mentioned: Windows, Web
-- Easy. install via npx one-liner; configure environment variables, server/reverse-proxy setup; GUI application
-
-**Facts**
-
-- Stars: **19,241** (+108.8/day over 5d)
-- Health score: **84/100**
-- Documentation score: **52/100**
-- License: NOASSERTION
-- Language: Rust
-- Last push: 2026-12-30
-- Works with: Claude Code, Codex, Gemini CLI, OpenCode, Cursor, Copilot
-
-#### [deusyu/translate-book](https://github.com/deusyu/translate-book)
-
-> translate-book is an open-source Agent Skill and CLI toolkit for translating entire books with AI.
-
-**Core problems it solves**
-
-- **Multi-agent orchestration** — *rst run so the converter can mark paragraph boundaries.*
-- **Parallel execution** — *run so the converter can mark paragraph boundaries.*
-- **Skills & plugins**
-- **Cross-agent support** — *Mentions Claude Code, Codex, Cursor*
-
-**Getting it running**
-
-- Setup: 🟢 **Turnkey** (friction 16/100)
-- Out of the box: **yes**
-- Non-programmer friendly: no
-- Quickest install: `npx skills add deusyu/translate-book`
-- Platforms mentioned: macOS, Windows, Linux, Web
-- Turnkey. install via npx one-liner
-
-**Facts**
-
-- Stars: **2,807** (+35.8/day over 5d)
-- Health score: **68/100**
-- Documentation score: **60/100**
-- License: MIT
-- Language: Python
-- Last push: 2026-12-28
-- Works with: Claude Code, Codex, Cursor
-
-#### [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)
-
-> 🎁 AionUi × Kimi Partnership : Free premium Kimi "Allegretto" plans ($39/mo · ¥199/mo value) for our contributors!
-
-**Core problems it solves**
-
-- **Remote control** — *, docx, pdf, xlsx, mermaid, and more.*
-- **Multi-agent orchestration** — *tasks, and delegates to **Teammate** agents via a built-in Team MCP Server.*
-- **Parallel execution** — *results immediately without switching apps*
-- **Workspace isolation** — *AionUi coordinates the team*
-- **API gateway / proxy** — *tforms** — DeepSeek, MiniMax, Novita, OpenRouter, SiliconFlow, xAI, Ark (Volcengine), Poe*
-- **Skills & plugins** — *eate and manage your own assistants and skills.*
-- **Agent runtime** — *sable Excel (.xlsx/.xlsm/.csv)*
-- **MCP support** — *- **No CLI tools to install** — the agent engine is built in - **No complex setup** — paste any API key to get started - **Full agent capabilities**…*
-
-**Getting it running**
-
-- Setup: 🟢 **Turnkey** (friction 2/100)
-- Out of the box: no
-- Non-programmer friendly: no
-- Quickest install: `brew install aionui`
-- Platforms mentioned: macOS, Windows, Linux, Web
-- Turnkey. install via Homebrew install, download a release binary; configure API key configuration, sign-in required; one-click setup
-
-**Facts**
-
-- Stars: **35,088** (+12.2/day over 5d)
-- Health score: **65/100**
-- Documentation score: **63/100**
-- License: Apache-2.0
-- Language: TypeScript
-- Last push: 2026-11-05
-- Works with: Claude Code, Codex, Gemini CLI, OpenCode, Cursor, Copilot
-
-#### [modu-ai/moai-adk](https://github.com/modu-ai/moai-adk)
-
-> MoAI ADK is an open-source development kit that runs one workflow (read → plan → run → verify → audit → sync) inside Claude Code through a single shared moai skill, with local cards (moai card) as the work ledger.
-
-**Core problems it solves**
-
-- **Parallel execution** — *ide Claude Code, and merges parallel sessions' work safely once — NeXT-Flow: Work in parallel.*
-- **Workspace isolation** — *. The problem is familiar: verification you cannot check, authors reviewing their own work, and parallel sessions colliding.*
-- **Model / provider routing**
-
-**Getting it running**
-
-- Setup: 🟢 **Turnkey** (friction 0/100)
-- Out of the box: **yes**
-- Non-programmer friendly: no
-- Quickest install: `curl -fsSL https://adk.mo.ai.kr/install.sh | sh`
-- Platforms mentioned: macOS, Windows, Linux
-- Turnkey. install via curl | sh installer, PowerShell irm | iex installer
-
-**Facts**
-
-- Stars: **1,285** (+0.6/day over 5d)
-- Health score: **60/100**
-- Documentation score: **65/100**
-- License: Apache-2.0
-- Language: Rust
-- Last push: 2026-12-28
-- Works with: Claude Code
-
-</details>
-
-## Sessions
-
-*Billing & metering*
-
-When several people share capacity, usage must be measured and charged accurately.
-
-| Tool | What it does | Setup | OOTB | Non-dev | Stars | Score |
-| --- | --- | --- | --- | :---: | --- | :---: |
-| 🏆 **[doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director)** | 🇺🇸 EN · 🇨🇳 简中 · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇫🇷 FR · 🇧🇷 PT-BR · 🇹🇷 TR · 🇮🇩 ID · 🇪🇸 ES · 🇪🇬 العربية | 🟢 Easy | — | ✅ | 15.6k 🚀 +339/d | **89** |
-| 🏆 **[PopostAI/popost](https://github.com/PopostAI/popost)** | Popost is a social content remake and creation Skill for 20+ AI agents, including Codex, Claude Code (CC), DSH, and WorkBuddy. | 🟢 Turnkey · OOTB | ✅ | ✅ | 13.5k 🚀 +510/d | **86** |
-| 🏆 **[patch-gg/pixelfx](https://github.com/patch-gg/pixelfx)** | 244 pixel art effects and animations, every one a small piece of code. Seeded everything. | 🟢 Turnkey · OOTB | ✅ | — | 14.6k 🚀 +107/d | **78** |
-| 🏆 **[nexu-io/opengame](https://github.com/nexu-io/opengame)** | Automated Gameplay Trailer (openmotion_game_trailer) — Records three real 5-second headless gameplay clips at 1280×720 (or 720×1280 for portrait games), composes an editable ~19-second titl… Headless Chromium Playtestin… | 🟢 Easy | — | — | 8.1k 🚀 +85/d | **78** |
-| ✅ **[Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api)** | AI API Gateway Platform for Subscription Quota Distribution Models: for TypeSafe accounts, public models are the keys of credentials.model_mapping (an empty mapping defaults to jev-latest, which /v1/models also returns… | 🟡 Some setup | — | — | 48.4k 🚀 +53/d | **72** |
-| 🔹 **[duriantaco/skylos](https://github.com/duriantaco/skylos)** | Go uses the bundled skylos-go engine (included in Linux, macOS 12+, and Windows wheels; elsewhere skylos doctor prints the build command). CLI Output Modes — formats, TUI, and exit codes | 🟡 Some setup | — | — | 1.1k 🚀 +22/d | **61** |
-| 🔹 **[xiaodou-official/xiaodou-open-platform](https://github.com/xiaodou-official/xiaodou-open-platform)** | 直接找：接口一览 ｜ 五分钟上手 ｜ 易支付协议兼容接入 ｜ 到账账号与收款分配 ｜ 微信支付开通与拉起 ｜ 文档目录 ｜ 常见问题 | 🟢 Easy | — | — | 740 | **54** |
-| 🔹 **[marcusquinn/aidevops](https://github.com/marcusquinn/aidevops)** | aidevops.sh is a free, open-source AI DevOps framework and multi-harness operating layer — shipping a native OpenCode plugin alongside first-class integrations for Google Antigravity, Claude Code, Codex CLI, Grok Build… | 🟡 Some setup | — | — | 492 | **54** |
-| 🔹 **[ivnvxd/mcp-server-odoo](https://github.com/ivnvxd/mcp-server-odoo)** | An MCP server that enables AI assistants like Claude to interact with Odoo ERP systems. | 🟡 Some setup | — | — | 428 | **51** |
-| 🔹 **[grapeot/context-infrastructure](https://github.com/grapeot/context-infrastructure)** | 这是一个运行了一年的 context infrastructure 系统的完整结构。主要价值是作为 reference implementation，让你看到系统长什么样、数据如何流动、记忆如何积累。 | 🟡 Some setup | — | — | 924 | **50** |
-| 🔹 **[intuit/quickbooks-online-mcp-server](https://github.com/intuit/quickbooks-online-mcp-server)** | A comprehensive Model Context Protocol (MCP) server for QuickBooks Online OAuth 2.0 Authentication - Secure token-based authentication | 🔴 Involved | — | — | 484 | **48** |
-
-**Also does this:** [farion1231/cc-switch](https://github.com/farion1231/cc-switch), [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness), [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX), [openbot-hub/openbot](https://github.com/openbot-hub/openbot), [future-agi/future-agi](https://github.com/future-agi/future-agi), [future-agi/omega](https://github.com/future-agi/omega), [wangzan101/Mika](https://github.com/wangzan101/Mika), [decolua/9router](https://github.com/decolua/9router), [qixing-jk/all-api-hub](https://github.com/qixing-jk/all-api-hub), [HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter), [kriasoft/react-starter-kit](https://github.com/kriasoft/react-starter-kit), [Licoy/Quosparr](https://github.com/Licoy/Quosparr) *(+2 more)*
-
-<details>
-<summary><b>Why these tools — 5 detailed breakdowns</b></summary>
-
-#### [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director)
-
-> 🇺🇸 EN · 🇨🇳 简中 · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇫🇷 FR · 🇧🇷 PT-BR · 🇹🇷 TR · 🇮🇩 ID · 🇪🇸 ES · 🇪🇬 العربية
-
-**Core problems it solves**
-
-- **Model / provider routing**
-- **Billing & metering** — *hinese AI models—generate animated and stick-figure clips with Seedance (from $0.028/s at 480p) or MiniMax H3, plus DeepSeek, GLM, Kimi, and Qwen.*
-- **MCP support** — *with no monthly subscription required — starting at $5 for 1,000,000 credits .*
-- **Self-hostable** — *with reusable assets; precise timeline pacing, layout control, and easy local fine-tuning.*
-- **GUI / desktop app**
-- **Cross-agent support** — *Mentions Claude Code, Codex, Cursor*
-
-**Getting it running**
-
-- Setup: 🟢 **Easy** (friction 29/100)
-- Out of the box: no
-- Non-programmer friendly: **yes**
-- Platforms mentioned: Linux, Web
-- Easy. configure environment variables; GUI application
-
-**Facts**
-
-- Stars: **15,568** (+338.6/day over 5d)
-- Health score: **89/100**
-- Documentation score: **73/100**
-- License: MIT
-- Language: Python
-- Last push: 2026-12-30
-- Works with: Claude Code, Codex, Cursor
-
-#### [PopostAI/popost](https://github.com/PopostAI/popost)
-
-> Popost is a social content remake and creation Skill for 20+ AI agents, including Codex, Claude Code (CC), DSH, and WorkBuddy.
-
-**Core problems it solves**
-
-- **Automatic failover** — *I agents, including Codex, Claude Code (CC), DSH, and WorkBuddy.*
-- **Model / provider routing** — *written permission from CLIPCAT AI LTD.*
-- **Billing & metering**
-- **Skills & plugins** — *WorkBuddy, DSH, Gemini CLI, Cursor, OpenCode, Qwen Code, Kimi Code, Copilot CLI, Kiro, Trae, Qoder, Antigravity, Hermes and more.*
-- **Self-hostable**
-- **Cross-agent support** — *Mentions Claude Code, Codex, Copilot, Cursor*
-
-**Getting it running**
-
-- Setup: 🟢 **Turnkey** (friction 15/100)
-- Out of the box: **yes**
-- Non-programmer friendly: **yes**
-- Quickest install: `npm install -g popost && popost install — help me install Popost and remake viral content.`
-- Platforms mentioned: Linux, Web
-- Turnkey. install via global npm install, native installer / package; needs npm install/build; configure API key configuration; one-click setup
-
-**Facts**
-
-- Stars: **13,495** (+509.6/day over 5d)
-- Health score: **86/100**
-- Documentation score: **45/100**
-- License: NOASSERTION
-- Language: TypeScript
-- Last push: 2026-12-30
-- Works with: Claude Code, Codex, Gemini CLI, OpenCode, Cursor, Copilot
-
-#### [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx)
-
-> 244 pixel art effects and animations, every one a small piece of code.
-
-**Core problems it solves**
-
-- **Billing & metering** — *iming is plain data: read slash.act, or meta.pixelfx.act in a sprite sheet's*
-- **Skills & plugins** — *e) gives you each part drawn on its own.*
-- **Agent runtime**
-
-**Getting it running**
-
-- Setup: 🟢 **Turnkey** (friction 16/100)
-- Out of the box: **yes**
-- Non-programmer friendly: no
-- Quickest install: `npm i -g @patchgg/cli      # or: curl -fsSL https://patch.gg/install.sh | sh`
-- Platforms mentioned: Windows, Web
-- Turnkey. install via curl | sh installer
-
-**Facts**
-
-- Stars: **14,593** (+106.6/day over 5d)
-- Health score: **78/100**
-- Documentation score: **42/100**
-- License: MIT
-- Language: JavaScript
-- Last push: 2026-11-13
-- Works with: Claude Code
 
 #### [nexu-io/opengame](https://github.com/nexu-io/opengame)
 
@@ -1766,13 +1729,70 @@ When several people share capacity, usage must be measured and charged accuratel
 
 **Facts**
 
-- Stars: **8,135** (+84.6/day over 5d)
-- Health score: **78/100**
+- Stars: **8,245** (+94.0/day over 5d)
+- Health score: **80/100**
 - Documentation score: **64/100**
 - License: Apache-2.0
 - Language: TypeScript
-- Last push: 2026-12-30
+- Last push: 2026-12-31
 - Works with: Claude Code, Codex, Gemini CLI, Cursor, Crush, Droid
+
+#### [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx)
+
+> 244 pixel art effects and animations, every one a small piece of code.
+
+**Core problems it solves**
+
+- **Billing & metering** — *iming is plain data: read slash.act, or meta.pixelfx.act in a sprite sheet's*
+- **Skills & plugins** — *e) gives you each part drawn on its own.*
+- **Agent runtime**
+
+**Getting it running**
+
+- Setup: 🟢 **Turnkey** (friction 16/100)
+- Out of the box: **yes**
+- Non-programmer friendly: no
+- Quickest install: `npm i -g @patchgg/cli      # or: curl -fsSL https://patch.gg/install.sh | sh`
+- Platforms mentioned: Windows, Web
+- Turnkey. install via curl | sh installer
+
+**Facts**
+
+- Stars: **14,680** (+102.0/day over 5d)
+- Health score: **78/100**
+- Documentation score: **42/100**
+- License: MIT
+- Language: JavaScript
+- Last push: 2026-11-13
+- Works with: Claude Code
+
+#### [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)
+
+> Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost.
+
+**Core problems it solves**
+
+- **Billing & metering** — *Build from source and run the invoice example From the 4.5 checkout, with Rust 1.101+ and a native linker installed, run the following commands.*
+- **Agent runtime**
+- **MCP support** — *vidence is inconclusive, Fast Anything can finish without a winner.*
+
+**Getting it running**
+
+- Setup: 🟡 **Some setup** (friction 39/100)
+- Out of the box: no
+- Non-programmer friendly: no
+- Quickest install: `npm install --global @el4cteo/fast-anything`
+- Platforms mentioned: Windows, Linux
+- Some setup. needs npm install/build
+
+**Facts**
+
+- Stars: **8,735** (+86.4/day over 5d)
+- Health score: **74/100**
+- Documentation score: **46/100**
+- License: Apache-2.0
+- Language: Rust
+- Last push: 2026-12-30
 
 #### [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api)
 
@@ -1800,189 +1820,14 @@ When several people share capacity, usage must be measured and charged accuratel
 
 **Facts**
 
-- Stars: **48,396** (+52.6/day over 5d)
+- Stars: **48,439** (+52.8/day over 5d)
 - Health score: **72/100**
 - Documentation score: **61/100**
 - License: LGPL-3.0
 - Language: Go
-- Last push: 2026-12-30
+- Last push: 2026-12-31
 - Works with: Claude Code, Codex, OpenCode
 - *Why it is seeded: Turn upstream AI subscriptions into a metered, rate-limited, billable relay.*
-
-</details>
-
-## Model Routing
-
-*Model / provider routing*
-
-You want one agent to run on a different model or provider than its default.
-
-| Tool | What it does | Setup | OOTB | Non-dev | Stars | Score |
-| --- | --- | --- | --- | :---: | --- | :---: |
-| 🏆 **[nexu-io/open-design](https://github.com/nexu-io/open-design)** | OpenDesign is the 1st collaborative AI design agent workspace. 🤖 Agent-native, model-agnostic. | 🟢 Easy | — | — | 114.1k 🚀 +121/d | **95** |
-| 🏆 **[lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)** | You need Node 20+, ffmpeg 7+ and Python 3.11+ (or uv); the agent installs the rest. 2026-11-12 · 33 new styles: 99 now, in 15 categories sorted by what the picture looks like, and the gallery in English and Chinese, wit… | 🟡 Some setup | — | ✅ | 34.6k 🚀 +278/d | **82** |
-| 🔹 **[Ryze-AI-Adgent/open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills)** | These SEO skills work with matching Search Console exports without Ryze. | 🟡 Some setup | — | — | 13.2k 🚀 +13/d | **57** |
-| 🔹 **[oracle/mcp](https://github.com/oracle/mcp)** | Repository containing reference implementations of MCP (Model Context Protocol) servers for managing and interacting with Oracle products. | 🟢 Easy | — | — | 500 | **54** |
-| 🔹 **[zhnt/loushang](https://github.com/zhnt/loushang)** | Loushang is a method-native AI work system for running complex work from intent to verified delivery. | 🟡 Some setup | — | — | 2.1k | **53** |
-| 🔹 **[ruvnet/metaharness](https://github.com/ruvnet/metaharness)** | Run an experimental ARC-AGI-3 harness from the ChatGPT UI. Bounded contrastive harness development: @metaharness/darwin/contrastive adds scoped proposals, actual probes, selective composition and metered experiment memo… | 🟡 Some setup | — | — | 798 | **53** |
-| 👀 **[linxidnju/OpenTag](https://github.com/linxidnju/OpenTag)** | Tag local AI agents into Slack threads, with local execution, visible progress, approvals, audit trails, and pluggable agent runtimes. | 🟡 Some setup | — | — | 449 | **41** |
-
-**Also does this:** [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor), [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [future-agi/future-agi](https://github.com/future-agi/future-agi), [getpaseo/paseo](https://github.com/getpaseo/paseo), [nexu-io/opengame](https://github.com/nexu-io/opengame), [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools), [Minglink/dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5), [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory), [huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain), [keli-wen/cospan](https://github.com/keli-wen/cospan), [AIDotNet/Octopus](https://github.com/AIDotNet/Octopus), [Nexting-ai/nexting](https://github.com/Nexting-ai/nexting) *(+9 more)*
-
-<details>
-<summary><b>Why these tools — 5 detailed breakdowns</b></summary>
-
-#### [nexu-io/open-design](https://github.com/nexu-io/open-design)
-
-> OpenDesign is the 1st collaborative AI design agent workspace.
-
-**Core problems it solves**
-
-- **Mobile access** — *read your DESIGN.md and render in a sandboxed iframe.*
-- **Model / provider routing** — ***No CLI installed?** The BYOK proxy at POST /api/proxy/{anthropic,openai,azure,google,ollama,senseaudio}/stream gives you the same loop (no process…*
-- **API gateway / proxy** — *udio}/stream gives you the same loop (no process spawn) — paste baseUrl + apiKey + model, with presets for OpenAI, Atlas Cloud, Anthropic, Azure Open…*
-- **Quota sharing / splitting**
-- **Session persistence** — *e runtime adapters** for agents that OD launches directly.*
-- **Skills & plugins** — *euse it for your next release, campaign, or update.*
-- **Agent runtime** — *the generated project, then reuse it for your next release, campaign, or update.*
-- **MCP support** — *next release, campaign, or update.*
-
-**Getting it running**
-
-- Setup: 🟢 **Easy** (friction 29/100)
-- Out of the box: no
-- Non-programmer friendly: no
-- Quickest install: `curl -fsSL https://open-design.ai/install.sh | sh -s <agent>`
-- Platforms mentioned: macOS, Windows, Linux, iOS, Web
-- Easy. install via npx one-liner, curl | sh installer; needs docker compose up, git clone (build from source); configure database dependency, database migration; one-click setup
-
-**Facts**
-
-- Stars: **114,096** (+121.0/day over 5d)
-- Health score: **95/100**
-- Documentation score: **92/100**
-- License: Apache-2.0
-- Language: TypeScript
-- Last push: 2026-12-30
-- Works with: Claude Code, Codex, OpenCode, Cursor, Copilot, Cline / Roo
-
-#### [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)
-
-> 99 film styles for your coding agent.
-
-**Core problems it solves**
-
-- **Model / provider routing** — *e Opus 5.5, apart from two styles contributed from outside: Memphis Diorama by @EianLu and Crayon World 3D by @2nd1st.*
-- **Agent runtime**
-- **GUI / desktop app**
-- **Cross-agent support** — *Mentions Claude Code, Codex*
-
-**Getting it running**
-
-- Setup: 🟡 **Some setup** (friction 44/100)
-- Out of the box: no
-- Non-programmer friendly: **yes**
-- Platforms mentioned: macOS, Linux
-- Some setup. needs git clone (build from source); GUI application
-
-**Facts**
-
-- Stars: **34,578** (+278.2/day over 5d)
-- Health score: **82/100**
-- Documentation score: **58/100**
-- License: NOASSERTION
-- Language: JavaScript
-- Last push: 2026-11-26
-- Works with: Claude Code, Codex
-
-#### [Ryze-AI-Adgent/open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills)
-
-> These SEO skills work with matching Search Console exports without Ryze.
-
-**Core problems it solves**
-
-- **Model / provider routing**
-- **Skills & plugins** — *Ryze AI - Open SEO MCP Skills: MIT-licensed SEO and GEO skills for Claude with hosted MCP*
-- **MCP support** — *Ryze AI - Open SEO MCP Skills: MIT-licensed SEO and GEO skills for Claude with hosted MCP*
-- **Security & isolation**
-- **Cross-agent support** — *Mentions Claude Code, Cursor*
-
-**Getting it running**
-
-- Setup: 🟡 **Some setup** (friction 50/100)
-- Out of the box: no
-- Non-programmer friendly: no
-- Platforms mentioned: Linux
-- Some setup. needs git clone (build from source); configure sign-in required; one-click setup
-
-**Facts**
-
-- Stars: **13,218** (+13.0/day over 5d)
-- Health score: **57/100**
-- Documentation score: **42/100**
-- License: MIT
-- Language: Shell
-- Last push: 2026-12-03
-- Works with: Claude Code, Cursor
-
-#### [oracle/mcp](https://github.com/oracle/mcp)
-
-> Repository containing reference implementations of MCP (Model Context Protocol) servers for managing and interacting with Oracle products.
-
-**Core problems it solves**
-
-- **Multi-agent orchestration**
-- **Model / provider routing** — *CLI-backed option when you specifically need OCI CLI commands:*
-- **Agent runtime** — *phost configuration json file that you made above*
-- **MCP support** — *# Oracle MCP Server Repository*
-- **Security & isolation**
-- **Cross-agent support** — *Mentions Cline, Cursor*
-
-**Getting it running**
-
-- Setup: 🟢 **Easy** (friction 28/100)
-- Out of the box: no
-- Non-programmer friendly: no
-- Quickest install: `uvx oracle.oci-cloud-mcp-server@latest`
-- Platforms mentioned: macOS, Windows, Linux
-- Easy. install via npx one-liner, uvx one-liner; configure API key configuration, config file
-
-**Facts**
-
-- Stars: **500** (+0.6/day over 5d)
-- Health score: **54/100**
-- Documentation score: **61/100**
-- License: UPL-1.0
-- Language: Python
-- Last push: 2026-12-23
-- Works with: Cursor, Cline / Roo
-
-#### [zhnt/loushang](https://github.com/zhnt/loushang)
-
-> Loushang is a method-native AI work system for running complex work from intent to verified delivery.
-
-**Core problems it solves**
-
-- **Model / provider routing**
-- **Session persistence** — *g is a method-native AI work system for running complex work from intent to verified delivery.*
-
-**Getting it running**
-
-- Setup: 🟡 **Some setup** (friction 46/100)
-- Out of the box: no
-- Non-programmer friendly: no
-- Platforms mentioned: Linux, Web
-- Some setup. install via pip install; needs git clone (build from source), make build; configure API key configuration, OAuth login flow
-
-**Facts**
-
-- Stars: **2,116** (+0.6/day over 5d)
-- Health score: **53/100**
-- Documentation score: **47/100**
-- License: Apache-2.0
-- Language: Python
-- Last push: 2026-12-30
-- Works with: Codex
 
 </details>
 
@@ -1994,18 +1839,53 @@ You want to know where tokens and money actually went.
 
 | Tool | What it does | Setup | OOTB | Non-dev | Stars | Score |
 | --- | --- | --- | --- | :---: | --- | :---: |
-| 🏆 **[doorlessai/explainer-video](https://github.com/doorlessai/explainer-video)** | 🇺🇸 EN · 🇨🇳 简中 · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇫🇷 FR · 🇧🇷 PT-BR · 🇹🇷 TR · 🇮🇩 ID · 🇪🇸 ES | 🟡 Some setup | — | — | 7.9k 🚀 +310/d | **82** |
-| ✅ **[phuryn/pm-skills](https://github.com/phuryn/pm-skills)** | monetization-strategy — Brainstorm 3–5 monetization strategies with validation experiments market-segments — Identify 3–5 customer segments with demographics, JTBD, and product fit | 🟢 Easy | — | — | 29.1k 🚀 +31/d | **64** |
-| 🔹 **[riponcm/projectmem](https://github.com/riponcm/projectmem)** | hand-edited files no longer break your memory, and pjm brief is faster. Small at session start: about 3,700 to 7,600 tokens, measured on nine real | 🟢 Turnkey · OOTB | ✅ | ✅ | 913 | **60** |
+| 🏆 **[farion1231/cc-switch](https://github.com/farion1231/cc-switch)** | Switch API providers in one click and manage MCP, Skills, and Prompts in one place — no more hand-editing JSON / TOML / YAML config files. | 🟢 Easy | — | — | 165.5k 🚀 +261/d | **94** |
+| 🏆 **[doorlessai/explainer-video](https://github.com/doorlessai/explainer-video)** | 🇺🇸 EN · 🇨🇳 简中 · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇫🇷 FR · 🇧🇷 PT-BR · 🇹🇷 TR · 🇮🇩 ID · 🇪🇸 ES | 🟡 Some setup | — | — | 8.1k 🚀 +314/d | **82** |
+| ✅ **[phuryn/pm-skills](https://github.com/phuryn/pm-skills)** | monetization-strategy — Brainstorm 3–5 monetization strategies with validation experiments market-segments — Identify 3–5 customer segments with demographics, JTBD, and product fit | 🟢 Easy | — | — | 29.1k 🚀 +34/d | **65** |
+| 🔹 **[riponcm/projectmem](https://github.com/riponcm/projectmem)** | please update, then run pjm init --agent <client> once for each AI client. Small at session start: about 3,700 to 7,600 tokens, measured on nine real | 🟢 Turnkey | — | — | 913 | **59** |
 | 🔹 **[mcpware/cross-code-organizer](https://github.com/mcpware/cross-code-organizer)** | English \| 简体中文 \| 繁體中文 \| 廣東話 \| 日本語 \| 한국어 \| Español \| Bahasa Indonesia \| Italiano \| Português \| Türkçe \| Tiếng Việt \| ไทย | 🟢 Turnkey | — | — | 400 | **55** |
 | 🔹 **[crshdn/mission-control](https://github.com/crshdn/mission-control)** | Research → Ideation → Swipe → Build → Test → Review → Pull Request — fully automated. | 🔴 Involved | — | — | 2.2k | **53** |
-| 🔹 **[elara-labs/code-context-engine](https://github.com/elara-labs/code-context-engine)** | Compress: Chunks are truncated to signatures + docstrings (or LLM-summarized if Ollama is running). | 🟡 Some setup | — | — | 476 | **47** |
-| 👀 **[EliaAlberti/cpr-compress-preserve-resume](https://github.com/EliaAlberti/cpr-compress-preserve-resume)** | Three skills and two hooks that save, search, and restore your conversation context, so you can pick up exactly where you left off. | 🔴 Involved | — | — | 534 | **39** |
+| 🔹 **[elara-labs/code-context-engine](https://github.com/elara-labs/code-context-engine)** | Compress: Chunks are truncated to signatures + docstrings (or LLM-summarized if Ollama is running). | 🟡 Some setup | — | — | 475 | **47** |
 
-**Also does this:** [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute), [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx), [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice), [VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills), [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api), [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools), [decolua/9router](https://github.com/decolua/9router), [leepokai/Codync](https://github.com/leepokai/Codync), [duriantaco/skylos](https://github.com/duriantaco/skylos), [qixing-jk/all-api-hub](https://github.com/qixing-jk/all-api-hub), [h0x91b/dev-3.0](https://github.com/h0x91b/dev-3.0), [cita-777/metapi](https://github.com/cita-777/metapi) *(+6 more)*
+**Also does this:** [NanmiCoder/cc-haha](https://github.com/NanmiCoder/cc-haha), [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop), [HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter), [h0x91b/dev-3.0](https://github.com/h0x91b/dev-3.0), [labsai/EDDI](https://github.com/labsai/EDDI), [uwuclxdy/clauth](https://github.com/uwuclxdy/clauth)
 
 <details>
 <summary><b>Why these tools — 5 detailed breakdowns</b></summary>
+
+#### [farion1231/cc-switch](https://github.com/farion1231/cc-switch)
+
+> Switch API providers in one click and manage MCP, Skills, and Prompts in one place — no more hand-editing JSON / TOML / YAML config files.
+
+**Core problems it solves**
+
+- **Multi-account switching** — *- **Accounts (Beta)** — Sign in to multiple accounts across Claude, GitHub Copilot, ChatGPT, xAI (Grok), Kimi Code, Antigravity, WorkBuddy, WorkBuddy…*
+- **Automatic failover** — *ools and Claude Desktop, so nothing you had configured is lost.*
+- **Parallel execution**
+- **Model / provider routing** — *- **Third-party providers for Claude Desktop** — Connect directly to Anthropic-compatible endpoints; for non-Claude models, choose "Model Mapping" to…*
+- **Multi-provider aggregation** — *### The All-in-One Manager for Claude Code, Claude Desktop, Codex, Gemini CLI, Grok Build, OpenCode, OpenClaw, Hermes Agent, Pi, MiniMax Code, Kimi C…*
+- **API gateway / proxy** — *and it reconnects the next time CC Switch starts.*
+- **Billing & metering** — *ch turn did, which files changed, and which step failed, all at a glance*
+- **Usage analytics** — *can also be enabled or disabled all at once per tool; providers, MCP servers, and prompts are edited full-page in the content area, and you're warned…*
+
+**Getting it running**
+
+- Setup: 🟢 **Easy** (friction 23/100)
+- Out of the box: no
+- Non-programmer friendly: no
+- Quickest install: `brew install --cask cc-switch`
+- Platforms mentioned: macOS, Windows, Linux, Web
+- Easy. install via Homebrew install, native installer / package; configure environment variables, config file; one-click setup
+
+**Facts**
+
+- Stars: **165,474** (+261.4/day over 5d)
+- Health score: **94/100**
+- Documentation score: **78/100**
+- License: MIT
+- Language: Rust
+- Last push: 2026-12-31
+- Works with: Claude Code, Codex, Gemini CLI, OpenCode, Copilot
+- *Why it is seeded: The incumbent all-in-one provider/account switcher for Claude Code, Codex and friends.*
 
 #### [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video)
 
@@ -2030,12 +1910,12 @@ You want to know where tokens and money actually went.
 
 **Facts**
 
-- Stars: **7,856** (+310.4/day over 5d)
+- Stars: **8,148** (+314.0/day over 5d)
 - Health score: **82/100**
 - Documentation score: **56/100**
 - License: MIT
 - Language: HTML
-- Last push: 2026-12-29
+- Last push: 2026-12-31
 - Works with: Claude Code, Codex, Cursor, Droid
 
 #### [phuryn/pm-skills](https://github.com/phuryn/pm-skills)
@@ -2059,8 +1939,8 @@ You want to know where tokens and money actually went.
 
 **Facts**
 
-- Stars: **29,122** (+31.2/day over 5d)
-- Health score: **64/100**
+- Stars: **29,146** (+33.8/day over 5d)
+- Health score: **65/100**
 - Documentation score: **53/100**
 - License: MIT
 - Last push: 2026-11-08
@@ -2068,10 +1948,11 @@ You want to know where tokens and money actually went.
 
 #### [riponcm/projectmem](https://github.com/riponcm/projectmem)
 
-> hand-edited files no longer break your memory, and pjm brief is faster.
+> please update, then run pjm init --agent <client> once for each AI client.
 
 **Core problems it solves**
 
+- **Model / provider routing**
 - **Usage analytics** — *ooks, or the edit hook for an agent*
 - **Memory & context** — *es the Memory-as-Governance framing, memory that acts on the*
 - **Agent runtime** — *projectmem: memory for AI coding agents*
@@ -2081,21 +1962,21 @@ You want to know where tokens and money actually went.
 
 **Getting it running**
 
-- Setup: 🟢 **Turnkey** (friction 8/100)
-- Out of the box: **yes**
-- Non-programmer friendly: **yes**
+- Setup: 🟢 **Turnkey** (friction 7/100)
+- Out of the box: no
+- Non-programmer friendly: no
 - Quickest install: `pipx install projectmem          # or: pip install projectmem`
 - Platforms mentioned: macOS, Windows, Linux
-- Turnkey. install via pip install; configure config.json/yaml/toml; one-click setup
+- Turnkey. install via pip install; configure config.json/yaml/toml, database dependency; no-code positioning
 
 **Facts**
 
-- Stars: **913** (+1.4/day over 5d)
-- Health score: **60/100**
+- Stars: **913** (+1.2/day over 5d)
+- Health score: **59/100**
 - Documentation score: **68/100**
 - License: MIT
 - Language: Python
-- Last push: 2026-12-25
+- Last push: 2026-12-30
 - Works with: Claude Code, Codex, Cursor
 
 #### [mcpware/cross-code-organizer](https://github.com/mcpware/cross-code-organizer)
@@ -2130,62 +2011,91 @@ You want to know where tokens and money actually went.
 - Last push: 2026-12-24
 - Works with: Claude Code, Codex, OpenCode, Cursor, Aider
 
-#### [crshdn/mission-control](https://github.com/crshdn/mission-control)
-
-> Research → Ideation → Swipe → Build → Test → Review → Pull Request — fully automated.
-
-**Core problems it solves**
-
-- **Multi-agent orchestration** — *nd ideation agents on what to look for, what matters, and what to ignore.*
-- **Parallel execution** — *il the model's context window was exhausted and the agent stalled.*
-- **Workspace isolation**
-- **Model / provider routing**
-- **Usage analytics** — *njected at dispatch as primary instructions*
-- **Memory & context** — *pend across all tasks for a product*
-- **Security & isolation** — *est external checks where GitHub supports it.*
-- **Self-hostable** — *no trackers, no centralized data collection*
-
-**Getting it running**
-
-- Setup: 🔴 **Involved** (friction 67/100)
-- Out of the box: no
-- Non-programmer friendly: no
-- Quickest install: `npm install`
-- Platforms mentioned: Linux, Web
-- Involved setup. install via npx one-liner, global npm install; needs docker compose up, docker run; configure environment variables, API key configuration
-
-**Facts**
-
-- Stars: **2,169** (+0.0/day over 5d)
-- Health score: **53/100**
-- Documentation score: **73/100**
-- License: MIT
-- Language: TypeScript
-- Last push: 2026-12-01
-- Works with: Droid
-
 </details>
 
-## Failover
+## Model Routing
 
-*Automatic failover*
+*Model / provider routing*
 
-When one account or provider dies, work should continue on the next one instead of stopping.
+You want one agent to run on a different model or provider than its default.
 
 | Tool | What it does | Setup | OOTB | Non-dev | Stars | Score |
 | --- | --- | --- | --- | :---: | --- | :---: |
-| ✅ **[Oldcircle/geo-sleuth](https://github.com/Oldcircle/geo-sleuth)** | An agent skill that finds where a photo was taken — and shows its work. Checkpoints: the 171 sites that pass the horizon test should include intercity bridge segments near the answer; the skyline fit covers 14,372 camer… | 🟢 Turnkey | — | — | 9.2k 🚀 +45/d | **73** |
-| ✅ **[google/artemis](https://github.com/google/artemis)** | Cross-App Automation: Executes testing workflows and everyday tasks on Android from natural language instructions. | 🟡 Some setup | — | — | 19.9k 🚀 +70/d | **70** |
-| 🔹 **[breferrari/obsidian-mind](https://github.com/breferrari/obsidian-mind)** | Each hook is approved. Codex stores each approval as a trusted_hash under [hooks.state]. Approving them in an interactive codex session is expected to write these (inferred: the #345 check… Subagents get sharper context… | 🟡 Some setup | — | — | 5.6k | **59** |
-| 🔹 **[1llu50ry/Decompile](https://github.com/1llu50ry/Decompile)** | the decompile server + CLI (16 platform bundles, SHA-256 verified) and agent registration (setup -i, 42 agents); "BM25 search 'battleye shellcode detection'." → bm25_search ranks 4,230 docs by BM25 relevance | 🟢 Easy | — | — | 677 | **57** |
+| 🏆 **[PopostAI/popost](https://github.com/PopostAI/popost)** | Popost is a social content remake and creation Skill for 20+ AI agents, including Codex, Claude Code (CC), DSH, and WorkBuddy. | 🟢 Turnkey · OOTB | ✅ | ✅ | 13.9k 🚀 +494/d | **86** |
+| 🏆 **[lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)** | You need Node 20+, ffmpeg 7+ and Python 3.11+ (or uv); the agent installs the rest. 2026-11-12 · 33 new styles: 99 now, in 15 categories sorted by what the picture looks like, and the gallery in English and Chinese, wit… | 🟡 Some setup | — | ✅ | 34.8k 🚀 +278/d | **82** |
+| ✅ **[Oldcircle/geo-sleuth](https://github.com/Oldcircle/geo-sleuth)** | An agent skill that finds where a photo was taken — and shows its work. Checkpoints: the 171 sites that pass the horizon test should include intercity bridge segments near the answer; the skyline fit covers 14,372 camer… | 🟢 Turnkey | — | — | 9.3k 🚀 +54/d | **75** |
+| 🔹 **[Ryze-AI-Adgent/open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills)** | These SEO skills work with matching Search Console exports without Ryze. | 🟡 Some setup | — | — | 13.2k 🚀 +14/d | **59** |
 | 🔹 **[t3dotgg/tstack](https://github.com/t3dotgg/tstack)** | The agent skills I use every day, cleaned up so anyone can use them. | 🟡 Some setup | — | — | 5.6k 🚀 +22/d | **54** |
-| 🔹 **[delorenj/mcp-server-trello](https://github.com/delorenj/mcp-server-trello)** | A Model Context Protocol (MCP) server that gives AI agents full access to your Trello boards — cards, lists, checklists, attachments, comments, custom fields, and workspaces — with built-in rate limiting, type safety, a… | 🟢 Easy | — | — | 448 | **51** |
+| 🔹 **[ruvnet/metaharness](https://github.com/ruvnet/metaharness)** | Run an experimental ARC-AGI-3 harness from the ChatGPT UI. Bounded contrastive harness development: @metaharness/darwin/contrastive adds scoped proposals, actual probes, selective composition and metered experiment memo… | 🟡 Some setup | — | — | 800 | **53** |
+| 🔹 **[oracle/mcp](https://github.com/oracle/mcp)** | Repository containing reference implementations of MCP (Model Context Protocol) servers for managing and interacting with Oracle products. | 🟢 Easy | — | — | 500 | **52** |
 | 👀 **[tamaratran/fast-jev-compaction](https://github.com/tamaratran/fast-jev-compaction)** | Claude Code plugin that replaces the compaction summary with Jev decisions: every tool call and result is scored in one fast request, stale ones are dropped or truncated, everything kept stays verbatim. | 🟡 Some setup | — | — | 8.1k | **44** |
+| 👀 **[appautomaton/latex-arxiv-SKILL](https://github.com/appautomaton/latex-arxiv-SKILL)** | arXiv Review Paper Harness is an agentic harness for writing machine-learning and AI review papers in LaTeX. | 🟢 Easy | — | — | 512 | **41** |
 
-**Also does this:** [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute), [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX), [PopostAI/popost](https://github.com/PopostAI/popost), [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy), [simplexai-labs/linger](https://github.com/simplexai-labs/linger), [wangzan101/Mika](https://github.com/wangzan101/Mika), [liguobao/ds-harness-remote](https://github.com/liguobao/ds-harness-remote), [Louis-CFM/coucou](https://github.com/Louis-CFM/coucou), [eugeniughelbur/obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain), [cloveric/tarobird](https://github.com/cloveric/tarobird), [Dodaios/Dodaios](https://github.com/Dodaios/Dodaios), [icodehq/icode-dive](https://github.com/icodehq/icode-dive) *(+8 more)*
+**Also does this:** [farion1231/cc-switch](https://github.com/farion1231/cc-switch), [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute), [affaan-m/ECC](https://github.com/affaan-m/ECC), [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall), [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor), [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX), [future-agi/future-agi](https://github.com/future-agi/future-agi), [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy), [future-agi/omega](https://github.com/future-agi/omega), [simplexai-labs/linger](https://github.com/simplexai-labs/linger), [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast), [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) *(+27 more)*
 
 <details>
 <summary><b>Why these tools — 5 detailed breakdowns</b></summary>
+
+#### [PopostAI/popost](https://github.com/PopostAI/popost)
+
+> Popost is a social content remake and creation Skill for 20+ AI agents, including Codex, Claude Code (CC), DSH, and WorkBuddy.
+
+**Core problems it solves**
+
+- **Automatic failover** — *I agents, including Codex, Claude Code (CC), DSH, and WorkBuddy.*
+- **Model / provider routing** — *written permission from CLIPCAT AI LTD.*
+- **Billing & metering**
+- **Skills & plugins** — *WorkBuddy, DSH, Gemini CLI, Cursor, OpenCode, Qwen Code, Kimi Code, Copilot CLI, Kiro, Trae, Qoder, Antigravity, Hermes and more.*
+- **Self-hostable**
+- **Cross-agent support** — *Mentions Claude Code, Codex, Copilot, Cursor*
+
+**Getting it running**
+
+- Setup: 🟢 **Turnkey** (friction 15/100)
+- Out of the box: **yes**
+- Non-programmer friendly: **yes**
+- Quickest install: `npm install -g popost && popost install — help me install Popost and remake viral content.`
+- Platforms mentioned: Linux, Web
+- Turnkey. install via global npm install, native installer / package; needs npm install/build; configure API key configuration; one-click setup
+
+**Facts**
+
+- Stars: **13,906** (+494.0/day over 5d)
+- Health score: **86/100**
+- Documentation score: **40/100**
+- License: NOASSERTION
+- Language: TypeScript
+- Last push: 2026-12-31
+- Works with: Claude Code, Codex, Gemini CLI, OpenCode, Cursor, Copilot
+
+#### [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)
+
+> 99 film styles for your coding agent.
+
+**Core problems it solves**
+
+- **Model / provider routing** — *e Opus 5.5, apart from two styles contributed from outside: Memphis Diorama by @EianLu and Crayon World 3D by @2nd1st.*
+- **Agent runtime**
+- **GUI / desktop app**
+- **Cross-agent support** — *Mentions Claude Code, Codex*
+
+**Getting it running**
+
+- Setup: 🟡 **Some setup** (friction 44/100)
+- Out of the box: no
+- Non-programmer friendly: **yes**
+- Platforms mentioned: macOS, Linux
+- Some setup. needs git clone (build from source); GUI application
+
+**Facts**
+
+- Stars: **34,827** (+278.4/day over 5d)
+- Health score: **82/100**
+- Documentation score: **58/100**
+- License: NOASSERTION
+- Language: JavaScript
+- Last push: 2026-11-26
+- Works with: Claude Code, Codex
 
 #### [Oldcircle/geo-sleuth](https://github.com/Oldcircle/geo-sleuth)
 
@@ -2208,110 +2118,43 @@ When one account or provider dies, work should continue on the next one instead 
 
 **Facts**
 
-- Stars: **9,205** (+45.0/day over 5d)
-- Health score: **73/100**
+- Stars: **9,294** (+54.2/day over 5d)
+- Health score: **75/100**
 - Documentation score: **75/100**
 - License: MIT
 - Language: Python
 - Last push: 2026-12-02
 - Works with: Claude Code, Codex, Gemini CLI, OpenCode, Cursor, Copilot
 
-#### [google/artemis](https://github.com/google/artemis)
+#### [Ryze-AI-Adgent/open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills)
 
-> Cross-App Automation: Executes testing workflows and everyday tasks on Android from natural language instructions.
-
-**Core problems it solves**
-
-- **Automatic failover**
-- **Mobile access** — *standard Python library into existing automated testing frameworks (e.g., pytest) or CI/CD pipelines with strongly typed Pydantic structured outputs…*
-- **Multi-agent orchestration** — *or notes, no pre-execution safety net, no checkpoint verification or final report, and no ADB shell.*
-- **MCP support** — *Let AI assistants and test suites use real phones like a human.*
-- **Notifications**
-- **Cross-agent support** — *Mentions Claude Code, Cline, Codex, Cursor*
-
-**Getting it running**
-
-- Setup: 🟡 **Some setup** (friction 56/100)
-- Out of the box: no
-- Non-programmer friendly: no
-- Platforms mentioned: macOS, Windows, Linux, iOS, Android, Web
-- Some setup. needs git clone (build from source); configure config.json/yaml/toml, sign-in required; one-click setup
-
-**Facts**
-
-- Stars: **19,927** (+69.6/day over 5d)
-- Health score: **70/100**
-- Documentation score: **68/100**
-- License: Apache-2.0
-- Language: Python
-- Last push: 2026-10-01
-- Works with: Claude Code, Codex, Cursor, Cline / Roo
-
-#### [breferrari/obsidian-mind](https://github.com/breferrari/obsidian-mind)
-
-> 🌐 English | 日本語 | 中文 | 한국어
+> These SEO skills work with matching Search Console exports without Ryze.
 
 **Core problems it solves**
 
-- **Automatic failover** — *r goals (the ShardMind wizard does this for you).*
-- **Multi-agent orchestration** — */scripts/ and the commands in .claude/commands/ are agent-agnostic — pure Markdown, TypeScript, and shell with no SDK dependencies.*
-- **Memory & context**
-- **Skills & plugins** — *A custom skill in .claude/skills/qmd/ that teaches the agent to use QMD semantic search proactively — before reading files, before creating notes (to…*
-- **Agent runtime** — *erything still works — the agent falls back to grep and the Obsidian CLI, and the MCP server entry is skipped with a harmless warning.*
-- **MCP support** — *en the conversation touches a listed topic.*
-- **Cross-agent support** — *Mentions Claude Code, Codex, Copilot, Cursor*
+- **Model / provider routing**
+- **Skills & plugins** — *Ryze AI - Open SEO MCP Skills: MIT-licensed SEO and GEO skills for Claude with hosted MCP*
+- **MCP support** — *Ryze AI - Open SEO MCP Skills: MIT-licensed SEO and GEO skills for Claude with hosted MCP*
+- **Security & isolation**
+- **Cross-agent support** — *Mentions Claude Code, Cursor*
 
 **Getting it running**
 
-- Setup: 🟡 **Some setup** (friction 58/100)
+- Setup: 🟡 **Some setup** (friction 50/100)
 - Out of the box: no
 - Non-programmer friendly: no
-- Quickest install: `npm install -g shardmind`
-- Platforms mentioned: Windows, Linux, iOS, Web
-- Some setup. install via global npm install; needs git clone (build from source), npm install/build; configure config.json/yaml/toml, database dependency
+- Platforms mentioned: Linux
+- Some setup. needs git clone (build from source); configure sign-in required; one-click setup
 
 **Facts**
 
-- Stars: **5,638** (+0.8/day over 5d)
+- Stars: **13,232** (+13.8/day over 5d)
 - Health score: **59/100**
-- Documentation score: **81/100**
+- Documentation score: **42/100**
 - License: MIT
-- Language: TypeScript
-- Last push: 2026-12-22
-- Works with: Claude Code, Codex, Gemini CLI, Cursor, Copilot
-
-#### [1llu50ry/Decompile](https://github.com/1llu50ry/Decompile)
-
-> 230+ MCP tools · 60+ RE/debug backends · 9 host-side plugins · 6,000+ skills · 170+ agents · 160+ subagents · 190+ plugins · 3,000+ prompts · multi-agent mesh · native x86-64 + ARM64 emulators
-
-**Core problems it solves**
-
-- **Automatic failover**
-- **Multi-agent orchestration** — *hrough a shared mesh — DM, channels, task handoff, adversarial voting, shared KV knowledge-base, named locks for coordination.*
-- **Memory & context** — *dex/ChatGPT, Cursor, Copilot, Gemini CLI and custom bots share one workspace through MCP: register, DM + channel broadcast, task handoff with status…*
-- **Skills & plugins** — *are authorized to analyze.*
-- **MCP support** — *ler via gzipped source archives), + four feature waves: host plugin build systems, Frida bridge + dynamic analysis, ARM64 emulator + decompile cache…*
-- **GUI / desktop app** — *Supported backends: GhydraMCP, SuperghidraMCP (pyghidra-mcp, +gui), Ghidrathon MCP, ida-pro-mcp, Hex-Rays IDA MCP, Binary Ninja MCP, radare2 MCP, x64…*
-- **Cross-agent support** — *Mentions Claude Code, Cline, Codex, Copilot*
-
-**Getting it running**
-
-- Setup: 🟢 **Easy** (friction 23/100)
-- Out of the box: no
-- Non-programmer friendly: no
-- Quickest install: `curl -fsSL https://raw.githubusercontent.com/1llu50ry/Decompile/main/install.sh | sh`
-- Platforms mentioned: Windows, Linux, iOS, Android, Web
-- Easy. install via npx one-liner, curl | sh installer; needs docker compose up, git clone (build from source); configure database dependency, database migration; no-code positioning
-
-**Facts**
-
-- Stars: **677** (+0.8/day over 5d)
-- Health score: **57/100**
-- Documentation score: **73/100**
-- License: MIT
-- Language: TypeScript
-- Last push: 2026-12-23
-- Works with: Claude Code, Codex, Gemini CLI, Cursor, Copilot, Cline / Roo
+- Language: Shell
+- Last push: 2026-12-30
+- Works with: Claude Code, Cursor
 
 #### [t3dotgg/tstack](https://github.com/t3dotgg/tstack)
 
@@ -2333,7 +2176,7 @@ When one account or provider dies, work should continue on the next one instead 
 
 **Facts**
 
-- Stars: **5,559** (+22.4/day over 5d)
+- Stars: **5,584** (+21.8/day over 5d)
 - Health score: **54/100**
 - Documentation score: **25/100**
 - License: MIT
@@ -2343,175 +2186,178 @@ When one account or provider dies, work should continue on the next one instead 
 
 </details>
 
-## Desktop UI
+## Parallelism
 
-*GUI / desktop app*
+*Parallel execution*
 
-Terminal-only tools shut out people who do not live in a shell.
+Tasks run one at a time and you wait; parallelism cuts wall-clock time.
 
 | Tool | What it does | Setup | OOTB | Non-dev | Stars | Score |
 | --- | --- | --- | --- | :---: | --- | :---: |
-| 🏆 **[microsoft/FreeHand](https://github.com/microsoft/FreeHand)** | An agent harness that leaves the decisions to the model. | 🟢 Easy | — | ✅ | 15.3k 🚀 +143/d | **87** |
-| 🏆 **[l0ng-ai/openidea](https://github.com/l0ng-ai/openidea)** | The IDE you know, rebuilt in Rust. | 🟢 Turnkey · OOTB | ✅ | — | 18.1k 🚀 +189/d | **85** |
-| 🔹 **[haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan)** | Questions on the map go to your own account, through the Claude Code CLI or Codex, which can read your code but not change it. | 🟢 Easy | — | — | 8.8k 🚀 +18/d | **60** |
-| 🔹 **[XinaTian/MROffice](https://github.com/XinaTian/MROffice)** | MR Office is an AI office suite for real files: Word, Excel, PowerPoint and PDF, on the web and in a free desktop app, with an AI beside every document and live co-editing. | 🟢 Easy | — | ✅ | 4.5k | **56** |
-| 🔹 **[EschatiaLabs/reevesagents](https://github.com/EschatiaLabs/reevesagents)** | Run Claude Code, Codex, Kimi, OpenCode, Hermes and 22 other coding agents from each other from MCP. | 🟢 Easy | — | — | 417 | **55** |
+| 🏆 **[kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** | Behind it: Kajiyama, S. (2026). What Is Verification-Driven Coding? A Discipline for Not Trusting Generation. | 🟢 Easy | — | — | 19.5k 🚀 +152/d | **86** |
+| 🏆 **[deusyu/translate-book](https://github.com/deusyu/translate-book)** | translate-book is an open-source Agent Skill and CLI toolkit for translating entire books with AI. | 🟢 Turnkey · OOTB | ✅ | — | 3.1k 🚀 +88/d | **78** |
+| ✅ **[iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)** | 🎁 AionUi × Kimi Partnership : Free premium Kimi "Allegretto" plans ($39/mo · ¥199/mo value) for our contributors! | 🟢 Turnkey | — | — | 35.1k 🚀 +13/d | **66** |
+| 🔹 **[modu-ai/moai-adk](https://github.com/modu-ai/moai-adk)** | MoAI ADK is an open-source development kit that runs one workflow (read → plan → run → verify → audit → sync) inside Claude Code through a single shared moai skill, with local cards (moai card) as the work ledger. | 🟢 Turnkey · OOTB | ✅ | — | 1.3k | **60** |
+| 🔹 **[mark3labs/mcp-go](https://github.com/mark3labs/mcp-go)** | Complete*: MCP Go aims to provide a full implementation of the core MCP specification Simple: Build MCP servers with minimal boilerplate | 🟡 Some setup | — | — | 9.3k | **58** |
+| 🔹 **[fatwang2/search2ai](https://github.com/fatwang2/search2ai)** | A self-hosted search gateway for AI agents and AI clients. Client API compatibility: v0.3.1 includes the first SearXNG, Exa, Tavily, Search1API and Firecrawl single-page adapters. | 🔴 Involved | — | — | 1.3k | **53** |
+| 🔹 **[rsmdt/the-startup](https://github.com/rsmdt/the-startup)** | At startup — Only skill names and descriptions are loaded (~100 tokens each) One Implementation Loop — /implement runs the plan's tasks through a barriered code→eval retry loop on Claude Code's dynamic-workflow runtime | 🟢 Easy | — | — | 589 | **51** |
+| 🔹 **[automazeio/ccpm](https://github.com/automazeio/ccpm)** | 5–8 parallel tasks vs 1 previously 75% reduction in bug rates — due to detailed task breakdown before coding | 🔴 Involved | — | — | 8.5k | **50** |
+| 👀 **[hkcanan/katmer-code](https://github.com/hkcanan/katmer-code)** | Multi-provider AI chat inside Obsidian — Claude, Gemini, Codex, and Antigravity in one sidebar, with per-tab routing, inline diff editing, academic research skills, and MCP support. | 🟡 Some setup | — | — | 482 | **41** |
 
-**Also does this:** [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents), [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness), [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill), [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot), [simplexai-labs/linger](https://github.com/simplexai-labs/linger), [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer), [Louis-CFM/coucou](https://github.com/Louis-CFM/coucou), [slopus/happy](https://github.com/slopus/happy), [generalaction/emdash](https://github.com/generalaction/emdash), [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell), [vstorm-co/agenticos](https://github.com/vstorm-co/agenticos), [riponcm/projectmem](https://github.com/riponcm/projectmem) *(+23 more)*
+**Also does this:** [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent), [yetone/magpie](https://github.com/yetone/magpie), [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice), [liguobao/ds-harness-remote](https://github.com/liguobao/ds-harness-remote), [decolua/9router](https://github.com/decolua/9router), [qixing-jk/all-api-hub](https://github.com/qixing-jk/all-api-hub), [kriasoft/react-starter-kit](https://github.com/kriasoft/react-starter-kit), [Draculabo/AntigravityManager](https://github.com/Draculabo/AntigravityManager), [Nexting-ai/nexting](https://github.com/Nexting-ai/nexting), [Xpropel/Pi-Remote](https://github.com/Xpropel/Pi-Remote), [uwuclxdy/clauth](https://github.com/uwuclxdy/clauth), [Dataojitori/nocturne_memory](https://github.com/Dataojitori/nocturne_memory) *(+2 more)*
 
 <details>
 <summary><b>Why these tools — 5 detailed breakdowns</b></summary>
 
-#### [microsoft/FreeHand](https://github.com/microsoft/FreeHand)
+#### [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
 
-> An agent harness that leaves the decisions to the model.
-
-**Core problems it solves**
-
-- **Model / provider routing**
-- **Skills & plugins**
-- **MCP support** — *ner or VM: docs/container.md.*
-- **GUI / desktop app** — *and itself, see Development.*
-- **Cross-agent support** — *Mentions Claude Code, Codex, Copilot, Gemini CLI*
-
-**Getting it running**
-
-- Setup: 🟢 **Easy** (friction 33/100)
-- Out of the box: no
-- Non-programmer friendly: **yes**
-- Quickest install: `curl -LsSf https://raw.githubusercontent.com/microsoft/FreeHand/main/install.sh | sh`
-- Platforms mentioned: macOS, Windows, Linux, Web
-- Easy. install via pip install, curl | sh installer; needs git clone (build from source), npm install/build; configure environment variables, API key configuration; GUI application
-
-**Facts**
-
-- Stars: **15,317** (+142.8/day over 5d)
-- Health score: **87/100**
-- Documentation score: **65/100**
-- License: MIT
-- Language: Python
-- Last push: 2026-12-30
-- Works with: Claude Code, Codex, Gemini CLI, OpenCode, Copilot
-
-#### [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea)
-
-> The IDE you know, rebuilt in Rust.
+> You say what should change.
 
 **Core problems it solves**
 
-- **GUI / desktop app** — *https://github.com/user-attachments/assets/234dd54c-1255-4b3a-b35c-533d78d737c0 OpenIDEA brings the IntelliJ IDEA way of working — its keymap, its to…*
-
-**Getting it running**
-
-- Setup: 🟢 **Turnkey** (friction 15/100)
-- Out of the box: **yes**
-- Non-programmer friendly: no
-- Quickest install: `brew install --cask l0ng-ai/tap/openidea`
-- Platforms mentioned: macOS, Windows, Linux, iOS, Android
-- Turnkey. install via Homebrew install; configure database dependency; no-code positioning
-
-**Facts**
-
-- Stars: **18,087** (+189.4/day over 5d)
-- Health score: **85/100**
-- Documentation score: **37/100**
-- License: Apache-2.0
-- Language: TypeScript
-- Last push: 2026-12-30
-
-#### [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan)
-
-> See how your app actually fits together.
-
-**Core problems it solves**
-
-- **Memory & context** — *en frontend and backend (even across repos), and outside services A polished diagram in one of 10 types (architecture, sequence, ERD…) or a one-page…*
-- **GUI / desktop app** — *p, or ask for a new one to be traced.*
-- **Notifications** — *a step-by-step walkthrough.*
+- **Parallel execution**
+- **GUI / desktop app**
 - **Cross-agent support** — *Mentions Claude Code, Codex, Copilot, Cursor*
 
 **Getting it running**
 
-- Setup: 🟢 **Easy** (friction 27/100)
+- Setup: 🟢 **Easy** (friction 21/100)
 - Out of the box: no
 - Non-programmer friendly: no
-- Platforms mentioned: Linux, Web
-- Easy. configure sign-in required, database dependency; no-code positioning
+- Quickest install: `npx ffmpeg-skill setup`
+- Platforms mentioned: Windows, Web
+- Easy. install via npx one-liner; configure environment variables, server/reverse-proxy setup; GUI application
 
 **Facts**
 
-- Stars: **8,778** (+18.0/day over 5d)
-- Health score: **60/100**
-- Documentation score: **64/100**
-- License: MIT
-- Language: JavaScript
-- Last push: 2026-11-16
+- Stars: **19,535** (+152.2/day over 5d)
+- Health score: **86/100**
+- Documentation score: **52/100**
+- License: NOASSERTION
+- Language: Rust
+- Last push: 2026-12-31
 - Works with: Claude Code, Codex, Gemini CLI, OpenCode, Cursor, Copilot
 
-#### [XinaTian/MROffice](https://github.com/XinaTian/MROffice)
+#### [deusyu/translate-book](https://github.com/deusyu/translate-book)
 
-> MR Office is an AI office suite for real files: Word, Excel, PowerPoint and PDF, on the web and in a free desktop app, with an AI beside every document and live co-editing.
+> translate-book is an open-source Agent Skill and CLI toolkit for translating entire books with AI.
 
 **Core problems it solves**
 
-- **Memory & context** — *pace — ask about your files, notes and canvas and get answers that cite their sources; it drafts new documents, sheets and decks, and builds a small…*
-- **MCP support** — *preadsheets, presentations, PDF and code in the browser, and an AI that edits real Word, Excel and PowerPoint files with you.*
-- **Self-hostable** — *th 2.1 authorization server (PKCE, client ID metadata documents, dynamic registration): your app can sign people in with their MR Office account and…*
-- **GUI / desktop app** — *ository publishes the source code of its editors: the same editors MR Office runs, which you can build, run and embed on your own.*
-- **Cross-agent support** — *Mentions Codex, Copilot, Cursor*
+- **Multi-agent orchestration** — *anslation is ready, open the file ending in bilingual.html in journeytranslated/.*
+- **Parallel execution** — *lation is ready, open the file ending in bilingual.html in journeytranslated/.*
+- **Skills & plugins**
+- **Cross-agent support** — *Mentions Claude Code, Codex, Cursor*
 
 **Getting it running**
 
-- Setup: 🟢 **Easy** (friction 36/100)
-- Out of the box: no
-- Non-programmer friendly: **yes**
-- Quickest install: `npm install`
-- Platforms mentioned: Linux, Web
-- Easy. install via npx one-liner; needs npm install/build; configure config file, OAuth login flow; GUI application
+- Setup: 🟢 **Turnkey** (friction 16/100)
+- Out of the box: **yes**
+- Non-programmer friendly: no
+- Quickest install: `npx skills add deusyu/translate-book`
+- Platforms mentioned: macOS, Windows, Linux, Web
+- Turnkey. install via npx one-liner
 
 **Facts**
 
-- Stars: **4,531** (+1.2/day over 5d)
-- Health score: **56/100**
-- Documentation score: **44/100**
-- License: AGPL-3.0
-- Language: TypeScript
-- Last push: 2026-12-23
-- Works with: Codex, Cursor, Copilot
+- Stars: **3,071** (+87.8/day over 5d)
+- Health score: **78/100**
+- Documentation score: **60/100**
+- License: MIT
+- Language: Python
+- Last push: 2026-12-31
+- Works with: Claude Code, Codex, Cursor
 
-#### [EschatiaLabs/reevesagents](https://github.com/EschatiaLabs/reevesagents)
+#### [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)
 
-> Run Claude Code, Codex, Kimi, OpenCode, Hermes and 22 other coding agents from each other from MCP.
+> 🎁 AionUi × Kimi Partnership : Free premium Kimi "Allegretto" plans ($39/mo · ¥199/mo value) for our contributors!
 
 **Core problems it solves**
 
-- **Multi-agent orchestration** — *- reevesagents attach connects every installed host CLI, or one by its id: cc, codex, kimi, qwen, hermes, opencode, grok or agy.*
-- **Model / provider routing** — *te any session picker, inspect the current draft, then enter the task yourself or explicitly use reevesagents send "text" followed by reevesagents ke…*
-- **Session persistence** — *, one workspace Claude Code, Codex, Kimi, OpenCode, Hermes, Oh My Hermes, Gemini CLI, Antigravity CLI and 21 more start from one command.*
-- **Agent runtime** — *#1 Free and open source project to run AI from other AI*
-- **MCP support** — *#1 Free and open source project to run AI from other AI*
-- **Security & isolation**
-- **GUI / desktop app** — *#1 Free and open source project to run AI from other AI*
-- **Cross-agent support** — *Mentions Aider, Amp, Claude Code, Cline*
+- **Remote control** — *, docx, pdf, xlsx, mermaid, and more.*
+- **Multi-agent orchestration** — *tasks, and delegates to **Teammate** agents via a built-in Team MCP Server.*
+- **Parallel execution** — *results immediately without switching apps*
+- **Workspace isolation** — *AionUi coordinates the team*
+- **API gateway / proxy** — *tforms** — DeepSeek, MiniMax, Novita, OpenRouter, SiliconFlow, xAI, Ark (Volcengine), Poe*
+- **Skills & plugins** — *eate and manage your own assistants and skills.*
+- **Agent runtime** — *sable Excel (.xlsx/.xlsm/.csv)*
+- **MCP support** — *- **No CLI tools to install** — the agent engine is built in - **No complex setup** — paste any API key to get started - **Full agent capabilities**…*
 
 **Getting it running**
 
-- Setup: 🟢 **Easy** (friction 31/100)
+- Setup: 🟢 **Turnkey** (friction 2/100)
 - Out of the box: no
 - Non-programmer friendly: no
-- Quickest install: `pnpm add -g reevesagents`
+- Quickest install: `brew install aionui`
 - Platforms mentioned: macOS, Windows, Linux, Web
-- Easy. install via npx one-liner, Homebrew install; needs git clone (build from source), pnpm install/build; configure sign-in required
+- Turnkey. install via Homebrew install, download a release binary; configure API key configuration, sign-in required; one-click setup
 
 **Facts**
 
-- Stars: **417** (~1.7/day lifetime average)
-- Health score: **55/100**
-- Documentation score: **74/100**
+- Stars: **35,099** (+13.4/day over 5d)
+- Health score: **66/100**
+- Documentation score: **63/100**
 - License: Apache-2.0
 - Language: TypeScript
-- Last push: 2026-12-29
+- Last push: 2026-11-05
 - Works with: Claude Code, Codex, Gemini CLI, OpenCode, Cursor, Copilot
+
+#### [modu-ai/moai-adk](https://github.com/modu-ai/moai-adk)
+
+> MoAI ADK is an open-source development kit that runs one workflow (read → plan → run → verify → audit → sync) inside Claude Code through a single shared moai skill, with local cards (moai card) as the work ledger.
+
+**Core problems it solves**
+
+- **Parallel execution** — *ide Claude Code, and merges parallel sessions' work safely once — NeXT-Flow: Work in parallel.*
+- **Workspace isolation** — *. The problem is familiar: verification you cannot check, authors reviewing their own work, and parallel sessions colliding.*
+- **Model / provider routing**
+
+**Getting it running**
+
+- Setup: 🟢 **Turnkey** (friction 0/100)
+- Out of the box: **yes**
+- Non-programmer friendly: no
+- Quickest install: `curl -fsSL https://adk.mo.ai.kr/install.sh | sh`
+- Platforms mentioned: macOS, Windows, Linux
+- Turnkey. install via curl | sh installer, PowerShell irm | iex installer
+
+**Facts**
+
+- Stars: **1,285** (+0.4/day over 5d)
+- Health score: **60/100**
+- Documentation score: **65/100**
+- License: Apache-2.0
+- Language: Rust
+- Last push: 2026-12-28
+- Works with: Claude Code
+
+#### [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go)
+
+> Discuss the SDK on Discord
+
+**Core problems it solves**
+
+- **Quota & usage management** — *nously (without task parameter) or asynchronously (with task parameter):*
+- **Parallel execution** — *sends task status notifications on completion*
+- **MCP support** — *tation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.*
+- **Notifications** — *calls tool with task parameter*
+
+**Getting it running**
+
+- Setup: 🟡 **Some setup** (friction 48/100)
+- Out of the box: no
+- Non-programmer friendly: no
+- Platforms mentioned: Web
+- Some setup. configure OAuth login flow, database dependency
+
+**Facts**
+
+- Stars: **9,308** (+0.6/day over 5d)
+- Health score: **58/100**
+- Documentation score: **58/100**
+- License: MIT
+- Language: Go
+- Last push: 2026-12-31
 
 </details>
 
@@ -2523,49 +2369,50 @@ Many subscriptions and API keys are scattered; you want one endpoint for all of 
 
 | Tool | What it does | Setup | OOTB | Non-dev | Stars | Score |
 | --- | --- | --- | --- | :---: | --- | :---: |
-| 🏆 **[farion1231/cc-switch](https://github.com/farion1231/cc-switch)** | Switch API providers in one click and manage MCP, Skills, and Prompts in one place — no more hand-editing JSON / TOML / YAML config files. | 🟢 Easy | — | — | 165.2k 🚀 +246/d | **94** |
-| 🔹 **[HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter)** | Your infrastructure. One Docker deployment for the Console, Gateway, and Runner. | 🟡 Some setup | — | — | 4.9k 🚀 +6/d | **57** |
-| 👀 **[solo-agent/solo](https://github.com/solo-agent/solo)** | Coordinate multiple agents through channels, threaded conversations, task boards, and channel-scoped teams. | 🟡 Some setup | — | — | 594 | **40** |
+| 🔹 **[kivio-app/kivio](https://github.com/kivio-app/kivio)** | macOS / Windows 本地多 CLI 编排工作台 · 纯 Rust Agent 引擎 · 数字员工与自动化 完整桌面 GUI 比纯终端 CLI 更轻量 — 独立 kivio-agent-sdk 引擎仅 12.0 MiB，含完整桌面界面、Rust 核心与 OCR 的 macOS 安装包仅 32.6 MiB（解包 .app 82.0 MiB），体积不足 OpenCode 终端单文件（138 MiB）的 1/4、不足 Pi + N… | 🟢 Turnkey · OOTB | ✅ | ✅ | 704 | **60** |
+| 🔹 **[HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter)** | Your infrastructure. One Docker deployment for the Console, Gateway, and Runner. | 🟡 Some setup | — | — | 4.9k 🚀 +7/d | **58** |
+| 🔹 **[routatic/proxy](https://github.com/routatic/proxy)** | route Claude Code requests through multiple upstream providers (OpenCode Go, OpenCode Zen, and AWS Bedrock) with automatic model selection and format transformation. | 🟢 Easy | — | — | 984 | **54** |
+| 🔹 **[sv3nbeast/agent-manager-lite](https://github.com/sv3nbeast/agent-manager-lite)** | 本地 API：为 Codex 连接提供多账号、调度策略及独立访问密钥，支持模型范围和 Token 上限控制。 模型与配置：按客户端能力选择模型。 | 🟡 Some setup | — | — | 547 | **51** |
+| 👀 **[solo-agent/solo](https://github.com/solo-agent/solo)** | Coordinate multiple agents through channels, threaded conversations, task boards, and channel-scoped teams. | 🟡 Some setup | — | — | 597 | **40** |
 
-**Also does this:** [sv3nbeast/agent-manager-lite](https://github.com/sv3nbeast/agent-manager-lite)
+**Also does this:** [xiaodou-official/xiaodou-open-platform](https://github.com/xiaodou-official/xiaodou-open-platform)
 
 <details>
-<summary><b>Why these tools — 3 detailed breakdowns</b></summary>
+<summary><b>Why these tools — 5 detailed breakdowns</b></summary>
 
-#### [farion1231/cc-switch](https://github.com/farion1231/cc-switch)
+#### [kivio-app/kivio](https://github.com/kivio-app/kivio)
 
-> Switch API providers in one click and manage MCP, Skills, and Prompts in one place — no more hand-editing JSON / TOML / YAML config files.
+> macOS / Windows 本地多 CLI 编排工作台 · 纯 Rust Agent 引擎 · 数字员工与自动化
 
 **Core problems it solves**
 
-- **Multi-account switching** — *- **Accounts (Beta)** — Sign in to multiple accounts across Claude, GitHub Copilot, ChatGPT, xAI (Grok), Kimi Code, Antigravity, WorkBuddy, CodeBuddy…*
-- **Automatic failover** — *ools and Claude Desktop, so nothing you had configured is lost.*
-- **Parallel execution**
-- **Model / provider routing** — *- **Third-party providers for Claude Desktop** — Connect directly to Anthropic-compatible endpoints; for non-Claude models, choose "Model Mapping" to…*
-- **Multi-provider aggregation** — *### The All-in-One Manager for Claude Code, Claude Desktop, Codex, Gemini CLI, Grok Build, OpenCode, OpenClaw, Hermes Agent, Pi, MiniMax Code, Kimi C…*
-- **API gateway / proxy** — *and it reconnects the next time CC Switch starts.*
-- **Billing & metering** — *ch turn did, which files changed, and which step failed, all at a glance*
-- **Usage analytics** — *can also be enabled or disabled all at once per tool; providers, MCP servers, and prompts are edited full-page in the content area, and you're warned…*
+- **Quota & usage management** — *l:generate && npm run protocol:check；模型资料库由 kivio-models 维护。*
+- **Mobile access** — *gent 节点、HTTP、命令与条件分支）与按日历 / Cron / 文件变更 / 本机 Webhook 向绑定对话投递消息的 定时任务。*
+- **Multi-agent orchestration** — *（亦支持无头服务端 kivio up），把 10+ 本地编码 CLI 调度与跨代理派工、纯 Rust 内置 Agent 循环、数字员工（Bots）与 13 平台消息渠道、定时与可视化自动化工作流 收进同一个工作区，并附带可选的 翻译 / 截图 OCR / Lens 视觉问答 桌面辅助工具。*
+- **Workspace isolation** — *tch 导入或单独指定第三方供应商与环境变量，仅对 Kivio 拉起的进程生效，不修改本机原有的 ~/.claude、~/.codex 等配置文件。*
+- **Multi-provider aggregation** — *t 节点、HTTP、命令与条件分支）与按日历 / Cron / 文件变更 / 本机 Webhook 向绑定对话投递消息的 定时任务。*
+- **API gateway / proxy** — *段气泡、本地文转图、语音转文字、群聊上下文与 IM 侧远程审批（详见 消息渠道说明）。*
+- **Memory & context** — *- 数字员工（Bots）与多平台消息渠道（IM） — 为专项角色创建拥有独立家目录、长期记忆与事项看板的数字员工，并可在「设置 → 消息渠道」一键挂载 13 大免公网 IP 平台（飞书 / 企业微信 / 个人微信 / QQ 官方 & OneBot 个人号 / Telegram / 钉钉 / Dis…*
+- **Skills & plugins** — *可按需启用宿主机内置远程网页网关或无头服务 kivio up，通过局域网、Tailscale、SSH 隧道或 Kivio Link（支持官方托管与 kivio-app/kivio-link Docker 配对码自建）在多台电脑与手机端统一管理项目、对话、Bot 与待处理事项。*
 
 **Getting it running**
 
-- Setup: 🟢 **Easy** (friction 23/100)
-- Out of the box: no
-- Non-programmer friendly: no
-- Quickest install: `brew install --cask cc-switch`
-- Platforms mentioned: macOS, Windows, Linux, Web
-- Easy. install via Homebrew install, native installer / package; configure environment variables, config file; one-click setup
+- Setup: 🟢 **Turnkey** (friction 17/100)
+- Out of the box: **yes**
+- Non-programmer friendly: **yes**
+- Quickest install: `npm install`
+- Platforms mentioned: macOS, Windows
+- Turnkey. install via native installer / package; needs npm install/build; configure API key configuration; GUI application
 
 **Facts**
 
-- Stars: **165,206** (+245.6/day over 5d)
-- Health score: **94/100**
-- Documentation score: **78/100**
+- Stars: **704** (+2.0/day over 5d)
+- Health score: **60/100**
+- Documentation score: **75/100**
 - License: MIT
 - Language: Rust
-- Last push: 2026-12-30
-- Works with: Claude Code, Codex, Gemini CLI, OpenCode, Copilot
-- *Why it is seeded: The incumbent all-in-one provider/account switcher for Claude Code, Codex and friends.*
+- Last push: 2026-12-31
+- Works with: Claude Code, Codex, Gemini CLI, OpenCode
 
 #### [HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter)
 
@@ -2591,13 +2438,78 @@ Many subscriptions and API keys are scattered; you want one endpoint for all of 
 
 **Facts**
 
-- Stars: **4,852** (+6.4/day over 5d)
-- Health score: **57/100**
+- Stars: **4,861** (+6.6/day over 5d)
+- Health score: **58/100**
 - Documentation score: **65/100**
 - License: Apache-2.0
 - Language: Python
-- Last push: 2026-12-30
+- Last push: 2026-12-31
 - Works with: Claude Code, Codex, Gemini CLI, OpenCode, Aider, Cline / Roo
+
+#### [routatic/proxy](https://github.com/routatic/proxy)
+
+> route Claude Code requests through multiple upstream providers (OpenCode Go, OpenCode Zen, and AWS Bedrock) with automatic model selection and format transformation.
+
+**Core problems it solves**
+
+- **Automatic failover** — *Routing** — Configurable routing for streaming requests (see CONFIGURATION.md)*
+- **Model / provider routing** — *enCode Go, OpenCode Zen, AWS Bedrock, or OpenRouter from a single config*
+- **Multi-provider aggregation** — *ng Claude/GPT/Gemini access without multiple API keys*
+- **GUI / desktop app** — *ch config file for changes and reload automatically*
+- **Cross-agent support** — *Mentions Claude Code, OpenCode*
+
+**Getting it running**
+
+- Setup: 🟢 **Easy** (friction 33/100)
+- Out of the box: no
+- Non-programmer friendly: no
+- Quickest install: `brew tap routatic/tap && brew install routatic-proxy`
+- Platforms mentioned: macOS, Windows, Linux, Web
+- Easy. install via Homebrew install; configure environment variables, config file; GUI application
+
+**Facts**
+
+- Stars: **984** (+0.0/day over 5d)
+- Health score: **54/100**
+- Documentation score: **65/100**
+- License: AGPL-3.0
+- Language: Go
+- Last push: 2026-12-18
+- Works with: Claude Code, OpenCode
+
+#### [sv3nbeast/agent-manager-lite](https://github.com/sv3nbeast/agent-manager-lite)
+
+> 简体中文 · English · 版本下载 · 问题反馈
+
+**Core problems it solves**
+
+- **Multi-account switching** — *Desktop 可在客户端内登录，也可选择 API / 第三方连接进入原生 Code / Cowork。*
+- **Quota & usage management** — *Responses 的 imagegeneration 工具，两种上游路径独立。*
+- **Workspace isolation**
+- **Multi-provider aggregation**
+- **API gateway / proxy** — *载，不携带 API 密钥或继承环境代理，限制访问其他私有地址，并校验大小与格式；下载需要代理的网络应使用 Base64 返回。*
+- **Billing & metering** — *CLI 实例时，自动补齐本机 ~/.codex/skills 中的个人技能入口，已有实例和会话副本同样适用。*
+- **Agent runtime**
+- **MCP support** — *它与本地 API 的图片编辑、流式转发能力范围不同。*
+
+**Getting it running**
+
+- Setup: 🟡 **Some setup** (friction 45/100)
+- Out of the box: no
+- Non-programmer friendly: no
+- Quickest install: `npx electron-builder --mac --arm64 --publish never`
+- Platforms mentioned: macOS, Windows, Linux
+- Some setup. install via npx one-liner; needs git clone (build from source), npm install/build; configure API key configuration, OAuth login flow; GUI application
+
+**Facts**
+
+- Stars: **547** (+0.0/day over 5d)
+- Health score: **51/100**
+- Documentation score: **58/100**
+- License: NOASSERTION
+- Language: TypeScript
+- Last push: 2026-12-25
+- Works with: Claude Code, Codex, Gemini CLI, OpenCode, Cursor, Copilot
 
 #### [solo-agent/solo](https://github.com/solo-agent/solo)
 
@@ -2621,7 +2533,7 @@ Many subscriptions and API keys are scattered; you want one endpoint for all of 
 
 **Facts**
 
-- Stars: **594** (+0.0/day over 5d)
+- Stars: **597** (+0.6/day over 5d)
 - Health score: **40/100**
 - Documentation score: **48/100**
 - License: MIT
@@ -2639,160 +2551,163 @@ These tools solve problems in more than one area, so they appear under several h
 
 | Tool | Primary | Also listed under |
 | --- | --- | --- |
-| **[msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)** | Mobile | Desktop UI, Gateways |
-| **[nexu-io/open-design](https://github.com/nexu-io/open-design)** | Model Routing | Agent Runtime, Gateways |
-| **[farion1231/cc-switch](https://github.com/farion1231/cc-switch)** | Providers | Billing, Sessions |
-| **[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** | Gateways | Analytics, Failover |
-| **[stablyai/orca](https://github.com/stablyai/orca)** | Mobile | Agent Runtime, Isolation & Parallelism |
-| **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | Mobile | Desktop UI, Sessions |
-| **[anomalyco/opencode](https://github.com/anomalyco/opencode)** | Agent Runtime | Desktop UI |
-| **[openai/codex](https://github.com/openai/codex)** | Billing | Agent Runtime |
-| **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** | Mobile | Agent Runtime, Gateways |
-| **[doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director)** | Sessions | Agent Runtime |
-| **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | Gateways | Desktop UI, Sessions |
+| **[msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)** | Mobile | Agent Runtime, Agent Runtime & Desktop UI |
+| **[nexu-io/open-design](https://github.com/nexu-io/open-design)** | Gateways | Agent Runtime & Desktop UI, Desktop UI |
+| **[farion1231/cc-switch](https://github.com/farion1231/cc-switch)** | Analytics | Billing, Model Routing |
+| **[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** | Mobile | Agent Runtime, Model Routing |
+| **[stablyai/orca](https://github.com/stablyai/orca)** | Mobile | Agent Runtime & Desktop UI, Isolation & Parallelism |
+| **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | Sessions | Mobile, Parallelism |
+| **[yetone/magpie](https://github.com/yetone/magpie)** | Billing | Parallelism |
+| **[anomalyco/opencode](https://github.com/anomalyco/opencode)** | Agent Runtime & Desktop UI | Desktop UI |
+| **[openai/codex](https://github.com/openai/codex)** | Billing | Agent Runtime & Desktop UI |
+| **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** | Mobile | Agent Runtime & Desktop UI, Model Routing |
+| **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | Gateways | Model Routing, Sessions |
 | **[paperclipai/paperclip](https://github.com/paperclipai/paperclip)** | Mobile | Desktop UI, Sessions |
-| **[amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness)** | Mobile | Desktop UI, Sessions |
-| **[HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** | Sessions | Desktop UI, Model Routing |
-| **[ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** | Mobile | Agent Runtime, Model Routing |
-| **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** | Gateways | Failover, Sessions |
-| **[openbot-hub/openbot](https://github.com/openbot-hub/openbot)** | Gateways | Mobile, Sessions |
-| **[PopostAI/popost](https://github.com/PopostAI/popost)** | Sessions | Failover |
-| **[openfilm/openfilm](https://github.com/openfilm/openfilm)** | Agent Runtime | Desktop UI |
-| **[future-agi/future-agi](https://github.com/future-agi/future-agi)** | Gateways | Model Routing, Sessions |
-| **[getpaseo/paseo](https://github.com/getpaseo/paseo)** | Mobile | Agent Runtime, Model Routing |
-| **[clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)** | Gateways | Agent Runtime, Failover |
-| **[future-agi/omega](https://github.com/future-agi/omega)** | Gateways | Desktop UI, Sessions |
-| **[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)** | Desktop UI | Agent Runtime, Desktop UI |
-| **[GoogleCloudPlatform/knowledge-compiler](https://github.com/GoogleCloudPlatform/knowledge-compiler)** | Gateways | Agent Runtime, Desktop UI |
-| **[lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)** | Model Routing | Agent Runtime |
+| **[amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness)** | Mobile | Agent Runtime & Desktop UI |
+| **[HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** | Agent Runtime | Model Routing, Sessions |
+| **[ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** | Mobile | Agent Runtime, Agent Runtime & Desktop UI |
+| **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** | Gateways | Billing, Model Routing |
+| **[openfilm/openfilm](https://github.com/openfilm/openfilm)** | Agent Runtime & Desktop UI | Desktop UI |
+| **[openbot-hub/openbot](https://github.com/openbot-hub/openbot)** | Sessions | Gateways, Mobile |
+| **[future-agi/future-agi](https://github.com/future-agi/future-agi)** | Gateways | Agent Runtime, Model Routing |
+| **[getpaseo/paseo](https://github.com/getpaseo/paseo)** | Mobile | Agent Runtime & Desktop UI, Desktop UI |
+| **[clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)** | Gateways | Agent Runtime & Desktop UI, Model Routing |
+| **[future-agi/omega](https://github.com/future-agi/omega)** | Gateways | Desktop UI, Model Routing |
+| **[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)** | Desktop UI | Agent Runtime & Desktop UI |
+| **[lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)** | Model Routing | Agent Runtime & Desktop UI |
 | **[doorlessai/explainer-video](https://github.com/doorlessai/explainer-video)** | Analytics | Desktop UI |
-| **[Albert-Weasker/niubigeo](https://github.com/Albert-Weasker/niubigeo)** | Gateways | Agent Runtime |
-| **[patch-gg/pixelfx](https://github.com/patch-gg/pixelfx)** | Sessions | Analytics, Desktop UI |
-| **[nexu-io/opengame](https://github.com/nexu-io/opengame)** | Sessions | Agent Runtime, Model Routing |
-| **[milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)** | Mobile | Desktop UI, Gateways |
-| **[simplexai-labs/linger](https://github.com/simplexai-labs/linger)** | Mobile | Desktop UI, Failover |
-| **[genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)** | Mobile | Agent Runtime, Analytics |
-| **[INK-Q/agy-fast](https://github.com/INK-Q/agy-fast)** | Isolation & Parallelism | Agent Runtime |
-| **[VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills)** | Mobile | Analytics, Desktop UI |
-| **[Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api)** | Sessions | Analytics, Billing |
-| **[qybaihe/bla](https://github.com/qybaihe/bla)** | Agent Runtime | Desktop UI |
-| **[WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools)** | Billing | Analytics, Model Routing |
-| **[wangzan101/Mika](https://github.com/wangzan101/Mika)** | Mobile | Failover, Sessions |
-| **[davila7/claude-code-templates](https://github.com/davila7/claude-code-templates)** | Mobile | Desktop UI, Sessions |
-| **[liguobao/ds-harness-remote](https://github.com/liguobao/ds-harness-remote)** | Mobile | Failover, Gateways |
-| **[Minglink/dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5)** | Mobile | Model Routing, Sessions |
+| **[milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)** | Mobile | Agent Runtime, Sessions |
+| **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** | Gateways | Desktop UI |
+| **[nexu-io/opengame](https://github.com/nexu-io/opengame)** | Billing | Agent Runtime & Desktop UI |
+| **[patch-gg/pixelfx](https://github.com/patch-gg/pixelfx)** | Billing | Desktop UI |
+| **[genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)** | Mobile | Agent Runtime & Desktop UI, Parallelism |
 | **[deusyu/translate-book](https://github.com/deusyu/translate-book)** | Parallelism | Desktop UI |
-| **[DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)** | Isolation & Parallelism | Desktop UI |
-| **[rohitg00/agentmemory](https://github.com/rohitg00/agentmemory)** | Gateways | Desktop UI, Sessions |
-| **[akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory)** | Gateways | Model Routing, Sessions |
-| **[flyhero/antumi](https://github.com/flyhero/antumi)** | Billing | Agent Runtime |
-| **[oil-oil/oil-ui](https://github.com/oil-oil/oil-ui)** | Desktop UI | Agent Runtime |
-| **[iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)** | Parallelism | Desktop UI, Isolation & Parallelism |
-| **[callstack/agent-device](https://github.com/callstack/agent-device)** | Mobile | Agent Runtime, Isolation & Parallelism |
-| **[microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer)** | Agent Runtime | Desktop UI, Desktop UI |
-| **[Louis-CFM/coucou](https://github.com/Louis-CFM/coucou)** | Mobile | Desktop UI, Failover |
-| **[eugeniughelbur/obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain)** | Mobile | Desktop UI, Failover |
-| **[mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork)** | Gateways | Agent Runtime, Desktop UI |
-| **[decolua/9router](https://github.com/decolua/9router)** | Billing | Analytics, Sessions |
-| **[slopus/happy](https://github.com/slopus/happy)** | Mobile | Desktop UI |
-| **[NanmiCoder/cc-haha](https://github.com/NanmiCoder/cc-haha)** | Mobile | Isolation & Parallelism, Sessions |
-| **[leepokai/Codync](https://github.com/leepokai/Codync)** | Mobile | Analytics, Isolation & Parallelism |
-| **[cloveric/tarobird](https://github.com/cloveric/tarobird)** | Mobile | Desktop UI, Failover |
-| **[generalaction/emdash](https://github.com/generalaction/emdash)** | Isolation & Parallelism | Agent Runtime, Desktop UI |
-| **[Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell)** | Mobile | Desktop UI, Desktop UI |
-| **[nejib1/Free-LLM](https://github.com/nejib1/Free-LLM)** | Billing | Agent Runtime, Gateways |
-| **[duriantaco/skylos](https://github.com/duriantaco/skylos)** | Sessions | Agent Runtime, Analytics |
-| **[qixing-jk/all-api-hub](https://github.com/qixing-jk/all-api-hub)** | Billing | Analytics, Sessions |
+| **[simplexai-labs/linger](https://github.com/simplexai-labs/linger)** | Mobile | Model Routing, Sessions |
+| **[langfuse/langfuse](https://github.com/langfuse/langfuse)** | Gateways | Agent Runtime & Desktop UI, Desktop UI |
+| **[GoogleCloudPlatform/knowledge-compiler](https://github.com/GoogleCloudPlatform/knowledge-compiler)** | Gateways | Agent Runtime & Desktop UI, Desktop UI |
+| **[INK-Q/agy-fast](https://github.com/INK-Q/agy-fast)** | Isolation & Parallelism | Model Routing |
+| **[Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api)** | Billing | Billing, Model Routing |
+| **[VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills)** | Mobile | Desktop UI, Isolation & Parallelism |
+| **[leepokai/Codync](https://github.com/leepokai/Codync)** | Mobile | Agent Runtime & Desktop UI, Isolation & Parallelism |
+| **[qybaihe/bla](https://github.com/qybaihe/bla)** | Agent Runtime & Desktop UI | Desktop UI |
+| **[davila7/claude-code-templates](https://github.com/davila7/claude-code-templates)** | Sessions | Desktop UI |
+| **[WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools)** | Billing | Isolation & Parallelism, Model Routing |
+| **[liguobao/ds-harness-remote](https://github.com/liguobao/ds-harness-remote)** | Mobile | Model Routing, Parallelism |
+| **[Minglink/dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5)** | Billing | Gateways, Sessions |
+| **[QuantumNous/new-api](https://github.com/QuantumNous/new-api)** | Gateways | Model Routing |
+| **[DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)** | Isolation & Parallelism | Agent Runtime, Desktop UI |
+| **[akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory)** | Gateways | Agent Runtime, Agent Runtime & Desktop UI |
+| **[flyhero/antumi](https://github.com/flyhero/antumi)** | Billing | Agent Runtime & Desktop UI |
+| **[iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)** | Parallelism | Desktop UI, Gateways |
+| **[rohitg00/agentmemory](https://github.com/rohitg00/agentmemory)** | Sessions | Agent Runtime, Agent Runtime & Desktop UI |
+| **[oil-oil/oil-ui](https://github.com/oil-oil/oil-ui)** | Desktop UI | Agent Runtime & Desktop UI |
+| **[decolua/9router](https://github.com/decolua/9router)** | Billing | Parallelism |
+| **[NevaMind-AI/memU](https://github.com/NevaMind-AI/memU)** | Agent Runtime | Agent Runtime & Desktop UI, Desktop UI |
+| **[microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer)** | Sessions | Agent Runtime & Desktop UI, Desktop UI |
+| **[Louis-CFM/coucou](https://github.com/Louis-CFM/coucou)** | Mobile | Agent Runtime, Agent Runtime & Desktop UI |
+| **[callstack/agent-device](https://github.com/callstack/agent-device)** | Mobile | Agent Runtime & Desktop UI, Isolation & Parallelism |
+| **[mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork)** | Gateways | Agent Runtime & Desktop UI, Desktop UI |
+| **[KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop)** | Billing | Analytics |
+| **[NanmiCoder/cc-haha](https://github.com/NanmiCoder/cc-haha)** | Mobile | Analytics, Sessions |
+| **[Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram)** | Sessions | Agent Runtime, Agent Runtime & Desktop UI |
+| **[eugeniughelbur/obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain)** | Mobile | Desktop UI, Model Routing |
+| **[duriantaco/skylos](https://github.com/duriantaco/skylos)** | Billing | Agent Runtime, Agent Runtime & Desktop UI |
+| **[generalaction/emdash](https://github.com/generalaction/emdash)** | Isolation & Parallelism | Agent Runtime & Desktop UI |
+| **[Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell)** | Mobile | Desktop UI, Sessions |
+| **[nejib1/Free-LLM](https://github.com/nejib1/Free-LLM)** | Billing | Billing, Model Routing |
+| **[vstorm-co/agenticos](https://github.com/vstorm-co/agenticos)** | Gateways | Agent Runtime, Agent Runtime & Desktop UI |
+| **[cloveric/tarobird](https://github.com/cloveric/tarobird)** | Mobile | Desktop UI, Model Routing |
+| **[haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan)** | Agent Runtime | Agent Runtime & Desktop UI |
+| **[darrenhinde/OpenAgentsControl](https://github.com/darrenhinde/OpenAgentsControl)** | Isolation & Parallelism | Sessions |
 | **[asheshgoplani/agent-deck](https://github.com/asheshgoplani/agent-deck)** | Mobile | Desktop UI, Isolation & Parallelism |
 | **[modu-ai/moai-adk](https://github.com/modu-ai/moai-adk)** | Parallelism | Isolation & Parallelism |
-| **[vstorm-co/agenticos](https://github.com/vstorm-co/agenticos)** | Gateways | Agent Runtime, Desktop UI |
-| **[riponcm/projectmem](https://github.com/riponcm/projectmem)** | Analytics | Agent Runtime, Desktop UI |
-| **[kivio-app/kivio](https://github.com/kivio-app/kivio)** | Isolation & Parallelism | Desktop UI, Desktop UI |
-| **[breferrari/obsidian-mind](https://github.com/breferrari/obsidian-mind)** | Failover | Desktop UI |
-| **[pedrohcgs/claude-code-my-workflow](https://github.com/pedrohcgs/claude-code-my-workflow)** | Isolation & Parallelism | Desktop UI, Sessions |
-| **[chen9965/shift](https://github.com/chen9965/shift)** | Isolation & Parallelism | Agent Runtime, Desktop UI |
-| **[scope-recall/scope-recall-hermes](https://github.com/scope-recall/scope-recall-hermes)** | Sessions | Desktop UI |
-| **[Dodaios/Dodaios](https://github.com/Dodaios/Dodaios)** | Mobile | Agent Runtime, Failover |
-| **[nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft)** | Agent Runtime | Desktop UI |
-| **[HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter)** | Providers | Sessions |
-| **[davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude)** | Desktop UI | Desktop UI |
-| **[huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain)** | Sessions | Desktop UI, Model Routing |
-| **[greenfield-inc/Pane](https://github.com/greenfield-inc/Pane)** | Mobile | Agent Runtime, Isolation & Parallelism |
-| **[1llu50ry/Decompile](https://github.com/1llu50ry/Decompile)** | Failover | Desktop UI, Desktop UI |
-| **[icodehq/icode-dive](https://github.com/icodehq/icode-dive)** | Mobile | Desktop UI, Failover |
-| **[ai-driven-dev/framework](https://github.com/ai-driven-dev/framework)** | Sessions | Desktop UI |
-| **[timwuhaotian/the-pair](https://github.com/timwuhaotian/the-pair)** | Isolation & Parallelism | Agent Runtime |
-| **[keli-wen/cospan](https://github.com/keli-wen/cospan)** | Desktop UI | Agent Runtime, Model Routing |
+| **[kivio-app/kivio](https://github.com/kivio-app/kivio)** | Providers | Agent Runtime & Desktop UI, Desktop UI |
+| **[qixing-jk/all-api-hub](https://github.com/qixing-jk/all-api-hub)** | Billing | Billing, Parallelism |
+| **[riponcm/projectmem](https://github.com/riponcm/projectmem)** | Analytics | Agent Runtime, Agent Runtime & Desktop UI |
+| **[HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter)** | Providers | Analytics |
+| **[breferrari/obsidian-mind](https://github.com/breferrari/obsidian-mind)** | Desktop UI | Agent Runtime, Sessions |
+| **[pedrohcgs/claude-code-my-workflow](https://github.com/pedrohcgs/claude-code-my-workflow)** | Isolation & Parallelism | Agent Runtime, Desktop UI |
+| **[chen9965/shift](https://github.com/chen9965/shift)** | Isolation & Parallelism | Billing, Desktop UI |
+| **[greenfield-inc/Pane](https://github.com/greenfield-inc/Pane)** | Mobile | Agent Runtime & Desktop UI, Isolation & Parallelism |
+| **[Dodaios/Dodaios](https://github.com/Dodaios/Dodaios)** | Mobile | Agent Runtime & Desktop UI, Model Routing |
+| **[keli-wen/cospan](https://github.com/keli-wen/cospan)** | Sessions | Agent Runtime & Desktop UI, Desktop UI |
+| **[kriasoft/react-starter-kit](https://github.com/kriasoft/react-starter-kit)** | Isolation & Parallelism | Gateways, Parallelism |
+| **[AMAP-ML/LongHorizon-Harness](https://github.com/AMAP-ML/LongHorizon-Harness)** | Gateways | Model Routing |
+| **[huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain)** | Agent Runtime | Agent Runtime & Desktop UI, Desktop UI |
+| **[icodehq/icode-dive](https://github.com/icodehq/icode-dive)** | Mobile | Desktop UI, Sessions |
+| **[ai-driven-dev/framework](https://github.com/ai-driven-dev/framework)** | Agent Runtime | Desktop UI, Sessions |
+| **[scope-recall/scope-recall-hermes](https://github.com/scope-recall/scope-recall-hermes)** | Agent Runtime | Agent Runtime & Desktop UI |
 | **[h0x91b/dev-3.0](https://github.com/h0x91b/dev-3.0)** | Isolation & Parallelism | Analytics, Mobile |
-| **[XinaTian/MROffice](https://github.com/XinaTian/MROffice)** | Desktop UI | Agent Runtime |
-| **[kriasoft/react-starter-kit](https://github.com/kriasoft/react-starter-kit)** | Parallelism | Isolation & Parallelism, Sessions |
-| **[aoci-spec/aoci-code](https://github.com/aoci-spec/aoci-code)** | Sessions | Agent Runtime, Failover |
-| **[felinics/Memoh](https://github.com/felinics/Memoh)** | Gateways | Agent Runtime, Desktop UI |
-| **[hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor)** | Desktop UI | Agent Runtime, Desktop UI |
-| **[data-goblin/power-bi-agentic-development](https://github.com/data-goblin/power-bi-agentic-development)** | Desktop UI | Agent Runtime |
-| **[RealZST/HarnessKit](https://github.com/RealZST/HarnessKit)** | Agent Runtime | Desktop UI |
-| **[automagik-si/genie](https://github.com/automagik-si/genie)** | Isolation & Parallelism | Agent Runtime, Desktop UI |
-| **[AIDotNet/Octopus](https://github.com/AIDotNet/Octopus)** | Mobile | Model Routing, Parallelism |
-| **[cita-777/metapi](https://github.com/cita-777/metapi)** | Billing | Analytics, Gateways |
-| **[Draculabo/AntigravityManager](https://github.com/Draculabo/AntigravityManager)** | Billing | Desktop UI, Failover |
-| **[Nexting-ai/nexting](https://github.com/Nexting-ai/nexting)** | Mobile | Failover, Model Routing |
-| **[tickernelz/opencode-mem](https://github.com/tickernelz/opencode-mem)** | Sessions | Desktop UI, Desktop UI |
+| **[aoci-spec/aoci-code](https://github.com/aoci-spec/aoci-code)** | Sessions | Agent Runtime, Agent Runtime & Desktop UI |
+| **[felinics/Memoh](https://github.com/felinics/Memoh)** | Gateways | Agent Runtime & Desktop UI, Sessions |
+| **[hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor)** | Sessions | Agent Runtime & Desktop UI, Desktop UI |
+| **[data-goblin/power-bi-agentic-development](https://github.com/data-goblin/power-bi-agentic-development)** | Desktop UI | Agent Runtime & Desktop UI |
 | **[wainmann/agent-manager](https://github.com/wainmann/agent-manager)** | Isolation & Parallelism | Desktop UI |
-| **[umutxyp/Seo-Promt-Master](https://github.com/umutxyp/Seo-Promt-Master)** | Sessions | Agent Runtime, Desktop UI |
-| **[styler-ai/ProjectAtlas](https://github.com/styler-ai/ProjectAtlas)** | Isolation & Parallelism | Analytics, Desktop UI |
-| **[EschatiaLabs/reevesagents](https://github.com/EschatiaLabs/reevesagents)** | Desktop UI | Agent Runtime, Model Routing |
-| **[mcpware/cross-code-organizer](https://github.com/mcpware/cross-code-organizer)** | Analytics | Agent Runtime, Desktop UI |
-| **[Xpropel/Pi-Remote](https://github.com/Xpropel/Pi-Remote)** | Mobile | Agent Runtime, Model Routing |
-| **[golutra/golutra](https://github.com/golutra/golutra)** | Parallelism | Mobile, Sessions |
+| **[RealZST/HarnessKit](https://github.com/RealZST/HarnessKit)** | Agent Runtime & Desktop UI | Desktop UI |
+| **[ClickHouse/loom](https://github.com/ClickHouse/loom)** | Gateways | Desktop UI, Sessions |
+| **[automagik-si/genie](https://github.com/automagik-si/genie)** | Isolation & Parallelism | Agent Runtime & Desktop UI, Desktop UI |
+| **[AIDotNet/Octopus](https://github.com/AIDotNet/Octopus)** | Mobile | Isolation & Parallelism, Model Routing |
+| **[cita-777/metapi](https://github.com/cita-777/metapi)** | Billing | Billing, Model Routing |
+| **[Draculabo/AntigravityManager](https://github.com/Draculabo/AntigravityManager)** | Billing | Model Routing, Parallelism |
+| **[Nexting-ai/nexting](https://github.com/Nexting-ai/nexting)** | Mobile | Model Routing, Parallelism |
+| **[tickernelz/opencode-mem](https://github.com/tickernelz/opencode-mem)** | Sessions | Agent Runtime, Agent Runtime & Desktop UI |
+| **[thedivergentai/Game-Dev-Agentic-Skills](https://github.com/thedivergentai/Game-Dev-Agentic-Skills)** | Desktop UI | Agent Runtime, Agent Runtime & Desktop UI |
+| **[1llu50ry/Decompile](https://github.com/1llu50ry/Decompile)** | Desktop UI | Agent Runtime & Desktop UI, Sessions |
+| **[umutxyp/Seo-Promt-Master](https://github.com/umutxyp/Seo-Promt-Master)** | Agent Runtime | Agent Runtime & Desktop UI |
+| **[styler-ai/ProjectAtlas](https://github.com/styler-ai/ProjectAtlas)** | Isolation & Parallelism | Desktop UI |
+| **[grpcer/ownmem](https://github.com/grpcer/ownmem)** | Agent Runtime | Agent Runtime & Desktop UI |
+| **[EschatiaLabs/reevesagents](https://github.com/EschatiaLabs/reevesagents)** | Sessions | Agent Runtime & Desktop UI, Model Routing |
+| **[mcpware/cross-code-organizer](https://github.com/mcpware/cross-code-organizer)** | Analytics | Agent Runtime & Desktop UI, Desktop UI |
+| **[Xpropel/Pi-Remote](https://github.com/Xpropel/Pi-Remote)** | Mobile | Model Routing, Parallelism |
 | **[michaelshimeles/rstack](https://github.com/michaelshimeles/rstack)** | Isolation & Parallelism | Desktop UI |
-| **[thedivergentai/Game-Dev-Agentic-Skills](https://github.com/thedivergentai/Game-Dev-Agentic-Skills)** | Desktop UI | Agent Runtime, Desktop UI |
-| **[AVIDS2/memorix](https://github.com/AVIDS2/memorix)** | Agent Runtime | Desktop UI |
-| **[xiaodou-official/xiaodou-open-platform](https://github.com/xiaodou-official/xiaodou-open-platform)** | Sessions | Analytics, Billing |
-| **[Nanako0129/syrtis](https://github.com/Nanako0129/syrtis)** | Billing | Desktop UI |
-| **[oracle/mcp](https://github.com/oracle/mcp)** | Model Routing | Desktop UI |
-| **[marcusquinn/aidevops](https://github.com/marcusquinn/aidevops)** | Sessions | Billing, Isolation & Parallelism |
-| **[Lyellr88/marm-memory](https://github.com/Lyellr88/marm-memory)** | Sessions | Gateways, Model Routing |
-| **[yanstd888/9routerx](https://github.com/yanstd888/9routerx)** | Gateways | Agent Runtime, Failover |
+| **[AVIDS2/memorix](https://github.com/AVIDS2/memorix)** | Agent Runtime & Desktop UI | Agent Runtime |
+| **[routatic/proxy](https://github.com/routatic/proxy)** | Providers | Model Routing |
+| **[xiaodou-official/xiaodou-open-platform](https://github.com/xiaodou-official/xiaodou-open-platform)** | Billing | Agent Runtime, Providers |
+| **[Nanako0129/syrtis](https://github.com/Nanako0129/syrtis)** | Billing | Agent Runtime & Desktop UI, Sessions |
+| **[marcusquinn/aidevops](https://github.com/marcusquinn/aidevops)** | Isolation & Parallelism | Model Routing, Sessions |
+| **[Lyellr88/marm-memory](https://github.com/Lyellr88/marm-memory)** | Sessions | Agent Runtime, Model Routing |
+| **[yanstd888/9routerx](https://github.com/yanstd888/9routerx)** | Gateways | Billing, Model Routing |
 | **[XiaoDuoYa/codex-with-chatgpt](https://github.com/XiaoDuoYa/codex-with-chatgpt)** | Billing | Desktop UI |
-| **[crshdn/mission-control](https://github.com/crshdn/mission-control)** | Analytics | Isolation & Parallelism, Sessions |
-| **[fatwang2/search2ai](https://github.com/fatwang2/search2ai)** | Parallelism | Gateways |
+| **[crshdn/mission-control](https://github.com/crshdn/mission-control)** | Analytics | Agent Runtime, Isolation & Parallelism |
+| **[0xK3vin/MegaMemory](https://github.com/0xK3vin/MegaMemory)** | Agent Runtime | Agent Runtime & Desktop UI, Sessions |
 | **[ruvnet/metaharness](https://github.com/ruvnet/metaharness)** | Model Routing | Desktop UI |
-| **[tigicion/dao-code](https://github.com/tigicion/dao-code)** | Isolation & Parallelism | Analytics, Desktop UI |
-| **[labsai/EDDI](https://github.com/labsai/EDDI)** | Gateways | Model Routing, Sessions |
-| **[uwuclxdy/clauth](https://github.com/uwuclxdy/clauth)** | Billing | Isolation & Parallelism, Mobile |
-| **[codecoradev/uteke](https://github.com/codecoradev/uteke)** | Sessions | Agent Runtime, Desktop UI |
-| **[Dataojitori/nocturne_memory](https://github.com/Dataojitori/nocturne_memory)** | Sessions | Desktop UI, Model Routing |
-| **[mindmuxai/brain.md](https://github.com/mindmuxai/brain.md)** | Agent Runtime | Desktop UI, Desktop UI |
-| **[mco-org/mco](https://github.com/mco-org/mco)** | Agent Runtime | Desktop UI |
-| **[openJiuwen-ai/agent-memory](https://github.com/openJiuwen-ai/agent-memory)** | Sessions | Agent Runtime, Desktop UI |
-| **[Licoy/Quosparr](https://github.com/Licoy/Quosparr)** | Billing | Analytics, Sessions |
-| **[superagent-ai/grok-cli](https://github.com/superagent-ai/grok-cli)** | Mobile | Desktop UI, Model Routing |
-| **[LeoYeAI/agent-master-skills](https://github.com/LeoYeAI/agent-master-skills)** | Mobile | Desktop UI, Failover |
-| **[rsmdt/the-startup](https://github.com/rsmdt/the-startup)** | Parallelism | Desktop UI |
-| **[Mirrowel/LLM-API-Key-Proxy](https://github.com/Mirrowel/LLM-API-Key-Proxy)** | Gateways | Failover, Model Routing |
-| **[sv3nbeast/agent-manager-lite](https://github.com/sv3nbeast/agent-manager-lite)** | Billing | Providers, Sessions |
-| **[ivnvxd/mcp-server-odoo](https://github.com/ivnvxd/mcp-server-odoo)** | Sessions | Failover |
-| **[yan-labs/yan-skills](https://github.com/yan-labs/yan-skills)** | Billing | Desktop UI, Gateways |
-| **[automazeio/ccpm](https://github.com/automazeio/ccpm)** | Parallelism | Isolation & Parallelism |
-| **[JuliusBrussee/cavemem](https://github.com/JuliusBrussee/cavemem)** | Sessions | Desktop UI |
-| **[hex/claude-council](https://github.com/hex/claude-council)** | Sessions | Agent Runtime, Model Routing |
-| **[chandra447/pi-hermes-memory](https://github.com/chandra447/pi-hermes-memory)** | Sessions | Desktop UI |
-| **[xuliang2024/wechat-notify-agent](https://github.com/xuliang2024/wechat-notify-agent)** | Billing | Gateways |
-| **[FrancyJGLisboa/agent-skills-platform](https://github.com/FrancyJGLisboa/agent-skills-platform)** | Desktop UI | Desktop UI |
-| **[yohey-w/multi-agent-shogun](https://github.com/yohey-w/multi-agent-shogun)** | Mobile | Desktop UI, Desktop UI |
-| **[caveman-ai/caveman-code](https://github.com/caveman-ai/caveman-code)** | Isolation & Parallelism | Sessions |
-| **[LeoYeAI/talewell](https://github.com/LeoYeAI/talewell)** | Sessions | Desktop UI |
-| **[Justin0504/Aegis](https://github.com/Justin0504/Aegis)** | Gateways | Analytics, Sessions |
+| **[tigicion/dao-code](https://github.com/tigicion/dao-code)** | Isolation & Parallelism | Agent Runtime & Desktop UI, Desktop UI |
+| **[labsai/EDDI](https://github.com/labsai/EDDI)** | Gateways | Analytics, Sessions |
+| **[uwuclxdy/clauth](https://github.com/uwuclxdy/clauth)** | Billing | Analytics, Parallelism |
+| **[codecoradev/uteke](https://github.com/codecoradev/uteke)** | Agent Runtime | Agent Runtime & Desktop UI, Sessions |
+| **[Dataojitori/nocturne_memory](https://github.com/Dataojitori/nocturne_memory)** | Agent Runtime | Model Routing, Parallelism |
+| **[mindmuxai/brain.md](https://github.com/mindmuxai/brain.md)** | Agent Runtime & Desktop UI | Agent Runtime, Desktop UI |
+| **[mco-org/mco](https://github.com/mco-org/mco)** | Agent Runtime & Desktop UI | Desktop UI |
+| **[cordum-io/cordum](https://github.com/cordum-io/cordum)** | Gateways | Model Routing |
+| **[oracle/mcp](https://github.com/oracle/mcp)** | Model Routing | Agent Runtime, Desktop UI |
+| **[LnYo-Cly/ai4j](https://github.com/LnYo-Cly/ai4j)** | Agent Runtime | Agent Runtime & Desktop UI, Desktop UI |
+| **[openJiuwen-ai/agent-memory](https://github.com/openJiuwen-ai/agent-memory)** | Agent Runtime | Agent Runtime & Desktop UI |
+| **[Licoy/Quosparr](https://github.com/Licoy/Quosparr)** | Billing | Agent Runtime & Desktop UI, Parallelism |
+| **[superagent-ai/grok-cli](https://github.com/superagent-ai/grok-cli)** | Mobile | Desktop UI, Sessions |
+| **[LeoYeAI/agent-master-skills](https://github.com/LeoYeAI/agent-master-skills)** | Mobile | Billing, Model Routing |
+| **[rsmdt/the-startup](https://github.com/rsmdt/the-startup)** | Parallelism | Desktop UI, Sessions |
+| **[Mirrowel/LLM-API-Key-Proxy](https://github.com/Mirrowel/LLM-API-Key-Proxy)** | Gateways | Billing, Model Routing |
+| **[sv3nbeast/agent-manager-lite](https://github.com/sv3nbeast/agent-manager-lite)** | Providers | Billing, Billing |
+| **[ivnvxd/mcp-server-odoo](https://github.com/ivnvxd/mcp-server-odoo)** | Billing | Model Routing |
+| **[yan-labs/yan-skills](https://github.com/yan-labs/yan-skills)** | Billing | Billing, Sessions |
+| **[automazeio/ccpm](https://github.com/automazeio/ccpm)** | Parallelism | Isolation & Parallelism, Model Routing |
+| **[JuliusBrussee/cavemem](https://github.com/JuliusBrussee/cavemem)** | Agent Runtime | Agent Runtime & Desktop UI, Sessions |
+| **[hex/claude-council](https://github.com/hex/claude-council)** | Sessions | Agent Runtime, Agent Runtime & Desktop UI |
+| **[chandra447/pi-hermes-memory](https://github.com/chandra447/pi-hermes-memory)** | Agent Runtime | Agent Runtime & Desktop UI, Desktop UI |
+| **[xuliang2024/wechat-notify-agent](https://github.com/xuliang2024/wechat-notify-agent)** | Billing | Parallelism |
+| **[FrancyJGLisboa/agent-skills-platform](https://github.com/FrancyJGLisboa/agent-skills-platform)** | Desktop UI | Agent Runtime & Desktop UI, Sessions |
+| **[yohey-w/multi-agent-shogun](https://github.com/yohey-w/multi-agent-shogun)** | Mobile | Desktop UI, Sessions |
+| **[LeoYeAI/talewell](https://github.com/LeoYeAI/talewell)** | Agent Runtime | Agent Runtime & Desktop UI, Desktop UI |
+| **[Justin0504/Aegis](https://github.com/Justin0504/Aegis)** | Gateways | Billing, Model Routing |
 | **[elara-labs/code-context-engine](https://github.com/elara-labs/code-context-engine)** | Analytics | Sessions |
-| **[newsnowlabs/dockside](https://github.com/newsnowlabs/dockside)** | Parallelism | Gateways, Isolation & Parallelism |
-| **[deepagent-ltd/deepagent-code](https://github.com/deepagent-ltd/deepagent-code)** | Gateways | Desktop UI, Sessions |
-| **[shx2005/codex-account-switcher](https://github.com/shx2005/codex-account-switcher)** | Billing | Agent Runtime |
-| **[seanbabalala/SiftGate](https://github.com/seanbabalala/SiftGate)** | Gateways | Analytics, Model Routing |
-| **[vercel-labs/personal-agent-template](https://github.com/vercel-labs/personal-agent-template)** | Sessions | Agent Runtime, Desktop UI |
-| **[Autoloops/greplica](https://github.com/Autoloops/greplica)** | Agent Runtime | Desktop UI |
-| **[solo-agent/solo](https://github.com/solo-agent/solo)** | Providers | Desktop UI |
-| **[EliaAlberti/cpr-compress-preserve-resume](https://github.com/EliaAlberti/cpr-compress-preserve-resume)** | Analytics | Sessions |
-| **[harishkotra/agent-office](https://github.com/harishkotra/agent-office)** | Gateways | Desktop UI, Failover |
+| **[harishkotra/agent-office](https://github.com/harishkotra/agent-office)** | Gateways | Desktop UI, Sessions |
+| **[deepagent-ltd/deepagent-code](https://github.com/deepagent-ltd/deepagent-code)** | Sessions | Agent Runtime, Agent Runtime & Desktop UI |
+| **[shx2005/codex-account-switcher](https://github.com/shx2005/codex-account-switcher)** | Billing | Model Routing |
+| **[seanbabalala/SiftGate](https://github.com/seanbabalala/SiftGate)** | Gateways | Billing, Model Routing |
+| **[vercel-labs/personal-agent-template](https://github.com/vercel-labs/personal-agent-template)** | Sessions | Agent Runtime & Desktop UI |
+| **[appautomaton/latex-arxiv-SKILL](https://github.com/appautomaton/latex-arxiv-SKILL)** | Model Routing | Desktop UI |
+| **[Autoloops/greplica](https://github.com/Autoloops/greplica)** | Agent Runtime | Agent Runtime & Desktop UI, Desktop UI |
+| **[solo-agent/solo](https://github.com/solo-agent/solo)** | Providers | Agent Runtime, Sessions |
 
 ---
 
@@ -2802,7 +2717,7 @@ A challenger covers an incumbent's ground and is rising, but has **not** yet met
 
 | Incumbent | Challenger | Coverage | Traction gap |
 | --- | --- | ---: | --- |
-| **[farion1231/cc-switch](https://github.com/farion1231/cc-switch)** | **[yetone/magpie](https://github.com/yetone/magpie)** | 43% | 0.32x the stars (53,588 vs 165,206) |
+| **[farion1231/cc-switch](https://github.com/farion1231/cc-switch)** | **[yetone/magpie](https://github.com/yetone/magpie)** | 43% | 0.33x the stars (53,942 vs 165,474) |
 
 <details><summary><b>yetone/magpie vs farion1231/cc-switch</b></summary>
 
@@ -2822,99 +2737,89 @@ There is always a dark horse. When a newer tool covers **every** capability of a
 
 | Retired | Replaced by | Why it lost | Source |
 | --- | --- | --- | --- |
-| **[AlickH/Copool](https://github.com/alickh/copool)** | **[WhiteBr1ck/agy-powertools](https://github.com/whitebr1ck/agy-powertools)** | 23.52x the stars (7,573 vs 322) | 🤖 auto (high) |
-| **[AndrewDryga/emisar](https://github.com/andrewdryga/emisar)** | **[getpaseo/paseo](https://github.com/getpaseo/paseo)** | 62.51x the stars (29,382 vs 470) | 🤖 auto (high) |
-| **[CopilotKit/OpenBot](https://github.com/copilotkit/openbot)** | **[affaan-m/ECC](https://github.com/affaan-m/ecc)** | 19.37x the stars (331,957 vs 17,134) | 🤖 auto (high) |
-| **[GizClaw/flowcraft](https://github.com/gizclaw/flowcraft)** | **[pedrohcgs/claude-code-my-workflow](https://github.com/pedrohcgs/claude-code-my-workflow)** | 4.89x the stars (1,825 vs 373) | 🤖 auto (high) |
+| **[AndrewDryga/emisar](https://github.com/andrewdryga/emisar)** | **[getpaseo/paseo](https://github.com/getpaseo/paseo)** | 62.73x the stars (29,481 vs 470) | 🤖 auto (high) |
+| **[CopilotKit/OpenBot](https://github.com/copilotkit/openbot)** | **[affaan-m/ECC](https://github.com/affaan-m/ecc)** | 19.34x the stars (332,477 vs 17,187) | 🤖 auto (high) |
+| **[EliaAlberti/cpr-compress-preserve-resume](https://github.com/eliaalberti/cpr-compress-preserve-resume)** | **[farion1231/cc-switch](https://github.com/farion1231/cc-switch)** | 309.88x the stars (165,474 vs 534) | 🤖 auto (high) |
+| **[GizClaw/flowcraft](https://github.com/gizclaw/flowcraft)** | **[pedrohcgs/claude-code-my-workflow](https://github.com/pedrohcgs/claude-code-my-workflow)** | 4.89x the stars (1,830 vs 374) | 🤖 auto (high) |
 | **[Ibrahim-3d/orchestrator-supaconductor](https://github.com/ibrahim-3d/orchestrator-supaconductor)** | **[chen9965/shift](https://github.com/chen9965/shift)** | 3.73x the stars (1,420 vs 381) | 🤖 auto (high) |
-| **[IvanMurzak/Godot-MCP](https://github.com/ivanmurzak/godot-mcp)** | **[wshobson/agents](https://github.com/wshobson/agents)** | 92.62x the stars (44,274 vs 478) | 🤖 auto (high) |
-| **[Lampese/codex-switcher](https://github.com/lampese/codex-switcher)** | **[WhiteBr1ck/agy-powertools](https://github.com/whitebr1ck/agy-powertools)** | 7.46x the stars (7,573 vs 1,015) | 🤖 auto (high) |
-| **[MemTensor/memmy-agent](https://github.com/memtensor/memmy-agent)** | **[rohitg00/agentmemory](https://github.com/rohitg00/agentmemory)** | 12.85x the stars (31,195 vs 2,427) | 🤖 auto (high) |
-| **[appautomaton/latex-arxiv-SKILL](https://github.com/appautomaton/latex-arxiv-skill)** | **[nexu-io/open-design](https://github.com/nexu-io/open-design)** | 222.84x the stars (114,096 vs 512) | 🤖 auto (high) |
-| **[framerslab/agentos](https://github.com/framerslab/agentos)** | **[HKUDS/DeepTutor](https://github.com/hkuds/deeptutor)** | 99.69x the stars (69,984 vs 702) | 🤖 auto (high) |
-| **[jacobaraujo7/remote_pi](https://github.com/jacobaraujo7/remote_pi)** | **[getpaseo/paseo](https://github.com/getpaseo/paseo)** | 54.82x the stars (29,382 vs 536) | 🤖 auto (high) |
+| **[IvanMurzak/Godot-MCP](https://github.com/ivanmurzak/godot-mcp)** | **[nexu-io/open-design](https://github.com/nexu-io/open-design)** | 237.95x the stars (114,217 vs 480) | 🤖 auto (high) |
+| **[Lampese/codex-switcher](https://github.com/lampese/codex-switcher)** | **[WhiteBr1ck/agy-powertools](https://github.com/whitebr1ck/agy-powertools)** | 7.47x the stars (7,600 vs 1,017) | 🤖 auto (high) |
+| **[framerslab/agentos](https://github.com/framerslab/agentos)** | **[HKUDS/DeepTutor](https://github.com/hkuds/deeptutor)** | 99.90x the stars (70,129 vs 702) | 🤖 auto (high) |
+| **[giuseppe-trisciuoglio/developer-kit](https://github.com/giuseppe-trisciuoglio/developer-kit)** | **[breferrari/obsidian-mind](https://github.com/breferrari/obsidian-mind)** | 14.69x the stars (5,640 vs 384) | 🤖 auto (high) |
+| **[golutra/golutra](https://github.com/golutra/golutra)** | **[NousResearch/hermes-agent](https://github.com/nousresearch/hermes-agent)** | 71.46x the stars (278,479 vs 3,897) | 🤖 auto (high) |
+| **[google/artemis](https://github.com/google/artemis)** | **[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/omniroute)** | 4.93x the stars (98,243 vs 19,947) | 🤖 auto (high) |
+| **[jacobaraujo7/remote_pi](https://github.com/jacobaraujo7/remote_pi)** | **[getpaseo/paseo](https://github.com/getpaseo/paseo)** | 55.00x the stars (29,481 vs 536) | 🤖 auto (high) |
+| **[josstei/maestro-orchestrate](https://github.com/josstei/maestro-orchestrate)** | **[microsoft/TokenEconomizer](https://github.com/microsoft/tokeneconomizer)** | 19.74x the stars (9,812 vs 497) | 🤖 auto (high) |
 | **[jtydhr88/comfyui-custom-node-skills](https://github.com/jtydhr88/comfyui-custom-node-skills)** | **[FrancyJGLisboa/agent-skills-platform](https://github.com/francyjglisboa/agent-skills-platform)** | 7.35x the stars (2,426 vs 330) | 🤖 auto (high) |
-| **[kagisearch/kagimcp](https://github.com/kagisearch/kagimcp)** | **[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/omniroute)** | 166.19x the stars (97,883 vs 589) | 🤖 auto (high) |
-| **[matrixorigin/memoria](https://github.com/matrixorigin/memoria)** | **[affaan-m/ECC](https://github.com/affaan-m/ecc)** | 520.31x the stars (331,957 vs 638) | 🤖 auto (high) |
-| **[maximhq/bifrost](https://github.com/maximhq/bifrost)** | **[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/omniroute)** | 9.10x the stars (97,883 vs 10,759) | 🤖 auto (high) |
-| **[microsoft/power-platform-skills](https://github.com/microsoft/power-platform-skills)** | **[getpaseo/paseo](https://github.com/getpaseo/paseo)** | 23.08x the stars (29,382 vs 1,273) | 🤖 auto (high) |
-| **[mirabase/mirabase](https://github.com/mirabase/mirabase)** | **[affaan-m/ECC](https://github.com/affaan-m/ecc)** | 157.18x the stars (331,957 vs 2,112) | 🤖 auto (high) |
-| **[mnemon-dev/mnemon](https://github.com/mnemon-dev/mnemon)** | **[affaan-m/ECC](https://github.com/affaan-m/ecc)** | 407.31x the stars (331,957 vs 815) | 🤖 auto (high) |
-| **[routatic/proxy](https://github.com/routatic/proxy)** | **[farion1231/cc-switch](https://github.com/farion1231/cc-switch)** | 168.06x the stars (165,206 vs 983) | 🤖 auto (high) |
-| **[savannahfeder/agentbox](https://github.com/savannahfeder/agentbox)** | **[callstack/agent-device](https://github.com/callstack/agent-device)** | 11.89x the stars (5,946 vs 500) | 🤖 auto (high) |
-| **[tigerless-labs/agent-memory](https://github.com/tigerless-labs/agent-memory)** | **[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/omniroute)** | 31.93x the stars (97,883 vs 3,066) | 🤖 auto (high) |
-| **[giuseppe-trisciuoglio/developer-kit](https://github.com/giuseppe-trisciuoglio/developer-kit)** | **[thedivergentai/Game-Dev-Agentic-Skills](https://github.com/thedivergentai/game-dev-agentic-skills)** | 2.95x the stars (1,130 vs 383) | 🤖 auto (high) |
-| **[AMAP-ML/LongHorizon-Harness](https://github.com/amap-ml/longhorizon-harness)** | **[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/omniroute)** | 50.33x the stars (97,883 vs 1,945) | 🤖 auto (medium) |
-| **[RooAGI/Membrick](https://github.com/rooagi/membrick)** | **[Gentleman-Programming/engram](https://github.com/gentleman-programming/engram)** | 14.52x the stars (8,755 vs 603) | 🤖 auto (medium) |
-| **[zilliztech/memsearch](https://github.com/zilliztech/memsearch)** | **[HKUDS/DeepTutor](https://github.com/hkuds/deeptutor)** | 22.33x the stars (69,984 vs 3,134) | 🤖 auto (medium) |
-| **[josstei/maestro-orchestrate](https://github.com/josstei/maestro-orchestrate)** | **[hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/claude-code-agent-monitor)** | 2.60x the stars (1,289 vs 496) | 🤖 auto (high) |
-| **[ndycode/codex-multi-auth](https://github.com/ndycode/codex-multi-auth)** | **[nejib1/Free-LLM](https://github.com/nejib1/free-llm)** | 2.55x the stars (1,507 vs 591) | 🤖 auto (high) |
-| **[LnYo-Cly/ai4j](https://github.com/lnyo-cly/ai4j)** | **[vstorm-co/agenticos](https://github.com/vstorm-co/agenticos)** | 2.53x the stars (1,119 vs 443) | 🤖 auto (high) |
-| **[johannesjo/parallel-code](https://github.com/johannesjo/parallel-code)** | **[leepokai/Codync](https://github.com/leepokai/codync)** | 2.49x the stars (2,847 vs 1,144) | 🤖 auto (high) |
-| **[grpcer/ownmem](https://github.com/grpcer/ownmem)** | **[Gentleman-Programming/engram](https://github.com/gentleman-programming/engram)** | 20.36x the stars (8,755 vs 430) | 🤖 auto (medium) |
-| **[basketikun/chatgpt2api](https://github.com/basketikun/chatgpt2api)** | **[decolua/9router](https://github.com/decolua/9router)** | 4.66x the stars (33,774 vs 7,248) | 🤖 auto (medium) |
-| **[0xK3vin/MegaMemory](https://github.com/0xk3vin/megamemory)** | **[Gentleman-Programming/engram](https://github.com/gentleman-programming/engram)** | 9.10x the stars (8,755 vs 962) | 🤖 auto (medium) |
-| **[athola/night-market-flow](https://github.com/athola/night-market-flow)** | **[hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/claude-code-agent-monitor)** | 3.55x the stars (1,289 vs 363) | 🤖 auto (high) |
-| **[langfuse/langfuse](https://github.com/langfuse/langfuse)** | **[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/omniroute)** | 2.50x the stars (97,883 vs 39,222) | 🤖 auto (medium) |
-| **[vibeeval/vibecosystem](https://github.com/vibeeval/vibecosystem)** | **[thedivergentai/Game-Dev-Agentic-Skills](https://github.com/thedivergentai/game-dev-agentic-skills)** | 2.04x the stars (1,130 vs 554) | 🤖 auto (high) |
-| **[SethGammon/Citadel](https://github.com/sethgammon/citadel)** | **[pedrohcgs/claude-code-my-workflow](https://github.com/pedrohcgs/claude-code-my-workflow)** | 1.93x the stars (1,825 vs 947) | 🤖 auto (high) |
-| **[QuantumNous/new-api](https://github.com/quantumnous/new-api)** | **[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/omniroute)** | 1.80x the stars (97,883 vs 54,441) | 🤖 auto (high) |
-| **[LodyAI/Lody](https://github.com/lodyai/lody)** | **[getpaseo/paseo](https://github.com/getpaseo/paseo)** | 12.91x the stars (29,382 vs 2,276) | 🤖 auto (medium) |
-| **[saadkamal/opensky](https://github.com/saadkamal/opensky)** | **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** | 4.81x the stars (47,393 vs 9,849) | 🤖 auto (medium) |
-| **[career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops)** | **[affaan-m/ECC](https://github.com/affaan-m/ecc)** | 3.62x the stars (331,957 vs 91,677) | 🤖 auto (medium) |
-| **[okf-memory/okf-agent-memory](https://github.com/okf-memory/okf-agent-memory)** | **[huytieu/COG-second-brain](https://github.com/huytieu/cog-second-brain)** | 1.79x the stars (1,631 vs 912) | 🤖 auto (high) |
-| **[Archive228/loopkit](https://github.com/archive228/loopkit)** | **[thedivergentai/Game-Dev-Agentic-Skills](https://github.com/thedivergentai/game-dev-agentic-skills)** | 1.49x the stars (1,130 vs 760) | 🤖 auto (medium) |
-| **[BennyKok/omg.dev](https://github.com/bennykok/omg.dev)** | **[greenfield-inc/Pane](https://github.com/greenfield-inc/pane)** | 1.42x the stars (800 vs 565) | 🤖 auto (medium) |
-| **[WenyuChiou/ai-research-skills](https://github.com/wenyuchiou/ai-research-skills)** | **[thedivergentai/Game-Dev-Agentic-Skills](https://github.com/thedivergentai/game-dev-agentic-skills)** | 1.46x the stars (1,130 vs 775) | 🤖 auto (medium) |
+| **[kagisearch/kagimcp](https://github.com/kagisearch/kagimcp)** | **[nexu-io/open-design](https://github.com/nexu-io/open-design)** | 193.92x the stars (114,217 vs 589) | 🤖 auto (high) |
+| **[lili-luo/aicoding-cookbook](https://github.com/lili-luo/aicoding-cookbook)** | **[openfilm/openfilm](https://github.com/openfilm/openfilm)** | 18.81x the stars (12,697 vs 675) | 🤖 auto (high) |
+| **[matrixorigin/memoria](https://github.com/matrixorigin/memoria)** | **[affaan-m/ECC](https://github.com/affaan-m/ecc)** | 519.50x the stars (332,477 vs 640) | 🤖 auto (high) |
+| **[maximhq/bifrost](https://github.com/maximhq/bifrost)** | **[farion1231/cc-switch](https://github.com/farion1231/cc-switch)** | 15.35x the stars (165,474 vs 10,777) | 🤖 auto (high) |
+| **[microsoft/power-platform-skills](https://github.com/microsoft/power-platform-skills)** | **[getpaseo/paseo](https://github.com/getpaseo/paseo)** | 23.09x the stars (29,481 vs 1,277) | 🤖 auto (high) |
+| **[mirabase/mirabase](https://github.com/mirabase/mirabase)** | **[affaan-m/ECC](https://github.com/affaan-m/ecc)** | 152.44x the stars (332,477 vs 2,181) | 🤖 auto (high) |
+| **[mnemon-dev/mnemon](https://github.com/mnemon-dev/mnemon)** | **[affaan-m/ECC](https://github.com/affaan-m/ecc)** | 406.45x the stars (332,477 vs 818) | 🤖 auto (high) |
+| **[savannahfeder/agentbox](https://github.com/savannahfeder/agentbox)** | **[callstack/agent-device](https://github.com/callstack/agent-device)** | 11.88x the stars (5,953 vs 501) | 🤖 auto (high) |
+| **[MemTensor/memmy-agent](https://github.com/memtensor/memmy-agent)** | **[akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory)** | 7.18x the stars (17,469 vs 2,432) | 🤖 auto (medium) |
+| **[johannesjo/parallel-code](https://github.com/johannesjo/parallel-code)** | **[leepokai/Codync](https://github.com/leepokai/codync)** | 2.68x the stars (3,069 vs 1,145) | 🤖 auto (high) |
+| **[zilliztech/memsearch](https://github.com/zilliztech/memsearch)** | **[HKUDS/DeepTutor](https://github.com/hkuds/deeptutor)** | 22.36x the stars (70,129 vs 3,137) | 🤖 auto (medium) |
+| **[ndycode/codex-multi-auth](https://github.com/ndycode/codex-multi-auth)** | **[nejib1/Free-LLM](https://github.com/nejib1/free-llm)** | 2.56x the stars (1,516 vs 592) | 🤖 auto (high) |
+| **[tigerless-labs/agent-memory](https://github.com/tigerless-labs/agent-memory)** | **[affaan-m/ECC](https://github.com/affaan-m/ecc)** | 107.70x the stars (332,477 vs 3,087) | 🤖 auto (medium) |
+| **[newsnowlabs/dockside](https://github.com/newsnowlabs/dockside)** | **[greenfield-inc/Pane](https://github.com/greenfield-inc/pane)** | 2.47x the stars (803 vs 325) | 🤖 auto (high) |
+| **[basketikun/chatgpt2api](https://github.com/basketikun/chatgpt2api)** | **[decolua/9router](https://github.com/decolua/9router)** | 4.66x the stars (33,808 vs 7,255) | 🤖 auto (medium) |
+| **[LodyAI/Lody](https://github.com/lodyai/lody)** | **[getpaseo/paseo](https://github.com/getpaseo/paseo)** | 12.80x the stars (29,481 vs 2,304) | 🤖 auto (medium) |
+| **[vibeeval/vibecosystem](https://github.com/vibeeval/vibecosystem)** | **[thedivergentai/Game-Dev-Agentic-Skills](https://github.com/thedivergentai/game-dev-agentic-skills)** | 2.08x the stars (1,152 vs 554) | 🤖 auto (high) |
+| **[SethGammon/Citadel](https://github.com/sethgammon/citadel)** | **[pedrohcgs/claude-code-my-workflow](https://github.com/pedrohcgs/claude-code-my-workflow)** | 1.93x the stars (1,830 vs 947) | 🤖 auto (high) |
+| **[saadkamal/opensky](https://github.com/saadkamal/opensky)** | **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** | 4.77x the stars (48,064 vs 10,069) | 🤖 auto (medium) |
+| **[okf-memory/okf-agent-memory](https://github.com/okf-memory/okf-agent-memory)** | **[huytieu/COG-second-brain](https://github.com/huytieu/cog-second-brain)** | 1.79x the stars (1,634 vs 912) | 🤖 auto (high) |
+| **[RooAGI/Membrick](https://github.com/rooagi/membrick)** | **[huytieu/COG-second-brain](https://github.com/huytieu/cog-second-brain)** | 2.71x the stars (1,634 vs 603) | 🤖 auto (medium) |
+| **[career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops)** | **[affaan-m/ECC](https://github.com/affaan-m/ecc)** | 3.62x the stars (332,477 vs 91,903) | 🤖 auto (medium) |
+| **[WenyuChiou/ai-research-skills](https://github.com/wenyuchiou/ai-research-skills)** | **[thedivergentai/Game-Dev-Agentic-Skills](https://github.com/thedivergentai/game-dev-agentic-skills)** | 1.49x the stars (1,152 vs 775) | 🤖 auto (medium) |
+| **[Archive228/loopkit](https://github.com/archive228/loopkit)** | **[thedivergentai/Game-Dev-Agentic-Skills](https://github.com/thedivergentai/game-dev-agentic-skills)** | 1.52x the stars (1,152 vs 760) | 🤖 auto (medium) |
+| **[BennyKok/omg.dev](https://github.com/bennykok/omg.dev)** | **[greenfield-inc/Pane](https://github.com/greenfield-inc/pane)** | 1.42x the stars (803 vs 566) | 🤖 auto (medium) |
 
 ### Retired tools
 
 | Tool | Category | Stars | Status | Note |
 | --- | --- | --- | --- | --- |
-| **[career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops)** | gateways | 91.7k | 🔻 Superseded | 3.62x the stars (331,957 vs 91,677) |
-| **[QuantumNous/new-api](https://github.com/QuantumNous/new-api)** | gateways | 54.4k | 🔻 Superseded | 1.80x the stars (97,883 vs 54,441) |
-| **[langfuse/langfuse](https://github.com/langfuse/langfuse)** | gateways | 39.2k | 🔻 Superseded | 2.50x the stars (97,883 vs 39,222) |
-| **[CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)** | gateways | 17.1k | 🔻 Superseded | 19.37x the stars (331,957 vs 17,134) |
-| **[maximhq/bifrost](https://github.com/maximhq/bifrost)** | gateways | 10.8k | 🔻 Superseded | 9.10x the stars (97,883 vs 10,759) |
-| **[saadkamal/opensky](https://github.com/saadkamal/opensky)** | mobile | 9.8k | 🔻 Superseded | 4.81x the stars (47,393 vs 9,849) |
-| **[basketikun/chatgpt2api](https://github.com/basketikun/chatgpt2api)** | billing | 7.2k | 🔻 Superseded | 4.66x the stars (33,774 vs 7,248) |
-| **[zilliztech/memsearch](https://github.com/zilliztech/memsearch)** | sessions | 3.1k | 🔻 Superseded | 22.33x the stars (69,984 vs 3,134) |
-| **[tigerless-labs/agent-memory](https://github.com/tigerless-labs/agent-memory)** | gateways | 3.1k | 🔻 Superseded | 31.93x the stars (97,883 vs 3,066) |
-| **[MemTensor/memmy-agent](https://github.com/MemTensor/memmy-agent)** | gateways | 2.4k | 🔻 Superseded | 12.85x the stars (31,195 vs 2,427) |
-| **[LodyAI/Lody](https://github.com/LodyAI/Lody)** | mobile | 2.3k | 🔻 Superseded | 12.91x the stars (29,382 vs 2,276) |
-| **[mirabase/mirabase](https://github.com/mirabase/mirabase)** | gateways | 2.1k | 🔻 Superseded | 157.18x the stars (331,957 vs 2,112) |
-| **[AMAP-ML/LongHorizon-Harness](https://github.com/AMAP-ML/LongHorizon-Harness)** | gateways | 1.9k | 🔻 Superseded | 50.33x the stars (97,883 vs 1,945) |
-| **[microsoft/power-platform-skills](https://github.com/microsoft/power-platform-skills)** | mobile | 1.3k | 🔻 Superseded | 23.08x the stars (29,382 vs 1,273) |
-| **[johannesjo/parallel-code](https://github.com/johannesjo/parallel-code)** | mobile | 1.1k | 🔻 Superseded | 2.49x the stars (2,847 vs 1,144) |
-| **[Lampese/codex-switcher](https://github.com/Lampese/codex-switcher)** | billing | 1k | 🔻 Superseded | 7.46x the stars (7,573 vs 1,015) |
-| **[routatic/proxy](https://github.com/routatic/proxy)** | providers | 983 | 🔻 Superseded | 168.06x the stars (165,206 vs 983) |
-| **[0xK3vin/MegaMemory](https://github.com/0xK3vin/MegaMemory)** | sessions | 962 | 🔻 Superseded | 9.10x the stars (8,755 vs 962) |
-| **[SethGammon/Citadel](https://github.com/SethGammon/Citadel)** | isolation-parallelism | 947 | 🔻 Superseded | 1.93x the stars (1,825 vs 947) |
-| **[okf-memory/okf-agent-memory](https://github.com/okf-memory/okf-agent-memory)** | sessions | 912 | 🔻 Superseded | 1.79x the stars (1,631 vs 912) |
-| **[mnemon-dev/mnemon](https://github.com/mnemon-dev/mnemon)** | gateways | 815 | 🔻 Superseded | 407.31x the stars (331,957 vs 815) |
-| **[WenyuChiou/ai-research-skills](https://github.com/WenyuChiou/ai-research-skills)** | desktop-ui | 775 | 🔻 Superseded | 1.46x the stars (1,130 vs 775) |
-| **[Archive228/loopkit](https://github.com/Archive228/loopkit)** | desktop-ui | 760 | 🔻 Superseded | 1.49x the stars (1,130 vs 760) |
-| **[framerslab/agentos](https://github.com/framerslab/agentos)** | sessions | 702 | 🔻 Superseded | 99.69x the stars (69,984 vs 702) |
-| **[matrixorigin/memoria](https://github.com/matrixorigin/memoria)** | gateways | 638 | 🔻 Superseded | 520.31x the stars (331,957 vs 638) |
-| **[RooAGI/Membrick](https://github.com/RooAGI/Membrick)** | sessions | 603 | 🔻 Superseded | 14.52x the stars (8,755 vs 603) |
-| **[ndycode/codex-multi-auth](https://github.com/ndycode/codex-multi-auth)** | billing | 591 | 🔻 Superseded | 2.55x the stars (1,507 vs 591) |
-| **[kagisearch/kagimcp](https://github.com/kagisearch/kagimcp)** | gateways | 589 | 🔻 Superseded | 166.19x the stars (97,883 vs 589) |
-| **[BennyKok/omg.dev](https://github.com/BennyKok/omg.dev)** | mobile | 565 | 🔻 Superseded | 1.42x the stars (800 vs 565) |
-| **[vibeeval/vibecosystem](https://github.com/vibeeval/vibecosystem)** | desktop-ui | 554 | 🔻 Superseded | 2.04x the stars (1,130 vs 554) |
-| **[jacobaraujo7/remote_pi](https://github.com/jacobaraujo7/remote_pi)** | mobile | 536 | 🔻 Superseded | 54.82x the stars (29,382 vs 536) |
-| **[appautomaton/latex-arxiv-SKILL](https://github.com/appautomaton/latex-arxiv-SKILL)** | model-routing | 512 | 🔻 Superseded | 222.84x the stars (114,096 vs 512) |
-| **[savannahfeder/agentbox](https://github.com/savannahfeder/agentbox)** | mobile | 500 | 🔻 Superseded | 11.89x the stars (5,946 vs 500) |
-| **[josstei/maestro-orchestrate](https://github.com/josstei/maestro-orchestrate)** | desktop-ui | 496 | 🔻 Superseded | 2.60x the stars (1,289 vs 496) |
-| **[IvanMurzak/Godot-MCP](https://github.com/IvanMurzak/Godot-MCP)** | desktop-ui | 478 | 🔻 Superseded | 92.62x the stars (44,274 vs 478) |
-| **[AndrewDryga/emisar](https://github.com/AndrewDryga/emisar)** | mobile | 470 | 🔻 Superseded | 62.51x the stars (29,382 vs 470) |
-| **[LnYo-Cly/ai4j](https://github.com/LnYo-Cly/ai4j)** | gateways | 443 | 🔻 Superseded | 2.53x the stars (1,119 vs 443) |
-| **[grpcer/ownmem](https://github.com/grpcer/ownmem)** | sessions | 430 | 🔻 Superseded | 20.36x the stars (8,755 vs 430) |
-| **[giuseppe-trisciuoglio/developer-kit](https://github.com/giuseppe-trisciuoglio/developer-kit)** | desktop-ui | 383 | 🔻 Superseded | 2.95x the stars (1,130 vs 383) |
+| **[career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops)** | gateways | 91.9k | 🔻 Superseded | 3.62x the stars (332,477 vs 91,903) |
+| **[google/artemis](https://github.com/google/artemis)** | mobile | 19.9k | 🔻 Superseded | 4.93x the stars (98,243 vs 19,947) |
+| **[CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)** | gateways | 17.2k | 🔻 Superseded | 19.34x the stars (332,477 vs 17,187) |
+| **[maximhq/bifrost](https://github.com/maximhq/bifrost)** | analytics | 10.8k | 🔻 Superseded | 15.35x the stars (165,474 vs 10,777) |
+| **[saadkamal/opensky](https://github.com/saadkamal/opensky)** | mobile | 10.1k | 🔻 Superseded | 4.77x the stars (48,064 vs 10,069) |
+| **[basketikun/chatgpt2api](https://github.com/basketikun/chatgpt2api)** | billing | 7.3k | 🔻 Superseded | 4.66x the stars (33,808 vs 7,255) |
+| **[golutra/golutra](https://github.com/golutra/golutra)** | sessions | 3.9k | 🔻 Superseded | 71.46x the stars (278,479 vs 3,897) |
+| **[zilliztech/memsearch](https://github.com/zilliztech/memsearch)** | agent-runtime | 3.1k | 🔻 Superseded | 22.36x the stars (70,129 vs 3,137) |
+| **[tigerless-labs/agent-memory](https://github.com/tigerless-labs/agent-memory)** | gateways | 3.1k | 🔻 Superseded | 107.70x the stars (332,477 vs 3,087) |
+| **[MemTensor/memmy-agent](https://github.com/MemTensor/memmy-agent)** | gateways | 2.4k | 🔻 Superseded | 7.18x the stars (17,469 vs 2,432) |
+| **[LodyAI/Lody](https://github.com/LodyAI/Lody)** | mobile | 2.3k | 🔻 Superseded | 12.80x the stars (29,481 vs 2,304) |
+| **[mirabase/mirabase](https://github.com/mirabase/mirabase)** | gateways | 2.2k | 🔻 Superseded | 152.44x the stars (332,477 vs 2,181) |
+| **[microsoft/power-platform-skills](https://github.com/microsoft/power-platform-skills)** | mobile | 1.3k | 🔻 Superseded | 23.09x the stars (29,481 vs 1,277) |
+| **[johannesjo/parallel-code](https://github.com/johannesjo/parallel-code)** | mobile | 1.1k | 🔻 Superseded | 2.68x the stars (3,069 vs 1,145) |
+| **[Lampese/codex-switcher](https://github.com/Lampese/codex-switcher)** | billing | 1k | 🔻 Superseded | 7.47x the stars (7,600 vs 1,017) |
+| **[SethGammon/Citadel](https://github.com/SethGammon/Citadel)** | isolation-parallelism | 947 | 🔻 Superseded | 1.93x the stars (1,830 vs 947) |
+| **[okf-memory/okf-agent-memory](https://github.com/okf-memory/okf-agent-memory)** | agent-runtime | 912 | 🔻 Superseded | 1.79x the stars (1,634 vs 912) |
+| **[mnemon-dev/mnemon](https://github.com/mnemon-dev/mnemon)** | gateways | 818 | 🔻 Superseded | 406.45x the stars (332,477 vs 818) |
+| **[WenyuChiou/ai-research-skills](https://github.com/WenyuChiou/ai-research-skills)** | desktop-ui | 775 | 🔻 Superseded | 1.49x the stars (1,152 vs 775) |
+| **[Archive228/loopkit](https://github.com/Archive228/loopkit)** | desktop-ui | 760 | 🔻 Superseded | 1.52x the stars (1,152 vs 760) |
+| **[framerslab/agentos](https://github.com/framerslab/agentos)** | agent-runtime | 702 | 🔻 Superseded | 99.90x the stars (70,129 vs 702) |
+| **[lili-luo/aicoding-cookbook](https://github.com/lili-luo/aicoding-cookbook)** | agent-runtime-desktop-ui | 675 | 🔻 Superseded | 18.81x the stars (12,697 vs 675) |
+| **[matrixorigin/memoria](https://github.com/matrixorigin/memoria)** | gateways | 640 | 🔻 Superseded | 519.50x the stars (332,477 vs 640) |
+| **[RooAGI/Membrick](https://github.com/RooAGI/Membrick)** | agent-runtime | 603 | 🔻 Superseded | 2.71x the stars (1,634 vs 603) |
+| **[ndycode/codex-multi-auth](https://github.com/ndycode/codex-multi-auth)** | billing | 592 | 🔻 Superseded | 2.56x the stars (1,516 vs 592) |
+| **[kagisearch/kagimcp](https://github.com/kagisearch/kagimcp)** | gateways | 589 | 🔻 Superseded | 193.92x the stars (114,217 vs 589) |
+| **[BennyKok/omg.dev](https://github.com/BennyKok/omg.dev)** | mobile | 566 | 🔻 Superseded | 1.42x the stars (803 vs 566) |
+| **[vibeeval/vibecosystem](https://github.com/vibeeval/vibecosystem)** | desktop-ui | 554 | 🔻 Superseded | 2.08x the stars (1,152 vs 554) |
+| **[jacobaraujo7/remote_pi](https://github.com/jacobaraujo7/remote_pi)** | mobile | 536 | 🔻 Superseded | 55.00x the stars (29,481 vs 536) |
+| **[EliaAlberti/cpr-compress-preserve-resume](https://github.com/EliaAlberti/cpr-compress-preserve-resume)** | analytics | 534 | 🔻 Superseded | 309.88x the stars (165,474 vs 534) |
+| **[savannahfeder/agentbox](https://github.com/savannahfeder/agentbox)** | mobile | 501 | 🔻 Superseded | 11.88x the stars (5,953 vs 501) |
+| **[josstei/maestro-orchestrate](https://github.com/josstei/maestro-orchestrate)** | sessions | 497 | 🔻 Superseded | 19.74x the stars (9,812 vs 497) |
+| **[IvanMurzak/Godot-MCP](https://github.com/IvanMurzak/Godot-MCP)** | gateways | 480 | 🔻 Superseded | 237.95x the stars (114,217 vs 480) |
+| **[AndrewDryga/emisar](https://github.com/AndrewDryga/emisar)** | mobile | 470 | 🔻 Superseded | 62.73x the stars (29,481 vs 470) |
+| **[giuseppe-trisciuoglio/developer-kit](https://github.com/giuseppe-trisciuoglio/developer-kit)** | desktop-ui | 384 | 🔻 Superseded | 14.69x the stars (5,640 vs 384) |
 | **[Ibrahim-3d/orchestrator-supaconductor](https://github.com/Ibrahim-3d/orchestrator-supaconductor)** | isolation-parallelism | 381 | 🔻 Superseded | 3.73x the stars (1,420 vs 381) |
-| **[GizClaw/flowcraft](https://github.com/GizClaw/flowcraft)** | isolation-parallelism | 373 | 🔻 Superseded | 4.89x the stars (1,825 vs 373) |
-| **[athola/night-market-flow](https://github.com/athola/night-market-flow)** | desktop-ui | 363 | 🔻 Superseded | 3.55x the stars (1,289 vs 363) |
+| **[GizClaw/flowcraft](https://github.com/GizClaw/flowcraft)** | isolation-parallelism | 374 | 🔻 Superseded | 4.89x the stars (1,830 vs 374) |
 | **[jtydhr88/comfyui-custom-node-skills](https://github.com/jtydhr88/comfyui-custom-node-skills)** | desktop-ui | 330 | 🔻 Superseded | 7.35x the stars (2,426 vs 330) |
-| **[AlickH/Copool](https://github.com/AlickH/Copool)** | billing | 322 | 🔻 Superseded | 23.52x the stars (7,573 vs 322) |
+| **[newsnowlabs/dockside](https://github.com/newsnowlabs/dockside)** | mobile | 325 | 🔻 Superseded | 2.47x the stars (803 vs 325) |
 
 ---
 
@@ -2929,4 +2834,4 @@ The pipeline runs daily at 04:17 UTC ([workflow](.github/workflows/daily.yml)); 
 
 ---
 
-<sub>Generated by `agentindex` v1.0.0 on 2026-12-30 11:56 UTC. 226 live tools · 130 candidates rejected by the quality gates.</sub>
+<sub>Generated by `agentindex` v1.0.0 on 2026-12-31 12:22 UTC. 232 live tools · 129 candidates rejected by the quality gates.</sub>

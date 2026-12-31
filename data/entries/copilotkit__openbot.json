@@ -6,9 +6,9 @@
   "url": "https://github.com/CopilotKit/OpenBot",
   "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
   "homepage": "https://open.bot",
-  "stars": 17134,
-  "forks": 2196,
-  "open_issues": 488,
+  "stars": 17187,
+  "forks": 2205,
+  "open_issues": 497,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -21,33 +21,33 @@
     "mcp"
   ],
   "created_at": "2026-08-17T00:44:59Z",
-  "updated_at": "2026-12-30T11:44:20Z",
-  "pushed_at": "2026-12-30T06:59:45Z",
+  "updated_at": "2026-12-31T11:42:48Z",
+  "pushed_at": "2026-12-31T10:15:34Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 135,
+  "age_days": 136,
   "days_since_push": 0,
   "health_score": 73,
   "health_components": {
     "popularity": 84.7,
-    "momentum": 53.0,
+    "momentum": 54.7,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 36.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 318,
+    "stars_gained": 328,
     "days_span": 5,
-    "stars_per_day": 63.6,
-    "lifetime_stars_per_day": 126.92,
+    "stars_per_day": 65.6,
+    "lifetime_stars_per_day": 126.38,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "CopilotKit/OpenBot",
-    "readme_chars": 61292,
+    "readme_chars": 61352,
     "capabilities": [
       "auto-failover",
       "worktree-isolation",
@@ -164,11 +164,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:54:16+00:00",
+  "fetched_at": "2026-12-31T12:20:41+00:00",
   "categories": [
+    "agent-runtime",
     "gateways",
-    "model-routing",
-    "sessions"
+    "model-routing"
   ],
   "primary_category": "gateways",
   "lifecycle": {
@@ -198,14 +198,14 @@
         "session-persistence",
         "worktree-isolation"
       ],
-      "star_ratio": 19.374,
-      "momentum_ratio": 11.053,
+      "star_ratio": 19.345,
+      "momentum_ratio": 9.829,
       "setup_delta": -7,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (10/10)",
-        "19.37x the stars (331,957 vs 17,134)",
-        "11.05x the star velocity (703.0/day vs 63.6/day)",
+        "19.34x the stars (332,477 vs 17,187)",
+        "9.83x the star velocity (644.8/day vs 65.6/day)",
         "no harder to set up (57 vs 64 friction)"
       ],
       "reasons_zh": [],

@@ -6,7 +6,7 @@
   "url": "https://github.com/automagik-si/genie",
   "description": "Wishes in, PRs out. CLI agent that interviews you, plans the work, dispatches parallel agents in isolated worktrees, and reviews code before you see it.",
   "homepage": "https://docs.automagik.si/t/genie",
-  "stars": 354,
+  "stars": 355,
   "forks": 59,
   "open_issues": 6,
   "language": "TypeScript",
@@ -34,26 +34,26 @@
     "worktrees"
   ],
   "created_at": "2025-08-01T02:00:02Z",
-  "updated_at": "2026-12-29T16:54:53Z",
-  "pushed_at": "2026-12-29T21:20:10Z",
+  "updated_at": "2026-12-31T07:35:42Z",
+  "pushed_at": "2026-12-30T20:34:27Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 516,
+  "age_days": 517,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
     "popularity": 51.0,
-    "momentum": 0.3,
+    "momentum": 0.5,
     "maintenance": 100.0,
     "documentation": 58.0,
     "accessibility": 100.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 0.4,
+    "stars_per_day": 0.6,
     "lifetime_stars_per_day": 0.69,
     "basis": "history",
     "is_fast_riser": false
@@ -160,9 +160,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:56:00+00:00",
+  "fetched_at": "2026-12-31T12:22:24+00:00",
   "categories": [
-    "agent-runtime",
+    "agent-runtime-desktop-ui",
     "desktop-ui",
     "isolation-parallelism"
   ],

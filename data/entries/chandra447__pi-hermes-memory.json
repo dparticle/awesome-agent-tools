@@ -6,7 +6,7 @@
   "url": "https://github.com/chandra447/pi-hermes-memory",
   "description": "Hermes-style persistent memory and learning loop for Pi coding agent",
   "homepage": "https://chandra447.github.io/pi-hermes-memory/",
-  "stars": 563,
+  "stars": 565,
   "forks": 155,
   "open_issues": 27,
   "language": "TypeScript",
@@ -19,27 +19,27 @@
     "pi"
   ],
   "created_at": "2026-04-23T12:03:56Z",
-  "updated_at": "2026-12-30T08:09:23Z",
+  "updated_at": "2026-12-30T17:35:35Z",
   "pushed_at": "2026-12-28T22:04:45Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 250,
-  "days_since_push": 1,
+  "age_days": 252,
+  "days_since_push": 2,
   "health_score": 49,
   "health_components": {
     "popularity": 55.0,
-    "momentum": 1.2,
+    "momentum": 1.5,
     "maintenance": 100.0,
     "documentation": 60.0,
     "accessibility": 34.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 7,
+    "stars_gained": 9,
     "days_span": 5,
-    "stars_per_day": 1.4,
-    "lifetime_stars_per_day": 2.25,
+    "stars_per_day": 1.8,
+    "lifetime_stars_per_day": 2.24,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -117,12 +117,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:55:41+00:00",
+  "fetched_at": "2026-12-31T12:22:05+00:00",
   "categories": [
-    "desktop-ui",
-    "sessions"
+    "agent-runtime",
+    "agent-runtime-desktop-ui",
+    "desktop-ui"
   ],
-  "primary_category": "sessions",
+  "primary_category": "agent-runtime",
   "lifecycle": {
     "state": "active",
     "note_en": "",

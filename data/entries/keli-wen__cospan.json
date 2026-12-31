@@ -6,8 +6,8 @@
   "url": "https://github.com/keli-wen/cospan",
   "description": "Unified coding agent orchestration — CLI, plugin & MCP for async delegation and programmable workflows across Antigravity, Codex, Claude Code, DeepSeek Harness, and Grok.",
   "homepage": "https://lastwhisper.dev/en/zen-of-harness-engineering/cospan-intro/",
-  "stars": 354,
-  "forks": 36,
+  "stars": 358,
+  "forks": 38,
   "open_issues": 11,
   "language": "JavaScript",
   "license": "MIT",
@@ -34,27 +34,27 @@
     "workflow-orchestration"
   ],
   "created_at": "2026-11-15T18:09:13Z",
-  "updated_at": "2026-12-29T13:24:39Z",
+  "updated_at": "2026-12-31T07:02:21Z",
   "pushed_at": "2026-12-29T14:13:37Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 44,
-  "days_since_push": 0,
-  "health_score": 57,
+  "age_days": 45,
+  "days_since_push": 1,
+  "health_score": 58,
   "health_components": {
-    "popularity": 51.0,
-    "momentum": 1.8,
+    "popularity": 51.1,
+    "momentum": 2.3,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 90.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 11,
+    "stars_gained": 14,
     "days_span": 5,
-    "stars_per_day": 2.2,
-    "lifetime_stars_per_day": 8.05,
+    "stars_per_day": 2.8,
+    "lifetime_stars_per_day": 7.96,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -170,13 +170,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:56:00+00:00",
+  "fetched_at": "2026-12-31T12:22:23+00:00",
   "categories": [
-    "agent-runtime",
+    "agent-runtime-desktop-ui",
     "desktop-ui",
-    "model-routing"
+    "sessions"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "sessions",
   "lifecycle": {
     "state": "active",
     "note_en": "",

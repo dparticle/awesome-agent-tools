@@ -6,9 +6,9 @@
   "url": "https://github.com/qybaihe/bla",
   "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
   "homepage": "https://bla.tools",
-  "stars": 9433,
-  "forks": 1129,
-  "open_issues": 7,
+  "stars": 9460,
+  "forks": 1132,
+  "open_issues": 0,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -33,27 +33,27 @@
     "webassembly"
   ],
   "created_at": "2026-10-25T05:25:45Z",
-  "updated_at": "2026-12-30T11:42:35Z",
-  "pushed_at": "2026-12-30T05:52:10Z",
+  "updated_at": "2026-12-31T11:23:09Z",
+  "pushed_at": "2026-12-30T17:13:30Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 66,
+  "age_days": 67,
   "days_since_push": 0,
-  "health_score": 71,
+  "health_score": 70,
   "health_components": {
     "popularity": 79.5,
-    "momentum": 31.5,
+    "momentum": 28.7,
     "maintenance": 100.0,
     "documentation": 81.0,
     "accessibility": 65.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 189,
+    "stars_gained": 172,
     "days_span": 5,
-    "stars_per_day": 37.8,
-    "lifetime_stars_per_day": 142.92,
+    "stars_per_day": 34.4,
+    "lifetime_stars_per_day": 141.19,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -131,7 +131,7 @@
     "agents": [],
     "summary_en": "English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Türkçe · Русский · Tiếng Việt · ไทย · Deutsch · Español · Français · Українська · Polski · Português (Brasil) · العربية · فارسی · Bahasa Indonesia · Italiano · Ελληνικά · മലയാളം · Roman Urdu · Română",
     "summary_zh": "",
-    "install_hint": "npx -y bla-agents@3.15.2 harden . --dry-run",
+    "install_hint": "npx -y bla-agents@3.16.0 harden . --dry-run",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
@@ -142,7 +142,7 @@
     "highlights": [
       "🧠 mu (μ) — Coding agent harness with a tiny judgment kernel (+9.5pp on Terminal-Bench 2.1).",
       "🤖 BotArk — Native macOS, Windows, iOS & Android workspace unifying Grok Bot, Google Antigravity, ChatGPT Dot, Meta Muse, Hark, Cue, and Hermes with multi-agent collaboration rooms, per-acco…",
-      "CLI and 31-Tool MCP Catalog"
+      "CLI and 32-Tool MCP Catalog"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -153,12 +153,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-30T11:54:22+00:00",
+  "fetched_at": "2026-12-31T12:20:46+00:00",
   "categories": [
-    "agent-runtime",
+    "agent-runtime-desktop-ui",
     "desktop-ui"
   ],
-  "primary_category": "agent-runtime",
+  "primary_category": "agent-runtime-desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

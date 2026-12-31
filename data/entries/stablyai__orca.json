@@ -6,9 +6,9 @@
   "url": "https://github.com/stablyai/orca",
   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
   "homepage": "https://orca.dev",
-  "stars": 224808,
-  "forks": 14694,
-  "open_issues": 15430,
+  "stars": 227555,
+  "forks": 14874,
+  "open_issues": 15265,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "yc-backed"
   ],
   "created_at": "2026-03-17T03:28:57Z",
-  "updated_at": "2026-12-30T11:53:49Z",
-  "pushed_at": "2026-12-30T11:53:58Z",
+  "updated_at": "2026-12-31T12:19:20Z",
+  "pushed_at": "2026-12-31T12:20:17Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 288,
+  "age_days": 289,
   "days_since_push": 0,
   "health_score": 93,
   "health_components": {
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 12298,
+    "stars_gained": 13247,
     "days_span": 5,
-    "stars_per_day": 2459.6,
-    "lifetime_stars_per_day": 780.58,
+    "stars_per_day": 2649.4,
+    "lifetime_stars_per_day": 787.39,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -168,7 +168,8 @@
     "highlights": [
       "Bot Schedules & Triggers: run a bot every weekday at 9, or when a pull request opens, a check fails, or a webhook fires.",
       "Mobile Emulator: run an iOS Simulator or Android emulator beside your agent, and let it tap, type, and check its own work.",
-      "Computer Use: when there's no CLI or API, agents can see and drive desktop apps and external browsers."
+      "Computer Use: when there's no CLI or API, agents can see and drive desktop apps and external browsers.",
+      "Automations: schedule prompts to run on any repo: nightly dependency bumps, weekly triage, flaky-test sweeps."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -179,9 +180,9 @@
     "seed_reason": "Run a fleet of parallel agents, each on your own subscription.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-30T11:54:05+00:00",
+  "fetched_at": "2026-12-31T12:20:30+00:00",
   "categories": [
-    "agent-runtime",
+    "agent-runtime-desktop-ui",
     "isolation-parallelism",
     "mobile"
   ],
