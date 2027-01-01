@@ -28,8 +28,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 316,
-  "days_since_push": 94,
+  "age_days": 317,
+  "days_since_push": 95,
   "health_score": 40,
   "health_components": {
     "popularity": 51.6,
@@ -41,9 +41,9 @@
   "tier": "watchlist",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 52,
+    "days_span": 53,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 1.21,
+    "lifetime_stars_per_day": 1.2,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -136,23 +136,23 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:22:21+00:00",
+  "fetched_at": "2027-01-01T12:51:20+00:00",
   "categories": [
-    "desktop-ui",
-    "isolation-parallelism"
+    "isolation-parallelism",
+    "parallelism"
   ],
-  "primary_category": "isolation-parallelism",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by chen9965/shift: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 chen9965/shift 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "chen9965/shift",
+    "note_en": "Superseded by iOfficeAI/AionUi: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 iOfficeAI/AionUi 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "iOfficeAI/AionUi",
     "challenger": "",
     "supersede": {
       "incumbent": "ibrahim-3d/orchestrator-supaconductor",
-      "challenger": "chen9965/shift",
+      "challenger": "iofficeai/aionui",
       "incumbent_name": "Ibrahim-3d/orchestrator-supaconductor",
-      "challenger_name": "chen9965/shift",
+      "challenger_name": "iOfficeAI/AionUi",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -164,15 +164,15 @@
         "parallel-execution",
         "worktree-isolation"
       ],
-      "star_ratio": 3.727,
-      "momentum_ratio": 17.2,
-      "setup_delta": -42,
+      "star_ratio": 92.142,
+      "momentum_ratio": 256.0,
+      "setup_delta": -70,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "3.73x the stars (1,420 vs 381)",
-        "17.20x the star velocity (0.9/day vs 0.0/day)",
-        "no harder to set up (30 vs 72 friction)"
+        "92.14x the stars (35,106 vs 381)",
+        "256.00x the star velocity (12.8/day vs 0.0/day)",
+        "no harder to set up (2 vs 72 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -185,24 +185,22 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "auto-failover",
+          "api-gateway",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
-          "multi-account-switching",
           "multi-agent-orchestration",
           "notifications",
           "parallel-execution",
-          "security-isolation",
-          "self-hosted",
+          "remote-control",
           "skills-plugins",
-          "usage-analytics",
+          "team-collaboration",
           "worktree-isolation"
         ],
         "incumbent_health": 40,
-        "challenger_health": 58,
+        "challenger_health": 65,
         "incumbent_setup_score": 72,
-        "challenger_setup_score": 30
+        "challenger_setup_score": 2
       }
     }
   }

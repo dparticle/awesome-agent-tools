@@ -8,7 +8,7 @@
   "homepage": "https://www.ai-driven-development.org",
   "stars": 615,
   "forks": 66,
-  "open_issues": 74,
+  "open_issues": 71,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -29,25 +29,25 @@
   ],
   "created_at": "2026-02-06T20:59:32Z",
   "updated_at": "2026-12-31T02:45:38Z",
-  "pushed_at": "2026-12-31T11:47:41Z",
+  "pushed_at": "2027-01-01T12:03:32Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 327,
+  "age_days": 328,
   "days_since_push": 0,
   "health_score": 57,
   "health_components": {
     "popularity": 55.8,
-    "momentum": 0.3,
+    "momentum": 0.2,
     "maintenance": 100.0,
     "documentation": 63.0,
     "accessibility": 96.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.4,
+    "stars_per_day": 0.2,
     "lifetime_stars_per_day": 1.88,
     "basis": "history",
     "is_fast_riser": false
@@ -129,13 +129,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:22:02+00:00",
+  "fetched_at": "2027-01-01T12:51:03+00:00",
   "categories": [
-    "agent-runtime",
+    "agent-runtime-desktop-ui",
     "desktop-ui",
     "sessions"
   ],
-  "primary_category": "agent-runtime",
+  "primary_category": "agent-runtime-desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

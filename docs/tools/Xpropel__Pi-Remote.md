@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 349 |
-| Star velocity | 0.8/day (history basis, 5d span) |
+| Stars | 350 |
+| Star velocity | 0.6/day (history basis, 5d span) |
 | Health score | 55/100 |
 | Documentation | 74/100 |
 | Tier | 🔹 Notable |
@@ -21,14 +21,18 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-10-28 |
-| Last push | 2026-12-31 (0 days ago) |
-| Analyzed README | 53,518 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-01 (0 days ago) |
+| Analyzed README | 71,914 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-account switching
 
 > e File Export & Keyboard Polish — Export remote files through the native iOS share sheet, plus WKWebView keyboard focus/resume polish and full iOS Safari PWA support.
+
+### Automatic failover
+
+> choice is saved on the device.
 
 ### Remote control
 
@@ -38,17 +42,11 @@
 
 > and submit Pull Requests to help optimize and improve it together!
 
-### Parallel execution
-
-> al › Voice Input, paired with universal 16kHz PCM WAV push-to-talk across Web, iOS, and Android.
-
 ### Model / provider routing
 
-> load) with 0600 masked key storage and pure in-memory audio forwarding.
+> pi process on Windows, macOS, or Linux at all times, while your browser, Android app, or iPhone stays synced in real time — letting you read replies, inspect referenced files, answer model questions, switch models, run…
 
 ### Session persistence
-
-> livery status.** Pi can accept a message while it is busy.
 
 ### Agent runtime
 
@@ -56,19 +54,19 @@
 
 ### Security & isolation
 
-> l random domains, and LAN IPs).
+> w progress and signal when Pi needs a reply or confirmation.
 
 ### Self-hostable
 
-> preview, provider brand badges, and background keep-alive settings to prevent OS throttling.
+> tings takes you to Android to change it.
 
 ### GUI / desktop app
 
-> : Pi Hosts on top (Add Device pairing) and Remote Control Devices below (live online Web / Phone / Tablet controller counts and roster), with an Add Control Device QR share panel (one-scan join link, native App deep lin…
+> your phone to join**: Scan the terminal QR or the local 127.0.0.1 QR page using the **Android / iOS app ("Scan QR")** or your phone camera (supports both universal #t= one-scan join and pi-remote:// native app deep link…
 
 ### Notifications
 
-> p --local or npm run relay:tunnel.
+> , you can allow details for the current verified, unencrypted session.
 
 ### Voice input
 
@@ -79,13 +77,13 @@
 - **Difficulty:** 🟢 Easy (friction score 30/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
-- **Quickest install:** `npm install`
+- **Quickest install:** `npm install -g @earendil-works/pi-coding-agent`
 
 **Signals that make it easy:** npx one-liner, global npm install, native installer / package
 
 **Signals that add work:** npm install/build
 
-**Configuration required:** environment variables, API key configuration, .env file, config.json/yaml/toml, sign-in required, database migration, server/reverse-proxy setup, process manager
+**Configuration required:** environment variables, API key configuration, .env file, config.json/yaml/toml, sign-in required, database dependency, database migration, server/reverse-proxy setup, process manager
 
 *Easy. install via npx one-liner, global npm install; needs npm install/build; configure environment variables, API key configuration; one-click setup*
 
@@ -111,7 +109,7 @@ Score **74/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 50.9 |
-| momentum | 0.7 |
+| momentum | 0.5 |
 | maintenance | 100.0 |
 | documentation | 74.0 |
 | accessibility | 70.0 |

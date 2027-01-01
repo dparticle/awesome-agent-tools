@@ -6,9 +6,9 @@
   "url": "https://github.com/artemnovitckii/claude-animation-skills",
   "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
   "homepage": "https://novitckii.com/resources/animation-skills/",
-  "stars": 4700,
-  "forks": 739,
-  "open_issues": 16,
+  "stars": 4888,
+  "forks": 765,
+  "open_issues": 18,
   "language": "HTML",
   "license": "MIT",
   "topics": [
@@ -23,27 +23,27 @@
     "voxel"
   ],
   "created_at": "2026-11-01T02:53:31Z",
-  "updated_at": "2026-12-31T12:17:59Z",
+  "updated_at": "2027-01-01T12:47:06Z",
   "pushed_at": "2026-12-14T01:59:55Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 60,
-  "days_since_push": 17,
+  "age_days": 61,
+  "days_since_push": 18,
   "health_score": 69,
   "health_components": {
-    "popularity": 73.4,
-    "momentum": 65.3,
+    "popularity": 73.8,
+    "momentum": 66.8,
     "maintenance": 92.0,
     "documentation": 35.0,
     "accessibility": 69.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 4700,
-    "days_span": 60,
-    "stars_per_day": 78.33,
-    "lifetime_stars_per_day": 78.33,
+    "stars_gained": 4888,
+    "days_span": 61,
+    "stars_per_day": 80.13,
+    "lifetime_stars_per_day": 80.13,
     "basis": "lifetime",
     "is_fast_riser": true
   },
@@ -115,7 +115,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:20:54+00:00",
+  "fetched_at": "2027-01-01T12:50:04+00:00",
   "categories": [
     "desktop-ui"
   ],

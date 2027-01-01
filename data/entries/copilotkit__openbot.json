@@ -6,9 +6,9 @@
   "url": "https://github.com/CopilotKit/OpenBot",
   "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
   "homepage": "https://open.bot",
-  "stars": 17187,
-  "forks": 2205,
-  "open_issues": 497,
+  "stars": 17212,
+  "forks": 2211,
+  "open_issues": 509,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -21,27 +21,27 @@
     "mcp"
   ],
   "created_at": "2026-08-17T00:44:59Z",
-  "updated_at": "2026-12-31T11:42:48Z",
-  "pushed_at": "2026-12-31T10:15:34Z",
+  "updated_at": "2027-01-01T12:42:02Z",
+  "pushed_at": "2027-01-01T12:48:37Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 136,
+  "age_days": 137,
   "days_since_push": 0,
   "health_score": 73,
   "health_components": {
     "popularity": 84.7,
-    "momentum": 54.7,
+    "momentum": 52.7,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 36.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 328,
+    "stars_gained": 316,
     "days_span": 5,
-    "stars_per_day": 65.6,
-    "lifetime_stars_per_day": 126.38,
+    "stars_per_day": 63.2,
+    "lifetime_stars_per_day": 125.64,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -164,11 +164,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:20:41+00:00",
+  "fetched_at": "2027-01-01T12:49:52+00:00",
   "categories": [
-    "agent-runtime",
     "gateways",
-    "model-routing"
+    "model-routing",
+    "model-routing-2"
   ],
   "primary_category": "gateways",
   "lifecycle": {
@@ -198,14 +198,14 @@
         "session-persistence",
         "worktree-isolation"
       ],
-      "star_ratio": 19.345,
-      "momentum_ratio": 9.829,
+      "star_ratio": 19.341,
+      "momentum_ratio": 9.07,
       "setup_delta": -7,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (10/10)",
-        "19.34x the stars (332,477 vs 17,187)",
-        "9.83x the star velocity (644.8/day vs 65.6/day)",
+        "19.34x the stars (332,891 vs 17,212)",
+        "9.07x the star velocity (573.2/day vs 63.2/day)",
         "no harder to set up (57 vs 64 friction)"
       ],
       "reasons_zh": [],

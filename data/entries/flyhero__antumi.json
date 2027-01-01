@@ -6,9 +6,9 @@
   "url": "https://github.com/flyhero/antumi",
   "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
   "homepage": "https://antumi.top",
-  "stars": 1686,
-  "forks": 237,
-  "open_issues": 72,
+  "stars": 1710,
+  "forks": 240,
+  "open_issues": 67,
   "language": "TypeScript",
   "license": "AGPL-3.0",
   "topics": [
@@ -27,33 +27,33 @@
     "multi-agent"
   ],
   "created_at": "2026-09-25T08:18:28Z",
-  "updated_at": "2026-12-31T11:36:58Z",
-  "pushed_at": "2026-12-31T10:06:15Z",
+  "updated_at": "2027-01-01T12:03:48Z",
+  "pushed_at": "2027-01-01T12:13:56Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 97,
+  "age_days": 98,
   "days_since_push": 0,
-  "health_score": 67,
+  "health_score": 68,
   "health_components": {
-    "popularity": 64.5,
-    "momentum": 41.7,
+    "popularity": 64.7,
+    "momentum": 44.0,
     "maintenance": 100.0,
     "documentation": 55.0,
     "accessibility": 88.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 250,
+    "stars_gained": 264,
     "days_span": 5,
-    "stars_per_day": 50.0,
-    "lifetime_stars_per_day": 17.38,
+    "stars_per_day": 52.8,
+    "lifetime_stars_per_day": 17.45,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "flyhero/antumi",
-    "readme_chars": 12842,
+    "readme_chars": 12851,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -64,7 +64,7 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "multi-account-switching": "ack, Feishu, Lark, DingTalk or WeCom.",
+      "multi-account-switching": "hu, Lark, DingTalk, WeCom or Discord.",
       "quota-management": "",
       "mobile-access": "tester checks the result.",
       "agent-runtime": "",
@@ -133,7 +133,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.557
+      "external_link_ratio": 1.556
     },
     "highlights": [
       "Agents are detected. On launch, Antumi finds the Claude Code, Codex and other CLIs already installed and signed in on your computer, and uses your existing accounts. No Antumi account is re…",
@@ -144,7 +144,7 @@
       "Agent 自动检测。 启动后识别电脑上已装、已登录的 Claude Code、Codex 等，沿用原来的账号，无需注册 Antumi 账号。",
       "额度用完，接着跑。 支持多账号的 Agent 检测到额度耗尽后，可以自动切到有额度的账号。也可以把当前会话移交给其他 Agent。",
       "会话接着聊。 终端里聊到一半的会话，一键接着聊，也可以在「设置 → 会话」导入全部历史会话。",
-      "在群里回答项目问题。 接入飞书、Lark、钉钉、企业微信或 Slack，同事在群里 @ 智能体，它默认只读你指定的项目，在原处回答。"
+      "在群里回答项目问题。 接入飞书、Lark、钉钉、企业微信、Slack 或 Discord，同事在群里 @ 智能体，它默认只读你指定的项目，在原处回答。"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -153,10 +153,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:35+00:00",
+  "fetched_at": "2027-01-01T12:50:39+00:00",
   "categories": [
-    "agent-runtime-desktop-ui",
-    "billing"
+    "billing",
+    "model-routing"
   ],
   "primary_category": "billing",
   "lifecycle": {

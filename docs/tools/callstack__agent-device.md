@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,953 |
-| Star velocity | 10.8/day (history basis, 5d span) |
-| Health score | 64/100 |
+| Stars | 5,963 |
+| Star velocity | 11.2/day (history basis, 5d span) |
+| Health score | 65/100 |
 | Documentation | 60/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-01-30 |
-| Last push | 2026-12-31 (0 days ago) |
-| Analyzed README | 16,952 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-01 (0 days ago) |
+| Analyzed README | 16,975 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -61,7 +61,7 @@
 - **Difficulty:** 🟢 Easy (friction score 24/100)
 - **Out of the box:** yes
 - **Non-programmer friendly:** yes
-- **Quickest install:** `npm install -g agent-device@nightly-0.22`
+- **Quickest install:** `npm install -g agent-device@latest`
 
 **Signals that make it easy:** global npm install
 
@@ -90,7 +90,7 @@ Score **60/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 75.5 |
-| momentum | 9.0 |
+| momentum | 9.3 |
 | maintenance | 100.0 |
 | documentation | 60.0 |
 | accessibility | 96.0 |

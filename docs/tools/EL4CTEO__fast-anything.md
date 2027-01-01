@@ -2,7 +2,7 @@
 
 # EL4CTEO/fast-anything
 
-> Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost.
+> Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents.
 
 [Repository](https://github.com/EL4CTEO/fast-anything) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,16 +12,16 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 8,735 |
-| Star velocity | 86.4/day (history basis, 5d span) |
-| Health score | 74/100 |
+| Stars | 8,789 |
+| Star velocity | 90.4/day (history basis, 5d span) |
+| Health score | 75/100 |
 | Documentation | 46/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-11-21 |
-| Last push | 2026-12-30 (0 days ago) |
+| Last push | 2026-12-31 (0 days ago) |
 | Analyzed README | 10,054 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -63,8 +63,8 @@ Score **46/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 78.8 |
-| momentum | 72.0 |
+| popularity | 78.9 |
+| momentum | 75.3 |
 | maintenance | 100.0 |
 | documentation | 46.0 |
 | accessibility | 61.0 |

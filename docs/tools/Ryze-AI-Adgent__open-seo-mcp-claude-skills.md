@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 13,232 |
-| Star velocity | 13.8/day (history basis, 5d span) |
-| Health score | 59/100 |
+| Stars | 13,242 |
+| Star velocity | 12.8/day (history basis, 5d span) |
+| Health score | 58/100 |
 | Documentation | 42/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | Shell |
 | Created | 2026-08-29 |
-| Last push | 2026-12-30 (0 days ago) |
-| Analyzed README | 10,163 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-31 (0 days ago) |
+| Analyzed README | 10,137 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -35,8 +35,6 @@
 ### MCP support
 
 > Ryze AI - Open SEO MCP Skills: MIT-licensed SEO and GEO skills for Claude with hosted MCP
-
-### Security & isolation
 
 ### Cross-agent support
 
@@ -70,7 +68,7 @@ Score **42/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 82.4 |
-| momentum | 11.5 |
+| momentum | 10.7 |
 | maintenance | 100.0 |
 | documentation | 42.0 |
 | accessibility | 50.0 |

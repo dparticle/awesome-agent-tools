@@ -6,9 +6,9 @@
   "url": "https://github.com/kajisho5/ffmpeg-skill",
   "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
   "homepage": "https://kajisho5.github.io/ffmpeg-skill/",
-  "stars": 19535,
-  "forks": 1547,
-  "open_issues": 42,
+  "stars": 19962,
+  "forks": 1606,
+  "open_issues": 18,
   "language": "Rust",
   "license": "NOASSERTION",
   "topics": [
@@ -34,33 +34,33 @@
     "whisper"
   ],
   "created_at": "2026-09-03T14:33:38Z",
-  "updated_at": "2026-12-31T12:19:26Z",
-  "pushed_at": "2026-12-31T12:03:24Z",
+  "updated_at": "2027-01-01T12:48:21Z",
+  "pushed_at": "2027-01-01T12:34:14Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 118,
+  "age_days": 119,
   "days_since_push": 0,
   "health_score": 86,
   "health_components": {
-    "popularity": 85.8,
+    "popularity": 86.0,
     "momentum": 100.0,
     "maintenance": 100.0,
-    "documentation": 52.0,
+    "documentation": 53.0,
     "accessibility": 79.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 761,
+    "stars_gained": 1075,
     "days_span": 5,
-    "stars_per_day": 152.2,
-    "lifetime_stars_per_day": 165.55,
+    "stars_per_day": 215.0,
+    "lifetime_stars_per_day": 167.75,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "kajisho5/ffmpeg-skill",
-    "readme_chars": 21393,
+    "readme_chars": 23805,
     "capabilities": [
       "parallel-execution",
       "gui-desktop",
@@ -99,7 +99,7 @@
       "note_en": "Easy. install via npx one-liner; configure environment variables, server/reverse-proxy setup; GUI application",
       "note_zh": "较易上手。可通过 npx one-liner 安装；需配置 environment variables、server/reverse-proxy setup；GUI application"
     },
-    "doc_score": 52,
+    "doc_score": 53,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -127,7 +127,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.234
+      "external_link_ratio": 0.21
     },
     "highlights": [
       "Behind it: Kajiyama, S. (2026). What Is Verification-Driven Coding? A Discipline for Not Trusting Generation."
@@ -145,7 +145,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:20:40+00:00",
+  "fetched_at": "2027-01-01T12:49:51+00:00",
   "categories": [
     "parallelism"
   ],

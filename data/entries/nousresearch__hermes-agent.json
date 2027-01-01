@@ -6,9 +6,9 @@
   "url": "https://github.com/NousResearch/hermes-agent",
   "description": "The agent that grows with you",
   "homepage": "https://hermesagent.com",
-  "stars": 278479,
-  "forks": 63996,
-  "open_issues": 57717,
+  "stars": 278671,
+  "forks": 64082,
+  "open_issues": 55913,
   "language": "Python",
   "license": "NOASSERTION",
   "topics": [
@@ -27,12 +27,12 @@
     "openai"
   ],
   "created_at": "2025-07-22T22:22:28Z",
-  "updated_at": "2026-12-31T12:17:46Z",
-  "pushed_at": "2026-12-31T12:16:36Z",
+  "updated_at": "2027-01-01T12:46:54Z",
+  "pushed_at": "2027-01-01T10:38:04Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 526,
+  "age_days": 527,
   "days_since_push": 0,
   "health_score": 93,
   "health_components": {
@@ -44,16 +44,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 2151,
+    "stars_gained": 2112,
     "days_span": 5,
-    "stars_per_day": 430.2,
-    "lifetime_stars_per_day": 529.43,
+    "stars_per_day": 422.4,
+    "lifetime_stars_per_day": 528.79,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "NousResearch/hermes-agent",
-    "readme_chars": 17912,
+    "readme_chars": 17888,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -150,7 +150,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 2.121
+      "external_link_ratio": 2.124
     },
     "highlights": [
       "Windows Defender: Run PowerShell as Admin → Add-MpPreference -ExclusionPath \"$env:LOCALAPPDATA\\hermes\\bin\""
@@ -159,8 +159,8 @@
     "highlights_zh": [
       "Tool Gateway — 网页搜索、图像生成（FAL）、文本转语音（OpenAI）、云浏览器（Browser Use），全部通过订阅托管。",
       "API 密钥 — 白名单中的密钥（Telegram、OpenRouter、OpenAI、Anthropic、ElevenLabs）",
-      "工作区指令 — AGENTS.md（使用 --workspace-target）",
-      "技能 — 用户创建的技能 → ~/.hermes/skills/openclaw-imports/"
+      "技能 — 用户创建的技能 → ~/.hermes/skills/openclaw-imports/",
+      "🔌 HermesClaw — 社区微信桥接：在同一微信账号上运行 Hermes Agent 和 OpenClaw。"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -169,13 +169,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:20:58+00:00",
+  "fetched_at": "2027-01-01T12:50:07+00:00",
   "categories": [
     "mobile",
     "parallelism",
     "sessions"
   ],
-  "primary_category": "sessions",
+  "primary_category": "parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -6,26 +6,26 @@
   "url": "https://github.com/harishkotra/agent-office",
   "description": "Watch AI agents walk to desks, think, collaborate, hire interns, assign tasks to each other, execute code, search the web, and grow their team - all rendered in real-time pixel art with persistent memory across sessions.",
   "homepage": "",
-  "stars": 452,
+  "stars": 453,
   "forks": 125,
   "open_issues": 3,
   "language": "TypeScript",
-  "license": "MIT",
+  "license": "NOASSERTION",
   "topics": [],
   "created_at": "2026-02-25T04:43:02Z",
-  "updated_at": "2026-12-27T23:15:10Z",
-  "pushed_at": "2026-12-31T04:45:15Z",
+  "updated_at": "2027-01-01T11:15:34Z",
+  "pushed_at": "2027-01-01T12:02:30Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 309,
+  "age_days": 310,
   "days_since_push": 0,
-  "health_score": 47,
+  "health_score": 48,
   "health_components": {
     "popularity": 53.1,
     "momentum": 0.3,
     "maintenance": 100.0,
-    "documentation": 57.0,
+    "documentation": 61.0,
     "accessibility": 25.0
   },
   "tier": "notable",
@@ -39,7 +39,7 @@
   },
   "analysis": {
     "full_name": "harishkotra/agent-office",
-    "readme_chars": 9768,
+    "readme_chars": 10221,
     "capabilities": [
       "mobile-access",
       "multi-agent-orchestration",
@@ -92,7 +92,7 @@
       "note_en": "Involved setup. needs docker compose up, git clone (build from source); configure database dependency",
       "note_zh": "配置较重。需要 docker compose up、git clone (build from source)；需配置 database dependency"
     },
-    "doc_score": 57,
+    "doc_score": 61,
     "doc_signals": [
       "contains code blocks",
       "has a task checklist",
@@ -101,6 +101,7 @@
       "documents installation",
       "documents configuration",
       "has contribution guidance",
+      "mentions licensing",
       "documents changes",
       "publishes a roadmap",
       "explains architecture"
@@ -116,7 +117,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.205
+      "external_link_ratio": 0.196
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -128,11 +129,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:22:14+00:00",
+  "fetched_at": "2027-01-01T12:51:13+00:00",
   "categories": [
-    "desktop-ui",
+    "agent-runtime-desktop-ui",
     "gateways",
-    "sessions"
+    "model-routing-2"
   ],
   "primary_category": "gateways",
   "lifecycle": {

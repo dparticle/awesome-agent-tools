@@ -6,21 +6,21 @@
   "url": "https://github.com/Gentleman-Programming/engram",
   "description": "Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI.",
   "homepage": "https://gentlemanprogramming.com/engram/",
-  "stars": 8775,
-  "forks": 864,
-  "open_issues": 111,
+  "stars": 8783,
+  "forks": 866,
+  "open_issues": 118,
   "language": "Go",
   "license": "MIT",
   "topics": [
     "gentle-shell-package"
   ],
   "created_at": "2026-02-16T13:38:41Z",
-  "updated_at": "2026-12-31T12:04:43Z",
-  "pushed_at": "2026-12-31T11:32:43Z",
+  "updated_at": "2027-01-01T12:39:32Z",
+  "pushed_at": "2027-01-01T01:05:32Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 317,
+  "age_days": 318,
   "days_since_push": 0,
   "health_score": 63,
   "health_components": {
@@ -35,13 +35,13 @@
     "stars_gained": 82,
     "days_span": 5,
     "stars_per_day": 16.4,
-    "lifetime_stars_per_day": 27.68,
+    "lifetime_stars_per_day": 27.62,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "Gentleman-Programming/engram",
-    "readme_chars": 27892,
+    "readme_chars": 27989,
     "capabilities": [
       "session-persistence",
       "memory-context",
@@ -118,7 +118,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.108
+      "external_link_ratio": 0.107
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -130,10 +130,8 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:18+00:00",
+  "fetched_at": "2027-01-01T12:50:25+00:00",
   "categories": [
-    "agent-runtime",
-    "agent-runtime-desktop-ui",
     "sessions"
   ],
   "primary_category": "sessions",

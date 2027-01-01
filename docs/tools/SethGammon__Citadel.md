@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-03-20 |
-| Last push | 2026-12-27 (3 days ago) |
+| Last push | 2026-12-31 (0 days ago) |
 | Analyzed README | 12,817 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [pedrohcgs/claude-code-my-workflow](https://github.com/pedrohcgs/claude-code-my-workflow)** — Superseded by pedrohcgs/claude-code-my-workflow: covers 100% of capabilities (4/4).

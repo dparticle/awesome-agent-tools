@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 179,248 |
-| Star velocity | 217.4/day (history basis, 5d span) |
+| Stars | 179,390 |
+| Star velocity | 216.6/day (history basis, 5d span) |
 | Health score | 98/100 |
 | Documentation | 86/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Shell |
 | Created | 2025-10-13 |
-| Last push | 2026-12-29 (1 days ago) |
-| Analyzed README | 88,568 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-01 (0 days ago) |
+| Analyzed README | 88,799 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -55,6 +55,10 @@
 > efronts Catalog, payments, checkout, orders on Drupal 10/11
 
 ### Memory & context
+
+### Skills & plugins
+
+> mar & AST validation Designing/parsing OrgScript business-logic definitions
 
 ### Agent runtime
 

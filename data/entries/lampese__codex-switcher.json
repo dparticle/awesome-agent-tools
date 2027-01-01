@@ -6,9 +6,9 @@
   "url": "https://github.com/Lampese/codex-switcher",
   "description": "A Desktop Application for Managing Multiple OpenAI Codex CLI Accounts",
   "homepage": "",
-  "stars": 1017,
-  "forks": 178,
-  "open_issues": 42,
+  "stars": 1018,
+  "forks": 179,
+  "open_issues": 45,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -21,27 +21,27 @@
     "vibe-coding"
   ],
   "created_at": "2026-01-14T02:44:13Z",
-  "updated_at": "2026-12-31T10:40:25Z",
+  "updated_at": "2027-01-01T10:44:41Z",
   "pushed_at": "2026-12-30T08:11:18Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 351,
-  "days_since_push": 1,
+  "age_days": 352,
+  "days_since_push": 2,
   "health_score": 51,
   "health_components": {
-    "popularity": 60.1,
-    "momentum": 2.8,
+    "popularity": 60.2,
+    "momentum": 2.7,
     "maintenance": 100.0,
     "documentation": 42.0,
     "accessibility": 58.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 17,
+    "stars_gained": 16,
     "days_span": 5,
-    "stars_per_day": 3.4,
-    "lifetime_stars_per_day": 2.9,
+    "stars_per_day": 3.2,
+    "lifetime_stars_per_day": 2.89,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -142,8 +142,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:51+00:00",
+  "fetched_at": "2027-01-01T12:50:53+00:00",
   "categories": [
+    "accounts",
     "billing"
   ],
   "primary_category": "billing",
@@ -170,14 +171,14 @@
         "multi-agent-orchestration",
         "quota-management"
       ],
-      "star_ratio": 7.473,
-      "momentum_ratio": 9.706,
+      "star_ratio": 7.48,
+      "momentum_ratio": 10.062,
       "setup_delta": -18,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (6/6)",
-        "7.47x the stars (7,600 vs 1,017)",
-        "9.71x the star velocity (33.0/day vs 3.4/day)",
+        "7.48x the stars (7,615 vs 1,018)",
+        "10.06x the star velocity (32.2/day vs 3.2/day)",
         "no harder to set up (24 vs 42 friction)"
       ],
       "reasons_zh": [],

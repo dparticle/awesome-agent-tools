@@ -8,7 +8,7 @@
   "homepage": "https://sethgammon.github.io/Citadel/",
   "stars": 947,
   "forks": 86,
-  "open_issues": 0,
+  "open_issues": 1,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -23,12 +23,12 @@
   ],
   "created_at": "2026-03-20T05:42:54Z",
   "updated_at": "2026-12-28T02:40:12Z",
-  "pushed_at": "2026-12-27T18:08:07Z",
+  "pushed_at": "2026-12-31T18:03:38Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 286,
-  "days_since_push": 3,
+  "age_days": 287,
+  "days_since_push": 0,
   "health_score": 54,
   "health_components": {
     "popularity": 59.5,
@@ -42,7 +42,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 3.31,
+    "lifetime_stars_per_day": 3.3,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -124,7 +124,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:52+00:00",
+  "fetched_at": "2027-01-01T12:50:54+00:00",
   "categories": [
     "isolation-parallelism"
   ],
@@ -150,13 +150,13 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 1.932,
+      "star_ratio": 1.933,
       "momentum_ratio": 60.0,
       "setup_delta": -22,
       "dominance": 0.9,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "1.93x the stars (1,830 vs 947)",
+        "1.93x the stars (1,831 vs 947)",
         "60.00x the star velocity (3.0/day vs 0.0/day)",
         "no harder to set up (8 vs 30 friction)"
       ],

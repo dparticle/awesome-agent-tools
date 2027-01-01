@@ -8,7 +8,7 @@
   "homepage": "https://www.soduwork.ai",
   "stars": 10369,
   "forks": 1053,
-  "open_issues": 101,
+  "open_issues": 100,
   "language": "JavaScript",
   "license": "NOASSERTION",
   "topics": [
@@ -34,12 +34,12 @@
     "team-collaboration"
   ],
   "created_at": "2026-10-29T02:43:14Z",
-  "updated_at": "2026-12-31T11:14:30Z",
-  "pushed_at": "2026-12-31T08:28:30Z",
+  "updated_at": "2027-01-01T11:43:12Z",
+  "pushed_at": "2027-01-01T07:08:28Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 63,
+  "age_days": 64,
   "days_since_push": 0,
   "health_score": 63,
   "health_components": {
@@ -54,7 +54,7 @@
     "stars_gained": 10,
     "days_span": 5,
     "stars_per_day": 2.0,
-    "lifetime_stars_per_day": 164.59,
+    "lifetime_stars_per_day": 162.02,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -168,8 +168,8 @@
     "highlights_zh": [
       "常规步骤用经济型或本地模型，关键步骤用能力更强的模型",
       "点「新对话」，选择 Pi 和刚添加的模型。",
-      "打开桌面客户端并登录同一个 Hub。",
-      "企业合作：私有化部署、系统集成与技术支持，请发邮件至 contact@soduwork.ai"
+      "企业合作：私有化部署、系统集成与技术支持，请发邮件至 contact@soduwork.ai",
+      "再添加一个对话模型。 在管理端「能力配置 → 模型目录」找到刚接入的服务，点「加模型」，填写服务商给出的准确模型 ID，选择「对话模型」并保存。API Key 是服务凭据，单独保存它不会创建可用模型。"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -178,11 +178,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:20:45+00:00",
+  "fetched_at": "2027-01-01T12:49:56+00:00",
   "categories": [
-    "agent-runtime-desktop-ui",
-    "desktop-ui",
-    "gateways"
+    "billing-2",
+    "gateways",
+    "parallelism"
   ],
   "primary_category": "gateways",
   "lifecycle": {

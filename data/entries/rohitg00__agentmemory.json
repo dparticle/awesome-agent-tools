@@ -6,9 +6,9 @@
   "url": "https://github.com/rohitg00/agentmemory",
   "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
   "homepage": "https://www.agent-memory.dev",
-  "stars": 31211,
+  "stars": 31229,
   "forks": 2809,
-  "open_issues": 280,
+  "open_issues": 277,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -33,12 +33,12 @@
     "rex-plugin"
   ],
   "created_at": "2026-02-25T07:32:52Z",
-  "updated_at": "2026-12-31T11:22:42Z",
-  "pushed_at": "2026-12-31T12:16:39Z",
+  "updated_at": "2027-01-01T12:09:46Z",
+  "pushed_at": "2027-01-01T12:11:23Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 309,
+  "age_days": 310,
   "days_since_push": 0,
   "health_score": 66,
   "health_components": {
@@ -53,13 +53,13 @@
     "stars_gained": 87,
     "days_span": 5,
     "stars_per_day": 17.4,
-    "lifetime_stars_per_day": 101.01,
+    "lifetime_stars_per_day": 100.74,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "rohitg00/agentmemory",
-    "readme_chars": 37155,
+    "readme_chars": 37291,
     "capabilities": [
       "session-persistence",
       "memory-context",
@@ -149,7 +149,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.292
+      "external_link_ratio": 1.287
     },
     "highlights": [
       "Docker Sandboxes can run Claude Code or Codex with the sbx/agentmemory kit.",
@@ -165,10 +165,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:15+00:00",
+  "fetched_at": "2027-01-01T12:50:21+00:00",
   "categories": [
-    "agent-runtime",
     "agent-runtime-desktop-ui",
+    "gateways",
     "sessions"
   ],
   "primary_category": "sessions",

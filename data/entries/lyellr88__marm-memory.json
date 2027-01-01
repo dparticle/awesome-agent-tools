@@ -39,13 +39,13 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "MARM-main",
-  "age_days": 569,
-  "days_since_push": 7,
-  "health_score": 54,
+  "age_days": 570,
+  "days_since_push": 8,
+  "health_score": 53,
   "health_components": {
     "popularity": 52.9,
     "momentum": 0.2,
-    "maintenance": 100.0,
+    "maintenance": 92.0,
     "documentation": 82.0,
     "accessibility": 52.0
   },
@@ -184,8 +184,8 @@
     "highlights": [
       "Concurrent recall: 10 gathered recalls completed in 151.5ms vs 176.0ms serial (gather/serial = 0.86).",
       "Both HTTP and STDIO expose 16 tools: 8 core memory/logging/notebook/compaction tools, 6 bundled code-graph tools, and 2 concept-graph tools",
-      "Verify port 8001 isn't in use: lsof -i :8001 (macOS/Linux) or netstat -ano | findstr :8001 (Windows)",
-      "Layered recall depth: detail=1 returns a short summary view (~200 chars), detail=2 a larger context view (~500 chars), detail=3 full memory content"
+      "Layered recall depth: detail=1 returns a short summary view (~200 chars), detail=2 a larger context view (~500 chars), detail=3 full memory content",
+      "Verify port 8001 isn't in use: lsof -i :8001 (macOS/Linux) or netstat -ano | findstr :8001 (Windows)"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -196,13 +196,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:22:17+00:00",
+  "fetched_at": "2027-01-01T12:51:17+00:00",
   "categories": [
-    "agent-runtime",
-    "model-routing",
+    "agent-runtime-desktop-ui",
+    "gateways",
     "sessions"
   ],
-  "primary_category": "sessions",
+  "primary_category": "agent-runtime-desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

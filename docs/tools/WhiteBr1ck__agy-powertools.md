@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 7,600 |
-| Star velocity | 33.0/day (history basis, 5d span) |
+| Stars | 7,615 |
+| Star velocity | 32.2/day (history basis, 5d span) |
 | Health score | 69/100 |
 | Documentation | 59/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-11-16 |
-| Last push | 2026-12-31 (0 days ago) |
-| Analyzed README | 31,409 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-01 (0 days ago) |
+| Analyzed README | 31,581 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -44,7 +44,7 @@
 
 ### Multi-agent orchestration
 
-> y-powertools 平级并排安装在 ~/.gemini/config/plugins/ 下（不修改本体文件），为自定义注入根节点添加 data-agy-ext-root 标记并只读复用主题 CSS 变量与供应商元数据；完成后可通过 Pull Request 在 plugins/registry.json 提交收录申请。
+> - macos 修复 macOS 和 Linux 上自动重启时，可能把刚打开的新窗口一起关掉的问题 (#934)
 
 ### Workspace isolation
 
@@ -118,7 +118,7 @@ Score **59/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 77.6 |
-| momentum | 27.5 |
+| momentum | 26.8 |
 | maintenance | 100.0 |
 | documentation | 59.0 |
 | accessibility | 96.0 |

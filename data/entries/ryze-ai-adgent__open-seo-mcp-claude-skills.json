@@ -6,7 +6,7 @@
   "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
   "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
   "homepage": "https://www.get-ryze.ai/how-to-connect-claude-to-google-meta-ads-mcp",
-  "stars": 13232,
+  "stars": 13242,
   "forks": 436,
   "open_issues": 6,
   "language": "Shell",
@@ -34,52 +34,49 @@
     "seo-mcp-server"
   ],
   "created_at": "2026-08-29T23:37:01Z",
-  "updated_at": "2026-12-31T11:08:19Z",
-  "pushed_at": "2026-12-30T19:56:19Z",
+  "updated_at": "2027-01-01T11:44:58Z",
+  "pushed_at": "2026-12-31T16:32:07Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 123,
+  "age_days": 124,
   "days_since_push": 0,
-  "health_score": 59,
+  "health_score": 58,
   "health_components": {
     "popularity": 82.4,
-    "momentum": 11.5,
+    "momentum": 10.7,
     "maintenance": 100.0,
     "documentation": 42.0,
     "accessibility": 50.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 69,
+    "stars_gained": 64,
     "days_span": 5,
-    "stars_per_day": 13.8,
-    "lifetime_stars_per_day": 107.58,
+    "stars_per_day": 12.8,
+    "lifetime_stars_per_day": 106.79,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
-    "readme_chars": 10163,
+    "readme_chars": 10137,
     "capabilities": [
       "model-routing",
       "skills-plugins",
       "mcp-support",
-      "security-isolation",
       "cross-agent-support"
     ],
     "capability_evidence": {
       "model-routing": "",
       "skills-plugins": "Ryze AI - Open SEO MCP Skills: MIT-licensed SEO and GEO skills for Claude with hosted MCP",
       "mcp-support": "Ryze AI - Open SEO MCP Skills: MIT-licensed SEO and GEO skills for Claude with hosted MCP",
-      "security-isolation": "",
       "cross-agent-support": "Mentions Claude Code, Cursor"
     },
     "capability_hits": {
       "model-routing": 1,
       "skills-plugins": 3,
       "mcp-support": 17,
-      "security-isolation": 1,
       "cross-agent-support": 2
     },
     "friction": {
@@ -126,7 +123,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 2.263
+      "external_link_ratio": 2.269
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -138,11 +135,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:20:43+00:00",
+  "fetched_at": "2027-01-01T12:49:53+00:00",
   "categories": [
-    "model-routing"
+    "model-routing-2"
   ],
-  "primary_category": "model-routing",
+  "primary_category": "model-routing-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

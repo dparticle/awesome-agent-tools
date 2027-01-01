@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 300,
-  "days_since_push": 2,
+  "age_days": 301,
+  "days_since_push": 3,
   "health_score": 45,
   "health_components": {
     "popularity": 50.4,
@@ -117,22 +117,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:22:26+00:00",
+  "fetched_at": "2027-01-01T12:51:24+00:00",
   "categories": [
     "desktop-ui"
   ],
   "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by FrancyJGLisboa/agent-skills-platform: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 FrancyJGLisboa/agent-skills-platform 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "FrancyJGLisboa/agent-skills-platform",
+    "note_en": "Superseded by data-goblin/power-bi-agentic-development: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 data-goblin/power-bi-agentic-development 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "data-goblin/power-bi-agentic-development",
     "challenger": "",
     "supersede": {
       "incumbent": "jtydhr88/comfyui-custom-node-skills",
-      "challenger": "francyjglisboa/agent-skills-platform",
+      "challenger": "data-goblin/power-bi-agentic-development",
       "incumbent_name": "jtydhr88/comfyui-custom-node-skills",
-      "challenger_name": "FrancyJGLisboa/agent-skills-platform",
+      "challenger_name": "data-goblin/power-bi-agentic-development",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -143,15 +143,15 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 7.352,
-      "momentum_ratio": 8.0,
-      "setup_delta": -35,
+      "star_ratio": 3.476,
+      "momentum_ratio": 12.0,
+      "setup_delta": -16,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "7.35x the stars (2,426 vs 330)",
-        "8.00x the star velocity (0.4/day vs 0.0/day)",
-        "no harder to set up (15 vs 50 friction)"
+        "3.48x the stars (1,147 vs 330)",
+        "12.00x the star velocity (0.6/day vs 0.0/day)",
+        "no harder to set up (34 vs 50 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -162,17 +162,18 @@
           "skills-plugins"
         ],
         "challenger_capabilities": [
+          "agent-runtime",
+          "auto-failover",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
-          "memory-context",
           "multi-agent-orchestration",
           "skills-plugins"
         ],
         "incumbent_health": 45,
-        "challenger_health": 47,
+        "challenger_health": 57,
         "incumbent_setup_score": 50,
-        "challenger_setup_score": 15
+        "challenger_setup_score": 34
       }
     }
   }

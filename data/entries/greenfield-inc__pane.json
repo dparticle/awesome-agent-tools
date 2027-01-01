@@ -8,7 +8,7 @@
   "homepage": "https://runpane.com/",
   "stars": 803,
   "forks": 258,
-  "open_issues": 142,
+  "open_issues": 139,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -35,26 +35,26 @@
   ],
   "created_at": "2026-02-27T01:34:13Z",
   "updated_at": "2026-12-30T21:23:35Z",
-  "pushed_at": "2026-12-31T09:58:19Z",
+  "pushed_at": "2027-01-01T12:02:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 307,
+  "age_days": 308,
   "days_since_push": 0,
-  "health_score": 58,
+  "health_score": 57,
   "health_components": {
     "popularity": 58.1,
-    "momentum": 8.0,
+    "momentum": 3.8,
     "maintenance": 100.0,
     "documentation": 62.0,
     "accessibility": 79.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 48,
+    "stars_gained": 23,
     "days_span": 5,
-    "stars_per_day": 9.6,
-    "lifetime_stars_per_day": 2.62,
+    "stars_per_day": 4.6,
+    "lifetime_stars_per_day": 2.61,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -196,13 +196,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:55+00:00",
+  "fetched_at": "2027-01-01T12:50:57+00:00",
   "categories": [
-    "agent-runtime-desktop-ui",
     "isolation-parallelism",
-    "mobile"
+    "mobile",
+    "parallelism"
   ],
-  "primary_category": "mobile",
+  "primary_category": "isolation-parallelism",
   "lifecycle": {
     "state": "active",
     "note_en": "",

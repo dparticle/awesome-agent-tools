@@ -6,9 +6,9 @@
   "url": "https://github.com/ClickHouse/loom",
   "description": "The context plane for coding agents: shared memory, code graph and docs linked on one self-hosted ClickHouse server, for Claude Code, Codex and Cursor. Lessons follow your code and get flagged when it changes.",
   "homepage": "https://loom.clickhouse.com/docs",
-  "stars": 414,
-  "forks": 113,
-  "open_issues": 571,
+  "stars": 415,
+  "forks": 112,
+  "open_issues": 480,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,33 +34,33 @@
     "self-hosted"
   ],
   "created_at": "2026-10-08T12:50:03Z",
-  "updated_at": "2026-12-31T12:01:24Z",
-  "pushed_at": "2026-12-31T12:19:16Z",
+  "updated_at": "2027-01-01T12:42:32Z",
+  "pushed_at": "2027-01-01T12:48:26Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 83,
+  "age_days": 85,
   "days_since_push": 0,
-  "health_score": 56,
+  "health_score": 57,
   "health_components": {
-    "popularity": 52.3,
-    "momentum": 4.2,
+    "popularity": 52.4,
+    "momentum": 4.0,
     "maintenance": 100.0,
     "documentation": 80.0,
-    "accessibility": 63.0
+    "accessibility": 72.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 86,
-    "days_span": 17,
-    "stars_per_day": 5.06,
-    "lifetime_stars_per_day": 4.99,
+    "stars_gained": 87,
+    "days_span": 18,
+    "stars_per_day": 4.83,
+    "lifetime_stars_per_day": 4.88,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "ClickHouse/loom",
-    "readme_chars": 34606,
+    "readme_chars": 34885,
     "capabilities": [
       "multi-agent-orchestration",
       "session-persistence",
@@ -73,14 +73,14 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "multi-agent-orchestration": "ser, from the Python or TypeScript SDK.",
+      "multi-agent-orchestration": "rom the Python or TypeScript SDK.",
       "session-persistence": "",
       "memory-context": "P, HTTP, Python or TypeScript, and memory and the code index are",
       "skills-plugins": "command and the Codespaces button are in Try it.",
       "agent-runtime": "ClickHouse Loom: the context plane for coding agents",
       "mcp-support": "ClickHouse Loom: the context plane for coding agents",
       "self-hosted": "ClickHouse Loom is an open-source, self-hosted context plane for coding agents: persistent, symbol-linked memory with automatic stale-memory detection tied to AST and code changes, plus a code index, document search, de…",
-      "team-collaboration": "rch with citations, including PDF, .docx and .pptx files the",
+      "team-collaboration": "citations**, including PDF, .docx and .pptx files the",
       "cross-agent-support": "Mentions Claude Code, Cline, Codex, Copilot"
     },
     "capability_hits": {
@@ -95,12 +95,13 @@
       "cross-agent-support": 7
     },
     "friction": {
-      "level": "moderate",
-      "score": 37,
+      "level": "low",
+      "score": 28,
       "out_of_the_box": false,
       "non_programmer_friendly": false,
       "easy_signals": [
         "npx one-liner",
+        "Homebrew install",
         "native installer / package"
       ],
       "hard_signals": [],
@@ -113,12 +114,13 @@
       ],
       "friendliness_signals": [],
       "platforms": [
+        "macOS",
         "Windows",
         "Linux",
         "Web"
       ],
-      "note_en": "Some setup. install via npx one-liner, native installer / package; configure API key configuration, config file",
-      "note_zh": "需要一些配置。可通过 npx one-liner、native installer / package 安装；需配置 API key configuration、config file"
+      "note_en": "Easy. install via npx one-liner, Homebrew install; configure API key configuration, config file",
+      "note_zh": "较易上手。可通过 npx one-liner、Homebrew install 安装；需配置 API key configuration、config file"
     },
     "doc_score": 80,
     "doc_signals": [
@@ -155,7 +157,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.751
+      "external_link_ratio": 0.745
     },
     "highlights": [
       "loom says how an agent uses ClickHouse Loom for memory, documents, working state, runs and the code index."
@@ -169,9 +171,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:22:20+00:00",
+  "fetched_at": "2027-01-01T12:51:18+00:00",
   "categories": [
-    "desktop-ui",
+    "agent-runtime-desktop-ui",
     "gateways",
     "sessions"
   ],

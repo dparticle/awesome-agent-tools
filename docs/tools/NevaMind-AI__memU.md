@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 14,702 |
-| Star velocity | 28.3/day (lifetime basis, 520d span) |
+| Star velocity | 28.2/day (lifetime basis, 521d span) |
 | Health score | 65/100 |
 | Documentation | 54/100 |
 | Tier | ✅ Recommended |
@@ -21,7 +21,7 @@
 | License | NOASSERTION |
 | Language | Python |
 | Created | 2025-07-29 |
-| Last push | 2026-12-31 (0 days ago) |
+| Last push | 2026-12-31 (1 days ago) |
 | Analyzed README | 5,774 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -72,7 +72,7 @@ Score **54/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 83.3 |
-| momentum | 23.6 |
+| momentum | 23.5 |
 | maintenance | 100.0 |
 | documentation | 54.0 |
 | accessibility | 58.0 |

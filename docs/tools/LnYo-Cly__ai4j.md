@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 443 |
-| Star velocity | 0.0/day (history basis, 21d span) |
+| Stars | 442 |
+| Star velocity | 0.0/day (history basis, 38d span) |
 | Health score | 52/100 |
 | Documentation | 41/100 |
 | Tier | 🔹 Notable |

@@ -6,9 +6,9 @@
   "url": "https://github.com/HarnessRouter/harnessrouter",
   "description": "HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Run Codex, Claude Code, Hermes, PI, DSH, and more through one API, with sessions, streaming, files, cancellation, and failure handling. Implements the Unified Harness Protocol (UHP), an open standard. Your keys, your infrastructure.",
   "homepage": "https://harnessrouter.ai/",
-  "stars": 4861,
-  "forks": 561,
-  "open_issues": 71,
+  "stars": 4901,
+  "forks": 568,
+  "open_issues": 68,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,33 +34,33 @@
     "unified-interface"
   ],
   "created_at": "2026-08-09T20:19:14Z",
-  "updated_at": "2026-12-31T09:35:13Z",
-  "pushed_at": "2026-12-31T12:05:14Z",
+  "updated_at": "2027-01-01T12:43:03Z",
+  "pushed_at": "2027-01-01T11:25:17Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 143,
+  "age_days": 144,
   "days_since_push": 0,
-  "health_score": 58,
+  "health_score": 59,
   "health_components": {
-    "popularity": 73.7,
-    "momentum": 5.5,
+    "popularity": 73.8,
+    "momentum": 11.0,
     "maintenance": 100.0,
     "documentation": 65.0,
     "accessibility": 43.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 33,
+    "stars_gained": 66,
     "days_span": 5,
-    "stars_per_day": 6.6,
-    "lifetime_stars_per_day": 33.99,
+    "stars_per_day": 13.2,
+    "lifetime_stars_per_day": 34.03,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "HarnessRouter/harnessrouter",
-    "readme_chars": 25080,
+    "readme_chars": 25106,
     "capabilities": [
       "model-routing",
       "provider-aggregation",
@@ -138,7 +138,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.718
+      "external_link_ratio": 0.717
     },
     "highlights": [
       "Your infrastructure. One Docker deployment for the Console, Gateway, and Runner."
@@ -152,7 +152,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:20:54+00:00",
+  "fetched_at": "2027-01-01T12:50:04+00:00",
   "categories": [
     "analytics",
     "providers"

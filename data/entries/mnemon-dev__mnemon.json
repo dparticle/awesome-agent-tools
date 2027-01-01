@@ -36,22 +36,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 314,
-  "days_since_push": 2,
+  "age_days": 315,
+  "days_since_push": 3,
   "health_score": 52,
   "health_components": {
     "popularity": 58.3,
-    "momentum": 2.2,
+    "momentum": 2.0,
     "maintenance": 100.0,
     "documentation": 66.0,
     "accessibility": 36.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 13,
+    "stars_gained": 12,
     "days_span": 5,
-    "stars_per_day": 2.6,
-    "lifetime_stars_per_day": 2.61,
+    "stars_per_day": 2.4,
+    "lifetime_stars_per_day": 2.6,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -171,87 +171,18 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:55+00:00",
+  "fetched_at": "2027-01-01T12:50:56+00:00",
   "categories": [
-    "gateways",
-    "model-routing",
-    "sessions"
+    "agent-runtime-desktop-ui",
+    "gateways-2",
+    "model-routing-2"
   ],
-  "primary_category": "gateways",
+  "primary_category": "gateways-2",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by affaan-m/ECC: covers 100% of capabilities (10/10).",
-    "note_zh": "已被 affaan-m/ECC 取代：covers 100% of capabilities (10/10)。",
-    "superseded_by": "affaan-m/ECC",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "mnemon-dev/mnemon",
-      "challenger": "affaan-m/ecc",
-      "incumbent_name": "mnemon-dev/mnemon",
-      "challenger_name": "affaan-m/ECC",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "api-gateway",
-        "auto-failover",
-        "cross-agent-support",
-        "gui-desktop",
-        "mcp-support",
-        "memory-context",
-        "model-routing",
-        "multi-agent-orchestration",
-        "self-hosted",
-        "skills-plugins"
-      ],
-      "star_ratio": 406.451,
-      "momentum_ratio": 248.0,
-      "setup_delta": -7,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (10/10)",
-        "406.45x the stars (332,477 vs 818)",
-        "248.00x the star velocity (644.8/day vs 2.6/day)",
-        "no harder to set up (57 vs 64 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "api-gateway",
-          "auto-failover",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-agent-orchestration",
-          "self-hosted",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "api-gateway",
-          "auto-failover",
-          "cross-agent-support",
-          "gui-desktop",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-agent-orchestration",
-          "notifications",
-          "parallel-execution",
-          "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 52,
-        "challenger_health": 89,
-        "incumbent_setup_score": 64,
-        "challenger_setup_score": 57
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

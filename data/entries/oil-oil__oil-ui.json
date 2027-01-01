@@ -6,8 +6,8 @@
   "url": "https://github.com/oil-oil/oil-ui",
   "description": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。",
   "homepage": "https://ui.oiloil.org",
-  "stars": 4995,
-  "forks": 289,
+  "stars": 5008,
+  "forks": 290,
   "open_issues": 4,
   "language": "Python",
   "license": "MIT",
@@ -27,50 +27,47 @@
     "ux-design"
   ],
   "created_at": "2026-09-30T03:55:35Z",
-  "updated_at": "2026-12-31T09:10:00Z",
-  "pushed_at": "2026-12-30T09:37:21Z",
+  "updated_at": "2027-01-01T12:00:31Z",
+  "pushed_at": "2027-01-01T03:57:59Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 92,
-  "days_since_push": 1,
+  "age_days": 93,
+  "days_since_push": 0,
   "health_score": 65,
   "health_components": {
     "popularity": 74.0,
-    "momentum": 20.8,
+    "momentum": 19.0,
     "maintenance": 100.0,
     "documentation": 51.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 125,
+    "stars_gained": 114,
     "days_span": 5,
-    "stars_per_day": 25.0,
-    "lifetime_stars_per_day": 54.29,
+    "stars_per_day": 22.8,
+    "lifetime_stars_per_day": 53.85,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "oil-oil/oil-ui",
-    "readme_chars": 19672,
+    "readme_chars": 19954,
     "capabilities": [
       "skills-plugins",
-      "agent-runtime",
       "self-hosted",
       "gui-desktop",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "skills-plugins": "Full-lifecycle UI/UX design skill for AI coding agents—covering 0→1 interface design, on-demand 3-direction comparison, screenshot recreation, isolated real-browser review, existing-codebase renovation, and DESIGN.md go…",
-      "agent-runtime": "Full-lifecycle UI/UX design skill for AI coding agents—covering 0→1 interface design, on-demand 3-direction comparison, screenshot recreation, isolated real-browser review, existing-codebase renovation, and DESIGN.md go…",
+      "skills-plugins": "English · 中文 · 日本語 · 한국어 · Deutsch · Español",
       "self-hosted": "",
       "gui-desktop": "Windows); set OILNOUPDATECHECK=1 to disable.",
       "cross-agent-support": "Mentions Claude Code, Cline, Codex, Copilot"
     },
     "capability_hits": {
       "skills-plugins": 3,
-      "agent-runtime": 1,
       "self-hosted": 1,
       "gui-desktop": 1,
       "cross-agent-support": 7
@@ -120,7 +117,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.525
+      "external_link_ratio": 1.554
     },
     "highlights": [
       "Agent & scenario guides: Claude Code · OpenAI Codex · SaaS Landing Pages · Dashboards & Workspaces · Interactive Walkthrough",
@@ -142,9 +139,8 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:20:54+00:00",
+  "fetched_at": "2027-01-01T12:50:03+00:00",
   "categories": [
-    "agent-runtime-desktop-ui",
     "desktop-ui"
   ],
   "primary_category": "desktop-ui",

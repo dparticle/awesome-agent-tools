@@ -6,9 +6,9 @@
   "url": "https://github.com/QuantumNous/new-api",
   "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
   "homepage": "https://www.newapi.ai",
-  "stars": 54487,
-  "forks": 13340,
-  "open_issues": 1329,
+  "stars": 54515,
+  "forks": 13352,
+  "open_issues": 1333,
   "language": "Go",
   "license": "AGPL-3.0",
   "topics": [
@@ -25,33 +25,33 @@
     "self-hosted"
   ],
   "created_at": "2023-11-10T19:33:36Z",
-  "updated_at": "2026-12-31T11:32:35Z",
-  "pushed_at": "2026-12-31T12:06:06Z",
+  "updated_at": "2027-01-01T12:42:22Z",
+  "pushed_at": "2027-01-01T08:42:10Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1146,
+  "age_days": 1147,
   "days_since_push": 0,
   "health_score": 68,
   "health_components": {
     "popularity": 94.7,
-    "momentum": 40.8,
+    "momentum": 41.0,
     "maintenance": 100.0,
     "documentation": 75.0,
     "accessibility": 0.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 245,
+    "stars_gained": 246,
     "days_span": 5,
-    "stars_per_day": 49.0,
-    "lifetime_stars_per_day": 47.55,
+    "stars_per_day": 49.2,
+    "lifetime_stars_per_day": 47.53,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "QuantumNous/new-api",
-    "readme_chars": 17992,
+    "readme_chars": 18627,
     "capabilities": [
       "model-routing",
       "api-gateway",
@@ -68,7 +68,7 @@
       "skills-plugins": "plugin installation states, usage, prices, and costs shown below are simulated data.",
       "security-isolation": "Asynchronous tasks Extend image, video, and other task APIs with JavaScript plugins, including task status and output retrieval Web console Configure channels and models, inspect usage and audit logs, and try models in…",
       "self-hosted": "",
-      "gui-desktop": "Go module for protocol DTOs and conversions"
+      "gui-desktop": "pgrade, run docker compose up -d --timeout 180 new-api to give the old container up to three minutes to finish active requests and write pending batch updates to the database."
     },
     "capability_hits": {
       "model-routing": 1,
@@ -77,7 +77,7 @@
       "skills-plugins": 1,
       "security-isolation": 1,
       "self-hosted": 1,
-      "gui-desktop": 1
+      "gui-desktop": 2
     },
     "friction": {
       "level": "high",
@@ -102,6 +102,7 @@
         "GUI application"
       ],
       "platforms": [
+        "Windows",
         "Linux",
         "Web"
       ],
@@ -132,7 +133,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.112
+      "external_link_ratio": 1.181
     },
     "highlights": [
       "Set your client's base URL to http://localhost:3000/v1 for OpenAI-compatible clients and use the New API-issued key.",
@@ -147,12 +148,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:11+00:00",
+  "fetched_at": "2027-01-01T12:50:18+00:00",
   "categories": [
     "gateways",
-    "model-routing"
+    "gateways-2",
+    "model-routing-2"
   ],
-  "primary_category": "gateways",
+  "primary_category": "gateways-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

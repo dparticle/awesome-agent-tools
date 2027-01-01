@@ -13,16 +13,18 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 589 |
-| Star velocity | 0.0/day (history basis, 7d span) |
+| Star velocity | 0.0/day (history basis, 8d span) |
 | Health score | 51/100 |
 | Documentation | 51/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2025-08-12 |
-| Last push | 2026-12-14 (17 days ago) |
+| Last push | 2026-12-14 (18 days ago) |
 | Analyzed README | 27,245 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** — Superseded by NousResearch/hermes-agent: covers 100% of capabilities (4/4).
 
 ## What it solves
 

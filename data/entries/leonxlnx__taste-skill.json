@@ -6,9 +6,9 @@
   "url": "https://github.com/Leonxlnx/taste-skill",
   "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
   "homepage": "https://tasteskill.dev",
-  "stars": 135737,
-  "forks": 9235,
-  "open_issues": 103,
+  "stars": 136107,
+  "forks": 9273,
+  "open_issues": 116,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -25,13 +25,13 @@
     "web-design"
   ],
   "created_at": "2026-02-19T21:44:05Z",
-  "updated_at": "2026-12-31T12:16:16Z",
+  "updated_at": "2027-01-01T12:41:40Z",
   "pushed_at": "2026-12-28T16:57:34Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 314,
-  "days_since_push": 2,
+  "age_days": 315,
+  "days_since_push": 3,
   "health_score": 88,
   "health_components": {
     "popularity": 100.0,
@@ -42,10 +42,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 2023,
+    "stars_gained": 2069,
     "days_span": 5,
-    "stars_per_day": 404.6,
-    "lifetime_stars_per_day": 432.28,
+    "stars_per_day": 413.8,
+    "lifetime_stars_per_day": 432.09,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -130,7 +130,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:00+00:00",
+  "fetched_at": "2027-01-01T12:50:10+00:00",
   "categories": [
     "desktop-ui"
   ],

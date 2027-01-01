@@ -7,8 +7,8 @@
   "description": "Open-source TypeScript AI agent framework. Agents with long-term cognitive memory, multi-agent orchestration, runtime tool forging, RAG, guardrails and voice, across 14 LLM providers through one API.",
   "homepage": "https://docs.agentos.sh",
   "stars": 702,
-  "forks": 112,
-  "open_issues": 22,
+  "forks": 114,
+  "open_issues": 25,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -35,18 +35,18 @@
   ],
   "created_at": "2025-10-28T04:35:14Z",
   "updated_at": "2026-12-30T02:14:17Z",
-  "pushed_at": "2026-12-31T12:10:00Z",
+  "pushed_at": "2027-01-01T12:42:22Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 429,
+  "age_days": 430,
   "days_since_push": 0,
   "health_score": 50,
   "health_components": {
     "popularity": 56.9,
     "momentum": 0.3,
     "maintenance": 100.0,
-    "documentation": 71.0,
+    "documentation": 67.0,
     "accessibility": 25.0
   },
   "tier": "notable",
@@ -54,33 +54,33 @@
     "stars_gained": 2,
     "days_span": 5,
     "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 1.64,
+    "lifetime_stars_per_day": 1.63,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "framerslab/agentos",
-    "readme_chars": 29535,
+    "readme_chars": 19651,
     "capabilities": [
       "multi-agent-orchestration",
       "model-routing",
       "billing-metering",
-      "memory-context",
-      "self-hosted"
+      "session-persistence",
+      "memory-context"
     ],
     "capability_evidence": {
-      "multi-agent-orchestration": "layer Stacked GraphRAG, and per-user erasure (host duties).",
-      "model-routing": "s-encoder.mjs Local Transformers.js cross-encoder reranking",
-      "billing-metering": "",
-      "memory-context": "27 of 32 false prior-claim traps in our paired ablation (2 of 32 with the guard off; 28 of 32 in our 4-library persona run, compared with 0 of 32 on standalone Mastra, ElizaOS, and plain Dense Vector RAG and 2 to 3 of 3…",
-      "self-hosted": "runtime specialist spawning) plus workflow() DAGs, AgentGraph, mission(), and SQL checkpointing."
+      "multi-agent-orchestration": "() at a SOUL.md folder, which opens memory/.store/memory.sqlite by default and adds premise checks when cognitive memory or premiseGuard: {} is enabled; inline souls do not open a file store):",
+      "model-routing": "ming runtime with a built-in persona (reads OPENAIAPIKEY, ANTHROPICAPIKEY, or any configured provider key):",
+      "billing-metering": "- Customer support, billing & operations copilots: PremiseContradictionGuardrail runs by default on cognitive-memory gmi() and souledAgent() sessions (and createPremiseGuard() wraps external memory stacks), checking cla…",
+      "session-persistence": "",
+      "memory-context": "hed hybrid memory, pooled local ONNX reranking, verified conversation history, and multi-agent teams."
     },
     "capability_hits": {
-      "multi-agent-orchestration": 3,
+      "multi-agent-orchestration": 2,
       "model-routing": 1,
       "billing-metering": 1,
-      "memory-context": 6,
-      "self-hosted": 1
+      "session-persistence": 1,
+      "memory-context": 1
     },
     "friction": {
       "level": "high",
@@ -103,7 +103,7 @@
       "note_en": "Involved setup. needs git clone (build from source), pnpm install/build; configure database dependency",
       "note_zh": "配置较重。需要 git clone (build from source)、pnpm install/build；需配置 database dependency"
     },
-    "doc_score": 71,
+    "doc_score": 67,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -115,11 +115,10 @@
       "mentions licensing",
       "links to dedicated docs",
       "reports benchmarks",
-      "explains architecture",
-      "long, detailed README"
+      "explains architecture"
     ],
     "agents": [],
-    "summary_en": "Open-source TypeScript runtime (Apache-2.0) for persistent AI agents: Hybrid memory and character files, pre-commit false-premise checks, and multi-agent teams under spend caps.",
+    "summary_en": "Open-source TypeScript runtime (Apache-2.0) for persistent AI agents with batched hybrid memory, pooled local ONNX reranking, verified conversation history, and multi-agent teams.",
     "summary_zh": "",
     "install_hint": "npm install @framers/agentos",
     "source": "raw:HEAD/README.md",
@@ -127,9 +126,14 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.456
+      "external_link_ratio": 1.476
     },
-    "highlights": [],
+    "highlights": [
+      "Second-judge cross-grades & overhead: claude-sonnet-5-5 graded LongMemEval-S (N = 500) at 82.6% (gpt-6.3-astra) and 79.0% (gpt-6.2-sol), and counted 30/32 pushbacks on wrapped ElizaOS and 1…",
+      "Persistent companions, tutors & NPCs: gmi() and souledAgent() pair SOUL.md character files and HEXACO personality traits with hybrid BM25 + dense vector recall (30–31/32 zero-overlap reword…",
+      "Customer support, billing & operations copilots: PremiseContradictionGuardrail runs by default on cognitive-memory gmi() and souledAgent() sessions (and createPremiseGuard() wraps external…",
+      "Pooled local ONNX reranking: A multi-worker local MiniLM-L6 ONNX cross-encoder reranks candidates in-process with $0 external reranker API calls."
+    ],
     "summary_zh_native": "",
     "highlights_zh": [],
     "chinese_readme": ""
@@ -139,74 +143,17 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:59+00:00",
+  "fetched_at": "2027-01-01T12:51:00+00:00",
   "categories": [
-    "agent-runtime",
+    "agent-runtime-desktop-ui",
     "sessions"
   ],
-  "primary_category": "agent-runtime",
+  "primary_category": "sessions",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "HKUDS/DeepTutor",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "framerslab/agentos",
-      "challenger": "hkuds/deeptutor",
-      "incumbent_name": "framerslab/agentos",
-      "challenger_name": "HKUDS/DeepTutor",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "high",
-      "coverage": 1.0,
-      "covered": [
-        "billing-metering",
-        "memory-context",
-        "model-routing",
-        "multi-agent-orchestration",
-        "self-hosted"
-      ],
-      "star_ratio": 99.899,
-      "momentum_ratio": 425.5,
-      "setup_delta": -14,
-      "dominance": 1.0,
-      "reasons": [
-        "covers 100% of capabilities (5/5)",
-        "99.90x the stars (70,129 vs 702)",
-        "425.50x the star velocity (170.2/day vs 0.4/day)",
-        "no harder to set up (61 vs 75 friction)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "billing-metering",
-          "memory-context",
-          "model-routing",
-          "multi-agent-orchestration",
-          "self-hosted"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "auto-failover",
-          "billing-metering",
-          "cross-agent-support",
-          "mcp-support",
-          "memory-context",
-          "model-routing",
-          "multi-account-switching",
-          "multi-agent-orchestration",
-          "security-isolation",
-          "self-hosted",
-          "session-persistence",
-          "skills-plugins",
-          "team-collaboration"
-        ],
-        "incumbent_health": 50,
-        "challenger_health": 88,
-        "incumbent_setup_score": 75,
-        "challenger_setup_score": 61
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

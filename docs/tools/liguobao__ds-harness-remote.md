@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,424 |
-| Star velocity | 41.2/day (history basis, 5d span) |
-| Health score | 69/100 |
-| Documentation | 67/100 |
+| Stars | 5,452 |
+| Star velocity | 39.8/day (history basis, 5d span) |
+| Health score | 68/100 |
+| Documentation | 66/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-08-14 |
-| Last push | 2026-12-31 (0 days ago) |
-| Analyzed README | 22,916 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-01 (0 days ago) |
+| Analyzed README | 22,324 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,15 +32,15 @@
 
 ### Remote control
 
-> ith compact mode only shorten tool details.
+> includes a global **Compact conversations** switch, off by default and applied when a conversation is next opened.
 
 ### Mobile access
 
-> rness in your pocket: run it locally on your phone or control your computer remotely.
+> Linux installer require root?*
 
 ### Parallel execution
 
-> ness Agent, and other tools via ACP.
+> ss Agent, and other tools via ACP.
 
 ### Model / provider routing
 
@@ -52,7 +52,7 @@
 
 ### Self-hostable
 
-> to the same account to see your Hosts.
+> or browse remote directories to open one.
 
 ### Team collaboration
 
@@ -60,7 +60,7 @@
 
 ### GUI / desktop app
 
-> ote sidebar Supported Control other devices or act as a Host—the choice is yours!
+> Remote sidebar Supported Control other devices or act as a Host—the choice is yours!
 
 ### Cross-agent support
 
@@ -80,7 +80,7 @@
 
 ## Documentation quality
 
-Score **67/100**, based on these detected signals:
+Score **66/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
@@ -100,9 +100,9 @@ Score **67/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 74.7 |
-| momentum | 34.3 |
+| momentum | 33.2 |
 | maintenance | 100.0 |
-| documentation | 67.0 |
+| documentation | 66.0 |
 | accessibility | 72.0 |
 
 ---

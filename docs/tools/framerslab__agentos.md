@@ -2,7 +2,7 @@
 
 # framerslab/agentos
 
-> Open-source TypeScript runtime (Apache-2.0) for persistent AI agents: Hybrid memory and character files, pre-commit false-premise checks, and multi-agent teams under spend caps.
+> Open-source TypeScript runtime (Apache-2.0) for persistent AI agents with batched hybrid memory, pooled local ONNX reranking, verified conversation history, and multi-agent teams.
 
 [Repository](https://github.com/framerslab/agentos) · [Back to index](../../README.md) · Category: **None**
 
@@ -15,36 +15,34 @@
 | Stars | 702 |
 | Star velocity | 0.4/day (history basis, 5d span) |
 | Health score | 50/100 |
-| Documentation | 71/100 |
+| Documentation | 67/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2025-10-28 |
-| Last push | 2026-12-31 (0 days ago) |
-| Analyzed README | 29,535 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (5/5).
+| Last push | 2027-01-01 (0 days ago) |
+| Analyzed README | 19,651 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-agent orchestration
 
-> layer Stacked GraphRAG, and per-user erasure (host duties).
+> () at a SOUL.md folder, which opens memory/.store/memory.sqlite by default and adds premise checks when cognitive memory or premiseGuard: {} is enabled; inline souls do not open a file store):
 
 ### Model / provider routing
 
-> s-encoder.mjs Local Transformers.js cross-encoder reranking
+> ming runtime with a built-in persona (reads OPENAIAPIKEY, ANTHROPICAPIKEY, or any configured provider key):
 
 ### Billing & metering
 
+> - Customer support, billing & operations copilots: PremiseContradictionGuardrail runs by default on cognitive-memory gmi() and souledAgent() sessions (and createPremiseGuard() wraps external memory stacks), checking cla…
+
+### Session persistence
+
 ### Memory & context
 
-> 27 of 32 false prior-claim traps in our paired ablation (2 of 32 with the guard off; 28 of 32 in our 4-library persona run, compared with 0 of 32 on standalone Mastra, ElizaOS, and plain Dense Vector RAG and 2 to 3 of 3…
-
-### Self-hostable
-
-> runtime specialist spawning) plus workflow() DAGs, AgentGraph, mission(), and SQL checkpointing.
+> hed hybrid memory, pooled local ONNX reranking, verified conversation history, and multi-agent teams.
 
 ## Setup reality check
 
@@ -61,7 +59,7 @@
 
 ## Documentation quality
 
-Score **71/100**, based on these detected signals:
+Score **67/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -74,7 +72,6 @@ Score **71/100**, based on these detected signals:
 - links to dedicated docs
 - reports benchmarks
 - explains architecture
-- long, detailed README
 
 ## Score breakdown
 
@@ -83,7 +80,7 @@ Score **71/100**, based on these detected signals:
 | popularity | 56.9 |
 | momentum | 0.3 |
 | maintenance | 100.0 |
-| documentation | 71.0 |
+| documentation | 67.0 |
 | accessibility | 25.0 |
 
 ---

@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "full_name": "samvallad33/vestige",
+  "name": "vestige",
+  "owner": "samvallad33",
+  "url": "https://github.com/samvallad33/vestige",
+  "description": "Vestige Stops Claude Code, Cursor, Codex, and MCP agents from breaking your repo or forgetting decisions. Local Rust hooks, persistent memory, and signed commit proofs.",
+  "homepage": "https://samvallad33.github.io/vestige/",
+  "stars": 667,
+  "forks": 76,
+  "open_issues": 6,
+  "language": "Rust",
+  "license": "AGPL-3.0",
+  "topics": [
+    "agent-security",
+    "ai-agents",
+    "ai-security",
+    "audit-log",
+    "claude-code",
+    "coding-agent",
+    "cursor",
+    "gemini-cli-extension",
+    "in-toto",
+    "llm-security",
+    "local-first",
+    "mcp",
+    "mcp-security",
+    "mcp-server",
+    "model-context-protocol",
+    "prompt-injection",
+    "root-cause-analysis",
+    "rust",
+    "security",
+    "zero-trust"
+  ],
+  "created_at": "2026-01-25T07:31:09Z",
+  "updated_at": "2026-12-31T16:27:24Z",
+  "pushed_at": "2027-01-01T10:44:06Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 341,
+  "days_since_push": 0,
+  "health_score": 53,
+  "health_components": {
+    "popularity": 56.5,
+    "momentum": 1.6,
+    "maintenance": 100.0,
+    "documentation": 49.0,
+    "accessibility": 78.0
+  },
+  "tier": "notable",
+  "momentum": {
+    "stars_gained": 667,
+    "days_span": 341,
+    "stars_per_day": 1.96,
+    "lifetime_stars_per_day": 1.96,
+    "basis": "lifetime",
+    "is_fast_riser": false
+  },
+  "analysis": {
+    "full_name": "samvallad33/vestige",
+    "readme_chars": 10883,
+    "capabilities": [
+      "agent-runtime",
+      "mcp-support",
+      "security-isolation",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "agent-runtime": "p and Graphiti · Vestige vs Supermemory · Vestige vs Letta and MemGPT · Vestige vs MCP Security Scanners",
+      "mcp-support": ", vestige-restore, vestige-upgrade), verifies SHA-256 checksums, wires your PATH, and configures every detected AI coding engine automatically:",
+      "security-isolation": "- Tamper-evident audit trail & Proof-Carrying PRs: Every decision, commit, and blocked command is hash-chained with BLAKE3 and signed with Ed25519 in-toto DSSE envelopes so CI can verify AI-authored PRs offline via proo…",
+      "cross-agent-support": "Mentions Claude Code, Cline, Codex, Copilot"
+    },
+    "capability_hits": {
+      "agent-runtime": 3,
+      "mcp-support": 9,
+      "security-isolation": 2,
+      "cross-agent-support": 9
+    },
+    "friction": {
+      "level": "low",
+      "score": 22,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
+      "easy_signals": [
+        "uvx one-liner",
+        "Homebrew install",
+        "scoop install",
+        "curl | sh installer",
+        "PowerShell irm | iex installer",
+        "global npm install"
+      ],
+      "hard_signals": [
+        "docker run",
+        "npm install/build"
+      ],
+      "config_signals": [
+        "config.json/yaml/toml"
+      ],
+      "friendliness_signals": [],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Android"
+      ],
+      "note_en": "Easy. install via uvx one-liner, Homebrew install; needs docker run, npm install/build; configure config.json/yaml/toml",
+      "note_zh": "较易上手。可通过 uvx one-liner、Homebrew install 安装；需要 docker run、npm install/build；需配置 config.json/yaml/toml"
+    },
+    "doc_score": 49,
+    "doc_signals": [
+      "contains code blocks",
+      "contains screenshots/diagrams",
+      "has section headings",
+      "documents installation",
+      "documents configuration",
+      "mentions licensing",
+      "documents changes",
+      "reports benchmarks"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Gemini CLI",
+      "OpenCode",
+      "Cursor",
+      "Copilot",
+      "Cline / Roo"
+    ],
+    "summary_en": "Stop AI coding agents from forgetting your rules, breaking old fixes, or running destructive commands.",
+    "summary_zh": "",
+    "install_hint": "curl -fsSL https://raw.githubusercontent.com/samvallad33/vestige/main/scripts/install.sh | sh",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 2.573
+    },
+    "highlights": [
+      "Docker OCI: docker run -i --rm ghcr.io/samvallad33/vestige:7.3.0",
+      "Prebuilt binaries (macOS, Linux, Windows, Android): GitHub Releases v7.3.0",
+      "Manual MCP JSON (uvx): {\"mcpServers\":{\"vestige\":{\"command\":\"uvx\",\"args\":[\"vestige-mcp\"]}}}",
+      "Manual MCP JSON (npm): {\"mcpServers\":{\"vestige\":{\"command\":\"npx\",\"args\":[\"-y\",\"vestige-mcp-server\"]}}}"
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2027-01-01T12:51:01+00:00",
+  "categories": [
+    "model-routing"
+  ],
+  "primary_category": "model-routing",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

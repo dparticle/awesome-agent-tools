@@ -6,9 +6,9 @@
   "url": "https://github.com/LnYo-Cly/ai4j",
   "description": "Java 8+ agentic SDK: unified LLM access (OpenAI/Anthropic/DashScope/Doubao/DeepSeek...),unified AI service(image/video/audio...), Tool Calling, MCP, RAG, SKILLS,Agent Runtime, A2A, agent blueprint, agent harness, and a built-in Coding Agent CLI/TUI/ACP.",
   "homepage": "https://lnyo-cly.github.io/ai4j/",
-  "stars": 443,
+  "stars": 442,
   "forks": 59,
-  "open_issues": 4,
+  "open_issues": 6,
   "language": "Java",
   "license": "Apache-2.0",
   "topics": [
@@ -33,12 +33,12 @@
     "vector-database"
   ],
   "created_at": "2024-08-17T08:59:56Z",
-  "updated_at": "2026-12-26T14:32:05Z",
-  "pushed_at": "2026-12-31T09:40:00Z",
+  "updated_at": "2026-12-31T17:16:06Z",
+  "pushed_at": "2026-12-31T17:32:42Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 866,
+  "age_days": 867,
   "days_since_push": 0,
   "health_score": 52,
   "health_components": {
@@ -51,7 +51,7 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 21,
+    "days_span": 38,
     "stars_per_day": 0.0,
     "lifetime_stars_per_day": 0.51,
     "basis": "history",
@@ -156,13 +156,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:22:16+00:00",
+  "fetched_at": "2027-01-01T12:51:16+00:00",
   "categories": [
-    "agent-runtime",
     "agent-runtime-desktop-ui",
-    "desktop-ui"
+    "model-routing",
+    "sessions"
   ],
-  "primary_category": "agent-runtime",
+  "primary_category": "agent-runtime-desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 50,516 |
-| Star velocity | 26.4/day (history basis, 5d span) |
+| Stars | 50,533 |
+| Star velocity | 25.8/day (history basis, 5d span) |
 | Health score | 68/100 |
 | Documentation | 76/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | C |
 | Created | 2026-02-24 |
-| Last push | 2026-12-27 (3 days ago) |
-| Analyzed README | 129,122 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-01 (0 days ago) |
+| Analyzed README | 132,289 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -58,6 +58,10 @@
 
 > # codebase-memory-mcp: local code intelligence for AI agents via MCP
 
+### Self-hostable
+
+> wner-private directory in the system temp directory.
+
 ### Cross-agent support
 
 > Mentions Aider, Amp, Claude Code, Cline
@@ -69,13 +73,13 @@
 - **Non-programmer friendly:** no
 - **Quickest install:** `curl -fsSL https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/main/install.sh | bash`
 
-**Signals that make it easy:** pip install, curl | sh installer, PowerShell irm | iex installer, global npm install, download a release binary, native installer / package
+**Signals that make it easy:** pip install, Homebrew install, curl | sh installer, PowerShell irm | iex installer, global npm install, download a release binary, native installer / package
 
 **Signals that add work:** kubectl apply, helm install, git clone (build from source), npm install/build, cmake build, go build
 
-**Configuration required:** environment variables, config file, config.json/yaml/toml, config file, database dependency, database migration
+**Configuration required:** environment variables, .env file, config file, config.json/yaml/toml, config file, database dependency, database migration, process manager
 
-*Involved setup. install via pip install, curl | sh installer; needs kubectl apply, helm install; configure environment variables, config file*
+*Involved setup. install via pip install, Homebrew install; needs kubectl apply, helm install; configure environment variables, .env file*
 
 ## Documentation quality
 
@@ -100,7 +104,7 @@ Score **76/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 94.1 |
-| momentum | 22.0 |
+| momentum | 21.5 |
 | maintenance | 100.0 |
 | documentation | 76.0 |
 | accessibility | 36.0 |

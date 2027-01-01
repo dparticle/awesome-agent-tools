@@ -6,8 +6,8 @@
   "url": "https://github.com/pedrohcgs/claude-code-my-workflow",
   "description": "A ready-to-fork Claude Code template for academic research — papers, data analysis (R, Stata, Python), slides and teaching — with multi-agent review, enforced quality gates and replication protocols. Codex and Antigravity can use it too.",
   "homepage": "https://psantanna.com/claude-code-my-workflow/",
-  "stars": 1830,
-  "forks": 3178,
+  "stars": 1831,
+  "forks": 3180,
   "open_issues": 4,
   "language": "HTML",
   "license": "MIT",
@@ -27,16 +27,16 @@
     "stata"
   ],
   "created_at": "2026-02-06T17:29:50Z",
-  "updated_at": "2026-12-31T01:30:25Z",
+  "updated_at": "2026-12-31T14:14:58Z",
   "pushed_at": "2026-11-07T21:42:50Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 327,
-  "days_since_push": 53,
+  "age_days": 328,
+  "days_since_push": 54,
   "health_score": 58,
   "health_components": {
-    "popularity": 65.2,
+    "popularity": 65.3,
     "momentum": 2.5,
     "maintenance": 78.0,
     "documentation": 76.0,
@@ -47,7 +47,7 @@
     "stars_gained": 15,
     "days_span": 5,
     "stars_per_day": 3.0,
-    "lifetime_stars_per_day": 5.6,
+    "lifetime_stars_per_day": 5.58,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -165,11 +165,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:35+00:00",
+  "fetched_at": "2027-01-01T12:50:39+00:00",
   "categories": [
-    "agent-runtime",
-    "desktop-ui",
-    "isolation-parallelism"
+    "agent-runtime-desktop-ui",
+    "isolation-parallelism",
+    "parallelism"
   ],
   "primary_category": "isolation-parallelism",
   "lifecycle": {

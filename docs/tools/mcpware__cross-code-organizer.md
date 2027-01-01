@@ -14,14 +14,14 @@
 | --- | --- |
 | Stars | 400 |
 | Star velocity | 0.2/day (history basis, 5d span) |
-| Health score | 55/100 |
+| Health score | 53/100 |
 | Documentation | 64/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-03-18 |
-| Last push | 2026-12-24 (7 days ago) |
+| Last push | 2026-12-24 (8 days ago) |
 | Analyzed README | 43,257 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -83,7 +83,7 @@ Score **64/100**, based on these detected signals:
 | --- | ---: |
 | popularity | 52.0 |
 | momentum | 0.2 |
-| maintenance | 100.0 |
+| maintenance | 92.0 |
 | documentation | 64.0 |
 | accessibility | 82.0 |
 

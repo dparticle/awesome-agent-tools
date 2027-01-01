@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 565 |
-| Star velocity | 1.8/day (history basis, 5d span) |
-| Health score | 49/100 |
-| Documentation | 60/100 |
+| Stars | 567 |
+| Star velocity | 2.0/day (history basis, 5d span) |
+| Health score | 50/100 |
+| Documentation | 61/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | NOASSERTION |
 | Language | TypeScript |
 | Created | 2026-04-23 |
-| Last push | 2026-12-28 (2 days ago) |
-| Analyzed README | 4,754 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-31 (0 days ago) |
+| Analyzed README | 5,312 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -47,7 +47,7 @@
 
 ## Documentation quality
 
-Score **60/100**, based on these detected signals:
+Score **61/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -65,10 +65,10 @@ Score **60/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 55.0 |
-| momentum | 1.5 |
+| popularity | 55.1 |
+| momentum | 1.7 |
 | maintenance | 100.0 |
-| documentation | 60.0 |
+| documentation | 61.0 |
 | accessibility | 34.0 |
 
 ---

@@ -12,31 +12,39 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 7,412 |
-| Star velocity | 194.2/day (history basis, 5d span) |
+| Stars | 7,526 |
+| Star velocity | 185.6/day (history basis, 5d span) |
 | Health score | 89/100 |
-| Documentation | 70/100 |
+| Documentation | 74/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-12-15 |
-| Last push | 2026-12-29 (1 days ago) |
-| Analyzed README | 14,725 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-01 (0 days ago) |
+| Analyzed README | 14,928 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
+### Model / provider routing
+
+> ve voice and vision models, local or cloud.
+
+### API gateway / proxy
+
+> ve voice and vision models, local or cloud.
+
+### Billing & metering
+
+> and real-environment verification summary
+
 ### Agent runtime
 
-> pen-source alternative to OpenAI Skydive for Linux, macOS, and Windows.
+> ding agent subscription, connect real-time voice or vision models, and stop instantly with one binary under 25 MiB.
 
 ### MCP support
 
-> Signing status: SECURITY.md
-
-### Self-hostable
-
-> Launch an installed foreground agent from DeskDive**: configure agentshell across 14 named CLIs + custom (each CLI keeps its own auth and permissions; see docs/host-protocol.md for per-CLI notes).
+> Releases and deskdive.dev.
 
 ### GUI / desktop app
 
@@ -46,18 +54,20 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Turnkey (friction score 0/100)
-- **Out of the box:** yes
-- **Non-programmer friendly:** yes
+- **Difficulty:** 🟢 Turnkey (friction score 3/100)
+- **Out of the box:** no
+- **Non-programmer friendly:** no
 - **Quickest install:** `curl -fsSL https://deskdive.dev/install.sh | sh`
 
 **Signals that make it easy:** npx one-liner, cargo install, curl | sh installer, PowerShell irm | iex installer
 
-*Turnkey. install via npx one-liner, cargo install; GUI application*
+**Configuration required:** sign-in required, database dependency
+
+*Turnkey. install via npx one-liner, cargo install; configure sign-in required, database dependency; GUI application*
 
 ## Documentation quality
 
-Score **70/100**, based on these detected signals:
+Score **74/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -69,6 +79,7 @@ Score **70/100**, based on these detected signals:
 - has contribution guidance
 - mentions licensing
 - has a Chinese translation
+- documents changes
 - reports benchmarks
 - explains architecture
 
@@ -76,11 +87,11 @@ Score **70/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 77.4 |
+| popularity | 77.5 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 70.0 |
-| accessibility | 100.0 |
+| documentation | 74.0 |
+| accessibility | 97.0 |
 
 ---
 

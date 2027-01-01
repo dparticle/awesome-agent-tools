@@ -12,23 +12,23 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 414 |
-| Star velocity | 5.1/day (history basis, 17d span) |
-| Health score | 56/100 |
+| Stars | 415 |
+| Star velocity | 4.8/day (history basis, 18d span) |
+| Health score | 57/100 |
 | Documentation | 80/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2026-10-08 |
-| Last push | 2026-12-31 (0 days ago) |
-| Analyzed README | 34,606 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-01 (0 days ago) |
+| Analyzed README | 34,885 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-agent orchestration
 
-> ser, from the Python or TypeScript SDK.
+> rom the Python or TypeScript SDK.
 
 ### Session persistence
 
@@ -54,7 +54,7 @@
 
 ### Team collaboration
 
-> rch with citations, including PDF, .docx and .pptx files the
+> citations**, including PDF, .docx and .pptx files the
 
 ### Cross-agent support
 
@@ -62,16 +62,16 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 37/100)
+- **Difficulty:** 🟢 Easy (friction score 28/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `curl -fsSL https://github.com/ClickHouse/loom/releases/latest/download/install.sh -o loom-install.sh && sh lo…`
 
-**Signals that make it easy:** npx one-liner, native installer / package
+**Signals that make it easy:** npx one-liner, Homebrew install, native installer / package
 
 **Configuration required:** API key configuration, config file, sign-in required, database dependency, server/reverse-proxy setup
 
-*Some setup. install via npx one-liner, native installer / package; configure API key configuration, config file*
+*Easy. install via npx one-liner, Homebrew install; configure API key configuration, config file*
 
 ## Documentation quality
 
@@ -96,11 +96,11 @@ Score **80/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 52.3 |
-| momentum | 4.2 |
+| popularity | 52.4 |
+| momentum | 4.0 |
 | maintenance | 100.0 |
 | documentation | 80.0 |
-| accessibility | 63.0 |
+| accessibility | 72.0 |
 
 ---
 

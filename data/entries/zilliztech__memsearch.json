@@ -6,9 +6,9 @@
   "url": "https://github.com/zilliztech/memsearch",
   "description": "A persistent, unified memory layer for all your AI agents (e.g. Claude Code, Codex, DSH), backed by Markdown and Milvus.",
   "homepage": "https://zilliztech.github.io/memsearch/",
-  "stars": 3137,
-  "forks": 348,
-  "open_issues": 299,
+  "stars": 3141,
+  "forks": 350,
+  "open_issues": 304,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -33,27 +33,27 @@
     "skills"
   ],
   "created_at": "2026-02-09T02:29:16Z",
-  "updated_at": "2026-12-31T02:11:56Z",
+  "updated_at": "2027-01-01T12:06:24Z",
   "pushed_at": "2026-12-31T09:50:06Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 325,
-  "days_since_push": 0,
+  "age_days": 326,
+  "days_since_push": 1,
   "health_score": 57,
   "health_components": {
     "popularity": 69.9,
-    "momentum": 4.5,
+    "momentum": 4.2,
     "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 45.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 27,
+    "stars_gained": 25,
     "days_span": 5,
-    "stars_per_day": 5.4,
-    "lifetime_stars_per_day": 9.65,
+    "stars_per_day": 5.0,
+    "lifetime_stars_per_day": 9.63,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -155,13 +155,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:28+00:00",
+  "fetched_at": "2027-01-01T12:50:33+00:00",
   "categories": [
-    "agent-runtime",
-    "agent-runtime-desktop-ui",
-    "desktop-ui"
+    "gateways",
+    "model-routing-2"
   ],
-  "primary_category": "agent-runtime",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (7/7).",
@@ -186,14 +185,14 @@
         "skills-plugins",
         "team-collaboration"
       ],
-      "star_ratio": 22.355,
-      "momentum_ratio": 31.519,
+      "star_ratio": 22.356,
+      "momentum_ratio": 32.96,
       "setup_delta": 6,
       "dominance": 0.97,
       "reasons": [
         "covers 100% of capabilities (7/7)",
-        "22.36x the stars (70,129 vs 3,137)",
-        "31.52x the star velocity (170.2/day vs 5.4/day)",
+        "22.36x the stars (70,221 vs 3,141)",
+        "32.96x the star velocity (164.8/day vs 5.0/day)",
         "slightly heavier setup (+6 friction, within tolerance)"
       ],
       "reasons_zh": [],

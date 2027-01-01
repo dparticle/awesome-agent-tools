@@ -6,7 +6,7 @@
   "url": "https://github.com/IvanMurzak/Godot-MCP",
   "description": "Godot-MCP — Model Context Protocol (MCP) integration for the Godot Engine. AI tools for the Godot Editor in C#, with cloud connection to ai-game.dev. Apache-2.0.",
   "homepage": "https://ai-game.dev",
-  "stars": 480,
+  "stars": 483,
   "forks": 42,
   "open_issues": 14,
   "language": "C#",
@@ -34,16 +34,16 @@
     "openai"
   ],
   "created_at": "2026-06-04T05:09:26Z",
-  "updated_at": "2026-12-31T06:15:04Z",
-  "pushed_at": "2026-12-31T11:39:21Z",
+  "updated_at": "2027-01-01T00:13:02Z",
+  "pushed_at": "2026-12-31T22:59:36Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 210,
+  "age_days": 211,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
-    "popularity": 53.6,
+    "popularity": 53.7,
     "momentum": 2.3,
     "maintenance": 100.0,
     "documentation": 64.0,
@@ -150,22 +150,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:22:13+00:00",
+  "fetched_at": "2027-01-01T12:51:12+00:00",
   "categories": [
     "gateways"
   ],
   "primary_category": "gateways",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by nexu-io/open-design: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 nexu-io/open-design 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "nexu-io/open-design",
+    "note_en": "Superseded by langfuse/langfuse: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 langfuse/langfuse 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "langfuse/langfuse",
     "challenger": "",
     "supersede": {
       "incumbent": "ivanmurzak/godot-mcp",
-      "challenger": "nexu-io/open-design",
+      "challenger": "langfuse/langfuse",
       "incumbent_name": "IvanMurzak/Godot-MCP",
-      "challenger_name": "nexu-io/open-design",
+      "challenger_name": "langfuse/langfuse",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -176,15 +176,15 @@
         "self-hosted",
         "skills-plugins"
       ],
-      "star_ratio": 237.952,
-      "momentum_ratio": 45.357,
-      "setup_delta": -8,
+      "star_ratio": 81.313,
+      "momentum_ratio": 12.714,
+      "setup_delta": -13,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "237.95x the stars (114,217 vs 480)",
-        "45.36x the star velocity (127.0/day vs 2.8/day)",
-        "no harder to set up (29 vs 37 friction)"
+        "81.31x the stars (39,274 vs 483)",
+        "12.71x the star velocity (35.6/day vs 2.8/day)",
+        "no harder to set up (24 vs 37 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -196,21 +196,19 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "api-gateway",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
-          "mobile-access",
           "model-routing",
-          "quota-distribution",
+          "multi-agent-orchestration",
           "self-hosted",
-          "session-persistence",
-          "skills-plugins"
+          "skills-plugins",
+          "usage-analytics"
         ],
         "incumbent_health": 53,
-        "challenger_health": 95,
+        "challenger_health": 76,
         "incumbent_setup_score": 37,
-        "challenger_setup_score": 29
+        "challenger_setup_score": 24
       }
     }
   }

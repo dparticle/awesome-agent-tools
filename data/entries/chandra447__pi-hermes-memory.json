@@ -6,9 +6,9 @@
   "url": "https://github.com/chandra447/pi-hermes-memory",
   "description": "Hermes-style persistent memory and learning loop for Pi coding agent",
   "homepage": "https://chandra447.github.io/pi-hermes-memory/",
-  "stars": 565,
+  "stars": 567,
   "forks": 155,
-  "open_issues": 27,
+  "open_issues": 26,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -19,33 +19,33 @@
     "pi"
   ],
   "created_at": "2026-04-23T12:03:56Z",
-  "updated_at": "2026-12-30T17:35:35Z",
-  "pushed_at": "2026-12-28T22:04:45Z",
+  "updated_at": "2026-12-31T16:42:26Z",
+  "pushed_at": "2026-12-31T22:33:53Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 252,
-  "days_since_push": 2,
-  "health_score": 49,
+  "age_days": 253,
+  "days_since_push": 0,
+  "health_score": 50,
   "health_components": {
-    "popularity": 55.0,
-    "momentum": 1.5,
+    "popularity": 55.1,
+    "momentum": 1.7,
     "maintenance": 100.0,
-    "documentation": 60.0,
+    "documentation": 61.0,
     "accessibility": 34.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 9,
+    "stars_gained": 10,
     "days_span": 5,
-    "stars_per_day": 1.8,
+    "stars_per_day": 2.0,
     "lifetime_stars_per_day": 2.24,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "chandra447/pi-hermes-memory",
-    "readme_chars": 4754,
+    "readme_chars": 5312,
     "capabilities": [
       "memory-context",
       "skills-plugins",
@@ -82,7 +82,7 @@
       "note_en": "Involved setup. needs git clone (build from source), npm install/build; configure database dependency",
       "note_zh": "配置较重。需要 git clone (build from source)、npm install/build；需配置 database dependency"
     },
-    "doc_score": 60,
+    "doc_score": 61,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -105,7 +105,7 @@
       "is_list": false,
       "score": 1,
       "signals": [],
-      "external_link_ratio": 4.628
+      "external_link_ratio": 4.142
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -117,13 +117,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:22:05+00:00",
+  "fetched_at": "2027-01-01T12:51:05+00:00",
   "categories": [
-    "agent-runtime",
-    "agent-runtime-desktop-ui",
-    "desktop-ui"
+    "agent-runtime-desktop-ui"
   ],
-  "primary_category": "agent-runtime",
+  "primary_category": "agent-runtime-desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

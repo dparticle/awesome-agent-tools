@@ -4,11 +4,11 @@
   "name": "DeskDive",
   "owner": "lymvista",
   "url": "https://github.com/lymvista/DeskDive",
-  "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
+  "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. Reuse your coding agent subscription or connect live voice and vision models.",
   "homepage": "https://deskdive.dev/",
-  "stars": 7412,
-  "forks": 834,
-  "open_issues": 41,
+  "stars": 7526,
+  "forks": 851,
+  "open_issues": 27,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -34,59 +34,65 @@
     "windows"
   ],
   "created_at": "2026-12-15T09:45:49Z",
-  "updated_at": "2026-12-31T12:14:33Z",
-  "pushed_at": "2026-12-29T13:16:48Z",
+  "updated_at": "2027-01-01T12:31:22Z",
+  "pushed_at": "2027-01-01T10:14:59Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 16,
-  "days_since_push": 1,
+  "age_days": 17,
+  "days_since_push": 0,
   "health_score": 89,
   "health_components": {
-    "popularity": 77.4,
+    "popularity": 77.5,
     "momentum": 100.0,
     "maintenance": 100.0,
-    "documentation": 70.0,
-    "accessibility": 100.0
+    "documentation": 74.0,
+    "accessibility": 97.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 971,
+    "stars_gained": 928,
     "days_span": 5,
-    "stars_per_day": 194.2,
-    "lifetime_stars_per_day": 463.25,
+    "stars_per_day": 185.6,
+    "lifetime_stars_per_day": 442.71,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "lymvista/DeskDive",
-    "readme_chars": 14725,
+    "readme_chars": 14928,
     "capabilities": [
+      "model-routing",
+      "api-gateway",
+      "billing-metering",
       "agent-runtime",
       "mcp-support",
-      "self-hosted",
       "gui-desktop",
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "agent-runtime": "pen-source alternative to OpenAI Skydive for Linux, macOS, and Windows.",
-      "mcp-support": "Signing status: SECURITY.md",
-      "self-hosted": "Launch an installed foreground agent from DeskDive**: configure agentshell across 14 named CLIs + custom (each CLI keeps its own auth and permissions; see docs/host-protocol.md for per-CLI notes).",
+      "model-routing": "ve voice and vision models, local or cloud.",
+      "api-gateway": "ve voice and vision models, local or cloud.",
+      "billing-metering": "and real-environment verification summary",
+      "agent-runtime": "ding agent subscription, connect real-time voice or vision models, and stop instantly with one binary under 25 MiB.",
+      "mcp-support": "Releases and deskdive.dev.",
       "gui-desktop": "",
       "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Cursor"
     },
     "capability_hits": {
-      "agent-runtime": 3,
-      "mcp-support": 3,
-      "self-hosted": 1,
+      "model-routing": 1,
+      "api-gateway": 1,
+      "billing-metering": 1,
+      "agent-runtime": 6,
+      "mcp-support": 1,
       "gui-desktop": 1,
-      "cross-agent-support": 5
+      "cross-agent-support": 6
     },
     "friction": {
       "level": "turnkey",
-      "score": 0,
-      "out_of_the_box": true,
-      "non_programmer_friendly": true,
+      "score": 3,
+      "out_of_the_box": false,
+      "non_programmer_friendly": false,
       "easy_signals": [
         "npx one-liner",
         "cargo install",
@@ -94,19 +100,23 @@
         "PowerShell irm | iex installer"
       ],
       "hard_signals": [],
-      "config_signals": [],
+      "config_signals": [
+        "sign-in required",
+        "database dependency"
+      ],
       "friendliness_signals": [
         "GUI application"
       ],
       "platforms": [
         "macOS",
         "Windows",
-        "Linux"
+        "Linux",
+        "Web"
       ],
-      "note_en": "Turnkey. install via npx one-liner, cargo install; GUI application",
-      "note_zh": "开箱即用。可通过 npx one-liner、cargo install 安装；GUI application"
+      "note_en": "Turnkey. install via npx one-liner, cargo install; configure sign-in required, database dependency; GUI application",
+      "note_zh": "开箱即用。可通过 npx one-liner、cargo install 安装；需配置 sign-in required、database dependency；GUI application"
     },
-    "doc_score": 70,
+    "doc_score": 74,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -118,12 +128,14 @@
       "has contribution guidance",
       "mentions licensing",
       "has a Chinese translation",
+      "documents changes",
       "reports benchmarks",
       "explains architecture"
     ],
     "agents": [
       "Claude Code",
       "Codex",
+      "Gemini CLI",
       "OpenCode",
       "Cursor",
       "Copilot"
@@ -136,20 +148,20 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.358
+      "external_link_ratio": 0.938
     },
     "highlights": [
-      "Run locally with Ollama: route brain to http://127.0.0.1:11434, set maxsessionmicro_usd = 0 to block metered cloud calls, and keep default local motor/verify (local-first · cost caps).",
-      "Built for your coding agent and any model.",
-      "Native Rust speed, zero Electron bloat.",
-      "Live voice, annotations, or Guide mode: highlight targets on screen without clicking a thing (Guide never clicks unless you switch modes)."
+      "Rebuilt small and 100% black-box tested.",
+      "Use the subscription you already pay for.",
+      "Works with live voice and vision models, local or cloud.",
+      "One native Rust binary under 25 MiB."
     ],
-    "summary_zh_native": "description: OpenAI Skydive 的原生 Rust 开源替代方案，支持 Linux、macOS 和 Windows。单个精简二进制小于 25 MiB，支持 <6 ms 截屏、编程 Agent stdio MCP、物理键鼠优先接管与本机 Confirm 确认。",
+    "summary_zh_native": "description: OpenAI Skydive 的原生 Rust 开源替代方案，支持 Linux、macOS 和 Windows。直接复用你已有的编程 Agent 订阅，支持实时语音与视觉模型，单个二进制小于 25 MiB。",
     "highlights_zh": [
-      "直接接入现有编程 Agent 与任意模型。",
-      "本地 Ollama 离线零成本运行：把 brain 指向 http://127.0.0.1:11434，设 maxsessionmicro_usd = 0 禁止计费云端请求，保持默认本地 motor/verify（离线配置 · 成本与预算上限）。",
-      "原生 Rust 速度，零浏览器壳体。 单个不到 25 MiB 的精简二进制直接调用 Linux、macOS 与 Windows 原生接口（Linux X11 1080p 截图 <6 ms，停止响应约 11 ms，无 Electron 体积负担，默认不依赖显卡）。",
-      "给现有编程 Agent 加上桌面工具（MCP）：deskdive connect claude-code（也支持 codex、opencode、cursor、antigravity、github-copilot；共 6 个 stdio 工具，workflow_v1 最多 12 步且逐步准入）。"
+      "重写到极简，且 100% 走黑盒测试。 公开代码从 320,573 行压到 34,422 行，拆成四个职责清晰的 crate。crates/ 里不塞脆弱的内部模拟单元测试，tests/blackbox/ 直接驱动编译出来的真实可执行文件，在 Linux、macOS 和 Windows CI 上跑完端到端验证。",
+      "直接用你现有的订阅，不用再配一份 API Key。",
+      "继续用你已经在付钱的订阅。 一条命令接入 Claude Code、Codex、Gemini CLI、OpenCode、Cursor、Antigravity 或 GitHub Copilot CLI，原来的登录、权限和额度完全不动，也不用再额外买一份 API Key。",
+      "支持实时语音全双工与常规视觉模型，本地云端都能接。"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -158,11 +170,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:20:52+00:00",
+  "fetched_at": "2027-01-01T12:50:02+00:00",
   "categories": [
-    "agent-runtime-desktop-ui"
+    "billing-2",
+    "model-routing"
   ],
-  "primary_category": "agent-runtime-desktop-ui",
+  "primary_category": "billing-2",
   "lifecycle": {
     "state": "active",
     "note_en": "",

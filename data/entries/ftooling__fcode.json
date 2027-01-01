@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "full_name": "ftooling/fcode",
+  "name": "fcode",
+  "owner": "ftooling",
+  "url": "https://github.com/ftooling/fcode",
+  "description": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, OS sandboxes, MCP/ACP, and /swarm.",
+  "homepage": "https://ftooling.dev/fcode/",
+  "stars": 373,
+  "forks": 16,
+  "open_issues": 39,
+  "language": "Rust",
+  "license": "AGPL-3.0",
+  "topics": [
+    "acp",
+    "agent-client-protocol",
+    "ai-agent",
+    "byok",
+    "cli",
+    "coding-agent",
+    "developer-tools",
+    "landlock",
+    "llm",
+    "local-first",
+    "mcp",
+    "model-context-protocol",
+    "multi-agent",
+    "ollama",
+    "ratatui",
+    "rust",
+    "sandbox",
+    "sqlite",
+    "tauri",
+    "tui"
+  ],
+  "created_at": "2026-12-17T20:32:54Z",
+  "updated_at": "2027-01-01T11:30:49Z",
+  "pushed_at": "2027-01-01T01:09:50Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 14,
+  "days_since_push": 0,
+  "health_score": 54,
+  "health_components": {
+    "popularity": 51.4,
+    "momentum": 2.7,
+    "maintenance": 100.0,
+    "documentation": 45.0,
+    "accessibility": 100.0
+  },
+  "tier": "notable",
+  "momentum": {
+    "stars_gained": 16,
+    "days_span": 5,
+    "stars_per_day": 3.2,
+    "lifetime_stars_per_day": 26.64,
+    "basis": "history",
+    "is_fast_riser": false
+  },
+  "analysis": {
+    "full_name": "ftooling/fcode",
+    "readme_chars": 8257,
+    "capabilities": [
+      "multi-agent-orchestration",
+      "worktree-isolation",
+      "model-routing",
+      "agent-runtime",
+      "mcp-support",
+      "gui-desktop",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "multi-agent-orchestration": "tables: docs/BENCHMARKS.md.",
+      "worktree-isolation": "",
+      "model-routing": "ipt (repo read-only, final 2.0.0) VS Code, JetBrains, CLI config.yaml providers Autocomplete + apply; IDE agent mode + CLI Context providers, MCP",
+      "agent-runtime": "",
+      "mcp-support": "ork between several agents.",
+      "gui-desktop": "and Expand-Archive and needs no extra tools.",
+      "cross-agent-support": "Mentions Aider, Claude Code, Cline, Codex"
+    },
+    "capability_hits": {
+      "multi-agent-orchestration": 1,
+      "worktree-isolation": 1,
+      "model-routing": 1,
+      "agent-runtime": 1,
+      "mcp-support": 2,
+      "gui-desktop": 3,
+      "cross-agent-support": 7
+    },
+    "friction": {
+      "level": "turnkey",
+      "score": 6,
+      "out_of_the_box": true,
+      "non_programmer_friendly": true,
+      "easy_signals": [
+        "npx one-liner",
+        "Homebrew install",
+        "scoop install",
+        "curl | sh installer",
+        "PowerShell irm | iex installer",
+        "global npm install",
+        "native installer / package"
+      ],
+      "hard_signals": [
+        "npm install/build"
+      ],
+      "config_signals": [
+        "config.json/yaml/toml"
+      ],
+      "friendliness_signals": [
+        "GUI application"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "note_en": "Turnkey. install via npx one-liner, Homebrew install; needs npm install/build; configure config.json/yaml/toml; GUI application",
+      "note_zh": "开箱即用。可通过 npx one-liner、Homebrew install 安装；需要 npm install/build；需配置 config.json/yaml/toml；GUI application"
+    },
+    "doc_score": 45,
+    "doc_signals": [
+      "contains code blocks",
+      "has section headings",
+      "documents installation",
+      "documents configuration",
+      "has contribution guidance",
+      "mentions licensing",
+      "publishes a roadmap",
+      "reports benchmarks",
+      "explains architecture"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Gemini CLI",
+      "OpenCode",
+      "Aider",
+      "Cline / Roo",
+      "Goose"
+    ],
+    "summary_en": "fcode is an open source, local-first coding agent written in Rust.",
+    "summary_zh": "",
+    "install_hint": "curl -fsSL https://raw.githubusercontent.com/ftooling/fcode/main/scripts/install.sh | bash",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.969
+    },
+    "highlights": [
+      "Small and fast. Written in Rust, no Node.js, Python or Electron. fcode --version answers in 1.27 ms, and the background daemon needs 15 MiB while idle.",
+      "Commands run in a sandbox. Landlock on Linux, Seatbelt on macOS, AppContainer on Windows. If the sandbox cannot start on your machine, the command does not run. (Remote WSL and SSH sessions…",
+      "Guides: English · Türkçe · Architecture · Roadmap · Standards · Providers · Swarm · MCP and ACP",
+      "Try without risk. fcode run --worktree=try \"...\" works in its own copy of your repository. You read the diff before anything is applied."
+    ],
+    "summary_zh_native": "",
+    "highlights_zh": [],
+    "chinese_readme": ""
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2027-01-01T12:51:21+00:00",
+  "categories": [
+    "isolation-parallelism",
+    "model-routing"
+  ],
+  "primary_category": "isolation-parallelism",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

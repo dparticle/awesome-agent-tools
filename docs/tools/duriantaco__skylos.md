@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 1,111 |
-| Star velocity | 28.2/day (history basis, 5d span) |
+| Stars | 1,120 |
+| Star velocity | 29.2/day (history basis, 5d span) |
 | Health score | 62/100 |
 | Documentation | 84/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | Python |
 | Created | 2025-04-28 |
-| Last push | 2026-12-31 (0 days ago) |
-| Analyzed README | 28,112 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-01 (0 days ago) |
+| Analyzed README | 27,965 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -36,7 +36,7 @@
 
 ### MCP support
 
-> cks "done" while issues introduced by the agent are still open.
+> ackage installs and secret reads, and verify when they say "done".
 
 ### Security & isolation
 
@@ -97,8 +97,8 @@ Score **84/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 60.9 |
-| momentum | 23.5 |
+| popularity | 61.0 |
+| momentum | 24.3 |
 | maintenance | 100.0 |
 | documentation | 84.0 |
 | accessibility | 51.0 |

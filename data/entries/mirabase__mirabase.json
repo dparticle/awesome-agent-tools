@@ -6,8 +6,8 @@
   "url": "https://github.com/mirabase/mirabase",
   "description": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
   "homepage": "https://mirabase.io",
-  "stars": 2181,
-  "forks": 153,
+  "stars": 2260,
+  "forks": 154,
   "open_issues": 242,
   "language": "TypeScript",
   "license": "Apache-2.0",
@@ -34,33 +34,33 @@
     "versioning"
   ],
   "created_at": "2026-12-07T09:34:39Z",
-  "updated_at": "2026-12-31T12:04:40Z",
-  "pushed_at": "2026-12-31T11:57:01Z",
+  "updated_at": "2027-01-01T12:41:20Z",
+  "pushed_at": "2027-01-01T10:48:03Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 24,
+  "age_days": 25,
   "days_since_push": 0,
   "health_score": 77,
   "health_components": {
-    "popularity": 66.8,
-    "momentum": 82.3,
+    "popularity": 67.1,
+    "momentum": 82.8,
     "maintenance": 100.0,
     "documentation": 81.0,
     "accessibility": 43.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 494,
+    "stars_gained": 497,
     "days_span": 5,
-    "stars_per_day": 98.8,
-    "lifetime_stars_per_day": 90.88,
+    "stars_per_day": 99.4,
+    "lifetime_stars_per_day": 90.4,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "mirabase/mirabase",
-    "readme_chars": 98459,
+    "readme_chars": 97835,
     "capabilities": [
       "multi-agent-orchestration",
       "parallel-execution",
@@ -81,10 +81,10 @@
       "worktree-isolation": "Claude Code and Codex across git worktrees Coordinates parallel sessions with handoffs, file edit leases and a key per role /mirabase:team-init in Claude Code, then /mirabase:team-assign for each other worktree, with --…",
       "model-routing": "r memories with its own models (what moves).",
       "api-gateway": "r memories with its own models (what moves).",
-      "memory-context": "Mirabase is an open-source context system for AI agents: everything you need to give your agents better context.",
+      "memory-context": "on both the principal and the key: knowledge:read with the viewer role to read only, knowledge:write with the editor role to write, knowledge:answer for answers, and memory:confirm for the plugin and project memory.",
       "skills-plugins": "",
       "agent-runtime": "t, Python and Go SDKs, each with its own permissions.",
-      "mcp-support": "ns versioned files, searchable knowledge and long-term memory into one cited context pack per task, within a token budget, coherent across your agent network.",
+      "mcp-support": "s, searchable knowledge and long-term memory in one shared Space.",
       "self-hosted": "sor and any other MCP client share a Space, and applications reach it through the REST API or the TypeScript, Python and Go SDKs, each with its own permissions.",
       "notifications": "GET /llms.txt), the MCP server (/mcp, with toolsets and a smaller surface at /mcp/lean), skills stored in a Space, the Claude Code plugin (mirabase/skills, set up in docs/mcp.md), the change feed and webhooks, model pro…",
       "cross-agent-support": "Mentions Claude Code, Codex, Cursor, Gemini CLI"
@@ -98,8 +98,8 @@
       "memory-context": 9,
       "skills-plugins": 2,
       "agent-runtime": 5,
-      "mcp-support": 52,
-      "self-hosted": 27,
+      "mcp-support": 50,
+      "self-hosted": 28,
       "notifications": 2,
       "cross-agent-support": 5
     },
@@ -170,7 +170,7 @@
       "Cursor",
       "Goose"
     ],
-    "summary_en": "Mirabase is an open-source context system for AI agents: everything you need to give your agents better context.",
+    "summary_en": "Files in.",
     "summary_zh": "",
     "install_hint": "npx @mirabase/migrate mem0 memories.json            # prints the plan; nothing is sent",
     "source": "raw:HEAD/README.md",
@@ -181,13 +181,13 @@
         "bullet list of external links",
         "link-directory table of contents"
       ],
-      "external_link_ratio": 0.66
+      "external_link_ratio": 0.664
     },
     "highlights": [
       "Docker Engine 20.10 or later with Compose 2.24 or later (Docker Desktop, OrbStack or Colima on macOS; docker-ce with docker-compose-plugin on Linux), with 6 GiB of memory and 12 GB of free…",
       "A Bash-compatible shell (on Windows, use WSL 2 with Docker Desktop integration, and clone inside WSL with WSL's own git: What you need).",
-      "Context Compiler. One call returns the cited passages and memories a task needs within its token budget: on 1,540 LoCoMo questions, 82% fewer input tokens than full context, at 96% of its a…",
-      "The same data for every client."
+      "The same data for every client.",
+      "OAuth or API keys: Mirabase Cloud supports OAuth sign-in and API keys for MCP clients, so a client that takes only a URL, such as Claude or ChatGPT, connects and you approve it in the conso…"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -198,9 +198,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:32+00:00",
+  "fetched_at": "2027-01-01T12:50:37+00:00",
   "categories": [
-    "agent-runtime",
+    "agent-runtime-desktop-ui",
     "desktop-ui",
     "gateways"
   ],
@@ -234,14 +234,14 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 152.442,
-      "momentum_ratio": 6.526,
+      "star_ratio": 147.297,
+      "momentum_ratio": 5.767,
       "setup_delta": 0,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (12/12)",
-        "152.44x the stars (332,477 vs 2,181)",
-        "6.53x the star velocity (644.8/day vs 98.8/day)",
+        "147.30x the stars (332,891 vs 2,260)",
+        "5.77x the star velocity (573.2/day vs 99.4/day)",
         "no harder to set up (57 vs 57 friction)"
       ],
       "reasons_zh": [],

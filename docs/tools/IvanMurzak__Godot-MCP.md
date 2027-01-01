@@ -12,7 +12,7 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 480 |
+| Stars | 483 |
 | Star velocity | 2.8/day (history basis, 5d span) |
 | Health score | 53/100 |
 | Documentation | 64/100 |
@@ -24,7 +24,7 @@
 | Last push | 2026-12-31 (0 days ago) |
 | Analyzed README | 22,465 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [nexu-io/open-design](https://github.com/nexu-io/open-design)** — Superseded by nexu-io/open-design: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [langfuse/langfuse](https://github.com/langfuse/langfuse)** — Superseded by langfuse/langfuse: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -77,7 +77,7 @@ Score **64/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 53.6 |
+| popularity | 53.7 |
 | momentum | 2.3 |
 | maintenance | 100.0 |
 | documentation | 64.0 |

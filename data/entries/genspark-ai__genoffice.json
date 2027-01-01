@@ -6,9 +6,9 @@
   "url": "https://github.com/genspark-ai/genoffice",
   "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
   "homepage": "https://genoffice.ai/",
-  "stars": 16325,
-  "forks": 2169,
-  "open_issues": 115,
+  "stars": 16409,
+  "forks": 2174,
+  "open_issues": 124,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,27 +34,27 @@
     "xlsx"
   ],
   "created_at": "2026-07-31T09:40:58Z",
-  "updated_at": "2026-12-31T12:06:03Z",
-  "pushed_at": "2026-12-31T02:11:48Z",
+  "updated_at": "2027-01-01T12:30:59Z",
+  "pushed_at": "2027-01-01T01:05:58Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 153,
+  "age_days": 154,
   "days_since_push": 0,
-  "health_score": 78,
+  "health_score": 79,
   "health_components": {
     "popularity": 84.3,
-    "momentum": 60.8,
+    "momentum": 65.5,
     "maintenance": 100.0,
     "documentation": 61.0,
     "accessibility": 80.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 365,
+    "stars_gained": 393,
     "days_span": 5,
-    "stars_per_day": 73.0,
-    "lifetime_stars_per_day": 106.7,
+    "stars_per_day": 78.6,
+    "lifetime_stars_per_day": 106.55,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -182,11 +182,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:16+00:00",
+  "fetched_at": "2027-01-01T12:50:23+00:00",
   "categories": [
-    "agent-runtime-desktop-ui",
+    "gateways-2",
     "mobile",
-    "parallelism"
+    "model-routing"
   ],
   "primary_category": "mobile",
   "lifecycle": {

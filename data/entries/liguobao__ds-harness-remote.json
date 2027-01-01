@@ -6,9 +6,9 @@
   "url": "https://github.com/liguobao/ds-harness-remote",
   "description": "基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.)",
   "homepage": "https://dsh.r2049.cn/",
-  "stars": 5424,
-  "forks": 405,
-  "open_issues": 46,
+  "stars": 5452,
+  "forks": 409,
+  "open_issues": 50,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -16,33 +16,33 @@
     "dsh-plugin"
   ],
   "created_at": "2026-08-14T15:33:53Z",
-  "updated_at": "2026-12-31T12:12:16Z",
-  "pushed_at": "2026-12-31T12:15:55Z",
+  "updated_at": "2027-01-01T12:46:17Z",
+  "pushed_at": "2027-01-01T10:58:25Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 138,
+  "age_days": 139,
   "days_since_push": 0,
-  "health_score": 69,
+  "health_score": 68,
   "health_components": {
     "popularity": 74.7,
-    "momentum": 34.3,
+    "momentum": 33.2,
     "maintenance": 100.0,
-    "documentation": 67.0,
+    "documentation": 66.0,
     "accessibility": 72.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 206,
+    "stars_gained": 199,
     "days_span": 5,
-    "stars_per_day": 41.2,
-    "lifetime_stars_per_day": 39.3,
+    "stars_per_day": 39.8,
+    "lifetime_stars_per_day": 39.22,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "liguobao/ds-harness-remote",
-    "readme_chars": 22916,
+    "readme_chars": 22324,
     "capabilities": [
       "auto-failover",
       "remote-control",
@@ -57,24 +57,24 @@
     ],
     "capability_evidence": {
       "auto-failover": "public IP is required on the Harness Host.",
-      "remote-control": "ith compact mode only shorten tool details.",
-      "mobile-access": "rness in your pocket: run it locally on your phone or control your computer remotely.",
-      "parallel-execution": "ness Agent, and other tools via ACP.",
+      "remote-control": "includes a global **Compact conversations** switch, off by default and applied when a conversation is next opened.",
+      "mobile-access": "Linux installer require root?*",
+      "parallel-execution": "ss Agent, and other tools via ACP.",
       "model-routing": ", Kimi, and Copilot also support direct file and terminal access, subject to the Host's workspace boundaries and terminal settings.",
       "security-isolation": "conversation stays on your device.",
-      "self-hosted": "to the same account to see your Hosts.",
+      "self-hosted": "or browse remote directories to open one.",
       "team-collaboration": "writing to Harness storage.",
-      "gui-desktop": "ote sidebar Supported Control other devices or act as a Host—the choice is yours!",
+      "gui-desktop": "Remote sidebar Supported Control other devices or act as a Host—the choice is yours!",
       "cross-agent-support": "Mentions Claude Code, Codex, Copilot, Cursor"
     },
     "capability_hits": {
       "auto-failover": 2,
       "remote-control": 2,
-      "mobile-access": 4,
+      "mobile-access": 2,
       "parallel-execution": 1,
       "model-routing": 2,
       "security-isolation": 8,
-      "self-hosted": 2,
+      "self-hosted": 1,
       "team-collaboration": 1,
       "gui-desktop": 1,
       "cross-agent-support": 5
@@ -104,7 +104,7 @@
       "note_en": "Easy. install via native installer / package; configure sign-in required, process manager",
       "note_zh": "较易上手。可通过 native installer / package 安装；需配置 sign-in required、process manager"
     },
-    "doc_score": 67,
+    "doc_score": 66,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
@@ -132,15 +132,17 @@
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
-      "score": 0,
-      "signals": [],
-      "external_link_ratio": 1.004
+      "score": 1,
+      "signals": [
+        "bullet list of external links"
+      ],
+      "external_link_ratio": 1.03
     },
     "highlights": [
-      "The current development baseline is dsh-v0.2.3-alpha.4; validation scope is documented in the compatibility guide.",
-      "Clients are available across Android, iOS, Web, and native DSH.",
+      "RPC authorization example for third-party plugins — A single plugin switch controls access to RPC, Fetch, and WebServer APIs.",
       "Multiple clients can connect to the same Harness Host simultaneously, with RPC calls and streams isolated per connection.",
-      "Access your local Harness instance remotely from the web, a PC, or a mobile device: DSH first, with Codex, Cursor, and Antigravity support too."
+      "Access your local Harness instance remotely from the web, a PC, or a mobile device: DSH first, with Codex, Cursor, and Antigravity support too.",
+      "No public listening port or public IP is required on the Harness Host."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -151,10 +153,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:23+00:00",
+  "fetched_at": "2027-01-01T12:50:29+00:00",
   "categories": [
+    "gateways",
     "mobile",
-    "model-routing",
     "parallelism"
   ],
   "primary_category": "mobile",

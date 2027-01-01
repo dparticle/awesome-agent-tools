@@ -6,7 +6,7 @@
   "url": "https://github.com/lili-luo/aicoding-cookbook",
   "description": "Practical cookbook of reusable Agent Skills, composable Rules, and MCP setup assets across harnesses (DeepSeek Harness, Codex CLI, Claude Code) and model families.",
   "homepage": "",
-  "stars": 675,
+  "stars": 674,
   "forks": 44,
   "open_issues": 0,
   "language": "JavaScript",
@@ -21,13 +21,13 @@
     "mcp"
   ],
   "created_at": "2025-12-28T02:38:18Z",
-  "updated_at": "2026-12-31T10:21:40Z",
+  "updated_at": "2026-12-31T18:49:02Z",
   "pushed_at": "2026-12-31T10:21:27Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 368,
-  "days_since_push": 0,
+  "age_days": 369,
+  "days_since_push": 1,
   "health_score": 53,
   "health_components": {
     "popularity": 56.6,
@@ -38,8 +38,8 @@
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 675,
-    "days_span": 368,
+    "stars_gained": 674,
+    "days_span": 369,
     "stars_per_day": 1.83,
     "lifetime_stars_per_day": 1.83,
     "basis": "lifetime",
@@ -132,12 +132,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:22:00+00:00",
+  "fetched_at": "2027-01-01T12:51:01+00:00",
   "categories": [
-    "agent-runtime-desktop-ui",
-    "desktop-ui"
+    "model-routing"
   ],
-  "primary_category": "agent-runtime-desktop-ui",
+  "primary_category": "model-routing",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by openfilm/openfilm: covers 100% of capabilities (5/5).",
@@ -160,14 +159,14 @@
         "mcp-support",
         "skills-plugins"
       ],
-      "star_ratio": 18.81,
-      "momentum_ratio": 147.869,
+      "star_ratio": 19.18,
+      "momentum_ratio": 166.448,
       "setup_delta": -20,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "18.81x the stars (12,697 vs 675)",
-        "147.87x the star velocity (270.6/day vs 1.8/day)",
+        "19.18x the stars (12,927 vs 674)",
+        "166.45x the star velocity (304.6/day vs 1.8/day)",
         "no harder to set up (9 vs 29 friction)"
       ],
       "reasons_zh": [],

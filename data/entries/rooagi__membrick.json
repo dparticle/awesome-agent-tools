@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 269,
-  "days_since_push": 0,
+  "age_days": 270,
+  "days_since_push": 1,
   "health_score": 53,
   "health_components": {
     "popularity": 55.6,
@@ -54,7 +54,7 @@
     "stars_gained": 4,
     "days_span": 5,
     "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 2.24,
+    "lifetime_stars_per_day": 2.23,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -145,12 +145,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:22:02+00:00",
+  "fetched_at": "2027-01-01T12:51:03+00:00",
   "categories": [
-    "agent-runtime",
     "agent-runtime-desktop-ui"
   ],
-  "primary_category": "agent-runtime",
+  "primary_category": "agent-runtime-desktop-ui",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by huytieu/COG-second-brain: covers 100% of capabilities (4/4).",
@@ -172,14 +171,14 @@
         "mcp-support",
         "memory-context"
       ],
-      "star_ratio": 2.71,
-      "momentum_ratio": 3.25,
+      "star_ratio": 2.711,
+      "momentum_ratio": 3.0,
       "setup_delta": 12,
-      "dominance": 0.863,
+      "dominance": 0.854,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "2.71x the stars (1,634 vs 603)",
-        "3.25x the star velocity (2.6/day vs 0.8/day)",
+        "2.71x the stars (1,635 vs 603)",
+        "3.00x the star velocity (2.4/day vs 0.8/day)",
         "slightly heavier setup (+12 friction, within tolerance)"
       ],
       "reasons_zh": [],

@@ -6,20 +6,20 @@
   "url": "https://github.com/msitarzewski/agency-agents",
   "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
   "homepage": "",
-  "stars": 179248,
-  "forks": 29282,
-  "open_issues": 303,
+  "stars": 179390,
+  "forks": 29310,
+  "open_issues": 300,
   "language": "Shell",
   "license": "MIT",
   "topics": [],
   "created_at": "2025-10-13T12:12:29Z",
-  "updated_at": "2026-12-31T12:11:06Z",
-  "pushed_at": "2026-12-29T14:52:43Z",
+  "updated_at": "2027-01-01T12:34:21Z",
+  "pushed_at": "2027-01-01T07:40:35Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 444,
-  "days_since_push": 1,
+  "age_days": 445,
+  "days_since_push": 0,
   "health_score": 98,
   "health_components": {
     "popularity": 100.0,
@@ -30,16 +30,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1087,
+    "stars_gained": 1083,
     "days_span": 5,
-    "stars_per_day": 217.4,
-    "lifetime_stars_per_day": 403.71,
+    "stars_per_day": 216.6,
+    "lifetime_stars_per_day": 403.12,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "msitarzewski/agency-agents",
-    "readme_chars": 88568,
+    "readme_chars": 88799,
     "capabilities": [
       "multi-account-switching",
       "auto-failover",
@@ -49,6 +49,7 @@
       "api-gateway",
       "billing-metering",
       "memory-context",
+      "skills-plugins",
       "agent-runtime",
       "mcp-support",
       "security-isolation",
@@ -67,6 +68,7 @@
       "api-gateway": "allocation, rightsizing, unit economics, budget & anomaly control",
       "billing-metering": "efronts Catalog, payments, checkout, orders on Drupal 10/11",
       "memory-context": "",
+      "skills-plugins": "mar & AST validation Designing/parsing OrgScript business-logic definitions",
       "agent-runtime": "ts in first 12 hours on Reddit",
       "mcp-support": "its, feature analysis, interpretability End-to-end QA for machine learning models",
       "security-isolation": "Territory-based report distribution, scheduled sends",
@@ -85,6 +87,7 @@
       "api-gateway": 1,
       "billing-metering": 1,
       "memory-context": 1,
+      "skills-plugins": 1,
       "agent-runtime": 1,
       "mcp-support": 1,
       "security-isolation": 1,
@@ -163,7 +166,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.621
+      "external_link_ratio": 0.619
     },
     "highlights": [
       "👔 Senior Project Manager - Scope and task planning",
@@ -180,11 +183,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:20:59+00:00",
+  "fetched_at": "2027-01-01T12:50:09+00:00",
   "categories": [
-    "agent-runtime",
     "agent-runtime-desktop-ui",
-    "mobile"
+    "mobile",
+    "model-routing"
   ],
   "primary_category": "mobile",
   "lifecycle": {

@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 54,487 |
-| Star velocity | 49.0/day (history basis, 5d span) |
+| Stars | 54,515 |
+| Star velocity | 49.2/day (history basis, 5d span) |
 | Health score | 68/100 |
 | Documentation | 75/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | AGPL-3.0 |
 | Language | Go |
 | Created | 2023-11-10 |
-| Last push | 2026-12-31 (0 days ago) |
-| Analyzed README | 17,992 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-01 (0 days ago) |
+| Analyzed README | 18,627 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -48,7 +48,7 @@
 
 ### GUI / desktop app
 
-> Go module for protocol DTOs and conversions
+> pgrade, run docker compose up -d --timeout 180 new-api to give the old container up to three minutes to finish active requests and write pending batch updates to the database.
 
 ## Setup reality check
 
@@ -85,7 +85,7 @@ Score **75/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 94.7 |
-| momentum | 40.8 |
+| momentum | 41.0 |
 | maintenance | 100.0 |
 | documentation | 75.0 |
 | accessibility | 0.0 |

@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 452 |
+| Stars | 453 |
 | Star velocity | 0.4/day (history basis, 5d span) |
-| Health score | 47/100 |
-| Documentation | 57/100 |
+| Health score | 48/100 |
+| Documentation | 61/100 |
 | Tier | 🔹 Notable |
 | Lifecycle | 🟢 Active |
-| License | MIT |
+| License | NOASSERTION |
 | Language | TypeScript |
 | Created | 2026-02-25 |
-| Last push | 2026-12-31 (0 days ago) |
-| Analyzed README | 9,768 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-01 (0 days ago) |
+| Analyzed README | 10,221 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -67,7 +67,7 @@
 
 ## Documentation quality
 
-Score **57/100**, based on these detected signals:
+Score **61/100**, based on these detected signals:
 
 - contains code blocks
 - has a task checklist
@@ -76,6 +76,7 @@ Score **57/100**, based on these detected signals:
 - documents installation
 - documents configuration
 - has contribution guidance
+- mentions licensing
 - documents changes
 - publishes a roadmap
 - explains architecture
@@ -87,7 +88,7 @@ Score **57/100**, based on these detected signals:
 | popularity | 53.1 |
 | momentum | 0.3 |
 | maintenance | 100.0 |
-| documentation | 57.0 |
+| documentation | 61.0 |
 | accessibility | 25.0 |
 
 ---

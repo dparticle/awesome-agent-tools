@@ -6,8 +6,8 @@
   "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
   "description": "Let Claude Code, Codex or any AI agent control a real iPhone or Android phone. No Mac, no jailbreak; Manina CLI on Windows or Mac needs no board, or use a $7 ESP32 board (AirPlay eyes, USB/Bluetooth HID hands).",
   "homepage": "https://manina.ai/llm?ref=github",
-  "stars": 6641,
-  "forks": 911,
+  "stars": 6699,
+  "forks": 926,
   "open_issues": 29,
   "language": "Swift",
   "license": "MIT",
@@ -34,27 +34,27 @@
     "xiao-esp32s3"
   ],
   "created_at": "2026-10-11T19:10:25Z",
-  "updated_at": "2026-12-31T12:14:31Z",
-  "pushed_at": "2026-12-31T09:00:04Z",
+  "updated_at": "2027-01-01T11:46:59Z",
+  "pushed_at": "2027-01-01T05:05:01Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 80,
+  "age_days": 81,
   "days_since_push": 0,
-  "health_score": 72,
+  "health_score": 74,
   "health_components": {
-    "popularity": 76.4,
-    "momentum": 31.3,
+    "popularity": 76.5,
+    "momentum": 38.3,
     "maintenance": 100.0,
     "documentation": 68.0,
     "accessibility": 100.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 188,
+    "stars_gained": 230,
     "days_span": 5,
-    "stars_per_day": 37.6,
-    "lifetime_stars_per_day": 83.01,
+    "stars_per_day": 46.0,
+    "lifetime_stars_per_day": 82.7,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -159,7 +159,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:20:53+00:00",
+  "fetched_at": "2027-01-01T12:50:02+00:00",
   "categories": [
     "mobile"
   ],

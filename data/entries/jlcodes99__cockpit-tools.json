@@ -6,9 +6,9 @@
   "url": "https://github.com/jlcodes99/cockpit-tools",
   "description": " 🚀 通用 AI IDE 账号管理工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy，多账号切换、配额监控、自动唤醒与多开实例管理。 🚀 Universal AI IDE account manager for Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy, with multi-account switching, quota monitoring, wake-up automation, and multi-insta",
   "homepage": "https://github.com/jlcodes99/cockpit-tools#readme",
-  "stars": 23100,
-  "forks": 2133,
-  "open_issues": 111,
+  "stars": 23130,
+  "forks": 2137,
+  "open_issues": 100,
   "language": "Rust",
   "license": "",
   "topics": [
@@ -23,27 +23,27 @@
     "windsurf"
   ],
   "created_at": "2026-01-16T07:09:32Z",
-  "updated_at": "2026-12-31T12:12:38Z",
-  "pushed_at": "2026-12-30T11:50:58Z",
+  "updated_at": "2027-01-01T12:45:51Z",
+  "pushed_at": "2027-01-01T02:07:22Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 349,
-  "days_since_push": 1,
-  "health_score": 81,
+  "age_days": 350,
+  "days_since_push": 0,
+  "health_score": 80,
   "health_components": {
     "popularity": 87.3,
-    "momentum": 56.7,
+    "momentum": 52.2,
     "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 100.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 340,
+    "stars_gained": 313,
     "days_span": 5,
-    "stars_per_day": 68.0,
-    "lifetime_stars_per_day": 66.19,
+    "stars_per_day": 62.6,
+    "lifetime_stars_per_day": 66.09,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -144,7 +144,7 @@
       "Codex API 服务集成 CLIProxyAPI，Codex Live WebRTC/sideband、Responses WebSocket 状态安全、canonical token accounting v2、Multi-Agent V2 兼容、Grok CLI 账号与 OAuth、Grok apply_patch 协议兼容，以及账号池错误分类与状态恢复边界参考其开源…",
       "Codex、Claude CLI 与 Claude Desktop Gateway 第三方供应商预设、模型映射，以及从会话 JSONL 汇总真实用量的方向参考：CC Switch",
       "Antigravity 账号切号逻辑参考：Antigravity-Manager",
-      "Codex 账号代理使用 Mihomo 独立进程处理受支持的 Clash 节点与分组，节点参数、嵌套分组与内置阻断策略的配置语义、本地连接日志接口以及健康检查与故障转移设计参考其官方源码和文档；内核由用户主动下载或导入，宿主安装包不内置，不代表官方合作关系。"
+      "未获得作者书面商业授权前，不将本项目用于任何商业用途"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -155,8 +155,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:15+00:00",
+  "fetched_at": "2027-01-01T12:50:22+00:00",
   "categories": [
+    "accounts",
     "billing"
   ],
   "primary_category": "billing",

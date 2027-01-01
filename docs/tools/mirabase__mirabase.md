@@ -2,7 +2,7 @@
 
 # mirabase/mirabase
 
-> Mirabase is an open-source context system for AI agents: everything you need to give your agents better context.
+> Files in.
 
 [Repository](https://github.com/mirabase/mirabase) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 2,181 |
-| Star velocity | 98.8/day (history basis, 5d span) |
+| Stars | 2,260 |
+| Star velocity | 99.4/day (history basis, 5d span) |
 | Health score | 77/100 |
 | Documentation | 81/100 |
 | Tier | ✅ Recommended |
@@ -21,8 +21,8 @@
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-12-07 |
-| Last push | 2026-12-31 (0 days ago) |
-| Analyzed README | 98,459 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-01 (0 days ago) |
+| Analyzed README | 97,835 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [affaan-m/ECC](https://github.com/affaan-m/ECC)** — Superseded by affaan-m/ECC: covers 100% of capabilities (12/12).
 
@@ -48,7 +48,7 @@
 
 ### Memory & context
 
-> Mirabase is an open-source context system for AI agents: everything you need to give your agents better context.
+> on both the principal and the key: knowledge:read with the viewer role to read only, knowledge:write with the editor role to write, knowledge:answer for answers, and memory:confirm for the plugin and project memory.
 
 ### Skills & plugins
 
@@ -58,7 +58,7 @@
 
 ### MCP support
 
-> ns versioned files, searchable knowledge and long-term memory into one cited context pack per task, within a token budget, coherent across your agent network.
+> s, searchable knowledge and long-term memory in one shared Space.
 
 ### Self-hostable
 
@@ -111,8 +111,8 @@ Score **81/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 66.8 |
-| momentum | 82.3 |
+| popularity | 67.1 |
+| momentum | 82.8 |
 | maintenance | 100.0 |
 | documentation | 81.0 |
 | accessibility | 43.0 |

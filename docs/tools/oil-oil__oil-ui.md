@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 4,995 |
-| Star velocity | 25.0/day (history basis, 5d span) |
+| Stars | 5,008 |
+| Star velocity | 22.8/day (history basis, 5d span) |
 | Health score | 65/100 |
 | Documentation | 51/100 |
 | Tier | ✅ Recommended |
@@ -21,18 +21,14 @@
 | License | MIT |
 | Language | Python |
 | Created | 2026-09-30 |
-| Last push | 2026-12-30 (1 days ago) |
-| Analyzed README | 19,672 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-01 (0 days ago) |
+| Analyzed README | 19,954 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Skills & plugins
 
-> Full-lifecycle UI/UX design skill for AI coding agents—covering 0→1 interface design, on-demand 3-direction comparison, screenshot recreation, isolated real-browser review, existing-codebase renovation, and DESIGN.md go…
-
-### Agent runtime
-
-> Full-lifecycle UI/UX design skill for AI coding agents—covering 0→1 interface design, on-demand 3-direction comparison, screenshot recreation, isolated real-browser review, existing-codebase renovation, and DESIGN.md go…
+> English · 中文 · 日本語 · 한국어 · Deutsch · Español
 
 ### Self-hostable
 
@@ -72,7 +68,7 @@ Score **51/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 74.0 |
-| momentum | 20.8 |
+| momentum | 19.0 |
 | maintenance | 100.0 |
 | documentation | 51.0 |
 | accessibility | 96.0 |

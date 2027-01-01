@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 19,535 |
-| Star velocity | 152.2/day (history basis, 5d span) |
+| Stars | 19,962 |
+| Star velocity | 215.0/day (history basis, 5d span) |
 | Health score | 86/100 |
-| Documentation | 52/100 |
+| Documentation | 53/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | NOASSERTION |
 | Language | Rust |
 | Created | 2026-09-03 |
-| Last push | 2026-12-31 (0 days ago) |
-| Analyzed README | 21,393 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-01 (0 days ago) |
+| Analyzed README | 23,805 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -49,7 +49,7 @@
 
 ## Documentation quality
 
-Score **52/100**, based on these detected signals:
+Score **53/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -65,10 +65,10 @@ Score **52/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 85.8 |
+| popularity | 86.0 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 52.0 |
+| documentation | 53.0 |
 | accessibility | 79.0 |
 
 ---

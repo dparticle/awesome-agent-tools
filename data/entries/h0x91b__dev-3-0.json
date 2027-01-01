@@ -8,7 +8,7 @@
   "homepage": "https://dev3.h0x91b.com/",
   "stars": 353,
   "forks": 53,
-  "open_issues": 68,
+  "open_issues": 72,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -29,32 +29,32 @@
   ],
   "created_at": "2026-02-18T12:21:07Z",
   "updated_at": "2026-12-31T07:55:14Z",
-  "pushed_at": "2026-12-31T12:18:11Z",
+  "pushed_at": "2026-12-31T21:04:22Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 316,
+  "age_days": 317,
   "days_since_push": 0,
   "health_score": 57,
   "health_components": {
     "popularity": 51.0,
-    "momentum": 1.0,
+    "momentum": 0.8,
     "maintenance": 100.0,
     "documentation": 66.0,
     "accessibility": 98.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 6,
+    "stars_gained": 5,
     "days_span": 5,
-    "stars_per_day": 1.2,
-    "lifetime_stars_per_day": 1.12,
+    "stars_per_day": 1.0,
+    "lifetime_stars_per_day": 1.11,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "h0x91b/dev-3.0",
-    "readme_chars": 23998,
+    "readme_chars": 24528,
     "capabilities": [
       "quota-management",
       "auto-failover",
@@ -73,7 +73,7 @@
     ],
     "capability_evidence": {
       "quota-management": "ot CLI, Antigravity CLI, Pi and Oh My Pi report their status back",
-      "auto-failover": "hey are sent — the local log file keeps the untouched text.",
+      "auto-failover": ", the page never opens, even if you enable telemetry later.",
       "remote-control": "in a terminal is miserable Full diff viewer with inline comments, and the review goes back as a prompt",
       "mobile-access": "in a terminal is miserable Full diff viewer with inline comments, and the review goes back as a prompt",
       "parallel-execution": "",
@@ -162,7 +162,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.375
+      "external_link_ratio": 0.367
     },
     "highlights": [
       "Integrate through your agent. Claude Code, Codex & co. already speak MCP to Linear, Jira,",
@@ -177,11 +177,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:22:24+00:00",
+  "fetched_at": "2027-01-01T12:51:23+00:00",
   "categories": [
-    "analytics",
     "isolation-parallelism",
-    "mobile"
+    "mobile",
+    "model-routing"
   ],
   "primary_category": "isolation-parallelism",
   "lifecycle": {

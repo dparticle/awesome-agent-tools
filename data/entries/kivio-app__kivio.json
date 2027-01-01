@@ -8,7 +8,7 @@
   "homepage": "https://kivio-desktop.xyz",
   "stars": 704,
   "forks": 55,
-  "open_issues": 22,
+  "open_issues": 23,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -28,26 +28,26 @@
   ],
   "created_at": "2025-12-17T03:04:18Z",
   "updated_at": "2026-12-30T06:54:42Z",
-  "pushed_at": "2026-12-31T08:55:35Z",
+  "pushed_at": "2027-01-01T08:07:42Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 379,
+  "age_days": 380,
   "days_since_push": 0,
   "health_score": 60,
   "health_components": {
     "popularity": 57.0,
-    "momentum": 1.7,
+    "momentum": 1.5,
     "maintenance": 100.0,
     "documentation": 75.0,
     "accessibility": 100.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 10,
+    "stars_gained": 9,
     "days_span": 5,
-    "stars_per_day": 2.0,
-    "lifetime_stars_per_day": 1.86,
+    "stars_per_day": 1.8,
+    "lifetime_stars_per_day": 1.85,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -175,10 +175,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:59+00:00",
+  "fetched_at": "2027-01-01T12:51:00+00:00",
   "categories": [
     "agent-runtime-desktop-ui",
-    "desktop-ui",
+    "model-routing",
     "providers"
   ],
   "primary_category": "providers",

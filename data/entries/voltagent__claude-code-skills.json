@@ -6,9 +6,9 @@
   "url": "https://github.com/VoltAgent/claude-code-skills",
   "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
   "homepage": "https://getdesign.md/design-md-pro",
-  "stars": 38737,
-  "forks": 4645,
-  "open_issues": 89,
+  "stars": 38762,
+  "forks": 4651,
+  "open_issues": 45,
   "language": "",
   "license": "MIT",
   "topics": [
@@ -26,33 +26,33 @@
     "skills"
   ],
   "created_at": "2025-10-28T08:55:32Z",
-  "updated_at": "2026-12-31T10:13:10Z",
-  "pushed_at": "2026-12-31T11:56:04Z",
+  "updated_at": "2027-01-01T12:13:20Z",
+  "pushed_at": "2026-12-31T17:07:58Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 429,
+  "age_days": 430,
   "days_since_push": 0,
-  "health_score": 72,
+  "health_score": 71,
   "health_components": {
     "popularity": 91.8,
-    "momentum": 23.8,
+    "momentum": 22.0,
     "maintenance": 100.0,
     "documentation": 77.0,
     "accessibility": 68.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 143,
+    "stars_gained": 132,
     "days_span": 5,
-    "stars_per_day": 28.6,
-    "lifetime_stars_per_day": 90.3,
+    "stars_per_day": 26.4,
+    "lifetime_stars_per_day": 90.14,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "VoltAgent/claude-code-skills",
-    "readme_chars": 278124,
+    "readme_chars": 279564,
     "capabilities": [
       "mobile-access",
       "multi-agent-orchestration",
@@ -104,7 +104,7 @@
       "memory-context": 6,
       "skills-plugins": 112,
       "agent-runtime": 21,
-      "mcp-support": 62,
+      "mcp-support": 63,
       "security-isolation": 1,
       "self-hosted": 1,
       "team-collaboration": 1,
@@ -186,7 +186,7 @@
       "signals": [
         "self-describes as a maintained list"
       ],
-      "external_link_ratio": 3.527
+      "external_link_ratio": 3.52
     },
     "highlights": [
       "postgres-ai/postgres-migrations - Zero-downtime PostgreSQL 17-19 schema migrations, lock-safe DDL, batched backfills, and major upgrades",
@@ -203,9 +203,9 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:13+00:00",
+  "fetched_at": "2027-01-01T12:50:20+00:00",
   "categories": [
-    "desktop-ui",
+    "gateways",
     "isolation-parallelism",
     "mobile"
   ],

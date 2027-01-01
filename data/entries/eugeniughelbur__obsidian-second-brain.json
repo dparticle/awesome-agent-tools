@@ -6,9 +6,9 @@
   "url": "https://github.com/eugeniughelbur/obsidian-second-brain",
   "description": "Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 53 commands: semantic search, self-rewriting notes, key-less research, scheduled agents.",
   "homepage": "https://theaioperator.io",
-  "stars": 5831,
-  "forks": 716,
-  "open_issues": 9,
+  "stars": 5835,
+  "forks": 717,
+  "open_issues": 8,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "second-brain"
   ],
   "created_at": "2026-03-24T11:58:12Z",
-  "updated_at": "2026-12-31T09:45:05Z",
-  "pushed_at": "2026-12-30T23:56:59Z",
+  "updated_at": "2027-01-01T10:27:31Z",
+  "pushed_at": "2027-01-01T11:40:39Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 282,
+  "age_days": 283,
   "days_since_push": 0,
   "health_score": 63,
   "health_components": {
     "popularity": 75.3,
-    "momentum": 6.7,
+    "momentum": 5.7,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 76.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 40,
+    "stars_gained": 34,
     "days_span": 5,
-    "stars_per_day": 8.0,
-    "lifetime_stars_per_day": 20.68,
+    "stars_per_day": 6.8,
+    "lifetime_stars_per_day": 20.62,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "eugeniughelbur/obsidian-second-brain",
-    "readme_chars": 96903,
+    "readme_chars": 97097,
     "capabilities": [
       "auto-failover",
       "remote-control",
@@ -185,11 +185,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:22+00:00",
+  "fetched_at": "2027-01-01T12:50:28+00:00",
   "categories": [
+    "agent-runtime-desktop-ui",
     "desktop-ui",
-    "mobile",
-    "model-routing"
+    "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {

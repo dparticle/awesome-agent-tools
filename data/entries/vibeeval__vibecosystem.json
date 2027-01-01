@@ -34,8 +34,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 292,
-  "days_since_push": 49,
+  "age_days": 293,
+  "days_since_push": 50,
   "health_score": 49,
   "health_components": {
     "popularity": 54.9,
@@ -49,7 +49,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 1.9,
+    "lifetime_stars_per_day": 1.89,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -143,26 +143,27 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:22:06+00:00",
+  "fetched_at": "2027-01-01T12:51:06+00:00",
   "categories": [
+    "agent-runtime-desktop-ui",
     "desktop-ui",
     "sessions"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "agent-runtime-desktop-ui",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by thedivergentai/Game-Dev-Agentic-Skills: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 thedivergentai/Game-Dev-Agentic-Skills 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "thedivergentai/Game-Dev-Agentic-Skills",
+    "note_en": "Superseded by huytieu/COG-second-brain: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 huytieu/COG-second-brain 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "huytieu/COG-second-brain",
     "challenger": "",
     "supersede": {
       "incumbent": "vibeeval/vibecosystem",
-      "challenger": "thedivergentai/game-dev-agentic-skills",
+      "challenger": "huytieu/cog-second-brain",
       "incumbent_name": "vibeeval/vibecosystem",
-      "challenger_name": "thedivergentai/Game-Dev-Agentic-Skills",
+      "challenger_name": "huytieu/COG-second-brain",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "high",
+      "confidence": "medium",
       "coverage": 1.0,
       "covered": [
         "cross-agent-support",
@@ -171,15 +172,15 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 2.079,
-      "momentum_ratio": 188.0,
-      "setup_delta": -16,
-      "dominance": 0.917,
+      "star_ratio": 2.951,
+      "momentum_ratio": 48.0,
+      "setup_delta": 6,
+      "dominance": 0.966,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "2.08x the stars (1,152 vs 554)",
-        "188.00x the star velocity (9.4/day vs 0.0/day)",
-        "no harder to set up (21 vs 37 friction)"
+        "2.95x the stars (1,635 vs 554)",
+        "48.00x the star velocity (2.4/day vs 0.0/day)",
+        "slightly heavier setup (+6 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -196,14 +197,15 @@
           "gui-desktop",
           "mcp-support",
           "memory-context",
+          "model-routing",
           "multi-agent-orchestration",
-          "parallel-execution",
-          "skills-plugins"
+          "skills-plugins",
+          "team-collaboration"
         ],
         "incumbent_health": 49,
-        "challenger_health": 55,
+        "challenger_health": 57,
         "incumbent_setup_score": 37,
-        "challenger_setup_score": 21
+        "challenger_setup_score": 43
       }
     }
   }

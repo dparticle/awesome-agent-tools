@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 675 |
-| Star velocity | 1.8/day (lifetime basis, 368d span) |
+| Stars | 674 |
+| Star velocity | 1.8/day (lifetime basis, 369d span) |
 | Health score | 53/100 |
 | Documentation | 46/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | not declared |
 | Language | JavaScript |
 | Created | 2025-12-28 |
-| Last push | 2026-12-31 (0 days ago) |
+| Last push | 2026-12-31 (1 days ago) |
 | Analyzed README | 8,520 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [openfilm/openfilm](https://github.com/openfilm/openfilm)** — Superseded by openfilm/openfilm: covers 100% of capabilities (5/5).

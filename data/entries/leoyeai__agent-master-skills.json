@@ -6,7 +6,7 @@
   "url": "https://github.com/LeoYeAI/agent-master-skills",
   "description": "🧠 Curated collection of 2700+ best agent skills — AI, coding, marketing, design, finance and more. Harness-agnostic: works with Claude Code, Codex, Cursor, Gemini CLI, OpenClaw, Hermes and any Agent Skills runtime. Refreshed daily by MyClaw.ai — Powered by MyClaw.ai",
   "homepage": "https://myclaw.ai",
-  "stars": 2297,
+  "stars": 2296,
   "forks": 350,
   "open_issues": 50,
   "language": "Python",
@@ -29,33 +29,33 @@
     "skills"
   ],
   "created_at": "2026-03-02T02:02:25Z",
-  "updated_at": "2026-12-31T05:34:45Z",
-  "pushed_at": "2026-12-24T02:01:09Z",
+  "updated_at": "2026-12-31T13:49:36Z",
+  "pushed_at": "2027-01-01T03:21:42Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 304,
-  "days_since_push": 7,
+  "age_days": 305,
+  "days_since_push": 0,
   "health_score": 51,
   "health_components": {
     "popularity": 67.2,
-    "momentum": 2.0,
+    "momentum": 1.5,
     "maintenance": 100.0,
     "documentation": 52.0,
     "accessibility": 26.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 12,
+    "stars_gained": 9,
     "days_span": 5,
-    "stars_per_day": 2.4,
-    "lifetime_stars_per_day": 7.56,
+    "stars_per_day": 1.8,
+    "lifetime_stars_per_day": 7.53,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "LeoYeAI/agent-master-skills",
-    "readme_chars": 63218,
+    "readme_chars": 67148,
     "capabilities": [
       "auto-failover",
       "mobile-access",
@@ -94,7 +94,7 @@
       "model-routing": 1,
       "billing-metering": 1,
       "memory-context": 1,
-      "skills-plugins": 1,
+      "skills-plugins": 2,
       "mcp-support": 1,
       "gui-desktop": 1,
       "notifications": 1,
@@ -112,6 +112,7 @@
       ],
       "config_signals": [
         "environment variables",
+        "config file",
         "OAuth login flow",
         "API token/secret",
         "database dependency",
@@ -122,13 +123,14 @@
       ],
       "platforms": [
         "macOS",
+        "Windows",
         "Linux",
         "iOS",
         "Android",
         "Web"
       ],
-      "note_en": "Involved setup. needs git clone (build from source); configure environment variables, OAuth login flow; GUI application",
-      "note_zh": "配置较重。需要 git clone (build from source)；需配置 environment variables、OAuth login flow；GUI application"
+      "note_en": "Involved setup. needs git clone (build from source); configure environment variables, config file; GUI application",
+      "note_zh": "配置较重。需要 git clone (build from source)；需配置 environment variables、config file；GUI application"
     },
     "doc_score": 52,
     "doc_signals": [
@@ -159,7 +161,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.063
+      "external_link_ratio": 0.06
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -171,11 +173,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:32+00:00",
+  "fetched_at": "2027-01-01T12:50:36+00:00",
   "categories": [
-    "billing-2",
+    "desktop-ui",
     "mobile",
-    "model-routing"
+    "model-routing-2"
   ],
   "primary_category": "mobile",
   "lifecycle": {

@@ -23,8 +23,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 506,
-  "days_since_push": 17,
+  "age_days": 507,
+  "days_since_push": 18,
   "health_score": 51,
   "health_components": {
     "popularity": 55.4,
@@ -36,7 +36,7 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 7,
+    "days_span": 8,
     "stars_per_day": 0.0,
     "lifetime_stars_per_day": 1.16,
     "basis": "history",
@@ -124,18 +124,70 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:22:04+00:00",
+  "fetched_at": "2027-01-01T12:51:05+00:00",
   "categories": [
+    "agent-runtime-desktop-ui",
     "desktop-ui",
-    "parallelism",
-    "sessions"
+    "parallelism"
   ],
   "primary_category": "parallelism",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by NousResearch/hermes-agent: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 NousResearch/hermes-agent 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "NousResearch/hermes-agent",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "rsmdt/the-startup",
+      "challenger": "nousresearch/hermes-agent",
+      "incumbent_name": "rsmdt/the-startup",
+      "challenger_name": "NousResearch/hermes-agent",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "memory-context",
+        "multi-agent-orchestration",
+        "parallel-execution",
+        "skills-plugins"
+      ],
+      "star_ratio": 473.126,
+      "momentum_ratio": 8448.0,
+      "setup_delta": -10,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "473.13x the stars (278,671 vs 589)",
+        "8448.00x the star velocity (422.4/day vs 0.0/day)",
+        "no harder to set up (15 vs 25 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "memory-context",
+          "multi-agent-orchestration",
+          "parallel-execution",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "parallel-execution",
+          "remote-control",
+          "session-persistence",
+          "skills-plugins"
+        ],
+        "incumbent_health": 51,
+        "challenger_health": 93,
+        "incumbent_setup_score": 25,
+        "challenger_setup_score": 15
+      }
+    }
   }
 }

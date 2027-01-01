@@ -6,9 +6,9 @@
   "url": "https://github.com/callstack/agent-device",
   "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, wearables, and desktop apps on devices and simulators, locally or in the cloud.",
   "homepage": "https://agent-device.dev",
-  "stars": 5953,
-  "forks": 507,
-  "open_issues": 184,
+  "stars": 5963,
+  "forks": 513,
+  "open_issues": 166,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -31,33 +31,33 @@
     "xcuitest"
   ],
   "created_at": "2026-01-30T18:41:54Z",
-  "updated_at": "2026-12-31T10:24:35Z",
-  "pushed_at": "2026-12-31T11:44:22Z",
+  "updated_at": "2027-01-01T09:41:27Z",
+  "pushed_at": "2027-01-01T12:47:35Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 334,
+  "age_days": 335,
   "days_since_push": 0,
-  "health_score": 64,
+  "health_score": 65,
   "health_components": {
     "popularity": 75.5,
-    "momentum": 9.0,
+    "momentum": 9.3,
     "maintenance": 100.0,
     "documentation": 60.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 54,
+    "stars_gained": 56,
     "days_span": 5,
-    "stars_per_day": 10.8,
-    "lifetime_stars_per_day": 17.82,
+    "stars_per_day": 11.2,
+    "lifetime_stars_per_day": 17.8,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "callstack/agent-device",
-    "readme_chars": 16952,
+    "readme_chars": 16975,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -139,7 +139,7 @@
     ],
     "summary_en": "Open source device layer for AI coding agents.",
     "summary_zh": "",
-    "install_hint": "npm install -g agent-device@nightly-0.22",
+    "install_hint": "npm install -g agent-device@latest",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
@@ -147,7 +147,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 2.655
+      "external_link_ratio": 2.651
     },
     "highlights": [
       "\"Implement the onboarding screen, run it on the iOS simulator and Android emulator, and attach screenshots.\"",
@@ -162,11 +162,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:22+00:00",
+  "fetched_at": "2027-01-01T12:50:28+00:00",
   "categories": [
-    "agent-runtime-desktop-ui",
     "isolation-parallelism",
-    "mobile"
+    "mobile",
+    "parallelism"
   ],
   "primary_category": "mobile",
   "lifecycle": {

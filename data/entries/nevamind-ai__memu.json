@@ -8,7 +8,7 @@
   "homepage": "https://docs.memu.pro",
   "stars": 14702,
   "forks": 1114,
-  "open_issues": 192,
+  "open_issues": 191,
   "language": "Python",
   "license": "NOASSERTION",
   "topics": [
@@ -27,17 +27,17 @@
     "skills"
   ],
   "created_at": "2025-07-29T01:54:40Z",
-  "updated_at": "2026-12-31T11:17:45Z",
+  "updated_at": "2027-01-01T07:14:32Z",
   "pushed_at": "2026-12-31T11:12:16Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 520,
-  "days_since_push": 0,
+  "age_days": 521,
+  "days_since_push": 1,
   "health_score": 65,
   "health_components": {
     "popularity": 83.3,
-    "momentum": 23.6,
+    "momentum": 23.5,
     "maintenance": 100.0,
     "documentation": 54.0,
     "accessibility": 58.0
@@ -45,9 +45,9 @@
   "tier": "recommended",
   "momentum": {
     "stars_gained": 14702,
-    "days_span": 520,
-    "stars_per_day": 28.27,
-    "lifetime_stars_per_day": 28.27,
+    "days_span": 521,
+    "stars_per_day": 28.22,
+    "lifetime_stars_per_day": 28.22,
     "basis": "lifetime",
     "is_fast_riser": false
   },
@@ -128,13 +128,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:17+00:00",
+  "fetched_at": "2027-01-01T12:50:23+00:00",
   "categories": [
-    "agent-runtime",
-    "agent-runtime-desktop-ui",
-    "desktop-ui"
+    "agent-runtime-desktop-ui"
   ],
-  "primary_category": "agent-runtime",
+  "primary_category": "agent-runtime-desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

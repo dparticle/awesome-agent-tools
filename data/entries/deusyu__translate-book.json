@@ -6,8 +6,8 @@
   "url": "https://github.com/deusyu/translate-book",
   "description": "Open-source Agent Skill and CLI toolkit for translating entire books with AI. Use Claude Code, Codex, Cursor, OpenClaw or your own agent. Import EPUB, PDF, DOCX or Markdown and compare each paragraph with its translation in bilingual HTML.",
   "homepage": "https://translate.dyu.sh/en/",
-  "stars": 3071,
-  "forks": 338,
+  "stars": 3103,
+  "forks": 342,
   "open_issues": 3,
   "language": "Python",
   "license": "MIT",
@@ -32,33 +32,33 @@
     "translation"
   ],
   "created_at": "2026-03-15T12:04:50Z",
-  "updated_at": "2026-12-31T12:06:26Z",
-  "pushed_at": "2026-12-31T09:31:06Z",
+  "updated_at": "2027-01-01T12:43:29Z",
+  "pushed_at": "2026-12-31T12:36:54Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 291,
-  "days_since_push": 0,
-  "health_score": 78,
+  "age_days": 292,
+  "days_since_push": 1,
+  "health_score": 79,
   "health_components": {
-    "popularity": 69.7,
-    "momentum": 73.2,
+    "popularity": 69.8,
+    "momentum": 77.8,
     "maintenance": 100.0,
     "documentation": 60.0,
     "accessibility": 96.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 439,
+    "stars_gained": 467,
     "days_span": 5,
-    "stars_per_day": 87.8,
-    "lifetime_stars_per_day": 10.55,
+    "stars_per_day": 93.4,
+    "lifetime_stars_per_day": 10.63,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "deusyu/translate-book",
-    "readme_chars": 7770,
+    "readme_chars": 8020,
     "capabilities": [
       "multi-agent-orchestration",
       "parallel-execution",
@@ -66,8 +66,8 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "multi-agent-orchestration": "anslation is ready, open the file ending in bilingual.html in journeytranslated/.",
-      "parallel-execution": "lation is ready, open the file ending in bilingual.html in journeytranslated/.",
+      "multi-agent-orchestration": "",
+      "parallel-execution": "",
       "skills-plugins": "",
       "cross-agent-support": "Mentions Claude Code, Codex, Cursor"
     },
@@ -121,9 +121,11 @@
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
-      "score": 0,
-      "signals": [],
-      "external_link_ratio": 3.218
+      "score": 1,
+      "signals": [
+        "bullet list of external links"
+      ],
+      "external_link_ratio": 3.367
     },
     "highlights": [],
     "summary_zh_native": "translate-book 提供开源的 Agent Skill 和 CLI 工具，让你用 AI 翻译整本书。",
@@ -140,17 +142,69 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:28+00:00",
+  "fetched_at": "2027-01-01T12:50:33+00:00",
   "categories": [
     "desktop-ui",
     "parallelism"
   ],
   "primary_category": "parallelism",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by NousResearch/hermes-agent: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 NousResearch/hermes-agent 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "NousResearch/hermes-agent",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "deusyu/translate-book",
+      "challenger": "nousresearch/hermes-agent",
+      "incumbent_name": "deusyu/translate-book",
+      "challenger_name": "NousResearch/hermes-agent",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "cross-agent-support",
+        "multi-agent-orchestration",
+        "parallel-execution",
+        "skills-plugins"
+      ],
+      "star_ratio": 89.807,
+      "momentum_ratio": 4.522,
+      "setup_delta": -1,
+      "dominance": 0.988,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "89.81x the stars (278,671 vs 3,103)",
+        "4.52x the star velocity (422.4/day vs 93.4/day)",
+        "no harder to set up (15 vs 16 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "cross-agent-support",
+          "multi-agent-orchestration",
+          "parallel-execution",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "memory-context",
+          "mobile-access",
+          "model-routing",
+          "multi-agent-orchestration",
+          "parallel-execution",
+          "remote-control",
+          "session-persistence",
+          "skills-plugins"
+        ],
+        "incumbent_health": 79,
+        "challenger_health": 93,
+        "incumbent_setup_score": 16,
+        "challenger_setup_score": 15
+      }
+    }
   }
 }

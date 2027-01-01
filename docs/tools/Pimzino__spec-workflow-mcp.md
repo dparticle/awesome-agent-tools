@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 4,301 |
-| Star velocity | 0.0/day (history basis, 39d span) |
+| Stars | 4,303 |
+| Star velocity | 0.0/day (history basis, 6d span) |
 | Health score | 56/100 |
 | Documentation | 52/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | GPL-3.0 |
 | Language | TypeScript |
 | Created | 2025-08-07 |
-| Last push | 2026-12-31 (0 days ago) |
-| Analyzed README | 6,008 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-01 (0 days ago) |
+| Analyzed README | 6,525 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -38,14 +38,14 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 36/100)
+- **Difficulty:** 🟡 Some setup (friction score 42/100)
 - **Out of the box:** no
 - **Non-programmer friendly:** no
 - **Quickest install:** `npx -y @pimzino/spec-workflow-mcp@latest --dashboard`
 
-**Configuration required:** environment variables
+**Configuration required:** environment variables, sign-in required
 
-*Easy. configure environment variables*
+*Some setup. configure environment variables, sign-in required*
 
 ## Documentation quality
 
@@ -69,7 +69,7 @@ Score **52/100**, based on these detected signals:
 | momentum | 0.0 |
 | maintenance | 100.0 |
 | documentation | 52.0 |
-| accessibility | 64.0 |
+| accessibility | 58.0 |
 
 ---
 

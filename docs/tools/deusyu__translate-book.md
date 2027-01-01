@@ -12,27 +12,25 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 3,071 |
-| Star velocity | 87.8/day (history basis, 5d span) |
-| Health score | 78/100 |
+| Stars | 3,103 |
+| Star velocity | 93.4/day (history basis, 5d span) |
+| Health score | 79/100 |
 | Documentation | 60/100 |
 | Tier | 🏆 Flagship |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Python |
 | Created | 2026-03-15 |
-| Last push | 2026-12-31 (0 days ago) |
-| Analyzed README | 7,770 chars from `raw:HEAD/README.md` |
+| Last push | 2026-12-31 (1 days ago) |
+| Analyzed README | 8,020 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** — Superseded by NousResearch/hermes-agent: covers 100% of capabilities (4/4).
 
 ## What it solves
 
 ### Multi-agent orchestration
 
-> anslation is ready, open the file ending in bilingual.html in journeytranslated/.
-
 ### Parallel execution
-
-> lation is ready, open the file ending in bilingual.html in journeytranslated/.
 
 ### Skills & plugins
 
@@ -70,8 +68,8 @@ Score **60/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 69.7 |
-| momentum | 73.2 |
+| popularity | 69.8 |
+| momentum | 77.8 |
 | maintenance | 100.0 |
 | documentation | 60.0 |
 | accessibility | 96.0 |

@@ -6,9 +6,9 @@
   "url": "https://github.com/LodyAI/Lody",
   "description": "Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing.",
   "homepage": "https://lody.ai",
-  "stars": 2304,
-  "forks": 265,
-  "open_issues": 454,
+  "stars": 2339,
+  "forks": 271,
+  "open_issues": 453,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -33,27 +33,27 @@
     "vibe-coding"
   ],
   "created_at": "2026-08-07T02:09:16Z",
-  "updated_at": "2026-12-31T12:17:24Z",
-  "pushed_at": "2026-12-31T12:14:49Z",
+  "updated_at": "2027-01-01T12:32:13Z",
+  "pushed_at": "2027-01-01T12:46:53Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 146,
+  "age_days": 147,
   "days_since_push": 0,
   "health_score": 62,
   "health_components": {
-    "popularity": 67.2,
-    "momentum": 19.0,
+    "popularity": 67.4,
+    "momentum": 20.2,
     "maintenance": 100.0,
     "documentation": 45.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 114,
+    "stars_gained": 121,
     "days_span": 5,
-    "stars_per_day": 22.8,
-    "lifetime_stars_per_day": 15.78,
+    "stars_per_day": 24.2,
+    "lifetime_stars_per_day": 15.91,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -166,10 +166,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:31+00:00",
+  "fetched_at": "2027-01-01T12:50:35+00:00",
   "categories": [
-    "desktop-ui",
-    "mobile"
+    "mobile",
+    "parallelism"
   ],
   "primary_category": "mobile",
   "lifecycle": {
@@ -197,14 +197,14 @@
         "self-hosted",
         "worktree-isolation"
       ],
-      "star_ratio": 12.796,
-      "momentum_ratio": 4.719,
+      "star_ratio": 12.628,
+      "momentum_ratio": 4.372,
       "setup_delta": 12,
-      "dominance": 0.933,
+      "dominance": 0.923,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "12.80x the stars (29,481 vs 2,304)",
-        "4.72x the star velocity (107.6/day vs 22.8/day)",
+        "12.63x the stars (29,537 vs 2,339)",
+        "4.37x the star velocity (105.8/day vs 24.2/day)",
         "slightly heavier setup (+12 friction, within tolerance)"
       ],
       "reasons_zh": [],

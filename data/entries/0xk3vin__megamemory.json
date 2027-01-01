@@ -6,7 +6,7 @@
   "url": "https://github.com/0xK3vin/MegaMemory",
   "description": "Persistent project knowledge graph for coding agents. MCP server with semantic search, in-process embeddings, and web explorer.",
   "homepage": "",
-  "stars": 962,
+  "stars": 963,
   "forks": 113,
   "open_issues": 6,
   "language": "TypeScript",
@@ -29,26 +29,26 @@
     "typescript"
   ],
   "created_at": "2026-02-06T07:40:49Z",
-  "updated_at": "2026-12-27T21:47:01Z",
+  "updated_at": "2026-12-31T22:04:37Z",
   "pushed_at": "2026-12-27T06:30:39Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 328,
-  "days_since_push": 4,
-  "health_score": 53,
+  "age_days": 329,
+  "days_since_push": 5,
+  "health_score": 52,
   "health_components": {
     "popularity": 59.7,
-    "momentum": 3.1,
+    "momentum": 0.3,
     "maintenance": 100.0,
     "documentation": 44.0,
     "accessibility": 72.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 230,
-    "days_span": 62,
-    "stars_per_day": 3.71,
+    "stars_gained": 2,
+    "days_span": 5,
+    "stars_per_day": 0.4,
     "lifetime_stars_per_day": 2.93,
     "basis": "history",
     "is_fast_riser": false
@@ -139,18 +139,64 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:52+00:00",
+  "fetched_at": "2027-01-01T12:50:54+00:00",
   "categories": [
-    "agent-runtime",
-    "agent-runtime-desktop-ui",
     "sessions"
   ],
-  "primary_category": "agent-runtime",
+  "primary_category": "sessions",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by Gentleman-Programming/engram: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 Gentleman-Programming/engram 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "Gentleman-Programming/engram",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "0xk3vin/megamemory",
+      "challenger": "gentleman-programming/engram",
+      "incumbent_name": "0xK3vin/MegaMemory",
+      "challenger_name": "Gentleman-Programming/engram",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "mcp-support",
+        "memory-context",
+        "session-persistence"
+      ],
+      "star_ratio": 9.12,
+      "momentum_ratio": 41.0,
+      "setup_delta": 6,
+      "dominance": 0.97,
+      "reasons": [
+        "covers 100% of capabilities (5/5)",
+        "9.12x the stars (8,783 vs 963)",
+        "41.00x the star velocity (16.4/day vs 0.4/day)",
+        "slightly heavier setup (+6 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "memory-context",
+          "session-persistence"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "memory-context",
+          "session-persistence"
+        ],
+        "incumbent_health": 52,
+        "challenger_health": 63,
+        "incumbent_setup_score": 28,
+        "challenger_setup_score": 34
+      }
+    }
   }
 }

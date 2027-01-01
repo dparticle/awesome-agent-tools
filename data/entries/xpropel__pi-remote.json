@@ -6,8 +6,8 @@
   "url": "https://github.com/Xpropel/Pi-Remote",
   "description": "Remote control for your pi coding agent. Pi-Remote mirrors live pi terminal sessions to any browser, so you can watch runs, answer prompts, and send commands from your phone — end-to-end encrypted over a self-hosted relay.",
   "homepage": "",
-  "stars": 349,
-  "forks": 13,
+  "stars": 350,
+  "forks": 14,
   "open_issues": 1,
   "language": "TypeScript",
   "license": "MIT",
@@ -28,38 +28,38 @@
     "websocket"
   ],
   "created_at": "2026-10-28T10:46:22Z",
-  "updated_at": "2026-12-30T19:25:49Z",
-  "pushed_at": "2026-12-31T02:08:11Z",
+  "updated_at": "2026-12-31T14:02:30Z",
+  "pushed_at": "2027-01-01T10:46:45Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 64,
+  "age_days": 65,
   "days_since_push": 0,
   "health_score": 55,
   "health_components": {
     "popularity": 50.9,
-    "momentum": 0.7,
+    "momentum": 0.5,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 4,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 5.45,
+    "stars_per_day": 0.6,
+    "lifetime_stars_per_day": 5.38,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "Xpropel/Pi-Remote",
-    "readme_chars": 53518,
+    "readme_chars": 71914,
     "capabilities": [
       "multi-account-switching",
+      "auto-failover",
       "remote-control",
       "mobile-access",
-      "parallel-execution",
       "model-routing",
       "session-persistence",
       "agent-runtime",
@@ -71,31 +71,31 @@
     ],
     "capability_evidence": {
       "multi-account-switching": "e File Export & Keyboard Polish — Export remote files through the native iOS share sheet, plus WKWebView keyboard focus/resume polish and full iOS Safari PWA support.",
+      "auto-failover": "choice is saved on the device.",
       "remote-control": "ngside the responsive Web UI — bringing live task status right to your phone's Dynamic Island, Lock Screen, and status bar.",
       "mobile-access": "and submit Pull Requests to help optimize and improve it together!",
-      "parallel-execution": "al › Voice Input, paired with universal 16kHz PCM WAV push-to-talk across Web, iOS, and Android.",
-      "model-routing": "load) with 0600 masked key storage and pure in-memory audio forwarding.",
-      "session-persistence": "livery status.** Pi can accept a message while it is busy.",
+      "model-routing": "pi process on Windows, macOS, or Linux at all times, while your browser, Android app, or iPhone stays synced in real time — letting you read replies, inspect referenced files, answer model questions, switch models, run…",
+      "session-persistence": "",
       "agent-runtime": "pect referenced files, answer model questions, switch models, run commands, and launch sessions across multiple machines.",
-      "security-isolation": "l random domains, and LAN IPs).",
-      "self-hosted": "preview, provider brand badges, and background keep-alive settings to prevent OS throttling.",
-      "gui-desktop": ": Pi Hosts on top (Add Device pairing) and Remote Control Devices below (live online Web / Phone / Tablet controller counts and roster), with an Add Control Device QR share panel (one-scan join link, native App deep lin…",
-      "notifications": "p --local or npm run relay:tunnel.",
+      "security-isolation": "w progress and signal when Pi needs a reply or confirmation.",
+      "self-hosted": "tings takes you to Android to change it.",
+      "gui-desktop": "your phone to join**: Scan the terminal QR or the local 127.0.0.1 QR page using the **Android / iOS app (\"Scan QR\")** or your phone camera (supports both universal #t= one-scan join and pi-remote:// native app deep link…",
+      "notifications": ", you can allow details for the current verified, unencrypted session.",
       "voice-input": "ba Cloud DashScope (qwen3.8-omni-flash, qwen3-asr-flash), DeepSeek ASR (/tools/asr), and user-defined custom providers (openaiwhisper, dashscopechataudio, deepseekasr) managed in Settings › General › Voice Input, paired…"
     },
     "capability_hits": {
       "multi-account-switching": 1,
-      "remote-control": 4,
-      "mobile-access": 4,
-      "parallel-execution": 1,
-      "model-routing": 2,
+      "auto-failover": 1,
+      "remote-control": 2,
+      "mobile-access": 6,
+      "model-routing": 3,
       "session-persistence": 1,
       "agent-runtime": 2,
-      "security-isolation": 1,
+      "security-isolation": 2,
       "self-hosted": 2,
-      "gui-desktop": 2,
-      "notifications": 1,
-      "voice-input": 2
+      "gui-desktop": 1,
+      "notifications": 3,
+      "voice-input": 3
     },
     "friction": {
       "level": "low",
@@ -116,6 +116,7 @@
         ".env file",
         "config.json/yaml/toml",
         "sign-in required",
+        "database dependency",
         "database migration",
         "server/reverse-proxy setup",
         "process manager"
@@ -154,19 +155,19 @@
     ],
     "summary_en": "Using Pi on your own devices?",
     "summary_zh": "",
-    "install_hint": "npm install",
+    "install_hint": "npm install -g @earendil-works/pi-coding-agent",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.112
+      "external_link_ratio": 0.083
     },
     "highlights": [
       "Remote File Viewer with 5-Minute Ephemeral Cache — Click Markdown links (label, file:///...#L10-L20), inline code paths with line ranges (bridge.ts:160-170), or bare file path mentions in m…",
       "In-memory file previews. The extension can prefetch referenced files up to 512 KiB. Previews expire after five minutes by default. Edits through Pi invalidate the preview. Encrypted rooms s…",
-      "Live Updates & Fluid Cloud (Android 16 / API 36) — Live status capsule (Working / Thinking / Running / Worked), 3-node task progress cards, live thinking preview, provider brand badges, and…",
-      "Strict path jail & ephemeral-only file relay: get_file is strictly confined to the session's cwd (blocking .."
+      "Strict path jail & ephemeral-only file relay: get_file is strictly confined to the session's cwd (blocking ..",
+      "Live Updates & Fluid Cloud (Android 16 / API 36) show progress and signal when Pi needs a reply or confirmation."
     ],
     "summary_zh_native": "只在自己的设备上用　先按快速开始在电脑上完成本机安装，再按需连接手机、暂停共享或排查安装问题。个人访问没有最长在线时限，后台会话默认不会因空闲而退出。",
     "highlights_zh": [
@@ -182,11 +183,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:22:25+00:00",
+  "fetched_at": "2027-01-01T12:51:24+00:00",
   "categories": [
+    "accounts",
     "mobile",
-    "model-routing",
-    "parallelism"
+    "model-routing"
   ],
   "primary_category": "mobile",
   "lifecycle": {

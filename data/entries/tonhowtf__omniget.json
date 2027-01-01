@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "full_name": "tonhowtf/omniget",
+  "name": "omniget",
+  "owner": "tonhowtf",
+  "url": "https://github.com/tonhowtf/omniget",
+  "description": "Free, open-source video downloader, download manager and yt-dlp GUI for Windows, macOS and Linux: YouTube, Instagram, TikTok, music, torrents and the courses you bought on Udemy or Hotmart. Also a local MCP server, so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. The original OmniGet.",
+  "homepage": "https://getomniget.com/",
+  "stars": 15177,
+  "forks": 1323,
+  "open_issues": 32,
+  "language": "Rust",
+  "license": "GPL-3.0",
+  "topics": [
+    "claude-code",
+    "course-downloader",
+    "download-manager",
+    "downloader",
+    "hotmart",
+    "instagram-downloader",
+    "linux",
+    "macos",
+    "mcp",
+    "mcp-server",
+    "media-downloader",
+    "model-context-protocol",
+    "tauri",
+    "tiktok-downloader",
+    "torrent",
+    "udemy-downloader",
+    "video-downloader",
+    "youtube-downloader",
+    "yt-dlp",
+    "yt-dlp-gui"
+  ],
+  "created_at": "2026-02-11T22:44:56Z",
+  "updated_at": "2027-01-01T11:38:46Z",
+  "pushed_at": "2027-01-01T12:15:21Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 323,
+  "days_since_push": 0,
+  "health_score": 67,
+  "health_components": {
+    "popularity": 83.6,
+    "momentum": 13.3,
+    "maintenance": 100.0,
+    "documentation": 53.0,
+    "accessibility": 100.0
+  },
+  "tier": "recommended",
+  "momentum": {
+    "stars_gained": 668,
+    "days_span": 42,
+    "stars_per_day": 15.9,
+    "lifetime_stars_per_day": 46.99,
+    "basis": "history",
+    "is_fast_riser": true
+  },
+  "analysis": {
+    "full_name": "tonhowtf/omniget",
+    "readme_chars": 13640,
+    "capabilities": [
+      "api-gateway",
+      "agent-runtime",
+      "mcp-support",
+      "gui-desktop",
+      "cross-agent-support"
+    ],
+    "capability_evidence": {
+      "api-gateway": "",
+      "agent-runtime": "A free, open source downloader for Windows, macOS and Linux.",
+      "mcp-support": "i CLI, Cursor or any agent that runs commands:",
+      "gui-desktop": "and a cleaner that shows its plan before it runs.",
+      "cross-agent-support": "Mentions Claude Code, Codex, Cursor, Gemini CLI"
+    },
+    "capability_hits": {
+      "api-gateway": 1,
+      "agent-runtime": 1,
+      "mcp-support": 1,
+      "gui-desktop": 2,
+      "cross-agent-support": 5
+    },
+    "friction": {
+      "level": "turnkey",
+      "score": 8,
+      "out_of_the_box": true,
+      "non_programmer_friendly": false,
+      "easy_signals": [
+        "native installer / package"
+      ],
+      "hard_signals": [],
+      "config_signals": [
+        "server/reverse-proxy setup"
+      ],
+      "friendliness_signals": [
+        "one-click setup",
+        "GUI application"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "note_en": "Turnkey. install via native installer / package; configure server/reverse-proxy setup; one-click setup",
+      "note_zh": "开箱即用。可通过 native installer / package 安装；需配置 server/reverse-proxy setup；one-click setup"
+    },
+    "doc_score": 53,
+    "doc_signals": [
+      "contains code blocks",
+      "has section headings",
+      "documents installation",
+      "has troubleshooting/FAQ",
+      "has contribution guidance",
+      "mentions licensing",
+      "has a Chinese translation",
+      "documents changes",
+      "reports benchmarks",
+      "explains architecture"
+    ],
+    "agents": [
+      "Claude Code",
+      "Codex",
+      "Gemini CLI",
+      "OpenCode",
+      "Cursor"
+    ],
+    "summary_en": "Videos, music, galleries, torrents and the courses you bought, from 1,000+ sites .",
+    "summary_zh": "",
+    "install_hint": "",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 3.446
+    },
+    "highlights": [],
+    "summary_zh_native": "视频、音乐、图集、种子和你买过的课程，支持 1000 多个网站 。你的编程智能体也能用。",
+    "highlights_zh": [
+      "视频和音频：YouTube、Instagram、TikTok、X、Reddit、B 站、Twitch、Vimeo，以及 yt-dlp 支持的所有网站。",
+      "重启也不丢的队列：断点续传、自动重试、限速和按网站设置的规则。",
+      "你买过的课程：Hotmart 或 Udemy，按顺序下载，带字幕和文档。",
+      "图集、种子和文件：通过 gallery-dl 下载整个主页，还有磁力链接、直链分块并行下载和直播录制。"
+    ],
+    "chinese_readme": "README.zh-CN.md"
+  },
+  "discovery": {
+    "source": "search",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2027-01-01T12:50:23+00:00",
+  "categories": [
+    "gateways-2",
+    "model-routing"
+  ],
+  "primary_category": "gateways-2",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

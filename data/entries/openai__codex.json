@@ -6,20 +6,20 @@
   "url": "https://github.com/openai/codex",
   "description": "Coding agent that runs in your terminal",
   "homepage": "",
-  "stars": 140803,
-  "forks": 22304,
-  "open_issues": 31846,
+  "stars": 140930,
+  "forks": 22346,
+  "open_issues": 31954,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [],
   "created_at": "2025-04-13T05:37:54Z",
-  "updated_at": "2026-12-31T12:20:25Z",
+  "updated_at": "2027-01-01T12:42:53Z",
   "pushed_at": "2026-12-28T18:09:12Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 627,
-  "days_since_push": 2,
+  "age_days": 628,
+  "days_since_push": 3,
   "health_score": 89,
   "health_components": {
     "popularity": 100.0,
@@ -30,10 +30,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 693,
+    "stars_gained": 716,
     "days_span": 5,
-    "stars_per_day": 138.6,
-    "lifetime_stars_per_day": 224.57,
+    "stars_per_day": 143.2,
+    "lifetime_stars_per_day": 224.41,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -126,12 +126,12 @@
     "seed_reason": "OpenAI's local coding agent.",
     "metadata_source": "api"
   },
-  "fetched_at": "2026-12-31T12:20:33+00:00",
+  "fetched_at": "2027-01-01T12:49:45+00:00",
   "categories": [
-    "agent-runtime-desktop-ui",
-    "billing"
+    "accounts",
+    "model-routing"
   ],
-  "primary_category": "billing",
+  "primary_category": "accounts",
   "lifecycle": {
     "state": "active",
     "note_en": "",

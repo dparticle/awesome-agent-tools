@@ -20,21 +20,21 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 418,
-  "days_since_push": 57,
+  "age_days": 419,
+  "days_since_push": 58,
   "health_score": 48,
   "health_components": {
     "popularity": 59.7,
-    "momentum": 0.7,
+    "momentum": 0.5,
     "maintenance": 78.0,
     "documentation": 32.0,
     "accessibility": 90.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 4,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 0.8,
+    "stars_per_day": 0.6,
     "lifetime_stars_per_day": 2.31,
     "basis": "history",
     "is_fast_riser": false
@@ -112,7 +112,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:52+00:00",
+  "fetched_at": "2027-01-01T12:50:54+00:00",
   "categories": [
     "desktop-ui"
   ],

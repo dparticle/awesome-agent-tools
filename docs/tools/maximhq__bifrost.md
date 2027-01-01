@@ -12,19 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 10,777 |
-| Star velocity | 19.8/day (history basis, 5d span) |
+| Stars | 10,793 |
+| Star velocity | 19.2/day (history basis, 5d span) |
 | Health score | 63/100 |
 | Documentation | 72/100 |
 | Tier | ✅ Recommended |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Go |
 | Created | 2025-03-19 |
 | Last push | 2026-12-31 (0 days ago) |
 | Analyzed README | 19,360 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [farion1231/cc-switch](https://github.com/farion1231/cc-switch)** — Superseded by farion1231/cc-switch: covers 100% of capabilities (7/7).
 
 ## What it solves
 
@@ -90,8 +88,8 @@ Score **72/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 80.6 |
-| momentum | 16.5 |
+| popularity | 80.7 |
+| momentum | 16.0 |
 | maintenance | 100.0 |
 | documentation | 72.0 |
 | accessibility | 43.0 |

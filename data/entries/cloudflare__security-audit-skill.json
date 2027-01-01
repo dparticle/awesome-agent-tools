@@ -6,20 +6,20 @@
   "url": "https://github.com/cloudflare/security-audit-skill",
   "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
   "homepage": "",
-  "stars": 91473,
-  "forks": 6338,
-  "open_issues": 100,
+  "stars": 91586,
+  "forks": 6343,
+  "open_issues": 104,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [],
   "created_at": "2026-06-18T14:08:44Z",
-  "updated_at": "2026-12-31T12:12:45Z",
+  "updated_at": "2027-01-01T12:46:54Z",
   "pushed_at": "2026-12-17T12:50:39Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 195,
-  "days_since_push": 13,
+  "age_days": 196,
+  "days_since_push": 14,
   "health_score": 83,
   "health_components": {
     "popularity": 99.2,
@@ -30,10 +30,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1158,
+    "stars_gained": 1115,
     "days_span": 5,
-    "stars_per_day": 231.6,
-    "lifetime_stars_per_day": 469.09,
+    "stars_per_day": 223.0,
+    "lifetime_stars_per_day": 467.28,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -130,12 +130,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2026-12-31T12:21:06+00:00",
+  "fetched_at": "2027-01-01T12:50:14+00:00",
   "categories": [
-    "agent-runtime-desktop-ui",
-    "desktop-ui"
+    "desktop-ui",
+    "model-routing"
   ],
-  "primary_category": "desktop-ui",
+  "primary_category": "model-routing",
   "lifecycle": {
     "state": "active",
     "note_en": "",

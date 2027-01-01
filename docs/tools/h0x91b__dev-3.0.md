@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 353 |
-| Star velocity | 1.2/day (history basis, 5d span) |
+| Star velocity | 1.0/day (history basis, 5d span) |
 | Health score | 57/100 |
 | Documentation | 66/100 |
 | Tier | 🔹 Notable |
@@ -22,7 +22,7 @@
 | Language | TypeScript |
 | Created | 2026-02-18 |
 | Last push | 2026-12-31 (0 days ago) |
-| Analyzed README | 23,998 chars from `raw:HEAD/README.md` |
+| Analyzed README | 24,528 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -32,7 +32,7 @@
 
 ### Automatic failover
 
-> hey are sent — the local log file keeps the untouched text.
+> , the page never opens, even if you enable telemetry later.
 
 ### Remote control
 
@@ -104,7 +104,7 @@ Score **66/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 51.0 |
-| momentum | 1.0 |
+| momentum | 0.8 |
 | maintenance | 100.0 |
 | documentation | 66.0 |
 | accessibility | 98.0 |
