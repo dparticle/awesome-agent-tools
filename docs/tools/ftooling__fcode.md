@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 373 |
-| Star velocity | 3.2/day (history basis, 5d span) |
+| Stars | 374 |
+| Star velocity | 2.8/day (history basis, 6d span) |
 | Health score | 54/100 |
 | Documentation | 45/100 |
 | Tier | 🔹 Notable |
@@ -21,14 +21,14 @@
 | License | AGPL-3.0 |
 | Language | Rust |
 | Created | 2026-12-17 |
-| Last push | 2027-01-01 (0 days ago) |
-| Analyzed README | 8,257 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-02 (0 days ago) |
+| Analyzed README | 9,354 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Multi-agent orchestration
 
-> tables: docs/BENCHMARKS.md.
+> Terminal CLI LiteLLM Search/replace + auto-commits; architect/editor + repo map Repo map only (no MCP/ACP)
 
 ### Workspace isolation
 
@@ -83,8 +83,8 @@ Score **45/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 51.4 |
-| momentum | 2.7 |
+| popularity | 51.5 |
+| momentum | 2.4 |
 | maintenance | 100.0 |
 | documentation | 45.0 |
 | accessibility | 100.0 |

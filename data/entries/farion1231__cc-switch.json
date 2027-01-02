@@ -6,9 +6,9 @@
   "url": "https://github.com/farion1231/cc-switch",
   "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
   "homepage": "https://ccswitch.io",
-  "stars": 165631,
-  "forks": 10711,
-  "open_issues": 820,
+  "stars": 165792,
+  "forks": 10717,
+  "open_issues": 810,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -33,12 +33,12 @@
     "wsl-support"
   ],
   "created_at": "2025-08-04T14:16:16Z",
-  "updated_at": "2027-01-01T12:42:26Z",
-  "pushed_at": "2027-01-01T11:04:38Z",
+  "updated_at": "2027-01-02T11:21:33Z",
+  "pushed_at": "2027-01-02T07:35:38Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 514,
+  "age_days": 515,
   "days_since_push": 0,
   "health_score": 94,
   "health_components": {
@@ -50,10 +50,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1281,
+    "stars_gained": 1142,
     "days_span": 5,
-    "stars_per_day": 256.2,
-    "lifetime_stars_per_day": 322.24,
+    "stars_per_day": 228.4,
+    "lifetime_stars_per_day": 321.93,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -187,13 +187,13 @@
     "seed_reason": "The incumbent all-in-one provider/account switcher for Claude Code, Codex and friends.",
     "metadata_source": "api"
   },
-  "fetched_at": "2027-01-01T12:49:43+00:00",
+  "fetched_at": "2027-01-02T11:30:45+00:00",
   "categories": [
-    "analytics",
-    "billing",
-    "model-routing-2"
+    "billing-2",
+    "model-routing-2",
+    "providers"
   ],
-  "primary_category": "analytics",
+  "primary_category": "providers",
   "lifecycle": {
     "state": "active",
     "note_en": "Still the most widely used tool in this space and actively maintained.",
@@ -225,13 +225,13 @@
         "Both manage multiple accounts and providers for Claude Code and Codex, and magpie additionally routes other models through the same agent loop.",
         "covers 43% of farion1231/cc-switch's capabilities (6/14)",
         "not covered: auto-failover, billing-metering, memory-context, parallel-execution, provider-aggregation, session-persistence, skills-plugins, usage-analytics",
-        "0.33x the stars (54,147 vs 165,631)"
+        "0.33x the stars (54,315 vs 165,792)"
       ],
       "reasons_zh": [
         "两者都为 Claude Code 和 Codex 管理多账号与多供应商，而 magpie 还能让其他模型走同一套 Agent 流程。",
         "覆盖 farion1231/cc-switch 的 43% 能力（6/14）",
         "未覆盖：auto-failover、billing-metering、memory-context、parallel-execution、provider-aggregation、session-persistence、skills-plugins、usage-analytics",
-        "star 数为 0.33 倍（54,147 vs 165,631）"
+        "star 数为 0.33 倍（54,315 vs 165,792）"
       ],
       "evidence": {
         "curated": true,

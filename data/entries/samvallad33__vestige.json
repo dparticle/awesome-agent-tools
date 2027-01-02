@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 341,
-  "days_since_push": 0,
+  "age_days": 342,
+  "days_since_push": 1,
   "health_score": 53,
   "health_components": {
     "popularity": 56.5,
@@ -52,9 +52,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 667,
-    "days_span": 341,
-    "stars_per_day": 1.96,
-    "lifetime_stars_per_day": 1.96,
+    "days_span": 342,
+    "stars_per_day": 1.95,
+    "lifetime_stars_per_day": 1.95,
     "basis": "lifetime",
     "is_fast_riser": false
   },
@@ -154,16 +154,70 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:51:01+00:00",
+  "fetched_at": "2027-01-02T11:32:20+00:00",
   "categories": [
-    "model-routing"
+    "security"
   ],
-  "primary_category": "model-routing",
+  "primary_category": "security",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by Minglink/dsh-infinite-gen-5: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 Minglink/dsh-infinite-gen-5 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "Minglink/dsh-infinite-gen-5",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "samvallad33/vestige",
+      "challenger": "minglink/dsh-infinite-gen-5",
+      "incumbent_name": "samvallad33/vestige",
+      "challenger_name": "Minglink/dsh-infinite-gen-5",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "mcp-support",
+        "security-isolation"
+      ],
+      "star_ratio": 8.249,
+      "momentum_ratio": 8.205,
+      "setup_delta": -14,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "8.25x the stars (5,502 vs 667)",
+        "8.21x the star velocity (16.0/day vs 1.9/day)",
+        "no harder to set up (8 vs 22 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "security-isolation"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "api-gateway",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "mobile-access",
+          "multi-agent-orchestration",
+          "notifications",
+          "quota-distribution",
+          "quota-management",
+          "security-isolation",
+          "session-persistence",
+          "worktree-isolation"
+        ],
+        "incumbent_health": 53,
+        "challenger_health": 67,
+        "incumbent_setup_score": 22,
+        "challenger_setup_score": 8
+      }
+    }
   }
 }

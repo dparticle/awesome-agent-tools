@@ -6,9 +6,9 @@
   "url": "https://github.com/stablyai/orca",
   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
   "homepage": "https://orca.dev",
-  "stars": 229133,
-  "forks": 15008,
-  "open_issues": 15250,
+  "stars": 230802,
+  "forks": 15142,
+  "open_issues": 15554,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,12 +34,12 @@
     "yc-backed"
   ],
   "created_at": "2026-03-17T03:28:57Z",
-  "updated_at": "2027-01-01T12:49:23Z",
-  "pushed_at": "2027-01-01T12:48:15Z",
+  "updated_at": "2027-01-02T11:30:17Z",
+  "pushed_at": "2027-01-02T11:30:15Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 290,
+  "age_days": 291,
   "days_since_push": 0,
   "health_score": 93,
   "health_components": {
@@ -51,10 +51,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 13062,
+    "stars_gained": 11749,
     "days_span": 5,
-    "stars_per_day": 2612.4,
-    "lifetime_stars_per_day": 790.11,
+    "stars_per_day": 2349.8,
+    "lifetime_stars_per_day": 793.13,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -180,11 +180,11 @@
     "seed_reason": "Run a fleet of parallel agents, each on your own subscription.",
     "metadata_source": "api"
   },
-  "fetched_at": "2027-01-01T12:49:42+00:00",
+  "fetched_at": "2027-01-02T11:30:44+00:00",
   "categories": [
-    "mobile",
-    "model-routing",
-    "parallelism"
+    "accounts",
+    "isolation",
+    "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {

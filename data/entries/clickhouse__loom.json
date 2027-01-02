@@ -6,9 +6,9 @@
   "url": "https://github.com/ClickHouse/loom",
   "description": "The context plane for coding agents: shared memory, code graph and docs linked on one self-hosted ClickHouse server, for Claude Code, Codex and Cursor. Lessons follow your code and get flagged when it changes.",
   "homepage": "https://loom.clickhouse.com/docs",
-  "stars": 415,
-  "forks": 112,
-  "open_issues": 480,
+  "stars": 416,
+  "forks": 114,
+  "open_issues": 517,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,8 +34,8 @@
     "self-hosted"
   ],
   "created_at": "2026-10-08T12:50:03Z",
-  "updated_at": "2027-01-01T12:42:32Z",
-  "pushed_at": "2027-01-01T12:48:26Z",
+  "updated_at": "2027-01-01T20:17:11Z",
+  "pushed_at": "2027-01-02T11:27:53Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
@@ -44,23 +44,23 @@
   "health_score": 57,
   "health_components": {
     "popularity": 52.4,
-    "momentum": 4.0,
+    "momentum": 3.9,
     "maintenance": 100.0,
     "documentation": 80.0,
     "accessibility": 72.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 87,
-    "days_span": 18,
-    "stars_per_day": 4.83,
-    "lifetime_stars_per_day": 4.88,
+    "stars_gained": 88,
+    "days_span": 19,
+    "stars_per_day": 4.63,
+    "lifetime_stars_per_day": 4.89,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "ClickHouse/loom",
-    "readme_chars": 34885,
+    "readme_chars": 34904,
     "capabilities": [
       "multi-agent-orchestration",
       "session-persistence",
@@ -171,11 +171,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:51:18+00:00",
+  "fetched_at": "2027-01-02T11:32:38+00:00",
   "categories": [
-    "agent-runtime-desktop-ui",
+    "desktop-ui",
     "gateways",
-    "sessions"
+    "memory-sessions"
   ],
   "primary_category": "gateways",
   "lifecycle": {

@@ -2,7 +2,7 @@
 
 # EL4CTEO/fast-anything
 
-> Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents.
+> Know why your code is slow, and whether your fix worked.
 
 [Repository](https://github.com/EL4CTEO/fast-anything) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,62 +12,59 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 8,789 |
-| Star velocity | 90.4/day (history basis, 5d span) |
-| Health score | 75/100 |
-| Documentation | 46/100 |
-| Tier | ✅ Recommended |
+| Stars | 8,865 |
+| Star velocity | 94.4/day (history basis, 5d span) |
+| Health score | 80/100 |
+| Documentation | 42/100 |
+| Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-11-21 |
-| Last push | 2026-12-31 (0 days ago) |
-| Analyzed README | 10,054 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-01 (0 days ago) |
+| Analyzed README | 6,382 chars from `raw:HEAD/README.md` |
 
 ## What it solves
-
-### Billing & metering
-
-> Build from source and run the invoice example From the 4.5 checkout, with Rust 1.101+ and a native linker installed, run the following commands.
 
 ### Agent runtime
 
 ### MCP support
 
-> vidence is inconclusive, Fast Anything can finish without a winner.
+> uns or two versions, and which commit did it.
 
 ## Setup reality check
 
-- **Difficulty:** 🟡 Some setup (friction score 39/100)
-- **Out of the box:** no
+- **Difficulty:** 🟢 Turnkey (friction score 7/100)
+- **Out of the box:** yes
 - **Non-programmer friendly:** no
-- **Quickest install:** `npm install --global @el4cteo/fast-anything`
+- **Quickest install:** `npm i -g @el4cteo/fast-anything`
 
-**Signals that add work:** npm install/build
+**Signals that make it easy:** npx one-liner, native installer / package
 
-*Some setup. needs npm install/build*
+*Turnkey. install via npx one-liner, native installer / package*
 
 ## Documentation quality
 
-Score **46/100**, based on these detected signals:
+Score **42/100**, based on these detected signals:
 
 - contains code blocks
 - has section headings
-- has a quick-start section
 - documents installation
 - documents configuration
+- has contribution guidance
 - mentions licensing
 - documents changes
+- explains architecture
 
 ## Score breakdown
 
 | Component | Score |
 | --- | ---: |
-| popularity | 78.9 |
-| momentum | 75.3 |
+| popularity | 79.0 |
+| momentum | 78.7 |
 | maintenance | 100.0 |
-| documentation | 46.0 |
-| accessibility | 61.0 |
+| documentation | 42.0 |
+| accessibility | 100.0 |
 
 ---
 

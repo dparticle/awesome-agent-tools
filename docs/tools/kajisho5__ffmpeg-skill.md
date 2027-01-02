@@ -12,21 +12,23 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 19,962 |
-| Star velocity | 215.0/day (history basis, 5d span) |
+| Stars | 20,198 |
+| Star velocity | 241.8/day (history basis, 5d span) |
 | Health score | 86/100 |
-| Documentation | 53/100 |
+| Documentation | 54/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | NOASSERTION |
 | Language | Rust |
 | Created | 2026-09-03 |
-| Last push | 2027-01-01 (0 days ago) |
-| Analyzed README | 23,805 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-02 (0 days ago) |
+| Analyzed README | 25,896 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### Parallel execution
+
+### Skills & plugins
 
 ### GUI / desktop app
 
@@ -49,7 +51,7 @@
 
 ## Documentation quality
 
-Score **53/100**, based on these detected signals:
+Score **54/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -65,10 +67,10 @@ Score **53/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 86.0 |
+| popularity | 86.1 |
 | momentum | 100.0 |
 | maintenance | 100.0 |
-| documentation | 53.0 |
+| documentation | 54.0 |
 | accessibility | 79.0 |
 
 ---

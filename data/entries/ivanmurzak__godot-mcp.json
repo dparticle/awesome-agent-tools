@@ -6,9 +6,9 @@
   "url": "https://github.com/IvanMurzak/Godot-MCP",
   "description": "Godot-MCP — Model Context Protocol (MCP) integration for the Godot Engine. AI tools for the Godot Editor in C#, with cloud connection to ai-game.dev. Apache-2.0.",
   "homepage": "https://ai-game.dev",
-  "stars": 483,
+  "stars": 488,
   "forks": 42,
-  "open_issues": 14,
+  "open_issues": 15,
   "language": "C#",
   "license": "Apache-2.0",
   "topics": [
@@ -34,27 +34,27 @@
     "openai"
   ],
   "created_at": "2026-06-04T05:09:26Z",
-  "updated_at": "2027-01-01T00:13:02Z",
-  "pushed_at": "2026-12-31T22:59:36Z",
+  "updated_at": "2027-01-01T21:02:10Z",
+  "pushed_at": "2027-01-02T11:08:25Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 211,
+  "age_days": 212,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
-    "popularity": 53.7,
-    "momentum": 2.3,
+    "popularity": 53.8,
+    "momentum": 2.5,
     "maintenance": 100.0,
     "documentation": 64.0,
     "accessibility": 63.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 14,
+    "stars_gained": 15,
     "days_span": 5,
-    "stars_per_day": 2.8,
-    "lifetime_stars_per_day": 2.29,
+    "stars_per_day": 3.0,
+    "lifetime_stars_per_day": 2.3,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -138,8 +138,8 @@
     },
     "highlights": [
       "Release gate: a release is cut only after the .NET tests, the CLI tests and the Godot 4.3–4.8 editor tests pass.",
-      "With the .NET CLI, no Node.js. Run it in the folder that holds your project's .csproj:",
-      "Change history: every GitHub release lists its merged changes; godot-cli also keeps a changelog."
+      "Change history: every GitHub release lists its merged changes; godot-cli also keeps a changelog.",
+      "With the .NET CLI, no Node.js. Run it in the folder that holds your project's .csproj:"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -150,22 +150,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:51:12+00:00",
+  "fetched_at": "2027-01-02T11:32:31+00:00",
   "categories": [
     "gateways"
   ],
   "primary_category": "gateways",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by langfuse/langfuse: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 langfuse/langfuse 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "langfuse/langfuse",
+    "note_en": "Superseded by nexu-io/open-design: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 nexu-io/open-design 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "nexu-io/open-design",
     "challenger": "",
     "supersede": {
       "incumbent": "ivanmurzak/godot-mcp",
-      "challenger": "langfuse/langfuse",
+      "challenger": "nexu-io/open-design",
       "incumbent_name": "IvanMurzak/Godot-MCP",
-      "challenger_name": "langfuse/langfuse",
+      "challenger_name": "nexu-io/open-design",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -176,15 +176,15 @@
         "self-hosted",
         "skills-plugins"
       ],
-      "star_ratio": 81.313,
-      "momentum_ratio": 12.714,
-      "setup_delta": -13,
+      "star_ratio": 234.404,
+      "momentum_ratio": 39.533,
+      "setup_delta": -8,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "81.31x the stars (39,274 vs 483)",
-        "12.71x the star velocity (35.6/day vs 2.8/day)",
-        "no harder to set up (24 vs 37 friction)"
+        "234.40x the stars (114,389 vs 488)",
+        "39.53x the star velocity (118.6/day vs 3.0/day)",
+        "no harder to set up (29 vs 37 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -196,19 +196,21 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "api-gateway",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
+          "mobile-access",
           "model-routing",
-          "multi-agent-orchestration",
+          "quota-distribution",
           "self-hosted",
-          "skills-plugins",
-          "usage-analytics"
+          "session-persistence",
+          "skills-plugins"
         ],
         "incumbent_health": 53,
-        "challenger_health": 76,
+        "challenger_health": 95,
         "incumbent_setup_score": 37,
-        "challenger_setup_score": 24
+        "challenger_setup_score": 29
       }
     }
   }

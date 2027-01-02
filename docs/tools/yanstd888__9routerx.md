@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 443 |
-| Star velocity | 3.4/day (history basis, 5d span) |
+| Stars | 448 |
+| Star velocity | 4.2/day (history basis, 5d span) |
 | Health score | 54/100 |
 | Documentation | 76/100 |
 | Tier | 🔹 Notable |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | Go |
 | Created | 2026-11-07 |
-| Last push | 2027-01-01 (0 days ago) |
-| Analyzed README | 43,730 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-02 (0 days ago) |
+| Analyzed README | 45,132 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -50,7 +50,7 @@
 
 ### Agent runtime
 
-> nthropic Messages, the Responses API, embeddings, model catalogs and Ollama-compatible chat on port 20128, plus an MCP server and opt-in A2A routes.
+> his README in: English • Bahasa Indonesia • Русский • 中文 • 日本語 • Español • Português • Deutsch • Français • Türkçe • العربية
 
 ### MCP support
 
@@ -113,8 +113,8 @@ Score **76/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 52.9 |
-| momentum | 2.8 |
+| popularity | 53.0 |
+| momentum | 3.5 |
 | maintenance | 100.0 |
 | documentation | 76.0 |
 | accessibility | 52.0 |

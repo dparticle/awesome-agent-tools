@@ -6,9 +6,9 @@
   "url": "https://github.com/milind-soni/OpenMausBot",
   "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
   "homepage": "https://www.mausbot.com/",
-  "stars": 33833,
-  "forks": 4926,
-  "open_issues": 515,
+  "stars": 33927,
+  "forks": 4938,
+  "open_issues": 473,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -25,33 +25,33 @@
     "typescript"
   ],
   "created_at": "2026-08-11T18:58:55Z",
-  "updated_at": "2027-01-01T12:40:29Z",
-  "pushed_at": "2027-01-01T08:37:37Z",
+  "updated_at": "2027-01-02T11:26:10Z",
+  "pushed_at": "2027-01-02T11:22:38Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 142,
+  "age_days": 143,
   "days_since_push": 0,
-  "health_score": 82,
+  "health_score": 83,
   "health_components": {
     "popularity": 90.6,
-    "momentum": 72.3,
+    "momentum": 78.3,
     "maintenance": 100.0,
     "documentation": 71.0,
     "accessibility": 66.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 434,
+    "stars_gained": 470,
     "days_span": 5,
-    "stars_per_day": 86.8,
-    "lifetime_stars_per_day": 238.26,
+    "stars_per_day": 94.0,
+    "lifetime_stars_per_day": 237.25,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "milind-soni/OpenMausBot",
-    "readme_chars": 39044,
+    "readme_chars": 39225,
     "capabilities": [
       "mobile-access",
       "multi-agent-orchestration",
@@ -77,9 +77,9 @@
       "mcp-support": "ure bots/channels/tasks, send work, wait for completion, switch models, and interrupt turns.",
       "security-isolation": "MCP header values in plaintext (a key a bot set from a secret card is kept",
       "self-hosted": "a reminder, a stock update triggers review and approval creates one callback task.",
-      "gui-desktop": "Also in the box: streaming replies with tool-run activity chips · dictation from the composer mic (on-device Apple speech recognition on macOS, Fish Audio speech-to-text on Windows and Linux, in the desktop app) · SupaM…",
+      "gui-desktop": "t least one engine: an agent CLI — claude or",
       "notifications": "ly\" and it sets the trigger up in that turn with",
-      "voice-input": "microphone transcription remains unchanged.",
+      "voice-input": "x: streaming replies with tool-run activity chips · dictation from the",
       "cross-agent-support": "Mentions Cline, Codex, Cursor, Gemini CLI"
     },
     "capability_hits": {
@@ -92,9 +92,9 @@
       "mcp-support": 7,
       "security-isolation": 1,
       "self-hosted": 2,
-      "gui-desktop": 5,
+      "gui-desktop": 4,
       "notifications": 7,
-      "voice-input": 2,
+      "voice-input": 3,
       "cross-agent-support": 6
     },
     "friction": {
@@ -166,7 +166,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.434
+      "external_link_ratio": 1.428
     },
     "highlights": [
       "Local first. One small harness server on 127.0.0.1 owns every agent process. Transcripts, keys, and",
@@ -182,11 +182,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:49:48+00:00",
+  "fetched_at": "2027-01-02T11:30:50+00:00",
   "categories": [
-    "agent-runtime-desktop-ui",
-    "desktop-ui",
-    "mobile"
+    "gateways",
+    "mobile",
+    "security"
   ],
   "primary_category": "mobile",
   "lifecycle": {

@@ -39,8 +39,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 1749,
-  "days_since_push": 4,
+  "age_days": 1750,
+  "days_since_push": 5,
   "health_score": 54,
   "health_components": {
     "popularity": 55.8,
@@ -148,12 +148,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:51:03+00:00",
+  "fetched_at": "2027-01-02T11:32:22+00:00",
   "categories": [
     "agent-runtime-desktop-ui",
-    "model-routing"
+    "memory-sessions"
   ],
-  "primary_category": "agent-runtime-desktop-ui",
+  "primary_category": "memory-sessions",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -6,9 +6,9 @@
   "url": "https://github.com/callstack/agent-device",
   "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, wearables, and desktop apps on devices and simulators, locally or in the cloud.",
   "homepage": "https://agent-device.dev",
-  "stars": 5963,
-  "forks": 513,
-  "open_issues": 166,
+  "stars": 5976,
+  "forks": 517,
+  "open_issues": 169,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -31,33 +31,33 @@
     "xcuitest"
   ],
   "created_at": "2026-01-30T18:41:54Z",
-  "updated_at": "2027-01-01T09:41:27Z",
-  "pushed_at": "2027-01-01T12:47:35Z",
+  "updated_at": "2027-01-02T11:27:43Z",
+  "pushed_at": "2027-01-02T11:24:04Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 335,
+  "age_days": 336,
   "days_since_push": 0,
-  "health_score": 65,
+  "health_score": 66,
   "health_components": {
     "popularity": 75.5,
-    "momentum": 9.3,
+    "momentum": 10.8,
     "maintenance": 100.0,
-    "documentation": 60.0,
-    "accessibility": 96.0
+    "documentation": 61.0,
+    "accessibility": 100.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 56,
+    "stars_gained": 65,
     "days_span": 5,
-    "stars_per_day": 11.2,
-    "lifetime_stars_per_day": 17.8,
+    "stars_per_day": 13.0,
+    "lifetime_stars_per_day": 17.79,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "callstack/agent-device",
-    "readme_chars": 16975,
+    "readme_chars": 17995,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -75,7 +75,7 @@
       "multi-agent-orchestration": "ient setup and when to prefer plain CLI over MCP.",
       "parallel-execution": "",
       "worktree-isolation": "en-efficient accessibility snapshots instead of reasoning over screenshots alone, act through refs and selectors, and save evidence for review.",
-      "agent-runtime": "",
+      "agent-runtime": "to plan a test of my iOS app from Linux.",
       "mcp-support": "es device access across parallel agent worktrees and connects to remote device clouds.",
       "gui-desktop": "ent-device mcp starts the official stdio MCP server.",
       "cross-agent-support": "Mentions Claude Code, Cline, Codex, Cursor"
@@ -86,17 +86,18 @@
       "multi-agent-orchestration": 1,
       "parallel-execution": 1,
       "worktree-isolation": 2,
-      "agent-runtime": 4,
+      "agent-runtime": 5,
       "mcp-support": 13,
       "gui-desktop": 3,
       "cross-agent-support": 5
     },
     "friction": {
-      "level": "low",
-      "score": 24,
+      "level": "turnkey",
+      "score": 15,
       "out_of_the_box": true,
       "non_programmer_friendly": true,
       "easy_signals": [
+        "npx one-liner",
         "global npm install"
       ],
       "hard_signals": [
@@ -115,10 +116,10 @@
         "Android",
         "Web"
       ],
-      "note_en": "Easy. install via global npm install; needs npm install/build; configure API key configuration; GUI application",
-      "note_zh": "较易上手。可通过 global npm install 安装；需要 npm install/build；需配置 API key configuration；GUI application"
+      "note_en": "Turnkey. install via npx one-liner, global npm install; needs npm install/build; configure API key configuration; GUI application",
+      "note_zh": "开箱即用。可通过 npx one-liner、global npm install 安装；需要 npm install/build；需配置 API key configuration；GUI application"
     },
-    "doc_score": 60,
+    "doc_score": 61,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -147,7 +148,7 @@
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 2.651
+      "external_link_ratio": 2.556
     },
     "highlights": [
       "\"Implement the onboarding screen, run it on the iOS simulator and Android emulator, and attach screenshots.\"",
@@ -162,11 +163,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:28+00:00",
+  "fetched_at": "2027-01-02T11:31:41+00:00",
   "categories": [
-    "isolation-parallelism",
-    "mobile",
-    "parallelism"
+    "agent-runtime-desktop-ui",
+    "isolation",
+    "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {

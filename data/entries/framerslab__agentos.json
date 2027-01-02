@@ -6,9 +6,9 @@
   "url": "https://github.com/framerslab/agentos",
   "description": "Open-source TypeScript AI agent framework. Agents with long-term cognitive memory, multi-agent orchestration, runtime tool forging, RAG, guardrails and voice, across 14 LLM providers through one API.",
   "homepage": "https://docs.agentos.sh",
-  "stars": 702,
+  "stars": 703,
   "forks": 114,
-  "open_issues": 25,
+  "open_issues": 20,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,19 +34,19 @@
     "voice-ai"
   ],
   "created_at": "2025-10-28T04:35:14Z",
-  "updated_at": "2026-12-30T02:14:17Z",
-  "pushed_at": "2027-01-01T12:42:22Z",
+  "updated_at": "2027-01-01T16:22:07Z",
+  "pushed_at": "2027-01-02T10:37:34Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 430,
+  "age_days": 431,
   "days_since_push": 0,
-  "health_score": 50,
+  "health_score": 51,
   "health_components": {
     "popularity": 56.9,
     "momentum": 0.3,
     "maintenance": 100.0,
-    "documentation": 67.0,
+    "documentation": 72.0,
     "accessibility": 25.0
   },
   "tier": "notable",
@@ -60,27 +60,36 @@
   },
   "analysis": {
     "full_name": "framerslab/agentos",
-    "readme_chars": 19651,
+    "readme_chars": 30072,
     "capabilities": [
+      "auto-failover",
       "multi-agent-orchestration",
       "model-routing",
-      "billing-metering",
       "session-persistence",
-      "memory-context"
+      "memory-context",
+      "security-isolation",
+      "self-hosted",
+      "cross-agent-support"
     ],
     "capability_evidence": {
-      "multi-agent-orchestration": "() at a SOUL.md folder, which opens memory/.store/memory.sqlite by default and adds premise checks when cognitive memory or premiseGuard: {} is enabled; inline souls do not open a file store):",
-      "model-routing": "ming runtime with a built-in persona (reads OPENAIAPIKEY, ANTHROPICAPIKEY, or any configured provider key):",
-      "billing-metering": "- Customer support, billing & operations copilots: PremiseContradictionGuardrail runs by default on cognitive-memory gmi() and souledAgent() sessions (and createPremiseGuard() wraps external memory stacks), checking cla…",
+      "auto-failover": "*LLM providers & automatic failover* *15 providers + Ollama + Claude/Gemini CLIs (default-on fallback)* 40+ via AI SDK Via LangChain 30+ provider packages OpenAI (+ AI SDK / LiteLLM adapters) Multi-provider plugins Mult…",
+      "multi-agent-orchestration": "L6-v2', revision: '233902d25c440f23af6f7d6e94d2946bac0bee0a' } *(or 'none')*",
+      "model-routing": "s-encoder.mjs In-process local ONNX cross-encoder reranking",
       "session-persistence": "",
-      "memory-context": "hed hybrid memory, pooled local ONNX reranking, verified conversation history, and multi-agent teams."
+      "memory-context": "8 mechanisms, Stacked GraphRAG)** semanticRecall + Observational Thread checkpoints + BaseStore — Session history Room vector store LLM fact extraction + graph Short/long-term + entity RAG",
+      "security-isolation": "**Streaming PII/secret redaction & hard SpendBudget caps** **Built-in (6 packs + SpendBudget + GUARDS.md)** Guardrail processors Custom node middleware Custom transformStream Input / output / tool guardrails Plugin-based",
+      "self-hosted": "AgentOS combines stateful personas, SQLite/PostgreSQL cognitive memory, streaming and history guardrails, multi-agent orchestration, sandboxed runtime tool forging, and voice/channel adapters in one self-hosted TypeScri…",
+      "cross-agent-support": "Mentions Amp, Gemini CLI"
     },
     "capability_hits": {
-      "multi-agent-orchestration": 2,
+      "auto-failover": 1,
+      "multi-agent-orchestration": 4,
       "model-routing": 1,
-      "billing-metering": 1,
       "session-persistence": 1,
-      "memory-context": 1
+      "memory-context": 1,
+      "security-isolation": 1,
+      "self-hosted": 1,
+      "cross-agent-support": 2
     },
     "friction": {
       "level": "high",
@@ -103,7 +112,7 @@
       "note_en": "Involved setup. needs git clone (build from source), pnpm install/build; configure database dependency",
       "note_zh": "配置较重。需要 git clone (build from source)、pnpm install/build；需配置 database dependency"
     },
-    "doc_score": 67,
+    "doc_score": 72,
     "doc_signals": [
       "contains code blocks",
       "contains screenshots/diagrams",
@@ -115,10 +124,13 @@
       "mentions licensing",
       "links to dedicated docs",
       "reports benchmarks",
-      "explains architecture"
+      "explains architecture",
+      "long, detailed README"
     ],
-    "agents": [],
-    "summary_en": "Open-source TypeScript runtime (Apache-2.0) for persistent AI agents with batched hybrid memory, pooled local ONNX reranking, verified conversation history, and multi-agent teams.",
+    "agents": [
+      "Gemini CLI"
+    ],
+    "summary_en": "Open-source TypeScript runtime for AI agents, multi-agent teams, persistent personas, guardrails, and voice.",
     "summary_zh": "",
     "install_hint": "npm install @framers/agentos",
     "source": "raw:HEAD/README.md",
@@ -126,13 +138,10 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.476
+      "external_link_ratio": 1.33
     },
     "highlights": [
-      "Second-judge cross-grades & overhead: claude-sonnet-5-5 graded LongMemEval-S (N = 500) at 82.6% (gpt-6.3-astra) and 79.0% (gpt-6.2-sol), and counted 30/32 pushbacks on wrapped ElizaOS and 1…",
-      "Persistent companions, tutors & NPCs: gmi() and souledAgent() pair SOUL.md character files and HEXACO personality traits with hybrid BM25 + dense vector recall (30–31/32 zero-overlap reword…",
-      "Customer support, billing & operations copilots: PremiseContradictionGuardrail runs by default on cognitive-memory gmi() and souledAgent() sessions (and createPremiseGuard() wraps external…",
-      "Pooled local ONNX reranking: A multi-worker local MiniLM-L6 ONNX cross-encoder reranks candidates in-process with $0 external reranker API calls."
+      "Receipts & guides: December 2026 JSON Receipts · GMI vs."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -143,17 +152,81 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:51:00+00:00",
+  "fetched_at": "2027-01-02T11:32:19+00:00",
   "categories": [
-    "agent-runtime-desktop-ui",
-    "sessions"
+    "memory-sessions",
+    "model-routing-2",
+    "security"
   ],
-  "primary_category": "sessions",
+  "primary_category": "memory-sessions",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (8/8).",
+    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (8/8)。",
+    "superseded_by": "HKUDS/DeepTutor",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "framerslab/agentos",
+      "challenger": "hkuds/deeptutor",
+      "incumbent_name": "framerslab/agentos",
+      "challenger_name": "HKUDS/DeepTutor",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "auto-failover",
+        "cross-agent-support",
+        "memory-context",
+        "model-routing",
+        "multi-agent-orchestration",
+        "security-isolation",
+        "self-hosted",
+        "session-persistence"
+      ],
+      "star_ratio": 100.028,
+      "momentum_ratio": 348.0,
+      "setup_delta": -14,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (8/8)",
+        "100.03x the stars (70,320 vs 703)",
+        "348.00x the star velocity (139.2/day vs 0.4/day)",
+        "no harder to set up (61 vs 75 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "auto-failover",
+          "cross-agent-support",
+          "memory-context",
+          "model-routing",
+          "multi-agent-orchestration",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-account-switching",
+          "multi-agent-orchestration",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "team-collaboration"
+        ],
+        "incumbent_health": 51,
+        "challenger_health": 88,
+        "incumbent_setup_score": 75,
+        "challenger_setup_score": 61
+      }
+    }
   }
 }

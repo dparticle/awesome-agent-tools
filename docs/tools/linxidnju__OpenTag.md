@@ -21,10 +21,10 @@
 | License | NOASSERTION |
 | Language | JavaScript |
 | Created | 2026-06-27 |
-| Last push | 2026-07-10 (175 days ago) |
+| Last push | 2026-07-10 (176 days ago) |
 | Analyzed README | 7,017 chars from `raw:HEAD/README.md` |
 
-> ⚠️ **Superseded by [getpaseo/paseo](https://github.com/getpaseo/paseo)** — Superseded by getpaseo/paseo: covers 100% of capabilities (4/4).
+> ⚠️ **Superseded by [Minglink/dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5)** — Superseded by Minglink/dsh-infinite-gen-5: covers 100% of capabilities (4/4).
 
 ## What it solves
 

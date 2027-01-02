@@ -6,9 +6,9 @@
   "url": "https://github.com/maximhq/bifrost",
   "description": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS.",
   "homepage": "https://www.getmaxim.ai/bifrost",
-  "stars": 10793,
-  "forks": 1862,
-  "open_issues": 2033,
+  "stars": 10808,
+  "forks": 1866,
+  "open_issues": 2040,
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [
@@ -34,26 +34,26 @@
     "semantic-cache"
   ],
   "created_at": "2025-03-19T07:21:26Z",
-  "updated_at": "2027-01-01T12:38:55Z",
-  "pushed_at": "2026-12-31T18:00:15Z",
+  "updated_at": "2027-01-02T11:07:09Z",
+  "pushed_at": "2027-01-02T08:42:41Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "dev",
-  "age_days": 653,
+  "age_days": 654,
   "days_since_push": 0,
   "health_score": 63,
   "health_components": {
     "popularity": 80.7,
-    "momentum": 16.0,
+    "momentum": 15.0,
     "maintenance": 100.0,
     "documentation": 72.0,
     "accessibility": 43.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 96,
+    "stars_gained": 90,
     "days_span": 5,
-    "stars_per_day": 19.2,
+    "stars_per_day": 18.0,
     "lifetime_stars_per_day": 16.53,
     "basis": "history",
     "is_fast_riser": true
@@ -160,12 +160,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:24+00:00",
+  "fetched_at": "2027-01-02T11:31:35+00:00",
   "categories": [
-    "gateways-2",
+    "agent-runtime-desktop-ui",
+    "gateways",
     "model-routing-2"
   ],
-  "primary_category": "gateways-2",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "active",
     "note_en": "",

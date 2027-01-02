@@ -7,7 +7,7 @@
   "description": "Enterprise Distributed Automation Platform for massive concurrent workload execution. Unifies elastic cluster orchestration, multi-channel identity verification messaging, real-time ops telemetry, and multi-warehouse lifecycle control (CPA / Sub2API / Image2API) in one high-throughput control plane.",
   "homepage": "",
   "stars": 1398,
-  "forks": 431,
+  "forks": 432,
   "open_issues": 11,
   "language": "",
   "license": "NOASSERTION",
@@ -18,7 +18,7 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 284,
+  "age_days": 285,
   "days_since_push": 45,
   "health_score": 49,
   "health_components": {
@@ -33,7 +33,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 4.92,
+    "lifetime_stars_per_day": 4.91,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -131,9 +131,8 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:43+00:00",
+  "fetched_at": "2027-01-02T11:32:01+00:00",
   "categories": [
-    "agent-runtime-desktop-ui",
     "desktop-ui"
   ],
   "primary_category": "desktop-ui",

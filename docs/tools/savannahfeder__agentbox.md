@@ -21,7 +21,7 @@
 | License | GPL-3.0 |
 | Language | TypeScript |
 | Created | 2026-09-28 |
-| Last push | 2026-12-28 (3 days ago) |
+| Last push | 2026-12-28 (4 days ago) |
 | Analyzed README | 20,380 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [callstack/agent-device](https://github.com/callstack/agent-device)** — Superseded by callstack/agent-device: covers 100% of capabilities (8/8).

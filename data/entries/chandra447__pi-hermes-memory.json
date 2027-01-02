@@ -7,7 +7,7 @@
   "description": "Hermes-style persistent memory and learning loop for Pi coding agent",
   "homepage": "https://chandra447.github.io/pi-hermes-memory/",
   "stars": 567,
-  "forks": 155,
+  "forks": 154,
   "open_issues": 26,
   "language": "TypeScript",
   "license": "NOASSERTION",
@@ -25,20 +25,20 @@
   "is_fork": false,
   "default_branch": "main",
   "age_days": 253,
-  "days_since_push": 0,
+  "days_since_push": 1,
   "health_score": 50,
   "health_components": {
     "popularity": 55.1,
-    "momentum": 1.7,
+    "momentum": 1.3,
     "maintenance": 100.0,
     "documentation": 61.0,
     "accessibility": 34.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 10,
+    "stars_gained": 8,
     "days_span": 5,
-    "stars_per_day": 2.0,
+    "stars_per_day": 1.6,
     "lifetime_stars_per_day": 2.24,
     "basis": "history",
     "is_fast_riser": false
@@ -117,11 +117,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:51:05+00:00",
+  "fetched_at": "2027-01-02T11:32:25+00:00",
   "categories": [
-    "agent-runtime-desktop-ui"
+    "desktop-ui",
+    "memory-sessions"
   ],
-  "primary_category": "agent-runtime-desktop-ui",
+  "primary_category": "memory-sessions",
   "lifecycle": {
     "state": "active",
     "note_en": "",

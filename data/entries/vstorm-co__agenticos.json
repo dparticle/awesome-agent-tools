@@ -6,9 +6,9 @@
   "url": "https://github.com/vstorm-co/agenticos",
   "description": "Open-source, self-hosted AI agent platform for your company's AI teammates. Build, run and govern agents on your own servers and models: shared chat, RAG, skills, a real browser, 4,700+ MCP servers, budgets, approvals and an audit trail. An alternative to ChatGPT Enterprise and Grok Bot. Apache-2.0, built on Pydantic AI.",
   "homepage": "https://agenticos.co",
-  "stars": 1129,
-  "forks": 266,
-  "open_issues": 60,
+  "stars": 1134,
+  "forks": 274,
+  "open_issues": 78,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,27 +34,27 @@
     "self-hosted"
   ],
   "created_at": "2026-07-31T09:53:01Z",
-  "updated_at": "2027-01-01T02:11:09Z",
+  "updated_at": "2027-01-02T09:42:24Z",
   "pushed_at": "2027-01-01T07:40:57Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 154,
-  "days_since_push": 0,
+  "age_days": 155,
+  "days_since_push": 1,
   "health_score": 61,
   "health_components": {
     "popularity": 61.1,
-    "momentum": 4.7,
+    "momentum": 4.5,
     "maintenance": 100.0,
     "documentation": 68.0,
     "accessibility": 96.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 28,
+    "stars_gained": 27,
     "days_span": 5,
-    "stars_per_day": 5.6,
-    "lifetime_stars_per_day": 7.33,
+    "stars_per_day": 5.4,
+    "lifetime_stars_per_day": 7.32,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -177,8 +177,8 @@
     "highlights": [
       "Files, code and output: calculations in Python, a sandbox with files and a shell, a coding agent that hands work to Claude Code or Codex, charts, drawings (diagrams, calculators, 3D scenes)…",
       "HIPAA profile: deploy/profiles/hipaa/ and agenticos cmd doctor --profile hipaa check a running deployment against the §164.312 technical safeguards.",
-      "Through your cloud contract: Azure OpenAI, AWS Bedrock and Google Vertex AI.",
-      "Sandboxes: the API holds no Docker socket; containers get no network unless needed, with CPU, process and time limits; gVisor optional."
+      "Sandboxes: the API holds no Docker socket; containers get no network unless needed, with CPU, process and time limits; gVisor optional.",
+      "Through your cloud contract: Azure OpenAI, AWS Bedrock and Google Vertex AI."
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -189,11 +189,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:50+00:00",
+  "fetched_at": "2027-01-02T11:32:08+00:00",
   "categories": [
-    "agent-runtime-desktop-ui",
+    "desktop-ui",
     "gateways",
-    "model-routing"
+    "security"
   ],
   "primary_category": "gateways",
   "lifecycle": {

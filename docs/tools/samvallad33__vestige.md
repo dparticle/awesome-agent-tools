@@ -13,16 +13,18 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 667 |
-| Star velocity | 2.0/day (lifetime basis, 341d span) |
+| Star velocity | 1.9/day (lifetime basis, 342d span) |
 | Health score | 53/100 |
 | Documentation | 49/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | AGPL-3.0 |
 | Language | Rust |
 | Created | 2026-01-25 |
-| Last push | 2027-01-01 (0 days ago) |
+| Last push | 2027-01-01 (1 days ago) |
 | Analyzed README | 10,883 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [Minglink/dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5)** — Superseded by Minglink/dsh-infinite-gen-5: covers 100% of capabilities (4/4).
 
 ## What it solves
 

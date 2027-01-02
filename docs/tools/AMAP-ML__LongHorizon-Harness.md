@@ -21,7 +21,7 @@
 | License | MIT |
 | Language | Python |
 | Created | 2026-08-04 |
-| Last push | 2026-12-01 (31 days ago) |
+| Last push | 2026-12-01 (32 days ago) |
 | Analyzed README | 33,650 chars from `raw:HEAD/README.md` |
 
 ## What it solves

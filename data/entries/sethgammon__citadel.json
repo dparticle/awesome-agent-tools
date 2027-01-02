@@ -8,7 +8,7 @@
   "homepage": "https://sethgammon.github.io/Citadel/",
   "stars": 947,
   "forks": 86,
-  "open_issues": 1,
+  "open_issues": 0,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -23,11 +23,11 @@
   ],
   "created_at": "2026-03-20T05:42:54Z",
   "updated_at": "2026-12-28T02:40:12Z",
-  "pushed_at": "2026-12-31T18:03:38Z",
+  "pushed_at": "2027-01-01T23:27:34Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 287,
+  "age_days": 288,
   "days_since_push": 0,
   "health_score": 54,
   "health_components": {
@@ -42,7 +42,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 3.3,
+    "lifetime_stars_per_day": 3.29,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -124,11 +124,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:54+00:00",
+  "fetched_at": "2027-01-02T11:32:13+00:00",
   "categories": [
-    "isolation-parallelism"
+    "isolation"
   ],
-  "primary_category": "isolation-parallelism",
+  "primary_category": "isolation",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by pedrohcgs/claude-code-my-workflow: covers 100% of capabilities (4/4).",
@@ -150,14 +150,14 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 1.933,
-      "momentum_ratio": 60.0,
+      "star_ratio": 1.936,
+      "momentum_ratio": 52.0,
       "setup_delta": -22,
       "dominance": 0.9,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "1.93x the stars (1,831 vs 947)",
-        "60.00x the star velocity (3.0/day vs 0.0/day)",
+        "1.94x the stars (1,833 vs 947)",
+        "52.00x the star velocity (2.6/day vs 0.0/day)",
         "no harder to set up (8 vs 30 friction)"
       ],
       "reasons_zh": [],

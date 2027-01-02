@@ -4,11 +4,11 @@
   "name": "Free-LLM",
   "owner": "nejib1",
   "url": "https://github.com/nejib1/Free-LLM",
-  "description": "97 free LLM API providers & 590+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill.",
+  "description": "98 free LLM API providers & 610+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill.",
   "homepage": "https://free-llm.com",
-  "stars": 1528,
+  "stars": 1537,
   "forks": 224,
-  "open_issues": 0,
+  "open_issues": 1,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,33 +34,33 @@
     "qwen"
   ],
   "created_at": "2026-02-13T14:11:27Z",
-  "updated_at": "2027-01-01T12:41:30Z",
-  "pushed_at": "2027-01-01T04:30:03Z",
+  "updated_at": "2027-01-02T10:55:12Z",
+  "pushed_at": "2027-01-02T03:00:06Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 321,
+  "age_days": 322,
   "days_since_push": 0,
   "health_score": 61,
   "health_components": {
     "popularity": 63.7,
-    "momentum": 9.5,
+    "momentum": 8.7,
     "maintenance": 100.0,
     "documentation": 80.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 57,
+    "stars_gained": 52,
     "days_span": 5,
-    "stars_per_day": 11.4,
-    "lifetime_stars_per_day": 4.76,
+    "stars_per_day": 10.4,
+    "lifetime_stars_per_day": 4.77,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "nejib1/Free-LLM",
-    "readme_chars": 99589,
+    "readme_chars": 100339,
     "capabilities": [
       "multi-account-switching",
       "quota-management",
@@ -170,13 +170,13 @@
       "is_list": false,
       "score": 1,
       "signals": [],
-      "external_link_ratio": 4.498
+      "external_link_ratio": 4.495
     },
     "highlights": [
-      "2026-12-31 ➖ SuperToken — no longer free: MiniMax M2.7 (shared key), GLM 5.3 Flash (shared key), DeepSeek V4 Flash 0731 (shared key) +6 more",
-      "2027-01-01 🆕 TokenRouter — new free provider",
       "2027-01-01 🆕 UncensoredAI — new free provider",
-      "2026-12-31 🆕 Reflection AI — new free provider"
+      "2027-01-01 🆕 TokenRouter — new free provider",
+      "2026-12-31 🆕 Reflection AI — new free provider",
+      "2026-12-31 ⛔ Inferaft — free tier ended"
     ],
     "summary_zh_native": "🌐 English · 简体中文 · 繁體中文 · 日本語 · 한국어",
     "highlights_zh": [
@@ -192,10 +192,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:40+00:00",
+  "fetched_at": "2027-01-02T11:31:56+00:00",
   "categories": [
+    "agent-runtime-desktop-ui",
     "billing",
-    "model-routing",
     "model-routing-2"
   ],
   "primary_category": "billing",

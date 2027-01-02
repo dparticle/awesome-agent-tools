@@ -6,7 +6,7 @@
   "url": "https://github.com/breferrari/obsidian-mind",
   "description": "A self-organizing Obsidian vault that gives AI coding agents persistent memory.",
   "homepage": "",
-  "stars": 5644,
+  "stars": 5647,
   "forks": 624,
   "open_issues": 26,
   "language": "TypeScript",
@@ -24,27 +24,27 @@
     "template"
   ],
   "created_at": "2026-02-28T21:41:41Z",
-  "updated_at": "2027-01-01T02:36:13Z",
+  "updated_at": "2027-01-01T19:20:41Z",
   "pushed_at": "2026-12-22T14:31:29Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 306,
-  "days_since_push": 9,
+  "age_days": 307,
+  "days_since_push": 10,
   "health_score": 58,
   "health_components": {
     "popularity": 75.0,
-    "momentum": 1.5,
+    "momentum": 1.8,
     "maintenance": 92.0,
     "documentation": 81.0,
     "accessibility": 42.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 9,
+    "stars_gained": 11,
     "days_span": 5,
-    "stars_per_day": 1.8,
-    "lifetime_stars_per_day": 18.44,
+    "stars_per_day": 2.2,
+    "lifetime_stars_per_day": 18.39,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -162,75 +162,18 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:29+00:00",
+  "fetched_at": "2027-01-02T11:31:42+00:00",
   "categories": [
-    "agent-runtime-desktop-ui",
     "desktop-ui",
+    "memory-sessions",
     "model-routing-2"
   ],
-  "primary_category": "agent-runtime-desktop-ui",
+  "primary_category": "desktop-ui",
   "lifecycle": {
-    "state": "superseded",
-    "note_en": "Superseded by DeusData/codebase-memory-mcp: covers 100% of capabilities (7/7).",
-    "note_zh": "已被 DeusData/codebase-memory-mcp 取代：covers 100% of capabilities (7/7)。",
-    "superseded_by": "DeusData/codebase-memory-mcp",
-    "challenger": "",
-    "supersede": {
-      "incumbent": "breferrari/obsidian-mind",
-      "challenger": "deusdata/codebase-memory-mcp",
-      "incumbent_name": "breferrari/obsidian-mind",
-      "challenger_name": "DeusData/codebase-memory-mcp",
-      "kind": "supersede",
-      "source": "auto",
-      "confidence": "medium",
-      "coverage": 1.0,
-      "covered": [
-        "agent-runtime",
-        "auto-failover",
-        "cross-agent-support",
-        "mcp-support",
-        "memory-context",
-        "multi-agent-orchestration",
-        "skills-plugins"
-      ],
-      "star_ratio": 8.953,
-      "momentum_ratio": 14.333,
-      "setup_delta": 6,
-      "dominance": 0.97,
-      "reasons": [
-        "covers 100% of capabilities (7/7)",
-        "8.95x the stars (50,533 vs 5,644)",
-        "14.33x the star velocity (25.8/day vs 1.8/day)",
-        "slightly heavier setup (+6 friction, within tolerance)"
-      ],
-      "reasons_zh": [],
-      "evidence": {
-        "incumbent_capabilities": [
-          "agent-runtime",
-          "auto-failover",
-          "cross-agent-support",
-          "mcp-support",
-          "memory-context",
-          "multi-agent-orchestration",
-          "skills-plugins"
-        ],
-        "challenger_capabilities": [
-          "agent-runtime",
-          "auto-failover",
-          "cross-agent-support",
-          "mcp-support",
-          "memory-context",
-          "multi-account-switching",
-          "multi-agent-orchestration",
-          "self-hosted",
-          "skills-plugins",
-          "worktree-isolation"
-        ],
-        "incumbent_health": 58,
-        "challenger_health": 68,
-        "incumbent_setup_score": 58,
-        "challenger_setup_score": 64
-      }
-    }
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
   }
 }

@@ -36,8 +36,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 150,
-  "days_since_push": 31,
+  "age_days": 151,
+  "days_since_push": 32,
   "health_score": 54,
   "health_components": {
     "popularity": 65.8,
@@ -51,7 +51,7 @@
     "stars_gained": 0,
     "days_span": 5,
     "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 12.96,
+    "lifetime_stars_per_day": 12.87,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -161,13 +161,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:38+00:00",
+  "fetched_at": "2027-01-02T11:31:53+00:00",
   "categories": [
+    "agent-runtime-desktop-ui",
     "gateways",
-    "gateways-2",
     "model-routing-2"
   ],
-  "primary_category": "gateways-2",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "active",
     "note_en": "",

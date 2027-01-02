@@ -6,7 +6,7 @@
   "url": "https://github.com/marcusquinn/aidevops",
   "description": "Vibe-Coding is easy. DevOps is hard. OpenCode & Git token-efficient AI agent automation for your app, business, and personal development. Opinionated tools, services, CLI & API stack for speed, security, and 24/7 results. Open-source first. SOTA everything. The best AI harness for GitHub & teamwork.",
   "homepage": "https://www.aidevops.sh",
-  "stars": 493,
+  "stars": 494,
   "forks": 86,
   "open_issues": 5,
   "language": "Shell",
@@ -33,12 +33,12 @@
     "opencode-plugin"
   ],
   "created_at": "2025-11-09T05:15:11Z",
-  "updated_at": "2026-12-30T23:20:53Z",
-  "pushed_at": "2027-01-01T07:57:56Z",
+  "updated_at": "2027-01-02T10:01:21Z",
+  "pushed_at": "2027-01-02T08:03:16Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 418,
+  "age_days": 419,
   "days_since_push": 0,
   "health_score": 54,
   "health_components": {
@@ -186,11 +186,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:51:11+00:00",
+  "fetched_at": "2027-01-02T11:32:31+00:00",
   "categories": [
-    "agent-runtime-desktop-ui",
+    "billing",
     "billing-2",
-    "isolation-parallelism"
+    "isolation"
   ],
   "primary_category": "billing-2",
   "lifecycle": {

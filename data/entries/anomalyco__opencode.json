@@ -6,19 +6,19 @@
   "url": "https://github.com/anomalyco/opencode",
   "description": "The open source coding agent.",
   "homepage": "https://opencode.ai",
-  "stars": 238493,
-  "forks": 33113,
-  "open_issues": 3813,
+  "stars": 238838,
+  "forks": 33172,
+  "open_issues": 3876,
   "language": "Rust",
   "license": "MIT",
   "topics": [],
   "created_at": "2025-04-30T20:08:00Z",
-  "updated_at": "2027-01-01T12:49:06Z",
-  "pushed_at": "2027-01-01T12:45:23Z",
+  "updated_at": "2027-01-02T11:24:49Z",
+  "pushed_at": "2027-01-02T11:22:49Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "dev",
-  "age_days": 610,
+  "age_days": 611,
   "days_since_push": 0,
   "health_score": 90,
   "health_components": {
@@ -30,10 +30,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1755,
+    "stars_gained": 1734,
     "days_span": 5,
-    "stars_per_day": 351.0,
-    "lifetime_stars_per_day": 390.97,
+    "stars_per_day": 346.8,
+    "lifetime_stars_per_day": 390.9,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -110,11 +110,12 @@
     "seed_reason": "Open-source terminal agent with broad provider support.",
     "metadata_source": "api"
   },
-  "fetched_at": "2027-01-01T12:49:44+00:00",
+  "fetched_at": "2027-01-02T11:30:47+00:00",
   "categories": [
-    "model-routing"
+    "agent-runtime-desktop-ui",
+    "desktop-ui"
   ],
-  "primary_category": "model-routing",
+  "primary_category": "agent-runtime-desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

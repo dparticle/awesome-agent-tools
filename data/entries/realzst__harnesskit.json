@@ -6,8 +6,8 @@
   "url": "https://github.com/RealZST/HarnessKit",
   "description": "More than a skill manager — manage skills, MCP servers, plugins, hooks, CLIs, configs, memory & rules across every AI coding agent. 🌟 Star if you like it!",
   "homepage": "https://harness-kit.dev/",
-  "stars": 535,
-  "forks": 62,
+  "stars": 536,
+  "forks": 61,
   "open_issues": 9,
   "language": "Rust",
   "license": "Apache-2.0",
@@ -22,13 +22,13 @@
     "skill-manager"
   ],
   "created_at": "2026-03-27T15:37:08Z",
-  "updated_at": "2027-01-01T02:19:12Z",
+  "updated_at": "2027-01-02T10:53:32Z",
   "pushed_at": "2026-12-29T08:55:40Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 279,
-  "days_since_push": 3,
+  "age_days": 280,
+  "days_since_push": 4,
   "health_score": 56,
   "health_components": {
     "popularity": 54.6,
@@ -42,7 +42,7 @@
     "stars_gained": 4,
     "days_span": 5,
     "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 1.92,
+    "lifetime_stars_per_day": 1.91,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -155,11 +155,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:51:08+00:00",
+  "fetched_at": "2027-01-02T11:32:27+00:00",
   "categories": [
-    "model-routing"
+    "agent-runtime-desktop-ui",
+    "desktop-ui"
   ],
-  "primary_category": "model-routing",
+  "primary_category": "agent-runtime-desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

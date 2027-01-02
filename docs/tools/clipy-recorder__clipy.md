@@ -13,16 +13,16 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 6,671 |
-| Star velocity | 132.2/day (history basis, 5d span) |
-| Health score | 84/100 |
+| Star velocity | 97.0/day (history basis, 5d span) |
+| Health score | 79/100 |
 | Documentation | 65/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | Rust |
 | Created | 2026-11-22 |
-| Last push | 2027-01-01 (0 days ago) |
-| Analyzed README | 38,815 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-02 (0 days ago) |
+| Analyzed README | 38,923 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -34,11 +34,11 @@
 
 ### Model / provider routing
 
-> he Gemini CLI extension with the same /watch command, generated from the Claude watch skill.
+> ugins/gemini-watch The Gemini CLI extension with a /watch command that runs the Clipy CLI.
 
 ### API gateway / proxy
 
-> he Gemini CLI extension with the same /watch command, generated from the Claude watch skill.
+> ugins/gemini-watch The Gemini CLI extension with a /watch command that runs the Clipy CLI.
 
 ### Billing & metering
 
@@ -50,7 +50,7 @@
 
 ### MCP support
 
-> dex, or only the Clipy skill with --skill-only.
+> ly the Clipy skill with --skill-only.
 
 ### Self-hostable
 
@@ -100,7 +100,7 @@ Score **65/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 76.5 |
-| momentum | 100.0 |
+| momentum | 80.8 |
 | maintenance | 100.0 |
 | documentation | 65.0 |
 | accessibility | 65.0 |

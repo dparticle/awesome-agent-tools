@@ -6,9 +6,9 @@
   "url": "https://github.com/rohitg00/agentmemory",
   "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
   "homepage": "https://www.agent-memory.dev",
-  "stars": 31229,
-  "forks": 2809,
-  "open_issues": 277,
+  "stars": 31242,
+  "forks": 2810,
+  "open_issues": 285,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -33,27 +33,27 @@
     "rex-plugin"
   ],
   "created_at": "2026-02-25T07:32:52Z",
-  "updated_at": "2027-01-01T12:09:46Z",
-  "pushed_at": "2027-01-01T12:11:23Z",
+  "updated_at": "2027-01-02T09:54:46Z",
+  "pushed_at": "2027-01-02T11:08:16Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 310,
+  "age_days": 311,
   "days_since_push": 0,
   "health_score": 66,
   "health_components": {
     "popularity": 89.9,
-    "momentum": 14.5,
+    "momentum": 13.8,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 49.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 87,
+    "stars_gained": 83,
     "days_span": 5,
-    "stars_per_day": 17.4,
-    "lifetime_stars_per_day": 100.74,
+    "stars_per_day": 16.6,
+    "lifetime_stars_per_day": 100.46,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -165,18 +165,81 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:21+00:00",
+  "fetched_at": "2027-01-02T11:31:32+00:00",
   "categories": [
-    "agent-runtime-desktop-ui",
-    "gateways",
-    "sessions"
+    "desktop-ui",
+    "memory-sessions",
+    "security"
   ],
-  "primary_category": "sessions",
+  "primary_category": "memory-sessions",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by HKUDS/DeepTutor: covers 100% of capabilities (8/8).",
+    "note_zh": "已被 HKUDS/DeepTutor 取代：covers 100% of capabilities (8/8)。",
+    "superseded_by": "HKUDS/DeepTutor",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "rohitg00/agentmemory",
+      "challenger": "hkuds/deeptutor",
+      "incumbent_name": "rohitg00/agentmemory",
+      "challenger_name": "HKUDS/DeepTutor",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "mcp-support",
+        "memory-context",
+        "security-isolation",
+        "self-hosted",
+        "session-persistence",
+        "skills-plugins"
+      ],
+      "star_ratio": 2.251,
+      "momentum_ratio": 8.386,
+      "setup_delta": 10,
+      "dominance": 0.885,
+      "reasons": [
+        "covers 100% of capabilities (8/8)",
+        "2.25x the stars (70,320 vs 31,242)",
+        "8.39x the star velocity (139.2/day vs 16.6/day)",
+        "slightly heavier setup (+10 friction, within tolerance)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "mcp-support",
+          "memory-context",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "auto-failover",
+          "billing-metering",
+          "cross-agent-support",
+          "mcp-support",
+          "memory-context",
+          "model-routing",
+          "multi-account-switching",
+          "multi-agent-orchestration",
+          "security-isolation",
+          "self-hosted",
+          "session-persistence",
+          "skills-plugins",
+          "team-collaboration"
+        ],
+        "incumbent_health": 66,
+        "challenger_health": 88,
+        "incumbent_setup_score": 51,
+        "challenger_setup_score": 61
+      }
+    }
   }
 }

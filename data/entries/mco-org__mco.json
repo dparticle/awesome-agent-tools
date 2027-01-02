@@ -37,8 +37,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 309,
-  "days_since_push": 55,
+  "age_days": 310,
+  "days_since_push": 56,
   "health_score": 52,
   "health_components": {
     "popularity": 55.3,
@@ -134,7 +134,7 @@
       "MCO 不创建或管理 worktree。用户显式选择并行写入时，应通过不重叠的 --target-paths 划分范围，并提前提示编辑冲突风险。",
       "--allow-paths 只校验 MCO 请求的作用域，不是操作系统级沙箱。",
       "ACP terminal 属于可信 Agent 能力；不可信 Agent 或提示词应在隔离环境中运行。",
-      "实际沙箱强度取决于底层 Provider CLI。"
+      "Hermes oneshot 会绕过审批，因此必须显式使用 --execution-mode yolo。"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -143,11 +143,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:51:05+00:00",
+  "fetched_at": "2027-01-02T11:32:24+00:00",
   "categories": [
-    "model-routing"
+    "agent-runtime",
+    "desktop-ui"
   ],
-  "primary_category": "model-routing",
+  "primary_category": "agent-runtime",
   "lifecycle": {
     "state": "active",
     "note_en": "",

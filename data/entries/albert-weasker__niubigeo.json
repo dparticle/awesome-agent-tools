@@ -6,9 +6,9 @@
   "url": "https://github.com/Albert-Weasker/niubigeo",
   "description": "Open-source GEO monitoring tool & AI visibility platform (CLI, SDK, GitHub Action, MCP & Cloud) — audit ChatGPT, Perplexity, Claude, Gemini & DeepSeek rankings, citation gaps & B2B leads.",
   "homepage": "https://niubigeo.ai",
-  "stars": 11667,
-  "forks": 830,
-  "open_issues": 63,
+  "stars": 11692,
+  "forks": 829,
+  "open_issues": 64,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,28 +34,28 @@
     "perplexity"
   ],
   "created_at": "2026-09-03T15:55:54Z",
-  "updated_at": "2027-01-01T11:57:30Z",
+  "updated_at": "2027-01-02T06:27:25Z",
   "pushed_at": "2027-01-01T02:20:53Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 119,
-  "days_since_push": 0,
-  "health_score": 80,
+  "age_days": 120,
+  "days_since_push": 1,
+  "health_score": 69,
   "health_components": {
-    "popularity": 81.3,
-    "momentum": 81.7,
+    "popularity": 81.4,
+    "momentum": 37.3,
     "maintenance": 100.0,
     "documentation": 65.0,
     "accessibility": 57.0
   },
-  "tier": "flagship",
+  "tier": "recommended",
   "momentum": {
-    "stars_gained": 11667,
-    "days_span": 119,
-    "stars_per_day": 98.04,
-    "lifetime_stars_per_day": 98.04,
-    "basis": "lifetime",
+    "stars_gained": 224,
+    "days_span": 5,
+    "stars_per_day": 44.8,
+    "lifetime_stars_per_day": 97.43,
+    "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
@@ -161,10 +161,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:49:55+00:00",
+  "fetched_at": "2027-01-02T11:31:00+00:00",
   "categories": [
     "gateways",
-    "model-routing"
+    "parallelism"
   ],
   "primary_category": "gateways",
   "lifecycle": {

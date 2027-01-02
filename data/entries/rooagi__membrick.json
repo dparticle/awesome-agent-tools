@@ -39,21 +39,21 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 270,
-  "days_since_push": 1,
+  "age_days": 271,
+  "days_since_push": 2,
   "health_score": 53,
   "health_components": {
     "popularity": 55.6,
-    "momentum": 0.7,
+    "momentum": 0.5,
     "maintenance": 100.0,
     "documentation": 55.0,
     "accessibility": 69.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 4,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 0.8,
+    "stars_per_day": 0.6,
     "lifetime_stars_per_day": 2.23,
     "basis": "history",
     "is_fast_riser": false
@@ -145,22 +145,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:51:03+00:00",
+  "fetched_at": "2027-01-02T11:32:23+00:00",
   "categories": [
-    "agent-runtime-desktop-ui"
+    "memory-sessions"
   ],
-  "primary_category": "agent-runtime-desktop-ui",
+  "primary_category": "memory-sessions",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by huytieu/COG-second-brain: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 huytieu/COG-second-brain 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "huytieu/COG-second-brain",
+    "note_en": "Superseded by Gentleman-Programming/engram: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 Gentleman-Programming/engram 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "Gentleman-Programming/engram",
     "challenger": "",
     "supersede": {
       "incumbent": "rooagi/membrick",
-      "challenger": "huytieu/cog-second-brain",
+      "challenger": "gentleman-programming/engram",
       "incumbent_name": "RooAGI/Membrick",
-      "challenger_name": "huytieu/COG-second-brain",
+      "challenger_name": "Gentleman-Programming/engram",
       "kind": "supersede",
       "source": "auto",
       "confidence": "medium",
@@ -171,15 +171,15 @@
         "mcp-support",
         "memory-context"
       ],
-      "star_ratio": 2.711,
-      "momentum_ratio": 3.0,
-      "setup_delta": 12,
-      "dominance": 0.854,
+      "star_ratio": 14.589,
+      "momentum_ratio": 28.667,
+      "setup_delta": 3,
+      "dominance": 0.985,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "2.71x the stars (1,635 vs 603)",
-        "3.00x the star velocity (2.4/day vs 0.8/day)",
-        "slightly heavier setup (+12 friction, within tolerance)"
+        "14.59x the stars (8,797 vs 603)",
+        "28.67x the star velocity (17.2/day vs 0.6/day)",
+        "slightly heavier setup (+3 friction, within tolerance)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -192,18 +192,14 @@
         "challenger_capabilities": [
           "agent-runtime",
           "cross-agent-support",
-          "gui-desktop",
           "mcp-support",
           "memory-context",
-          "model-routing",
-          "multi-agent-orchestration",
-          "skills-plugins",
-          "team-collaboration"
+          "session-persistence"
         ],
         "incumbent_health": 53,
-        "challenger_health": 57,
+        "challenger_health": 64,
         "incumbent_setup_score": 31,
-        "challenger_setup_score": 43
+        "challenger_setup_score": 34
       }
     }
   }

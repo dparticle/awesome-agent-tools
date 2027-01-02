@@ -6,8 +6,8 @@
   "url": "https://github.com/jiweiyeah/Skills-Manager",
   "description": "Free, open-source desktop manager for AI Agent Skills. Write a skill once, sync it to 32 AI coding tools (Claude Code, Codex, Cursor, Gemini CLI, and more) via symlinks. Local-first, MIT licensed. macOS, Windows, Linux.",
   "homepage": "https://skillsmanager.freeourdays.com/?ref=gh",
-  "stars": 1082,
-  "forks": 65,
+  "stars": 1083,
+  "forks": 64,
   "open_issues": 36,
   "language": "TypeScript",
   "license": "MIT",
@@ -27,13 +27,13 @@
     "tauri-v2"
   ],
   "created_at": "2026-02-06T05:25:20Z",
-  "updated_at": "2026-12-28T05:54:57Z",
+  "updated_at": "2027-01-01T21:43:57Z",
   "pushed_at": "2026-09-10T16:28:40Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 329,
-  "days_since_push": 112,
+  "age_days": 330,
+  "days_since_push": 113,
   "health_score": 51,
   "health_components": {
     "popularity": 60.7,
@@ -47,7 +47,7 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 3.29,
+    "lifetime_stars_per_day": 3.28,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -144,7 +144,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:51+00:00",
+  "fetched_at": "2027-01-02T11:32:09+00:00",
   "categories": [
     "desktop-ui"
   ],

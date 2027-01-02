@@ -6,9 +6,9 @@
   "url": "https://github.com/duriantaco/skylos",
   "description": "Free, open-source (Apache-2.0) CLI and PR gate that checks what AI coding agents changed before merge: deleted or skipped tests, packages that don't exist, security bugs, secrets, vulnerable dependencies, quality regressions and dead code. Runs locally, no account. Depth varies by language and check: see the docs.",
   "homepage": "https://skylos.dev/",
-  "stars": 1120,
-  "forks": 95,
-  "open_issues": 3,
+  "stars": 1128,
+  "forks": 97,
+  "open_issues": 1,
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [
@@ -34,27 +34,27 @@
     "typescript"
   ],
   "created_at": "2025-04-28T14:41:35Z",
-  "updated_at": "2027-01-01T10:31:34Z",
-  "pushed_at": "2027-01-01T12:40:30Z",
+  "updated_at": "2027-01-02T10:33:26Z",
+  "pushed_at": "2027-01-02T10:37:56Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 612,
+  "age_days": 613,
   "days_since_push": 0,
-  "health_score": 62,
+  "health_score": 63,
   "health_components": {
     "popularity": 61.0,
-    "momentum": 24.3,
+    "momentum": 25.2,
     "maintenance": 100.0,
     "documentation": 84.0,
     "accessibility": 51.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 146,
+    "stars_gained": 151,
     "days_span": 5,
-    "stars_per_day": 29.2,
-    "lifetime_stars_per_day": 1.83,
+    "stars_per_day": 30.2,
+    "lifetime_stars_per_day": 1.84,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -165,11 +165,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:51+00:00",
+  "fetched_at": "2027-01-02T11:32:09+00:00",
   "categories": [
-    "billing-2",
-    "gateways",
-    "model-routing"
+    "agent-runtime-desktop-ui",
+    "analytics",
+    "billing-2"
   ],
   "primary_category": "billing-2",
   "lifecycle": {

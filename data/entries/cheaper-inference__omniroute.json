@@ -6,9 +6,9 @@
   "url": "https://github.com/cheaper-inference/OmniRoute",
   "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
   "homepage": "https://omniroute.online",
-  "stars": 98602,
-  "forks": 15837,
-  "open_issues": 432,
+  "stars": 99031,
+  "forks": 15908,
+  "open_issues": 399,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,8 +34,8 @@
     "token-saver"
   ],
   "created_at": "2026-02-13T12:38:31Z",
-  "updated_at": "2027-01-01T12:47:03Z",
-  "pushed_at": "2027-01-01T12:28:05Z",
+  "updated_at": "2027-01-02T11:27:44Z",
+  "pushed_at": "2027-01-02T11:27:07Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "release/v3.8.58",
@@ -51,16 +51,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1762,
+    "stars_gained": 1854,
     "days_span": 5,
-    "stars_per_day": 352.4,
-    "lifetime_stars_per_day": 306.22,
+    "stars_per_day": 370.8,
+    "lifetime_stars_per_day": 307.55,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "cheaper-inference/OmniRoute",
-    "readme_chars": 227747,
+    "readme_chars": 229614,
     "capabilities": [
       "quota-management",
       "auto-failover",
@@ -77,6 +77,7 @@
       "mcp-support",
       "security-isolation",
       "self-hosted",
+      "team-collaboration",
       "gui-desktop",
       "notifications",
       "cross-agent-support"
@@ -86,7 +87,7 @@
       "auto-failover": "de Code, Cline, Continue, Cursor, Aider, OpenCode and more",
       "mobile-access": "ed runtime.** A best-effort compatibility path lets bun install -g omniroute start on bun:sqlite, without the same support guarantee.",
       "multi-agent-orchestration": "overy filters, per-key model pinning, the Nadir router and the LLMLingua compression sidecar.",
-      "worktree-isolation": "th The smallest reliable development loop for a PR docs/ops/CONTRIBUTIONGOLDENPATH.md",
+      "worktree-isolation": "te GitHub repository or rclone remote and restores it on another machine.",
       "model-routing": "ns also need a signed-in Copilot plan.",
       "api-gateway": "ps with an invite code get $50 more (checked 2026-11-28; free server, expect higher latency — best for testing, not production).",
       "billing-metering": "ded and reported docs/guides/COSTTRACKING.md",
@@ -97,8 +98,9 @@
       "mcp-support": "VS Code's chat-provider API for the models to appear.",
       "security-isolation": "m-interceptor 83 MITM interception/analysis of coding-assistant ↔ LLM traffic informed early Traffic Inspector requirements.",
       "self-hosted": "uest docs/getting-started/AUTO-COMBO-GUIDE.md",
+      "team-collaboration": "e Radar page →** · **How Radar works →**",
       "gui-desktop": "made units in contrib/podman",
-      "notifications": "models.** Text-to-speech adds Azure AI Speech, Vercel AI Gateway and local Ollama.",
+      "notifications": "anage or admin (all tools), or with mcp:connect plus the scopes of the tools you need.",
       "cross-agent-support": "Mentions Aider, Amp, Claude Code, Cline"
     },
     "capability_hits": {
@@ -106,19 +108,20 @@
       "auto-failover": 1,
       "mobile-access": 3,
       "multi-agent-orchestration": 1,
-      "worktree-isolation": 1,
+      "worktree-isolation": 3,
       "model-routing": 3,
       "api-gateway": 2,
       "billing-metering": 1,
       "usage-analytics": 1,
       "memory-context": 2,
       "skills-plugins": 1,
-      "agent-runtime": 3,
+      "agent-runtime": 4,
       "mcp-support": 24,
       "security-isolation": 1,
       "self-hosted": 1,
+      "team-collaboration": 1,
       "gui-desktop": 5,
-      "notifications": 4,
+      "notifications": 2,
       "cross-agent-support": 15
     },
     "friction": {
@@ -204,13 +207,13 @@
         "self-describes as a curated list",
         "self-describes as a maintained list"
       ],
-      "external_link_ratio": 0.435
+      "external_link_ratio": 0.462
     },
     "highlights": [
-      "Claude 5.6 models. Claude Opus 5.6 and Claude Sonnet 5.6 are available on Anthropic, Claude Code, Amazon Bedrock and Vertex AI. The default models stay the same. PR #23794",
       "MCP over HTTP starts disabled. Turn it on with omniroute mcp enable --transport streamable-http or from the dashboard's Endpoints page. One HTTP transport is active at a time: streamable-ht…",
-      "Persistent reasoning. Opt in to Persistent mode on /v1/responses for the Codex app-server and OpenAI API-key connections, so one request can keep reasoning for up to 24 hours. Use streaming…",
-      "Speech and local models. Text-to-speech adds Azure AI Speech, Vercel AI Gateway and local Ollama. Jan, KoboldCpp, GPT4All, SGLang and TabbyAPI join as local chat runtimes. PR #18786 · PR #2…"
+      "API key pages. Each API key has its own page with usage, limits and shared account quota, and you can edit the limits there. The daily chart in Analytics can also show cost by key. PR #1486…",
+      "Claude Code worktrees. omniroute fork opens your project in a separate Git worktree with the changes you choose, then launches Claude Code there. You see a preview and confirm before each s…",
+      "Voice, images and video. New voice providers include Speechify, Rime and Google Cloud. You can also create images with MiniMax H3 Image and video with Gemini Omni. PR #24580 · PR #25061 · P…"
     ],
     "summary_zh_native": "",
     "highlights_zh": [],
@@ -221,13 +224,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:13+00:00",
+  "fetched_at": "2027-01-02T11:31:22+00:00",
   "categories": [
     "agent-runtime-desktop-ui",
-    "mobile",
-    "model-routing-2"
+    "analytics",
+    "gateways"
   ],
-  "primary_category": "mobile",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "active",
     "note_en": "",

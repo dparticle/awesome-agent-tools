@@ -6,9 +6,9 @@
   "url": "https://github.com/CopilotKit/OpenBot",
   "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
   "homepage": "https://open.bot",
-  "stars": 17212,
-  "forks": 2211,
-  "open_issues": 509,
+  "stars": 17249,
+  "forks": 2216,
+  "open_issues": 515,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -21,27 +21,27 @@
     "mcp"
   ],
   "created_at": "2026-08-17T00:44:59Z",
-  "updated_at": "2027-01-01T12:42:02Z",
-  "pushed_at": "2027-01-01T12:48:37Z",
+  "updated_at": "2027-01-02T11:29:47Z",
+  "pushed_at": "2027-01-02T11:29:10Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 137,
+  "age_days": 138,
   "days_since_push": 0,
-  "health_score": 73,
+  "health_score": 72,
   "health_components": {
     "popularity": 84.7,
-    "momentum": 52.7,
+    "momentum": 52.5,
     "maintenance": 100.0,
     "documentation": 74.0,
     "accessibility": 36.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 316,
+    "stars_gained": 315,
     "days_span": 5,
-    "stars_per_day": 63.2,
-    "lifetime_stars_per_day": 125.64,
+    "stars_per_day": 63.0,
+    "lifetime_stars_per_day": 124.99,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -164,10 +164,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:49:52+00:00",
+  "fetched_at": "2027-01-02T11:30:55+00:00",
   "categories": [
     "gateways",
-    "model-routing",
+    "memory-sessions",
     "model-routing-2"
   ],
   "primary_category": "gateways",
@@ -198,14 +198,14 @@
         "session-persistence",
         "worktree-isolation"
       ],
-      "star_ratio": 19.341,
-      "momentum_ratio": 9.07,
+      "star_ratio": 19.327,
+      "momentum_ratio": 8.346,
       "setup_delta": -7,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (10/10)",
-        "19.34x the stars (332,891 vs 17,212)",
-        "9.07x the star velocity (573.2/day vs 63.2/day)",
+        "19.33x the stars (333,378 vs 17,249)",
+        "8.35x the star velocity (525.8/day vs 63.0/day)",
         "no harder to set up (57 vs 64 friction)"
       ],
       "reasons_zh": [],
@@ -240,7 +240,7 @@
           "skills-plugins",
           "worktree-isolation"
         ],
-        "incumbent_health": 73,
+        "incumbent_health": 72,
         "challenger_health": 89,
         "incumbent_setup_score": 64,
         "challenger_setup_score": 57

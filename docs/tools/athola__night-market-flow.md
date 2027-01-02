@@ -13,16 +13,18 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 363 |
-| Star velocity | 0.9/day (lifetime basis, 404d span) |
-| Health score | 52/100 |
+| Star velocity | 0.0/day (history basis, 5d span) |
+| Health score | 51/100 |
 | Documentation | 59/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Python |
 | Created | 2025-11-23 |
-| Last push | 2026-12-31 (0 days ago) |
+| Last push | 2026-12-31 (1 days ago) |
 | Analyzed README | 8,795 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor)** — Superseded by hoangsonww/Claude-Code-Agent-Monitor: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -70,7 +72,7 @@ Score **59/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 51.2 |
-| momentum | 0.7 |
+| momentum | 0.0 |
 | maintenance | 100.0 |
 | documentation | 59.0 |
 | accessibility | 64.0 |

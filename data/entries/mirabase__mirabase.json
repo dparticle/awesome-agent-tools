@@ -6,9 +6,9 @@
   "url": "https://github.com/mirabase/mirabase",
   "description": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
   "homepage": "https://mirabase.io",
-  "stars": 2260,
-  "forks": 154,
-  "open_issues": 242,
+  "stars": 2335,
+  "forks": 155,
+  "open_issues": 248,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -34,27 +34,27 @@
     "versioning"
   ],
   "created_at": "2026-12-07T09:34:39Z",
-  "updated_at": "2027-01-01T12:41:20Z",
-  "pushed_at": "2027-01-01T10:48:03Z",
+  "updated_at": "2027-01-02T10:58:35Z",
+  "pushed_at": "2027-01-02T11:22:03Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 25,
+  "age_days": 26,
   "days_since_push": 0,
-  "health_score": 77,
+  "health_score": 74,
   "health_components": {
-    "popularity": 67.1,
-    "momentum": 82.8,
+    "popularity": 67.4,
+    "momentum": 72.3,
     "maintenance": 100.0,
     "documentation": 81.0,
     "accessibility": 43.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 497,
+    "stars_gained": 434,
     "days_span": 5,
-    "stars_per_day": 99.4,
-    "lifetime_stars_per_day": 90.4,
+    "stars_per_day": 86.8,
+    "lifetime_stars_per_day": 89.81,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -198,11 +198,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:37+00:00",
+  "fetched_at": "2027-01-02T11:31:51+00:00",
   "categories": [
-    "agent-runtime-desktop-ui",
     "desktop-ui",
-    "gateways"
+    "gateways",
+    "memory-sessions"
   ],
   "primary_category": "gateways",
   "lifecycle": {
@@ -234,14 +234,14 @@
         "skills-plugins",
         "worktree-isolation"
       ],
-      "star_ratio": 147.297,
-      "momentum_ratio": 5.767,
+      "star_ratio": 142.774,
+      "momentum_ratio": 6.058,
       "setup_delta": 0,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (12/12)",
-        "147.30x the stars (332,891 vs 2,260)",
-        "5.77x the star velocity (573.2/day vs 99.4/day)",
+        "142.77x the stars (333,378 vs 2,335)",
+        "6.06x the star velocity (525.8/day vs 86.8/day)",
         "no harder to set up (57 vs 57 friction)"
       ],
       "reasons_zh": [],
@@ -278,7 +278,7 @@
           "skills-plugins",
           "worktree-isolation"
         ],
-        "incumbent_health": 77,
+        "incumbent_health": 74,
         "challenger_health": 89,
         "incumbent_setup_score": 57,
         "challenger_setup_score": 57

@@ -6,9 +6,9 @@
   "url": "https://github.com/erkamyaman/rust-anything",
   "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Claude Code plugin and skill that also works in Codex and Cursor. Ports TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
   "homepage": "https://rustanything.ai",
-  "stars": 19057,
-  "forks": 1608,
-  "open_issues": 26,
+  "stars": 19182,
+  "forks": 1620,
+  "open_issues": 14,
   "language": "Rust",
   "license": "MIT",
   "topics": [
@@ -34,8 +34,8 @@
     "typescript"
   ],
   "created_at": "2026-11-16T12:10:36Z",
-  "updated_at": "2027-01-01T12:42:24Z",
-  "pushed_at": "2027-01-01T11:27:47Z",
+  "updated_at": "2027-01-02T11:10:51Z",
+  "pushed_at": "2027-01-01T21:44:40Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
@@ -43,24 +43,24 @@
   "days_since_push": 0,
   "health_score": 81,
   "health_components": {
-    "popularity": 85.6,
-    "momentum": 87.0,
+    "popularity": 85.7,
+    "momentum": 88.8,
     "maintenance": 100.0,
     "documentation": 45.0,
     "accessibility": 72.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 940,
-    "days_span": 9,
-    "stars_per_day": 104.44,
-    "lifetime_stars_per_day": 414.28,
+    "stars_gained": 1065,
+    "days_span": 10,
+    "stars_per_day": 106.5,
+    "lifetime_stars_per_day": 417.0,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "erkamyaman/rust-anything",
-    "readme_chars": 25913,
+    "readme_chars": 26468,
     "capabilities": [
       "skills-plugins",
       "agent-runtime",
@@ -79,7 +79,7 @@
     },
     "capability_hits": {
       "skills-plugins": 1,
-      "agent-runtime": 1,
+      "agent-runtime": 2,
       "mcp-support": 1,
       "self-hosted": 1,
       "notifications": 1,
@@ -131,7 +131,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.965
+      "external_link_ratio": 0.982
     },
     "highlights": [
       "Rough agent cost per function: 0.3M to 3.9M tokens (middle 1.1M); 21 of 32",
@@ -148,13 +148,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:49:51+00:00",
+  "fetched_at": "2027-01-02T11:30:54+00:00",
   "categories": [
-    "desktop-ui",
-    "gateways",
-    "model-routing"
+    "desktop-ui"
   ],
-  "primary_category": "gateways",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

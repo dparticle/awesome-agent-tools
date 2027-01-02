@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 224,
-  "days_since_push": 155,
+  "age_days": 225,
+  "days_since_push": 156,
   "health_score": 41,
   "health_components": {
     "popularity": 52.9,
@@ -33,7 +33,7 @@
     "stars_gained": 1,
     "days_span": 5,
     "stars_per_day": 0.2,
-    "lifetime_stars_per_day": 1.98,
+    "lifetime_stars_per_day": 1.97,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -124,11 +124,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:51:16+00:00",
+  "fetched_at": "2027-01-02T11:32:36+00:00",
   "categories": [
-    "agent-runtime-desktop-ui"
+    "desktop-ui",
+    "memory-sessions"
   ],
-  "primary_category": "agent-runtime-desktop-ui",
+  "primary_category": "memory-sessions",
   "lifecycle": {
     "state": "active",
     "note_en": "",

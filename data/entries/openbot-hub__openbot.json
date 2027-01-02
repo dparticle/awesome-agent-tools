@@ -6,9 +6,9 @@
   "url": "https://github.com/openbot-hub/openbot",
   "description": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
   "homepage": "https://status.openbot.run/",
-  "stars": 20900,
-  "forks": 2080,
-  "open_issues": 8392,
+  "stars": 21042,
+  "forks": 2099,
+  "open_issues": 8445,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -22,16 +22,16 @@
     "typescript"
   ],
   "created_at": "2026-08-12T21:32:03Z",
-  "updated_at": "2027-01-01T12:43:58Z",
-  "pushed_at": "2027-01-01T12:48:48Z",
+  "updated_at": "2027-01-02T11:11:50Z",
+  "pushed_at": "2027-01-02T11:29:33Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 141,
+  "age_days": 142,
   "days_since_push": 0,
   "health_score": 86,
   "health_components": {
-    "popularity": 86.4,
+    "popularity": 86.5,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 73.0,
@@ -39,16 +39,16 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1219,
+    "stars_gained": 1111,
     "days_span": 5,
-    "stars_per_day": 243.8,
-    "lifetime_stars_per_day": 148.23,
+    "stars_per_day": 222.2,
+    "lifetime_stars_per_day": 148.18,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "openbot-hub/openbot",
-    "readme_chars": 86949,
+    "readme_chars": 88237,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -168,7 +168,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.23
+      "external_link_ratio": 0.249
     },
     "highlights": [
       "~/.cursor — login and session history managed exclusively by the Cursor CLI.",
@@ -185,7 +185,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:49:50+00:00",
+  "fetched_at": "2027-01-02T11:30:53+00:00",
   "categories": [
     "billing-2",
     "gateways",

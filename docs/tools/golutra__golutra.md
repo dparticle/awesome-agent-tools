@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 3,898 |
-| Star velocity | 0.8/day (history basis, 5d span) |
+| Stars | 3,897 |
+| Star velocity | 0.6/day (history basis, 5d span) |
 | Health score | 54/100 |
 | Documentation | 29/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | NOASSERTION |
 | Language | Rust |
 | Created | 2026-02-15 |
-| Last push | 2026-12-20 (11 days ago) |
+| Last push | 2026-12-20 (12 days ago) |
 | Analyzed README | 16,297 chars from `raw:HEAD/README.md` |
 
 > ⚠️ **Superseded by [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** — Superseded by NousResearch/hermes-agent: covers 100% of capabilities (9/9).
@@ -89,7 +89,7 @@ Score **29/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 71.8 |
-| momentum | 0.7 |
+| momentum | 0.5 |
 | maintenance | 92.0 |
 | documentation | 29.0 |
 | accessibility | 86.0 |

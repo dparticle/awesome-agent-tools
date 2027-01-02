@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "full_name": "t8y2/motty",
+  "name": "motty",
+  "owner": "t8y2",
+  "url": "https://github.com/t8y2/motty",
+  "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+  "homepage": "https://motty.page",
+  "stars": 7210,
+  "forks": 651,
+  "open_issues": 699,
+  "language": "Go",
+  "license": "Apache-2.0",
+  "topics": [
+    "ai-assistant",
+    "docker",
+    "golang",
+    "homelab",
+    "nas",
+    "native",
+    "port-forwarding",
+    "rdp",
+    "self-hosted",
+    "sftp",
+    "ssh",
+    "ssh-client",
+    "terminal",
+    "viva",
+    "vnc",
+    "web-terminal"
+  ],
+  "created_at": "2026-10-22T09:56:24Z",
+  "updated_at": "2027-01-02T11:29:56Z",
+  "pushed_at": "2027-01-02T10:07:34Z",
+  "archived": false,
+  "is_fork": false,
+  "default_branch": "main",
+  "age_days": 72,
+  "days_since_push": 0,
+  "health_score": 84,
+  "health_components": {
+    "popularity": 77.2,
+    "momentum": 83.4,
+    "maintenance": 100.0,
+    "documentation": 78.0,
+    "accessibility": 84.0
+  },
+  "tier": "flagship",
+  "momentum": {
+    "stars_gained": 7210,
+    "days_span": 72,
+    "stars_per_day": 100.14,
+    "lifetime_stars_per_day": 100.14,
+    "basis": "lifetime",
+    "is_fast_riser": true
+  },
+  "analysis": {
+    "full_name": "t8y2/motty",
+    "readme_chars": 35396,
+    "capabilities": [
+      "auto-failover",
+      "mcp-support",
+      "gui-desktop"
+    ],
+    "capability_evidence": {
+      "auto-failover": "",
+      "mcp-support": "o to Bing and URLs go to their sites; do not put private",
+      "gui-desktop": "ext is redacted by default, and"
+    },
+    "capability_hits": {
+      "auto-failover": 1,
+      "mcp-support": 14,
+      "gui-desktop": 4
+    },
+    "friction": {
+      "level": "low",
+      "score": 24,
+      "out_of_the_box": false,
+      "non_programmer_friendly": true,
+      "easy_signals": [
+        "Homebrew install",
+        "scoop install",
+        "native installer / package"
+      ],
+      "hard_signals": [
+        "docker run",
+        "git clone (build from source)",
+        "go build"
+      ],
+      "config_signals": [
+        "sign-in required"
+      ],
+      "friendliness_signals": [
+        "GUI application"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "note_en": "Easy. install via Homebrew install, scoop install; needs docker run, git clone (build from source); configure sign-in required; GUI application",
+      "note_zh": "较易上手。可通过 Homebrew install、scoop install 安装；需要 docker run、git clone (build from source)；需配置 sign-in required；GUI application"
+    },
+    "doc_score": 78,
+    "doc_signals": [
+      "contains code blocks",
+      "has section headings",
+      "has a quick-start section",
+      "documents installation",
+      "documents configuration",
+      "has troubleshooting/FAQ",
+      "has contribution guidance",
+      "mentions licensing",
+      "links to dedicated docs",
+      "has a Chinese translation",
+      "documents changes",
+      "reports benchmarks",
+      "explains architecture",
+      "long, detailed README"
+    ],
+    "agents": [],
+    "summary_en": "Motty is a desktop SSH client.",
+    "summary_zh": "",
+    "install_hint": "docker run -d --name motty \\",
+    "source": "raw:HEAD/README.md",
+    "list_assessment": {
+      "is_list": false,
+      "score": 0,
+      "signals": [],
+      "external_link_ratio": 0.254
+    },
+    "highlights": [
+      "macOS with Metal and Xcode command-line tools, Windows 10/11, or Linux with",
+      "The MCP server is off by default, loopback-only and bearer-token protected.",
+      "Saved passwords and passphrases are stored in an AES-256-GCM vault; its key is"
+    ],
+    "summary_zh_native": "Motty 是一个桌面 SSH 客户端。终端、SFTP 面板、端口转发、远程桌面和 AI 助手 放在同一个窗口里，一次会话既不用另开文件工具，也不用开浏览器标签页看屏幕。",
+    "highlights_zh": [
+      "macOS + Metal + Xcode 命令行工具、Windows 10/11，或 Linux（X11 或 Wayland，原生 Wayland 需要 GTK 3）。",
+      "MCP 默认关闭、只监听 loopback，并要求 bearer token。",
+      "保存的密码和口令进 AES-256-GCM 保险库，密钥在系统密钥存储里；系统没有时放在数据目录的密钥文件中，能拷走该目录的人就能读出保险库。",
+      "AI 供应商 Key 存在保险库；终端上下文默认脱敏，agent 命令经过审批门。"
+    ],
+    "chinese_readme": "README.zh-CN.md"
+  },
+  "discovery": {
+    "source": "rising",
+    "seed_reason": "",
+    "metadata_source": "search"
+  },
+  "fetched_at": "2027-01-02T11:31:08+00:00",
+  "categories": [
+    "agent-runtime-desktop-ui"
+  ],
+  "primary_category": "agent-runtime-desktop-ui",
+  "lifecycle": {
+    "state": "active",
+    "note_en": "",
+    "note_zh": "",
+    "superseded_by": "",
+    "challenger": ""
+  }
+}

@@ -4,11 +4,11 @@
   "name": "fast-anything",
   "owner": "EL4CTEO",
   "url": "https://github.com/EL4CTEO/fast-anything",
-  "description": "Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents.",
+  "description": "Know why your code is slow, and whether your fix worked. Performance analysis for developers and AI agents.",
   "homepage": "https://fastanything.com",
-  "stars": 8789,
-  "forks": 703,
-  "open_issues": 5,
+  "stars": 8865,
+  "forks": 714,
+  "open_issues": 13,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -16,104 +16,104 @@
     "ai-agents",
     "benchmark",
     "claude-code",
-    "claude-code-plugin",
     "cli",
     "codex",
     "developer-tools",
+    "golang",
+    "javascript",
     "mcp",
     "mcp-server",
-    "memory-leak",
-    "optimization",
     "performance",
+    "performance-analysis",
+    "performance-optimization",
     "performance-testing",
     "profiler",
     "profiling",
     "python",
-    "regression-testing",
     "rust",
-    "typescript"
+    "tyescript"
   ],
   "created_at": "2026-11-21T14:40:27Z",
-  "updated_at": "2027-01-01T12:28:09Z",
-  "pushed_at": "2026-12-31T18:20:41Z",
+  "updated_at": "2027-01-02T11:14:18Z",
+  "pushed_at": "2027-01-01T21:17:24Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 40,
+  "age_days": 41,
   "days_since_push": 0,
-  "health_score": 75,
+  "health_score": 80,
   "health_components": {
-    "popularity": 78.9,
-    "momentum": 75.3,
+    "popularity": 79.0,
+    "momentum": 78.7,
     "maintenance": 100.0,
-    "documentation": 46.0,
-    "accessibility": 61.0
+    "documentation": 42.0,
+    "accessibility": 100.0
   },
-  "tier": "recommended",
+  "tier": "flagship",
   "momentum": {
-    "stars_gained": 452,
+    "stars_gained": 472,
     "days_span": 5,
-    "stars_per_day": 90.4,
-    "lifetime_stars_per_day": 219.72,
+    "stars_per_day": 94.4,
+    "lifetime_stars_per_day": 216.22,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "EL4CTEO/fast-anything",
-    "readme_chars": 10054,
+    "readme_chars": 6382,
     "capabilities": [
-      "billing-metering",
       "agent-runtime",
       "mcp-support"
     ],
     "capability_evidence": {
-      "billing-metering": "Build from source and run the invoice example From the 4.5 checkout, with Rust 1.101+ and a native linker installed, run the following commands.",
       "agent-runtime": "",
-      "mcp-support": "vidence is inconclusive, Fast Anything can finish without a winner."
+      "mcp-support": "uns or two versions, and which commit did it."
     },
     "capability_hits": {
-      "billing-metering": 3,
       "agent-runtime": 1,
-      "mcp-support": 3
+      "mcp-support": 2
     },
     "friction": {
-      "level": "moderate",
-      "score": 39,
-      "out_of_the_box": false,
+      "level": "turnkey",
+      "score": 7,
+      "out_of_the_box": true,
       "non_programmer_friendly": false,
-      "easy_signals": [],
-      "hard_signals": [
-        "npm install/build"
+      "easy_signals": [
+        "npx one-liner",
+        "native installer / package"
       ],
+      "hard_signals": [],
       "config_signals": [],
       "friendliness_signals": [],
       "platforms": [
+        "macOS",
         "Windows",
         "Linux"
       ],
-      "note_en": "Some setup. needs npm install/build",
-      "note_zh": "需要一些配置。需要 npm install/build"
+      "note_en": "Turnkey. install via npx one-liner, native installer / package",
+      "note_zh": "开箱即用。可通过 npx one-liner、native installer / package 安装"
     },
-    "doc_score": 46,
+    "doc_score": 42,
     "doc_signals": [
       "contains code blocks",
       "has section headings",
-      "has a quick-start section",
       "documents installation",
       "documents configuration",
+      "has contribution guidance",
       "mentions licensing",
-      "documents changes"
+      "documents changes",
+      "explains architecture"
     ],
     "agents": [],
-    "summary_en": "Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents.",
+    "summary_en": "Know why your code is slow, and whether your fix worked.",
     "summary_zh": "",
-    "install_hint": "npm install --global @el4cteo/fast-anything",
+    "install_hint": "npm i -g @el4cteo/fast-anything",
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.0
+      "external_link_ratio": 0.47
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -125,11 +125,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:49:58+00:00",
+  "fetched_at": "2027-01-02T11:31:03+00:00",
   "categories": [
-    "billing-2"
+    "agent-runtime"
   ],
-  "primary_category": "billing-2",
+  "primary_category": "agent-runtime",
   "lifecycle": {
     "state": "active",
     "note_en": "",

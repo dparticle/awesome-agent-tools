@@ -6,15 +6,15 @@
   "url": "https://github.com/msitarzewski/agency-agents",
   "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
   "homepage": "",
-  "stars": 179390,
-  "forks": 29310,
-  "open_issues": 300,
+  "stars": 179600,
+  "forks": 29345,
+  "open_issues": 302,
   "language": "Shell",
   "license": "MIT",
   "topics": [],
   "created_at": "2025-10-13T12:12:29Z",
-  "updated_at": "2027-01-01T12:34:21Z",
-  "pushed_at": "2027-01-01T07:40:35Z",
+  "updated_at": "2027-01-02T11:15:15Z",
+  "pushed_at": "2027-01-01T22:06:52Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
@@ -30,10 +30,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1083,
+    "stars_gained": 1022,
     "days_span": 5,
-    "stars_per_day": 216.6,
-    "lifetime_stars_per_day": 403.12,
+    "stars_per_day": 204.4,
+    "lifetime_stars_per_day": 403.6,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -183,11 +183,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:09+00:00",
+  "fetched_at": "2027-01-02T11:31:16+00:00",
   "categories": [
-    "agent-runtime-desktop-ui",
+    "desktop-ui",
     "mobile",
-    "model-routing"
+    "parallelism"
   ],
   "primary_category": "mobile",
   "lifecycle": {

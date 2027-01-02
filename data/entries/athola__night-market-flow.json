@@ -39,23 +39,23 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 404,
-  "days_since_push": 0,
-  "health_score": 52,
+  "age_days": 405,
+  "days_since_push": 1,
+  "health_score": 51,
   "health_components": {
     "popularity": 51.2,
-    "momentum": 0.7,
+    "momentum": 0.0,
     "maintenance": 100.0,
     "documentation": 59.0,
     "accessibility": 64.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 363,
-    "days_span": 404,
-    "stars_per_day": 0.9,
+    "stars_gained": 0,
+    "days_span": 5,
+    "stars_per_day": 0.0,
     "lifetime_stars_per_day": 0.9,
-    "basis": "lifetime",
+    "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
@@ -142,17 +142,65 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:51:22+00:00",
+  "fetched_at": "2027-01-02T11:32:42+00:00",
   "categories": [
-    "desktop-ui",
-    "model-routing"
+    "desktop-ui"
   ],
   "primary_category": "desktop-ui",
   "lifecycle": {
-    "state": "active",
-    "note_en": "",
-    "note_zh": "",
-    "superseded_by": "",
-    "challenger": ""
+    "state": "superseded",
+    "note_en": "Superseded by hoangsonww/Claude-Code-Agent-Monitor: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 hoangsonww/Claude-Code-Agent-Monitor 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "hoangsonww/Claude-Code-Agent-Monitor",
+    "challenger": "",
+    "supersede": {
+      "incumbent": "athola/night-market-flow",
+      "challenger": "hoangsonww/claude-code-agent-monitor",
+      "incumbent_name": "athola/night-market-flow",
+      "challenger_name": "hoangsonww/Claude-Code-Agent-Monitor",
+      "kind": "supersede",
+      "source": "auto",
+      "confidence": "high",
+      "coverage": 1.0,
+      "covered": [
+        "agent-runtime",
+        "cross-agent-support",
+        "notifications",
+        "skills-plugins"
+      ],
+      "star_ratio": 3.584,
+      "momentum_ratio": 72.0,
+      "setup_delta": -6,
+      "dominance": 1.0,
+      "reasons": [
+        "covers 100% of capabilities (4/4)",
+        "3.58x the stars (1,301 vs 363)",
+        "72.00x the star velocity (3.6/day vs 0.0/day)",
+        "no harder to set up (30 vs 36 friction)"
+      ],
+      "reasons_zh": [],
+      "evidence": {
+        "incumbent_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "notifications",
+          "skills-plugins"
+        ],
+        "challenger_capabilities": [
+          "agent-runtime",
+          "cross-agent-support",
+          "gui-desktop",
+          "mcp-support",
+          "multi-agent-orchestration",
+          "notifications",
+          "session-persistence",
+          "skills-plugins"
+        ],
+        "incumbent_health": 51,
+        "challenger_health": 56,
+        "incumbent_setup_score": 36,
+        "challenger_setup_score": 30
+      }
+    }
   }
 }

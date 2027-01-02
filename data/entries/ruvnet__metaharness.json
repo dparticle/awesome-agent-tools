@@ -6,9 +6,9 @@
   "url": "https://github.com/ruvnet/metaharness",
   "description": "🛠️ The meta-harness for AI agents — scaffold your own focused, branded agent harness with its own npx CLI, MCP server, memory, learning loop, and witness-signed releases. Works with Claude Code, Codex, pi.dev, Hermes, OpenClaw, and RVM (hardware-isolated sandbox).",
   "homepage": "https://ruv.io",
-  "stars": 800,
+  "stars": 804,
   "forks": 104,
-  "open_issues": 273,
+  "open_issues": 275,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [
@@ -34,26 +34,26 @@
     "sandboxing"
   ],
   "created_at": "2026-06-13T18:29:11Z",
-  "updated_at": "2026-12-30T18:08:06Z",
-  "pushed_at": "2027-01-01T09:41:17Z",
+  "updated_at": "2027-01-02T06:00:42Z",
+  "pushed_at": "2027-01-02T09:36:13Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 201,
+  "age_days": 202,
   "days_since_push": 0,
   "health_score": 53,
   "health_components": {
     "popularity": 58.1,
-    "momentum": 1.0,
+    "momentum": 1.5,
     "maintenance": 100.0,
     "documentation": 69.0,
     "accessibility": 42.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 6,
+    "stars_gained": 9,
     "days_span": 5,
-    "stars_per_day": 1.2,
+    "stars_per_day": 1.8,
     "lifetime_stars_per_day": 3.98,
     "basis": "history",
     "is_fast_riser": false
@@ -160,7 +160,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:57+00:00",
+  "fetched_at": "2027-01-02T11:32:16+00:00",
   "categories": [
     "desktop-ui",
     "model-routing-2"

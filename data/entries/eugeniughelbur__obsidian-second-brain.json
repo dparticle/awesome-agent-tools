@@ -6,9 +6,9 @@
   "url": "https://github.com/eugeniughelbur/obsidian-second-brain",
   "description": "Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 53 commands: semantic search, self-rewriting notes, key-less research, scheduled agents.",
   "homepage": "https://theaioperator.io",
-  "stars": 5835,
-  "forks": 717,
-  "open_issues": 8,
+  "stars": 5845,
+  "forks": 720,
+  "open_issues": 7,
   "language": "Python",
   "license": "MIT",
   "topics": [
@@ -34,8 +34,8 @@
     "second-brain"
   ],
   "created_at": "2026-03-24T11:58:12Z",
-  "updated_at": "2027-01-01T10:27:31Z",
-  "pushed_at": "2027-01-01T11:40:39Z",
+  "updated_at": "2027-01-02T09:40:47Z",
+  "pushed_at": "2027-01-01T23:26:02Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
@@ -44,23 +44,23 @@
   "health_score": 63,
   "health_components": {
     "popularity": 75.3,
-    "momentum": 5.7,
+    "momentum": 5.0,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 76.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 34,
+    "stars_gained": 30,
     "days_span": 5,
-    "stars_per_day": 6.8,
-    "lifetime_stars_per_day": 20.62,
+    "stars_per_day": 6.0,
+    "lifetime_stars_per_day": 20.65,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "eugeniughelbur/obsidian-second-brain",
-    "readme_chars": 97097,
+    "readme_chars": 97191,
     "capabilities": [
       "auto-failover",
       "remote-control",
@@ -173,7 +173,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.402
+      "external_link_ratio": 0.401
     },
     "highlights": [],
     "summary_zh_native": "",
@@ -185,11 +185,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:28+00:00",
+  "fetched_at": "2027-01-02T11:31:41+00:00",
   "categories": [
-    "agent-runtime-desktop-ui",
     "desktop-ui",
-    "mobile"
+    "mobile",
+    "model-routing-2"
   ],
   "primary_category": "mobile",
   "lifecycle": {

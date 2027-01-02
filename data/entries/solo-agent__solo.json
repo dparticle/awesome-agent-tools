@@ -31,8 +31,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 203,
-  "days_since_push": 110,
+  "age_days": 204,
+  "days_since_push": 111,
   "health_score": 40,
   "health_components": {
     "popularity": 55.5,
@@ -46,7 +46,7 @@
     "stars_gained": 4,
     "days_span": 5,
     "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 2.94,
+    "lifetime_stars_per_day": 2.93,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -133,11 +133,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:51:04+00:00",
+  "fetched_at": "2027-01-02T11:32:23+00:00",
   "categories": [
-    "agent-runtime-desktop-ui",
-    "providers",
-    "sessions"
+    "desktop-ui",
+    "memory-sessions",
+    "providers"
   ],
   "primary_category": "providers",
   "lifecycle": {

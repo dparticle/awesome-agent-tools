@@ -13,7 +13,7 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 343 |
-| Star velocity | 3.2/day (history basis, 5d span) |
+| Star velocity | 2.6/day (history basis, 5d span) |
 | Health score | 56/100 |
 | Documentation | 73/100 |
 | Tier | 🔹 Notable |
@@ -21,7 +21,7 @@
 | License | NOASSERTION |
 | Language | C# |
 | Created | 2026-11-12 |
-| Last push | 2026-12-30 (1 days ago) |
+| Last push | 2027-01-01 (0 days ago) |
 | Analyzed README | 36,926 chars from `raw:HEAD/README.md` |
 
 ## What it solves
@@ -128,7 +128,7 @@ Score **73/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 50.7 |
-| momentum | 2.7 |
+| momentum | 2.2 |
 | maintenance | 100.0 |
 | documentation | 73.0 |
 | accessibility | 77.0 |

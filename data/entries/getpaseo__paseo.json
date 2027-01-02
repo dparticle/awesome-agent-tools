@@ -6,9 +6,9 @@
   "url": "https://github.com/getpaseo/paseo",
   "description": "Orchestrate multiple coding agents from desktop and mobile",
   "homepage": "https://paseo.sh",
-  "stars": 29537,
-  "forks": 3724,
-  "open_issues": 2235,
+  "stars": 29595,
+  "forks": 3740,
+  "open_issues": 2198,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -29,33 +29,33 @@
     "windows"
   ],
   "created_at": "2025-10-13T12:27:02Z",
-  "updated_at": "2027-01-01T12:03:55Z",
-  "pushed_at": "2027-01-01T12:45:01Z",
+  "updated_at": "2027-01-02T11:07:19Z",
+  "pushed_at": "2027-01-02T11:26:23Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
   "age_days": 445,
   "days_since_push": 0,
-  "health_score": 85,
+  "health_score": 83,
   "health_components": {
     "popularity": 89.4,
-    "momentum": 88.2,
+    "momentum": 82.3,
     "maintenance": 100.0,
     "documentation": 52.0,
     "accessibility": 84.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 529,
+    "stars_gained": 494,
     "days_span": 5,
-    "stars_per_day": 105.8,
-    "lifetime_stars_per_day": 66.38,
+    "stars_per_day": 98.8,
+    "lifetime_stars_per_day": 66.51,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "getpaseo/paseo",
-    "readme_chars": 10069,
+    "readme_chars": 10134,
     "capabilities": [
       "remote-control",
       "mobile-access",
@@ -75,8 +75,8 @@
       "remote-control": "e Supported providers for the full list and setup steps.",
       "mobile-access": "them messages, across providers.",
       "multi-agent-orchestration": "alled them, with your skills and configuration.",
-      "worktree-isolation": "Mistral Vibe, Muse Code, and many other agents as you installed them, with your skills and configuration.",
-      "model-routing": "and subscriptions: Paseo runs Claude Code, Codex, Copilot, OpenCode, Pi, Cursor, Antigravity, Mistral Vibe, Muse Code, and many other agents as you installed them, with your skills and configuration.",
+      "worktree-isolation": ", Grok Build, Muse Code, and many other agents as you installed them, with your skills and configuration.",
+      "model-routing": "tions: Paseo runs Claude Code, Codex, Copilot, OpenCode, Pi, Cursor, Antigravity, Mistral Vibe, Grok Build, Muse Code, and many other agents as you installed them, with your skills and configuration.",
       "skills-plugins": "",
       "agent-runtime": "s, attachment sources, timeline items, and themes.",
       "mcp-support": "s on your laptop, a server at home, or the cloud.",
@@ -153,11 +153,11 @@
     "source": "raw:HEAD/README.md",
     "list_assessment": {
       "is_list": false,
-      "score": 1,
+      "score": 2,
       "signals": [
         "bullet list of external links"
       ],
-      "external_link_ratio": 3.178
+      "external_link_ratio": 3.256
     },
     "highlights": [
       "Automation: Use the CLI, the TypeScript SDK, or the MCP server.",
@@ -179,11 +179,11 @@
     "seed_reason": "Orchestrate several coding agents from desktop and mobile; easier on-ramp than Orca.",
     "metadata_source": "api"
   },
-  "fetched_at": "2027-01-01T12:49:41+00:00",
+  "fetched_at": "2027-01-02T11:30:43+00:00",
   "categories": [
-    "gateways",
-    "mobile",
-    "model-routing"
+    "agent-runtime-desktop-ui",
+    "desktop-ui",
+    "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {

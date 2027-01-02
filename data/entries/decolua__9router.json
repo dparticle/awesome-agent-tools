@@ -6,9 +6,9 @@
   "url": "https://github.com/decolua/9router",
   "description": "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.",
   "homepage": "https://9router.com",
-  "stars": 33842,
-  "forks": 6612,
-  "open_issues": 3200,
+  "stars": 33873,
+  "forks": 6614,
+  "open_issues": 3192,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -34,27 +34,27 @@
     "token-saver"
   ],
   "created_at": "2026-01-05T02:59:30Z",
-  "updated_at": "2027-01-01T12:12:02Z",
-  "pushed_at": "2026-12-31T08:46:11Z",
+  "updated_at": "2027-01-02T11:12:29Z",
+  "pushed_at": "2027-01-02T02:03:21Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 361,
-  "days_since_push": 1,
-  "health_score": 65,
+  "age_days": 362,
+  "days_since_push": 0,
+  "health_score": 66,
   "health_components": {
     "popularity": 90.6,
-    "momentum": 21.7,
+    "momentum": 24.3,
     "maintenance": 100.0,
     "documentation": 71.0,
     "accessibility": 27.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 130,
+    "stars_gained": 146,
     "days_span": 5,
-    "stars_per_day": 26.0,
-    "lifetime_stars_per_day": 93.75,
+    "stars_per_day": 29.2,
+    "lifetime_stars_per_day": 93.57,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -180,11 +180,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:21+00:00",
+  "fetched_at": "2027-01-02T11:31:32+00:00",
   "categories": [
-    "accounts",
+    "analytics",
     "billing",
-    "gateways-2"
+    "billing-2"
   ],
   "primary_category": "billing",
   "lifecycle": {

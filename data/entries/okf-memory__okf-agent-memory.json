@@ -37,22 +37,22 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "develop",
-  "age_days": 117,
-  "days_since_push": 21,
+  "age_days": 118,
+  "days_since_push": 22,
   "health_score": 53,
   "health_components": {
     "popularity": 59.2,
-    "momentum": 0.7,
+    "momentum": 0.2,
     "maintenance": 92.0,
     "documentation": 70.0,
     "accessibility": 55.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 4,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.8,
-    "lifetime_stars_per_day": 7.8,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 7.74,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -146,12 +146,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:55+00:00",
+  "fetched_at": "2027-01-02T11:32:14+00:00",
   "categories": [
-    "agent-runtime-desktop-ui",
-    "sessions"
+    "desktop-ui",
+    "memory-sessions"
   ],
-  "primary_category": "agent-runtime-desktop-ui",
+  "primary_category": "memory-sessions",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by huytieu/COG-second-brain: covers 100% of capabilities (5/5).",
@@ -175,13 +175,13 @@
         "multi-agent-orchestration"
       ],
       "star_ratio": 1.791,
-      "momentum_ratio": 3.0,
+      "momentum_ratio": 11.0,
       "setup_delta": -2,
-      "dominance": 0.819,
+      "dominance": 0.883,
       "reasons": [
         "covers 100% of capabilities (5/5)",
         "1.79x the stars (1,635 vs 913)",
-        "3.00x the star velocity (2.4/day vs 0.8/day)",
+        "11.00x the star velocity (2.2/day vs 0.2/day)",
         "no harder to set up (43 vs 45 friction)"
       ],
       "reasons_zh": [],

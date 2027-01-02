@@ -6,9 +6,9 @@
   "url": "https://github.com/modu-ai/moai-adk",
   "description": "Agentic development kit for Claude Code — one moai skill runs plan → implement → verify → independent review → land. NeXT-Flow card ledger, parallel lanes in git worktrees, safety hooks, Claude×GLM. Single Rust binary for macOS, Linux and Windows.",
   "homepage": "https://adk.mo.ai.kr",
-  "stars": 1285,
+  "stars": 1286,
   "forks": 226,
-  "open_issues": 6,
+  "open_issues": 5,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -34,27 +34,27 @@
     "workflow-automation"
   ],
   "created_at": "2025-09-16T13:07:11Z",
-  "updated_at": "2026-12-28T02:40:04Z",
-  "pushed_at": "2027-01-01T12:32:53Z",
+  "updated_at": "2027-01-01T20:47:22Z",
+  "pushed_at": "2027-01-02T11:19:31Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 471,
+  "age_days": 472,
   "days_since_push": 0,
   "health_score": 60,
   "health_components": {
     "popularity": 62.2,
-    "momentum": 0.3,
+    "momentum": 0.2,
     "maintenance": 100.0,
     "documentation": 65.0,
     "accessibility": 100.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 1,
     "days_span": 5,
-    "stars_per_day": 0.4,
-    "lifetime_stars_per_day": 2.73,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 2.72,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -143,12 +143,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:46+00:00",
+  "fetched_at": "2027-01-02T11:32:04+00:00",
   "categories": [
-    "isolation-parallelism",
-    "parallelism"
+    "isolation"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "isolation",
   "lifecycle": {
     "state": "active",
     "note_en": "",

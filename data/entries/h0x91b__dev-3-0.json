@@ -8,7 +8,7 @@
   "homepage": "https://dev3.h0x91b.com/",
   "stars": 353,
   "forks": 53,
-  "open_issues": 72,
+  "open_issues": 68,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -29,7 +29,7 @@
   ],
   "created_at": "2026-02-18T12:21:07Z",
   "updated_at": "2026-12-31T07:55:14Z",
-  "pushed_at": "2026-12-31T21:04:22Z",
+  "pushed_at": "2027-01-02T04:05:46Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
@@ -38,16 +38,16 @@
   "health_score": 57,
   "health_components": {
     "popularity": 51.0,
-    "momentum": 0.8,
+    "momentum": 0.5,
     "maintenance": 100.0,
     "documentation": 66.0,
     "accessibility": 98.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 5,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 1.0,
+    "stars_per_day": 0.6,
     "lifetime_stars_per_day": 1.11,
     "basis": "history",
     "is_fast_riser": false
@@ -177,13 +177,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:51:23+00:00",
+  "fetched_at": "2027-01-02T11:32:43+00:00",
   "categories": [
-    "isolation-parallelism",
-    "mobile",
-    "model-routing"
+    "agent-runtime-desktop-ui",
+    "isolation",
+    "mobile"
   ],
-  "primary_category": "isolation-parallelism",
+  "primary_category": "isolation",
   "lifecycle": {
     "state": "active",
     "note_en": "",

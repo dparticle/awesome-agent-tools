@@ -6,9 +6,9 @@
   "url": "https://github.com/LodyAI/Lody",
   "description": "Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing.",
   "homepage": "https://lody.ai",
-  "stars": 2339,
-  "forks": 271,
-  "open_issues": 453,
+  "stars": 2362,
+  "forks": 273,
+  "open_issues": 473,
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [
@@ -33,27 +33,27 @@
     "vibe-coding"
   ],
   "created_at": "2026-08-07T02:09:16Z",
-  "updated_at": "2027-01-01T12:32:13Z",
-  "pushed_at": "2027-01-01T12:46:53Z",
+  "updated_at": "2027-01-02T11:22:46Z",
+  "pushed_at": "2027-01-02T11:28:10Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 147,
+  "age_days": 148,
   "days_since_push": 0,
   "health_score": 62,
   "health_components": {
-    "popularity": 67.4,
-    "momentum": 20.2,
+    "popularity": 67.5,
+    "momentum": 20.3,
     "maintenance": 100.0,
     "documentation": 45.0,
     "accessibility": 96.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 121,
+    "stars_gained": 122,
     "days_span": 5,
-    "stars_per_day": 24.2,
-    "lifetime_stars_per_day": 15.91,
+    "stars_per_day": 24.4,
+    "lifetime_stars_per_day": 15.96,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -166,10 +166,10 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:35+00:00",
+  "fetched_at": "2027-01-02T11:31:50+00:00",
   "categories": [
-    "mobile",
-    "parallelism"
+    "desktop-ui",
+    "mobile"
   ],
   "primary_category": "mobile",
   "lifecycle": {
@@ -197,14 +197,14 @@
         "self-hosted",
         "worktree-isolation"
       ],
-      "star_ratio": 12.628,
-      "momentum_ratio": 4.372,
+      "star_ratio": 12.53,
+      "momentum_ratio": 4.049,
       "setup_delta": 12,
-      "dominance": 0.923,
+      "dominance": 0.914,
       "reasons": [
         "covers 100% of capabilities (8/8)",
-        "12.63x the stars (29,537 vs 2,339)",
-        "4.37x the star velocity (105.8/day vs 24.2/day)",
+        "12.53x the stars (29,595 vs 2,362)",
+        "4.05x the star velocity (98.8/day vs 24.4/day)",
         "slightly heavier setup (+12 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -235,7 +235,7 @@
           "worktree-isolation"
         ],
         "incumbent_health": 62,
-        "challenger_health": 85,
+        "challenger_health": 83,
         "incumbent_setup_score": 12,
         "challenger_setup_score": 24
       }

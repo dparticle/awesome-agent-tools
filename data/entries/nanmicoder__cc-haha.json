@@ -6,9 +6,9 @@
   "url": "https://github.com/NanmiCoder/cc-haha",
   "description": "本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git worktrees, diffs, skills marketplace, multi-model, Computer Use, task-aware desktop pets; remote via WeChat, Feishu, DingTalk, Telegram, WhatsApp & H5.",
   "homepage": "https://cchaha.ai",
-  "stars": 15967,
-  "forks": 8591,
-  "open_issues": 257,
+  "stars": 15974,
+  "forks": 8587,
+  "open_issues": 255,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -28,27 +28,27 @@
     "typescript"
   ],
   "created_at": "2026-03-31T17:30:14Z",
-  "updated_at": "2027-01-01T09:00:00Z",
-  "pushed_at": "2026-12-29T09:36:09Z",
+  "updated_at": "2027-01-02T11:08:30Z",
+  "pushed_at": "2027-01-02T01:41:00Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 275,
-  "days_since_push": 3,
-  "health_score": 63,
+  "age_days": 276,
+  "days_since_push": 0,
+  "health_score": 62,
   "health_components": {
     "popularity": 84.1,
-    "momentum": 5.7,
+    "momentum": 5.2,
     "maintenance": 100.0,
     "documentation": 51.0,
     "accessibility": 79.0
   },
   "tier": "recommended",
   "momentum": {
-    "stars_gained": 34,
+    "stars_gained": 31,
     "days_span": 5,
-    "stars_per_day": 6.8,
-    "lifetime_stars_per_day": 58.06,
+    "stars_per_day": 6.2,
+    "lifetime_stars_per_day": 57.88,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -170,11 +170,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:23+00:00",
+  "fetched_at": "2027-01-02T11:31:34+00:00",
   "categories": [
-    "agent-runtime-desktop-ui",
+    "isolation",
     "mobile",
-    "sessions"
+    "security"
   ],
   "primary_category": "mobile",
   "lifecycle": {

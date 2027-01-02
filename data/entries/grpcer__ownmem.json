@@ -40,7 +40,7 @@
   "is_fork": false,
   "default_branch": "main",
   "age_days": 138,
-  "days_since_push": 25,
+  "days_since_push": 26,
   "health_score": 55,
   "health_components": {
     "popularity": 52.7,
@@ -144,22 +144,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:51:18+00:00",
+  "fetched_at": "2027-01-02T11:32:38+00:00",
   "categories": [
-    "agent-runtime-desktop-ui"
+    "memory-sessions"
   ],
-  "primary_category": "agent-runtime-desktop-ui",
+  "primary_category": "memory-sessions",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by tigicion/dao-code: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 tigicion/dao-code 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "tigicion/dao-code",
+    "note_en": "Superseded by Gentleman-Programming/engram: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 Gentleman-Programming/engram 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "Gentleman-Programming/engram",
     "challenger": "",
     "supersede": {
       "incumbent": "grpcer/ownmem",
-      "challenger": "tigicion/dao-code",
+      "challenger": "gentleman-programming/engram",
       "incumbent_name": "grpcer/ownmem",
-      "challenger_name": "tigicion/dao-code",
+      "challenger_name": "Gentleman-Programming/engram",
       "kind": "supersede",
       "source": "auto",
       "confidence": "medium",
@@ -170,14 +170,14 @@
         "mcp-support",
         "memory-context"
       ],
-      "star_ratio": 1.409,
-      "momentum_ratio": 58.6,
+      "star_ratio": 20.458,
+      "momentum_ratio": 344.0,
       "setup_delta": 9,
-      "dominance": 0.753,
+      "dominance": 0.955,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "1.41x the stars (606 vs 430)",
-        "58.60x the star velocity (2.9/day vs 0.0/day)",
+        "20.46x the stars (8,797 vs 430)",
+        "344.00x the star velocity (17.2/day vs 0.0/day)",
         "slightly heavier setup (+9 friction, within tolerance)"
       ],
       "reasons_zh": [],
@@ -191,17 +191,12 @@
         "challenger_capabilities": [
           "agent-runtime",
           "cross-agent-support",
-          "gui-desktop",
           "mcp-support",
           "memory-context",
-          "multi-account-switching",
-          "multi-agent-orchestration",
-          "skills-plugins",
-          "usage-analytics",
-          "worktree-isolation"
+          "session-persistence"
         ],
         "incumbent_health": 55,
-        "challenger_health": 53,
+        "challenger_health": 64,
         "incumbent_setup_score": 25,
         "challenger_setup_score": 34
       }

@@ -6,9 +6,9 @@
   "url": "https://github.com/greenfield-inc/Pane",
   "description": "Terminal-first, open-source AI agent manager for any CLI agent (agent agnostic), any OS (mac, windows, linux). The Open-Source Agentic Development Environment for running multiple coding agents in parallel. Run locally or self-host Remote Pane to manage agents from desktop or phone. Simplify multi-agent orchestration with the runpane CLI.",
   "homepage": "https://runpane.com/",
-  "stars": 803,
-  "forks": 258,
-  "open_issues": 139,
+  "stars": 804,
+  "forks": 260,
+  "open_issues": 126,
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [
@@ -34,29 +34,29 @@
     "worktree-manager"
   ],
   "created_at": "2026-02-27T01:34:13Z",
-  "updated_at": "2026-12-30T21:23:35Z",
-  "pushed_at": "2027-01-01T12:02:12Z",
+  "updated_at": "2027-01-01T23:21:15Z",
+  "pushed_at": "2027-01-02T06:33:15Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 308,
+  "age_days": 309,
   "days_since_push": 0,
-  "health_score": 57,
+  "health_score": 56,
   "health_components": {
     "popularity": 58.1,
-    "momentum": 3.8,
+    "momentum": 1.3,
     "maintenance": 100.0,
     "documentation": 62.0,
     "accessibility": 79.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 23,
+    "stars_gained": 8,
     "days_span": 5,
-    "stars_per_day": 4.6,
-    "lifetime_stars_per_day": 2.61,
+    "stars_per_day": 1.6,
+    "lifetime_stars_per_day": 2.6,
     "basis": "history",
-    "is_fast_riser": true
+    "is_fast_riser": false
   },
   "analysis": {
     "full_name": "greenfield-inc/Pane",
@@ -196,13 +196,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:57+00:00",
+  "fetched_at": "2027-01-02T11:32:16+00:00",
   "categories": [
-    "isolation-parallelism",
+    "isolation",
     "mobile",
     "parallelism"
   ],
-  "primary_category": "isolation-parallelism",
+  "primary_category": "isolation",
   "lifecycle": {
     "state": "active",
     "note_en": "",

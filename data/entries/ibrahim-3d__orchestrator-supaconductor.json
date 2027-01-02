@@ -28,8 +28,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 317,
-  "days_since_push": 95,
+  "age_days": 318,
+  "days_since_push": 96,
   "health_score": 40,
   "health_components": {
     "popularity": 51.6,
@@ -41,7 +41,7 @@
   "tier": "watchlist",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 53,
+    "days_span": 5,
     "stars_per_day": 0.0,
     "lifetime_stars_per_day": 1.2,
     "basis": "history",
@@ -136,23 +136,23 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:51:20+00:00",
+  "fetched_at": "2027-01-02T11:32:40+00:00",
   "categories": [
-    "isolation-parallelism",
-    "parallelism"
+    "desktop-ui",
+    "isolation"
   ],
-  "primary_category": "parallelism",
+  "primary_category": "isolation",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by iOfficeAI/AionUi: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 iOfficeAI/AionUi 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "iOfficeAI/AionUi",
+    "note_en": "Superseded by greenfield-inc/Pane: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 greenfield-inc/Pane 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "greenfield-inc/Pane",
     "challenger": "",
     "supersede": {
       "incumbent": "ibrahim-3d/orchestrator-supaconductor",
-      "challenger": "iofficeai/aionui",
+      "challenger": "greenfield-inc/pane",
       "incumbent_name": "Ibrahim-3d/orchestrator-supaconductor",
-      "challenger_name": "iOfficeAI/AionUi",
+      "challenger_name": "greenfield-inc/Pane",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -164,15 +164,15 @@
         "parallel-execution",
         "worktree-isolation"
       ],
-      "star_ratio": 92.142,
-      "momentum_ratio": 256.0,
-      "setup_delta": -70,
-      "dominance": 1.0,
+      "star_ratio": 2.11,
+      "momentum_ratio": 32.0,
+      "setup_delta": -43,
+      "dominance": 0.92,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "92.14x the stars (35,106 vs 381)",
-        "256.00x the star velocity (12.8/day vs 0.0/day)",
-        "no harder to set up (2 vs 72 friction)"
+        "2.11x the stars (804 vs 381)",
+        "32.00x the star velocity (1.6/day vs 0.0/day)",
+        "no harder to set up (29 vs 72 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -185,22 +185,24 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
-          "api-gateway",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
+          "mobile-access",
+          "model-routing",
           "multi-agent-orchestration",
           "notifications",
           "parallel-execution",
           "remote-control",
-          "skills-plugins",
+          "self-hosted",
           "team-collaboration",
+          "voice-input",
           "worktree-isolation"
         ],
         "incumbent_health": 40,
-        "challenger_health": 65,
+        "challenger_health": 56,
         "incumbent_setup_score": 72,
-        "challenger_setup_score": 2
+        "challenger_setup_score": 29
       }
     }
   }

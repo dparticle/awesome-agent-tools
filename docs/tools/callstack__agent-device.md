@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 5,963 |
-| Star velocity | 11.2/day (history basis, 5d span) |
-| Health score | 65/100 |
-| Documentation | 60/100 |
+| Stars | 5,976 |
+| Star velocity | 13.0/day (history basis, 5d span) |
+| Health score | 66/100 |
+| Documentation | 61/100 |
 | Tier | ✅ Recommended |
 | Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-01-30 |
-| Last push | 2027-01-01 (0 days ago) |
-| Analyzed README | 16,975 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-02 (0 days ago) |
+| Analyzed README | 17,995 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -44,6 +44,8 @@
 
 ### Agent runtime
 
+> to plan a test of my iOS app from Linux.
+
 ### MCP support
 
 > es device access across parallel agent worktrees and connects to remote device clouds.
@@ -58,22 +60,22 @@
 
 ## Setup reality check
 
-- **Difficulty:** 🟢 Easy (friction score 24/100)
+- **Difficulty:** 🟢 Turnkey (friction score 15/100)
 - **Out of the box:** yes
 - **Non-programmer friendly:** yes
 - **Quickest install:** `npm install -g agent-device@latest`
 
-**Signals that make it easy:** global npm install
+**Signals that make it easy:** npx one-liner, global npm install
 
 **Signals that add work:** npm install/build
 
 **Configuration required:** API key configuration
 
-*Easy. install via global npm install; needs npm install/build; configure API key configuration; GUI application*
+*Turnkey. install via npx one-liner, global npm install; needs npm install/build; configure API key configuration; GUI application*
 
 ## Documentation quality
 
-Score **60/100**, based on these detected signals:
+Score **61/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -90,10 +92,10 @@ Score **60/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 75.5 |
-| momentum | 9.3 |
+| momentum | 10.8 |
 | maintenance | 100.0 |
-| documentation | 60.0 |
-| accessibility | 96.0 |
+| documentation | 61.0 |
+| accessibility | 100.0 |
 
 ---
 

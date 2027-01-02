@@ -6,40 +6,40 @@
   "url": "https://github.com/Pimzino/spec-workflow-mcp",
   "description": "A Model Context Protocol (MCP) server that provides structured spec-driven development workflow tools for AI-assisted software development, featuring a real-time web dashboard and VSCode extension for monitoring and managing your project's progress directly in your development environment.",
   "homepage": "",
-  "stars": 4303,
+  "stars": 4304,
   "forks": 356,
-  "open_issues": 7,
+  "open_issues": 4,
   "language": "TypeScript",
   "license": "GPL-3.0",
   "topics": [],
   "created_at": "2025-08-07T13:18:06Z",
-  "updated_at": "2027-01-01T10:38:00Z",
-  "pushed_at": "2027-01-01T12:46:38Z",
+  "updated_at": "2027-01-01T19:07:12Z",
+  "pushed_at": "2027-01-02T03:48:00Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 511,
+  "age_days": 512,
   "days_since_push": 0,
   "health_score": 56,
   "health_components": {
     "popularity": 72.7,
-    "momentum": 0.0,
+    "momentum": 0.2,
     "maintenance": 100.0,
     "documentation": 52.0,
     "accessibility": 58.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 0,
-    "days_span": 6,
-    "stars_per_day": 0.0,
-    "lifetime_stars_per_day": 8.42,
+    "stars_gained": 1,
+    "days_span": 5,
+    "stars_per_day": 0.2,
+    "lifetime_stars_per_day": 8.41,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "Pimzino/spec-workflow-mcp",
-    "readme_chars": 6525,
+    "readme_chars": 6721,
     "capabilities": [
       "agent-runtime",
       "mcp-support",
@@ -99,14 +99,15 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 1.073
+      "external_link_ratio": 1.042
     },
     "highlights": [],
     "summary_zh_native": "Spec Workflow 是一个 MCP 服务器，它让您的 AI 编程代理先写计划，再写代码。您在自己电脑上的仪表板中审阅计划的每个部分，只有在您批准后，代理才会继续。",
     "highlights_zh": [
+      "代理逐个完成任务。 仪表板会显示进度，以及已完成工作的日志。",
       "您在仪表板中审阅每份文档。 您可以批准，也可以添加评论并要求修改。代理会等待您的决定，然后再继续。",
       "您提出要一份规范。 例如：\"为通过电子邮件重置密码创建一份规范。\"",
-      "代理逐个完成任务。 仪表板会显示进度，以及已完成工作的日志。"
+      "登录：密码、团队账户、单点登录、Active Directory、从其他设备访问、Cloudflare Tunnel"
     ],
     "chinese_readme": "README.zh.md"
   },
@@ -115,11 +116,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:30+00:00",
+  "fetched_at": "2027-01-02T11:31:44+00:00",
   "categories": [
-    "model-routing"
+    "agent-runtime"
   ],
-  "primary_category": "model-routing",
+  "primary_category": "agent-runtime",
   "lifecycle": {
     "state": "active",
     "note_en": "",

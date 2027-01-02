@@ -13,18 +13,16 @@
 | Metric | Value |
 | --- | --- |
 | Stars | 548 |
-| Star velocity | 0.2/day (history basis, 5d span) |
+| Star velocity | 0.0/day (history basis, 5d span) |
 | Health score | 42/100 |
 | Documentation | 36/100 |
 | Tier | 👀 Watchlist |
-| Lifecycle | 🔻 Superseded |
+| Lifecycle | 🟢 Active |
 | License | MIT |
 | Language | JavaScript |
 | Created | 2026-03-28 |
-| Last push | 2026-10-01 (91 days ago) |
+| Last push | 2026-10-01 (92 days ago) |
 | Analyzed README | 8,208 chars from `raw:HEAD/README.md` |
-
-> ⚠️ **Superseded by [mindmuxai/brain.md](https://github.com/mindmuxai/brain.md)** — Superseded by mindmuxai/brain.md: covers 100% of capabilities (5/5).
 
 ## What it solves
 
@@ -72,7 +70,7 @@ Score **36/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 54.8 |
-| momentum | 0.2 |
+| momentum | 0.0 |
 | maintenance | 55.0 |
 | documentation | 36.0 |
 | accessibility | 85.0 |

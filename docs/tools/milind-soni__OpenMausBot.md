@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 33,833 |
-| Star velocity | 86.8/day (history basis, 5d span) |
-| Health score | 82/100 |
+| Stars | 33,927 |
+| Star velocity | 94.0/day (history basis, 5d span) |
+| Health score | 83/100 |
 | Documentation | 71/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2026-08-11 |
-| Last push | 2027-01-01 (0 days ago) |
-| Analyzed README | 39,044 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-02 (0 days ago) |
+| Analyzed README | 39,225 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -62,7 +62,7 @@
 
 ### GUI / desktop app
 
-> Also in the box: streaming replies with tool-run activity chips · dictation from the composer mic (on-device Apple speech recognition on macOS, Fish Audio speech-to-text on Windows and Linux, in the desktop app) · SupaM…
+> t least one engine: an agent CLI — claude or
 
 ### Notifications
 
@@ -70,7 +70,7 @@
 
 ### Voice input
 
-> microphone transcription remains unchanged.
+> x: streaming replies with tool-run activity chips · dictation from the
 
 ### Cross-agent support
 
@@ -112,7 +112,7 @@ Score **71/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 90.6 |
-| momentum | 72.3 |
+| momentum | 78.3 |
 | maintenance | 100.0 |
 | documentation | 71.0 |
 | accessibility | 66.0 |

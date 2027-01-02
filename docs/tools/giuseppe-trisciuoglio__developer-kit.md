@@ -17,12 +17,14 @@
 | Health score | 39/100 |
 | Documentation | 59/100 |
 | Tier | 👀 Watchlist |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Python |
 | Created | 2025-10-21 |
-| Last push | 2026-09-10 (113 days ago) |
+| Last push | 2026-09-10 (114 days ago) |
 | Analyzed README | 9,755 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [breferrari/obsidian-mind](https://github.com/breferrari/obsidian-mind)** — Superseded by breferrari/obsidian-mind: covers 100% of capabilities (5/5).
 
 ## What it solves
 

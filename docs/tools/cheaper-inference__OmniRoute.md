@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 98,602 |
-| Star velocity | 352.4/day (history basis, 5d span) |
+| Stars | 99,031 |
+| Star velocity | 370.8/day (history basis, 5d span) |
 | Health score | 94/100 |
 | Documentation | 84/100 |
 | Tier | 🏆 Flagship |
@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-02-13 |
-| Last push | 2027-01-01 (0 days ago) |
-| Analyzed README | 227,747 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-02 (0 days ago) |
+| Analyzed README | 229,614 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -44,7 +44,7 @@
 
 ### Workspace isolation
 
-> th The smallest reliable development loop for a PR docs/ops/CONTRIBUTIONGOLDENPATH.md
+> te GitHub repository or rclone remote and restores it on another machine.
 
 ### Model / provider routing
 
@@ -84,13 +84,17 @@
 
 > uest docs/getting-started/AUTO-COMBO-GUIDE.md
 
+### Team collaboration
+
+> e Radar page →** · **How Radar works →**
+
 ### GUI / desktop app
 
 > made units in contrib/podman
 
 ### Notifications
 
-> models.** Text-to-speech adds Azure AI Speech, Vercel AI Gateway and local Ollama.
+> anage or admin (all tools), or with mcp:connect plus the scopes of the tools you need.
 
 ### Cross-agent support
 

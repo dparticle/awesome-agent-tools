@@ -7,8 +7,8 @@
   "description": "Open-source AI screen recorder and Loom alternative for Mac, Windows and Linux. Record your screen and talk: AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
   "homepage": "https://clipy.online",
   "stars": 6671,
-  "forks": 5395,
-  "open_issues": 143,
+  "forks": 5391,
+  "open_issues": 144,
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [
@@ -34,33 +34,33 @@
     "windows"
   ],
   "created_at": "2026-11-22T16:08:49Z",
-  "updated_at": "2027-01-01T10:40:42Z",
-  "pushed_at": "2027-01-01T03:16:59Z",
+  "updated_at": "2027-01-02T11:19:39Z",
+  "pushed_at": "2027-01-02T02:06:52Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 39,
+  "age_days": 40,
   "days_since_push": 0,
-  "health_score": 84,
+  "health_score": 79,
   "health_components": {
     "popularity": 76.5,
-    "momentum": 100.0,
+    "momentum": 80.8,
     "maintenance": 100.0,
     "documentation": 65.0,
     "accessibility": 65.0
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 661,
+    "stars_gained": 485,
     "days_span": 5,
-    "stars_per_day": 132.2,
-    "lifetime_stars_per_day": 171.05,
+    "stars_per_day": 97.0,
+    "lifetime_stars_per_day": 166.78,
     "basis": "history",
     "is_fast_riser": true
   },
   "analysis": {
     "full_name": "clipy-recorder/clipy",
-    "readme_chars": 38815,
+    "readme_chars": 38923,
     "capabilities": [
       "auto-failover",
       "mobile-access",
@@ -77,11 +77,11 @@
     "capability_evidence": {
       "auto-failover": "i@latest setup --on-device",
       "mobile-access": "",
-      "model-routing": "he Gemini CLI extension with the same /watch command, generated from the Claude watch skill.",
-      "api-gateway": "he Gemini CLI extension with the same /watch command, generated from the Claude watch skill.",
+      "model-routing": "ugins/gemini-watch The Gemini CLI extension with a /watch command that runs the Clipy CLI.",
+      "api-gateway": "ugins/gemini-watch The Gemini CLI extension with a /watch command that runs the Clipy CLI.",
       "billing-metering": "Then show your AI agent how it's done: record your screen, talk it through, press Enter, and Claude Code opens with the recording and gets to work.",
       "agent-runtime": "ew, if you have it With winget, which asks you to accept its terms With apt, dnf or pacman, which asks for your password",
-      "mcp-support": "dex, or only the Clipy skill with --skill-only.",
+      "mcp-support": "ly the Clipy skill with --skill-only.",
       "self-hosted": "",
       "team-collaboration": "",
       "gui-desktop": "Cursor and it knows what you showed it.",
@@ -169,7 +169,7 @@
       "signals": [
         "link-directory table of contents"
       ],
-      "external_link_ratio": 0.953
+      "external_link_ratio": 0.951
     },
     "highlights": [
       "For every recording your agent starts: clipy speech on-device, or npx -y @clipy/cli@latest setup --on-device",
@@ -186,11 +186,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:27+00:00",
+  "fetched_at": "2027-01-02T11:31:40+00:00",
   "categories": [
+    "agent-runtime-desktop-ui",
     "billing-2",
-    "gateways",
-    "model-routing"
+    "gateways"
   ],
   "primary_category": "gateways",
   "lifecycle": {

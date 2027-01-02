@@ -6,7 +6,7 @@
   "url": "https://github.com/scope-recall/scope-recall-hermes",
   "description": "Local long-term memory for Hermes, Codex, Claude Code, WorkBuddy and dsh agents: one SQLite store, source-backed recall, and tools to inspect, correct or delete what is remembered.",
   "homepage": "",
-  "stars": 553,
+  "stars": 554,
   "forks": 55,
   "open_issues": 11,
   "language": "Python",
@@ -33,12 +33,12 @@
     "vector-search"
   ],
   "created_at": "2026-05-15T10:56:00Z",
-  "updated_at": "2026-12-30T14:45:58Z",
-  "pushed_at": "2027-01-01T10:54:41Z",
+  "updated_at": "2027-01-02T07:26:09Z",
+  "pushed_at": "2027-01-01T13:05:16Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 231,
+  "age_days": 232,
   "days_since_push": 0,
   "health_score": 57,
   "health_components": {
@@ -139,11 +139,11 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:51:06+00:00",
+  "fetched_at": "2027-01-02T11:32:25+00:00",
   "categories": [
-    "agent-runtime-desktop-ui"
+    "memory-sessions"
   ],
-  "primary_category": "agent-runtime-desktop-ui",
+  "primary_category": "memory-sessions",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -2,7 +2,7 @@
 
 # framerslab/agentos
 
-> Open-source TypeScript runtime (Apache-2.0) for persistent AI agents with batched hybrid memory, pooled local ONNX reranking, verified conversation history, and multi-agent teams.
+> Open-source TypeScript runtime for AI agents, multi-agent teams, persistent personas, guardrails, and voice.
 
 [Repository](https://github.com/framerslab/agentos) · [Back to index](../../README.md) · Category: **None**
 
@@ -12,37 +12,51 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 702 |
+| Stars | 703 |
 | Star velocity | 0.4/day (history basis, 5d span) |
-| Health score | 50/100 |
-| Documentation | 67/100 |
+| Health score | 51/100 |
+| Documentation | 72/100 |
 | Tier | 🔹 Notable |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | Apache-2.0 |
 | Language | TypeScript |
 | Created | 2025-10-28 |
-| Last push | 2027-01-01 (0 days ago) |
-| Analyzed README | 19,651 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-02 (0 days ago) |
+| Analyzed README | 30,072 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** — Superseded by HKUDS/DeepTutor: covers 100% of capabilities (8/8).
 
 ## What it solves
 
+### Automatic failover
+
+> *LLM providers & automatic failover* *15 providers + Ollama + Claude/Gemini CLIs (default-on fallback)* 40+ via AI SDK Via LangChain 30+ provider packages OpenAI (+ AI SDK / LiteLLM adapters) Multi-provider plugins Mult…
+
 ### Multi-agent orchestration
 
-> () at a SOUL.md folder, which opens memory/.store/memory.sqlite by default and adds premise checks when cognitive memory or premiseGuard: {} is enabled; inline souls do not open a file store):
+> L6-v2', revision: '233902d25c440f23af6f7d6e94d2946bac0bee0a' } *(or 'none')*
 
 ### Model / provider routing
 
-> ming runtime with a built-in persona (reads OPENAIAPIKEY, ANTHROPICAPIKEY, or any configured provider key):
-
-### Billing & metering
-
-> - Customer support, billing & operations copilots: PremiseContradictionGuardrail runs by default on cognitive-memory gmi() and souledAgent() sessions (and createPremiseGuard() wraps external memory stacks), checking cla…
+> s-encoder.mjs In-process local ONNX cross-encoder reranking
 
 ### Session persistence
 
 ### Memory & context
 
-> hed hybrid memory, pooled local ONNX reranking, verified conversation history, and multi-agent teams.
+> 8 mechanisms, Stacked GraphRAG)** semanticRecall + Observational Thread checkpoints + BaseStore — Session history Room vector store LLM fact extraction + graph Short/long-term + entity RAG
+
+### Security & isolation
+
+> **Streaming PII/secret redaction & hard SpendBudget caps** **Built-in (6 packs + SpendBudget + GUARDS.md)** Guardrail processors Custom node middleware Custom transformStream Input / output / tool guardrails Plugin-based
+
+### Self-hostable
+
+> AgentOS combines stateful personas, SQLite/PostgreSQL cognitive memory, streaming and history guardrails, multi-agent orchestration, sandboxed runtime tool forging, and voice/channel adapters in one self-hosted TypeScri…
+
+### Cross-agent support
+
+> Mentions Amp, Gemini CLI
 
 ## Setup reality check
 
@@ -59,7 +73,7 @@
 
 ## Documentation quality
 
-Score **67/100**, based on these detected signals:
+Score **72/100**, based on these detected signals:
 
 - contains code blocks
 - contains screenshots/diagrams
@@ -72,6 +86,7 @@ Score **67/100**, based on these detected signals:
 - links to dedicated docs
 - reports benchmarks
 - explains architecture
+- long, detailed README
 
 ## Score breakdown
 
@@ -80,7 +95,7 @@ Score **67/100**, based on these detected signals:
 | popularity | 56.9 |
 | momentum | 0.3 |
 | maintenance | 100.0 |
-| documentation | 67.0 |
+| documentation | 72.0 |
 | accessibility | 25.0 |
 
 ---

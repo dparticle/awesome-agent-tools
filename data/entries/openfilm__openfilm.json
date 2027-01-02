@@ -6,9 +6,9 @@
   "url": "https://github.com/openfilm/openfilm",
   "description": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
   "homepage": "https://openfilm.dev",
-  "stars": 12927,
-  "forks": 1348,
-  "open_issues": 37,
+  "stars": 13133,
+  "forks": 1374,
+  "open_issues": 38,
   "language": "JavaScript",
   "license": "MIT",
   "topics": [
@@ -22,16 +22,16 @@
     "video-editor"
   ],
   "created_at": "2026-10-04T09:29:07Z",
-  "updated_at": "2027-01-01T12:45:24Z",
-  "pushed_at": "2027-01-01T12:45:42Z",
+  "updated_at": "2027-01-02T11:22:24Z",
+  "pushed_at": "2027-01-02T10:20:16Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 89,
+  "age_days": 90,
   "days_since_push": 0,
   "health_score": 87,
   "health_components": {
-    "popularity": 82.2,
+    "popularity": 82.4,
     "momentum": 100.0,
     "maintenance": 100.0,
     "documentation": 47.0,
@@ -39,10 +39,10 @@
   },
   "tier": "flagship",
   "momentum": {
-    "stars_gained": 1523,
+    "stars_gained": 1629,
     "days_span": 5,
-    "stars_per_day": 304.6,
-    "lifetime_stars_per_day": 145.25,
+    "stars_per_day": 325.8,
+    "lifetime_stars_per_day": 145.92,
     "basis": "history",
     "is_fast_riser": true
   },
@@ -121,8 +121,8 @@
     ],
     "summary_zh_native": "OpenFilm 让任何编程智能体都能做视频，再配上编辑器，它做出的一切你都能改。",
     "highlights_zh": [
-      "调色：用示波器、色轮和曲线给每个片段调色，支持相机 Log 素材和 .cube LUT。",
       "智能体来做。 用 Claude Code、Codex、其他编程智能体，或桌面版自带的智能体。它找素材、音乐和配音，写好每个镜头再剪到一起，你在旁边看着片子成形。",
+      "调色：用示波器、色轮和曲线给每个片段调色，支持相机 Log 素材和 .cube LUT。",
       "剪辑：完整的时间线，放片段、文字、字幕、配音和声音。",
       "指着说。 一个片段、某一刻、时间线上的一段、画面里的一块、一句字幕、画布上的一张卡片。指给它，说你想怎么改，智能体就知道你说的是哪里。"
     ],
@@ -133,11 +133,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:49:54+00:00",
+  "fetched_at": "2027-01-02T11:30:58+00:00",
   "categories": [
-    "model-routing"
+    "agent-runtime-desktop-ui",
+    "desktop-ui"
   ],
-  "primary_category": "model-routing",
+  "primary_category": "agent-runtime-desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

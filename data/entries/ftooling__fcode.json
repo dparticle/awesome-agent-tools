@@ -6,9 +6,9 @@
   "url": "https://github.com/ftooling/fcode",
   "description": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, OS sandboxes, MCP/ACP, and /swarm.",
   "homepage": "https://ftooling.dev/fcode/",
-  "stars": 373,
-  "forks": 16,
-  "open_issues": 39,
+  "stars": 374,
+  "forks": 18,
+  "open_issues": 26,
   "language": "Rust",
   "license": "AGPL-3.0",
   "topics": [
@@ -34,33 +34,33 @@
     "tui"
   ],
   "created_at": "2026-12-17T20:32:54Z",
-  "updated_at": "2027-01-01T11:30:49Z",
-  "pushed_at": "2027-01-01T01:09:50Z",
+  "updated_at": "2027-01-02T10:51:01Z",
+  "pushed_at": "2027-01-02T11:11:05Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 14,
+  "age_days": 15,
   "days_since_push": 0,
   "health_score": 54,
   "health_components": {
-    "popularity": 51.4,
-    "momentum": 2.7,
+    "popularity": 51.5,
+    "momentum": 2.4,
     "maintenance": 100.0,
     "documentation": 45.0,
     "accessibility": 100.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 16,
-    "days_span": 5,
-    "stars_per_day": 3.2,
-    "lifetime_stars_per_day": 26.64,
+    "stars_gained": 17,
+    "days_span": 6,
+    "stars_per_day": 2.83,
+    "lifetime_stars_per_day": 24.93,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "ftooling/fcode",
-    "readme_chars": 8257,
+    "readme_chars": 9354,
     "capabilities": [
       "multi-agent-orchestration",
       "worktree-isolation",
@@ -71,7 +71,7 @@
       "cross-agent-support"
     ],
     "capability_evidence": {
-      "multi-agent-orchestration": "tables: docs/BENCHMARKS.md.",
+      "multi-agent-orchestration": "Terminal CLI LiteLLM Search/replace + auto-commits; architect/editor + repo map Repo map only (no MCP/ACP)",
       "worktree-isolation": "",
       "model-routing": "ipt (repo read-only, final 2.0.0) VS Code, JetBrains, CLI config.yaml providers Autocomplete + apply; IDE agent mode + CLI Context providers, MCP",
       "agent-runtime": "",
@@ -114,7 +114,8 @@
       "platforms": [
         "macOS",
         "Windows",
-        "Linux"
+        "Linux",
+        "Web"
       ],
       "note_en": "Turnkey. install via npx one-liner, Homebrew install; needs npm install/build; configure config.json/yaml/toml; GUI application",
       "note_zh": "开箱即用。可通过 npx one-liner、Homebrew install 安装；需要 npm install/build；需配置 config.json/yaml/toml；GUI application"
@@ -148,7 +149,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.969
+      "external_link_ratio": 0.855
     },
     "highlights": [
       "Small and fast. Written in Rust, no Node.js, Python or Electron. fcode --version answers in 1.27 ms, and the background daemon needs 15 MiB while idle.",
@@ -165,12 +166,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:51:21+00:00",
+  "fetched_at": "2027-01-02T11:32:41+00:00",
   "categories": [
-    "isolation-parallelism",
-    "model-routing"
+    "agent-runtime-desktop-ui",
+    "desktop-ui"
   ],
-  "primary_category": "isolation-parallelism",
+  "primary_category": "agent-runtime-desktop-ui",
   "lifecycle": {
     "state": "active",
     "note_en": "",

@@ -7,7 +7,7 @@
   "description": "Not static workflows. Live agent scheduling. Open-source scheduler, MCP server, and skill for Claude Code, Codex, Cursor, Grok & more — route by live quota, guard file scope, cross-review diffs, and approve from your phone.",
   "homepage": "https://nexting.ai",
   "stars": 2326,
-  "forks": 609,
+  "forks": 636,
   "open_issues": 6,
   "language": "TypeScript",
   "license": "MIT",
@@ -35,11 +35,11 @@
   ],
   "created_at": "2026-03-10T08:15:23Z",
   "updated_at": "2027-01-01T08:42:44Z",
-  "pushed_at": "2027-01-01T11:18:08Z",
+  "pushed_at": "2027-01-02T11:02:19Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 297,
+  "age_days": 298,
   "days_since_push": 0,
   "health_score": 55,
   "health_components": {
@@ -54,13 +54,13 @@
     "stars_gained": 3,
     "days_span": 5,
     "stars_per_day": 0.6,
-    "lifetime_stars_per_day": 7.83,
+    "lifetime_stars_per_day": 7.81,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "Nexting-ai/nexting",
-    "readme_chars": 8862,
+    "readme_chars": 9382,
     "capabilities": [
       "quota-management",
       "remote-control",
@@ -77,8 +77,8 @@
       "remote-control": "",
       "mobile-access": "",
       "model-routing": "re availability, remaining quota and performance on similar tasks.",
-      "skills-plugins": "alk to your agent without taking out your phone.",
-      "mcp-support": "ent — Talk to your agent without taking out your phone.",
+      "skills-plugins": "y for Android with npm run self-build -- android-community for native chat, task approvals and reports over HTTPS or forwarded USB.",
+      "mcp-support": "droid with npm run self-build -- android-community for native chat, task approvals and reports over HTTPS or forwarded USB.",
       "security-isolation": "adapters packages/bridge/ Native CLI & ACP agent adapters and local supervisor daemon",
       "self-hosted": "ages/bridge/ Native CLI & ACP agent adapters and local supervisor daemon",
       "cross-agent-support": "Mentions Claude Code, Codex, Cursor, OpenCode"
@@ -147,18 +147,18 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 0.564
+      "external_link_ratio": 0.533
     },
     "highlights": [
-      "Companion clients · You can build the web and iOS clients.",
       "Desktop · Verified on macOS. Linux and Windows support is in progress.",
+      "Companion clients · Build the Web, iPhone and Android clients.",
       "Before delegation, compare availability, remaining quota and performance on similar tasks."
     ],
     "summary_zh_native": "开源。赋予 Agent 像你一样调度 Agent 的能力——读懂每个 Agent 的实时上下文，把任务交给最熟悉这项工作的那一个。",
     "highlights_zh": [
       "桌面端 · macOS 已验证，Linux 和 Windows 支持仍在完善。",
-      "随身客户端 · Web 和 iOS 版可自行构建，Android 版处于实验阶段。",
       "硬件与早期生态：devices/（开放硬件设备 SDK）· hardware-opensource/（开源 DIY 语音 PIN）· plugin/（OpenClaw 频道插件）",
+      "随身客户端 · Web、iPhone 和安卓均可自行构建。",
       "Nexting Ring · 开发中 — 不用掏出手机，就能和 Agent 对话。"
     ],
     "chinese_readme": "README.zh-CN.md"
@@ -168,9 +168,8 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:36+00:00",
+  "fetched_at": "2027-01-02T11:31:51+00:00",
   "categories": [
-    "gateways",
     "mobile",
     "model-routing-2"
   ],

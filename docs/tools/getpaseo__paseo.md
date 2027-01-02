@@ -12,17 +12,17 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 29,537 |
-| Star velocity | 105.8/day (history basis, 5d span) |
-| Health score | 85/100 |
+| Stars | 29,595 |
+| Star velocity | 98.8/day (history basis, 5d span) |
+| Health score | 83/100 |
 | Documentation | 52/100 |
 | Tier | 🏆 Flagship |
 | Lifecycle | 🟢 Active |
 | License | NOASSERTION |
 | Language | TypeScript |
 | Created | 2025-10-13 |
-| Last push | 2027-01-01 (0 days ago) |
-| Analyzed README | 10,069 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-02 (0 days ago) |
+| Analyzed README | 10,134 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -40,11 +40,11 @@
 
 ### Workspace isolation
 
-> Mistral Vibe, Muse Code, and many other agents as you installed them, with your skills and configuration.
+> , Grok Build, Muse Code, and many other agents as you installed them, with your skills and configuration.
 
 ### Model / provider routing
 
-> and subscriptions: Paseo runs Claude Code, Codex, Copilot, OpenCode, Pi, Cursor, Antigravity, Mistral Vibe, Muse Code, and many other agents as you installed them, with your skills and configuration.
+> tions: Paseo runs Claude Code, Codex, Copilot, OpenCode, Pi, Cursor, Antigravity, Mistral Vibe, Grok Build, Muse Code, and many other agents as you installed them, with your skills and configuration.
 
 ### Skills & plugins
 
@@ -107,7 +107,7 @@ Score **52/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 89.4 |
-| momentum | 88.2 |
+| momentum | 82.3 |
 | maintenance | 100.0 |
 | documentation | 52.0 |
 | accessibility | 84.0 |

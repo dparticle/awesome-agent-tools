@@ -21,8 +21,8 @@
 | License | MIT |
 | Language | TypeScript |
 | Created | 2026-03-10 |
-| Last push | 2027-01-01 (0 days ago) |
-| Analyzed README | 8,862 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-02 (0 days ago) |
+| Analyzed README | 9,382 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
@@ -40,11 +40,11 @@
 
 ### Skills & plugins
 
-> alk to your agent without taking out your phone.
+> y for Android with npm run self-build -- android-community for native chat, task approvals and reports over HTTPS or forwarded USB.
 
 ### MCP support
 
-> ent — Talk to your agent without taking out your phone.
+> droid with npm run self-build -- android-community for native chat, task approvals and reports over HTTPS or forwarded USB.
 
 ### Security & isolation
 

@@ -35,7 +35,7 @@
   "is_fork": false,
   "default_branch": "main",
   "age_days": 293,
-  "days_since_push": 50,
+  "days_since_push": 51,
   "health_score": 49,
   "health_components": {
     "popularity": 54.9,
@@ -143,27 +143,25 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:51:06+00:00",
+  "fetched_at": "2027-01-02T11:32:25+00:00",
   "categories": [
-    "agent-runtime-desktop-ui",
-    "desktop-ui",
-    "sessions"
+    "desktop-ui"
   ],
-  "primary_category": "agent-runtime-desktop-ui",
+  "primary_category": "desktop-ui",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by huytieu/COG-second-brain: covers 100% of capabilities (5/5).",
-    "note_zh": "已被 huytieu/COG-second-brain 取代：covers 100% of capabilities (5/5)。",
-    "superseded_by": "huytieu/COG-second-brain",
+    "note_en": "Superseded by thedivergentai/Game-Dev-Agentic-Skills: covers 100% of capabilities (5/5).",
+    "note_zh": "已被 thedivergentai/Game-Dev-Agentic-Skills 取代：covers 100% of capabilities (5/5)。",
+    "superseded_by": "thedivergentai/Game-Dev-Agentic-Skills",
     "challenger": "",
     "supersede": {
       "incumbent": "vibeeval/vibecosystem",
-      "challenger": "huytieu/cog-second-brain",
+      "challenger": "thedivergentai/game-dev-agentic-skills",
       "incumbent_name": "vibeeval/vibecosystem",
-      "challenger_name": "huytieu/COG-second-brain",
+      "challenger_name": "thedivergentai/Game-Dev-Agentic-Skills",
       "kind": "supersede",
       "source": "auto",
-      "confidence": "medium",
+      "confidence": "high",
       "coverage": 1.0,
       "covered": [
         "cross-agent-support",
@@ -172,15 +170,15 @@
         "multi-agent-orchestration",
         "skills-plugins"
       ],
-      "star_ratio": 2.951,
-      "momentum_ratio": 48.0,
-      "setup_delta": 6,
-      "dominance": 0.966,
+      "star_ratio": 2.108,
+      "momentum_ratio": 208.0,
+      "setup_delta": -16,
+      "dominance": 0.92,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "2.95x the stars (1,635 vs 554)",
-        "48.00x the star velocity (2.4/day vs 0.0/day)",
-        "slightly heavier setup (+6 friction, within tolerance)"
+        "2.11x the stars (1,168 vs 554)",
+        "208.00x the star velocity (10.4/day vs 0.0/day)",
+        "no harder to set up (21 vs 37 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -197,15 +195,14 @@
           "gui-desktop",
           "mcp-support",
           "memory-context",
-          "model-routing",
           "multi-agent-orchestration",
-          "skills-plugins",
-          "team-collaboration"
+          "parallel-execution",
+          "skills-plugins"
         ],
         "incumbent_health": 49,
-        "challenger_health": 57,
+        "challenger_health": 55,
         "incumbent_setup_score": 37,
-        "challenger_setup_score": 43
+        "challenger_setup_score": 21
       }
     }
   }

@@ -6,33 +6,33 @@
   "url": "https://github.com/kagisearch/kagimcp",
   "description": "The Official Model Context Protocol (MCP) server for Kagi Search & other tools.",
   "homepage": "",
-  "stars": 591,
+  "stars": 592,
   "forks": 54,
   "open_issues": 8,
   "language": "Python",
   "license": "MIT",
   "topics": [],
   "created_at": "2024-12-13T02:41:16Z",
-  "updated_at": "2027-01-01T03:25:04Z",
+  "updated_at": "2027-01-01T16:48:07Z",
   "pushed_at": "2026-12-08T21:54:34Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 749,
-  "days_since_push": 23,
+  "age_days": 750,
+  "days_since_push": 24,
   "health_score": 46,
   "health_components": {
     "popularity": 55.4,
-    "momentum": 0.3,
+    "momentum": 0.5,
     "maintenance": 92.0,
     "documentation": 35.0,
     "accessibility": 54.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 2,
+    "stars_gained": 3,
     "days_span": 5,
-    "stars_per_day": 0.4,
+    "stars_per_day": 0.6,
     "lifetime_stars_per_day": 0.79,
     "basis": "history",
     "is_fast_riser": false
@@ -124,22 +124,22 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:51:04+00:00",
+  "fetched_at": "2027-01-02T11:32:24+00:00",
   "categories": [
     "gateways"
   ],
   "primary_category": "gateways",
   "lifecycle": {
     "state": "superseded",
-    "note_en": "Superseded by langfuse/langfuse: covers 100% of capabilities (4/4).",
-    "note_zh": "已被 langfuse/langfuse 取代：covers 100% of capabilities (4/4)。",
-    "superseded_by": "langfuse/langfuse",
+    "note_en": "Superseded by nexu-io/open-design: covers 100% of capabilities (4/4).",
+    "note_zh": "已被 nexu-io/open-design 取代：covers 100% of capabilities (4/4)。",
+    "superseded_by": "nexu-io/open-design",
     "challenger": "",
     "supersede": {
       "incumbent": "kagisearch/kagimcp",
-      "challenger": "langfuse/langfuse",
+      "challenger": "nexu-io/open-design",
       "incumbent_name": "kagisearch/kagimcp",
-      "challenger_name": "langfuse/langfuse",
+      "challenger_name": "nexu-io/open-design",
       "kind": "supersede",
       "source": "auto",
       "confidence": "high",
@@ -150,15 +150,15 @@
         "model-routing",
         "self-hosted"
       ],
-      "star_ratio": 66.453,
-      "momentum_ratio": 89.0,
-      "setup_delta": -22,
+      "star_ratio": 193.225,
+      "momentum_ratio": 197.667,
+      "setup_delta": -17,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (4/4)",
-        "66.45x the stars (39,274 vs 591)",
-        "89.00x the star velocity (35.6/day vs 0.4/day)",
-        "no harder to set up (24 vs 46 friction)"
+        "193.22x the stars (114,389 vs 592)",
+        "197.67x the star velocity (118.6/day vs 0.6/day)",
+        "no harder to set up (29 vs 46 friction)"
       ],
       "reasons_zh": [],
       "evidence": {
@@ -170,19 +170,21 @@
         ],
         "challenger_capabilities": [
           "agent-runtime",
+          "api-gateway",
           "cross-agent-support",
           "gui-desktop",
           "mcp-support",
+          "mobile-access",
           "model-routing",
-          "multi-agent-orchestration",
+          "quota-distribution",
           "self-hosted",
-          "skills-plugins",
-          "usage-analytics"
+          "session-persistence",
+          "skills-plugins"
         ],
         "incumbent_health": 46,
-        "challenger_health": 76,
+        "challenger_health": 95,
         "incumbent_setup_score": 46,
-        "challenger_setup_score": 24
+        "challenger_setup_score": 29
       }
     }
   }

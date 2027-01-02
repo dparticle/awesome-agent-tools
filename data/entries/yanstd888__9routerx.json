@@ -6,9 +6,9 @@
   "url": "https://github.com/yanstd888/9routerx",
   "description": "Self-hosted LLM gateway in one Go binary: 416 providers, 248 free models. Use Claude Code, Cursor, Codex & Cline: auto-failover, token saver, reversible compaction, per-key budgets. 9Router / LiteLLM alternative.",
   "homepage": "https://9routerx.yanstd.dev/",
-  "stars": 443,
+  "stars": 448,
   "forks": 220,
-  "open_issues": 15,
+  "open_issues": 3,
   "language": "Go",
   "license": "MIT",
   "topics": [
@@ -34,8 +34,8 @@
     "token-saver"
   ],
   "created_at": "2026-11-07T11:54:33Z",
-  "updated_at": "2027-01-01T03:38:55Z",
-  "pushed_at": "2027-01-01T12:25:54Z",
+  "updated_at": "2027-01-02T10:02:25Z",
+  "pushed_at": "2027-01-02T11:21:35Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
@@ -43,24 +43,24 @@
   "days_since_push": 0,
   "health_score": 54,
   "health_components": {
-    "popularity": 52.9,
-    "momentum": 2.8,
+    "popularity": 53.0,
+    "momentum": 3.5,
     "maintenance": 100.0,
     "documentation": 76.0,
     "accessibility": 52.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 17,
+    "stars_gained": 21,
     "days_span": 5,
-    "stars_per_day": 3.4,
-    "lifetime_stars_per_day": 8.05,
+    "stars_per_day": 4.2,
+    "lifetime_stars_per_day": 8.15,
     "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
     "full_name": "yanstd888/9routerx",
-    "readme_chars": 43730,
+    "readme_chars": 45132,
     "capabilities": [
       "multi-account-switching",
       "auto-failover",
@@ -83,7 +83,7 @@
       "model-routing": "law and certain Node/Go CLIs) resolve localhost to IPv6 ::1 first and fail to connect.",
       "api-gateway": "9RouterX: self-hosted LLM gateway and token saver in one Go binary, with provider, free-model, keyless and MCP tool counts",
       "usage-analytics": "r credential forms (API key, OAuth, Kiro JSON import, cookie paste, browser capture), model health and combo building.",
-      "agent-runtime": "nthropic Messages, the Responses API, embeddings, model catalogs and Ollama-compatible chat on port 20128, plus an MCP server and opt-in A2A routes.",
+      "agent-runtime": "his README in: English • Bahasa Indonesia • Русский • 中文 • 日本語 • Español • Português • Deutsch • Français • Türkçe • العربية",
       "mcp-support": "9RouterX: self-hosted LLM gateway and token saver in one Go binary, with provider, free-model, keyless and MCP tool counts",
       "self-hosted": "9RouterX: self-hosted LLM gateway and token saver in one Go binary, with provider, free-model, keyless and MCP tool counts",
       "team-collaboration": "tarts, a request rate limit, a CIDR allowlist, a custom system prompt and scoped endpoint permissions.",
@@ -178,7 +178,7 @@
       "is_list": false,
       "score": 0,
       "signals": [],
-      "external_link_ratio": 2.31
+      "external_link_ratio": 2.26
     },
     "highlights": [
       "vs OmniRoute: a TypeScript gateway with a larger catalog ( 516 providers, 304 free models and 22 routing strategies per its README, checked 2026-12-13 ).",
@@ -195,13 +195,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:51:16+00:00",
+  "fetched_at": "2027-01-02T11:32:35+00:00",
   "categories": [
+    "agent-runtime-desktop-ui",
     "gateways",
-    "gateways-2",
-    "model-routing"
+    "model-routing-2"
   ],
-  "primary_category": "gateways-2",
+  "primary_category": "gateways",
   "lifecycle": {
     "state": "active",
     "note_en": "",

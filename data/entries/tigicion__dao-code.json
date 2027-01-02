@@ -26,23 +26,23 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "master",
-  "age_days": 207,
-  "days_since_push": 12,
-  "health_score": 53,
+  "age_days": 208,
+  "days_since_push": 13,
+  "health_score": 52,
   "health_components": {
     "popularity": 55.6,
-    "momentum": 2.4,
+    "momentum": 0.0,
     "maintenance": 92.0,
     "documentation": 66.0,
     "accessibility": 66.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 606,
-    "days_span": 207,
-    "stars_per_day": 2.93,
-    "lifetime_stars_per_day": 2.93,
-    "basis": "lifetime",
+    "stars_gained": 0,
+    "days_span": 5,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 2.91,
+    "basis": "history",
     "is_fast_riser": false
   },
   "analysis": {
@@ -162,13 +162,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:51:03+00:00",
+  "fetched_at": "2027-01-02T11:32:22+00:00",
   "categories": [
-    "agent-runtime-desktop-ui",
-    "isolation-parallelism",
-    "model-routing"
+    "desktop-ui",
+    "isolation",
+    "memory-sessions"
   ],
-  "primary_category": "agent-runtime-desktop-ui",
+  "primary_category": "isolation",
   "lifecycle": {
     "state": "active",
     "note_en": "",

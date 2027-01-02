@@ -8,7 +8,7 @@
   "homepage": "https://lnyo-cly.github.io/ai4j/",
   "stars": 442,
   "forks": 59,
-  "open_issues": 6,
+  "open_issues": 4,
   "language": "Java",
   "license": "Apache-2.0",
   "topics": [
@@ -34,11 +34,11 @@
   ],
   "created_at": "2024-08-17T08:59:56Z",
   "updated_at": "2026-12-31T17:16:06Z",
-  "pushed_at": "2026-12-31T17:32:42Z",
+  "pushed_at": "2027-01-02T10:23:14Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 867,
+  "age_days": 868,
   "days_since_push": 0,
   "health_score": 52,
   "health_components": {
@@ -51,7 +51,7 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 0,
-    "days_span": 38,
+    "days_span": 39,
     "stars_per_day": 0.0,
     "lifetime_stars_per_day": 0.51,
     "basis": "history",
@@ -156,13 +156,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:51:16+00:00",
+  "fetched_at": "2027-01-02T11:32:36+00:00",
   "categories": [
     "agent-runtime-desktop-ui",
-    "model-routing",
-    "sessions"
+    "desktop-ui",
+    "memory-sessions"
   ],
-  "primary_category": "agent-runtime-desktop-ui",
+  "primary_category": "memory-sessions",
   "lifecycle": {
     "state": "active",
     "note_en": "",

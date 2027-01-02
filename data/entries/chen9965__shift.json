@@ -6,7 +6,7 @@
   "url": "https://github.com/chen9965/shift",
   "description": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
   "homepage": "",
-  "stars": 1420,
+  "stars": 1422,
   "forks": 203,
   "open_issues": 16,
   "language": "JavaScript",
@@ -30,27 +30,27 @@
     "typescript"
   ],
   "created_at": "2026-11-30T17:27:36Z",
-  "updated_at": "2026-12-29T19:48:45Z",
+  "updated_at": "2027-01-01T20:47:14Z",
   "pushed_at": "2026-12-29T16:04:34Z",
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 31,
-  "days_since_push": 2,
+  "age_days": 32,
+  "days_since_push": 3,
   "health_score": 58,
   "health_components": {
-    "popularity": 63.0,
-    "momentum": 0.6,
+    "popularity": 63.1,
+    "momentum": 0.0,
     "maintenance": 100.0,
     "documentation": 73.0,
     "accessibility": 70.0
   },
   "tier": "notable",
   "momentum": {
-    "stars_gained": 6,
-    "days_span": 8,
-    "stars_per_day": 0.75,
-    "lifetime_stars_per_day": 45.81,
+    "stars_gained": 0,
+    "days_span": 5,
+    "stars_per_day": 0.0,
+    "lifetime_stars_per_day": 44.44,
     "basis": "history",
     "is_fast_riser": false
   },
@@ -175,7 +175,7 @@
       "本机存储包括 Git 工作树和会话、事件数据库（Windows 默认路径为 %APPDATA%\\Shift\\data\\mcp-runtime\\shift.sqlite）。",
       "严格 拦截 > 询问 > 允许 规则引擎：支持命令前缀与路径通配符，内置安全包装器剥离与复合命令（&& / |）逐段校验；拒绝时可附纠偏说明直接回传模型。",
       "内置 Skill 市场一键发现与录用：直接在 Shift 内浏览、搜索并一键录用来自 skills.sh、任意 GitHub 技能仓库 或 本地目录 的专家 Skill，自动锁定 Commit / 内容哈希，更新清晰可控。",
-      "只读零打扰 + 前缀一键「始终允许」：git status / git diff / rg / docker ps 等只读检查在所有模式下静默放行；审批弹窗自动提取安全命令前缀（如 run_command(npm run dev *)）记住到项目或全局规则。"
+      "把多名“专家员工”编进同一个并行团队：可以直接把产品评审、TDD 专家、业务开发等多名录用员工编入同一张并行 DAG 里协同作战，也可以随时单独委派任意专家。"
     ],
     "chinese_readme": "README.zh-CN.md"
   },
@@ -184,13 +184,13 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:50:41+00:00",
+  "fetched_at": "2027-01-02T11:31:57+00:00",
   "categories": [
+    "agent-runtime-desktop-ui",
     "desktop-ui",
-    "isolation-parallelism",
-    "model-routing"
+    "isolation"
   ],
-  "primary_category": "isolation-parallelism",
+  "primary_category": "isolation",
   "lifecycle": {
     "state": "active",
     "note_en": "",

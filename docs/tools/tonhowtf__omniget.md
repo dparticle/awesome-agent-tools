@@ -12,8 +12,8 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 15,177 |
-| Star velocity | 15.9/day (history basis, 42d span) |
+| Stars | 15,199 |
+| Star velocity | 16.1/day (history basis, 43d span) |
 | Health score | 67/100 |
 | Documentation | 53/100 |
 | Tier | ✅ Recommended |
@@ -21,12 +21,14 @@
 | License | GPL-3.0 |
 | Language | Rust |
 | Created | 2026-02-11 |
-| Last push | 2027-01-01 (0 days ago) |
-| Analyzed README | 13,640 chars from `raw:HEAD/README.md` |
+| Last push | 2027-01-02 (0 days ago) |
+| Analyzed README | 14,506 chars from `raw:HEAD/README.md` |
 
 ## What it solves
 
 ### API gateway / proxy
+
+> dows · macOS · Linux &nbsp; &nbsp; No account, no ads, no telemetry &nbsp; &nbsp; GPL-3.0
 
 ### Agent runtime
 
@@ -38,7 +40,7 @@
 
 ### GUI / desktop app
 
-> and a cleaner that shows its plan before it runs.
+> niGet checks for app updates when it opens.
 
 ### Cross-agent support
 
@@ -76,7 +78,7 @@ Score **53/100**, based on these detected signals:
 | Component | Score |
 | --- | ---: |
 | popularity | 83.6 |
-| momentum | 13.3 |
+| momentum | 13.4 |
 | maintenance | 100.0 |
 | documentation | 53.0 |
 | accessibility | 100.0 |

@@ -7,8 +7,8 @@
   "description": "A Model Context Protocol (MCP) server that provides tools for interacting with Trello boards.",
   "homepage": "",
   "stars": 448,
-  "forks": 141,
-  "open_issues": 27,
+  "forks": 142,
+  "open_issues": 28,
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
@@ -18,8 +18,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 727,
-  "days_since_push": 17,
+  "age_days": 728,
+  "days_since_push": 18,
   "health_score": 51,
   "health_components": {
     "popularity": 53.0,
@@ -127,7 +127,7 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:51:15+00:00",
+  "fetched_at": "2027-01-02T11:32:35+00:00",
   "categories": [
     "desktop-ui",
     "model-routing-2"

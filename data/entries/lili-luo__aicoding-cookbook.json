@@ -26,8 +26,8 @@
   "archived": false,
   "is_fork": false,
   "default_branch": "main",
-  "age_days": 369,
-  "days_since_push": 1,
+  "age_days": 370,
+  "days_since_push": 2,
   "health_score": 53,
   "health_components": {
     "popularity": 56.6,
@@ -39,9 +39,9 @@
   "tier": "notable",
   "momentum": {
     "stars_gained": 674,
-    "days_span": 369,
-    "stars_per_day": 1.83,
-    "lifetime_stars_per_day": 1.83,
+    "days_span": 370,
+    "stars_per_day": 1.82,
+    "lifetime_stars_per_day": 1.82,
     "basis": "lifetime",
     "is_fast_riser": false
   },
@@ -132,11 +132,12 @@
     "seed_reason": "",
     "metadata_source": "search"
   },
-  "fetched_at": "2027-01-01T12:51:01+00:00",
+  "fetched_at": "2027-01-02T11:32:20+00:00",
   "categories": [
-    "model-routing"
+    "agent-runtime-desktop-ui",
+    "desktop-ui"
   ],
-  "primary_category": "model-routing",
+  "primary_category": "agent-runtime-desktop-ui",
   "lifecycle": {
     "state": "superseded",
     "note_en": "Superseded by openfilm/openfilm: covers 100% of capabilities (5/5).",
@@ -159,14 +160,14 @@
         "mcp-support",
         "skills-plugins"
       ],
-      "star_ratio": 19.18,
-      "momentum_ratio": 166.448,
+      "star_ratio": 19.485,
+      "momentum_ratio": 179.011,
       "setup_delta": -20,
       "dominance": 1.0,
       "reasons": [
         "covers 100% of capabilities (5/5)",
-        "19.18x the stars (12,927 vs 674)",
-        "166.45x the star velocity (304.6/day vs 1.8/day)",
+        "19.49x the stars (13,133 vs 674)",
+        "179.01x the star velocity (325.8/day vs 1.8/day)",
         "no harder to set up (9 vs 29 friction)"
       ],
       "reasons_zh": [],

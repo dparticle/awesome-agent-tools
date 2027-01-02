@@ -12,17 +12,19 @@
 
 | Metric | Value |
 | --- | --- |
-| Stars | 12,175 |
-| Star velocity | 47.2/day (history basis, 5d span) |
-| Health score | 71/100 |
+| Stars | 12,235 |
+| Star velocity | 49.2/day (history basis, 5d span) |
+| Health score | 72/100 |
 | Documentation | 55/100 |
 | Tier | ✅ Recommended |
-| Lifecycle | 🟢 Active |
+| Lifecycle | 🔻 Superseded |
 | License | MIT |
 | Language | Python |
 | Created | 2026-08-07 |
-| Last push | 2027-01-01 (0 days ago) |
+| Last push | 2027-01-01 (1 days ago) |
 | Analyzed README | 17,273 chars from `raw:HEAD/README.md` |
+
+> ⚠️ **Superseded by [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** — Superseded by erkamyaman/rust-anything: covers 100% of capabilities (4/4).
 
 ## What it solves
 
@@ -73,8 +75,8 @@ Score **55/100**, based on these detected signals:
 
 | Component | Score |
 | --- | ---: |
-| popularity | 81.7 |
-| momentum | 39.3 |
+| popularity | 81.8 |
+| momentum | 41.0 |
 | maintenance | 100.0 |
 | documentation | 55.0 |
 | accessibility | 84.0 |
